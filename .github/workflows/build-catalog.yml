@@ -57,7 +57,7 @@ jobs:
           elif [ -z "$(find syllabi/parsed -name '*.json' -print -quit 2>/dev/null)" ]; then
             REPARSE="true"
           elif [ "${{ github.event_name }}" = "push" ] && [ "${{ github.event.before }}" != "0000000000000000000000000000000000000000" ]; then
-            if gh api "repos/${{ github.repository }}/compare/${{ github.event.before }}...${{ github.sha }}" --jq '.files[].filename' | grep -q '^syllabi/raw/'; then
+            if gh api "repos/${{ github.repository }}/compare/${{ github.event.before }}...${{ github.sha }}" --jq '.files[].filename' | grep -qE '^(syllabi/raw/|pipeline/src/pyq_pipeline/syllabus_parser\.py$)'; then
               REPARSE="true"
             fi
           fi

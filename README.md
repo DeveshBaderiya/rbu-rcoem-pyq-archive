@@ -54,7 +54,7 @@
 |---|---|
 | Total Archived Question Papers | **12,742** (`2011–2026`) |
 | Total Extracted Exam Questions | **216,563** |
-| Degree Programs Covered | **9** (`B.E / B.Tech`, `M.Tech`, `MBA Integrated`, `MBA`, `MCA`, `RBU MBA`, `BCA`, `RBU MCA`, `BBA`) |
+| Degree Programs Covered | **7** (`B.E / B.Tech`, `M.Tech`, `MBA (Integrated)`, `MBA`, `MCA`, `BCA`, `BBA`) |
 | Official Syllabus Handbooks Parsed | **53 PDFs** → **1,570 parsed course syllabi** (`1,237` unique codes) |
 | Release Buckets | **76** paginated GitHub Releases (`<= 1,000` assets per release) |
 
@@ -63,13 +63,11 @@
 | Program | Archived Papers | Department Structure |
 |---|---:|---|
 | **B.E. / B.Tech** | **8,758** | Active depts: **`CSE`** *(CS, AIML, AIDS, Cyber Security, Data Science, DSA & CS OE)*, **`ECS`**, **`ECE`**, **`EE`** *(incl. Electrical AI & Applications)*, **`CE`** *(incl. Civil & Infrastructure)*, **`ME`** *(incl. Automation & Smart Mfg)*, **`RAI`**, separated **`First Year`** *(Sem 1 & 2)*, **`Legacy`** *(`IT`, `EN`, `EDT`, `IND`, `Biomedical`)*, and **`Common`** |
-| **M.Tech** | **1,448** | `CSE`, `AIML`, `VLSI Design`, `Structural`, `Geotechnical`, `Power Electronics`, `Robotics & Automation`, `Industrial`, `Heat Power`, `Environmental`, `Civil`, `Construction Mgmt`, `Electrical`, `Electric Vehicle Tech` |
+| **M.Tech** | **1,448** | `CSE`, `AIML`, `CE`, `EE`, `RAI`, `VLSI Design`, `Structural`, `Geotechnical`, `Power Electronics`, `Industrial`, `Heat Power`, `Environmental`, `Construction Mgmt`, `Electric Vehicle Tech`, `Open Elective` |
+| **MBA** *(incl. RBU MBA)* | **1,039** | `General` |
 | **MBA (Integrated)** | **931** | `General` |
-| **MBA** | **911** | `General` |
-| **MCA** | **387** | `General` |
-| **RBU MBA** | **128** | `General` |
+| **MCA** *(incl. RBU MCA)* | **452** | `General` |
 | **BCA** | **66** | `General` |
-| **RBU MCA** | **65** | `General` |
 | **BBA** | **48** | `General` |
 
 ### Standardized PDF Filename Convention
@@ -187,7 +185,7 @@ npx wrangler deploy --dry-run
 ## Frequently Asked Questions
 
 **What university papers are indexed in Campus PYQ Archive?**
-The archive covers previous year question papers from **Ramdeobaba University (RBU), Nagpur** and its predecessor autonomous institute **RCOEM (Shri Ramdeobaba College of Engineering and Management)** spanning **2011 to 2026** across 9 undergraduate and postgraduate programs (`12,742` PDFs total).
+The archive covers previous year question papers from **Ramdeobaba University (RBU), Nagpur** and its predecessor autonomous institute **RCOEM (Shri Ramdeobaba College of Engineering and Management)** spanning **2011 to 2026** across 7 undergraduate and postgraduate programs (`12,742` PDFs total).
 
 **Are scanned image PDFs searchable?**
 Yes. Every scanned PDF without an embedded text layer is processed in parallel on GitHub Actions using `OCRmyPDF` and `Tesseract`, embedding an invisible selectable `Ctrl+F` text layer directly inside the downloadable PDF as well as indexing every question in Pagefind.
