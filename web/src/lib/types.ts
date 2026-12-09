@@ -87,7 +87,7 @@ export interface PaperRecord {
 export interface ExtractedQuestion {
   question_id: string;
   paper_id: string;
-  course_id: string;
+  course_id?: string;
   year: number | null;
   session: string;
   exam_type: string;

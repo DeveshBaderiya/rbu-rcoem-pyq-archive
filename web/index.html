@@ -15,6 +15,7 @@
     <title>RBU &amp; RCOEM PYQ Archive — Searchable Exam Papers &amp; Syllabus Insights</title>
     <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="%BASE_URL%apple-touch-icon.png" />
+    <link rel="preload" href="%BASE_URL%data/catalog.json" as="fetch" crossorigin />
     <meta
       name="description"
       content="Search 12,742 OCR-enabled previous year question papers (2011–2026) and 216,563 extracted questions for Ramdeobaba University (RBU) &amp; RCOEM Nagpur with syllabus unit weightage and repeated question analytics."
@@ -104,7 +105,18 @@
     </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div style="max-width: 720px; margin: 48px auto; padding: 20px; font-family: system-ui, -apple-system, sans-serif; opacity: 0.8;">
+        <p style="margin: 0; font-weight: 600;">RBU &amp; RCOEM PYQ Archive</p>
+        <p style="margin: 6px 0 0; font-size: 14px;">Loading searchable exam papers, syllabus unit weightage, and repeated questions…</p>
+      </div>
+    </div>
+    <noscript>
+      <div style="max-width: 680px; margin: 40px auto; padding: 20px; font-family: system-ui, sans-serif;">
+        <h1>RBU &amp; RCOEM PYQ Archive</h1>
+        <p>JavaScript is required to search courses, browse unit weightage analytics, and view OCR question papers.</p>
+      </div>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

@@ -11,7 +11,7 @@
   --bg-hover: rgba(148, 163, 184, 0.09);
   --text-main: #eef2f8;
   --text-muted: #94a3b8;
-  --text-faint: #64748b;
+  --text-faint: #8494ad;
   --line-subtle: rgba(148, 163, 184, 0.14);
   --line-strong: rgba(148, 163, 184, 0.28);
   --accent: #5b8cff;
@@ -43,7 +43,7 @@
     --bg-hover: rgba(15, 23, 42, 0.05);
     --text-main: #131926;
     --text-muted: #526075;
-    --text-faint: #6b7280;
+    --text-faint: #5b6472;
     --line-subtle: rgba(15, 23, 42, 0.1);
     --line-strong: rgba(15, 23, 42, 0.22);
     --accent: #1d4ed8;
@@ -70,7 +70,7 @@ html[data-theme="light"] {
   --bg-hover: rgba(15, 23, 42, 0.05);
   --text-main: #131926;
   --text-muted: #526075;
-  --text-faint: #6b7280;
+  --text-faint: #5b6472;
   --line-subtle: rgba(15, 23, 42, 0.1);
   --line-strong: rgba(15, 23, 42, 0.22);
   --accent: #1d4ed8;
@@ -115,6 +115,11 @@ input,
 select {
   font: inherit;
   color: inherit;
+}
+
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
 }
 
 :where(a:any-link, button, input, select, summary):focus-visible {
@@ -194,6 +199,7 @@ mark {
   position: sticky;
   top: 0;
   z-index: 30;
+  padding-top: env(safe-area-inset-top, 0px);
   background: color-mix(in srgb, var(--bg-app) 90%, transparent);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -437,6 +443,10 @@ mark {
   border-bottom: 1px solid var(--line-subtle);
 }
 
+.mobile-filter-toggle-row {
+  display: none;
+}
+
 .filter-inner {
   max-width: 1380px;
   margin: 0 auto;
@@ -631,12 +641,36 @@ mark {
 }
 
 .qhit-pill {
-  font-size: 12px;
+  font-size: 11px;
+  font-weight: 600;
   color: var(--warn);
   background: var(--warn-soft);
-  padding: 1px 7px;
+  padding: 1px 6px;
   border-radius: 5px;
-  align-self: flex-start;
+  flex-shrink: 0;
+}
+
+.course-pin-star {
+  color: var(--warn);
+}
+
+.course-hit-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  width: 100%;
+}
+
+.course-excerpt {
+  font-size: 11.5px;
+  line-height: 1.38;
+  color: var(--text-muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  overflow-wrap: anywhere;
 }
 
 /* ================= STUDY STUDIO ================= */
@@ -666,6 +700,19 @@ mark {
   gap: 10px;
   flex-wrap: wrap;
   margin-bottom: 10px;
+}
+
+.hero-actions-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.pin-btn.is-pinned {
+  color: var(--warn);
+  border-color: color-mix(in srgb, var(--warn) 45%, var(--line-subtle));
+  background: var(--warn-soft);
 }
 
 .crumb {
@@ -1144,6 +1191,105 @@ details.q-appearances[open] summary {
   border: 1px solid var(--line-subtle);
   font-size: 12px;
   color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.appearance-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pagination-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.inherited-query-bar {
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-subtle);
+  background: var(--accent-soft);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 12.5px;
+}
+
+.q-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.q-card--revised {
+  background: color-mix(in srgb, var(--ok) 4%, var(--bg-elevated));
+}
+
+.revise-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: 7px;
+  border: 1px solid var(--line-subtle);
+  background: var(--bg-surface);
+  font-size: 12px;
+  color: var(--text-muted);
+  cursor: pointer;
+  user-select: none;
+}
+
+.revise-toggle input {
+  accent-color: var(--ok);
+  margin: 0;
+}
+
+.q-pdf-btn {
+  min-height: 30px;
+  padding: 0 9px;
+}
+
+.mobile-quick-start {
+  padding: 24px 20px;
+}
+
+.quick-pick-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 10px;
+}
+
+.quick-pick-card {
+  text-align: left;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line-subtle);
+  background: var(--bg-elevated);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.quick-pick-card:hover {
+  border-color: var(--accent);
+}
+
+.quick-pick-title {
+  font-weight: 600;
+  font-size: 13.5px;
+  color: var(--text-main);
 }
 
 /* ================= QUESTION PAPERS + OCR SHEET ================= */
@@ -1375,16 +1521,145 @@ dialog.pdf-dialog::backdrop {
   flex-wrap: wrap;
 }
 
+.pdf-paper-switcher {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+
+.pdf-paper-select {
+  width: auto;
+  max-width: 240px;
+  min-width: 150px;
+  height: 34px;
+}
+
+.pdf-iframe-wrap {
+  position: relative;
+  flex: 1 1 auto;
+  display: flex;
+  min-height: 0;
+}
+
+.pdf-iframe-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.88);
+  z-index: 2;
+}
+
 .pdf-iframe {
   flex: 1 1 auto;
   width: 100%;
+  height: 100%;
   border: 0;
   background: #1e293b;
+}
+
+.pdfjs-container {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: #0f172a;
+}
+
+.pdfjs-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 8px 14px;
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.pdfjs-toolbar-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pdfjs-stage {
+  flex: 1 1 auto;
+  overflow: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overscroll-behavior: contain;
+}
+
+.pdf-loading-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 40px 16px;
+}
+
+.pdfjs-page-wrap {
+  position: relative;
+  display: inline-block;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  background: #ffffff;
+}
+
+.pdfjs-canvas {
+  display: block;
+}
+
+.pdfjs-text-layer {
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+  line-height: 1;
+  text-align: initial;
+  transform-origin: 0 0;
+  z-index: 1;
+  --min-font-size: 1;
+  --text-scale-factor: calc(var(--total-scale-factor, 1) * var(--min-font-size));
+  --min-font-size-inv: calc(1 / var(--min-font-size));
+}
+
+.pdfjs-text-layer :is(span, br) {
+  color: transparent;
+  position: absolute;
+  white-space: pre;
+  cursor: text;
+  transform-origin: 0% 0%;
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.pdfjs-text-layer > :not(.markedContent),
+.pdfjs-text-layer .markedContent span:not(.markedContent) {
+  z-index: 1;
+  --font-height: 0;
+  font-size: calc(var(--text-scale-factor) * var(--font-height));
+  --scale-x: 1;
+  --rotate: 0deg;
+  transform: rotate(var(--rotate)) scaleX(var(--scale-x)) scale(var(--min-font-size-inv));
+}
+
+.pdfjs-text-layer .markedContent {
+  display: contents;
 }
 
 .pdf-mobile-fallback {
   padding: 18px;
   overflow-y: auto;
+  width: 100%;
+  max-width: 680px;
 }
 
 .pdf-mobile-note {
@@ -1401,8 +1676,8 @@ dialog.pdf-dialog::backdrop {
 /* ================= STAR REPO FLOATING POPUP ================= */
 .star-popup {
   position: fixed;
-  right: 18px;
-  bottom: 18px;
+  right: max(18px, env(safe-area-inset-right, 0px));
+  bottom: max(18px, env(safe-area-inset-bottom, 0px));
   z-index: 50;
   width: min(350px, calc(100vw - 24px));
   padding: 15px 16px;
@@ -1513,9 +1788,20 @@ dialog.pdf-dialog::backdrop {
   .kbd-chip {
     display: none;
   }
+  .mobile-filter-toggle-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    padding: 8px 14px;
+  }
   .filter-inner {
+    display: none;
     padding: 10px 14px;
     gap: 8px;
+  }
+  .filter-inner.is-mobile-open {
+    display: grid;
   }
   .workspace {
     grid-template-columns: 1fr;
@@ -1585,8 +1871,15 @@ dialog.pdf-dialog::backdrop {
   .pill-btn,
   .btn-ghost,
   .cta-primary,
-  .toggle-chip {
+  .toggle-chip,
+  .q-pdf-btn,
+  .revise-toggle {
     min-height: 40px;
+  }
+  .spark-col {
+    flex: 1 0 30px;
+    min-height: 44px;
+    justify-content: flex-end;
   }
   .tab-btn {
     min-height: 44px;
@@ -1604,10 +1897,14 @@ dialog.pdf-dialog::backdrop {
   .unit-name {
     white-space: normal;
   }
+  dialog.pdf-dialog {
+    width: calc(100vw - 12px);
+    height: calc(100dvh - 16px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+  }
   .star-popup {
-    right: 12px;
-    left: 12px;
-    bottom: 12px;
+    right: max(12px, env(safe-area-inset-right, 0px));
+    left: max(12px, env(safe-area-inset-left, 0px));
+    bottom: max(12px, env(safe-area-inset-bottom, 0px));
     width: auto;
   }
 }
@@ -1617,5 +1914,68 @@ dialog.pdf-dialog::backdrop {
   *::before,
   *::after {
     transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  :root,
+  html[data-theme="dark"],
+  html[data-theme="light"] {
+    color-scheme: light;
+    --bg-app: #ffffff;
+    --bg-rail: #f8fafc;
+    --bg-surface: #ffffff;
+    --bg-elevated: #ffffff;
+    --text-main: #000000;
+    --text-muted: #334155;
+    --text-faint: #475569;
+    --line-subtle: #cbd5e1;
+    --line-strong: #94a3b8;
+    --paper-bg: #ffffff;
+    --paper-ink: #000000;
+  }
+  .topbar,
+  .filter-bar,
+  .course-rail,
+  .mobile-switcher-bar,
+  .studio-tabs,
+  .star-popup,
+  .site-footer,
+  .hero-actions-row,
+  .pagination-bar,
+  .bank-toolbar,
+  .inherited-query-bar,
+  .q-pdf-btn,
+  .revise-toggle,
+  .paper-actions,
+  .cta-primary,
+  .btn-ghost,
+  .hide-print,
+  dialog.pdf-dialog {
+    display: none !important;
+  }
+  .workspace {
+    display: block;
+    padding: 0;
+    max-width: none;
+  }
+  .study-canvas {
+    border: none;
+    box-shadow: none;
+    overflow: visible;
+  }
+  .studio-hero,
+  .studio-body {
+    padding: 8px 0;
+  }
+  .ocr-sheet-body {
+    max-height: none;
+    overflow: visible;
+  }
+  .q-card,
+  .syl-card,
+  .section-panel {
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
 }
