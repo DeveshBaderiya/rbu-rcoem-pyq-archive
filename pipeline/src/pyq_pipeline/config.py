@@ -73,6 +73,7 @@ class PipelineConfig:
 
 SUPPORTED_EXTENSIONS = {".pdf"}
 
+# Retain FTP folder slug compatibility for ftp_crawler/release tags.
 PROGRAM_SLUGS = {
     "B. E": "be",
     "B.E": "be",
@@ -87,4 +88,112 @@ PROGRAM_SLUGS = {
     "MCA": "mca",
     "RBU MBA": "rbu-mba",
     "RBU MCA": "rbu-mca",
+}
+
+PROGRAM_LABELS: dict[str, str] = {
+    "be": "B. E",
+    "mtech": "M. TECH",
+    "mba": "MBA",
+    "mba-int": "MBA(INTEGRATED)",
+    "mca": "MCA",
+    "rbu-mba": "MBA",
+    "rbu-mca": "MCA",
+    "bca": "BCA",
+    "bba": "BBA",
+}
+
+CANONICAL_PROGRAMS: dict[str, tuple[str, str]] = {
+    "be": ("B. E", "be"),
+    "b. e": ("B. E", "be"),
+    "b.e": ("B. E", "be"),
+    "mtech": ("M. TECH", "mtech"),
+    "m. tech": ("M. TECH", "mtech"),
+    "m.tech": ("M. TECH", "mtech"),
+    "bba": ("BBA", "bba"),
+    "bca": ("BCA", "bca"),
+    "mba": ("MBA", "mba"),
+    "rbu mba": ("MBA", "mba"),
+    "rbu-mba": ("MBA", "mba"),
+    "mba-int": ("MBA(INTEGRATED)", "mba-int"),
+    "mba(integrated)": ("MBA(INTEGRATED)", "mba-int"),
+    "mca": ("MCA", "mca"),
+    "rbu mca": ("MCA", "mca"),
+    "rbu-mca": ("MCA", "mca"),
+}
+
+DEPT_UI_LABELS: dict[str, str] = {
+    "cse": "CSE",
+    "ecs": "ECS",
+    "ece": "ECE",
+    "ee": "EE",
+    "ce": "CE",
+    "me": "ME",
+    "rai": "RAI",
+    "fy": "First Year",
+    "common": "Common",
+    "legacy": "Legacy",
+    "legacy-it": "Legacy",
+    "legacy-ind": "Legacy",
+    "legacy-ent": "Legacy",
+    "legacy-edt": "Legacy",
+    "legacy-biomed": "Legacy",
+    "gen": "General",
+    "aiml": "AIML",
+    "vlsi": "VLSI Design",
+    "struct": "Structural",
+    "geotech": "Geotechnical",
+    "peps": "Power Electronics",
+    "ind": "Industrial",
+    "hp": "Heat Power",
+    "env": "Environmental",
+    "cm": "Construction Mgmt",
+    "evt": "Electric Vehicle Tech",
+    "oe": "Open Elective",
+}
+
+BRANCH_NAMES: tuple[str, ...] = tuple(sorted(set(DEPT_UI_LABELS.values())))
+
+ROMAN_NUMERAL_MAP: dict[str, int] = {
+    "I": 1,
+    "II": 2,
+    "III": 3,
+    "IV": 4,
+    "V": 5,
+    "VI": 6,
+    "VII": 7,
+    "VIII": 8,
+    "IX": 9,
+    "X": 10,
+}
+
+ORDINAL_SEMESTER_MAP: dict[str, int] = {
+    "FIRST": 1,
+    "1ST": 1,
+    "SECOND": 2,
+    "2ND": 2,
+    "THIRD": 3,
+    "3RD": 3,
+    "THIRDE": 3,
+    "THRID": 3,
+    "FOURTH": 4,
+    "4TH": 4,
+    "FORTH": 4,
+    "FOUTH": 4,
+    "FIFTH": 5,
+    "5TH": 5,
+    "WIFTH": 5,
+    "FILTH": 5,
+    "SIXTH": 6,
+    "6TH": 6,
+    "SIXTHE": 6,
+    "SEVENTH": 7,
+    "7TH": 7,
+    "EIGHTH": 8,
+    "8TH": 8,
+    "EIGHT": 8,
+    "EIGTH": 8,
+    "NINTH": 9,
+    "9TH": 9,
+    "TENTH": 10,
+    "10TH": 10,
 }

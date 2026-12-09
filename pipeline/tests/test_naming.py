@@ -278,3 +278,48 @@ def test_assign_structured_asset_names_preserves_existing_live_slot():
     assigned = assign_structured_asset_names(recs)
     assert assigned[later_clean_path] == "be_cse_machine-learning_cst301_sem5_regular_2023-summer_1.pdf"
     assert assigned[earlier_path] == "be_cse_machine-learning_cst301_sem5_regular_2023-summer_2.pdf"
+
+
+def test_rbu_mba_mca_canonicalization_and_config_preservation():
+    from pyq_pipeline.config import PROGRAM_SLUGS
+    from pyq_pipeline.naming import canonicalize_program
+
+    # FTP crawler / release tag compatibility slugs remain intact
+    assert PROGRAM_SLUGS["RBU MBA"] == "rbu-mba"
+    assert PROGRAM_SLUGS["RBU MCA"] == "rbu-mca"
+
+    assert canonicalize_program("RBU MBA", "rbu-mba") == ("MBA", "mba")
+    assert canonicalize_program("RBU MCA", "rbu-mca") == ("MCA", "mca")
+    assert canonicalize_program("B. E", "be") == ("B. E", "be")
+
+    mba_dept = resolve_department("rbu-mba", "General", course_code="24MB01")
+    mca_dept = resolve_department("rbu-mca", "General", course_code="25MC02")
+    assert mba_dept.slug == "gen"
+    assert mca_dept.slug == "gen"
+
+
+def test_mtech_unification_and_new_rbu_code_routing():
+    # Overlapping disciplines unify cleanly with B.E slugs
+    assert resolve_department("mtech", "ROBOTICS AND AUTOMATION").slug == "rai"
+    assert resolve_department("mtech", "Civil Engineering").slug == "ce"
+    assert resolve_department("mtech", "Electrical Engineering").slug == "ee"
+    assert resolve_department("mtech", "Computer Science and Engineering").slug == "cse"
+
+    # Genuine M.Tech-only specializations remain distinct
+    assert resolve_department("mtech", "VLSI DESIGN").slug == "vlsi"
+    assert resolve_department("mtech", "STRUCTURAL ENGINEERING").slug == "struct"
+    assert resolve_department("mtech", "HEAT POWER ENGG").slug == "hp"
+    assert resolve_department("mtech", "INDUSTRIAL ENGG").slug == "ind"
+    assert resolve_department("mtech", "POWER ELECTRONICS").slug == "peps"
+    assert resolve_department("mtech", "GEOTECHNICAL ENGINEERING").slug == "geotech"
+    assert resolve_department("mtech", "ENVIRONMENTAL ENGINEERING").slug == "env"
+    assert resolve_department("mtech", "CONSTRUCTION MANAGEMENT").slug == "cm"
+
+    # 24EE01 / 25EE01 -> ECS; 24ES03 avoids RAI over-pinning for ME & shared codes
+    assert resolve_department("be", "General", course_code="24EE01PC0301").slug == "ecs"
+    assert resolve_department("be", "General", course_code="25EE01PC0401").slug == "ecs"
+    assert resolve_department("be", "General", course_code="24ES03HT0101").slug == "rai"
+    assert resolve_department("be", "General", course_code="24ES03MT0202").slug == "rai"
+    assert resolve_department("be", "General", course_code="24ES03XX9999").slug == "common"
+    assert resolve_department("be", "General", course_code="24ES03TH0307").slug == "me"
+

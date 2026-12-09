@@ -83,3 +83,118 @@ def test_split_questions_real_rbu_format_multiline_and_co_marks():
     assert qs[1].marks == 5.0
     assert qs[2].label == "Q2(a)"
     assert qs[2].marks == 10.0
+
+
+def test_analyze_course_questions_encodes_once_with_syllabus():
+    from pyq_pipeline.syllabus_parser import ParsedSyllabus, SyllabusUnit
+
+    syllabus = ParsedSyllabus(
+        course_slug="signals",
+        course_code="CST301",
+        course_name="Signals",
+        source_file="signals.pdf",
+        units=[SyllabusUnit(1, "Fourier Transform", 8, ["fourier transform", "spectral analysis"])],
+        program="B. E",
+        program_slug="be",
+        department="CSE",
+        dept_slug="cse",
+    )
+    backend = TextSimilarityBackend()
+    calls: list[tuple[int, int]] = []
+    # Mock encode_pair_space to verify analyze_course_questions encodes only once without downloading weights
+    import numpy as np
+
+    def fake_encode(texts_a, texts_b):
+        calls.append((len(texts_a), len(texts_b)))
+        emb_a = np.tile(np.array([[1.0, 0.0]], dtype=np.float32), (len(texts_a), 1))
+        emb_b = np.tile(np.array([[1.0, 0.0]], dtype=np.float32), (len(texts_b), 1)) if texts_b else np.zeros((0, 2), dtype=np.float32)
+        return emb_a, emb_b
+
+    backend.encode_pair_space = fake_encode  # type: ignore[method-assign]
+
+    q1 = split_questions(["1. (a) Derive Fourier Transform properties and prove linearity. 6"], "p1", "c1", 2023, "Summer", "ESE")[0]
+    q2 = split_questions(["1. (a) Derive Fourier Transform properties and show linearity. 6"], "p2", "c1", 2024, "Summer", "ESE")[0]
+    analytics = analyze_course_questions([q1, q2], syllabus, backend)
+    assert len(calls) == 1
+    assert calls[0][0] == 2
+    assert len(analytics["repeated_clusters"]) == 1
+
+
+def test_marks_recovery_co_strip_inline_lists_and_paper_reset():
+    page1 = """
+    RAMDEOBABA UNIVERSITY, NAGPUR
+    Course Code : 24CS01
+    Instructions to Candidates :-
+    1. All questions carry equal marks unless specified.
+    2. Assume suitable data wherever necessary.
+    Attempt any Two :
+    1. (a) Compare OSI layers:
+    1. Physical layer responsibilities
+    2. Data link layer framing
+    4(CO3/L1) Contd.
+    (b) Explain TCP congestion control in detail. 3(CO4/L2) 2 55 D
+    --- Page 2 ---
+    Course Code : 24CS01
+    SECOND PAPER EXAMINATION
+    Instructions to Candidates :-
+    1. Attempt any Five questions.
+    1. (a) Explain deadlock prevention strategies with examples. P.T.O. 5(CO2,3)
+    """
+    qs = split_questions([page1], "p_reset", "be__cn", 2025, "Summer", "ESE")
+    texts = [q.text for q in qs]
+    assert not any("All questions carry" in t for t in texts)
+    assert not any("Attempt any Two" in t for t in texts)
+    assert not any("Attempt any Five" in t for t in texts)
+    assert len(qs) == 3
+    assert qs[0].marks == 4.0
+    assert "Physical layer responsibilities" in qs[0].text
+    assert "CO3" not in qs[0].text and "Contd." not in qs[0].text
+    assert qs[1].marks == 3.0
+    assert "CO4" not in qs[1].text
+    assert qs[2].marks == 5.0
+    assert "deadlock prevention" in qs[2].text.lower()
+    assert "P.T.O." not in qs[2].text
+
+
+def test_bm25_threshold_and_domain_conflict_guards():
+    from pyq_pipeline.question_ai import ExtractedQuestion, _has_domain_conflict, map_questions_to_syllabus
+    from pyq_pipeline.syllabus_parser import ParsedSyllabus, SyllabusUnit
+
+    syllabus = ParsedSyllabus(
+        course_slug="analog-circuits",
+        course_code="ECT201",
+        course_name="Analog Circuits",
+        source_file="analog.pdf",
+        units=[SyllabusUnit(1, "Amplifiers", 8, ["class a power amplifier", "voltage series feedback", "ic 555 timer"])],
+        program="B. E",
+        program_slug="be",
+        department="ECE",
+        dept_slug="ece",
+    )
+
+    class ZeroSemanticBackend(TextSimilarityBackend):
+        def encode_pair_space(self, texts_a, texts_b):
+            import numpy as np
+            return np.zeros((len(texts_a), 4), dtype=np.float32), np.zeros((len(texts_b), 4), dtype=np.float32)
+
+    generic_q = ExtractedQuestion(
+        question_id="qgen1",
+        paper_id="px",
+        course_id="be__analog",
+        year=2024,
+        session="Summer",
+        exam_type="ESE",
+        page_number=1,
+        label="Q1",
+        text="Explain the define what and write notes on general method.",
+        marks=5.0,
+    )
+    map_questions_to_syllabus([generic_q], syllabus, ZeroSemanticBackend())
+    assert generic_q.unit_number is None
+
+    assert _has_domain_conflict("Explain Class A power amplifier efficiency.", "Explain Class B power amplifier efficiency.") is True
+    assert _has_domain_conflict("Derive voltage series feedback gain.", "Derive current series feedback gain.") is True
+    assert _has_domain_conflict("Design astable multivibrator using IC 555.", "Design inverting amplifier using IC 741.") is True
+    assert _has_domain_conflict("Explain step up chopper circuit.", "Explain step down chopper circuit.") is True
+    assert _has_domain_conflict("Explain Karnaugh map minimization Method.", "Explain Karnaugh map simplification Method.") is False
+
