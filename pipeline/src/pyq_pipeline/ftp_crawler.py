@@ -2,12 +2,15 @@
 
 from __future__ import annotations
 
+import concurrent.futures
 import ftplib
 import hashlib
 import json
 import re
+import threading
 import time
-from dataclasses import asdict, dataclass
+from collections import deque
+from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Callable, Iterable
@@ -66,9 +69,6 @@ class RemoteEntry:
     mtime_str: str
     name: str
     is_dir: bool = False
-
-    def signature(self) -> str:
-        return f"{self.ftp_path}|{self.size}|{self.mtime_str}"
 
 
 @dataclass(frozen=True)
@@ -310,20 +310,99 @@ class ResilientFTPClient:
                     self.close()
         raise RuntimeError(f"Failed downloading {remote_path}: {last_err}")
 
+    def _spawn_worker_client(self) -> ResilientFTPClient:
+        worker = ResilientFTPClient(
+            host=self.host,
+            port=self.port,
+            user=self.user,
+            password=self.password,
+            timeout=self.timeout,
+        )
+        worker.encoding = self.encoding
+        return worker
+
     def walk_pdfs(
         self,
         roots: Iterable[str] = ("/",),
         extensions: set[str] = SUPPORTED_EXTENSIONS,
         on_dir: Callable[[str], None] | None = None,
         partition: tuple[int, int] | None = None,
+        max_workers: int = 3,
     ) -> list[RemoteEntry]:
-        """Walk roots, splitting sharded crawls across a shallow directory frontier."""
-        queue: list[str] = []
+        """Walk roots, using bounded parallel workers or a shallow sharded frontier."""
+        queue: deque[str] = deque()
         visited: set[str] = set()
         files: list[RemoteEntry] = []
 
         if partition is None:
-            queue.extend(roots)
+            frontier = list(roots)
+            if max_workers > 1 and (
+                "list_dir" not in self.__dict__ and type(self).list_dir is ResilientFTPClient.list_dir
+                or "_spawn_worker_client" in self.__dict__
+                or type(self)._spawn_worker_client is not ResilientFTPClient._spawn_worker_client
+            ):
+                for _ in range(2):
+                    if len(frontier) >= max_workers:
+                        break
+                    next_frontier: list[str] = []
+                    for current in frontier:
+                        if current in visited:
+                            continue
+                        visited.add(current)
+                        if on_dir is not None:
+                            on_dir(current)
+                        for entry in self.list_dir(current):
+                            if entry.is_dir:
+                                next_frontier.append(entry.ftp_path)
+                            elif Path(entry.name).suffix.lower() in extensions:
+                                files.append(entry)
+                    frontier = next_frontier
+
+                if len(frontier) > 1:
+                    cb_lock = threading.Lock()
+
+                    def _crawl_subtree(seed_dir: str) -> list[RemoteEntry]:
+                        local_files: list[RemoteEntry] = []
+                        local_queue: deque[str] = deque([seed_dir])
+                        local_visited: set[str] = set()
+                        worker = self._spawn_worker_client()
+                        try:
+                            while local_queue:
+                                curr = local_queue.popleft()
+                                if curr in local_visited:
+                                    continue
+                                local_visited.add(curr)
+                                if on_dir is not None:
+                                    with cb_lock:
+                                        on_dir(curr)
+                                for entry in worker.list_dir(curr):
+                                    if entry.is_dir:
+                                        local_queue.append(entry.ftp_path)
+                                    elif Path(entry.name).suffix.lower() in extensions:
+                                        local_files.append(entry)
+                            return local_files
+                        finally:
+                            worker.close()
+
+                    with concurrent.futures.ThreadPoolExecutor(
+                        max_workers=min(max_workers, len(frontier))
+                    ) as pool:
+                        future_map = {
+                            pool.submit(_crawl_subtree, seed_dir): seed_dir
+                            for seed_dir in frontier
+                            if seed_dir not in visited
+                        }
+                        for fut in concurrent.futures.as_completed(future_map):
+                            seed_dir = future_map[fut]
+                            try:
+                                files.extend(fut.result())
+                            except Exception:
+                                # Graceful fallback to sequential crawl on primary client if FTP rejects concurrent sessions
+                                queue.append(seed_dir)
+                else:
+                    queue.extend(frontier)
+            else:
+                queue.extend(frontier)
         else:
             shard_index, shard_count = partition
             if shard_count < 1 or not 0 <= shard_index < shard_count:
@@ -335,7 +414,7 @@ class ResilientFTPClient:
 
             frontier = list(roots)
             for _ in range(4):
-                next_frontier: list[str] = []
+                next_frontier = []
                 for current in frontier:
                     if current in visited:
                         continue
@@ -354,7 +433,7 @@ class ResilientFTPClient:
             queue.extend(path for path in frontier if belongs_to_shard(path))
 
         while queue:
-            current = queue.pop(0)
+            current = queue.popleft()
             if current in visited:
                 continue
             visited.add(current)
@@ -366,8 +445,8 @@ class ResilientFTPClient:
                 elif Path(entry.name).suffix.lower() in extensions:
                     files.append(entry)
 
-        files.sort(key=lambda item: item.ftp_path)
-        return files
+        dedup = {item.ftp_path: item for item in files}
+        return sorted(dedup.values(), key=lambda item: item.ftp_path)
 
 
 @dataclass(frozen=True)
@@ -618,7 +697,3 @@ def save_manifest(path: Path, data: dict) -> None:
     for old_chunk in path.glob("*.json"):
         if old_chunk not in output:
             _retry_manifest_fs_operation(old_chunk.unlink)
-
-
-def entry_to_dict(entry: RemoteEntry) -> dict:
-    return asdict(entry)

@@ -4,10 +4,10 @@ on:
   push:
     branches: ["main"]
     paths:
-      - "state/**"
-      - "syllabi/**"
       - "web/**"
-      - "pipeline/**"
+  workflow_run:
+    workflows: ["Build Catalog & Search Index"]
+    types: [completed]
   workflow_dispatch:
 
 concurrency:
@@ -15,32 +15,50 @@ concurrency:
   cancel-in-progress: true
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 jobs:
   build:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: "22"
           cache: "npm"
           cache-dependency-path: web/package-lock.json
+      - name: Download prebuilt catalog bundle
+        id: bundle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release download catalog-latest --repo "${{ github.repository }}" --pattern "catalog-bundle.tar.gz" --output catalog-bundle.tar.gz; then
+            tar -xzf catalog-bundle.tar.gz
+            rm -f catalog-bundle.tar.gz
+            echo "restored=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "catalog-latest release not found; falling back to local catalog build."
+            echo "restored=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Setup Python for fallback catalog build
+        if: steps.bundle.outputs.restored != 'true'
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "pipeline/pyproject.toml"
       - name: Cache HuggingFace embeddings model
-        uses: actions/cache@v4
+        if: steps.bundle.outputs.restored != 'true'
+        uses: actions/cache@v6
         with:
           path: ~/.cache/huggingface
           key: hf-bge-small-${{ runner.os }}
-      - name: Install Python analytics & build catalog
+      - name: Fallback Python catalog build
+        if: steps.bundle.outputs.restored != 'true'
         run: |
-          pip install -e ./pipeline sentence-transformers
-          pyq ingest-syllabi
+          pip install -e "./pipeline[analytics]"
           pyq build-web
       - name: Build Vite site + Pagefind index
         working-directory: web
@@ -51,10 +69,6 @@ jobs:
         run: |
           npm ci
           npm run build
-      - name: Upload GitHub Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: web/dist
       - name: Sync built site to deveshbaderiya.github.io/projects/1249
         env:
           PORTFOLIO_TOKEN: ${{ secrets.PORTFOLIO_DEPLOY_TOKEN }}
@@ -76,13 +90,3 @@ jobs:
             git commit -m "chore: deploy campus PYQ archive to /projects/1249"
             git push
           fi
-
-  deploy-pages:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4

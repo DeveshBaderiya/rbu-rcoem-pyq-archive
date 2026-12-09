@@ -15,7 +15,6 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from dataclasses import dataclass
-from pathlib import Path
 from typing import Callable
 
 from .config import PipelineConfig
@@ -324,24 +323,6 @@ class GitHubReleaseClient:
             wait_s = max(2.0, min(reset_ts - time.time() + 5.0, 3660.0))
             print(f"Rate limit low ({remaining} remaining). Sleeping {wait_s:.0f}s until reset...", flush=True)
             self.sleep_fn(wait_s)
-
-    def list_release_ids_by_tag(self) -> dict[str, int]:
-        """Fetch `{tag_name: release_id}` across all repo releases in minimal API calls."""
-        tag_to_id: dict[str, int] = {}
-        page = 1
-        while True:
-            url = f"https://api.github.com/repos/{self.repo}/releases?per_page=100&page={page}"
-            items, _ = self._request("GET", url)
-            if not items:
-                break
-            for item in items:
-                tag_name = item.get("tag_name")
-                if tag_name:
-                    tag_to_id[tag_name] = int(item["id"])
-            if len(items) < 100:
-                break
-            page += 1
-        return tag_to_id
 
     def list_release_assets_by_tag(self, tag: str, release_id: int | None = None) -> dict[str, int]:
         """Return `{asset_name: asset_id}` for every asset attached to release `tag`."""

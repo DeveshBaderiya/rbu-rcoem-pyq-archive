@@ -1,0 +1,62 @@
+name: Missing or Broken PYQ / Syllabus
+description: Report a missing question paper, unreadable/locked PDF, or missing course syllabus
+title: "[Paper/Syllabus]: "
+labels: ["content-request"]
+body:
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Request Type
+      options:
+        - Missing Question Paper
+        - Missing Official Syllabus
+        - Unreadable / Encrypted / Wrong PDF
+        - Incorrect Course Name / Branch / Semester Mapping
+    validations:
+      required: true
+  - type: dropdown
+    id: program
+    attributes:
+      label: Program
+      options:
+        - B.E / B.Tech
+        - M.Tech
+        - MBA
+        - MBA (Integrated)
+        - MCA
+        - BCA
+        - BBA
+    validations:
+      required: true
+  - type: input
+    id: branch
+    attributes:
+      label: Branch / Department
+      placeholder: e.g., CSE, ECE, EE, ME, CE, RAI, First Year, General
+    validations:
+      required: true
+  - type: input
+    id: semester
+    attributes:
+      label: Semester
+      placeholder: e.g., Sem 3
+  - type: input
+    id: course
+    attributes:
+      label: Course Name & Code
+      placeholder: e.g., CST201 - Data Structure and Program Design
+    validations:
+      required: true
+  - type: input
+    id: session_year
+    attributes:
+      label: Exam Session & Year (if PYQ)
+      placeholder: e.g., Summer 2025 Regular / Winter 2024 Make-Up
+  - type: textarea
+    id: details
+    attributes:
+      label: Source Link, FTP Path, or Details
+      description: Paste a link to the PDF/syllabus, campus FTP path, or portal URL if reporting an error.
+      placeholder: https://... or /B. E/CSE/REGULAR/SUMMER-2025/...
+    validations:
+      required: true

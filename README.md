@@ -19,8 +19,15 @@
 [Explore Live Archive](https://deveshbaderiya.github.io/projects/1249/) •
 [Coverage & Departments](#programs--department-coverage) •
 [Architecture](#architecture) •
+[Contributing](#contributing--missing-papers) •
 [FAQ](#frequently-asked-questions) •
 [Star History](#star-history)
+
+<br />
+
+<a href="https://deveshbaderiya.github.io/projects/1249/">
+  <img src="web/public/og-preview.png" alt="Campus PYQ Archive Portal Preview" width="840" />
+</a>
 
 </div>
 
@@ -88,26 +95,27 @@ flowchart LR
     FTP["Campus FTP Server<br/>(103.220.82.76)"] -->|"10-day cron or<br/>manual worker trigger"| GHA["GitHub Actions<br/>Check & Ingest Shards"]
     GHA -->|"OCRmyPDF + Tesseract"| REL["GitHub Releases<br/>(12,742 PDFs across 76 tags)"]
     GHA -->|"Sharded manifests + texts"| GIT["Git Repository<br/>state/manifest/ + state/texts/"]
-    SYL["syllabi/raw & parsed<br/>(53 PDFs / 1,570 courses)"] --> CAT["pyq build-web<br/>BGE + BM25 Analytics"]
+    SYL["syllabi/raw & parsed<br/>(53 PDFs / 1,570 courses)"] --> CAT["build-catalog.yml<br/>BGE + BM25 + Incremental Cache"]
     GIT --> CAT
-    CAT -->|"Static JSON + Pagefind"| WEB["GitHub Pages Portal<br/>deveshbaderiya.github.io/projects/1249"]
-    WEB -->|"POST {manual: true}"| CFW["Cloudflare Worker<br/>(90m manual / 10d auto lock)"]
+    CAT -->|"catalog-latest Release<br/>(JSON + Pagefind stubs + SEO)"| SITE["build-site.yml<br/>Vite + Pagefind (~1m web deploys)"]
+    SITE -->|"Deploy /projects/1249"| WEB["GitHub Pages Portal<br/>deveshbaderiya.github.io/projects/1249"]
+    WEB -->|"POST {manual: true}"| CFW["Cloudflare Worker<br/>(Rate Limit + Origin + 90m/10d Lock)"]
     CFW -->|"workflow_dispatch"| GHA
 ```
 
 ### Repository Structure
 
 - **[`pipeline/`](pipeline/)** *(Python 3.11+)*:
-  - [`ftp_crawler.py`](pipeline/src/pyq_pipeline/ftp_crawler.py): Resilient Microsoft IIS / Unix FTP crawler (`cp1252` fallback for en-dash filenames), atomic sharded manifest store (`state/manifest/<program>-<year>.json`), and diff engine.
+  - [`ftp_crawler.py`](pipeline/src/pyq_pipeline/ftp_crawler.py): Resilient Microsoft IIS / Unix FTP crawler (`cp1252` fallback for en-dash filenames, bounded parallel traversal), atomic sharded manifest store (`state/manifest/<program>-<year>.json`), and diff engine.
   - [`ocr_worker.py`](pipeline/src/pyq_pipeline/ocr_worker.py): `OCRmyPDF` + `Tesseract` runner with `PyMuPDF` embedded-text fast path and local `rapidocr-onnxruntime` fallback.
   - [`metadata.py`](pipeline/src/pyq_pipeline/metadata.py) & [`naming.py`](pipeline/src/pyq_pipeline/naming.py): Merges FTP cues with Page-1 exam headers (resolving numeric filenames like `2187.pdf` → `Nanoelectronics` and correcting `First Year` `sem1`/`sem2` labels), maps active/legacy/OE departments, and prevents asset collisions on parallel uploads.
   - [`syllabus_parser.py`](pipeline/src/pyq_pipeline/syllabus_parser.py): Parses handbooks and single-course syllabi under `syllabi/raw/<program>/<dept>/` into department-scoped JSONs in `syllabi/parsed/`.
   - [`question_ai.py`](pipeline/src/pyq_pipeline/question_ai.py): Segments extracted exam papers into numbered questions + marks, maps topics with `BAAI/bge-small-en-v1.5` + `BM25`, and computes unit weightage & repeated clusters.
   - [`release_sync.py`](pipeline/src/pyq_pipeline/release_sync.py) & [`rename_releases.py`](pipeline/src/pyq_pipeline/rename_releases.py): Uploads PDFs with automatic `-p2`..`-p12` overflow handling past GitHub’s `1,000`-asset release cap and performs resumable rate-limit-aware in-place `PATCH` asset renames.
-  - [`build_catalog.py`](pipeline/src/pyq_pipeline/build_catalog.py): Generates course JSON bundles (`web/public/data/`) and Pagefind full-text HTML stubs (`web/public/search-docs/`), keeping `First Year` courses separated from overlapping upper-year syllabi.
+  - [`build_catalog.py`](pipeline/src/pyq_pipeline/build_catalog.py): Generates course JSON bundles (`web/public/data/`), Pagefind full-text HTML stubs (`web/public/search-docs/`), and SEO outputs (`web/public/c/`, `web/public/sitemap.xml`) with incremental caching, keeping `First Year` courses separated from overlapping upper-year syllabi.
 - **[`web/`](web/)**: React 19 + TypeScript 5 + Vite 6 + Pagefind static frontend synced to `https://deveshbaderiya.github.io/projects/1249/`.
-- **[`worker/`](worker/)**: Cloudflare Worker v4 (`wrangler`) proxy that checks live GitHub Actions run history to block duplicate `check-ftp.yml` triggers before dispatching workflows.
-- **[`.github/workflows/`](.github/workflows/)**: `check-ftp.yml` (10-day off-peak schedule + concurrency lock), `ingest-new.yml` (4-shard incremental ingest), `backfill-ocr.yml` (12-shard parallel backfill), `build-site.yml` (catalog + Vite + Pagefind deploy), and `probe-ftp.yml`.
+- **[`worker/`](worker/)**: Cloudflare Worker (`wrangler`) proxy with native `[[ratelimits]]`, Origin validation, fail-closed GitHub Actions lock, `/health` status endpoint, and hardened `/pdf` Range/CORS streaming.
+- **[`.github/workflows/`](.github/workflows/)**: `ci.yml` (pipeline + web + worker checks), `build-catalog.yml` (decoupled Python/AI catalog builder publishing `catalog-latest`), `build-site.yml` (~1m web deploy), `check-ftp.yml` (10-day off-peak schedule + concurrency lock), `ingest-new.yml` (4-shard incremental ingest), `backfill-ocr.yml` (12-shard parallel backfill), and `probe-ftp.yml`.
 
 ---
 
@@ -119,7 +127,8 @@ flowchart LR
 python -m venv pipeline/.venv
 # Windows PowerShell: .\pipeline\.venv\Scripts\Activate.ps1
 # Linux/macOS:        source pipeline/.venv/bin/activate
-pip install -e ./pipeline[dev]
+pip install -e "./pipeline[dev]"
+# Optional extras: [ocr] for OCRmyPDF, [analytics] for sentence-transformers + PyMuPDF
 ```
 
 Common CLI commands:
@@ -152,6 +161,8 @@ pytest pipeline/tests -v
 ```bash
 cd web
 npm ci
+npx tsc -b
+npm test
 npm run build   # runs tsc -b, vite build, and pagefind --site dist
 ```
 
@@ -160,12 +171,16 @@ npm run build   # runs tsc -b, vite build, and pagefind --site dist
 ```bash
 cd worker
 npm ci
+npm run typecheck
+npm test
 npx wrangler deploy --dry-run
 ```
 
-### Adding New Syllabi
+### Contributing & Missing Papers
 
-Drop `.pdf`, `.txt`, or `.md` syllabus files into `syllabi/raw/<program>/<dept>/` (for example `syllabi/raw/be/cse/`) and push to `main`. [`build-site.yml`](.github/workflows/build-site.yml) automatically runs `pyq ingest-syllabi`, remaps cached OCR questions without re-downloading FTP PDFs, and redeploys the site.
+- **Missing or broken PYQ/Syllabus?** Submit a structured request via the [Missing or Broken PYQ / Syllabus](.github/ISSUE_TEMPLATE/missing-paper.yml) issue template.
+- **Adding New Syllabi:** Drop `.pdf`, `.txt`, or `.md` syllabus files into `syllabi/raw/<program>/<dept>/` (for example `syllabi/raw/be/cse/`) and open a pull request or push to `main`. [`build-catalog.yml`](.github/workflows/build-catalog.yml) detects `syllabi/raw/` changes, updates `syllabi/parsed/`, rebuilds the catalog bundle, and triggers [`build-site.yml`](.github/workflows/build-site.yml).
+- See [`CONTRIBUTING.md`](CONTRIBUTING.md) for local setup and PR guidelines.
 
 ---
 

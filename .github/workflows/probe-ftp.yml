@@ -8,15 +8,23 @@ on:
         default: "103.220.82.76"
         required: false
 
+permissions:
+  contents: read
+
 jobs:
   probe:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - run: |
+          cache: "pip"
+          cache-dependency-path: "pipeline/pyproject.toml"
+      - env:
+          FTP_FALLBACK_HOST: ""
+        run: |
           echo "Runner public IP:"
           curl -s https://api.ipify.org; echo
           pip install -e ./pipeline

@@ -11,6 +11,8 @@ web/dist/
 web/tsconfig.tsbuildinfo
 web/public/data/
 web/public/search-docs/
+web/public/c/
+web/public/sitemap.xml
 worker/node_modules/
 worker/.wrangler/
 
@@ -19,6 +21,7 @@ shards/
 *.part
 .DS_Store
 
-# Local legacy/backup copies retained during manifest migration
+# State cache & local legacy/backup copies retained during manifest migration
+state/catalog_cache/
 state/manifest.json
 state/manifest.pre_rename.backup.json

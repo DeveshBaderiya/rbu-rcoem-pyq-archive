@@ -1,9 +1,17 @@
 import argparse
+import gzip
 import json
-
+import sys
 from unittest.mock import patch
 
-from pyq_pipeline.cli import _parse_roots, cmd_merge_shards, cmd_sync_shard
+from pyq_pipeline.cli import (
+    _parse_roots,
+    cmd_check_ftp,
+    cmd_merge_shards,
+    cmd_sync_shard,
+    load_text_cache,
+    save_text_cache_by_program,
+)
 from pyq_pipeline.config import PipelineConfig
 from pyq_pipeline.ftp_crawler import RemoteEntry, load_manifest, normalize_ftp_path, save_manifest
 from pyq_pipeline.ocr_worker import OcrResult
@@ -191,3 +199,131 @@ def test_sync_shard_incremental_crawl_after_rename_preserves_and_increments_coun
         ("clobber", "pyqs-be-2025-p2", "be_cse_os_cst302_sem5_regular_2025-summer_1.pdf", True),
         ("unique", "pyqs-be-2025", "be_cse_dbms_cst301_sem5_regular_2025-summer_2.pdf", False),
     ]
+
+
+def test_sync_shard_stamps_ocr_error_for_retry_and_preserves_in_merge(tmp_path):
+    config = PipelineConfig(repo_root=tmp_path)
+    locked_ftp = "/MCA/REGULAR/SUMMER-2021/Third sem/OS.pdf"
+    remote = [RemoteEntry(locked_ftp, 500, "01-01-25 10:00AM", "OS.pdf")]
+
+    class FakeFTP:
+        def __init__(self, **_kwargs):
+            pass
+
+        def download_file(self, _ftp_path, local_path):
+            local_path.parent.mkdir(parents=True, exist_ok=True)
+            local_path.write_bytes(b"locked")
+
+        def close(self):
+            pass
+
+    def fake_locked_ocr(raw_pdf, ocr_pdf, **_kwargs):
+        ocr_pdf.parent.mkdir(parents=True, exist_ok=True)
+        ocr_pdf.write_bytes(b"locked")
+        return OcrResult(
+            input_path=raw_pdf,
+            output_pdf_path=ocr_pdf,
+            pages=0,
+            page_texts=[],
+            full_text="",
+            chars_per_page=0.0,
+            ocr_engine="encrypted-locked",
+            sha256="deadbeef",
+            low_confidence=True,
+        )
+
+    shard_dir = tmp_path / "shards"
+    shard_out = shard_dir / "shard-0.json"
+    args = argparse.Namespace(
+        shard_index=0,
+        shard_count=1,
+        limit=0,
+        ocr_jobs=1,
+        upload_releases=False,
+        local_pdf_out="",
+        shard_out=str(shard_out),
+        roots=None,
+        roots_raw=None,
+    )
+
+    with (
+        patch("pyq_pipeline.cli.crawl_with_fallback", return_value=("103.220.82.76", remote)),
+        patch("pyq_pipeline.cli.ResilientFTPClient", FakeFTP),
+        patch("pyq_pipeline.cli.process_pdf", side_effect=fake_locked_ocr),
+    ):
+        assert cmd_sync_shard(args, config) == 0
+
+    assert cmd_merge_shards(argparse.Namespace(shards_dir=str(shard_dir)), config) == 0
+    manifest = load_manifest(config.manifest_dir, config.manifest_path)
+    assert locked_ftp in manifest["records"]
+    assert manifest["records"][locked_ftp]["error"] == "ocr_failed:encrypted-locked"
+
+    # Next sync-shard run sees prev.get("error") and schedules a retry
+    retry_calls = []
+
+    def fake_retry_ocr(raw_pdf, ocr_pdf, **_kwargs):
+        retry_calls.append(raw_pdf.name)
+        ocr_pdf.parent.mkdir(parents=True, exist_ok=True)
+        ocr_pdf.write_bytes(b"unlocked")
+        return OcrResult(
+            input_path=raw_pdf,
+            output_pdf_path=ocr_pdf,
+            pages=1,
+            page_texts=["1. Explain paging. [10 Marks]"],
+            full_text="1. Explain paging. [10 Marks]",
+            chars_per_page=150.0,
+            ocr_engine="ocrmypdf",
+            sha256="cafebabe",
+            low_confidence=False,
+        )
+
+    with (
+        patch("pyq_pipeline.cli.crawl_with_fallback", return_value=("103.220.82.76", remote)),
+        patch("pyq_pipeline.cli.ResilientFTPClient", FakeFTP),
+        patch("pyq_pipeline.cli.process_pdf", side_effect=fake_retry_ocr),
+    ):
+        assert cmd_sync_shard(args, config) == 0
+
+    assert len(retry_calls) == 1
+    assert cmd_merge_shards(argparse.Namespace(shards_dir=str(shard_dir)), config) == 0
+    reloaded = load_manifest(config.manifest_dir, config.manifest_path)
+    assert "error" not in reloaded["records"][locked_ftp]
+    assert reloaded["records"][locked_ftp]["ocr_engine"] == "ocrmypdf"
+
+
+def test_save_text_cache_atomic_and_cmd_check_ftp_offline(tmp_path):
+    config = PipelineConfig(repo_root=tmp_path)
+    save_text_cache_by_program(config, {"be": {"p1": ["page one"]}})
+    save_text_cache_by_program(config, {"be": {"p2": ["page two"]}})
+
+    loaded = load_text_cache(config)
+    assert loaded == {"p1": ["page one"], "p2": ["page two"]}
+    target = config.state_dir / "texts" / "be.jsonl.gz"
+    assert not target.with_name(f".{target.name}.tmp").exists()
+    with gzip.open(target, "rt", encoding="utf-8") as fh:
+        assert len(fh.readlines()) == 2
+
+    status_out = tmp_path / "ftp-diff.json"
+    with patch("pyq_pipeline.cli.crawl_with_fallback", side_effect=RuntimeError("FTP unreachable")):
+        rc = cmd_check_ftp(
+            argparse.Namespace(status_out=str(status_out), gist_id="", roots=None),
+            config,
+        )
+    assert rc == 0
+    payload = json.loads(status_out.read_text(encoding="utf-8"))
+    assert payload["status"]["accessible"] is False
+    assert payload["status"]["changed"] is False
+
+
+def test_cli_imports_without_numpy_or_pymupdf(monkeypatch):
+    for mod_name in list(sys.modules):
+        if mod_name in {"pyq_pipeline.cli", "pyq_pipeline.build_catalog", "pyq_pipeline.question_ai"}:
+            monkeypatch.delitem(sys.modules, mod_name, raising=False)
+    monkeypatch.setitem(sys.modules, "numpy", None)
+    monkeypatch.setitem(sys.modules, "rank_bm25", None)
+    monkeypatch.setitem(sys.modules, "pymupdf", None)
+
+    import importlib
+
+    cli_mod = importlib.import_module("pyq_pipeline.cli")
+    assert hasattr(cli_mod, "main")

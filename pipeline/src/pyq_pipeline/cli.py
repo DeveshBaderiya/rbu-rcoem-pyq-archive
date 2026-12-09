@@ -10,7 +10,6 @@ import shlex
 import tempfile
 from pathlib import Path
 
-from .build_catalog import build_web_bundle
 from .config import PipelineConfig
 from .ftp_crawler import (
     ResilientFTPClient,
@@ -30,14 +29,12 @@ from .notifier import (
     update_github_gist,
 )
 from .ocr_worker import process_pdf
-from .question_ai import split_questions
 from .release_sync import (
     parse_release_url,
     upload_pdf_to_release,
     upload_pdf_with_unique_counter,
 )
 from .rename_releases import _load_syllabus_titles, execute_release_renames
-from .syllabus_parser import ingest_syllabi_directory
 
 
 def _text_archive_path(config: PipelineConfig, program_slug: str) -> Path:
@@ -62,9 +59,23 @@ def save_text_cache_by_program(config: PipelineConfig, texts_by_program: dict[st
                         obj = json.loads(line)
                         existing[obj["paper_id"]] = obj.get("page_texts", [])
         existing.update(paper_map)
-        with gzip.open(target, "wt", encoding="utf-8") as fh:
-            for paper_id in sorted(existing.keys()):
-                fh.write(json.dumps({"paper_id": paper_id, "page_texts": existing[paper_id]}) + "\n")
+        tmp_target = target.with_name(f".{target.name}.tmp")
+        try:
+            with gzip.open(tmp_target, "wt", encoding="utf-8") as fh:
+                for paper_id in sorted(existing.keys()):
+                    fh.write(json.dumps({"paper_id": paper_id, "page_texts": existing[paper_id]}) + "\n")
+            os.replace(tmp_target, target)
+        finally:
+            if tmp_target.exists():
+                tmp_target.unlink(missing_ok=True)
+
+
+def _ocr_error_reason(ocr_engine: str) -> str | None:
+    if ocr_engine in {"unreadable-pdf", "encrypted-locked", "no-ocr-engine"} or ocr_engine.startswith(
+        "ocrmypdf-fallback"
+    ):
+        return f"ocr_failed:{ocr_engine}"
+    return None
 
 
 def cmd_probe(args: argparse.Namespace, config: PipelineConfig) -> int:
@@ -216,110 +227,118 @@ def cmd_sync_shard(args: argparse.Namespace, config: PipelineConfig) -> int:
     known_records: dict[str, dict] = dict(records)
     syllabus_titles = _load_syllabus_titles(config)
 
+    from .question_ai import split_questions
+
     try:
         with tempfile.TemporaryDirectory() as tmp_dir_str:
             tmp_dir = Path(tmp_dir_str)
             for item in shard_items:
                 path_info = normalize_ftp_path(item.ftp_path)
-                raw_pdf = tmp_dir / "raw" / f"{path_info.paper_id}.pdf"
-                ocr_pdf = tmp_dir / "ocr" / path_info.release_asset_name
                 prev = records.get(item.ftp_path)
 
-                try:
-                    client.download_file(item.ftp_path, raw_pdf)
-                    ocr_res = process_pdf(
-                        raw_pdf,
-                        ocr_pdf,
-                        min_chars_for_digital_pdf=config.min_chars_for_digital_pdf,
-                        jobs=args.ocr_jobs,
-                    )
-                    meta = extract_paper_metadata(
-                        path_info,
-                        ocr_res.page_texts,
-                        existing_records=known_records,
-                        syllabus_titles=syllabus_titles,
-                    )
-                    meta_dict = meta.to_dict()
-                    base_key = build_asset_base_key(meta_dict)
+                with tempfile.TemporaryDirectory(dir=tmp_dir) as item_tmp_str:
+                    item_tmp = Path(item_tmp_str)
+                    raw_pdf = item_tmp / "raw" / f"{path_info.paper_id}.pdf"
+                    ocr_pdf = item_tmp / "ocr" / path_info.release_asset_name
+                    try:
+                        client.download_file(item.ftp_path, raw_pdf)
+                        ocr_res = process_pdf(
+                            raw_pdf,
+                            ocr_pdf,
+                            min_chars_for_digital_pdf=config.min_chars_for_digital_pdf,
+                            jobs=args.ocr_jobs,
+                        )
+                        meta = extract_paper_metadata(
+                            path_info,
+                            ocr_res.page_texts,
+                            existing_records=known_records,
+                            syllabus_titles=syllabus_titles,
+                        )
+                        meta_dict = meta.to_dict()
+                        base_key = build_asset_base_key(meta_dict)
 
-                    # Reuse existing asset slot only when replacing the exact same FTP file's unchanged slot
-                    reused_slot = False
-                    if prev and not prev.get("error"):
-                        prev_tag, prev_asset = parse_release_url(prev.get("release_url"))
-                        prev_meta = prev.get("metadata") or {}
-                        prev_tag = prev_tag or prev_meta.get("release_tag")
-                        prev_asset = prev_asset or prev_meta.get("release_asset_name") or ""
-                        if prev_asset.startswith(f"{base_key}_") and prev_asset.lower().endswith(".pdf"):
-                            meta.release_asset_name = prev_asset
-                            if prev_tag:
-                                meta.release_tag = prev_tag
-                            reused_slot = True
+                        # Reuse existing asset slot only when replacing the exact same FTP file's unchanged slot
+                        reused_slot = False
+                        if prev and not prev.get("error"):
+                            prev_tag, prev_asset = parse_release_url(prev.get("release_url"))
+                            prev_meta = prev.get("metadata") or {}
+                            prev_tag = prev_tag or prev_meta.get("release_tag")
+                            prev_asset = prev_asset or prev_meta.get("release_asset_name") or ""
+                            if prev_asset.startswith(f"{base_key}_") and prev_asset.lower().endswith(".pdf"):
+                                meta.release_asset_name = prev_asset
+                                if prev_tag:
+                                    meta.release_tag = prev_tag
+                                reused_slot = True
 
-                    questions = split_questions(
-                        page_texts=ocr_res.page_texts,
-                        paper_id=meta.paper_id,
-                        course_id=meta.course_id,
-                        year=meta.year,
-                        session=meta.session,
-                        exam_type=meta.exam_type,
-                    )
-                    release_url = ""
-                    if args.upload_releases:
-                        if reused_slot:
-                            release_url = upload_pdf_to_release(
-                                repo=config.github_repo,
-                                tag=meta.release_tag,
-                                asset_name=meta.release_asset_name,
-                                pdf_path=ocr_res.output_pdf_path,
-                                allow_clobber=True,
-                            )
-                            actual_tag, _ = parse_release_url(release_url)
-                            if actual_tag:
+                        questions = split_questions(
+                            page_texts=ocr_res.page_texts,
+                            paper_id=meta.paper_id,
+                            course_id=meta.course_id,
+                            year=meta.year,
+                            session=meta.session,
+                            exam_type=meta.exam_type,
+                        )
+                        release_url = ""
+                        if args.upload_releases:
+                            if reused_slot:
+                                release_url = upload_pdf_to_release(
+                                    repo=config.github_repo,
+                                    tag=meta.release_tag,
+                                    asset_name=meta.release_asset_name,
+                                    pdf_path=ocr_res.output_pdf_path,
+                                    allow_clobber=True,
+                                )
+                                actual_tag, _ = parse_release_url(release_url)
+                                if actual_tag:
+                                    meta.release_tag = actual_tag
+                            else:
+                                tail = meta.release_asset_name[len(f"{base_key}_") : -4]
+                                start_counter = int(tail) if tail.isdigit() else 1
+                                release_url, actual_tag, final_asset = upload_pdf_with_unique_counter(
+                                    repo=config.github_repo,
+                                    tag=meta.release_tag,
+                                    base_key=base_key,
+                                    start_counter=start_counter,
+                                    pdf_path=ocr_res.output_pdf_path,
+                                    allow_clobber=False,
+                                )
                                 meta.release_tag = actual_tag
-                        else:
-                            tail = meta.release_asset_name[len(f"{base_key}_") : -4]
-                            start_counter = int(tail) if tail.isdigit() else 1
-                            release_url, actual_tag, final_asset = upload_pdf_with_unique_counter(
-                                repo=config.github_repo,
-                                tag=meta.release_tag,
-                                base_key=base_key,
-                                start_counter=start_counter,
-                                pdf_path=ocr_res.output_pdf_path,
-                                allow_clobber=False,
-                            )
-                            meta.release_tag = actual_tag
-                            meta.release_asset_name = final_asset
-                    elif args.local_pdf_out:
-                        local_target = Path(args.local_pdf_out) / meta.release_tag / meta.release_asset_name
-                        local_target.parent.mkdir(parents=True, exist_ok=True)
-                        local_target.write_bytes(ocr_res.output_pdf_path.read_bytes())
-                        release_url = str(local_target)
+                                meta.release_asset_name = final_asset
+                        elif args.local_pdf_out:
+                            local_target = Path(args.local_pdf_out) / meta.release_tag / meta.release_asset_name
+                            local_target.parent.mkdir(parents=True, exist_ok=True)
+                            local_target.write_bytes(ocr_res.output_pdf_path.read_bytes())
+                            release_url = str(local_target)
 
-                    final_meta_dict = meta.to_dict()
-                    known_records[item.ftp_path] = {"metadata": final_meta_dict, "release_url": release_url}
-                    shard_records[item.ftp_path] = {
-                        "ftp_path": item.ftp_path,
-                        "size": item.size,
-                        "mtime_str": item.mtime_str,
-                        "sha256": ocr_res.sha256,
-                        "pages": ocr_res.pages,
-                        "chars_per_page": ocr_res.chars_per_page,
-                        "ocr_engine": ocr_res.ocr_engine,
-                        "low_confidence": ocr_res.low_confidence,
-                        "release_url": release_url,
-                        "metadata": final_meta_dict,
-                        "questions": [q.to_dict() for q in questions],
-                    }
-                    texts_by_program.setdefault(meta.program_slug, {})[meta.paper_id] = ocr_res.page_texts
-                    print(f"  OK [{meta.program_slug}] {meta.course_name} ({meta.year}) -> {len(questions)} qs, {ocr_res.ocr_engine}")
-                except Exception as exc:
-                    print(f"  ERR {item.ftp_path}: {exc}")
-                    shard_records[item.ftp_path] = {
-                        "ftp_path": item.ftp_path,
-                        "size": item.size,
-                        "mtime_str": item.mtime_str,
-                        "error": str(exc),
-                    }
+                        final_meta_dict = meta.to_dict()
+                        known_records[item.ftp_path] = {"metadata": final_meta_dict, "release_url": release_url}
+                        record_entry: dict = {
+                            "ftp_path": item.ftp_path,
+                            "size": item.size,
+                            "mtime_str": item.mtime_str,
+                            "sha256": ocr_res.sha256,
+                            "pages": ocr_res.pages,
+                            "chars_per_page": ocr_res.chars_per_page,
+                            "ocr_engine": ocr_res.ocr_engine,
+                            "low_confidence": ocr_res.low_confidence,
+                            "release_url": release_url,
+                            "metadata": final_meta_dict,
+                            "questions": [q.to_dict() for q in questions],
+                        }
+                        ocr_error = _ocr_error_reason(ocr_res.ocr_engine)
+                        if ocr_error:
+                            record_entry["error"] = ocr_error
+                        shard_records[item.ftp_path] = record_entry
+                        texts_by_program.setdefault(meta.program_slug, {})[meta.paper_id] = ocr_res.page_texts
+                        print(f"  OK [{meta.program_slug}] {meta.course_name} ({meta.year}) -> {len(questions)} qs, {ocr_res.ocr_engine}")
+                    except Exception as exc:
+                        print(f"  ERR {item.ftp_path}: {exc}")
+                        shard_records[item.ftp_path] = {
+                            "ftp_path": item.ftp_path,
+                            "size": item.size,
+                            "mtime_str": item.mtime_str,
+                            "error": str(exc),
+                        }
     finally:
         client.close()
 
@@ -341,7 +360,7 @@ def cmd_merge_shards(args: argparse.Namespace, config: PipelineConfig) -> int:
     for shard_file in sorted(Path(args.shards_dir).rglob("*.json")):
         payload = json.loads(shard_file.read_text(encoding="utf-8"))
         for ftp_path, rec in payload.get("records", {}).items():
-            if rec.get("error"):
+            if rec.get("error") and not rec.get("metadata"):
                 skipped_errors += 1
                 continue
             records[ftp_path] = rec
@@ -356,6 +375,8 @@ def cmd_merge_shards(args: argparse.Namespace, config: PipelineConfig) -> int:
 
 
 def cmd_ingest_syllabi(args: argparse.Namespace, config: PipelineConfig) -> int:
+    from .syllabus_parser import ingest_syllabi_directory
+
     parsed = ingest_syllabi_directory(
         config.syllabi_raw_dir,
         config.syllabi_parsed_dir,
@@ -366,6 +387,8 @@ def cmd_ingest_syllabi(args: argparse.Namespace, config: PipelineConfig) -> int:
 
 
 def cmd_build_web(args: argparse.Namespace, config: PipelineConfig) -> int:
+    from .build_catalog import build_web_bundle
+
     manifest = load_manifest(config.manifest_dir, config.manifest_path)
     text_cache = load_text_cache(config)
     # Inject cached page_texts into transient copy without mutating manifest chunks.

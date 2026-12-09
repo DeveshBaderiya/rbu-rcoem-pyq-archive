@@ -1,0 +1,98 @@
+name: Build Catalog & Search Index
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "state/**"
+      - "syllabi/**"
+      - "pipeline/src/**"
+      - "pipeline/pyproject.toml"
+  workflow_dispatch:
+    inputs:
+      reparse_syllabi:
+        description: "Force re-parsing all raw syllabi into syllabi/parsed/"
+        type: boolean
+        default: false
+
+concurrency:
+  group: build-catalog-data
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  build-catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "pipeline/pyproject.toml"
+      - name: Cache HuggingFace embeddings model
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/huggingface
+          key: hf-bge-small-${{ runner.os }}
+      - name: Cache incremental catalog analytics
+        uses: actions/cache@v6
+        with:
+          path: state/catalog_cache
+          key: catalog-cache-${{ runner.os }}-${{ hashFiles('pipeline/src/pyq_pipeline/question_ai.py', 'pipeline/src/pyq_pipeline/build_catalog.py') }}-${{ github.run_id }}
+          restore-keys: |
+            catalog-cache-${{ runner.os }}-${{ hashFiles('pipeline/src/pyq_pipeline/question_ai.py', 'pipeline/src/pyq_pipeline/build_catalog.py') }}-
+            catalog-cache-${{ runner.os }}-
+      - name: Detect syllabus changes
+        id: syllabi
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          REPARSE="false"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.reparse_syllabi }}" = "true" ]; then
+            REPARSE="true"
+          elif [ -z "$(find syllabi/parsed -name '*.json' -print -quit 2>/dev/null)" ]; then
+            REPARSE="true"
+          elif [ "${{ github.event_name }}" = "push" ] && [ "${{ github.event.before }}" != "0000000000000000000000000000000000000000" ]; then
+            if gh api "repos/${{ github.repository }}/compare/${{ github.event.before }}...${{ github.sha }}" --jq '.files[].filename' | grep -q '^syllabi/raw/'; then
+              REPARSE="true"
+            fi
+          fi
+          echo "reparse=$REPARSE" >> "$GITHUB_OUTPUT"
+      - name: Install Python analytics
+        run: pip install -e "./pipeline[analytics]"
+      - name: Re-parse raw syllabi if changed
+        if: steps.syllabi.outputs.reparse == 'true'
+        run: |
+          pyq ingest-syllabi
+          git config user.name "DeveshBaderiya"
+          git config user.email "DeveshBaderiya@users.noreply.github.com"
+          git add syllabi/parsed/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update parsed syllabi cache"
+            git pull --rebase origin main
+            git push
+          fi
+      - name: Build catalog & package bundle
+        run: |
+          pyq build-web
+          paths=(web/public/data web/public/search-docs)
+          [ -d web/public/c ] && paths+=(web/public/c)
+          [ -f web/public/sitemap.xml ] && paths+=(web/public/sitemap.xml)
+          tar -czf catalog-bundle.tar.gz "${paths[@]}"
+          ls -lh catalog-bundle.tar.gz
+      - name: Publish catalog-latest release bundle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view catalog-latest --repo "${{ github.repository }}" >/dev/null 2>&1; then
+            gh release create catalog-latest \
+              --repo "${{ github.repository }}" \
+              --target "${{ github.sha }}" \
+              --title "Latest Prebuilt Web Catalog Bundle" \
+              --notes "Rolling prebuilt JSON catalog, Pagefind stubs, and SEO outputs for fast web deploys."
+          fi
+          gh release upload catalog-latest catalog-bundle.tar.gz --repo "${{ github.repository }}" --clobber

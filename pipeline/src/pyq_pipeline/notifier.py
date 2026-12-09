@@ -5,21 +5,45 @@ from __future__ import annotations
 import json
 import os
 import smtplib
+import time
+import urllib.error
 import urllib.request
 from email.message import EmailMessage
 
 
-def read_github_gist_json(gist_id: str, filename: str) -> dict:
+def _urlopen_with_retry(req: urllib.request.Request, *, timeout: int = 20, max_attempts: int = 3):
+    last_exc: Exception | None = None
+    for attempt in range(max_attempts):
+        try:
+            return urllib.request.urlopen(req, timeout=timeout)
+        except urllib.error.HTTPError as exc:
+            last_exc = exc
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == max_attempts - 1:
+                raise
+        except (urllib.error.URLError, OSError) as exc:
+            last_exc = exc
+            if attempt == max_attempts - 1:
+                raise
+        time.sleep(float(2**attempt))
+    assert last_exc is not None
+    raise last_exc
+
+
+def read_github_gist_json(gist_id: str, filename: str, token: str | None = None) -> dict:
     """Read one JSON file from a public GitHub Gist without failing if absent."""
+    auth_token = token or os.getenv("GIST_TOKEN") or os.getenv("GH_TOKEN") or os.getenv("GITHUB_TOKEN") or ""
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "User-Agent": "campus-pyq-watcher",
+    }
+    if auth_token:
+        headers["Authorization"] = f"Bearer {auth_token}"
     req = urllib.request.Request(
         f"https://api.github.com/gists/{gist_id}",
-        headers={
-            "Accept": "application/vnd.github+json",
-            "User-Agent": "campus-pyq-watcher",
-        },
+        headers=headers,
     )
     try:
-        with urllib.request.urlopen(req, timeout=15) as resp:
+        with _urlopen_with_retry(req, timeout=15) as resp:
             payload = json.loads(resp.read().decode("utf-8"))
         content = payload.get("files", {}).get(filename, {}).get("content", "")
         return json.loads(content) if content else {}
@@ -43,7 +67,7 @@ def update_github_gist(gist_id: str, token: str, files_map: dict[str, dict]) -> 
             "User-Agent": "campus-pyq-watcher",
         },
     )
-    with urllib.request.urlopen(req, timeout=20) as resp:
+    with _urlopen_with_retry(req, timeout=20) as resp:
         if resp.status >= 300:
             raise RuntimeError(f"Gist update failed with HTTP {resp.status}")
 
@@ -108,7 +132,7 @@ def send_github_issue_alert(
             "User-Agent": "campus-pyq-watcher",
         },
     )
-    with urllib.request.urlopen(req, timeout=20) as resp:
+    with _urlopen_with_retry(req, timeout=20) as resp:
         res_data = json.loads(resp.read().decode("utf-8"))
         return str(res_data.get("html_url", ""))
 
