@@ -1,5 +1,11 @@
 import { useEffect, useState } from "react";
 import { REPO_API_URL, REPO_URL } from "../lib/config";
+import {
+  ENGAGED_EVENT,
+  hasSessionEngagement,
+  readCachedStarCount,
+  writeCachedStarCount,
+} from "../lib/studyStorage";
 
 const DISMISS_KEY = "campus-pyq-star-dismissed-at";
 const STARRED_KEY = "campus-pyq-star-clicked";
@@ -18,15 +24,17 @@ function shouldShowInitialPopup(): boolean {
 }
 
 export function StarRepoButton() {
-  const [stars, setStars] = useState<number | null>(null);
+  const [stars, setStars] = useState<number | null>(() => readCachedStarCount());
 
   useEffect(() => {
+    if (stars !== null) return;
     let active = true;
     fetch(REPO_API_URL)
       .then((res) => (res.ok ? res.json() : null))
       .then((data: { stargazers_count?: unknown } | null) => {
         if (active && data && typeof data.stargazers_count === "number") {
           setStars(data.stargazers_count);
+          writeCachedStarCount(data.stargazers_count);
         }
       })
       .catch(() => {
@@ -35,7 +43,7 @@ export function StarRepoButton() {
     return () => {
       active = false;
     };
-  }, []);
+  }, [stars]);
 
   return (
     <a
@@ -64,11 +72,42 @@ export function StarRepoPopup() {
 
   useEffect(() => {
     if (!shouldShowInitialPopup()) return;
-    const timer = window.setTimeout(() => {
-      setVisible(true);
-    }, 3500);
-    return () => window.clearTimeout(timer);
+
+    const revealIfEligible = () => {
+      if (shouldShowInitialPopup()) {
+        setVisible(true);
+      }
+    };
+
+    if (hasSessionEngagement()) {
+      const timer = window.setTimeout(revealIfEligible, 900);
+      return () => window.clearTimeout(timer);
+    }
+
+    const onEngaged = () => {
+      window.setTimeout(revealIfEligible, 900);
+    };
+    window.addEventListener(ENGAGED_EVENT, onEngaged, { once: true });
+    return () => {
+      window.removeEventListener(ENGAGED_EVENT, onEngaged);
+    };
   }, []);
+
+  useEffect(() => {
+    if (!visible) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        try {
+          localStorage.setItem(DISMISS_KEY, String(Date.now()));
+        } catch {
+          // ignore
+        }
+        setVisible(false);
+      }
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [visible]);
 
   if (!visible) return null;
 
@@ -91,10 +130,12 @@ export function StarRepoPopup() {
   };
 
   return (
-    <aside className="star-popup" role="dialog" aria-labelledby="star-popup-title">
+    <aside className="star-popup" role="region" aria-labelledby="star-popup-title">
       <div className="star-popup-head">
         <div className="star-popup-title-row">
-          <span className="star-emblem" aria-hidden="true">★</span>
+          <span className="star-emblem" aria-hidden="true">
+            ★
+          </span>
           <h2 id="star-popup-title" className="star-popup-title">
             Finding this archive helpful?
           </h2>
@@ -102,7 +143,7 @@ export function StarRepoPopup() {
         <button
           type="button"
           className="clear-btn"
-          aria-label="Close reminder"
+          aria-label="Dismiss Star reminder"
           onClick={dismiss}
         >
           ✕

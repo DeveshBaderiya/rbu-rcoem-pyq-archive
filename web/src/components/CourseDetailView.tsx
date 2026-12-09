@@ -1,48 +1,143 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from "react";
 import { formatProgramLabel, inlinePdfUrl, plural } from "../lib/config";
-import { applySearchHighlights } from "../lib/highlight";
+import {
+  filterCoursePapers,
+  filterCourseQuestions,
+  getCoursePaperFilterOptions,
+  isCourseIdentifierQuery,
+} from "../lib/filters";
+import {
+  applySearchHighlights,
+  clearSearchHighlights,
+  splitHighlightSegments,
+  supportsCustomHighlight,
+} from "../lib/highlight";
 import type { CourseDetail, PaperRecord } from "../lib/types";
+import type { StudyTab } from "../lib/urlState";
 
 interface Props {
   course: CourseDetail;
+  activeTab: StudyTab;
+  onTabChange: (tab: StudyTab) => void;
+  selectedUnit: string;
+  onUnitChange: (unit: string) => void;
   globalQuery: string;
   globalYear: string;
   onlyHighWeightage: boolean;
   onlyRepeated: boolean;
-  onOpenPdf: (paper: PaperRecord) => void;
+  isPinned: boolean;
+  onTogglePin: () => void;
+  revisedQuestionIds: ReadonlySet<string>;
+  onToggleRevised: (questionId: string) => void;
+  onShareLink: () => Promise<boolean> | boolean;
+  onOpenPdf: (paper: PaperRecord, initialPage?: number) => void;
 }
 
-type StudyTab = "prep" | "papers" | "syllabus" | "bank";
+const TAB_ORDER: StudyTab[] = ["prep", "papers", "syllabus", "bank"];
+const CLUSTER_PAGE_SIZE = 20;
+const BANK_PAGE_SIZE = 50;
+
+function HighlightedText({
+  text,
+  query,
+  enabled,
+}: {
+  text: string;
+  query: string;
+  enabled: boolean;
+}) {
+  if (!enabled || query.trim().length < 2) {
+    return <>{text}</>;
+  }
+  const segments = splitHighlightSegments(text, query);
+  return (
+    <>
+      {segments.map((seg, i) =>
+        seg.match ? (
+          <mark key={i} data-search-mark="fallback">
+            {seg.text}
+          </mark>
+        ) : (
+          <span key={i}>{seg.text}</span>
+        )
+      )}
+    </>
+  );
+}
 
 export function CourseDetailView({
   course,
+  activeTab,
+  onTabChange,
+  selectedUnit,
+  onUnitChange,
   globalQuery,
   globalYear,
   onlyHighWeightage,
   onlyRepeated,
+  isPinned,
+  onTogglePin,
+  revisedQuestionIds,
+  onToggleRevised,
+  onShareLink,
   onOpenPdf,
 }: Props) {
-  const [activeTab, setActiveTab] = useState<StudyTab>("prep");
-  const [selectedUnit, setSelectedUnit] = useState<string>("all");
   const [selectedTopic, setSelectedTopic] = useState<string>("all");
   const [selectedYear, setSelectedYear] = useState<string>(globalYear);
   const [selectedExamType, setSelectedExamType] = useState<string>("all");
+  const [selectedSession, setSelectedSession] = useState<string>("all");
   const [selectedPaperIdx, setSelectedPaperIdx] = useState<number>(0);
   const [bankQuery, setBankQuery] = useState<string>("");
+  const [inheritedQueryDismissed, setInheritedQueryDismissed] = useState<boolean>(false);
   const [localHighOnly, setLocalHighOnly] = useState<boolean>(false);
   const [localRepeatedOnly, setLocalRepeatedOnly] = useState<boolean>(false);
-  const questionsRef = useRef<HTMLDivElement | null>(null);
+  const [revisedOnly, setRevisedOnly] = useState<boolean>(false);
+  const [clusterLimit, setClusterLimit] = useState<number>(CLUSTER_PAGE_SIZE);
+  const [bankLimit, setBankLimit] = useState<number>(BANK_PAGE_SIZE);
+  const [copiedLink, setCopiedLink] = useState<boolean>(false);
+
+  const studioBodyRef = useRef<HTMLDivElement | null>(null);
+  const ocrSheetRef = useRef<HTMLElement | null>(null);
+  const tabRefs = useRef<Partial<Record<StudyTab, HTMLButtonElement | null>>>({});
+
+  const customHighlightSupported = useMemo(() => supportsCustomHighlight(), []);
 
   useEffect(() => {
-    setSelectedUnit("all");
     setSelectedTopic("all");
     setSelectedYear(globalYear);
     setSelectedExamType("all");
+    setSelectedSession("all");
     setSelectedPaperIdx(0);
     setBankQuery("");
+    setInheritedQueryDismissed(false);
     setLocalHighOnly(false);
     setLocalRepeatedOnly(false);
+    setRevisedOnly(false);
+    setClusterLimit(CLUSTER_PAGE_SIZE);
+    setBankLimit(BANK_PAGE_SIZE);
   }, [course.course_id, globalYear]);
+
+  useEffect(() => {
+    setInheritedQueryDismissed(false);
+  }, [globalQuery]);
+
+  useEffect(() => {
+    setBankLimit(BANK_PAGE_SIZE);
+  }, [
+    selectedUnit,
+    selectedTopic,
+    selectedYear,
+    selectedExamType,
+    selectedSession,
+    bankQuery,
+    globalQuery,
+    inheritedQueryDismissed,
+    onlyHighWeightage,
+    localHighOnly,
+    onlyRepeated,
+    localRepeatedOnly,
+    revisedOnly,
+  ]);
 
   const yearEntries = useMemo(() => {
     const counts = new Map<number, number>();
@@ -96,13 +191,15 @@ export function CourseDetailView({
     return Array.from(set).sort();
   }, [course.questions]);
 
-  const filteredPapers = useMemo(() => {
-    return course.papers.filter((p) => {
-      if (selectedYear !== "all" && String(p.year) !== selectedYear) return false;
-      if (selectedExamType !== "all" && p.exam_type !== selectedExamType) return false;
-      return true;
-    });
-  }, [course.papers, selectedYear, selectedExamType]);
+  const paperFilterOptions = useMemo(
+    () => getCoursePaperFilterOptions(course.papers),
+    [course.papers]
+  );
+
+  const filteredPapers = useMemo(
+    () => filterCoursePapers(course.papers, selectedYear, selectedExamType, selectedSession),
+    [course.papers, selectedYear, selectedExamType, selectedSession]
+  );
 
   const filteredClusters = useMemo(() => {
     if (selectedYear === "all") return course.repeated_clusters;
@@ -110,40 +207,89 @@ export function CourseDetailView({
     return course.repeated_clusters.filter((c) => c.years.includes(yr));
   }, [course.repeated_clusters, selectedYear]);
 
-  const effectiveBankQuery = (bankQuery.trim() || globalQuery.trim()).toLowerCase();
+  const visibleClusters = useMemo(
+    () => filteredClusters.slice(0, clusterLimit),
+    [filteredClusters, clusterLimit]
+  );
 
-  const filteredQuestions = useMemo(() => {
-    return course.questions.filter((q) => {
-      if (selectedUnit !== "all" && String(q.unit_number) !== selectedUnit) return false;
-      if (selectedTopic !== "all" && q.topic !== selectedTopic) return false;
-      if (selectedYear !== "all" && String(q.year) !== selectedYear) return false;
-      if (selectedExamType !== "all" && q.exam_type !== selectedExamType) return false;
-      if ((onlyHighWeightage || localHighOnly) && q.weightage_tier !== "High") return false;
-      if ((onlyRepeated || localRepeatedOnly) && q.repeat_count < 2) return false;
-      if (effectiveBankQuery) {
-        const hay = `${q.label} ${q.text} ${q.topic || ""} ${q.unit_title || ""}`.toLowerCase();
-        if (!hay.includes(effectiveBankQuery)) return false;
-      }
-      return true;
-    });
-  }, [
-    course.questions,
-    selectedUnit,
-    selectedTopic,
-    selectedYear,
-    selectedExamType,
-    onlyHighWeightage,
-    localHighOnly,
-    onlyRepeated,
-    localRepeatedOnly,
-    effectiveBankQuery,
-  ]);
+  const isGlobalCourseLookup = useMemo(
+    () => isCourseIdentifierQuery(globalQuery, course),
+    [globalQuery, course]
+  );
+
+  const inheritedGlobalQuery = useMemo(() => {
+    if (bankQuery.trim()) return "";
+    const gq = globalQuery.trim();
+    if (gq.length < 2 || isGlobalCourseLookup || inheritedQueryDismissed) return "";
+    return gq;
+  }, [bankQuery, globalQuery, isGlobalCourseLookup, inheritedQueryDismissed]);
+
+  const effectiveBankQuery = bankQuery.trim() || inheritedGlobalQuery;
+
+  const courseRevisedCount = useMemo(() => {
+    let count = 0;
+    for (const q of course.questions) {
+      if (revisedQuestionIds.has(q.question_id)) count += 1;
+    }
+    return count;
+  }, [course.questions, revisedQuestionIds]);
+
+  const filteredQuestions = useMemo(
+    () =>
+      filterCourseQuestions({
+        questions: course.questions,
+        unit: selectedUnit,
+        topic: selectedTopic,
+        year: selectedYear,
+        examType: selectedExamType,
+        session: selectedSession,
+        highOnly: onlyHighWeightage || localHighOnly,
+        repeatedOnly: onlyRepeated || localRepeatedOnly,
+        revisedOnly,
+        revisedIds: revisedQuestionIds,
+        query: effectiveBankQuery,
+      }),
+    [
+      course.questions,
+      selectedUnit,
+      selectedTopic,
+      selectedYear,
+      selectedExamType,
+      selectedSession,
+      onlyHighWeightage,
+      localHighOnly,
+      onlyRepeated,
+      localRepeatedOnly,
+      revisedOnly,
+      revisedQuestionIds,
+      effectiveBankQuery,
+    ]
+  );
+
+  const visibleQuestions = useMemo(
+    () => filteredQuestions.slice(0, bankLimit),
+    [filteredQuestions, bankLimit]
+  );
+
+  const activeHighlightQuery =
+    activeTab === "bank" ? effectiveBankQuery : globalQuery.trim();
 
   useEffect(() => {
-    if (activeTab === "bank") {
-      applySearchHighlights(questionsRef.current, bankQuery.trim() || globalQuery.trim());
-    }
-  }, [activeTab, filteredQuestions, bankQuery, globalQuery]);
+    const el = studioBodyRef.current;
+    if (!customHighlightSupported) return;
+    applySearchHighlights(el, activeHighlightQuery);
+    return () => {
+      clearSearchHighlights(el);
+    };
+  }, [
+    customHighlightSupported,
+    activeTab,
+    activeHighlightQuery,
+    visibleClusters,
+    visibleQuestions,
+    selectedPaperIdx,
+    course.course_id,
+  ]);
 
   const activePaper = filteredPapers[selectedPaperIdx] ?? filteredPapers[0] ?? null;
   const syllabusUnits = course.syllabus?.units ?? [];
@@ -154,6 +300,32 @@ export function CourseDetailView({
     if (!yearEntries.length) return null;
     return [...yearEntries].sort((a, b) => b[1] - a[1] || b[0] - a[0])[0];
   }, [yearEntries]);
+
+  const handleTabKeyDown = (e: ReactKeyboardEvent<HTMLButtonElement>, currentTab: StudyTab) => {
+    const idx = TAB_ORDER.indexOf(currentTab);
+    if (idx === -1) return;
+    let nextTab: StudyTab | null = null;
+    if (e.key === "ArrowRight") nextTab = TAB_ORDER[(idx + 1) % TAB_ORDER.length];
+    else if (e.key === "ArrowLeft")
+      nextTab = TAB_ORDER[(idx - 1 + TAB_ORDER.length) % TAB_ORDER.length];
+    else if (e.key === "Home") nextTab = TAB_ORDER[0];
+    else if (e.key === "End") nextTab = TAB_ORDER[TAB_ORDER.length - 1];
+    if (nextTab) {
+      e.preventDefault();
+      onTabChange(nextTab);
+      tabRefs.current[nextTab]?.focus();
+    }
+  };
+
+  const handleShareClick = async () => {
+    const ok = await onShareLink();
+    if (ok) {
+      setCopiedLink(true);
+      window.setTimeout(() => setCopiedLink(false), 2000);
+    }
+  };
+
+  const useFallbackMark = !customHighlightSupported && activeHighlightQuery.length >= 2;
 
   return (
     <section className="study-canvas" aria-labelledby="course-detail-heading">
@@ -179,11 +351,42 @@ export function CourseDetailView({
             </span>
           </div>
 
-          <span className={`status-badge ${course.has_syllabus ? "status-badge--ok" : "status-badge--muted"}`}>
-            {course.has_syllabus
-              ? `✓ ${course.syllabus?.course_code || "Syllabus"} Mapped`
-              : "PYQ Archive"}
-          </span>
+          <div className="hero-actions-row">
+            <button
+              type="button"
+              className={`pill-btn pin-btn ${isPinned ? "is-pinned" : ""}`}
+              aria-pressed={isPinned}
+              onClick={onTogglePin}
+              title={isPinned ? "Remove from My Semester pinned courses" : "Pin to My Semester"}
+            >
+              <span aria-hidden="true">{isPinned ? "★" : "☆"}</span>
+              <span>{isPinned ? "Pinned" : "Pin"}</span>
+            </button>
+
+            <button
+              type="button"
+              className="pill-btn"
+              onClick={() => void handleShareClick()}
+              title="Copy direct link to this course and active tab"
+            >
+              <span>{copiedLink ? "✓ Copied!" : "Share Link"}</span>
+            </button>
+
+            <button
+              type="button"
+              className="pill-btn hide-print"
+              onClick={() => window.print()}
+              title="Print or save cheat-sheet PDF of this view"
+            >
+              <span>Print Cheat-Sheet</span>
+            </button>
+
+            <span className={`status-badge ${course.has_syllabus ? "status-badge--ok" : "status-badge--muted"}`}>
+              {course.has_syllabus
+                ? `✓ ${course.syllabus?.course_code || "Syllabus"} Mapped`
+                : "PYQ Archive"}
+            </span>
+          </div>
         </div>
 
         <div className="hero-grid">
@@ -253,45 +456,79 @@ export function CourseDetailView({
 
         <div className="studio-tabs" role="tablist" aria-label="Course study views">
           <button
+            ref={(el) => {
+              tabRefs.current.prep = el;
+            }}
+            id="studio-tab-prep"
             type="button"
             className="tab-btn"
             role="tab"
             aria-selected={activeTab === "prep"}
-            onClick={() => setActiveTab("prep")}
+            aria-controls="studio-tabpanel"
+            tabIndex={activeTab === "prep" ? 0 : -1}
+            onClick={() => onTabChange("prep")}
+            onKeyDown={(e) => handleTabKeyDown(e, "prep")}
           >
             Exam Prep <span className="tab-count tabular">{filteredClusters.length}</span>
           </button>
           <button
+            ref={(el) => {
+              tabRefs.current.papers = el;
+            }}
+            id="studio-tab-papers"
             type="button"
             className="tab-btn"
             role="tab"
             aria-selected={activeTab === "papers"}
-            onClick={() => setActiveTab("papers")}
+            aria-controls="studio-tabpanel"
+            tabIndex={activeTab === "papers" ? 0 : -1}
+            onClick={() => onTabChange("papers")}
+            onKeyDown={(e) => handleTabKeyDown(e, "papers")}
           >
             Question Papers <span className="tab-count tabular">{filteredPapers.length}</span>
           </button>
           <button
+            ref={(el) => {
+              tabRefs.current.syllabus = el;
+            }}
+            id="studio-tab-syllabus"
             type="button"
             className="tab-btn"
             role="tab"
             aria-selected={activeTab === "syllabus"}
-            onClick={() => setActiveTab("syllabus")}
+            aria-controls="studio-tabpanel"
+            tabIndex={activeTab === "syllabus" ? 0 : -1}
+            onClick={() => onTabChange("syllabus")}
+            onKeyDown={(e) => handleTabKeyDown(e, "syllabus")}
           >
             Syllabus Units <span className="tab-count tabular">{syllabusUnits.length}</span>
           </button>
           <button
+            ref={(el) => {
+              tabRefs.current.bank = el;
+            }}
+            id="studio-tab-bank"
             type="button"
             className="tab-btn"
             role="tab"
             aria-selected={activeTab === "bank"}
-            onClick={() => setActiveTab("bank")}
+            aria-controls="studio-tabpanel"
+            tabIndex={activeTab === "bank" ? 0 : -1}
+            onClick={() => onTabChange("bank")}
+            onKeyDown={(e) => handleTabKeyDown(e, "bank")}
           >
             Question Bank <span className="tab-count tabular">{filteredQuestions.length}</span>
           </button>
         </div>
       </div>
 
-      <div className="studio-body">
+      <div
+        ref={studioBodyRef}
+        id="studio-tabpanel"
+        role="tabpanel"
+        aria-labelledby={`studio-tab-${activeTab}`}
+        className="studio-body"
+      >
         {selectedYear !== "all" && (
           <div className="active-year-banner">
             <span>
@@ -319,8 +556,8 @@ export function CourseDetailView({
                         type="button"
                         className="unit-row-btn"
                         onClick={() => {
-                          setSelectedUnit(String(u.unit_number));
-                          setActiveTab("bank");
+                          onUnitChange(String(u.unit_number));
+                          onTabChange("bank");
                         }}
                       >
                         <div className="unit-row-head">
@@ -373,7 +610,7 @@ export function CourseDetailView({
                       className="cta-primary"
                       onClick={() => {
                         setSelectedPaperIdx(0);
-                        setActiveTab("papers");
+                        onTabChange("papers");
                       }}
                     >
                       Open Latest {course.papers[0].year || "Exam"} Paper →
@@ -399,7 +636,7 @@ export function CourseDetailView({
                     style={{ width: "auto", paddingInline: "16px" }}
                     onClick={() => {
                       setSelectedPaperIdx(0);
-                      setActiveTab("papers");
+                      onTabChange("papers");
                     }}
                   >
                     Open Latest {course.papers[0].year || "Exam"} Paper →
@@ -411,53 +648,99 @@ export function CourseDetailView({
             <div>
               <div className="panel-title-row">
                 <h3 className="panel-heading">Frequently Repeated Questions</h3>
-                <span className="muted-text">{plural(filteredClusters.length, "cluster")}</span>
+                <span className="muted-text tabular">
+                  Showing {visibleClusters.length} of {plural(filteredClusters.length, "cluster")}
+                </span>
               </div>
               {filteredClusters.length === 0 ? (
                 <div className="section-panel muted-text">
                   No multi-year repeat clusters match the current year selection. Check Question Papers or Question Bank.
                 </div>
               ) : (
-                <div className="q-stream">
-                  {filteredClusters.slice(0, 15).map((cluster) => (
-                    <article key={cluster.cluster_id} className="q-card">
-                      <div className="q-meta">
-                        <div className="q-tags">
-                          <span className="repeat-pill tabular">Asked {cluster.repeat_count}×</span>
-                          {cluster.unit_number !== null && (
-                            <span className="soft-pill">Unit {cluster.unit_number}</span>
-                          )}
-                          {cluster.topic && <span className="soft-pill">{cluster.topic}</span>}
-                          {cluster.years.length > 0 && (
-                            <span className="soft-pill tabular">{cluster.years.join(", ")}</span>
-                          )}
-                        </div>
-                      </div>
-                      <p className="q-prose">{cluster.representative_text}</p>
-                      {cluster.question_ids.length > 0 && (
-                        <details className="q-appearances">
-                          <summary>
-                            ▸ Appeared {cluster.question_ids.length} times across exam papers
-                          </summary>
-                          <div className="appearances-list">
-                            {cluster.question_ids.slice(0, 8).map((qid) => {
-                              const q = questionById.get(qid);
-                              const p = q ? paperById.get(q.paper_id) : undefined;
-                              if (!q) return null;
-                              return (
-                                <div key={qid}>
-                                  • {q.year || "N/A"} {q.session} ({q.exam_type})
-                                  {p?.course_code ? ` · ${p.course_code}` : ""} · {q.label}
-                                  {q.marks !== null ? ` (${q.marks}M)` : ""}
-                                </div>
-                              );
-                            })}
+                <>
+                  <div className="q-stream">
+                    {visibleClusters.map((cluster) => (
+                      <article key={cluster.cluster_id} className="q-card">
+                        <div className="q-meta">
+                          <div className="q-tags">
+                            <span className="repeat-pill tabular">Asked {cluster.repeat_count}×</span>
+                            {cluster.unit_number !== null && (
+                              <span className="soft-pill">Unit {cluster.unit_number}</span>
+                            )}
+                            {cluster.topic && (
+                              <span className="soft-pill">
+                                <HighlightedText
+                                  text={cluster.topic}
+                                  query={activeHighlightQuery}
+                                  enabled={useFallbackMark}
+                                />
+                              </span>
+                            )}
+                            {cluster.years.length > 0 && (
+                              <span className="soft-pill tabular">{cluster.years.join(", ")}</span>
+                            )}
                           </div>
-                        </details>
-                      )}
-                    </article>
-                  ))}
-                </div>
+                        </div>
+                        <p className="q-prose">
+                          <HighlightedText
+                            text={cluster.representative_text}
+                            query={activeHighlightQuery}
+                            enabled={useFallbackMark}
+                          />
+                        </p>
+                        {cluster.question_ids.length > 0 && (
+                          <details className="q-appearances">
+                            <summary>
+                              ▸ Appeared {cluster.question_ids.length} times across exam papers
+                            </summary>
+                            <div className="appearances-list">
+                              {cluster.question_ids.map((qid) => {
+                                const q = questionById.get(qid);
+                                const p = q ? paperById.get(q.paper_id) : undefined;
+                                if (!q) return null;
+                                const label = `${q.year || "N/A"} ${q.session} (${q.exam_type})${p?.course_code ? ` · ${p.course_code}` : ""} · ${q.label}${q.marks !== null ? ` (${q.marks}M)` : ""}`;
+                                return (
+                                  <div key={qid} className="appearance-row">
+                                    <span>• {label}</span>
+                                    {p?.pdf_url && (
+                                      <button
+                                        type="button"
+                                        className="btn-ghost q-pdf-btn"
+                                        onClick={() => onOpenPdf(p, q.page_number)}
+                                      >
+                                        PDF p.{q.page_number} ↗
+                                      </button>
+                                    )}
+                                  </div>
+                                );
+                              })}
+                            </div>
+                          </details>
+                        )}
+                      </article>
+                    ))}
+                  </div>
+
+                  {filteredClusters.length > visibleClusters.length && (
+                    <div className="pagination-bar">
+                      <button
+                        type="button"
+                        className="pill-btn"
+                        onClick={() => setClusterLimit((n) => n + CLUSTER_PAGE_SIZE)}
+                      >
+                        Show {Math.min(CLUSTER_PAGE_SIZE, filteredClusters.length - visibleClusters.length)} more (
+                        {filteredClusters.length - visibleClusters.length} left)
+                      </button>
+                      <button
+                        type="button"
+                        className="btn-ghost"
+                        onClick={() => setClusterLimit(filteredClusters.length)}
+                      >
+                        Show all {filteredClusters.length}
+                      </button>
+                    </div>
+                  )}
+                </>
               )}
             </div>
           </>
@@ -465,9 +748,52 @@ export function CourseDetailView({
 
         {activeTab === "papers" && (
           <>
+            {(paperFilterOptions.examTypes.length > 1 || paperFilterOptions.sessions.length > 1) && (
+              <div className="bank-toolbar" style={{ marginBottom: "-6px" }}>
+                {paperFilterOptions.examTypes.length > 1 && (
+                  <select
+                    aria-label="Filter papers by exam type"
+                    className="field-select"
+                    style={{ width: "auto", minWidth: "130px" }}
+                    value={selectedExamType}
+                    onChange={(e) => {
+                      setSelectedExamType(e.target.value);
+                      setSelectedPaperIdx(0);
+                    }}
+                  >
+                    <option value="all">All Exam Types</option>
+                    {paperFilterOptions.examTypes.map((et) => (
+                      <option key={et} value={et}>
+                        {et}
+                      </option>
+                    ))}
+                  </select>
+                )}
+                {paperFilterOptions.sessions.length > 1 && (
+                  <select
+                    aria-label="Filter papers by exam session"
+                    className="field-select"
+                    style={{ width: "auto", minWidth: "130px" }}
+                    value={selectedSession}
+                    onChange={(e) => {
+                      setSelectedSession(e.target.value);
+                      setSelectedPaperIdx(0);
+                    }}
+                  >
+                    <option value="all">All Sessions</option>
+                    {paperFilterOptions.sessions.map((s) => (
+                      <option key={s} value={s}>
+                        {s}
+                      </option>
+                    ))}
+                  </select>
+                )}
+              </div>
+            )}
+
             {filteredPapers.length === 0 ? (
               <div className="section-panel muted-text">
-                No papers match the active year/exam filter.
+                No papers match the active year/exam/session filter.
               </div>
             ) : (
               <div className="papers-split">
@@ -510,7 +836,7 @@ export function CourseDetailView({
                                 type="button"
                                 className="cta-primary"
                                 style={{ width: "auto", paddingInline: "13px", minHeight: "34px" }}
-                                onClick={() => onOpenPdf(paper)}
+                                onClick={() => onOpenPdf(paper, 1)}
                               >
                                 View PDF in Browser
                               </button>
@@ -530,7 +856,20 @@ export function CourseDetailView({
                             <button
                               type="button"
                               className={`btn-ghost ${isSelected ? "is-active" : ""}`}
-                              onClick={() => setSelectedPaperIdx(idx)}
+                              onClick={() => {
+                                setSelectedPaperIdx(idx);
+                                if (
+                                  typeof window !== "undefined" &&
+                                  window.matchMedia("(max-width: 1040px)").matches
+                                ) {
+                                  window.requestAnimationFrame(() => {
+                                    ocrSheetRef.current?.scrollIntoView({
+                                      behavior: "smooth",
+                                      block: "nearest",
+                                    });
+                                  });
+                                }
+                              }}
                             >
                               {isSelected ? "Reading OCR" : "Preview OCR"}
                             </button>
@@ -542,25 +881,39 @@ export function CourseDetailView({
                 </div>
 
                 {activePaper && (
-                  <aside className="ocr-sheet" aria-label="OCR Exam Paper Preview">
+                  <aside ref={ocrSheetRef} className="ocr-sheet" aria-label="OCR Exam Paper Preview">
                     <div className="ocr-sheet-head">
-                      <strong className="mono">
-                        {[activePaper.course_code, activePaper.year, activePaper.session]
-                          .filter(Boolean)
-                          .join(" · ")}
-                      </strong>
+                      <div>
+                        <strong className="mono">
+                          {[activePaper.course_code, activePaper.year, activePaper.session]
+                            .filter(Boolean)
+                            .join(" · ")}
+                        </strong>
+                        {activePaper.full_text_excerpt.length >= 3990 && (
+                          <div className="muted-text" style={{ marginTop: "2px" }}>
+                            Excerpt (first 4,000 chars) — open PDF for complete paper
+                          </div>
+                        )}
+                      </div>
                       {activePaper.pdf_url && (
                         <button
                           type="button"
                           className="btn-ghost"
-                          onClick={() => onOpenPdf(activePaper)}
+                          onClick={() => onOpenPdf(activePaper, 1)}
                         >
                           Open Native PDF
                         </button>
                       )}
                     </div>
                     <pre className="ocr-sheet-body">
-                      {activePaper.full_text_excerpt || "OCR text preview unavailable for this paper."}
+                      <HighlightedText
+                        text={
+                          activePaper.full_text_excerpt ||
+                          "OCR text preview unavailable for this paper."
+                        }
+                        query={activeHighlightQuery}
+                        enabled={useFallbackMark}
+                      />
                     </pre>
                   </aside>
                 )}
@@ -584,7 +937,12 @@ export function CourseDetailView({
                     <details key={unit.unit_number} className="syl-card" open={unit.unit_number <= 2}>
                       <summary>
                         <span>
-                          Unit {unit.unit_number}: {unit.title}
+                          Unit {unit.unit_number}:{" "}
+                          <HighlightedText
+                            text={unit.title}
+                            query={activeHighlightQuery}
+                            enabled={useFallbackMark}
+                          />
                         </span>
                         {stat && (
                           <span className="soft-pill tabular">
@@ -597,14 +955,22 @@ export function CourseDetailView({
                           <div className="topic-chips">
                             {unit.topics.map((topic) => (
                               <span key={topic} className="soft-pill">
-                                {topic}
+                                <HighlightedText
+                                  text={topic}
+                                  query={activeHighlightQuery}
+                                  enabled={useFallbackMark}
+                                />
                               </span>
                             ))}
                           </div>
                         )}
                         {unit.raw_text && (
                           <p className="muted-text" style={{ margin: 0, lineHeight: 1.6 }}>
-                            {unit.raw_text}
+                            <HighlightedText
+                              text={unit.raw_text}
+                              query={activeHighlightQuery}
+                              enabled={useFallbackMark}
+                            />
                           </p>
                         )}
                         <div>
@@ -612,8 +978,8 @@ export function CourseDetailView({
                             type="button"
                             className="btn-ghost"
                             onClick={() => {
-                              setSelectedUnit(String(unit.unit_number));
-                              setActiveTab("bank");
+                              onUnitChange(String(unit.unit_number));
+                              onTabChange("bank");
                             }}
                           >
                             View Unit {unit.unit_number} Questions →
@@ -649,7 +1015,7 @@ export function CourseDetailView({
                   className="field-select"
                   style={{ width: "auto", minWidth: "135px" }}
                   value={selectedUnit}
-                  onChange={(e) => setSelectedUnit(e.target.value)}
+                  onChange={(e) => onUnitChange(e.target.value)}
                 >
                   <option value="all">All Units</option>
                   {course.unit_stats.map((u) => (
@@ -685,10 +1051,29 @@ export function CourseDetailView({
                 onChange={(e) => setSelectedExamType(e.target.value)}
               >
                 <option value="all">All Exams</option>
-                <option value="Regular">Regular</option>
-                <option value="Make-Up">Make-Up</option>
-                <option value="Mid-Sem">Mid-Sem</option>
+                {paperFilterOptions.examTypes.map((et) => (
+                  <option key={et} value={et}>
+                    {et}
+                  </option>
+                ))}
               </select>
+
+              {paperFilterOptions.sessions.length > 1 && (
+                <select
+                  aria-label="Filter by exam session"
+                  className="field-select"
+                  style={{ width: "auto", minWidth: "125px" }}
+                  value={selectedSession}
+                  onChange={(e) => setSelectedSession(e.target.value)}
+                >
+                  <option value="all">All Sessions</option>
+                  {paperFilterOptions.sessions.map((s) => (
+                    <option key={s} value={s}>
+                      {s}
+                    </option>
+                  ))}
+                </select>
+              )}
 
               <button
                 type="button"
@@ -707,21 +1092,46 @@ export function CourseDetailView({
               >
                 Repeated 2+
               </button>
+
+              <button
+                type="button"
+                className="toggle-chip"
+                aria-pressed={revisedOnly}
+                onClick={() => setRevisedOnly((v) => !v)}
+              >
+                ✓ Revised ({courseRevisedCount}/{course.question_count})
+              </button>
             </div>
 
-            <div ref={questionsRef} className="q-stream">
+            {inheritedGlobalQuery && (
+              <div className="inherited-query-bar">
+                <span>
+                  Filtered by global search: <strong>&ldquo;{inheritedGlobalQuery}&rdquo;</strong>
+                </span>
+                <button
+                  type="button"
+                  className="btn-ghost"
+                  onClick={() => setInheritedQueryDismissed(true)}
+                >
+                  Clear question filter ×
+                </button>
+              </div>
+            )}
+
+            <div className="q-stream">
               {filteredQuestions.length === 0 ? (
                 <div className="section-panel muted-text">
                   No extracted questions match this filter combination.
                 </div>
               ) : (
-                filteredQuestions.map((q) => {
+                visibleQuestions.map((q) => {
                   const sourcePaper = paperById.get(q.paper_id);
+                  const isRevised = revisedQuestionIds.has(q.question_id);
                   return (
                     <article
                       key={q.question_id}
-                      className="q-card"
-                      style={{ borderLeftColor: "var(--line-strong)" }}
+                      className={`q-card ${isRevised ? "q-card--revised" : ""}`}
+                      style={{ borderLeftColor: isRevised ? "var(--ok)" : "var(--line-strong)" }}
                     >
                       <div className="q-meta">
                         <div className="q-tags">
@@ -740,28 +1150,71 @@ export function CourseDetailView({
                             <span className="repeat-pill tabular">{q.repeat_count}× Repeated</span>
                           )}
                         </div>
-                        <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+                        <div className="q-card-actions">
                           {q.marks !== null && (
                             <span className="mono muted-text">{q.marks} Marks</span>
                           )}
+                          <label className="revise-toggle">
+                            <input
+                              type="checkbox"
+                              checked={isRevised}
+                              onChange={() => onToggleRevised(q.question_id)}
+                            />
+                            <span>{isRevised ? "Revised" : "Mark revised"}</span>
+                          </label>
                           {sourcePaper?.pdf_url && (
                             <button
                               type="button"
-                              className="clear-btn"
-                              onClick={() => onOpenPdf(sourcePaper)}
+                              className="btn-ghost q-pdf-btn"
+                              onClick={() => onOpenPdf(sourcePaper, q.page_number)}
                             >
-                              PDF ↗
+                              PDF p.{q.page_number} ↗
                             </button>
                           )}
                         </div>
                       </div>
-                      <p className="q-prose">{q.text}</p>
-                      {q.topic && <div className="muted-text">Topic: {q.topic}</div>}
+                      <p className="q-prose">
+                        <HighlightedText
+                          text={q.text}
+                          query={effectiveBankQuery}
+                          enabled={useFallbackMark}
+                        />
+                      </p>
+                      {q.topic && (
+                        <div className="muted-text">
+                          Topic:{" "}
+                          <HighlightedText
+                            text={q.topic}
+                            query={effectiveBankQuery}
+                            enabled={useFallbackMark}
+                          />
+                        </div>
+                      )}
                     </article>
                   );
                 })
               )}
             </div>
+
+            {filteredQuestions.length > visibleQuestions.length && (
+              <div className="pagination-bar">
+                <button
+                  type="button"
+                  className="pill-btn"
+                  onClick={() => setBankLimit((n) => n + BANK_PAGE_SIZE)}
+                >
+                  Show {Math.min(BANK_PAGE_SIZE, filteredQuestions.length - visibleQuestions.length)} more (
+                  {filteredQuestions.length - visibleQuestions.length} left)
+                </button>
+                <button
+                  type="button"
+                  className="btn-ghost"
+                  onClick={() => setBankLimit(filteredQuestions.length)}
+                >
+                  Show all {filteredQuestions.length}
+                </button>
+              </div>
+            )}
           </>
         )}
       </div>

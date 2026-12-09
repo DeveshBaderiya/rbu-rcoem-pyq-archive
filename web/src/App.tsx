@@ -5,34 +5,90 @@ import { StarRepoButton, StarRepoPopup } from "./components/StarRepoPopup";
 import { StatusBanner } from "./components/StatusBanner";
 import { ThemeToggle } from "./components/ThemeToggle";
 import { REPO_URL, dataUrl, formatProgramLabel, plural } from "./lib/config";
+import {
+  filterAndSortCourses,
+  parsePagefindExcerpt,
+  rehydrateCourseDetail,
+} from "./lib/filters";
 import { searchPagefind, type PagefindHit } from "./lib/pagefind";
+import {
+  loadPinnedCourses,
+  loadRevisedQuestions,
+  markPositiveEngagement,
+  togglePinnedCourse,
+  toggleRevisedQuestion,
+} from "./lib/studyStorage";
 import type { CatalogIndex, CourseDetail, PaperRecord } from "./lib/types";
+import {
+  buildShareUrl,
+  buildUrlSearch,
+  parseUrlState,
+  type SortMode,
+  type StudyTab,
+  type UrlAppState,
+} from "./lib/urlState";
 
-type SortMode = "papers" | "repeats" | "recent" | "az";
+const COMPACT_MQ = "(max-width: 1040px)";
 
 export function App() {
+  const initialUrl = useMemo(
+    () =>
+      typeof window !== "undefined"
+        ? parseUrlState(window.location.search)
+        : parseUrlState(""),
+    []
+  );
+
   const [catalog, setCatalog] = useState<CatalogIndex | null>(null);
   const [loadError, setLoadError] = useState<string>("");
 
-  const [query, setQuery] = useState<string>("");
+  const [query, setQuery] = useState<string>(initialUrl.query);
   const [pagefindHits, setPagefindHits] = useState<PagefindHit[] | null>(null);
-  const [program, setProgram] = useState<string>("all");
-  const [branch, setBranch] = useState<string>("all");
-  const [semester, setSemester] = useState<string>("all");
-  const [year, setYear] = useState<string>("all");
-  const [sortMode, setSortMode] = useState<SortMode>("papers");
-  const [onlyHighWeightage, setOnlyHighWeightage] = useState<boolean>(false);
-  const [onlyRepeated, setOnlyRepeated] = useState<boolean>(false);
-  const [onlyWithSyllabus, setOnlyWithSyllabus] = useState<boolean>(false);
+  const [pagefindTotalCount, setPagefindTotalCount] = useState<number>(0);
+  const [isSearching, setIsSearching] = useState<boolean>(false);
+  const [resolvedSearchQuery, setResolvedSearchQuery] = useState<string>("");
+
+  const [program, setProgram] = useState<string>(initialUrl.program);
+  const [branch, setBranch] = useState<string>(initialUrl.branch);
+  const [semester, setSemester] = useState<string>(initialUrl.semester);
+  const [year, setYear] = useState<string>(initialUrl.year);
+  const [sortMode, setSortMode] = useState<SortMode>(
+    initialUrl.sortMode ?? (initialUrl.query.trim().length >= 2 ? "relevance" : "papers")
+  );
+  const [onlyHighWeightage, setOnlyHighWeightage] = useState<boolean>(
+    Boolean(initialUrl.onlyHighWeightage)
+  );
+  const [onlyRepeated, setOnlyRepeated] = useState<boolean>(Boolean(initialUrl.onlyRepeated));
+  const [onlyWithSyllabus, setOnlyWithSyllabus] = useState<boolean>(
+    Boolean(initialUrl.onlyWithSyllabus)
+  );
+  const [onlyPinned, setOnlyPinned] = useState<boolean>(Boolean(initialUrl.onlyPinned));
+
   const [studyDrawerOpen, setStudyDrawerOpen] = useState<boolean>(false);
+  const [mobileFiltersOpen, setMobileFiltersOpen] = useState<boolean>(false);
   const [mobileRailOpen, setMobileRailOpen] = useState<boolean>(false);
 
-  const [selectedCourseId, setSelectedCourseId] = useState<string>("");
+  const [selectedCourseId, setSelectedCourseId] = useState<string>(initialUrl.courseId);
+  const [activeTab, setActiveTab] = useState<StudyTab>(initialUrl.tab);
+  const [selectedUnit, setSelectedUnit] = useState<string>(initialUrl.unit);
+
   const [courseDetail, setCourseDetail] = useState<CourseDetail | null>(null);
   const [loadingDetail, setLoadingDetail] = useState<boolean>(false);
   const [activePdfPaper, setActivePdfPaper] = useState<PaperRecord | null>(null);
+  const [activePdfPage, setActivePdfPage] = useState<number>(1);
+
+  const [pinnedCourseIds, setPinnedCourseIds] = useState<Set<string>>(loadPinnedCourses);
+  const [revisedQuestionIds, setRevisedQuestionIds] = useState<Set<string>>(loadRevisedQuestions);
 
   const searchInputRef = useRef<HTMLInputElement | null>(null);
+  const courseCacheRef = useRef<Map<string, CourseDetail>>(new Map());
+  const optionRefs = useRef<Map<string, HTMLButtonElement | null>>(new Map());
+  const searchSeqRef = useRef<number>(0);
+  const skipNextHistoryPushRef = useRef<boolean>(false);
+  const prevNavKeyRef = useRef<string>(`${initialUrl.courseId}::${initialUrl.tab}`);
+  const initialCourseFromUrlRef = useRef<string>(initialUrl.courseId);
+  const initialAutoSelectRef = useRef<boolean>(false);
+  const courseViewCountRef = useRef<number>(0);
 
   useEffect(() => {
     let active = true;
@@ -44,8 +100,19 @@ export function App() {
       .then((data) => {
         if (!active) return;
         setCatalog(data);
-        if (data.courses.length > 0) {
+        if (data.courses.length === 0) return;
+
+        const requestedId = initialCourseFromUrlRef.current;
+        if (requestedId && data.courses.some((c) => c.course_id === requestedId)) {
+          setSelectedCourseId(requestedId);
+          return;
+        }
+
+        const isCompact =
+          typeof window !== "undefined" && window.matchMedia(COMPACT_MQ).matches;
+        if (!isCompact) {
           const sortedFirst = [...data.courses].sort((a, b) => b.paper_count - a.paper_count)[0];
+          initialAutoSelectRef.current = true;
           setSelectedCourseId(sortedFirst.course_id);
         }
       })
@@ -59,43 +126,160 @@ export function App() {
 
   useEffect(() => {
     const trimmed = query.trim();
+    const seq = ++searchSeqRef.current;
     if (trimmed.length < 2) {
       setPagefindHits(null);
+      setPagefindTotalCount(0);
+      setIsSearching(false);
+      setResolvedSearchQuery("");
       return;
     }
+
+    setIsSearching(true);
     const timer = window.setTimeout(() => {
-      void searchPagefind(trimmed).then((hits) => setPagefindHits(hits));
+      void searchPagefind(trimmed, { program, branch, semester }).then((res) => {
+        if (seq !== searchSeqRef.current) return;
+        setPagefindHits(res?.hits ?? null);
+        setPagefindTotalCount(res?.totalCount ?? 0);
+        setResolvedSearchQuery(trimmed);
+        setIsSearching(false);
+      });
     }, 180);
+
     return () => window.clearTimeout(timer);
-  }, [query]);
+  }, [query, program, branch, semester]);
 
   useEffect(() => {
     if (!selectedCourseId) {
       setCourseDetail(null);
+      setLoadingDetail(false);
+      if (catalog) {
+        document.title = "RBU & RCOEM PYQ Archive — Searchable Exam Papers & Syllabus Insights";
+      }
       return;
     }
+
+    const cached = courseCacheRef.current.get(selectedCourseId);
+    if (cached) {
+      setCourseDetail(cached);
+      setLoadingDetail(false);
+      document.title = `${cached.course_name} | RBU & RCOEM PYQ Archive`;
+      return;
+    }
+
+    const controller = new AbortController();
     let active = true;
     setLoadingDetail(true);
-    fetch(dataUrl(`data/courses/${selectedCourseId}.json`))
+
+    fetch(dataUrl(`data/courses/${selectedCourseId}.json`), { signal: controller.signal })
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json() as Promise<CourseDetail>;
       })
-      .then((detail) => {
+      .then((raw) => {
         if (!active) return;
+        const detail = rehydrateCourseDetail(raw);
+        courseCacheRef.current.set(selectedCourseId, detail);
         setCourseDetail(detail);
         document.title = `${detail.course_name} | RBU & RCOEM PYQ Archive`;
       })
-      .catch(() => {
-        if (active) setCourseDetail(null);
+      .catch((err) => {
+        if (!active || (err instanceof DOMException && err.name === "AbortError")) return;
+        setCourseDetail(null);
       })
       .finally(() => {
         if (active) setLoadingDetail(false);
       });
+
     return () => {
       active = false;
+      controller.abort();
     };
-  }, [selectedCourseId]);
+  }, [selectedCourseId, catalog]);
+
+  // Sync state <-> URL query params
+  const currentUrlState: UrlAppState = useMemo(
+    () => ({
+      courseId: selectedCourseId,
+      tab: activeTab,
+      program,
+      branch,
+      semester,
+      year,
+      query,
+      unit: selectedUnit,
+      sortMode,
+      onlyHighWeightage,
+      onlyRepeated,
+      onlyWithSyllabus,
+      onlyPinned,
+    }),
+    [
+      selectedCourseId,
+      activeTab,
+      program,
+      branch,
+      semester,
+      year,
+      query,
+      selectedUnit,
+      sortMode,
+      onlyHighWeightage,
+      onlyRepeated,
+      onlyWithSyllabus,
+      onlyPinned,
+    ]
+  );
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const onPopState = () => {
+      const parsed = parseUrlState(window.location.search);
+      skipNextHistoryPushRef.current = true;
+      setSelectedCourseId(parsed.courseId);
+      setActiveTab(parsed.tab);
+      setProgram(parsed.program);
+      setBranch(parsed.branch);
+      setSemester(parsed.semester);
+      setYear(parsed.year);
+      setQuery(parsed.query);
+      setSelectedUnit(parsed.unit);
+      setSortMode(
+        parsed.sortMode ?? (parsed.query.trim().length >= 2 ? "relevance" : "papers")
+      );
+      setOnlyHighWeightage(Boolean(parsed.onlyHighWeightage));
+      setOnlyRepeated(Boolean(parsed.onlyRepeated));
+      setOnlyWithSyllabus(Boolean(parsed.onlyWithSyllabus));
+      setOnlyPinned(Boolean(parsed.onlyPinned));
+      prevNavKeyRef.current = `${parsed.courseId}::${parsed.tab}`;
+    };
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, []);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    if (skipNextHistoryPushRef.current) {
+      skipNextHistoryPushRef.current = false;
+      return;
+    }
+    const nextSearch = buildUrlSearch(currentUrlState);
+    const navKey = `${selectedCourseId}::${activeTab}`;
+    const prevNavKey = prevNavKeyRef.current;
+    prevNavKeyRef.current = navKey;
+
+    if (nextSearch === window.location.search) return;
+
+    const nextUrl = `${window.location.pathname}${nextSearch}${window.location.hash}`;
+    const wasAutoSelect = initialAutoSelectRef.current;
+    initialAutoSelectRef.current = false;
+    const isNavChange = !wasAutoSelect && navKey !== prevNavKey;
+    if (isNavChange) {
+      window.history.pushState(null, "", nextUrl);
+    } else {
+      window.history.replaceState(null, "", nextUrl);
+    }
+  }, [currentUrlState, selectedCourseId, activeTab]);
 
   const branchOptions = useMemo(() => {
     if (!catalog) return [];
@@ -132,41 +316,23 @@ export function App() {
 
   const filteredCourses = useMemo(() => {
     if (!catalog) return [];
-    const qLower = query.trim().toLowerCase();
-
-    const list = catalog.courses.filter((c) => {
-      if (program !== "all" && c.program !== program) return false;
-      if (branch !== "all" && !c.branches.includes(branch)) return false;
-      if (semester !== "all" && !c.semesters.includes(Number(semester))) return false;
-      if (year !== "all" && !c.years.includes(Number(year))) return false;
-      if (onlyWithSyllabus && !c.has_syllabus) return false;
-      if (onlyHighWeightage && c.high_weightage_units.length === 0) return false;
-      if (onlyRepeated && c.repeated_cluster_count === 0) return false;
-
-      if (qLower.length >= 2) {
-        if (pagefindHitMap.has(c.course_id)) return true;
-        const metaHay = `${c.course_name} ${c.course_codes.join(" ")} ${c.topics.join(" ")} ${c.branches.join(" ")}`.toLowerCase();
-        return metaHay.includes(qLower);
-      }
-      return true;
+    return filterAndSortCourses({
+      courses: catalog.courses,
+      query,
+      program,
+      branch,
+      semester,
+      year,
+      onlyWithSyllabus,
+      onlyHighWeightage,
+      onlyRepeated,
+      onlyPinned,
+      pinnedIds: pinnedCourseIds,
+      pagefindHits,
+      sortMode,
     });
-
-    list.sort((a, b) => {
-      if (sortMode === "az") return a.course_name.localeCompare(b.course_name);
-      if (sortMode === "repeats") {
-        return b.repeated_cluster_count - a.repeated_cluster_count || b.paper_count - a.paper_count;
-      }
-      if (sortMode === "recent") {
-        const maxA = a.years.length ? Math.max(...a.years) : 0;
-        const maxB = b.years.length ? Math.max(...b.years) : 0;
-        return maxB - maxA || b.paper_count - a.paper_count;
-      }
-      return b.paper_count - a.paper_count || a.course_name.localeCompare(b.course_name);
-    });
-    return list;
   }, [
     catalog,
-    pagefindHitMap,
     query,
     program,
     branch,
@@ -175,17 +341,67 @@ export function App() {
     onlyWithSyllabus,
     onlyHighWeightage,
     onlyRepeated,
+    onlyPinned,
+    pinnedCourseIds,
+    pagefindHits,
     sortMode,
   ]);
 
+  const searchPending =
+    query.trim().length >= 2 && (isSearching || resolvedSearchQuery !== query.trim());
+
+  const selectCourse = useCallback((courseId: string, resetTab = false) => {
+    setSelectedCourseId((prev) => {
+      if (prev && prev !== courseId) {
+        courseViewCountRef.current += 1;
+        if (courseViewCountRef.current >= 1) {
+          markPositiveEngagement();
+        }
+      }
+      return courseId;
+    });
+    setSelectedUnit("all");
+    if (resetTab) setActiveTab("prep");
+  }, []);
+
+  // Keep selected course valid when filters narrow results (never hijack during Pagefind search or mobile cold-start prompt)
   useEffect(() => {
+    if (!catalog || searchPending) return;
+    if (!selectedCourseId) return;
     if (filteredCourses.length > 0 && !filteredCourses.some((c) => c.course_id === selectedCourseId)) {
+      if (
+        initialCourseFromUrlRef.current === selectedCourseId &&
+        catalog.courses.some((c) => c.course_id === selectedCourseId)
+      ) {
+        return;
+      }
       setSelectedCourseId(filteredCourses[0].course_id);
+      setSelectedUnit("all");
     }
-  }, [filteredCourses, selectedCourseId]);
+  }, [catalog, filteredCourses, selectedCourseId, searchPending]);
+
+  // Clear initial URL course guard once user changes filters/course manually
+  const clearInitialCourseGuard = useCallback(() => {
+    initialCourseFromUrlRef.current = "";
+  }, []);
+
+  const handleQueryChange = useCallback(
+    (next: string) => {
+      clearInitialCourseGuard();
+      setQuery(next);
+      const nextLen = next.trim().length;
+      if (nextLen >= 2 && sortMode === "papers") {
+        setSortMode("relevance");
+      } else if (nextLen < 2 && sortMode === "relevance") {
+        setSortMode("papers");
+      }
+    },
+    [clearInitialCourseGuard, sortMode]
+  );
 
   const handleProgramChange = useCallback(
     (nextProg: string) => {
+      clearInitialCourseGuard();
       setProgram(nextProg);
       if (!catalog || nextProg === "all") return;
       const nextBranches = new Set<string>();
@@ -199,10 +415,11 @@ export function App() {
       if (branch !== "all" && !nextBranches.has(branch)) setBranch("all");
       if (semester !== "all" && !nextSems.has(Number(semester))) setSemester("all");
     },
-    [catalog, branch, semester]
+    [catalog, branch, semester, clearInitialCourseGuard]
   );
 
   const resetAllFilters = useCallback(() => {
+    clearInitialCourseGuard();
     setQuery("");
     setProgram("all");
     setBranch("all");
@@ -211,42 +428,126 @@ export function App() {
     setOnlyHighWeightage(false);
     setOnlyRepeated(false);
     setOnlyWithSyllabus(false);
-  }, []);
+    setOnlyPinned(false);
+    if (sortMode === "relevance") setSortMode("papers");
+  }, [clearInitialCourseGuard, sortMode]);
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement | null;
-      const inInput = target && ["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName);
-      if (e.key === "/" && !inInput) {
+      const inInput = Boolean(target && ["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName));
+
+      if ((e.key === "k" || e.key === "K") && (e.metaKey || e.ctrlKey)) {
         e.preventDefault();
         searchInputRef.current?.focus();
-      } else if ((e.key === "ArrowDown" || e.key === "ArrowUp") && !inInput && !activePdfPaper) {
+        searchInputRef.current?.select();
+        return;
+      }
+      if (e.key === "/" && !inInput && !activePdfPaper) {
+        e.preventDefault();
+        searchInputRef.current?.focus();
+        return;
+      }
+      if (e.key === "Escape") {
+        if (target === searchInputRef.current) {
+          if (query) {
+            e.preventDefault();
+            handleQueryChange("");
+          } else {
+            searchInputRef.current?.blur();
+          }
+          return;
+        }
+        if (mobileRailOpen) {
+          setMobileRailOpen(false);
+          return;
+        }
+      }
+      if ((e.key === "ArrowDown" || e.key === "ArrowUp") && !inInput && !activePdfPaper) {
+        if (filteredCourses.length === 0) return;
         const idx = filteredCourses.findIndex((c) => c.course_id === selectedCourseId);
-        if (idx === -1 || filteredCourses.length === 0) return;
         const nextIdx =
-          e.key === "ArrowDown"
-            ? Math.min(filteredCourses.length - 1, idx + 1)
-            : Math.max(0, idx - 1);
-        if (nextIdx !== idx) {
+          idx === -1
+            ? 0
+            : e.key === "ArrowDown"
+              ? Math.min(filteredCourses.length - 1, idx + 1)
+              : Math.max(0, idx - 1);
+        const nextCourse = filteredCourses[nextIdx];
+        if (nextCourse && nextCourse.course_id !== selectedCourseId) {
           e.preventDefault();
-          setSelectedCourseId(filteredCourses[nextIdx].course_id);
+          clearInitialCourseGuard();
+          selectCourse(nextCourse.course_id);
+          optionRefs.current.get(nextCourse.course_id)?.scrollIntoView({ block: "nearest" });
         }
       }
     };
     document.addEventListener("keydown", onKeyDown);
     return () => document.removeEventListener("keydown", onKeyDown);
-  }, [filteredCourses, selectedCourseId, activePdfPaper]);
+  }, [
+    filteredCourses,
+    selectedCourseId,
+    activePdfPaper,
+    query,
+    mobileRailOpen,
+    handleQueryChange,
+    clearInitialCourseGuard,
+    selectCourse,
+  ]);
+
+  const handleOpenPdf = useCallback((paper: PaperRecord, initialPage = 1) => {
+    markPositiveEngagement();
+    setActivePdfPaper(paper);
+    setActivePdfPage(initialPage);
+  }, []);
+
+  const handleShareLink = useCallback(async () => {
+    if (typeof window === "undefined") return false;
+    const url = buildShareUrl(window.location.href, currentUrlState);
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(url);
+        return true;
+      }
+    } catch {
+      // Fallback below
+    }
+    try {
+      window.history.replaceState(null, "", url);
+      return true;
+    } catch {
+      return false;
+    }
+  }, [currentUrlState]);
 
   const activeSummary = useMemo(() => {
     if (courseDetail) return courseDetail;
     return filteredCourses.find((c) => c.course_id === selectedCourseId) ?? null;
   }, [courseDetail, filteredCourses, selectedCourseId]);
 
+  const popularCourses = useMemo(() => {
+    if (!catalog) return [];
+    const pinned = catalog.courses.filter((c) => pinnedCourseIds.has(c.course_id));
+    if (pinned.length >= 4) return pinned.slice(0, 6);
+    const seen = new Set(pinned.map((c) => c.course_id));
+    const top = [...catalog.courses]
+      .filter((c) => !seen.has(c.course_id))
+      .sort((a, b) => b.paper_count - a.paper_count)
+      .slice(0, 6 - pinned.length);
+    return [...pinned, ...top];
+  }, [catalog, pinnedCourseIds]);
+
   const activeStudyFilterCount =
     (year !== "all" ? 1 : 0) +
     (onlyHighWeightage ? 1 : 0) +
     (onlyRepeated ? 1 : 0) +
-    (onlyWithSyllabus ? 1 : 0);
+    (onlyWithSyllabus ? 1 : 0) +
+    (onlyPinned ? 1 : 0);
+
+  const activeMobileFilterCount =
+    (program !== "all" ? 1 : 0) +
+    (branch !== "all" ? 1 : 0) +
+    (semester !== "all" ? 1 : 0) +
+    activeStudyFilterCount;
 
   return (
     <div className="app-shell">
@@ -311,18 +612,24 @@ export function App() {
               id="global-search"
               className="search-input"
               type="search"
+              aria-keyshortcuts="/ Control+k Meta+k"
               value={query}
-              onChange={(e) => setQuery(e.target.value)}
+              onChange={(e) => handleQueryChange(e.target.value)}
               placeholder="Search courses, codes, or questions..."
             />
             <div className="search-kbd">
+              {isSearching && (
+                <span className="muted-text" aria-live="polite" style={{ fontSize: "11px" }}>
+                  Searching…
+                </span>
+              )}
               {query.trim() && (
                 <button
                   type="button"
                   className="clear-btn"
                   aria-label="Clear search"
                   onClick={() => {
-                    setQuery("");
+                    handleQueryChange("");
                     searchInputRef.current?.focus();
                   }}
                 >
@@ -341,7 +648,39 @@ export function App() {
         </div>
 
         <nav className="filter-bar" aria-label="Catalog filters">
-          <div className="filter-inner">
+          <div className="mobile-filter-toggle-row">
+            <button
+              type="button"
+              className="pill-btn"
+              aria-expanded={mobileFiltersOpen}
+              aria-controls="catalog-filter-controls"
+              onClick={() => setMobileFiltersOpen((v) => !v)}
+            >
+              <span>Filters{activeMobileFilterCount > 0 ? ` (${activeMobileFilterCount})` : ""}</span>
+              <span aria-hidden="true">{mobileFiltersOpen ? "▴" : "▾"}</span>
+            </button>
+            <button
+              type="button"
+              className="toggle-chip"
+              aria-pressed={onlyPinned}
+              onClick={() => {
+                clearInitialCourseGuard();
+                setOnlyPinned((v) => !v);
+              }}
+            >
+              ★ My Semester ({pinnedCourseIds.size})
+            </button>
+            {activeMobileFilterCount > 0 && (
+              <button type="button" className="clear-btn" onClick={resetAllFilters}>
+                Reset
+              </button>
+            )}
+          </div>
+
+          <div
+            id="catalog-filter-controls"
+            className={`filter-inner ${mobileFiltersOpen ? "is-mobile-open" : ""}`}
+          >
             <div className="field-group">
               <label htmlFor="filter-program" className="field-label">
                 Program
@@ -370,7 +709,10 @@ export function App() {
                 id="filter-branch"
                 className="field-select"
                 value={branch}
-                onChange={(e) => setBranch(e.target.value)}
+                onChange={(e) => {
+                  clearInitialCourseGuard();
+                  setBranch(e.target.value);
+                }}
               >
                 <option value="all">All Branches ({branchOptions.length})</option>
                 {branchOptions.map((b) => (
@@ -389,7 +731,10 @@ export function App() {
                 id="filter-semester"
                 className="field-select"
                 value={semester}
-                onChange={(e) => setSemester(e.target.value)}
+                onChange={(e) => {
+                  clearInitialCourseGuard();
+                  setSemester(e.target.value);
+                }}
               >
                 <option value="all">All Semesters</option>
                 {semesterOptions.map((s) => (
@@ -410,6 +755,7 @@ export function App() {
                 value={sortMode}
                 onChange={(e) => setSortMode(e.target.value as SortMode)}
               >
+                {query.trim().length >= 2 && <option value="relevance">Best Relevance</option>}
                 <option value="papers">Most Papers</option>
                 <option value="repeats">Most Repeated</option>
                 <option value="recent">Latest Year First</option>
@@ -435,14 +781,17 @@ export function App() {
             </div>
           </div>
 
-          {studyDrawerOpen && (
+          {(studyDrawerOpen || (mobileFiltersOpen && activeStudyFilterCount > 0)) && (
             <div className="study-drawer">
               <select
                 aria-label="Filter by exam year"
                 className="field-select"
                 style={{ width: "auto", minWidth: "120px" }}
                 value={year}
-                onChange={(e) => setYear(e.target.value)}
+                onChange={(e) => {
+                  clearInitialCourseGuard();
+                  setYear(e.target.value);
+                }}
               >
                 <option value="all">All Years</option>
                 {catalog?.facets.years.map((y) => (
@@ -454,8 +803,22 @@ export function App() {
               <button
                 type="button"
                 className="toggle-chip"
+                aria-pressed={onlyPinned}
+                onClick={() => {
+                  clearInitialCourseGuard();
+                  setOnlyPinned((v) => !v);
+                }}
+              >
+                ★ My Semester ({pinnedCourseIds.size})
+              </button>
+              <button
+                type="button"
+                className="toggle-chip"
                 aria-pressed={onlyWithSyllabus}
-                onClick={() => setOnlyWithSyllabus((v) => !v)}
+                onClick={() => {
+                  clearInitialCourseGuard();
+                  setOnlyWithSyllabus((v) => !v);
+                }}
               >
                 ✓ Has Syllabus Mapped
               </button>
@@ -463,7 +826,10 @@ export function App() {
                 type="button"
                 className="toggle-chip"
                 aria-pressed={onlyHighWeightage}
-                onClick={() => setOnlyHighWeightage((v) => !v)}
+                onClick={() => {
+                  clearInitialCourseGuard();
+                  setOnlyHighWeightage((v) => !v);
+                }}
               >
                 ★ High Weightage Units
               </button>
@@ -471,7 +837,10 @@ export function App() {
                 type="button"
                 className="toggle-chip"
                 aria-pressed={onlyRepeated}
-                onClick={() => setOnlyRepeated((v) => !v)}
+                onClick={() => {
+                  clearInitialCourseGuard();
+                  setOnlyRepeated((v) => !v);
+                }}
               >
                 ↻ Repeated Questions (2+ Yrs)
               </button>
@@ -534,14 +903,28 @@ export function App() {
               <div className="rail-head" aria-live="polite">
                 <span>
                   <strong className="tabular">Showing {filteredCourses.length}</strong> of{" "}
-                  {catalog ? catalog.total_courses.toLocaleString() : "…"} courses
+                  {catalog ? catalog.total_courses.toLocaleString() : "…"}
+                  {query.trim().length >= 2 && pagefindTotalCount > filteredCourses.length
+                    ? ` (${pagefindTotalCount} index hits)`
+                    : ""}
                 </span>
                 <span className="mono">↑ ↓</span>
               </div>
-              <ul className="course-list" role="listbox" aria-label="Courses">
+              <ul
+                className="course-list"
+                role="listbox"
+                aria-label="Courses"
+                aria-activedescendant={
+                  selectedCourseId ? `course-opt-${selectedCourseId}` : undefined
+                }
+              >
                 {filteredCourses.length === 0 ? (
-                  <li style={{ padding: "22px 12px", textAlign: "center" }}>
-                    <div className="muted-text">No subjects match those filters.</div>
+                  <li role="none" style={{ padding: "22px 12px", textAlign: "center" }}>
+                    <div className="muted-text">
+                      {onlyPinned && pinnedCourseIds.size === 0
+                        ? "No courses pinned yet. Open any subject and click Pin to build My Semester."
+                        : "No subjects match those filters."}
+                    </div>
                     <button
                       type="button"
                       className="btn-ghost"
@@ -554,20 +937,34 @@ export function App() {
                 ) : (
                   filteredCourses.map((c) => {
                     const active = selectedCourseId === c.course_id;
+                    const isPinned = pinnedCourseIds.has(c.course_id);
                     const pfHit = query.trim().length >= 2 ? pagefindHitMap.get(c.course_id) : undefined;
+                    const excerptSegs = pfHit?.excerpt ? parsePagefindExcerpt(pfHit.excerpt) : [];
                     return (
-                      <li key={c.course_id}>
+                      <li key={c.course_id} role="none">
                         <button
+                          ref={(el) => {
+                            optionRefs.current.set(c.course_id, el);
+                          }}
+                          id={`course-opt-${c.course_id}`}
                           type="button"
                           role="option"
                           aria-selected={active}
                           className={`course-item-btn ${active ? "is-active" : ""}`}
                           onClick={() => {
-                            setSelectedCourseId(c.course_id);
+                            clearInitialCourseGuard();
+                            selectCourse(c.course_id);
                             setMobileRailOpen(false);
                           }}
                         >
-                          <span className="course-item-title">{c.course_name}</span>
+                          <span className="course-item-title">
+                            {isPinned && (
+                              <span className="course-pin-star" aria-label="Pinned">
+                                ★{" "}
+                              </span>
+                            )}
+                            {c.course_name}
+                          </span>
                           <span className="course-item-meta">
                             {c.course_codes[0] && (
                               <span className="code-tag">{c.course_codes[0]}</span>
@@ -580,7 +977,22 @@ export function App() {
                             <span>·</span>
                             <span className="tabular">{plural(c.paper_count, "paper")}</span>
                           </span>
-                          {pfHit && <span className="qhit-pill">Question match</span>}
+                          {pfHit && (
+                            <div className="course-hit-wrap">
+                              <span className="qhit-pill">Match</span>
+                              {excerptSegs.length > 0 && (
+                                <span className="course-excerpt">
+                                  {excerptSegs.map((seg, i) =>
+                                    seg.mark ? (
+                                      <mark key={i}>{seg.text}</mark>
+                                    ) : (
+                                      <span key={i}>{seg.text}</span>
+                                    )
+                                  )}
+                                </span>
+                              )}
+                            </div>
+                          )}
                         </button>
                       </li>
                     );
@@ -597,17 +1009,66 @@ export function App() {
               ) : courseDetail ? (
                 <CourseDetailView
                   course={courseDetail}
+                  activeTab={activeTab}
+                  onTabChange={(tab) => setActiveTab(tab)}
+                  selectedUnit={selectedUnit}
+                  onUnitChange={(unit) => setSelectedUnit(unit)}
                   globalQuery={query}
                   globalYear={year}
                   onlyHighWeightage={onlyHighWeightage}
                   onlyRepeated={onlyRepeated}
-                  onOpenPdf={setActivePdfPaper}
+                  isPinned={pinnedCourseIds.has(courseDetail.course_id)}
+                  onTogglePin={() =>
+                    setPinnedCourseIds((prev) => togglePinnedCourse(prev, courseDetail.course_id))
+                  }
+                  revisedQuestionIds={revisedQuestionIds}
+                  onToggleRevised={(qid) =>
+                    setRevisedQuestionIds((prev) => toggleRevisedQuestion(prev, qid))
+                  }
+                  onShareLink={handleShareLink}
+                  onOpenPdf={handleOpenPdf}
                 />
               ) : (
-                <div className="study-canvas" style={{ padding: "28px" }}>
-                  <p className="muted-text" style={{ margin: 0 }}>
-                    Select a course from the list to explore papers, inline PDFs, and syllabus analytics.
+                <div className="study-canvas mobile-quick-start">
+                  <h2 style={{ margin: "0 0 6px", fontSize: "1.15rem" }}>
+                    Select a subject to start studying
+                  </h2>
+                  <p className="muted-text" style={{ margin: "0 0 14px" }}>
+                    Pick a popular or pinned course below, search above, or browse all{" "}
+                    {filteredCourses.length.toLocaleString()} matching courses without downloading extra data upfront.
                   </p>
+                  {popularCourses.length > 0 && (
+                    <div className="quick-pick-grid">
+                      {popularCourses.map((c) => (
+                        <button
+                          key={c.course_id}
+                          type="button"
+                          className="quick-pick-card"
+                          onClick={() => {
+                            clearInitialCourseGuard();
+                            selectCourse(c.course_id);
+                          }}
+                        >
+                          <span className="quick-pick-title">
+                            {pinnedCourseIds.has(c.course_id) ? "★ " : ""}
+                            {c.course_name}
+                          </span>
+                          <span className="muted-text tabular">
+                            {c.course_codes[0] ? `${c.course_codes[0]} · ` : ""}
+                            {plural(c.paper_count, "paper")}
+                          </span>
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                  <button
+                    type="button"
+                    className="cta-primary"
+                    style={{ marginTop: "14px" }}
+                    onClick={() => setMobileRailOpen(true)}
+                  >
+                    Browse All {filteredCourses.length.toLocaleString()} Matching Courses ▾
+                  </button>
                 </div>
               )}
             </div>
@@ -616,13 +1077,22 @@ export function App() {
       </main>
 
       <footer className="site-footer">
-        <span>Served via GitHub Pages &amp; GitHub Releases · Automated FTP check &amp; OCR pipeline · </span>
+        <span>Served via GitHub Pages &amp; GitHub Releases · Automated archive sync &amp; OCR pipeline · </span>
         <a href={REPO_URL} target="_blank" rel="noopener noreferrer">
           Star on GitHub ★
         </a>
       </footer>
 
-      <PdfViewerDialog paper={activePdfPaper} onClose={() => setActivePdfPaper(null)} />
+      <PdfViewerDialog
+        paper={activePdfPaper}
+        papers={courseDetail?.papers ?? []}
+        initialPage={activePdfPage}
+        onSelectPaper={(next) => {
+          setActivePdfPaper(next);
+          setActivePdfPage(1);
+        }}
+        onClose={() => setActivePdfPaper(null)}
+      />
       <StarRepoPopup />
     </div>
   );

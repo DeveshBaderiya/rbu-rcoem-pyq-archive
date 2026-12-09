@@ -34,20 +34,25 @@ export function StatusBanner() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ manual: manualClick }),
       });
-      if (!resp.ok) return;
+      if (!resp.ok) {
+        if (manualClick) setPingNote("Sync worker unavailable right now.");
+        return;
+      }
       const body = (await resp.json()) as { status?: string; cooldown_seconds?: number };
       if (manualClick) {
         if (body.status === "dispatched") {
-          setPingNote("FTP check started — owner alert sent if files changed.");
+          setPingNote("Sync check started — newly uploaded papers will be queued.");
         } else if (body.status === "already_running") {
-          setPingNote("FTP check is already running.");
+          setPingNote("Archive sync check is already in progress.");
         } else {
           const mins = body.cooldown_seconds ? Math.round(body.cooldown_seconds / 60) : 90;
           setPingNote(`Checked recently (${mins}m cooldown active).`);
         }
       }
     } catch {
-      // Non-blocking background check
+      if (manualClick) {
+        setPingNote("Could not reach sync service right now.");
+      }
     }
   }, []);
 
@@ -65,7 +70,7 @@ export function StatusBanner() {
           void triggerBackgroundPing(false);
         }
       } catch {
-        // Do not dispatch FTP crawls blindly if the Gist status feed fails temporarily
+        // Do not dispatch sync checks blindly if status feed temporarily fails
       }
     }
     void loadStatus();
@@ -94,33 +99,33 @@ export function StatusBanner() {
 
   let dotClass = "status-dot";
   let pillTone = "pill-btn--ok";
-  let shortLabel = "FTP Sync";
-  let detailSummary = "Watcher monitoring RCOEM / RBU FTP server.";
+  let shortLabel = "Last Synced";
+  let detailSummary = "Monitoring campus exam archive for newly published papers.";
 
   if (!SITE_CONFIG.statusGistUrl && !SITE_CONFIG.pingWorkerUrl) {
     dotClass = "status-dot status-dot--muted";
     pillTone = "";
-    shortLabel = "FTP Status";
-    detailSummary = "Status feed not configured in this preview build.";
+    shortLabel = "Last Synced";
+    detailSummary = "Static archive snapshot active (campus papers & syllabi indexed).";
   } else if (status && typeof status.accessible === "boolean" && Boolean(status.checked_at)) {
     if (!status.accessible) {
       dotClass = "status-dot status-dot--err";
       pillTone = "pill-btn--err";
-      shortLabel = "FTP Offline";
-      detailSummary = `Last checked ${formatRelative(status.checked_at)} — server unreachable.`;
+      shortLabel = "Sync Paused";
+      detailSummary = `Last synced ${formatRelative(status.checked_at)} — campus source temporarily unreachable.`;
     } else if (status.changed) {
       dotClass = "status-dot status-dot--warn";
       pillTone = "pill-btn--warn";
-      shortLabel = "FTP Updates";
-      detailSummary = `${status.added_count + status.modified_count} new/updated files (${formatRelative(status.checked_at)}).`;
+      shortLabel = "New Papers";
+      detailSummary = `${status.added_count + status.modified_count} new/updated papers detected (${formatRelative(status.checked_at)}).`;
     } else {
-      shortLabel = "FTP Online";
-      detailSummary = `${status.remote_count.toLocaleString()} PDFs indexed · Checked ${formatRelative(status.checked_at)}.`;
+      shortLabel = `Synced ${formatRelative(status.checked_at)}`;
+      detailSummary = `${status.remote_count.toLocaleString()} PDFs indexed · Last synced ${formatRelative(status.checked_at)}.`;
     }
   } else {
     dotClass = "status-dot status-dot--muted";
     pillTone = "";
-    shortLabel = "Checking FTP";
+    shortLabel = "Checking Sync";
   }
 
   return (
@@ -129,7 +134,7 @@ export function StatusBanner() {
         type="button"
         className={`pill-btn ${pillTone}`}
         aria-expanded={open}
-        aria-label={`Campus FTP status: ${shortLabel}`}
+        aria-label={`Archive freshness: ${shortLabel}`}
         onClick={() => setOpen((v) => !v)}
       >
         <span className={dotClass} aria-hidden="true" />
@@ -137,9 +142,9 @@ export function StatusBanner() {
       </button>
 
       {open && (
-        <div className="popover-card" role="dialog" aria-label="Campus FTP Watcher Status">
+        <div className="popover-card" role="dialog" aria-label="Archive Freshness & Sync">
           <div className="popover-head">
-            <strong>Campus FTP Watcher</strong>
+            <strong>Archive Freshness</strong>
             <span className="tabular muted-text">{shortLabel}</span>
           </div>
           <p className="muted-text" style={{ margin: "0 0 10px" }}>
@@ -147,7 +152,7 @@ export function StatusBanner() {
           </p>
           <div className="popover-foot">
             <span className="muted-text" style={{ flex: 1 }}>
-              {pingNote || "Auto-checks every 10 days"}
+              {pingNote || "Campus archive checked automatically"}
             </span>
             {SITE_CONFIG.pingWorkerUrl && (
               <button
@@ -155,14 +160,14 @@ export function StatusBanner() {
                 className="btn-ghost"
                 onClick={() => void triggerBackgroundPing(true)}
               >
-                Check FTP
+                Check for New
               </button>
             )}
           </div>
           {status?.changed && status.new_files_sample.length > 0 && (
             <details style={{ marginTop: "10px" }}>
               <summary style={{ cursor: "pointer", fontSize: "12px", fontWeight: 600 }}>
-                View {status.new_files_sample.length} detected changes
+                View {status.new_files_sample.length} detected updates
               </summary>
               <ul className="ftp-changes-list">
                 {status.new_files_sample.map((path) => (
