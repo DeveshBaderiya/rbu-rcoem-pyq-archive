@@ -5,6 +5,8 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
+from .config import CANONICAL_PROGRAMS, PROGRAM_LABELS
+
 
 @dataclass(frozen=True)
 class DeptInfo:
@@ -13,6 +15,20 @@ class DeptInfo:
     slug: str
     ui_label: str
     is_legacy: bool = False
+
+
+def canonicalize_program(
+    program: str | None = None,
+    program_slug: str | None = None,
+) -> tuple[str, str]:
+    """Unify alias program names/slugs (e.g. RBU MBA -> MBA, RBU MCA -> MCA)."""
+    for candidate in (program_slug, program):
+        key = re.sub(r"\s+", " ", (candidate or "").strip().lower())
+        if key in CANONICAL_PROGRAMS:
+            return CANONICAL_PROGRAMS[key]
+    slug = _slug_words(program_slug or program or "unknown", max_len=16, fallback="unknown")
+    label = PROGRAM_LABELS.get(slug) or re.sub(r"\s+", " ", (program or slug.upper())).strip()
+    return label, slug
 
 
 _BE_CODE_PREFIX_TO_DEPT: tuple[tuple[str, DeptInfo], ...] = (
@@ -67,6 +83,8 @@ _BE_CODE_PREFIX_TO_DEPT: tuple[tuple[str, DeptInfo], ...] = (
     ("24CS04", DeptInfo("cse", "CSE")),
     ("24CS08", DeptInfo("cse", "CSE")),
     ("25CS01", DeptInfo("cse", "CSE")),
+    ("24EE01", DeptInfo("ecs", "ECS")),
+    ("25EE01", DeptInfo("ecs", "ECS")),
     ("24EE05", DeptInfo("ece", "ECE")),
     ("25EE05", DeptInfo("ece", "ECE")),
     ("24EE07", DeptInfo("ee", "EE")),
@@ -79,8 +97,20 @@ _BE_CODE_PREFIX_TO_DEPT: tuple[tuple[str, DeptInfo], ...] = (
     ("25ES01", DeptInfo("ce", "CE")),
     ("24ES04", DeptInfo("me", "ME")),
     ("25ES04", DeptInfo("me", "ME")),
-    ("24ES03", DeptInfo("rai", "RAI")),
-    ("25ES03", DeptInfo("rai", "RAI")),
+    # 24ES03/25ES03 is shared across ME (e.g. *0307 defense minor) and RAI (HT/MT & core);
+    # avoid over-pinning all 24ES03 codes to RAI when branch context is shared/ambiguous.
+    ("24ES03TH0307", DeptInfo("me", "ME")),
+    ("24ES03TH0407", DeptInfo("me", "ME")),
+    ("24ES03TH0507", DeptInfo("me", "ME")),
+    ("24ES03TH0607", DeptInfo("me", "ME")),
+    ("25ES03TH0307", DeptInfo("me", "ME")),
+    ("25ES03TH0407", DeptInfo("me", "ME")),
+    ("25ES03TH0507", DeptInfo("me", "ME")),
+    ("25ES03TH0607", DeptInfo("me", "ME")),
+    ("24ES03HT", DeptInfo("rai", "RAI")),
+    ("24ES03MT", DeptInfo("rai", "RAI")),
+    ("25ES03HT", DeptInfo("rai", "RAI")),
+    ("25ES03MT", DeptInfo("rai", "RAI")),
     ("24EE03", DeptInfo("legacy-biomed", "Legacy", is_legacy=True)),
     ("25EE03", DeptInfo("legacy-biomed", "Legacy", is_legacy=True)),
 )
@@ -93,17 +123,36 @@ _MTECH_BRANCH_MAP: tuple[tuple[str, DeptInfo], ...] = (
     ("STRUCTURAL", DeptInfo("struct", "Structural")),
     ("GEOTECHNICAL", DeptInfo("geotech", "Geotechnical")),
     ("POWER ELECTRONICS", DeptInfo("peps", "Power Electronics")),
-    ("INDUSTRIAL AUTOMATION AND ROBOTICS", DeptInfo("rai", "Robotics & Automation")),
-    ("ROBOTICS", DeptInfo("rai", "Robotics & Automation")),
+    ("INDUSTRIAL AUTOMATION AND ROBOTICS", DeptInfo("rai", "RAI")),
+    ("ROBOTICS", DeptInfo("rai", "RAI")),
     ("INDUSTRIAL ENGG", DeptInfo("ind", "Industrial")),
     ("HEAT POWER", DeptInfo("hp", "Heat Power")),
     ("ENVIRONMENTAL", DeptInfo("env", "Environmental")),
     ("CONSTRUCTION MANAGEMENT", DeptInfo("cm", "Construction Mgmt")),
-    ("CIVIL", DeptInfo("ce", "Civil")),
+    ("CONSTRUCTION MGMT", DeptInfo("cm", "Construction Mgmt")),
+    ("CIVIL", DeptInfo("ce", "CE")),
     ("ELECTRIC VEHICLE", DeptInfo("evt", "Electric Vehicle Tech")),
-    ("ELECTRICAL", DeptInfo("ee", "Electrical")),
+    ("ELECTRICAL", DeptInfo("ee", "EE")),
     ("OPEN ELECTIVE", DeptInfo("oe", "Open Elective")),
 )
+
+_MTECH_EXACT_MAP: dict[str, DeptInfo] = {
+    "CSE": DeptInfo("cse", "CSE"),
+    "AIML": DeptInfo("aiml", "AIML"),
+    "CE": DeptInfo("ce", "CE"),
+    "EE": DeptInfo("ee", "EE"),
+    "RAI": DeptInfo("rai", "RAI"),
+    "VLSI DESIGN": DeptInfo("vlsi", "VLSI Design"),
+    "STRUCTURAL": DeptInfo("struct", "Structural"),
+    "GEOTECHNICAL": DeptInfo("geotech", "Geotechnical"),
+    "POWER ELECTRONICS": DeptInfo("peps", "Power Electronics"),
+    "INDUSTRIAL": DeptInfo("ind", "Industrial"),
+    "HEAT POWER": DeptInfo("hp", "Heat Power"),
+    "ENVIRONMENTAL": DeptInfo("env", "Environmental"),
+    "CONSTRUCTION MGMT": DeptInfo("cm", "Construction Mgmt"),
+    "ELECTRIC VEHICLE TECH": DeptInfo("evt", "Electric Vehicle Tech"),
+    "OPEN ELECTIVE": DeptInfo("oe", "Open Elective"),
+}
 
 _SHARED_BE_BRANCH_KEYWORDS = (
     "OPEN ELECTIV",
@@ -144,7 +193,7 @@ def resolve_department(
     course_code: str | None = None,
 ) -> DeptInfo:
     """Resolve canonical department slug and UI label for a paper."""
-    prog = (program_slug or "").lower().strip()
+    _, prog = canonicalize_program(None, program_slug)
     branch_upper = re.sub(r"\s+", " ", (raw_branch or "General").upper()).strip()
     # Fix known FTP folder typos before matching
     branch_upper = (
@@ -233,6 +282,8 @@ def resolve_department(
         return DeptInfo("common", "Common")
 
     if prog == "mtech":
+        if branch_upper in _MTECH_EXACT_MAP:
+            return _MTECH_EXACT_MAP[branch_upper]
         for key, info in _MTECH_BRANCH_MAP:
             if key in branch_upper:
                 return info

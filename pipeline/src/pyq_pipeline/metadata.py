@@ -8,43 +8,15 @@ import re
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
+from .config import ORDINAL_SEMESTER_MAP, ROMAN_NUMERAL_MAP
 from .ftp_crawler import NormalizedPathInfo
-from .naming import build_structured_asset_name, resolve_department
+from .naming import build_structured_asset_name, canonicalize_program, resolve_department
 
-_ROMAN_MAP = {
-    "I": 1,
-    "II": 2,
-    "III": 3,
-    "IV": 4,
-    "V": 5,
-    "VI": 6,
-    "VII": 7,
-    "VIII": 8,
-    "IX": 9,
-    "X": 10,
-}
-
-_ORDINAL_MAP = {
-    "FIRST": 1,
-    "1ST": 1,
-    "SECOND": 2,
-    "2ND": 2,
-    "THIRD": 3,
-    "3RD": 3,
-    "FOURTH": 4,
-    "4TH": 4,
-    "FIFTH": 5,
-    "5TH": 5,
-    "SIXTH": 6,
-    "6TH": 6,
-    "SEVENTH": 7,
-    "7TH": 7,
-    "EIGHTH": 8,
-    "8TH": 8,
-}
+_ROMAN_MAP = ROMAN_NUMERAL_MAP
+_ORDINAL_MAP = ORDINAL_SEMESTER_MAP
 
 _COURSE_CODE_RE = re.compile(
-    r"\b(?:Course\s*Code|Sub(?:ject)?\s*Code|Code)\s*[:\-]?\s*([A-Z0-9]{2,6}(?:[- ]?[A-Z0-9]{2,6})*)\b",
+    r"\b(?:Course\s*Code|Sub(?:ject)?\s*Code|Code)\s*[:\-]?\s*([A-Z0-9]{2,6}(?:(?:[-.: ]|\s*[-.:]\s*)?[A-Z0-9]{2,6})*)\b",
     re.IGNORECASE,
 )
 # Only match strict uppercase code tokens outside explicit "Course Code:" headers
@@ -56,14 +28,15 @@ _FALSE_CODE_PREFIXES = frozenset({
     "PAGE", "MAX", "TIME", "ROLL", "SEAT", "YEAR", "PART", "UNIT", "NOTE", "FIG", "QNO",
     "SET", "ISO", "JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "SEPT",
     "OCT", "NOV", "DEC", "FIRST", "SECOND", "THIRD", "FOURTH", "FIFTH", "SIXTH", "SEVENTH",
-    "EIGHTH", "SEM", "SUB", "SUBJECT", "COURSE", "RS", "MS", "RBU", "RCOEM", "NAGPUR",
-    "IS", "NO", "TO", "IN", "OF", "ON", "AT", "BY", "IF", "OR", "AS", "SO", "UP", "CO",
-    "LO", "PO", "MM", "HR", "OVER", "UNDER", "RATE", "RATED", "HAS", "BEEN", "LR", "IO",
+    "EIGHTH", "NINTH", "TENTH", "SEM", "SUB", "SUBJECT", "COURSE", "CODE", "RS", "MS",
+    "RBU", "RCOEM", "NAGPUR", "IS", "NO", "TO", "IN", "OF", "ON", "AT", "BY", "IF", "OR",
+    "AS", "SO", "UP", "CO", "LO", "PO", "MM", "HR", "OVER", "UNDER", "RATE", "RATED",
+    "HAS", "BEEN", "LR", "IO",
 })
 
 _SEM_HEADER_RE = re.compile(
     r"\b(?:(I{1,3}|IV|VI{0,3}|IX|X)\s+SEM(?:ESTER)?|SEM(?:ESTER)?\s*[-:]?\s*(I{1,3}|IV|VI{0,3}|IX|X|\d{1,2})"
-    r"|(FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|\d+(?:ST|ND|RD|TH))\s+SEM(?:ESTER)?)\b",
+    r"|(FIRST|SECOND|THIRD|THIRDE|THRID|FOURTH|FORTH|FOUTH|FIFTH|WIFTH|FILTH|SIXTH|SIXTHE|SEVENTH|EIGHTH|EIGHT|EIGTH|NINTH|TENTH|\d+(?:ST|ND|RD|TH))\s+SEM(?:ESTER)?)\b",
     re.IGNORECASE,
 )
 
@@ -92,8 +65,21 @@ _PAPER_CODE_BANNER_RE = re.compile(
     re.IGNORECASE,
 )
 _ELECTIVE_PREFIX_RE = re.compile(
-    r"^(?:\(?\s*(?:Group|Programme?|Program|Open|Core|Department)\s+Elective(?:\s*[-–:]\s*[IVX\d]+)?\s*\)?|"
-    r"\(?\s*Elective\s*[-–:]\s*[IVX\d]+\s*\)?)\s*",
+    r"^(?:\(?\s*(?:Group|Programme?|Program|Open|Core|Department)\s+Elective(?:\s*[-–—:]\s*(?:[IVX]+|\d+|[A-Z]))?\s*\)?\s*[:\-–—]?\s*|"
+    r"\(?\s*Elective\s*[-–—:]+\s*(?:[IVX]+|\d+|[A-Z])\)?\s*[:\-–—]?\s*)",
+    re.IGNORECASE,
+)
+_ELECTIVE_SUFFIX_RE = re.compile(
+    r"(?:\s*[-–—:,]\s*|\s*\(\s*)(?:Group|Programme?|Program|Open|Core|Department)?\s*Elective(?:\s*[-–—:]\s*(?:[IVX]+|\d+|[A-Z]))?\s*\)?$",
+    re.IGNORECASE,
+)
+_TIME_TAIL_RE = re.compile(
+    r"\s*(?:[\{\[\(]\s*Max\.?\s*(?:Marks|Ime|Time)\b|"
+    r"\b(?:Time|Lime|Ime|Teme)\s*[’'':;>\+\-\[]*\s*(?:\[?\s*Max\.?\s*(?:Marks|Ime)|\d+(?:\.\d+)?\s*(?:Hrs?|Hours?|Minutes?|H\b))).*$",
+    re.IGNORECASE,
+)
+_LTP_SCHEDULE_TAIL_RE = re.compile(
+    r"(?:\s+|(?<=[a-z]))L\s*:\s*\d+\s*(?:Hrs?\.?|Hours?)?.*$",
     re.IGNORECASE,
 )
 _ACRONYMS_RE = re.compile(
@@ -110,6 +96,7 @@ _TITLE_TYPO_FIXES: tuple[tuple[re.Pattern[str], str], ...] = (
     (re.compile(r"\bParellel\b", re.IGNORECASE), "Parallel"),
     (re.compile(r"\bProcessinng\b", re.IGNORECASE), "Processing"),
     (re.compile(r"\bTechnolohies\b", re.IGNORECASE), "Technologies"),
+    (re.compile(r"\bTecnology\b", re.IGNORECASE), "Technology"),
     (re.compile(r"\bDatamining\b", re.IGNORECASE), "Data Mining"),
     (re.compile(r"\bDataware\s+Housing\b|\bData\s+Warehouseing\b", re.IGNORECASE), "Data Warehousing"),
     (re.compile(r"\bMarkting\b", re.IGNORECASE), "Marketing"),
@@ -128,8 +115,23 @@ _TITLE_TYPO_FIXES: tuple[tuple[re.Pattern[str], str], ...] = (
     (re.compile(r"\bHydroulic\b", re.IGNORECASE), "Hydraulic"),
     (re.compile(r"\bOutomation\b", re.IGNORECASE), "Automation"),
     (re.compile(r"\bCommunicatrion\b", re.IGNORECASE), "Communication"),
-    (re.compile(r"\bEngg\.?(?=\s)", re.IGNORECASE), "Engineering"),
+    (re.compile(r"\bEngg\.?(?=\s|$)", re.IGNORECASE), "Engineering"),
     (re.compile(r"\bLeraning\b", re.IGNORECASE), "Learning"),
+    (re.compile(r"\bTheoritical\b", re.IGNORECASE), "Theoretical"),
+    (re.compile(r"\bArchitechture\b", re.IGNORECASE), "Architecture"),
+    (re.compile(r"\bManufactrueing\b", re.IGNORECASE), "Manufacturing"),
+    (re.compile(r"\bBusiiness\b", re.IGNORECASE), "Business"),
+    (re.compile(r"\bProffessional\b", re.IGNORECASE), "Professional"),
+    (re.compile(r"\bEquepments\b", re.IGNORECASE), "Equipments"),
+    (re.compile(r"\bRespberry\b", re.IGNORECASE), "Raspberry"),
+    (re.compile(r"\bStrengh\b", re.IGNORECASE), "Strength"),
+    (re.compile(r"\bIntrepreneurship\b|\bEntreprenuership\b", re.IGNORECASE), "Entrepreneurship"),
+    (re.compile(r"\bServics\b", re.IGNORECASE), "Services"),
+    (re.compile(r"\bTransportaton\b", re.IGNORECASE), "Transportation"),
+    (re.compile(r"\bIndutrial\b", re.IGNORECASE), "Industrial"),
+    (re.compile(r"\bAlgorthms\b", re.IGNORECASE), "Algorithms"),
+    (re.compile(r"\bIntefrated\b|\bIntegated\b", re.IGNORECASE), "Integrated"),
+    (re.compile(r"\bIntellegence\b", re.IGNORECASE), "Intelligence"),
 )
 _GENERIC_FOLDER_RE = re.compile(
     r"^(?:B\.?\s*E\.?|M\.?\s*TECH|M\.?\s*B\.?\s*A|M\.?\s*C\.?\s*A|B\.?\s*C\.?\s*A|B\.?\s*B\.?\s*A|"
@@ -169,7 +171,7 @@ class PaperMetadata:
 
 
 def load_page_texts_map(texts_dir: Path) -> dict[str, list[str]]:
-    """Load all cached per-paper page texts keyed by paper_id from state/texts/*.jsonl.gz."""
+    """Load all cached per-paper page texts keyed by paper_id from state/texts/*.jsonl.gz or *.json."""
     cache: dict[str, list[str]] = {}
     if not texts_dir.exists():
         return cache
@@ -181,6 +183,10 @@ def load_page_texts_map(texts_dir: Path) -> dict[str, list[str]]:
                     continue
                 obj = json.loads(stripped)
                 cache[obj["paper_id"]] = obj.get("page_texts", [])
+    for json_path in sorted(texts_dir.glob("*.json")):
+        obj = json.loads(json_path.read_text(encoding="utf-8"))
+        pid = obj.get("paper_id") or json_path.stem
+        cache.setdefault(pid, obj.get("page_texts", []))
     return cache
 
 
@@ -228,21 +234,55 @@ def clean_subject_fragment(raw_name: str) -> str:
         if s == prev:
             break
 
-    # Fix known OCR/filename typos and normalize trailing time/marks/connectors
+    # Balance stray trailing closers early so trailing tags like "(Open Elective))" match cleanly
+    for opener, closer in (("(", ")"), ("[", "]"), ("{", "}")):
+        while s.endswith(closer) and s.count(closer) > s.count(opener):
+            s = s[:-1].rstrip(" .,:;-–")
+
+    # Fix known OCR/filename typos and normalize trailing time/marks/L-T-P/elective tags
     for pat, repl in _TITLE_TYPO_FIXES:
         s = pat.sub(repl, s)
     s = re.sub(r"(?<=[A-Za-z]{4})\.(?=\s+[A-Za-z])", "", s)
-    s = re.sub(
-        r"\s*\b(?:Time|Lime)[’'':;\-]*\s*\d+(?:\.\d+)?\s*(?:Hrs?|Hours?|Minutes?).*$",
-        "",
-        s,
-        flags=re.IGNORECASE,
-    ).strip()
-    s = re.sub(r"\s*[\{\[\(]?\s*Max\.?\s*Marks.*$", "", s, flags=re.IGNORECASE).strip()
-    s = re.sub(r"[\s,&:\-.}\])]+$", "", s).strip()
+    s = _LTP_SCHEDULE_TAIL_RE.sub("", s).strip()
+    s = _TIME_TAIL_RE.sub("", s).strip()
+    s = re.sub(r"\s*[\{\[\(]?\s*Max\.?\s*(?:Marks|Ime).*$", "", s, flags=re.IGNORECASE).strip()
+
+    # Strip leading or trailing Elective markers only when a meaningful subject title remains
+    cand_no_elec = _ELECTIVE_PREFIX_RE.sub("", s).strip()
+    if sum(ch.isalpha() for ch in cand_no_elec) >= 3:
+        s = cand_no_elec
+    cand_no_tail_elec = _ELECTIVE_SUFFIX_RE.sub("", s).strip()
+    if sum(ch.isalpha() for ch in cand_no_tail_elec) >= 3:
+        s = cand_no_tail_elec
+
+    s = re.sub(r"[\s,&:\-.]+$", "", s).strip()
     s = re.sub(r"^[\s.,;:\-\"'‘’“”|]+", "", s).strip()
+    # Strip trailing dangling conjunction left by OCR line wraps ("Engineering Economics And")
+    if len(s) >= 12:
+        s = re.sub(r"\s+(?:and|&)$", "", s, flags=re.IGNORECASE).strip()
+
+    # Preserve valid closing ')' while stripping unmatched trailing closers and balancing short clipped '(...'
+    s = re.sub(r"\(\s+", "(", s)
+    s = re.sub(r"\s+\)", ")", s)
+    while s.endswith(")") and s.count(")") > s.count("("):
+        s = s[:-1].rstrip(" .,:;-–")
+    while s.endswith("]") and s.count("]") > s.count("["):
+        s = s[:-1].rstrip(" .,:;-–")
+    while s.endswith("}") and s.count("}") > s.count("{"):
+        s = s[:-1].rstrip(" .,:;-–")
+    if s.count("(") == s.count(")") + 1:
+        last_open = s.rfind("(")
+        if last_open >= 0 and len(s) - last_open <= 32 and ")" not in s[last_open:]:
+            s = s + ")"
+
     s = re.sub(r"\s+", " ", s).strip()
     return s
+
+
+_STUB_WORDS = frozenset({
+    "CODE", "TO", "OF", "AND", "IN", "FOR", "THE", "OR", "BY", "WITH", "ON", "AT",
+    "FROM", "NA", "NONE", "NULL", "UNKNOWN", "SYLLABUS", "COURSE", "SUBJECT",
+})
 
 
 def is_placeholder_subject(name: str, course_code: str | None = None) -> bool:
@@ -251,7 +291,9 @@ def is_placeholder_subject(name: str, course_code: str | None = None) -> bool:
     if not raw or sum(ch.isalpha() for ch in raw) < 2:
         return True
 
-    upper = raw.upper()
+    upper = re.sub(r"\bINTEFRATED\b|\bINTEGATED\b", "INTEGRATED", raw.upper())
+    if upper in _STUB_WORDS:
+        return True
     code_up = re.sub(r"[^A-Z0-9]", "", (course_code or "").upper())
     raw_compact = re.sub(r"[^A-Z0-9]", "", upper)
     if code_up and raw_compact == code_up:
@@ -260,22 +302,31 @@ def is_placeholder_subject(name: str, course_code: str | None = None) -> bool:
         return True
     if re.fullmatch(r"SCAN[\s_-]*\d+(?:[\s_-]*\d+)*", upper):
         return True
-    if re.fullmatch(r"(?:\d{2}[A-Z]{2}\d{2}[A-Z]{2}\d{4}(?:-\d+)?|[A-Z]{2,5}[- ]?\d{2,4}(?:-\d{1,2})?)", upper):
+    if re.fullmatch(r"(?:\d{2}[A-Z]{2}\d{2}[A-Z]{2}\d{3,4}(?:-\d+)?|[A-Z]{2,5}[- ]?\d{2,4}(?:-\d{1,2})?)", upper):
         return True
     if re.match(
-        r"^(?:COURSE(?:\s+(?:TITLE|NAME|OBJECTIVES?|OUTCOMES?))?|CREDITS?|SYLLABUS|SUBJECT|"
+        r"^(?:COURSE(?:\s+(?:TITLE|NAME|OBJECTIVES?|OUTCOMES?|CODE))?|CREDITS?|SYLLABUS|SUBJECT|"
         r"ADVANCED|APPLIED|BASIC|BASICS|FUNDAMENTALS|INTRODUCTION|PRINCIPLES|CONCEPTS|MODERN|DIGITAL|"
         r"\(?\s*MDM\s+COURSE\s*\)?|OPEN\s+ELECTIVE(?:\s*[-:]\s*[IVX\d]+)?|ELECTIVE(?:\s*[-:]\s*[IVX\d]+)?)$",
         upper,
     ):
+        return True
+    if re.match(
+        r"^(?:STUDENTS?\s+WILL\b|THE\s+OBJECTIVE\b|TO\s+EQUIP\b|THIS\s+COURSE\b|EQUIP\s+STUDENTS?\b|"
+        r"LEARNERS?\s+WILL\b|CATEGORY\s*:|"
+        r"OF\s+(?:CIVIL|MECHANICAL|COMPUTER|ELECTRICAL|ELECTRONICS|INDUSTRIAL|INFORMATION)\b)",
+        upper,
+    ):
+        return True
+    if re.search(r"\b(?:FUNDAMENTALS|PRINCIPLES|CONCEPTS|BASICS|SENSORS)\s+(?:OF|FOR|IN)$", upper):
         return True
 
     # Detect semester/degree/scheme/schedule placeholders ("A13920202 Mba -Int Sem-VIII", "M2792020 Sem-VI Open Elective")
     if re.search(r"\b(?:SEM(?:EST(?:ER|EER|R)|ISTER)?|[AM]\d{6,9})\b", upper):
         remainder = re.sub(
             r"\b(?:[A-Z]{1,3}\d{4,}|M\.?\s*TECH|B\.?\s*E\.?|B\.?\s*TECH|MBA(?:\s*-?\s*INT(?:EG(?:RATED)?)?)?|"
-            r"MCA|BCA|BBA|BE|DEPT|DEPARTMENT|CBCS|OPEN|ELECTIVE|MECH|MECHANICAL|CIVIL|CSE|ENT|EDT|IND|"
-            r"FIRST|SECOND|THIRD|THIRDE|FOURTH|FOUTH|FIFTH|SIXTH|SEVENTH|EIGHT|EIGHTH|"
+            r"MCA|BCA|BBA|BE|DEPT|DEPARTMENT|CBCS|NEP|AICTE|RBU|RCOEM|OPEN|ELECTIVE|MECH|MECHANICAL|CIVIL|CSE|ENT|EDT|IND|"
+            r"FIRST|SECOND|THIRD|THIRDE|THRID|FOURTH|FORTH|FOUTH|FIFTH|WIFTH|FILTH|SIXTH|SIXTHE|SEVENTH|EIGHT|EIGTH|EIGHTH|NINTH|TENTH|"
             r"\d+(?:ST|ND|RD|TH)|[IVX]{1,4}|SEM(?:EST(?:ER|EER|R)|ISTER)?|RS|MS|SCHEME|\d{2,5})\b",
             " ",
             upper,
@@ -283,14 +334,16 @@ def is_placeholder_subject(name: str, course_code: str | None = None) -> bool:
         if not re.search(r"[A-Z]{3,}", remainder):
             return True
 
-    # Year/scheme leftovers after stripping Set-A/Mit310 etc. ("2020-21-B", "Mbaint S2021 B")
+    # Year/scheme leftovers after stripping Set-A/Mit310 etc. ("2020-21-B", "Mbaint S2021 B", "2nd Sem")
     stripped = clean_subject_fragment(raw)
     if not stripped or sum(ch.isalpha() for ch in stripped) < 2:
         return True
     rem_scheme = re.sub(
-        r"\b(?:[A-Z]{1,3}\d{4,}|MBAINT|INTEG|INT|CBCS|MBA|MTECH|RS|MS|SET|S20\d{2}|20\d{2}|[A-Z]|\d+)\b",
+        r"\b(?:[A-Z]{1,3}\d{4,}|MBAINT|INTEGRATED|INTEG|INT|CBCS|NEP|AICTE|RBU|RCOEM|MBA|MTECH|MCA|BCA|BBA|BTECH|BE|"
+        r"SEM(?:ESTER)?|FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH|"
+        r"\d+(?:ST|ND|RD|TH)|[IVX]{1,4}|RS|MS|SET|S20\d{2}|20\d{2}|[A-Z]|\d+)\b",
         " ",
-        stripped.upper(),
+        re.sub(r"\bINTEFRATED\b", "INTEGRATED", stripped.upper()),
     )
     if not re.search(r"[A-Z]{2,}", rem_scheme):
         return True
@@ -352,14 +405,16 @@ def _is_valid_course_code(raw: str) -> bool:
 def _extract_course_code(header_text: str) -> str | None:
     for regex in (_COURSE_CODE_RE, _STRICT_INLINE_CODE_RE):
         for m in regex.finditer(header_text):
-            raw = re.sub(r"\s+", "", m.group(1).upper()).strip("-")
+            raw = re.sub(r"[\s.:-]+", "", m.group(1).upper())
             if _is_valid_course_code(raw):
                 return raw
     return None
 
 
 def _extract_semester(header_text: str) -> int | None:
-    m = _SEM_HEADER_RE.search(header_text)
+    normalized = re.sub(r"_+", " ", header_text or "")
+    normalized = re.sub(r"\b(?:sefaester|selnester|semister|semesteer|semestr)\b", "Semester", normalized, flags=re.IGNORECASE)
+    m = _SEM_HEADER_RE.search(normalized)
     if not m:
         return None
     token = (m.group(1) or m.group(2) or m.group(3) or "").upper()
@@ -385,7 +440,7 @@ def extract_subject_title_from_header(page_texts: list[str]) -> str | None:
         for idx, line in enumerate(lines[:35]):
             is_time_or_marks = bool(
                 re.search(
-                    r"^(?:Time\s*[:\-]|[\[\{“\"*]?\s*Max\.?\s*Marks|Instructions\s+to|\(1\)\s+All\s+questions)",
+                    r"^(?:(?:Time|Lime|Ime|Teme)\s*[:>;+\-\[]|[\[\{“\"*]?\s*Max\.?\s*(?:Marks|Ime)|Instructions\s+to|\(1\)\s+All\s+questions)",
                     line,
                     re.IGNORECASE,
                 )
@@ -400,7 +455,7 @@ def extract_subject_title_from_header(page_texts: list[str]) -> str | None:
                         and any(ch.isalpha() for ch in ln)
                         for ln in lines[exam_idx + 1 : idx]
                     )
-                    if has_candidate or not re.match(r"^Time\s*[:\-]", line, re.IGNORECASE):
+                    if has_candidate or not re.match(r"^(?:Time|Lime|Ime|Teme)\s*[:>;+\-\[]", line, re.IGNORECASE):
                         end_idx = idx
                         break
                 continue
@@ -412,11 +467,11 @@ def extract_subject_title_from_header(page_texts: list[str]) -> str | None:
                 if (
                     _SKIP_HEADER_LINE_RE.match(line)
                     or _PAPER_CODE_BANNER_RE.match(line)
-                    or re.match(r"^Time\s*[:\-]", line, re.IGNORECASE)
+                    or re.match(r"^(?:Time|Lime|Ime|Teme)\s*[:>;+\-\[]", line, re.IGNORECASE)
                 ):
                     continue
                 alpha_cnt = sum(ch.isalpha() for ch in line)
-                if alpha_cnt >= 3 or re.fullmatch(r"[-–]?\s*(?:I|II|III|IV|V|VI|VII|VIII)", line, re.IGNORECASE):
+                if alpha_cnt >= 2 or line.strip() == "&" or re.fullmatch(r"[-–]?\s*(?:I|II|III|IV|V|VI|VII|VIII)", line, re.IGNORECASE):
                     parts.append(line)
             if parts:
                 raw_joined = " ".join(parts)
@@ -424,6 +479,7 @@ def extract_subject_title_from_header(page_texts: list[str]) -> str | None:
                 if re.match(r"^[‘’“”|][A-Za-z]{1,4}\b", raw_joined.strip()):
                     return None
                 title = re.sub(r"\s*Course\s*Code\s*[:\-].*$", "", raw_joined, flags=re.IGNORECASE).strip()
+                title = _TIME_TAIL_RE.sub("", title).strip()
                 title = _ELECTIVE_PREFIX_RE.sub("", title).strip()
                 title = clean_subject_fragment(title)
                 if title and not is_placeholder_subject(title):
@@ -485,6 +541,27 @@ def resolve_subject_identity(
     return clean_title, normalize_subject_slug(raw_final)
 
 
+def infer_program_override(
+    ftp_path: str,
+    course_code: str | None,
+    program_slug: str,
+    header_text: str = "",
+) -> tuple[str, str, str] | None:
+    """Detect misfiled papers (e.g. MCA papers inside BE/M.Tech folders) and return `(program, slug, branch)`."""
+    path_segs = {seg.strip().lower() for seg in (ftp_path or "").split("/") if seg.strip()}
+    code_up = (course_code or "").upper()
+    if "mca" in path_segs and program_slug != "mca":
+        return "MCA", "mca", "General"
+    if code_up.startswith("MCT") and program_slug != "mca":
+        if program_slug == "mtech" or re.search(
+            r"\b(?:M\.?\s*C\.?\s*A\.?|Master\s+(?:in|of)\s+Computer\s+Application)\b",
+            header_text or "",
+            re.IGNORECASE,
+        ):
+            return "MCA", "mca", "General"
+    return None
+
+
 def extract_paper_metadata(
     path_info: NormalizedPathInfo,
     page_texts: list[str],
@@ -499,10 +576,18 @@ def extract_paper_metadata(
 
     course_code = _extract_course_code(header) or _extract_course_code(combined_head)
     ocr_semester = _extract_semester(header) or _extract_semester(combined_head)
-    if "FIRST YEAR" in path_info.branch.upper() and ocr_semester in (1, 2):
+
+    override = infer_program_override(path_info.ftp_path, course_code, path_info.program_slug, combined_head)
+    if override is not None:
+        program_label, program_slug, effective_branch = override
+    else:
+        program_label, program_slug = canonicalize_program(path_info.program, path_info.program_slug)
+        effective_branch = path_info.branch
+
+    if "FIRST YEAR" in effective_branch.upper() and ocr_semester in (1, 2):
         semester = ocr_semester
     else:
-        semester = path_info.semester_hint or ocr_semester
+        semester = path_info.semester_hint or ocr_semester or _extract_semester(path_info.ftp_path)
 
     max_marks: int | None = None
     m_marks = _MAX_MARKS_RE.search(header) or _MAX_MARKS_RE.search(combined_head)
@@ -542,13 +627,13 @@ def extract_paper_metadata(
         course_code=course_code,
         syllabus_titles=syllabus_titles,
     )
-    course_id = f"{path_info.program_slug}__{subject_slug}"
-    dept_info = resolve_department(path_info.program_slug, path_info.branch, course_code)
+    dept_info = resolve_department(program_slug, effective_branch, course_code)
+    course_id = f"{program_slug}__fy__{subject_slug}" if dept_info.slug == "fy" else f"{program_slug}__{subject_slug}"
 
     prelim_meta = {
         "ftp_path": path_info.ftp_path,
-        "program_slug": path_info.program_slug,
-        "branch": path_info.branch,
+        "program_slug": program_slug,
+        "branch": effective_branch,
         "course_code": course_code,
         "course_name": course_name,
         "semester": semester,
@@ -561,10 +646,10 @@ def extract_paper_metadata(
     return PaperMetadata(
         paper_id=path_info.paper_id,
         ftp_path=path_info.ftp_path,
-        program=path_info.program,
-        program_slug=path_info.program_slug,
+        program=program_label,
+        program_slug=program_slug,
         branch=dept_info.ui_label,
-        raw_branch=path_info.branch,
+        raw_branch=effective_branch,
         course_id=course_id,
         course_code=course_code,
         course_name=course_name,

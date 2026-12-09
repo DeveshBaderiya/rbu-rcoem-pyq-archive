@@ -1,25 +1,50 @@
-"""Build sharded frontend JSON catalog bundles and Pagefind stub HTML docs."""
+"""Build sharded frontend JSON catalog bundles, Pagefind stubs, and static SEO pages."""
 
 from __future__ import annotations
 
+import hashlib
 import html
 import json
+import re
 import shutil
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
+from difflib import SequenceMatcher
 from pathlib import Path
 
 from .config import PipelineConfig
 from .metadata import (
     _are_similar_for_merge,
+    _extract_course_code,
+    _extract_semester,
     clean_subject_fragment,
     format_course_title,
+    infer_program_override,
     is_placeholder_subject,
+    load_page_texts_map,
     normalize_subject_slug,
+    resolve_subject_identity,
 )
-from .naming import resolve_department
-from .question_ai import ExtractedQuestion, TextSimilarityBackend, analyze_course_questions
+from .naming import DeptInfo, canonicalize_program, resolve_department
+from .question_ai import (
+    ExtractedQuestion,
+    TextSimilarityBackend,
+    analyze_course_questions,
+    is_boilerplate_question,
+    split_questions,
+)
 from .syllabus_parser import ParsedSyllabus, load_parsed_syllabi, lookup_syllabus
+
+ANALYTICS_CACHE_VERSION = "v2"
+
+_STOPWORDS_MERGE = frozenset({"and", "of", "the", "in", "for", "to", "on", "with", "using"})
+_TRAILING_PART_RE = re.compile(r"(?:\s*[-–:]\s*|\s+)(i{1,3}|iv|v|[1-4])$", re.IGNORECASE)
+_PART_ROMAN_NORM = {"i": "1", "ii": "2", "iii": "3", "iv": "4", "v": "5"}
+_KEEP_TRAILING_S_ENDINGS = ("ss", "us", "is", "ics", "sis")
+
+
+def _dump_minified(payload: dict) -> str:
+    return json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
 
 
 def _match_syllabus(course_record: dict, syllabi_map: dict[str, ParsedSyllabus]) -> ParsedSyllabus | None:
@@ -41,29 +66,123 @@ def _match_syllabus(course_record: dict, syllabi_map: dict[str, ParsedSyllabus])
     return lookup_syllabus(syllabi_map, course_codes=codes, subject_slug=slug)
 
 
-def _canonical_course_id(meta: dict, syllabi_map: dict[str, ParsedSyllabus]) -> str:
-    """Group papers with the same syllabus course code while keeping First Year and distinct electives separate."""
-    dept_info = resolve_department(
-        meta["program_slug"],
-        meta.get("raw_branch") or meta.get("branch"),
-        meta.get("course_code"),
+def _resolve_paper_record(
+    rec: dict,
+    syllabi_map: dict[str, ParsedSyllabus],
+    fallback_page_texts: list[str] | None = None,
+) -> dict:
+    """Resolve canonical program, branch, semester, code, syllabus, and course_id once per paper."""
+    meta = rec["metadata"]
+    page_texts: list[str] = rec.get("page_texts") or list(fallback_page_texts or [])
+    combined_head = "\n".join(page_texts[:4])[:6000] if page_texts else ""
+
+    course_code = meta.get("course_code")
+    if not course_code and combined_head:
+        course_code = _extract_course_code(combined_head[:2500]) or _extract_course_code(combined_head)
+
+    override = infer_program_override(
+        meta.get("ftp_path", ""),
+        course_code,
+        meta.get("program_slug", ""),
+        combined_head[:2500],
     )
-    code = (meta.get("course_code") or "").upper()
-    raw_name = meta.get("course_name") or meta["course_id"].split("__")[-1]
-    raw_slug = normalize_subject_slug(raw_name)
-    syl = lookup_syllabus(
+    if override is not None:
+        program_label, program_slug, effective_raw_branch = override
+    else:
+        program_label, program_slug = canonicalize_program(meta.get("program"), meta.get("program_slug"))
+        effective_raw_branch = meta.get("raw_branch") or meta.get("branch") or "General"
+
+    dept_info: DeptInfo = resolve_department(program_slug, effective_raw_branch, course_code)
+
+    semester = meta.get("semester")
+    if semester is None:
+        semester = _extract_semester(meta.get("ftp_path", "")) or (
+            _extract_semester(combined_head[:2500]) if combined_head else None
+        )
+
+    raw_course_name = str(meta.get("course_name") or meta.get("course_id", "").split("__")[-1] or "").strip()
+    if is_placeholder_subject(raw_course_name, course_code) and page_texts:
+        raw_clean_name, raw_slug = resolve_subject_identity(
+            raw_course_name,
+            page_texts,
+            ftp_path=meta.get("ftp_path", ""),
+            course_code=course_code,
+        )
+    else:
+        raw_clean_name = format_course_title(raw_course_name)
+        raw_slug = normalize_subject_slug(raw_course_name)
+
+    matched_syl = lookup_syllabus(
         syllabi_map,
-        program_slug=meta["program_slug"],
+        program_slug=program_slug,
         dept_slug=dept_info.slug,
-        course_codes=[code] if code else (),
+        course_codes=[course_code] if course_code else (),
         subject_slug=raw_slug,
     )
-    canon_slug = raw_slug
-    if syl is not None and not is_placeholder_subject(syl.course_name, code):
-        canon_slug = normalize_subject_slug(syl.course_name)
-    if dept_info.slug == "fy":
-        return f"{meta['program_slug']}__fy__{canon_slug}"
-    return f"{meta['program_slug']}__{canon_slug}"
+
+    if matched_syl is not None and not is_placeholder_subject(matched_syl.course_name, course_code):
+        canon_slug = normalize_subject_slug(matched_syl.course_name)
+        syl_clean = clean_subject_fragment(matched_syl.course_name) or matched_syl.course_name
+        display_name = format_course_title(syl_clean) if syl_clean.isupper() else syl_clean
+    else:
+        canon_slug = raw_slug
+        display_name = raw_clean_name
+
+    course_id = f"{program_slug}__fy__{canon_slug}" if dept_info.slug == "fy" else f"{program_slug}__{canon_slug}"
+    return {
+        "rec": rec,
+        "meta": meta,
+        "page_texts": page_texts,
+        "program": program_label,
+        "program_slug": program_slug,
+        "dept_info": dept_info,
+        "course_code": course_code,
+        "semester": semester,
+        "raw_clean_name": raw_clean_name,
+        "display_name": display_name,
+        "subject_slug": canon_slug,
+        "course_id": course_id,
+        "matched_syl": matched_syl,
+    }
+
+
+def _merge_bucket_into(
+    target_id: str,
+    src_id: str,
+    courses_grouped: dict[str, dict],
+    papers_by_course: dict[str, list[dict]],
+) -> None:
+    tgt = courses_grouped[target_id]
+    src = courses_grouped.pop(src_id)
+    tgt["dept_slugs"].update(src["dept_slugs"])
+    tgt["branches"].update(src["branches"])
+    tgt["semesters"].update(src["semesters"])
+    tgt["course_codes"].update(src["course_codes"])
+    tgt["years"].update(src["years"])
+    tgt["title_counts"].update(src["title_counts"])
+    if tgt.get("syllabus") is None and src.get("syllabus") is not None:
+        tgt["syllabus"] = src["syllabus"]
+    papers_by_course[target_id].extend(papers_by_course.pop(src_id))
+
+
+def _bucket_rank_key(
+    cid: str,
+    courses_grouped: dict[str, dict],
+    papers_by_course: dict[str, list[dict]],
+    syllabi_map: dict[str, ParsedSyllabus],
+) -> tuple[int, int, int, str]:
+    info = courses_grouped[cid]
+    syl = info.get("syllabus") or _match_syllabus(
+        {
+            "course_codes": sorted(info["course_codes"]),
+            "subject_slug": info["subject_slug"],
+            "_program_slug": info["program_slug"],
+            "_dept_slugs": sorted(info["dept_slugs"]),
+        },
+        syllabi_map,
+    )
+    has_valid_syl = int(syl is not None and not is_placeholder_subject(syl.course_name, syl.course_code))
+    return (-has_valid_syl, -len(papers_by_course[cid]), len(cid), cid)
 
 
 def _merge_similar_code_buckets(
@@ -86,10 +205,10 @@ def _merge_similar_code_buckets(
             if code:
                 by_code[(info["program_slug"], is_fy, code.upper())].append(cid)
 
-    for (prog_slug, _is_fy, _code), cids in sorted(by_code.items()):
+    for (_prog_slug, _is_fy, _code), cids in sorted(by_code.items()):
         if len(cids) < 2:
             continue
-        roots = []
+        roots: list[str] = []
         for cid in cids:
             r = find_root(cid)
             if r not in roots:
@@ -97,23 +216,7 @@ def _merge_similar_code_buckets(
         if len(roots) < 2:
             continue
 
-        def canonical_rank(cid: str) -> tuple[int, int, str]:
-            info = courses_grouped[cid]
-            syl = _match_syllabus(
-                {
-                    "course_codes": sorted(info["course_codes"]),
-                    "subject_slug": info["subject_slug"],
-                    "_program_slug": prog_slug,
-                    "_dept_slugs": sorted(info["dept_slugs"]),
-                },
-                syllabi_map,
-            )
-            has_valid_syl = int(
-                syl is not None and not is_placeholder_subject(syl.course_name, syl.course_code)
-            )
-            return (-has_valid_syl, -len(papers_by_course[cid]), cid)
-
-        roots.sort(key=canonical_rank)
+        roots.sort(key=lambda c: _bucket_rank_key(c, courses_grouped, papers_by_course, syllabi_map))
         kept: list[str] = []
         for cid in roots:
             cid = find_root(cid)
@@ -127,17 +230,87 @@ def _merge_similar_code_buckets(
             if target_id is None:
                 kept.append(cid)
                 continue
-
-            tgt = courses_grouped[target_id]
-            src = courses_grouped.pop(cid)
             merged_into[cid] = target_id
-            tgt["dept_slugs"].update(src["dept_slugs"])
-            tgt["branches"].update(src["branches"])
-            tgt["semesters"].update(src["semesters"])
-            tgt["course_codes"].update(src["course_codes"])
-            tgt["years"].update(src["years"])
-            tgt["title_counts"].update(src["title_counts"])
-            papers_by_course[target_id].extend(papers_by_course.pop(cid))
+            _merge_bucket_into(target_id, cid, courses_grouped, papers_by_course)
+
+
+def _singularize_word(word: str) -> str:
+    if len(word) >= 5 and word.endswith("ies") and not word.endswith(("series",)):
+        return word[:-3] + "y"
+    if len(word) >= 5 and word.endswith("s") and not word.endswith(_KEEP_TRAILING_S_ENDINGS):
+        return word[:-1]
+    return word
+
+
+def _cross_scheme_signature(name: str) -> tuple[str, str, bool]:
+    """Build `(canonical_key, part_suffix, is_lab)` for cautious cross-scheme & typo merging."""
+    cleaned = clean_subject_fragment(name).lower().replace("&", " and ")
+    cleaned = re.sub(r"[^a-z0-9\s]+", " ", cleaned)
+    cleaned = re.sub(r"\s+", " ", cleaned).strip()
+
+    part_tok = ""
+    m_part = _TRAILING_PART_RE.search(cleaned)
+    if m_part:
+        raw_part = m_part.group(1).lower()
+        part_tok = _PART_ROMAN_NORM.get(raw_part, raw_part)
+        cleaned = cleaned[: m_part.start()].strip()
+
+    is_lab = bool(re.search(r"\b(?:lab|laboratory|practical|workshop)\b", cleaned))
+
+    cleaned = re.sub(r"\bfundamentals?\s+of\s+communication(?:\s+engineering)?\b", "fundamentals of communication", cleaned)
+    cleaned = re.sub(r"\bengineering\s+thermodynamics\b", "thermodynamics", cleaned)
+    cleaned = re.sub(r"\bengineering\s+chemistry\b", "chemistry", cleaned)
+    cleaned = re.sub(r"\benvironment(?:al)?\s+education\b", "environmental education", cleaned)
+    cleaned = re.sub(r"\bengg\b", "engineering", cleaned)
+
+    tokens = [_singularize_word(t) for t in cleaned.split() if t and t not in _STOPWORDS_MERGE]
+    key = "".join(tokens)
+    return key, part_tok, is_lab
+
+
+def _merge_cross_scheme_buckets(
+    courses_grouped: dict[str, dict],
+    papers_by_course: dict[str, list[dict]],
+    syllabi_map: dict[str, ParsedSyllabus],
+) -> None:
+    """Merge cross-scheme (RCOEM vs NEP) and singular/plural/typo buckets within `(program_slug, is_fy)`."""
+    groups: dict[tuple[str, bool, str, bool], list[str]] = defaultdict(list)
+    sigs: dict[str, str] = {}
+    for cid, info in sorted(courses_grouped.items()):
+        is_fy = "fy" in info["dept_slugs"]
+        key, part_tok, is_lab = _cross_scheme_signature(info["course_name"])
+        if not key:
+            continue
+        sigs[cid] = key
+        groups[(info["program_slug"], is_fy, part_tok, is_lab)].append(cid)
+
+    for _grp_key, cids in sorted(groups.items()):
+        if len(cids) < 2:
+            continue
+        cids.sort(key=lambda c: _bucket_rank_key(c, courses_grouped, papers_by_course, syllabi_map))
+        kept: list[str] = []
+        for cid in cids:
+            if cid not in courses_grouped:
+                continue
+            key_c = sigs[cid]
+            depts_c = courses_grouped[cid]["dept_slugs"]
+            target_id = None
+            for k in kept:
+                key_k = sigs[k]
+                if key_c == key_k:
+                    target_id = k
+                    break
+                if (
+                    min(len(key_c), len(key_k)) >= 10
+                    and (depts_c & courses_grouped[k]["dept_slugs"])
+                    and SequenceMatcher(None, key_k, key_c).ratio() >= 0.93
+                ):
+                    target_id = k
+                    break
+            if target_id is None:
+                kept.append(cid)
+            else:
+                _merge_bucket_into(target_id, cid, courses_grouped, papers_by_course)
 
 
 def _resolve_bucket_display_name(
@@ -155,15 +328,77 @@ def _resolve_bucket_display_name(
     return info["course_name"]
 
 
+def _course_analytics_cache_key(
+    course_id: str,
+    resolved_items: list[dict],
+    syllabus: ParsedSyllabus | None,
+    config: PipelineConfig,
+) -> str:
+    paper_sigs = []
+    for item in sorted(resolved_items, key=lambda x: x["meta"]["paper_id"]):
+        meta = item["meta"]
+        pts = item["page_texts"]
+        if pts:
+            text_hash = hashlib.sha256("\n".join(pts).encode("utf-8")).hexdigest()[:16]
+        else:
+            text_hash = hashlib.sha256(
+                _dump_minified({"questions": item["rec"].get("questions", [])}).encode("utf-8")
+            ).hexdigest()[:16]
+        paper_sigs.append(
+            [meta["paper_id"], text_hash, meta.get("year"), meta.get("session", "Unknown"), meta.get("exam_type", "Unknown")]
+        )
+    syl_sig = syllabus.to_dict() if syllabus is not None else None
+    payload = {
+        "v": ANALYTICS_CACHE_VERSION,
+        "course_id": course_id,
+        "model": config.embedding_model,
+        "repeat": config.repeat_similarity_threshold,
+        "high": config.high_weightage_share,
+        "med": config.medium_weightage_share,
+        "syl": syl_sig,
+        "papers": paper_sigs,
+    }
+    return hashlib.sha256(_dump_minified(payload).encode("utf-8")).hexdigest()
+
+
+def _load_course_cache(cache_file: Path, expected_key: str) -> dict | None:
+    if not cache_file.is_file():
+        return None
+    try:
+        cached = json.loads(cache_file.read_text(encoding="utf-8"))
+        if cached.get("cache_key") == expected_key and "analytics" in cached and "questions" in cached:
+            return cached
+    except Exception:
+        return None
+    return None
+
+
+def _save_course_cache(cache_file: Path, payload: dict) -> None:
+    cache_file.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = cache_file.with_name(f".{cache_file.name}.tmp")
+    tmp_path.write_text(_dump_minified(payload), encoding="utf-8")
+    tmp_path.replace(cache_file)
+
+
+def _site_base_url(site_base_path: str) -> str:
+    clean_path = "/" + "/".join(seg for seg in (site_base_path or "/projects/1249/").split("/") if seg)
+    if clean_path != "/":
+        clean_path += "/"
+    return f"https://deveshbaderiya.github.io{clean_path}"
+
+
 def build_web_bundle(
     manifest: dict,
     config: PipelineConfig,
-    ocr_text_dir: Path | None = None,
+    cache_dir: Path | None = None,
 ) -> dict:
-    """Generate catalog.json, per-course JSONs, and Pagefind search HTML stubs."""
+    """Generate minified catalog.json, per-course shards, Pagefind stubs, SEO pages, and sitemap.xml."""
     records: dict[str, dict] = manifest.get("records", {})
     syllabi_map = load_parsed_syllabi(config.syllabi_parsed_dir)
+    needs_text_cache = any(rec.get("metadata") and not rec.get("page_texts") for rec in records.values())
+    text_cache = load_page_texts_map(config.state_dir / "texts") if needs_text_cache else {}
     backend = TextSimilarityBackend(model_name=config.embedding_model)
+    effective_cache_dir = cache_dir if cache_dir is not None else (config.state_dir / "catalog_cache")
 
     out_data_dir = config.web_data_dir
     out_courses_dir = out_data_dir / "courses"
@@ -177,6 +412,12 @@ def build_web_bundle(
         shutil.rmtree(stubs_dir)
     stubs_dir.mkdir(parents=True, exist_ok=True)
 
+    web_public_dir = out_data_dir.parent
+    seo_courses_dir = web_public_dir / "c"
+    if seo_courses_dir.exists():
+        shutil.rmtree(seo_courses_dir)
+    seo_courses_dir.mkdir(parents=True, exist_ok=True)
+
     courses_grouped: dict[str, dict] = {}
     papers_by_course: dict[str, list[dict]] = defaultdict(list)
 
@@ -189,70 +430,59 @@ def build_web_bundle(
         "exam_types": set(),
     }
 
-    for ftp_path, rec in sorted(records.items()):
-        meta = rec.get("metadata")
-        if not meta:
+    for _ftp_path, rec in sorted(records.items()):
+        meta_raw = rec.get("metadata")
+        if not meta_raw:
             continue
-        course_id = _canonical_course_id(meta, syllabi_map)
-        subject_slug = course_id.split("__")[-1]
-        dept_info = resolve_department(
-            meta["program_slug"],
-            meta.get("raw_branch") or meta.get("branch"),
-            meta.get("course_code"),
-        )
-        matched_syl = lookup_syllabus(
-            syllabi_map,
-            program_slug=meta["program_slug"],
-            dept_slug=dept_info.slug,
-            course_codes=[meta["course_code"]] if meta.get("course_code") else (),
-            subject_slug=subject_slug,
-        )
-        raw_clean_name = format_course_title(meta["course_name"])
-        if matched_syl and not is_placeholder_subject(matched_syl.course_name, meta.get("course_code")):
-            syl_clean = clean_subject_fragment(matched_syl.course_name) or matched_syl.course_name
-            display_name = format_course_title(syl_clean) if syl_clean.isupper() else syl_clean
-        else:
-            display_name = raw_clean_name
+        pid = meta_raw.get("paper_id") or ""
+        resolved = _resolve_paper_record(rec, syllabi_map, text_cache.get(pid))
+        course_id = resolved["course_id"]
+        dept_info: DeptInfo = resolved["dept_info"]
+
         bucket = courses_grouped.setdefault(
             course_id,
             {
                 "course_id": course_id,
-                "subject_slug": subject_slug,
-                "course_name": display_name,
-                "program": meta["program"],
-                "program_slug": meta["program_slug"],
+                "subject_slug": resolved["subject_slug"],
+                "course_name": resolved["display_name"],
+                "program": resolved["program"],
+                "program_slug": resolved["program_slug"],
                 "dept_slugs": set(),
                 "branches": set(),
                 "semesters": set(),
                 "course_codes": set(),
                 "years": set(),
                 "title_counts": Counter(),
+                "syllabus": resolved["matched_syl"],
             },
         )
-        bucket["title_counts"][raw_clean_name] += 1
+        bucket["title_counts"][resolved["raw_clean_name"]] += 1
         branch_label = dept_info.ui_label
         bucket["dept_slugs"].add(dept_info.slug)
         bucket["branches"].add(branch_label)
-        if meta.get("semester"):
-            bucket["semesters"].add(meta["semester"])
-            facets["semesters"].add(meta["semester"])
-        if meta.get("course_code"):
-            bucket["course_codes"].add(meta["course_code"])
+        if resolved["semester"]:
+            bucket["semesters"].add(resolved["semester"])
+            facets["semesters"].add(resolved["semester"])
+        if resolved["course_code"]:
+            bucket["course_codes"].add(resolved["course_code"])
+        meta = resolved["meta"]
         if meta.get("year"):
             bucket["years"].add(meta["year"])
             facets["years"].add(meta["year"])
 
-        facets["programs"].add(meta["program"])
+        facets["programs"].add(resolved["program"])
         facets["branches"].add(branch_label)
         if meta.get("session") and meta["session"] != "Unknown":
             facets["sessions"].add(meta["session"])
         if meta.get("exam_type") and meta["exam_type"] != "Unknown":
             facets["exam_types"].add(meta["exam_type"])
 
-        papers_by_course[course_id].append(rec)
+        papers_by_course[course_id].append(resolved)
 
     _merge_similar_code_buckets(courses_grouped, papers_by_course, syllabi_map)
+    _merge_cross_scheme_buckets(courses_grouped, papers_by_course, syllabi_map)
 
+    base_url = _site_base_url(config.site_base_path)
     catalog_courses: list[dict] = []
 
     for course_id, info in sorted(courses_grouped.items()):
@@ -280,51 +510,76 @@ def build_web_bundle(
             "course_name": final_course_name,
         }
 
+        resolved_items = papers_by_course[course_id]
+        cache_key = _course_analytics_cache_key(course_id, resolved_items, syllabus, config)
+        cache_file = effective_cache_dir / f"{course_id}.json"
+        cached = _load_course_cache(cache_file, cache_key)
+
         raw_questions: list[ExtractedQuestion] = []
+        paper_q_counts: dict[str, int] = {}
+
+        if cached is not None:
+            analytics = cached["analytics"]
+            paper_q_counts = cached.get("paper_question_counts", {})
+            for q_dict in cached["questions"]:
+                raw_questions.append(ExtractedQuestion(**{**q_dict, "course_id": course_id}))
+        else:
+            for item in resolved_items:
+                meta = item["meta"]
+                page_texts = item["page_texts"]
+                if page_texts:
+                    q_objs = split_questions(
+                        page_texts=page_texts,
+                        paper_id=meta["paper_id"],
+                        course_id=course_id,
+                        year=meta.get("year"),
+                        session=meta.get("session", "Unknown"),
+                        exam_type=meta.get("exam_type", "Unknown"),
+                    )
+                else:
+                    extracted = item["rec"].get("questions", [])
+                    q_objs = [
+                        ExtractedQuestion(**{**q, "course_id": course_id})
+                        for q in extracted
+                        if not is_boilerplate_question(q.get("text", ""))
+                    ]
+                paper_q_counts[meta["paper_id"]] = len(q_objs)
+                raw_questions.extend(q_objs)
+
+            analytics = analyze_course_questions(
+                questions=raw_questions,
+                syllabus=syllabus,
+                backend=backend,
+                repeat_threshold=config.repeat_similarity_threshold,
+                high_weightage_share=config.high_weightage_share,
+                medium_weightage_share=config.medium_weightage_share,
+            )
+            _save_course_cache(
+                cache_file,
+                {
+                    "cache_key": cache_key,
+                    "analytics": analytics,
+                    "paper_question_counts": paper_q_counts,
+                    "questions": [{k: v for k, v in q.to_dict().items() if k != "course_id"} for q in raw_questions],
+                },
+            )
+
         paper_entries: list[dict] = []
-
-        for rec in papers_by_course[course_id]:
-            meta = rec["metadata"]
-            page_texts: list[str] = rec.get("page_texts", [])
-            if not page_texts and ocr_text_dir is not None:
-                text_file = ocr_text_dir / f"{meta['paper_id']}.json"
-                if text_file.exists():
-                    page_texts = json.loads(text_file.read_text(encoding="utf-8")).get("page_texts", [])
-
-            extracted = rec.get("questions", [])
-            if extracted:
-                q_objs = [ExtractedQuestion(**q) for q in extracted]
-            elif page_texts:
-                from .question_ai import split_questions
-
-                q_objs = split_questions(
-                    page_texts=page_texts,
-                    paper_id=meta["paper_id"],
-                    course_id=course_id,
-                    year=meta.get("year"),
-                    session=meta.get("session", "Unknown"),
-                    exam_type=meta.get("exam_type", "Unknown"),
-                )
-            else:
-                q_objs = []
-
-            raw_questions.extend(q_objs)
-            branch_label = resolve_department(
-                meta["program_slug"],
-                meta.get("raw_branch") or meta.get("branch"),
-                meta.get("course_code"),
-            ).ui_label
+        for item in resolved_items:
+            rec = item["rec"]
+            meta = item["meta"]
+            page_texts = item["page_texts"]
             pdf_url = rec.get("release_url") or ""
             asset_filename = meta.get("release_asset_name") or (pdf_url.rsplit("/", 1)[-1] if pdf_url else "")
             paper_entries.append(
                 {
                     "paper_id": meta["paper_id"],
                     "ftp_path": meta["ftp_path"],
-                    "course_code": meta.get("course_code"),
-                    "course_name": meta["course_name"],
-                    "program": meta["program"],
-                    "branch": branch_label,
-                    "semester": meta.get("semester"),
+                    "course_code": item["course_code"],
+                    "course_name": item["raw_clean_name"],
+                    "program": item["program"],
+                    "branch": item["dept_info"].ui_label,
+                    "semester": item["semester"],
                     "exam_type": meta.get("exam_type", "Unknown"),
                     "session": meta.get("session", "Unknown"),
                     "year": meta.get("year"),
@@ -336,20 +591,12 @@ def build_web_bundle(
                     "chars_per_page": rec.get("chars_per_page", 0),
                     "low_confidence": rec.get("low_confidence", False),
                     "full_text_excerpt": "\n".join(page_texts)[:4000],
-                    "question_count": len(q_objs),
+                    "question_count": paper_q_counts.get(meta["paper_id"], 0),
                 }
             )
 
-        analytics = analyze_course_questions(
-            questions=raw_questions,
-            syllabus=syllabus,
-            backend=backend,
-            repeat_threshold=config.repeat_similarity_threshold,
-            high_weightage_share=config.high_weightage_share,
-            medium_weightage_share=config.medium_weightage_share,
-        )
-
         high_units = [u["unit_number"] for u in analytics["unit_stats"] if u["weightage_tier"] == "High"]
+        serialized_questions = [{k: v for k, v in q.to_dict().items() if k != "course_id"} for q in raw_questions]
 
         course_detail = {
             **info_serialized,
@@ -360,12 +607,21 @@ def build_web_bundle(
             "unit_stats": analytics["unit_stats"],
             "repeated_clusters": analytics["repeated_clusters"],
             "papers": sorted(paper_entries, key=lambda p: (-(p["year"] or 0), p["session"], p["exam_type"])),
-            "questions": [q.to_dict() for q in raw_questions],
+            "questions": serialized_questions,
         }
         (out_courses_dir / f"{course_id}.json").write_text(
-            json.dumps(course_detail, indent=2),
+            _dump_minified(course_detail),
             encoding="utf-8",
         )
+
+        trimmed_topics = sorted(
+            {
+                t[:80]
+                for u in (syllabus.units if syllabus else [])
+                for t in u.topics
+                if t and len(t) >= 3
+            }
+        )[:12]
 
         catalog_courses.append(
             {
@@ -375,19 +631,18 @@ def build_web_bundle(
                 "has_syllabus": syllabus is not None,
                 "high_weightage_units": high_units,
                 "repeated_cluster_count": len(analytics["repeated_clusters"]),
-                "topics": sorted(
-                    {
-                        t
-                        for u in (syllabus.units if syllabus else [])
-                        for t in u.topics
-                    }
-                )[:40],
+                "topics": trimmed_topics,
             }
         )
 
-        # Write static HTML stub for Pagefind full-text indexing (every OCR word + question searchable)
-        stub_html = _render_pagefind_stub(course_detail)
-        (stubs_dir / f"{course_id}.html").write_text(stub_html, encoding="utf-8")
+        (stubs_dir / f"{course_id}.html").write_text(_render_pagefind_stub(course_detail), encoding="utf-8")
+
+        course_seo_dir = seo_courses_dir / course_id
+        course_seo_dir.mkdir(parents=True, exist_ok=True)
+        (course_seo_dir / "index.html").write_text(
+            _render_course_seo_html(course_detail, base_url),
+            encoding="utf-8",
+        )
 
     if not catalog_courses:
         (stubs_dir / "welcome.html").write_text(
@@ -413,33 +668,118 @@ def build_web_bundle(
         },
         "courses": catalog_courses,
     }
-    (out_data_dir / "catalog.json").write_text(json.dumps(catalog, indent=2), encoding="utf-8")
+    (out_data_dir / "catalog.json").write_text(_dump_minified(catalog), encoding="utf-8")
+    (web_public_dir / "sitemap.xml").write_text(
+        _render_sitemap_xml([c["course_id"] for c in catalog_courses], base_url),
+        encoding="utf-8",
+    )
     return catalog
 
 
 def _render_pagefind_stub(course_detail: dict) -> str:
+    cid = html.escape(course_detail["course_id"])
+    program = html.escape(course_detail["program"])
     title = html.escape(f"{course_detail['course_name']} ({course_detail['program']})")
     codes = html.escape(" ".join(course_detail.get("course_codes", [])))
-    branches = html.escape(", ".join(course_detail.get("branches", [])))
+    branches_list = course_detail.get("branches", [])
+    semesters_list = course_detail.get("semesters", [])
+    branches = html.escape(", ".join(branches_list))
+    semesters = html.escape(", ".join(str(s) for s in semesters_list))
     years = html.escape(" ".join(str(y) for y in course_detail.get("years", [])))
+
+    filter_spans = [f"<span data-pagefind-filter='program:{program}'></span>"]
+    for b in branches_list:
+        filter_spans.append(f"<span data-pagefind-filter='branch:{html.escape(str(b))}'></span>")
+    for s in semesters_list:
+        filter_spans.append(f"<span data-pagefind-filter='semester:{html.escape(str(s))}'></span>")
+
+    syllabus = course_detail.get("syllabus")
+    syl_blocks = []
+    if syllabus:
+        for u in syllabus.get("units", []):
+            utitle = html.escape(u.get("title") or "")
+            topics = html.escape("; ".join(u.get("topics", [])))
+            syl_blocks.append(f"<p>{utitle}: {topics}</p>")
+
+    questions = course_detail.get("questions", [])
     q_blocks = []
-    for q in course_detail.get("questions", []):
+    for q in questions:
         topic = html.escape(q.get("topic") or "")
         q_blocks.append(f"<p>{html.escape(q['label'])} {topic}: {html.escape(q['text'])}</p>")
+
+    # Emit raw OCR excerpts only when extracted questions are empty to preserve search coverage without ranking noise
     paper_blocks = []
-    for p in course_detail.get("papers", []):
-        paper_blocks.append(
-            f"<section><h2>{html.escape(str(p.get('year') or ''))} {html.escape(p.get('session', ''))} "
-            f"{html.escape(p.get('exam_type', ''))}</h2><pre>{html.escape(p.get('full_text_excerpt', ''))}</pre></section>"
-        )
+    if not questions:
+        for p in course_detail.get("papers", []):
+            excerpt = html.escape(p.get("full_text_excerpt", ""))
+            if excerpt:
+                paper_blocks.append(
+                    f"<section><h2>{html.escape(str(p.get('year') or ''))} {html.escape(p.get('session', ''))} "
+                    f"{html.escape(p.get('exam_type', ''))}</h2><pre>{excerpt}</pre></section>"
+                )
 
     return (
         "<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'>"
+        f"<meta name='course_id' content='{cid}'>"
         f"<title>{title}</title></head><body><main data-pagefind-body>"
-        f"<h1 data-pagefind-meta='title'>{title}</h1>"
-        f"<span data-pagefind-meta='course_id:{html.escape(course_detail['course_id'])}'></span>"
-        f"<p>Codes: {codes} | Branches: {branches} | Years: {years}</p>"
-        + "".join(q_blocks)
-        + "".join(paper_blocks)
+        f"<span data-pagefind-meta='course_id:{cid}'></span>"
+        + "".join(filter_spans)
+        + f"<div data-pagefind-weight='10'><h1 data-pagefind-meta='title'>{title}</h1>"
+        + (f"<p>Codes: {codes}</p>" if codes else "")
+        + "</div>"
+        + f"<p data-pagefind-weight='6'>Program: {program} | Branches: {branches} | Semesters: {semesters} | Years: {years}</p>"
+        + (f"<section data-pagefind-weight='4'>{''.join(syl_blocks)}</section>" if syl_blocks else "")
+        + (f"<section data-pagefind-weight='1.5'>{''.join(q_blocks)}</section>" if q_blocks else "")
+        + (f"<section data-pagefind-weight='0.8'>{''.join(paper_blocks)}</section>" if paper_blocks else "")
         + "</main></body></html>"
+    )
+
+
+def _render_course_seo_html(course_detail: dict, base_url: str) -> str:
+    cid = course_detail["course_id"]
+    cid_esc = html.escape(cid)
+    cname = course_detail["course_name"]
+    prog = course_detail["program"]
+    title = html.escape(f"{cname} ({prog}) — RBU & RCOEM PYQ Archive")
+    branches = ", ".join(course_detail.get("branches", []))
+    codes = ", ".join(course_detail.get("course_codes", []))
+    desc_parts = [
+        f"{course_detail['paper_count']} PYQ papers",
+        f"{course_detail['question_count']} extracted questions",
+    ]
+    if branches:
+        desc_parts.append(f"Branches: {branches}")
+    if codes:
+        desc_parts.append(f"Codes: {codes}")
+    desc = html.escape(f"{cname} ({prog}) previous year question papers, syllabus & repeat clusters. " + " | ".join(desc_parts) + ".")
+    canonical = html.escape(f"{base_url}?c={cid}")
+    redirect_rel = html.escape(f"../../?c={cid}")
+    js_cid = json.dumps(cid)
+
+    return (
+        "<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'>"
+        f"<title>{title}</title>"
+        f"<meta name='description' content='{desc}'>"
+        f"<meta property='og:type' content='website'>"
+        f"<meta property='og:title' content='{title}'>"
+        f"<meta property='og:description' content='{desc}'>"
+        f"<meta property='og:url' content='{canonical}'>"
+        f"<link rel='canonical' href='{canonical}'>"
+        f"<meta http-equiv='refresh' content='0; url={redirect_rel}'>"
+        f"<script>window.location.replace('../../?c=' + encodeURIComponent({js_cid}));</script>"
+        "</head><body data-pagefind-ignore>"
+        f"<p>Redirecting to <a href='{redirect_rel}' data-course='{cid_esc}'>{title}</a>...</p>"
+        "</body></html>"
+    )
+
+
+def _render_sitemap_xml(course_ids: list[str], base_url: str) -> str:
+    urls = [f"<url><loc>{html.escape(base_url)}</loc></url>"]
+    for cid in course_ids:
+        urls.append(f"<url><loc>{html.escape(f'{base_url}c/{cid}/')}</loc></url>")
+    return (
+        "<?xml version='1.0' encoding='UTF-8'?>"
+        "<urlset xmlns='http://www.sitemaps.org/schemas/sitemap/0.9'>"
+        + "".join(urls)
+        + "</urlset>"
     )
