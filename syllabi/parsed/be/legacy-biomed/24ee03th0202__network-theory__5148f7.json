@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Node and mesh analysis, matrix approach of networks containing voltage sources, current sources,",
+      "title": "Node and mesh analysis, matrix approach of networks containing voltage sources, current sources",
       "hours": null,
       "topics": [
         "reactance",

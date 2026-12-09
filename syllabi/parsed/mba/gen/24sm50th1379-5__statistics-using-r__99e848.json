@@ -14,13 +14,13 @@
         "Variables",
         "and Data Types",
         "In-built Functions and Installing Packages",
-        "Importing and Exporting Data (CSV, Excel, JSON, SQL"
+        "Importing and Exporting Data (CSV, Excel, JSON, SQL)"
       ],
       "raw_text": "R, R Sessions and Functions, Basic Math operations, Variables, and Data Types, In-built Functions and Installing Packages. Importing and Exporting Data (CSV, Excel, JSON, SQL)"
     },
     {
       "unit_number": 2,
-      "title": "Data Structures in R: Vectors: Logical, Character, Numeric, Integer, Complex, Raw,",
+      "title": "Data Structures in R: Vectors: Logical, Character, Numeric, Integer, Complex, Raw",
       "hours": null,
       "topics": [
         "Relational Operators and Logical Operations",
@@ -37,8 +37,8 @@
       "hours": null,
       "topics": [
         "Hypothesis",
-        "Parametric Tests: t-Test (One-sample, Two-sample, Paired",
-        "ANOVA (One-way, Two- way",
+        "Parametric Tests: t-Test (One-sample, Two-sample, Paired)",
+        "ANOVA (One-way, Two- way)",
         "Non-Parametric Tests: Chi-Square Test",
         "Mann-Whitney U Test",
         "Kruskal-Wallis Test",
@@ -67,7 +67,7 @@
         "Boxplots",
         "Scatter Plots",
         "Density Plots",
-        "Correlation and Regression (Simple and Multiple Linear Regression"
+        "Correlation and Regression (Simple and Multiple Linear Regression)"
       ],
       "raw_text": "Visualizing Distributions in R, Central Limit Theorem and Sampling DistributionHistograms, Boxplots, Scatter Plots, Density Plots, Correlation and Regression (Simple and Multiple Linear Regression)"
     }

@@ -47,16 +47,9 @@
       "topics": [
         "Checkpoints and recovery protocols Parallel Database Systems- Architecture and models (shared-nothing, shared-disk)- Intra-query and inter-query parallelism- Parallel join",
         "partitioning",
-        "load balancing LAB SYLLABUS Minimum 8 practicals and assignments based on but not limited to the following topics",
-        "Basic SQL Refresher ,Review of SQL DDL, DML, and simple queries",
-        "Horizontal and Vertical Fragmentation",
-        "Data Replication",
-        "Distributed Query Processing",
-        "Query Optimization",
-        "Parallel Query Execution (Simulation",
-        "Use of MongoDB for Partitioning"
+        "load balancing"
       ],
-      "raw_text": "Checkpoints and recovery protocols Parallel Database Systems- Architecture and models (shared-nothing, shared-disk)- Intra-query and inter-query parallelism- Parallel join, partitioning, load balancing LAB SYLLABUS Minimum 8 practicals and assignments based on but not limited to the following topics: \u25cf Basic SQL Refresher ,Review of SQL DDL, DML, and simple queries. \u25cf Horizontal and Vertical Fragmentation. \u25cf Data Replication. \u25cf Data Replication. \u25cf Distributed Query Processing. \u25cf Query Optimization \u25cf Parallel Query Execution (Simulation). \u25cf Use of MongoDB for Partitioning"
+      "raw_text": "Checkpoints and recovery protocols Parallel Database Systems- Architecture and models (shared-nothing, shared-disk)- Intra-query and inter-query parallelism- Parallel join, partitioning, load balancing"
     }
   ],
   "program": "BCA",

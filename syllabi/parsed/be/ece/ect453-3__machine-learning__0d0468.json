@@ -24,14 +24,13 @@
         "Bar Charts, Line Charts, Scatterplots",
         "Working with data: Reading Files",
         "Scraping the Web",
-        "Using APIs (Example: Using the Twitter APIs",
+        "Using APIs (Example: Using the Twitter APIs)",
         "Cleaning and Munging",
         "Manipulating Data",
         "Rescaling",
-        "Dimensionality Reduction. 133",
-        "P a g e"
+        "Dimensionality Reduction"
       ],
-      "raw_text": "Bar Charts, Line Charts, Scatterplots. Working with data: Reading Files, Scraping the Web, Using APIs (Example: Using the Twitter APIs), Cleaning and Munging, Manipulating Data, Rescaling, Dimensionality Reduction. 133 | P a g e"
+      "raw_text": "Bar Charts, Line Charts, Scatterplots. Working with data: Reading Files, Scraping the Web, Using APIs (Example: Using the Twitter APIs), Cleaning and Munging, Manipulating Data, Rescaling, Dimensionality Reduction."
     },
     {
       "unit_number": 3,
@@ -52,7 +51,7 @@
       "hours": null,
       "topics": [
         "regression",
-        "support vector machines (SVM",
+        "support vector machines (SVM)",
         "decision trees",
         "and random forest and their classification Errors"
       ],
@@ -73,7 +72,7 @@
     },
     {
       "unit_number": 6,
-      "title": "Case Studies of Machine Learning Application: Weather forecasting, Stock market prediction,",
+      "title": "Case Studies of Machine Learning Application: Weather forecasting, Stock market prediction",
       "hours": null,
       "topics": [
         "Object Detection and recognition, Real Time Applications"

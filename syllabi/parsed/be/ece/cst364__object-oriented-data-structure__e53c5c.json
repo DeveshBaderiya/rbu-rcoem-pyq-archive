@@ -48,10 +48,9 @@
         "run time polymorphism",
         "abstract class",
         "interface",
-        "implementation of interface. 102",
-        "P a g e"
+        "implementation of interface"
       ],
-      "raw_text": "Polymorphism. Inheritance: methods of derivation, super and final keyword, run time polymorphism, abstract class, interface, implementation of interface. 102 | P a g e"
+      "raw_text": "Polymorphism. Inheritance: methods of derivation, super and final keyword, run time polymorphism, abstract class, interface, implementation of interface."
     },
     {
       "unit_number": 4,
@@ -62,7 +61,7 @@
         "Algorithm",
         "Time and Space Complexity",
         "Asymptotic notations: Big-Oh Notation",
-        "Abstract Data Types (ADT",
+        "Abstract Data Types (ADT)",
         "Arrays: Definition",
         "Single & Multidimensional arrays",
         "representations \u2013 row-major and column-major",

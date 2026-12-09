@@ -9,7 +9,7 @@
       "title": "Introduction, Classification of manufacturing processes, kinds of production, computers in",
       "hours": null,
       "topics": [
-        "manufacturing, selection of manufacturing process.(3"
+        "manufacturing, selection of manufacturing process.(3)"
       ],
       "raw_text": "manufacturing, selection of manufacturing process.(3)"
     },
@@ -17,7 +17,9 @@
       "unit_number": 2,
       "title": "Engineering materials and their properties, importance of heat treatment. (5)",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Engineering materials and their properties, importance of heat treatment. (5)"
+      ],
       "raw_text": ""
     },
     {
@@ -25,7 +27,7 @@
       "title": "Primary manufacturing processes. Introduction to casting, forming ,Rolling ,forging, extrusion and",
       "hours": null,
       "topics": [
-        "sheet metal working processes, processing of plastics.(8"
+        "sheet metal working processes, processing of plastics.(8)"
       ],
       "raw_text": "sheet metal working processes, processing of plastics.(8)"
     },
@@ -34,21 +36,20 @@
       "title": "Fabrication processes, classification of welding processes, Soldering, brazing and advanced welding",
       "hours": null,
       "topics": [
-        "processes. (6"
+        "processes. (6)"
       ],
       "raw_text": "processes. (6)"
     },
     {
       "unit_number": 5,
-      "title": "Metal cutting, Single and multi-point cutting tools, Cutting tool materials, Tool life, Cutting fluids,",
+      "title": "Metal cutting, Single and multi-point cutting tools, Cutting tool materials, Tool life, Cutting fluids",
       "hours": null,
       "topics": [
         "Types of machine tools",
         "Turning",
         "Drilling",
         "Milling and finishing processes",
-        "(8) 250 Programme Scheme & Syllabi B",
-        "Tech. (Mechanical Engineering"
+        "(8) 250 Programme Scheme & Syllabi"
       ],
       "raw_text": "Types of machine tools, Turning, Drilling, Milling and finishing processes, (8) 250 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
     },
@@ -59,11 +60,11 @@
       "topics": [
         "Abrasive Jet Machining",
         "Electrical Discharge Machining",
-        "Electro-chemical machining (ECM",
-        "Laser Beam Machining (LBM",
+        "Electro-chemical machining (ECM)",
+        "Laser Beam Machining (LBM)",
         "Electron Beam Machining Introduction to CNC",
         "FMS",
-        "GT and CIMS. (10"
+        "GT and CIMS. (10)"
       ],
       "raw_text": "Abrasive Jet Machining, Electrical Discharge Machining, Electro-chemical machining (ECM), Laser Beam Machining (LBM), Electron Beam Machining Introduction to CNC, FMS, GT and CIMS. (10)"
     }

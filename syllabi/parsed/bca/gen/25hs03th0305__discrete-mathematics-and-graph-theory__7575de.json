@@ -6,8 +6,8 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "( 6 Lectures)",
-      "hours": null,
+      "title": "Sets : Sets and their representation",
+      "hours": 6,
       "topics": [
         "Sets : Sets and their representation",
         "types of sets",
@@ -18,14 +18,14 @@
     },
     {
       "unit_number": 2,
-      "title": "( 9 Lectures)",
-      "hours": null,
+      "title": "Relation and functions: Cartesian product",
+      "hours": 9,
       "topics": [
         "Relation and functions: Cartesian product",
         "Relations",
         "Graph of relations",
         "type of Relations",
-        "(equivalence, compatible",
+        "(equivalence, compatible )",
         "functions",
         "bijective",
         "injective",
@@ -37,15 +37,15 @@
     },
     {
       "unit_number": 3,
-      "title": "( 9 Lectures)",
-      "hours": null,
+      "title": "Logic: Statements",
+      "hours": 9,
       "topics": [
         "Logic: Statements",
         "proposition",
         "negation",
         "conjuction",
         "disjunction",
-        "conditional( converse, inverse, contrapositive",
+        "conditional( converse, inverse, contrapositive)",
         "bi-conditional",
         "tautology",
         "contingency and contradiction"
@@ -54,13 +54,13 @@
     },
     {
       "unit_number": 4,
-      "title": "( 8 Lectures)",
-      "hours": null,
+      "title": "Graph Theory: Definition of Graphs",
+      "hours": 8,
       "topics": [
         "Graph Theory: Definition of Graphs",
         "directed and undirected graph",
         "simple and multi graph",
-        "degree of vertex(indegree, outdegree",
+        "degree of vertex(indegree, outdegree)",
         "types of graphs",
         "matrix representation of graphs",
         "isomorphism of graphs"
@@ -69,8 +69,8 @@
     },
     {
       "unit_number": 5,
-      "title": "( 7 Lectures)",
-      "hours": null,
+      "title": "Algebraic structures: Binary operations",
+      "hours": 7,
       "topics": [
         "Algebraic structures: Binary operations",
         "algebraic structure",

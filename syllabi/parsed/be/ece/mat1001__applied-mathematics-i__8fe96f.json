@@ -39,11 +39,9 @@
         "Curve fitting by the method of least squares- fitting of straight lines",
         "second degree parabolas and more general curves",
         "correlation and regression \u2013 Rank correlation",
-        "Multiple regression and correlation and its application in Engineering",
-        "Scheme and Syllabus Electronics and Communication Engineering (w.e.f",
-        "AY 2023-24) Page 19"
+        "Multiple regression and correlation and its application in Engineering. 19"
       ],
-      "raw_text": "Curve fitting by the method of least squares- fitting of straight lines, second degree parabolas and more general curves, correlation and regression \u2013 Rank correlation, Multiple regression and correlation and its application in Engineering. Scheme and Syllabus Electronics and Communication Engineering (w.e.f. AY 2023-24) Page 19"
+      "raw_text": "Curve fitting by the method of least squares- fitting of straight lines, second degree parabolas and more general curves, correlation and regression \u2013 Rank correlation, Multiple regression and correlation and its application in Engineering. Scheme and Syllabus Electronics and Communication Engineering (w.e.f. AY 2023-24) 19"
     },
     {
       "unit_number": 4,
@@ -51,7 +49,7 @@
       "hours": 10,
       "topics": [
         "Taylor\u201fs and Maclaurin\u201fs series expansions",
-        "radius of curvature (Cartesian form",
+        "radius of curvature (Cartesian form)",
         "evolutes and involutes",
         "Limit and continuity of functions of several variables and their partial derivatives",
         "Euler\u201fs Theorem",
@@ -66,8 +64,8 @@
     },
     {
       "unit_number": 5,
-      "title": "Probability: (8 hours)(For All Branches except Mechanical Branch)",
-      "hours": null,
+      "title": "Probability: (For All Branches except Mechanical Branch)",
+      "hours": 8,
       "topics": [
         "Probability spaces",
         "conditional probability",
@@ -83,8 +81,8 @@
     },
     {
       "unit_number": 5,
-      "title": "Numerical Integration (8 hours) (Only for Mechanical Branch)",
-      "hours": null,
+      "title": "Numerical Integration (Only for Mechanical Branch)",
+      "hours": 8,
       "topics": [
         "Simpson\u201fs 1/3rd rule, 3/8th rule, Trapezoidal rule, Gauss-Legendre Quadrature"
       ],

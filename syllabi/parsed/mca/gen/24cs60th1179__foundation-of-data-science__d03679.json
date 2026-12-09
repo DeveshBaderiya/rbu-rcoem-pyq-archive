@@ -44,7 +44,7 @@
       "title": "Basic Machine Learning Algorithms: Linear Regression- Logistic Regression \u2013 Classifiers",
       "hours": null,
       "topics": [
-        "\u2013 k-Nearest Neighbors (k-NN",
+        "\u2013 k-Nearest Neighbors (k-NN)",
         "k-means -Decision tree \u2013 Naive Bayes- Ensemble Methods \u2013 Random Forest",
         "Feature Generation and Feature Selection \u2013 Feature Selection algorithms \u2013 Filters",
         "Wrappers",
@@ -59,7 +59,7 @@
       "hours": null,
       "topics": [
         "agglomerative clustering",
-        "k-means (Lloyd\u2019s algorithm",
+        "k-means (Lloyd\u2019s algorithm)",
         "\u2013 DBSCAN \u2013 Relative merits of each method \u2013 clustering tendency and quality"
       ],
       "raw_text": "agglomerative clustering, k-means (Lloyd\u2019s algorithm), \u2013 DBSCAN \u2013 Relative merits of each method \u2013 clustering tendency and quality."

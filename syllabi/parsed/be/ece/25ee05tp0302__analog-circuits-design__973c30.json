@@ -28,7 +28,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Precision rectifiers, sinusoidal oscillators:RC phase shift, Wein bridge, Quadrature oscillator,",
+      "title": "Precision rectifiers, sinusoidal oscillators:RC phase shift, Wein bridge, Quadrature oscillator",
       "hours": null,
       "topics": [
         "with frequency and amplitude stabilization",
@@ -39,7 +39,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Op-amp\u201fs non-Linear applications: Clipper, clamper, comparator, zero crossing detector,",
+      "title": "Op-amp\u201fs non-Linear applications: Clipper, clamper, comparator, zero crossing detector",
       "hours": null,
       "topics": [
         "Schmitt trigger circuits",
@@ -47,12 +47,9 @@
         "sample and hold circuits",
         "D/A converter: Binary weighted resistor type and R-2R ladder",
         "A/D converter: The parallel comparator (Flash) type",
-        "Successive approximation converter",
-        "Scheme and Syllabus B",
-        "Tech",
-        "Electronics and Communication Engineering (RBU) Page 84"
+        "Successive approximation converter. 84"
       ],
-      "raw_text": "Schmitt trigger circuits, Triangular wave generator, sample and hold circuits, D/A converter: Binary weighted resistor type and R-2R ladder, A/D converter: The parallel comparator (Flash) type, Successive approximation converter. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 84"
+      "raw_text": "Schmitt trigger circuits, Triangular wave generator, sample and hold circuits, D/A converter: Binary weighted resistor type and R-2R ladder, A/D converter: The parallel comparator (Flash) type, Successive approximation converter. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 84"
     },
     {
       "unit_number": 5,

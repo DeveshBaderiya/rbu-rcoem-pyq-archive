@@ -25,7 +25,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Message Integrity and Authentication: Requirements of Hash functions and MAC,",
+      "title": "Message Integrity and Authentication: Requirements of Hash functions and MAC",
       "hours": null,
       "topics": [
         "Algorithms: MD5, SHA-1, Whirlpool, HMAC",

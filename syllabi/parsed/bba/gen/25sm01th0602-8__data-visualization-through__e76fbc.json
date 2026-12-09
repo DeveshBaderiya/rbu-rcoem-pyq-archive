@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Get started with Power BI: Understanding the fundamentals of Power BI,",
+      "title": "Get started with Power BI: Understanding the fundamentals of Power BI",
       "hours": null,
       "topics": [
         "Exploring the Power BI ecosystem: Desktop",
@@ -58,7 +58,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Power BI Service and Collaboration: Publishing reports to the Power BI service,",
+      "title": "Power BI Service and Collaboration: Publishing reports to the Power BI service",
       "hours": null,
       "topics": [
         "Creating and sharing dashboards",

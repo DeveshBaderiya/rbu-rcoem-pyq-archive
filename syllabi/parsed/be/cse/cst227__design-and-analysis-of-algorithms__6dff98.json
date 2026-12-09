@@ -28,7 +28,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Greedy method \u2013 basic strategy, fractional knapsack problem, Minimum cost spanning trees,",
+      "title": "Greedy method \u2013 basic strategy, fractional knapsack problem, Minimum cost spanning trees",
       "hours": null,
       "topics": [
         "Huffman Coding",
@@ -39,17 +39,16 @@
     },
     {
       "unit_number": 4,
-      "title": "Dynamic Programming -basic strategy, Bellmen ford algorithm, all pairs shortest path,",
+      "title": "Dynamic Programming -basic strategy, Bellmen ford algorithm, all pairs shortest path",
       "hours": null,
       "topics": [
         "multistage graphs",
         "optimal binary search trees",
         "traveling salesman problem",
         "String Editing",
-        "Longest Common Subsequence problem and its variations. 58",
-        "P a g e"
+        "Longest Common Subsequence problem and its variations"
       ],
-      "raw_text": "multistage graphs, optimal binary search trees, traveling salesman problem, String Editing, Longest Common Subsequence problem and its variations. 58 | P a g e"
+      "raw_text": "multistage graphs, optimal binary search trees, traveling salesman problem, String Editing, Longest Common Subsequence problem and its variations."
     },
     {
       "unit_number": 5,

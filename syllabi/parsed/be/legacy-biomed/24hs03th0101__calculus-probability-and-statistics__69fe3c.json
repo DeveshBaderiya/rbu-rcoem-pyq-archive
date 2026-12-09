@@ -6,8 +6,8 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "First order ordinary differential equations(7 hours) :Exact, linear and Bernoulli\u2019s equations, Euler\u2019s equations,",
-      "hours": null,
+      "title": "First order ordinary differential equations :Exact, linear and Bernoulli\u2019s equations, Euler\u2019s equations",
+      "hours": 7,
       "topics": [
         "Equations not of first degree: equations solvable for p",
         "equations solvable for y",
@@ -46,7 +46,7 @@
       "hours": 10,
       "topics": [
         "Taylor\u2019s and Maclaurin\u2019s series expansions",
-        "radius of curvature (Cartesian form",
+        "radius of curvature (Cartesian form)",
         "evolutes and involutes",
         "Limit and continuity of functions of several variables and their partial derivatives",
         "Euler\u2019s Theorem",

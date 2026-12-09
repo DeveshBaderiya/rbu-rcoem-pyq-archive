@@ -40,7 +40,7 @@
         "Probability Distributions",
         "Regression & Predictive Modeling",
         "Hypothesis Testing",
-        "Data Visualization (for statistical interpretation"
+        "Data Visualization (for statistical interpretation)"
       ],
       "raw_text": "Statistics, Inferential Statistics, Probability Distributions, Regression & Predictive Modeling, Hypothesis Testing, Data Visualization (for statistical interpretation)"
     },
@@ -62,7 +62,7 @@
       "title": "Interactive dashboards in python: Dash (by Plotly), Streamlit, Voila + Jupyter",
       "hours": null,
       "topics": [
-        "Widgets, Panel (from HoloViz), Plotly (for Interactive Graphs"
+        "Widgets, Panel (from HoloViz), Plotly (for Interactive Graphs)"
       ],
       "raw_text": "Widgets, Panel (from HoloViz), Plotly (for Interactive Graphs)"
     }

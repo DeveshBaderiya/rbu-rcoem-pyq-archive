@@ -10,7 +10,7 @@
       "hours": null,
       "topics": [
         "equation, Bernoulli's equation",
-        "Applications of Bernoulli's equation Venturimeter, Orifice, Pitot tube. (Numericals"
+        "Applications of Bernoulli's equation Venturimeter, Orifice, Pitot tube. (Numericals)"
       ],
       "raw_text": "equation, Bernoulli's equation. Applications of Bernoulli's equation Venturimeter, Orifice, Pitot tube. (Numericals):"
     },
@@ -23,10 +23,10 @@
         "Boundary layer Boundary Layer Concepts: Definition",
         "thicknesses",
         "characteristics along thin plate",
-        "laminar and turbulent boundary layers (No derivation",
+        "laminar and turbulent boundary layers (No derivation)",
         "Flow Through Pipes: Losses in pipes",
         "Pipes in series and parallel",
-        "Dimensional analysis: Buckingham's \u03c0- theorem (Numericals"
+        "Dimensional analysis: Buckingham's \u03c0- theorem (Numericals)"
       ],
       "raw_text": "viscous fluids through pipe. Boundary layer Boundary Layer Concepts: Definition, thicknesses, characteristics along thin plate, laminar and turbulent boundary layers (No derivation). Flow Through Pipes: Losses in pipes. Pipes in series and parallel. Dimensional analysis: Buckingham's \u03c0- theorem (Numericals)."
     },
@@ -52,14 +52,13 @@
         "Francis turbine and Kaplan turbines",
         "working principles \u2013draft tube- Specific speed",
         "unit quantities",
-        "performance curves for turbines \u2013 governing of turbines. 109 Programme Scheme & Syllabi B",
-        "Tech. (Mechanical Engineering"
+        "performance curves for turbines \u2013 governing of turbines. 109 Programme Scheme & Syllabi"
       ],
       "raw_text": "turbines- Pelton wheel, Francis turbine and Kaplan turbines, working principles \u2013draft tube- Specific speed, unit quantities, performance curves for turbines \u2013 governing of turbines. 109 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
     },
     {
       "unit_number": 5,
-      "title": "Theory of Rotodynamic machines \u2013 Various efficiencies , velocity components at entry and exit of the rotor,",
+      "title": "Theory of Rotodynamic machines \u2013 Various efficiencies , velocity components at entry and exit of the rotor",
       "hours": null,
       "topics": [
         "velocity triangles \u2013 Centrifugal pumps",

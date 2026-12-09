@@ -21,14 +21,14 @@
     },
     {
       "unit_number": 2,
-      "title": "Sampling Process, Analog Pulse Modulation Methods, PCM, DPCM, DM and Adaptive DM,",
+      "title": "Sampling Process, Analog Pulse Modulation Methods, PCM, DPCM, DM and Adaptive DM",
       "hours": null,
       "topics": [
         "SNR in PCM and DM",
         "FDM in Telephone System",
         "Synchronization in TDM System",
         "Data Multiplexers",
-        "Voice coder (Vocoders"
+        "Voice coder (Vocoders)"
       ],
       "raw_text": "SNR in PCM and DM, FDM in Telephone System, Synchronization in TDM System, Data Multiplexers, Voice coder (Vocoders)"
     },
@@ -48,7 +48,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Digital Modulation Techniques: ASK, FSK, M-Ary FSK, MSK, Gaussian MSK, PSK,",
+      "title": "Digital Modulation Techniques: ASK, FSK, M-Ary FSK, MSK, Gaussian MSK, PSK",
       "hours": null,
       "topics": [
         "DPSK",
@@ -60,11 +60,9 @@
         "Optimum Filter",
         "Matched Filter",
         "Signal Space Analysis of Optimum Detection",
-        "Multiuser Detection Scheme and Syllabus B",
-        "Tech",
-        "Electronics and Communication Engineering (RBU) Page 95"
+        "Multiuser Detection 95"
       ],
-      "raw_text": "DPSK, QPSK, QAM, Probability of Error evaluations for ASK, FSK, PSK, Optimum Filter, Matched Filter, Signal Space Analysis of Optimum Detection, Multiuser Detection Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 95"
+      "raw_text": "DPSK, QPSK, QAM, Probability of Error evaluations for ASK, FSK, PSK, Optimum Filter, Matched Filter, Signal Space Analysis of Optimum Detection, Multiuser Detection Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 95"
     },
     {
       "unit_number": 5,

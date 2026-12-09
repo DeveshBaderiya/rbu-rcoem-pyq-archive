@@ -32,7 +32,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Sequence Similarity Searches: Local versus global, Distance metrics, Similarity and homology,",
+      "title": "Sequence Similarity Searches: Local versus global, Distance metrics, Similarity and homology",
       "hours": null,
       "topics": [
         "scoring matrices, PAM, BLOSUM, PSSM, Dot Plot",

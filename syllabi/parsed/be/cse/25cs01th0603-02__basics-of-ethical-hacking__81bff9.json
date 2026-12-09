@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction and Ethics: Ethical Hacking, Types of Hackers, Phases of Ethical Hacking,",
+      "title": "Introduction and Ethics: Ethical Hacking, Types of Hackers, Phases of Ethical Hacking",
       "hours": null,
       "topics": [
         "Fundamentals of computer networking",
@@ -57,12 +57,12 @@
     },
     {
       "unit_number": 5,
-      "title": "Sniffing: Malware and its propagation ways, Malware components, Types of malware,",
+      "title": "Sniffing: Malware and its propagation ways, Malware components, Types of malware",
       "hours": null,
       "topics": [
         "Concept of sniffing",
         "Types of sniffing",
-        "Types of sniffing attacks IDS & Firewall: Intrusion Detection System (IDS",
+        "Types of sniffing attacks IDS & Firewall: Intrusion Detection System (IDS)",
         "Types of Intrusion Detection Systems",
         "Introduction to Firewalls",
         "Types of Firewalls",

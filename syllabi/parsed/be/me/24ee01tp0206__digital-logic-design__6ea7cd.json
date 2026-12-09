@@ -16,7 +16,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Combinational Circuit Design: Multiplexers, De-multiplexers, Encoders, Decoders, Code Converters, Adders, Subtractor (Half, Full),",
+      "title": "Combinational Circuit Design: Multiplexers, De-multiplexers, Encoders, Decoders, Code Converters, Adders, Subtractor (Half, Full)",
       "hours": null,
       "topics": [
         "BCD Adder/ Subtractor, ripple and carry look-ahead addition, Unsigned Multiplier"
@@ -34,7 +34,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Page 37 of 118",
+      "title": "37 of 118",
       "hours": null,
       "topics": [
         "Sequential circuit Design-II: Design of asynchronous and synchronous counters",
@@ -44,7 +44,7 @@
         "Johnson counter",
         "sequence generator and detector",
         "serial adder",
-        "Linear feedback shift register (LFSR"
+        "Linear feedback shift register (LFSR)"
       ],
       "raw_text": "Sequential circuit Design-II: Design of asynchronous and synchronous counters, Registers &amp; Shift registers, Application of shift register: ring counter, Johnson counter, sequence generator and detector, serial adder; Linear feedback shift register (LFSR)"
     },

@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Features of Object-Oriented Programming languages, Abstraction, Encapsulation, Inheritance,",
+      "title": "Features of Object-Oriented Programming languages, Abstraction, Encapsulation, Inheritance",
       "hours": null,
       "topics": [
         "polymorphism, and late binding",
@@ -49,7 +49,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Exceptions: Types of exception, use of try-catch block, handling multiple exceptions, using finally,",
+      "title": "Exceptions: Types of exception, use of try-catch block, handling multiple exceptions, using finally",
       "hours": null,
       "topics": [
         "throw and throws clause, user-defined exceptions",

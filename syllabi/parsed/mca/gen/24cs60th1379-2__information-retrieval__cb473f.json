@@ -20,7 +20,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Dictionaries and Tolerant Retrieval:Wild Card Queries, Permuterm Index,",
+      "title": "Dictionaries and Tolerant Retrieval:Wild Card Queries, Permuterm Index",
       "hours": null,
       "topics": [
         "Bigram Index, Spelling Correction, Edit Distance",

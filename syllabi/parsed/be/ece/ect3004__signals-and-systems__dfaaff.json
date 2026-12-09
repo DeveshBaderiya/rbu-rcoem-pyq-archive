@@ -36,7 +36,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Analysis of Continuous Time Systems: Laplace domain analysis, region of convergence,",
+      "title": "Analysis of Continuous Time Systems: Laplace domain analysis, region of convergence",
       "hours": null,
       "topics": [
         "poles and zeros of system",
@@ -61,11 +61,9 @@
         "Inverse z-transform",
         "Transfer Function",
         "Impulse and Step Response",
-        "Stability and Causality of the Discrete Time LTI systems based on region of convergence in z-plane",
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 79"
+        "Stability and Causality of the Discrete Time LTI systems based on region of convergence in z-plane"
       ],
-      "raw_text": "and systems, region of convergence, Properties of z-transform, Properties of Region of Convergence, Inverse z-transform, Transfer Function, Impulse and Step Response, Stability and Causality of the Discrete Time LTI systems based on region of convergence in z-plane. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 79"
+      "raw_text": "and systems, region of convergence, Properties of z-transform, Properties of Region of Convergence, Inverse z-transform, Transfer Function, Impulse and Step Response, Stability and Causality of the Discrete Time LTI systems based on region of convergence in z-plane. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 79"
     },
     {
       "unit_number": 5,

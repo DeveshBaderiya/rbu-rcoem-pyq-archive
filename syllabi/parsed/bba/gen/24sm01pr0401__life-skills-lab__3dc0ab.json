@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "\u2013 Stress, Eustress",
+      "title": "Stress, Eustress",
       "hours": null,
       "topics": [
         "Students will be given a case on stress and eustress and they will be asked to analyse the case in the light of positive and negatives aspects of stress"
@@ -15,7 +15,7 @@
     },
     {
       "unit_number": 2,
-      "title": "\u2013 Stress Management Using Rational Behavioural Emotive Therapy (REBT)",
+      "title": "Stress Management Using Rational Behavioural Emotive Therapy (REBT)",
       "hours": null,
       "topics": [
         "Students will be asked to identify a situation of their life where they could have used REBT to reduce stress"
@@ -24,7 +24,7 @@
     },
     {
       "unit_number": 3,
-      "title": "\u2013 Displacement of Emotions",
+      "title": "Displacement of Emotions",
       "hours": null,
       "topics": [
         "Students will understand the concept of Emotional Intelligence and manage displaced emotions"
@@ -33,7 +33,7 @@
     },
     {
       "unit_number": 4,
-      "title": "\u2013 Perception",
+      "title": "Perception",
       "hours": null,
       "topics": [
         "Students will be asked to conduct tappers and listeners experiments and carry out Thematic Apperception Test"
@@ -42,7 +42,7 @@
     },
     {
       "unit_number": 5,
-      "title": "\u2013 Cognitive Dissonance",
+      "title": "Cognitive Dissonance",
       "hours": null,
       "topics": [
         "Students will be asked to analyse a cognitive dissonance experience of their real life"
@@ -51,16 +51,16 @@
     },
     {
       "unit_number": 6,
-      "title": "\u2013 Goal Setting",
+      "title": "Goal Setting",
       "hours": null,
       "topics": [
-        "Each student will be provided with a Goal setting template and will explain how the SMART goal is set. (Specific, Measurable, Achievable, Realistic, Time bound"
+        "Each student will be provided with a Goal setting template and will explain how the SMART goal is set. (Specific, Measurable, Achievable, Realistic, Time bound)"
       ],
       "raw_text": "Each student will be provided with a Goal setting template and will explain how the SMART goal is set. (Specific, Measurable, Achievable, Realistic, Time bound)"
     },
     {
       "unit_number": 7,
-      "title": "\u2013 Application of Six Thinking Hats",
+      "title": "Application of Six Thinking Hats",
       "hours": null,
       "topics": [
         "Each group member will take role of respective hat and a live case for decision making will be solved by means of role play",
@@ -70,12 +70,11 @@
     },
     {
       "unit_number": 8,
-      "title": "\u2013 Conflict Management",
+      "title": "Conflict Management",
       "hours": null,
       "topics": [
         "Each student will undergo conflict management styles test",
-        "Students will analyse reports and understand the conflict management styles and its practical application",
-        "Syllabus for Semester IV, BBA"
+        "Students will analyse reports and understand the conflict management styles and its practical application"
       ],
       "raw_text": "Each student will undergo conflict management styles test. Students will analyse reports and understand the conflict management styles and its practical application. Syllabus for Semester IV, BBA"
     }

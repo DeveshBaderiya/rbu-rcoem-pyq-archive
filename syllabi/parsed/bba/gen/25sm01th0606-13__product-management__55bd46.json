@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Product Management: Fundamentals of Product Management,",
+      "title": "Introduction to Product Management: Fundamentals of Product Management",
       "hours": null,
       "topics": [
         "Role and Responsibilities of a Product Manager",
@@ -27,7 +27,7 @@
         "Competitive Analysis and Market Positioning",
         "Customer Segmentation and Persona Development",
         "Product Vision and Roadmap Planning",
-        "Writing a Product Requirements Document (PRD"
+        "Writing a Product Requirements Document (PRD)"
       ],
       "raw_text": "Market Gaps, Competitive Analysis and Market Positioning, Customer Segmentation and Persona Development, Product Vision and Roadmap Planning, Writing a Product Requirements Document (PRD)"
     },
@@ -37,9 +37,9 @@
       "hours": null,
       "topics": [
         "Scrum Frameworks",
-        "Product Development Lifecycle (SDLC",
+        "Product Development Lifecycle (SDLC)",
         "Working with Engineering and Design Teams",
-        "Building MVPs (Minimum Viable Products",
+        "Building MVPs (Minimum Viable Products)",
         "User Experience (UX) and Wireframing"
       ],
       "raw_text": "Scrum Frameworks, Product Development Lifecycle (SDLC), Working with Engineering and Design Teams, Building MVPs (Minimum Viable Products), User Experience (UX) and Wireframing"
@@ -60,7 +60,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Monetization & Business Models: Different Business Models (Subscription,",
+      "title": "Monetization & Business Models: Different Business Models (Subscription",
       "hours": null,
       "topics": [
         "Freemium, Transactional",

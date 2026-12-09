@@ -22,7 +22,12 @@
       "unit_number": 2,
       "title": "Feedback Amplifiers: Feedback Topologies, effect of feedback on bandwidth, gain, stability",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Feedback Amplifiers: Feedback Topologies",
+        "effect of feedback on bandwidth",
+        "gain",
+        "stability"
+      ],
       "raw_text": ""
     },
     {
@@ -50,7 +55,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Power Electronics Devices: Characteristics and working principle of Power devices such as SCR, UJT,",
+      "title": "Power Electronics Devices: Characteristics and working principle of Power devices such as SCR, UJT",
       "hours": null,
       "topics": [
         "TRIAC, DIAC"

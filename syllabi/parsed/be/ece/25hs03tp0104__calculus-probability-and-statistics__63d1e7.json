@@ -49,9 +49,7 @@
       "hours": 10,
       "topics": [
         "Taylor\u201fs and Maclaurin\u201fs series expansions",
-        "radius of curvature (Cartesian form),Limit and Scheme and Syllabus B",
-        "Tech",
-        "Electronics and Communication Engineering (RBU) Page 18 continuity of functions of several variables and their partial derivatives",
+        "radius of curvature (Cartesian form),Limit and 18 continuity of functions of several variables and their partial derivatives",
         "Eulers Theorem",
         "chain rule",
         "total derivative",
@@ -60,7 +58,7 @@
         "minima and saddle points",
         "Method of Lagrange multipliers"
       ],
-      "raw_text": "Taylor\u201fs and Maclaurin\u201fs series expansions, radius of curvature (Cartesian form),Limit and Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 18 continuity of functions of several variables and their partial derivatives, Eulers Theorem, chain rule, total derivative, Jacobians, Maxima, minima and saddle points; Method of Lagrange multipliers."
+      "raw_text": "Taylor\u201fs and Maclaurin\u201fs series expansions, radius of curvature (Cartesian form),Limit and Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 18 continuity of functions of several variables and their partial derivatives, Eulers Theorem, chain rule, total derivative, Jacobians, Maxima, minima and saddle points; Method of Lagrange multipliers."
     },
     {
       "unit_number": 5,
@@ -75,15 +73,9 @@
         "Binomial distribution",
         "Poisson distribution",
         "Normal distribution",
-        "Relation between binomial, Poisson and Normal distributions",
-        "Lab Syllabus: Exp",
-        "Name of Experiments Mapped COs 1 To use mathematical software as an advance calculator CO1 2 Graphical Representation of 2D Functions Relevant to Engineering Models CO1,CO2",
-        "CO3 3 3D Plotting Techniques for Visualizing ODE-related Engineering Models CO1,CO2",
-        "CO3 4 Analyzing Data Trends through Curve Fitting Techniques CO3 5 Visualization and Interpretation of Differential Equation Solutions CO1,CO2 6 Differential Calculus Techniques for Modelling Engineering behavior",
-        "CO4 7 Applied optimization (Maxima, minima and Gradient descent method) CO4 8 Matrix Computations with various Applications CO5",
-        "CO6"
+        "Relation between binomial, Poisson and Normal distributions"
       ],
-      "raw_text": "Probability spaces, conditional probability, independence, Bay\u201fs Theorem, Discrete random variables, Binomial distribution, Poisson distribution, Normal distribution. Relation between binomial, Poisson and Normal distributions. Lab Syllabus: Exp. No. Name of Experiments Mapped COs 1 To use mathematical software as an advance calculator CO1 2 Graphical Representation of 2D Functions Relevant to Engineering Models CO1,CO2, CO3 3 3D Plotting Techniques for Visualizing ODE-related Engineering Models CO1,CO2, CO3 4 Analyzing Data Trends through Curve Fitting Techniques CO3 5 Visualization and Interpretation of Differential Equation Solutions CO1,CO2 6 Differential Calculus Techniques for Modelling Engineering behavior. CO4 7 Applied optimization (Maxima, minima and Gradient descent method) CO4 8 Matrix Computations with various Applications CO5, CO6"
+      "raw_text": "Probability spaces, conditional probability, independence, Bay\u201fs Theorem, Discrete random variables, Binomial distribution, Poisson distribution, Normal distribution. Relation between binomial, Poisson and Normal distributions."
     }
   ],
   "program": "B. E",

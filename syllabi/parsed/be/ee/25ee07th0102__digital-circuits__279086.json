@@ -9,7 +9,7 @@
       "title": "Basics of Digital Electronics: Motivation for digital systems, Number Systems and Digital",
       "hours": null,
       "topics": [
-        "Codes (conversion and arithmetic",
+        "Codes (conversion and arithmetic)",
         "representation of signed numbers",
         "Boolean algebra",
         "SOP",
@@ -21,7 +21,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Timing Issues in Digital Circuit: Fan-In, Fan-Out, Propagation Delay, Power dissipation,",
+      "title": "Timing Issues in Digital Circuit: Fan-In, Fan-Out, Propagation Delay, Power dissipation",
       "hours": null,
       "topics": [
         "Noise Margin, Timing issues"

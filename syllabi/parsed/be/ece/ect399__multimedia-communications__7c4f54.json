@@ -20,7 +20,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Multimedia Information Representation: Introduction, digital principles, text, images, audio,",
+      "title": "Multimedia Information Representation: Introduction, digital principles, text, images, audio",
       "hours": null,
       "topics": [
         "video, Classification of the multimedia services"
@@ -32,14 +32,13 @@
       "title": "Text And Image Compression: Introduction, compression principles, text compression, image",
       "hours": null,
       "topics": [
-        "compression, Structure of video content, video sequence, partition of picture. 162",
-        "P a g e"
+        "compression, Structure of video content, video sequence, partition of picture"
       ],
-      "raw_text": "compression, Structure of video content, video sequence, partition of picture. 162 | P a g e"
+      "raw_text": "compression, Structure of video content, video sequence, partition of picture."
     },
     {
       "unit_number": 4,
-      "title": "Audio And Video Compression: Introduction, audio compression, DPCM, ADPCM, APC, LPC,",
+      "title": "Audio And Video Compression: Introduction, audio compression, DPCM, ADPCM, APC, LPC",
       "hours": null,
       "topics": [
         "video compression",

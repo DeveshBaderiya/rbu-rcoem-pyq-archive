@@ -15,7 +15,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Multistage Amplifiers: Calculation of Gain, Methods of Coupling \u2013 RC Coupling,",
+      "title": "Multistage Amplifiers: Calculation of Gain, Methods of Coupling \u2013 RC Coupling",
       "hours": null,
       "topics": [
         "Transformer Coupling",
@@ -27,7 +27,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Feedback amplifiers: Feedback Topologies, effect of feedback on bandwidth, gain,",
+      "title": "Feedback amplifiers: Feedback Topologies, effect of feedback on bandwidth, gain",
       "hours": null,
       "topics": [
         "stability,Transistorized Oscillators: Barkhausen Criterion",

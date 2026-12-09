@@ -1,12 +1,12 @@
 {
   "course_slug": "workshop-manufacturing-practices-theory",
   "course_code": "INT151",
-  "course_name": "Workshop / Manufacturing Practices (Theory",
+  "course_name": "Workshop / Manufacturing Practices (Theory)",
   "source_file": "2022-23_ECE_Syllabus.pdf",
   "units": [
     {
       "unit_number": 1,
-      "title": "Fundamentals of metal cutting, single point cutting tool, fundamental mechanics of metal cutting,",
+      "title": "Fundamentals of metal cutting, single point cutting tool, fundamental mechanics of metal cutting",
       "hours": null,
       "topics": [
         "fitting operations, and associated measuring and marking tools"
@@ -53,13 +53,8 @@
       "unit_number": 6,
       "title": "Introduction to Plastic Injection Molding",
       "hours": null,
-      "topics": [
-        "Suggested Text Book 1. \"Elements of Workshop Technology\" Hajra S.K, Choudhury A",
-        "K , Roy Nirjhar Vol",
-        "I and Vol .II, Media Promoters and Publishers Private Ltd",
-        "Mumbai"
-      ],
-      "raw_text": "Suggested Text Book 1. \"Elements of Workshop Technology\" Hajra S.K, Choudhury A. K , Roy Nirjhar Vol. I and Vol .II, Media Promoters and Publishers Private Ltd. Mumbai."
+      "topics": [],
+      "raw_text": ""
     }
   ],
   "program": "B. E",

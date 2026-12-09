@@ -32,7 +32,7 @@
       "title": "Stacks: Definition and example, primitive operations on Stacks, Arithmetic expressions",
       "hours": null,
       "topics": [
-        "(Infix, Postfix andPrefix",
+        "(Infix, Postfix andPrefix)",
         "Evaluating postfix expression",
         "converting an expression from infix to postfix",
         "Applications of stacks: Tower of Hanoi Problem, Recursion"
@@ -47,11 +47,9 @@
         "Trees: Definition and Basic Terminology of trees",
         "Binary Tree",
         "Binary Search Tree",
-        "Tree Traversal",
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 97"
+        "Tree Traversal"
       ],
-      "raw_text": "Trees: Definition and Basic Terminology of trees, Binary Tree, Binary Search Tree, Tree Traversal. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 97"
+      "raw_text": "Trees: Definition and Basic Terminology of trees, Binary Tree, Binary Search Tree, Tree Traversal. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 97"
     }
   ],
   "program": "B. E",

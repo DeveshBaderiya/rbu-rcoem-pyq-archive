@@ -29,7 +29,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Abstraction, Encapsulation, Inheritance and Polymorphism. Inheritance: methods of derivation,",
+      "title": "Abstraction, Encapsulation, Inheritance and Polymorphism. Inheritance: methods of derivation",
       "hours": null,
       "topics": [
         "super and final keyword",
@@ -46,7 +46,7 @@
       "hours": null,
       "topics": [
         "Notation",
-        "Abstract Data Types (ADT",
+        "Abstract Data Types (ADT)",
         "Arrays: Definition",
         "Single & Multidimensional arrays and their complexity"
       ],
@@ -63,16 +63,13 @@
         "Delete",
         "Full and Empty",
         "Circular Queue",
-        "Doubly Ended Queue",
-        "Scheme and Syllabus B",
-        "Tech",
-        "Electronics and Communication Engineering (RBU) Page 43"
+        "Doubly Ended Queue. 43"
       ],
-      "raw_text": "of Queue, Operations on Queue: Insert, Add, Delete, Full and Empty, Circular Queue, Doubly Ended Queue. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 43"
+      "raw_text": "of Queue, Operations on Queue: Insert, Add, Delete, Full and Empty, Circular Queue, Doubly Ended Queue. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 43"
     },
     {
       "unit_number": 6,
-      "title": "Singly Linked Lists: representation in memory, algorithms of several operations: traversing,",
+      "title": "Singly Linked Lists: representation in memory, algorithms of several operations: traversing",
       "hours": null,
       "topics": [
         "searching",

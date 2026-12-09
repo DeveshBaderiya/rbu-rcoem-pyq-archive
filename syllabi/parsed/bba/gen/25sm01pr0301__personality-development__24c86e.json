@@ -6,60 +6,63 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "\u2013 Big 5 Personality Test, Rosenburg Self Esteem Test",
+      "title": "Big 5 Personality Test, Rosenburg Self Esteem Test",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Big 5 Personality Test, Rosenburg Self Esteem Test"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 2,
-      "title": "\u2013 Understanding your Emotional Quotient, Improving Emotional Quotient",
+      "title": "Understanding your Emotional Quotient, Improving Emotional Quotient",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Understanding your Emotional Quotient, Improving Emotional Quotient"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 3,
-      "title": "\u2013 Locus of Control and Johari Window",
+      "title": "Locus of Control and Johari Window",
       "hours": null,
       "topics": [],
       "raw_text": ""
     },
     {
       "unit_number": 4,
-      "title": "\u2013 SWOT Analysis",
+      "title": "SWOT Analysis",
       "hours": null,
       "topics": [],
       "raw_text": ""
     },
     {
       "unit_number": 5,
-      "title": "\u2013 SMART Goal Setting",
+      "title": "SMART Goal Setting",
       "hours": null,
       "topics": [],
       "raw_text": ""
     },
     {
       "unit_number": 6,
-      "title": "\u2013 Creating a Vision Board",
+      "title": "Creating a Vision Board",
       "hours": null,
       "topics": [],
       "raw_text": ""
     },
     {
       "unit_number": 7,
-      "title": "\u2013 Team Building Activities",
+      "title": "Team Building Activities",
       "hours": null,
       "topics": [],
       "raw_text": ""
     },
     {
       "unit_number": 8,
-      "title": "\u2013 Extempore",
+      "title": "Extempore",
       "hours": null,
       "topics": [
-        "Module 9 \u2013 Public Speaking Module 10 \u2013 Sensitivity Training & Self Introspection Syllabus for Semester III",
-        "BBA"
+        "Module 9 \u2013 Public Speaking Module 10 \u2013 Sensitivity Training & Self Introspection"
       ],
       "raw_text": "Module 9 \u2013 Public Speaking Module 10 \u2013 Sensitivity Training & Self Introspection Syllabus for Semester III, BBA"
     }

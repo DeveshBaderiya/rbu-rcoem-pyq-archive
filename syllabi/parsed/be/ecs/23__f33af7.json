@@ -1,7 +1,7 @@
 {
   "course_slug": "23",
   "course_code": null,
-  "course_name": "23",
+  "course_name": "ECS 2022 23",
   "source_file": "ECS_2022_23.pdf",
   "units": [
     {
@@ -31,7 +31,7 @@
         "Free electron theory",
         "Extension of idea of energy level splitting in molecules to bonding in solids",
         "Energy bands in solids",
-        "Kronig-Penny model (to better demonstrate origin of band gaps",
+        "Kronig-Penny model (to better demonstrate origin of band gaps)",
         "Bandgap- based classification of electronic materials: metals",
         "semiconductors",
         "and insulators",
@@ -51,7 +51,7 @@
       "hours": null,
       "topics": [
         "Intrinsic and extrinsic semiconductors",
-        "Dependence of Fermi level on carrier-concentration and temperature (equilibrium carrier statistics",
+        "Dependence of Fermi level on carrier-concentration and temperature (equilibrium carrier statistics)",
         "Carrier transport: diffusion and drift Programme"
       ],
       "raw_text": "Intrinsic and extrinsic semiconductors, Dependence of Fermi level on carrier-concentration and temperature (equilibrium carrier statistics), Carrier transport: diffusion and drift Programme."
@@ -68,10 +68,9 @@
         "Excess Carrier Lifetime",
         "Qualitative introduction to recombination mechanisms",
         "Shockley-Read-Hall Recombination",
-        "Surface Recombination. 12",
-        "P a g e"
+        "Surface Recombination"
       ],
-      "raw_text": "Carrier generation and recombination, Continuity equation, Ambipolar transport equation, Quasi Fermi Energy levels, Excess Carrier Lifetime, Qualitative introduction to recombination mechanisms, Shockley-Read-Hall Recombination, Surface Recombination. 12 | P a g e"
+      "raw_text": "Carrier generation and recombination, Continuity equation, Ambipolar transport equation, Quasi Fermi Energy levels, Excess Carrier Lifetime, Qualitative introduction to recombination mechanisms, Shockley-Read-Hall Recombination, Surface Recombination."
     },
     {
       "unit_number": 5,

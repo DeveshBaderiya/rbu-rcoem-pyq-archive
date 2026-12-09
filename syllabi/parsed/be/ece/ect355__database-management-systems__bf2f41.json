@@ -59,13 +59,12 @@
       "topics": [
         "Storage media",
         "Buffer management",
-        "Record and page formats",
+        "Record and formats",
         "File organizations",
         "Indexing",
-        "Hashing and external sorting. 94",
-        "P a g e"
+        "Hashing and external sorting"
       ],
-      "raw_text": "Storage media, Buffer management, Record and page formats, File organizations, Indexing, Hashing and external sorting. 94 | P a g e"
+      "raw_text": "Storage media, Buffer management, Record and formats, File organizations, Indexing, Hashing and external sorting."
     },
     {
       "unit_number": 5,

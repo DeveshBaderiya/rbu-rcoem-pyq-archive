@@ -48,7 +48,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Inter-process Communication: Critical Section, Race Conditions, Mutual Exclusion,",
+      "title": "Inter-process Communication: Critical Section, Race Conditions, Mutual Exclusion",
       "hours": null,
       "topics": [
         "Peterson\u2019s solution",
@@ -78,22 +78,22 @@
       "topics": [
         "allocation: Contiguous Memory allocation \u2013 Fixed and variable partition",
         "Internal and External fragmentation and Compaction",
-        "Paging: Principle of operation \u2013 Page allocation",
+        "Paging: Principle of operation \u2013 allocation",
         "Hardware support for paging",
         "Protection and sharing",
         "Advantages & Disadvantages of paging",
         "Virtual Memory: Basics of Virtual Memory",
         "Hardware and control structures",
         "Locality of reference",
-        "Page fault",
+        "fault",
         "Working Set",
-        "Dirty page/ Dirty bit",
+        "Dirty / Dirty bit",
         "Demand paging",
-        "Page Replacement algorithms: First in First Out (FIFO",
-        "Least Recently used (LRU",
+        "Replacement algorithms: First in First Out (FIFO)",
+        "Least Recently used (LRU)",
         "and Optimal"
       ],
-      "raw_text": "allocation: Contiguous Memory allocation \u2013 Fixed and variable partition, Internal and External fragmentation and Compaction, Paging: Principle of operation \u2013 Page allocation, Hardware support for paging, Protection and sharing, Advantages & Disadvantages of paging. Virtual Memory: Basics of Virtual Memory, Hardware and control structures, Locality of reference, Page fault, Working Set, Dirty page/ Dirty bit, Demand paging; Page Replacement algorithms: First in First Out (FIFO), Least Recently used (LRU), and Optimal."
+      "raw_text": "allocation: Contiguous Memory allocation \u2013 Fixed and variable partition, Internal and External fragmentation and Compaction, Paging: Principle of operation \u2013 allocation, Hardware support for paging, Protection and sharing, Advantages & Disadvantages of paging. Virtual Memory: Basics of Virtual Memory, Hardware and control structures, Locality of reference, fault, Working Set, Dirty / Dirty bit, Demand paging; Replacement algorithms: First in First Out (FIFO), Least Recently used (LRU), and Optimal."
     },
     {
       "unit_number": 6,

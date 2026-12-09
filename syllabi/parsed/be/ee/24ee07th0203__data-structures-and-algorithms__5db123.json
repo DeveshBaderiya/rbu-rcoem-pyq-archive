@@ -83,7 +83,7 @@
     {
       "unit_number": 6,
       "title": "Graphs",
-      "hours": null,
+      "hours": 6,
       "topics": [
         "Introduction",
         "basic terminology",

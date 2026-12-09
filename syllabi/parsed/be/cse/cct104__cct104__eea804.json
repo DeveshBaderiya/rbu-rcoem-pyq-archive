@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Features of Object Oriented Programming languages, Abstraction, Encapsulation, Inheritance,",
+      "title": "Features of Object Oriented Programming languages, Abstraction, Encapsulation, Inheritance",
       "hours": null,
       "topics": [
         "polymorphism and late binding",
@@ -38,7 +38,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Exceptions, types of exception, use of try catch block, handling multiple exceptions, using finally,",
+      "title": "Exceptions, types of exception, use of try catch block, handling multiple exceptions, using finally",
       "hours": null,
       "topics": [
         "throw and throws clause",
@@ -53,7 +53,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Generics, generic class with two type parameter, bounded generics. Collection classes: Arraylist,",
+      "title": "Generics, generic class with two type parameter, bounded generics. Collection classes: Arraylist",
       "hours": null,
       "topics": [
         "LinkedList, Hashset, Treeset"

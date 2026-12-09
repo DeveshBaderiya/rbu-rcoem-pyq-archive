@@ -1,7 +1,7 @@
 {
   "course_slug": "physics-semiconductor-physics-theory",
   "course_code": "PHT156",
-  "course_name": "PHYSICS : Semiconductor Physics (Theory",
+  "course_name": "PHYSICS : Semiconductor Physics (Theory)",
   "source_file": "2022-23_ECE_Syllabus.pdf",
   "units": [
     {
@@ -31,7 +31,7 @@
         "Free electron theory",
         "Extension of idea of energy level splitting in molecules to bonding in solids",
         "Energy bands in solids",
-        "Kronig-Penny model (to better demonstrate origin of band gaps",
+        "Kronig-Penny model (to better demonstrate origin of band gaps)",
         "Band gap based classification of electronic materials: metals",
         "semiconductors",
         "and insulators",
@@ -51,7 +51,7 @@
       "hours": null,
       "topics": [
         "Intrinsic and extrinsic semiconductors",
-        "Dependence of Fermi level on carrier-concentration and temperature (equilibrium carrier statistics",
+        "Dependence of Fermi level on carrier-concentration and temperature (equilibrium carrier statistics)",
         "Carrier transport: diffusion and drift"
       ],
       "raw_text": "Intrinsic and extrinsic semiconductors, Dependence of Fermi level on carrier-concentration and temperature (equilibrium carrier statistics), Carrier transport: diffusion and drift."

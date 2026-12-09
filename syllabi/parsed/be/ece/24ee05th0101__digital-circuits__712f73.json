@@ -9,7 +9,7 @@
       "title": "Basics of Digital Electronics: Motivation for digital systems, Number Systems and Digital Codes",
       "hours": null,
       "topics": [
-        "(conversion and arithmetic",
+        "(conversion and arithmetic)",
         "representation of signed numbers",
         "Boolean algebra",
         "SOP",
@@ -21,7 +21,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Timing Issues in Digital Circuit: Fan-In, Fan-Out, Propagation Delay, Power dissipation,",
+      "title": "Timing Issues in Digital Circuit: Fan-In, Fan-Out, Propagation Delay, Power dissipation",
       "hours": null,
       "topics": [
         "Noise Margin, Timing issues"
@@ -30,7 +30,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Combinational Circuit Design: Multiplexers, De-multiplexers, Encoders, Decoders, Code Converters,",
+      "title": "Combinational Circuit Design: Multiplexers, De-multiplexers, Encoders, Decoders, Code Converters",
       "hours": null,
       "topics": [
         "Adders, Subtractor, BCD Adder/Subtractor, comparator"
@@ -48,7 +48,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Sequential circuits Design: Design of asynchronous and synchronous counters, Shift Registers,",
+      "title": "Sequential circuits Design: Design of asynchronous and synchronous counters, Shift Registers",
       "hours": null,
       "topics": [
         "Application of shift register"

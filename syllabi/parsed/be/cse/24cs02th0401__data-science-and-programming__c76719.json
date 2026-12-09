@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction: Overview of Data Science, Applications of Data Science in various domains,",
+      "title": "Introduction: Overview of Data Science, Applications of Data Science in various domains",
       "hours": null,
       "topics": [
         "Data Science Lifecycle",
@@ -30,7 +30,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Introduction to Pandas: DataFrames and Series, Data Cleaning and Preprocessing,",
+      "title": "Introduction to Pandas: DataFrames and Series, Data Cleaning and Preprocessing",
       "hours": null,
       "topics": [
         "Handling missing values",
@@ -46,16 +46,16 @@
     },
     {
       "unit_number": 4,
-      "title": "Introduction to R and RStudio: Variables, Data Types, and Operators, Control Structures,",
+      "title": "Introduction to R and RStudio: Variables, Data Types, and Operators, Control Structures",
       "hours": null,
       "topics": [
-        "Conditional statements (if-else",
-        "Loops (for, while",
+        "Conditional statements (if-else)",
+        "Loops (for, while)",
         "Functions and Packages in R Data Handling in R: Vectors",
         "Lists",
         "Matrices",
         "Data Frames",
-        "Importing and Exporting data (CSV, Excel, JSON"
+        "Importing and Exporting data (CSV, Excel, JSON)"
       ],
       "raw_text": "Conditional statements (if-else), Loops (for, while), Functions and Packages in R Data Handling in R: Vectors, Lists, Matrices, Data Frames, Importing and Exporting data (CSV, Excel, JSON)"
     },

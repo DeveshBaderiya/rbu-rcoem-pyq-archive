@@ -33,16 +33,13 @@
         "Design of FIR filters by windowing method \u2013 Bartlet",
         "Blackman",
         "Hanning",
-        "Hamming and Kaiser",
-        "Scheme and Syllabus B",
-        "Tech",
-        "Electronics and Communication Engineering (RBU) Page 101"
+        "Hamming and Kaiser. 101"
       ],
-      "raw_text": "Bilinear Transformation, Butterworth filters, Chebyshev filters. Design of FIR filters by windowing method \u2013 Bartlet, Blackman, Hanning, Hamming and Kaiser. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 101"
+      "raw_text": "Bilinear Transformation, Butterworth filters, Chebyshev filters. Design of FIR filters by windowing method \u2013 Bartlet, Blackman, Hanning, Hamming and Kaiser. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 101"
     },
     {
       "unit_number": 4,
-      "title": "Multirate signal processing, Sampling Rate Conversion, Decimation, Interpolation,",
+      "title": "Multirate signal processing, Sampling Rate Conversion, Decimation, Interpolation",
       "hours": null,
       "topics": [
         "Multistage Decimators and Interpolators design",

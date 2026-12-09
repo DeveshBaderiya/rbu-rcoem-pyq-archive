@@ -35,7 +35,7 @@
         "DoG \u2013 Line detection using Hough Transform \u2013 Corner detection: Harris and Hessian Affine \u2013 Orientation histogram methods \u2013 Local descriptors: SIFT",
         "SURF",
         "HOG",
-        "GLOH \u2013 Scale-space analysis with image pyramids and Gaussian derivatives \u2013 Gabor filters and Discrete Wavelet Transform (DWT"
+        "GLOH \u2013 Scale-space analysis with image pyramids and Gaussian derivatives \u2013 Gabor filters and Discrete Wavelet Transform (DWT)"
       ],
       "raw_text": "Edge detectors: Canny, LoG, DoG \u2013 Line detection using Hough Transform \u2013 Corner detection: Harris and Hessian Affine \u2013 Orientation histogram methods \u2013 Local descriptors: SIFT, SURF, HOG, GLOH \u2013 Scale-space analysis with image pyramids and Gaussian derivatives \u2013 Gabor filters and Discrete Wavelet Transform (DWT)."
     },
@@ -61,9 +61,9 @@
         "Supervised",
         "Unsupervised",
         "and Semi-supervised learning \u2013 Classifiers: Bayes",
-        "K-Nearest Neighbors (KNN",
-        "Artificial Neural Networks (ANN) \u2013 Dimensionality reduction techniques: Principal Component Analysis (PCA",
-        "Linear Discriminant Analysis (LDA",
+        "K-Nearest Neighbors (KNN)",
+        "Artificial Neural Networks (ANN) \u2013 Dimensionality reduction techniques: Principal Component Analysis (PCA)",
+        "Linear Discriminant Analysis (LDA)",
         "Independent Component Analysis (ICA) \u2013 Non-parametric classification methods"
       ],
       "raw_text": "Clustering techniques: K-Means, K-Medoids, Mixture of Gaussians \u2013 Classification: Discriminant functions, Supervised, Unsupervised, and Semi-supervised learning \u2013 Classifiers: Bayes, K-Nearest Neighbors (KNN), Artificial Neural Networks (ANN) \u2013 Dimensionality reduction techniques: Principal Component Analysis (PCA), Linear Discriminant Analysis (LDA), Independent Component Analysis (ICA) \u2013 Non-parametric classification methods."

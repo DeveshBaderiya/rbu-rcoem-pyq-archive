@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Concept of simple stresses and strains: Deformation in solids- Hooke's law, stress and strain diagram,",
+      "title": "Concept of simple stresses and strains: Deformation in solids- Hooke's law, stress and strain diagram",
       "hours": null,
       "topics": [
         "tension, compression and shear stresses, saint-venant's principle",
@@ -14,7 +14,7 @@
         "volumetric, linear, and shear strains",
         "principle of superposition, statically indeterminate systems, compound bars",
         "elastic constants and their relations",
-        "Factor of safety (8) Thermal stresses and strain. (2"
+        "Factor of safety (8) Thermal stresses and strain. (2)"
       ],
       "raw_text": "tension, compression and shear stresses, saint-venant's principle; poisson's ratio; volumetric, linear, and shear strains; principle of superposition, statically indeterminate systems, compound bars; elastic constants and their relations; Factor of safety (8) Thermal stresses and strain. (2)"
     },
@@ -32,8 +32,7 @@
         "& impact loading",
         "strain energy in three dimensional system. (3) Unit \u2013III: Shear force and bending moment: Relation between load",
         "shear force and bending moment",
-        "Shear force and bending moment diagrams for different types of beams subjected to different types of loads.(5) 60 Programme Scheme & Syllabi B",
-        "Tech. (Mechanical Engineering) Bending and shear stresses in beams: Theory of simple bending",
+        "Shear force and bending moment diagrams for different types of beams subjected to different types of loads.(5) 60 Programme Scheme & Syllabi Bending and shear stresses in beams: Theory of simple bending",
         "bending equation",
         "section modulus",
         "bending stresses in symmetrical and unsymmetrical sections",

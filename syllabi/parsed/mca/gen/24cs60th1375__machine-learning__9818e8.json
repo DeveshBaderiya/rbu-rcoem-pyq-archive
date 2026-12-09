@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "The concept learning task, General-to-specific ordering of hypotheses, Version spaces,",
+      "title": "The concept learning task, General-to-specific ordering of hypotheses, Version spaces",
       "hours": null,
       "topics": [
         "Inductive bias",
@@ -36,7 +36,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Probabilistic Machine Learning: Maximum Likelihood Estimation, MAP, Bayes Classifiers,",
+      "title": "Probabilistic Machine Learning: Maximum Likelihood Estimation, MAP, Bayes Classifiers",
       "hours": null,
       "topics": [
         "Naive Bayes",

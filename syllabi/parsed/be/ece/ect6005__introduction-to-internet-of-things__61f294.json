@@ -39,11 +39,9 @@
         "navigating the file system and managing processes",
         "text-based user interface through the shell",
         "overview of graphic user interface",
-        "Project 2: Compilation and Installation of Libraries and packages (GPIO, I2C UART, etc) Scheme and Syllabus",
-        "Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 141"
+        "Project 2: Compilation and Installation of Libraries and packages (GPIO, I2C UART, etc)"
       ],
-      "raw_text": "Raspberry Pi, Overview of Linux and its terminal command, apt-get-update, apt-get-upgrade, navigating the file system and managing processes, text-based user interface through the shell, overview of graphic user interface. Project 2: Compilation and Installation of Libraries and packages (GPIO, I2C UART, etc) Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 141"
+      "raw_text": "Raspberry Pi, Overview of Linux and its terminal command, apt-get-update, apt-get-upgrade, navigating the file system and managing processes, text-based user interface through the shell, overview of graphic user interface. Project 2: Compilation and Installation of Libraries and packages (GPIO, I2C UART, etc) Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 141"
     },
     {
       "unit_number": 4,
@@ -66,21 +64,21 @@
     },
     {
       "unit_number": 5,
-      "title": "Sensors and Actuators (Light Sensors, Ultrasonic, Temperature and humidity,etc) for IoT,",
+      "title": "Sensors and Actuators (Light Sensors, Ultrasonic, Temperature and humidity,etc) for IoT",
       "hours": null,
       "topics": [
         "Wired and Wireless communication",
-        "Communication facilities on Raspberry Pi (I2C, SPI, UART",
+        "Communication facilities on Raspberry Pi (I2C, SPI, UART)",
         "working with RPi",
         "GPIO library",
         "Project 5: Set up a Pi ADC/DAC Project 6: Sensor Interfacing to Pi Communication Using Raspberry Pi for IoT applications: Wired and Wireless communication",
         "TCP IP configurations",
         "SSH",
         "Putty Terminal usage",
-        "Web page applications using Python",
-        "Project 7: Hosting and representation of sensor data on web page Project 8: Case study and Implementation of Real World application"
+        "Web applications using Python",
+        "Project 7: Hosting and representation of sensor data on web Project 8: Case study and Implementation of Real World application"
       ],
-      "raw_text": "Wired and Wireless communication, Communication facilities on Raspberry Pi (I2C, SPI, UART), working with RPi. GPIO library, Project 5: Set up a Pi ADC/DAC Project 6: Sensor Interfacing to Pi Communication Using Raspberry Pi for IoT applications: Wired and Wireless communication, TCP IP configurations, SSH, Putty Terminal usage, Web page applications using Python. Project 7: Hosting and representation of sensor data on web page Project 8: Case study and Implementation of Real World application"
+      "raw_text": "Wired and Wireless communication, Communication facilities on Raspberry Pi (I2C, SPI, UART), working with RPi. GPIO library, Project 5: Set up a Pi ADC/DAC Project 6: Sensor Interfacing to Pi Communication Using Raspberry Pi for IoT applications: Wired and Wireless communication, TCP IP configurations, SSH, Putty Terminal usage, Web applications using Python. Project 7: Hosting and representation of sensor data on web Project 8: Case study and Implementation of Real World application"
     }
   ],
   "program": "B. E",

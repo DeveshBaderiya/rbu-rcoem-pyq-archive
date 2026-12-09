@@ -23,7 +23,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Transmission Media and Networking Devices: Guided media: twisted pair, coaxial cable,",
+      "title": "Transmission Media and Networking Devices: Guided media: twisted pair, coaxial cable",
       "hours": null,
       "topics": [
         "fiber-optic cable",
@@ -53,7 +53,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Network Layer and Routing: Functions of network layer, IP addressing (IPv4) , Subnetting ,",
+      "title": "Network Layer and Routing: Functions of network layer, IP addressing (IPv4) , Subnetting",
       "hours": null,
       "topics": [
         "Routing basics: static vs dynamic, Routing algorithms: distance vector and link state"
@@ -66,7 +66,7 @@
       "hours": null,
       "topics": [
         "differences",
-        "Ports and sockets (basic idea",
+        "Ports and sockets (basic idea)",
         "Application layer protocols: DNS",
         "FTP",
         "HTTP",

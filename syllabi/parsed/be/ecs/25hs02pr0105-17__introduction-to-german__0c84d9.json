@@ -1,0 +1,167 @@
+{
+  "course_slug": "introduction-to-german",
+  "course_code": "25HS02PR0105-17",
+  "course_name": "Introduction to German",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-updated-on-8th-Aug.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Nutrition \u2013 Define Balanced Diet, Nutrition, Optimum Nutrition, Nutrients, Concept",
+      "hours": null,
+      "topics": [
+        "of Health, Recommended Dietary Allowances (RDA)",
+        "Carbohydrates (sources, functions and digestion)",
+        "Proteins (sources, functions and digestion)",
+        "Fats (sources, functions and digestion)",
+        "Micronutrients (vitamins and minerals-sources, functions and digestion) Practical I",
+        "Display of all the foods with the help of students and while demonstrating teacher will again explain role and importance of nutrition in daily life",
+        "Deficiency will lead to chronic diseases and its prevention is very necessary for the quality of life"
+      ],
+      "raw_text": "of Health, Recommended Dietary Allowances (RDA) \u25cf Carbohydrates (sources, functions and digestion) \u25cf Proteins (sources, functions and digestion) \u25cf Fats (sources, functions and digestion) \u25cf Micronutrients (vitamins and minerals-sources, functions and digestion) Practical I \u25cf Display of all the foods with the help of students and while demonstrating teacher will again explain role and importance of nutrition in daily life. Deficiency will lead to chronic diseases and its prevention is very necessary for the quality of life."
+    },
+    {
+      "unit_number": 2,
+      "title": "What is Body Mass Index?",
+      "hours": null,
+      "topics": [
+        "What is Basal Metabolic Rate?",
+        "What is Ideal Body Weight? (Male/Female)",
+        "How to read labels on Food Packets?",
+        "How to choose smart food and Concept of Rainbow diet",
+        "My Food Pyramid or My plate given by ICMR- NIN",
+        "Practical II",
+        "Calculation of Body Mass Index",
+        "Basal Metabolic Rate",
+        "Ideal Body Weight (Male/Female) with the use of self-body measurements",
+        "Demonstration of Rainbow diet, My Food Pyramid or My plate in a class"
+      ],
+      "raw_text": "\u25cf What is Basal Metabolic Rate? \u25cf What is Ideal Body Weight? (Male/Female) \u25cf How to read labels on Food Packets? \u25cf How to choose smart food and Concept of Rainbow diet, My Food Pyramid or My plate given by ICMR- NIN. Practical II \u25cf Calculation of Body Mass Index, Basal Metabolic Rate, Ideal Body Weight (Male/Female) with the use of self-body measurements. \u25cf Demonstration of Rainbow diet, My Food Pyramid or My plate in a class."
+    },
+    {
+      "unit_number": 1,
+      "title": "Introduction to Stress: The Meaning of Stress, types of stress: distress, eustress",
+      "hours": null,
+      "topics": [
+        "Stress Management Techniques I: Treatment 1- (Asanas): Tadasana",
+        "Trikonasana",
+        "Vrikshasana",
+        "Garudasana",
+        "Ardha-Padamasana",
+        "Padamasana",
+        "Vajarasana",
+        "Ushtrasana",
+        "Gomukhasna",
+        "Paschimottanasan",
+        "Ardha Halasana",
+        "Setu- Bandhanasa,Naukasana",
+        "Bhujangasana",
+        "and Dhanurasana",
+        "along with relaxing asanas"
+      ],
+      "raw_text": "Stress Management Techniques I: Treatment 1- (Asanas): Tadasana, Trikonasana, Vrikshasana, Garudasana,, Ardha-Padamasana, Padamasana, Vajarasana, Ushtrasana, Gomukhasna,, Paschimottanasan, ,Ardha Halasana, ,Setu- Bandhanasa,Naukasana, Bhujangasana, and Dhanurasana; along with relaxing asanas"
+    },
+    {
+      "unit_number": 2,
+      "title": "Spiritual approach to stress management",
+      "hours": null,
+      "topics": [
+        "Stress Management Techniques II Treatment 2 \u2013 (Prananyam) Deep breathing",
+        "Yoga",
+        "Mindfulness meditation Rechak",
+        "Purak",
+        "Kumbhak",
+        "Nadi Suddhi and Bhramari Pranayama",
+        "Measuring Academic stress- It can be measure using questionnaire: Academic stress Scale (Sun .et al 2011)"
+      ],
+      "raw_text": "Stress Management Techniques II Treatment 2 \u2013 (Prananyam) Deep breathing, Yoga, Mindfulness meditation Rechak, Purak, Kumbhak, Nadi Suddhi and Bhramari Pranayama. Measuring Academic stress- It can be measure using questionnaire: Academic stress Scale (Sun .et al 2011)."
+    },
+    {
+      "unit_number": 1,
+      "title": "Introduction to RISC and CISC processors",
+      "hours": 6,
+      "topics": [
+        "Introduction to RISC and CISC processors",
+        "Harvard and Von Neumann architecture",
+        "Introduction to Intel's 8086 architecture",
+        "pin diagram",
+        "bus concepts",
+        "addressing modes",
+        "segmentation",
+        "pipelining"
+      ],
+      "raw_text": "Introduction to RISC and CISC processors, Harvard and Von Neumann architecture, Introduction to Intel's 8086 architecture, pin diagram, bus concepts, addressing modes, segmentation, pipelining."
+    },
+    {
+      "unit_number": 2,
+      "title": "Instruction set",
+      "hours": 6,
+      "topics": [
+        "Instruction set",
+        "stack and subroutines- simple and nested",
+        "stack manipulation",
+        "Memory mapping",
+        "interrupts- concept and structure",
+        "interrupt service routines",
+        "simple programs"
+      ],
+      "raw_text": "Instruction set, stack and subroutines- simple and nested, stack manipulation, Memory mapping, interrupts- concept and structure, interrupt service routines, simple programs."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to x51 Family Microcontrollers",
+      "hours": 6,
+      "topics": [
+        "Introduction to x51 Family Microcontrollers",
+        "their Architecture,pindiagram,addressing mode SFRs"
+      ],
+      "raw_text": "Introduction to x51 Family Microcontrollers, their Architecture,pindiagram,addressing mode SFRs."
+    },
+    {
+      "unit_number": 4,
+      "title": "Instruction of 8051",
+      "hours": 6,
+      "topics": [
+        "Instruction of 8051",
+        "stack and subroutines- Memory concept",
+        "interrupts-concept and structure",
+        "interrupt service routines",
+        "Sleep mode",
+        "idle mode",
+        "Run Mode. simple programming"
+      ],
+      "raw_text": "Instruction of 8051 , stack and subroutines- Memory concept, interrupts-concept and structure, interrupt service routines, Sleep mode, idle mode, Run Mode. simple programming."
+    },
+    {
+      "unit_number": 5,
+      "title": "Interfacing of Switches & Relays",
+      "hours": 6,
+      "topics": [
+        "Interfacing of Switches & Relays",
+        "Stepper motor",
+        "LED",
+        "SSD",
+        "LCD",
+        "Analog-to-Digital Converter (ADC)",
+        "DC motor with x51controller"
+      ],
+      "raw_text": "Interfacing of Switches & Relays, Stepper motor, LED, SSD, LCD, Analog-to-Digital Converter (ADC), DC motor with x51controller."
+    },
+    {
+      "unit_number": 6,
+      "title": "Commutation Protocols used with microcontroller: Parallel communicatio",
+      "hours": 5,
+      "topics": [
+        "Commutation Protocols used with microcontroller: Parallel communication",
+        "Serial communication",
+        "Serial Peripheral Interface (SPI)",
+        "I2C Communication",
+        "Introduction to USB"
+      ],
+      "raw_text": "Commutation Protocols used with microcontroller: Parallel communication, Serial communication, Serial Peripheral Interface (SPI), I2C Communication, Introduction to USB."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

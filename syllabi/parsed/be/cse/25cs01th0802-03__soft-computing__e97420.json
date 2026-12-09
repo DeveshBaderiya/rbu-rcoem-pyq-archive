@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Unit I: Introduction to Soft Computing: Soft computing vs. hard computing,",
+      "title": "Unit I: Introduction to Soft Computing: Soft computing vs. hard computing",
       "hours": null,
       "topics": [
         "Characteristics of soft computing",
@@ -23,7 +23,7 @@
       "title": "Artificial Neural Networks: Biological neuron vs. artificial neuron, Activation functions",
       "hours": null,
       "topics": [
-        "and network architecture (single-layer, MLP, etc",
+        "and network architecture (single-layer, MLP, etc.)",
         "Learning rules: Hebbian",
         "Gradient descent",
         "Perceptron",
@@ -43,7 +43,7 @@
       "title": "Fuzzy Systems: Crisp sets vs. fuzzy sets, membership functions, Fuzzy set operations",
       "hours": null,
       "topics": [
-        "and relations, Fuzzy if-then rules (e.g., Mamdani",
+        "and relations, Fuzzy if-then rules (e.g., Mamdani )",
         "fuzzy inference systems",
         "Fuzzification and defuzzification techniques",
         "Fuzzy controllers and applications"
@@ -52,7 +52,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Genetic Algorithm: Basic Genetic Algorithm, Fitness function, Evaluation, Selection,",
+      "title": "Genetic Algorithm: Basic Genetic Algorithm, Fitness function, Evaluation, Selection",
       "hours": null,
       "topics": [
         "Crossover and Mutation",
@@ -65,7 +65,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Swarm Intelligence: Collective Behavior and Swarm Intelligence, Social Insects,",
+      "title": "Swarm Intelligence: Collective Behavior and Swarm Intelligence, Social Insects",
       "hours": null,
       "topics": [
         "Particle Swarm Optimization (PSO) Algorithm, Optimization using PSO",

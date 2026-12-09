@@ -18,7 +18,7 @@
         "regularization",
         "dropout",
         "Batch normalization",
-        "optimization techniques (Adam, SGD"
+        "optimization techniques (Adam, SGD)"
       ],
       "raw_text": "Introduction to perceptrons and multilayer networks, Activation functions, loss functions, Backpropagation and gradient descent, Overfitting, underfitting, regularization, dropout, Batch normalization, optimization techniques (Adam, SGD)"
     },
@@ -72,8 +72,8 @@
       "title": "Multimodal Transformers and Foundation Models",
       "hours": null,
       "topics": [
-        "Vision Transformer (ViT",
-        "Vision and Language alignment: CLIP (Contrastive Language- Image Pretraining",
+        "Vision Transformer (ViT)",
+        "Vision and Language alignment: CLIP (Contrastive Language- Image Pretraining)",
         "Image captioning",
         "models for text-to-image generation",
         "Applications: Text classification, Question Answering, Sentiment Analysis"

@@ -19,14 +19,14 @@
     },
     {
       "unit_number": 2,
-      "title": "Text Processing and Normalization: Text pre-processing: Tokenization, stop-word removal,",
+      "title": "Text Processing and Normalization: Text pre-processing: Tokenization, stop-word removal",
       "hours": null,
       "topics": [
         "stemming",
         "lemmatization",
         "Regular expressions for text",
         "Word normalization and noise removal",
-        "Bag of Words (BoW",
+        "Bag of Words (BoW)",
         "TF-IDF",
         "Word2Vec"
       ],
@@ -39,17 +39,17 @@
       "topics": [
         "dependency parsing",
         "Grammar types and ambiguity",
-        "Named Entity Recognition (NER",
+        "Named Entity Recognition (NER)",
         "Semantic Analysis: Word sense disambiguation",
         "Word embeddings and semantic similarity",
-        "Topic Modeling (LDA",
+        "Topic Modeling (LDA)",
         "Text classification and clustering"
       ],
       "raw_text": "dependency parsing, Grammar types and ambiguity, Named Entity Recognition (NER), Semantic Analysis: Word sense disambiguation, Word embeddings and semantic similarity, Topic Modeling (LDA), Text classification and clustering"
     },
     {
       "unit_number": 4,
-      "title": "Advanced NLP Techniques: Introduction to deep learning in NLP, Overview of RNN, LSTM,",
+      "title": "Advanced NLP Techniques: Introduction to deep learning in NLP, Overview of RNN, LSTM",
       "hours": null,
       "topics": [
         "Transformer models, Introduction to BERT and GPT, NLP with Hugging Face Transformers"

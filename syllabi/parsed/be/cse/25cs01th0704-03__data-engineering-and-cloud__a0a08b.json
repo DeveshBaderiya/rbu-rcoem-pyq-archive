@@ -36,7 +36,7 @@
       "hours": null,
       "topics": [
         "ETL/ELT design patterns",
-        "Processing with Spark (Databricks, EMR, Synapse Spark Pools",
+        "Processing with Spark (Databricks, EMR, Synapse Spark Pools)",
         "SQL-based transformation tools: Big Query, Redshift, Azure Synapse",
         "Handling schema evolution, partitioning, and clustering",
         "Hands-on: Build a Spark pipeline to transform CSV/JSON data on cloud"
@@ -50,7 +50,7 @@
       "topics": [
         "Scheduling and orchestration: AWS Step Functions",
         "Azure Data Factory Pipelines",
-        "GCP Composer (Airflow",
+        "GCP Composer (Airflow)",
         "Error handling and retries, notifications",
         "Workflow monitoring and logging",
         "Hands-on: Build a multi-stage data pipeline using orchestration tools"

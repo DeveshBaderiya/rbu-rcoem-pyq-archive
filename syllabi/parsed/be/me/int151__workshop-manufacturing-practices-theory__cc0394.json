@@ -1,7 +1,7 @@
 {
   "course_slug": "workshop-manufacturing-practices-theory",
   "course_code": "INT151",
-  "course_name": "Workshop / Manufacturing Practices (Theory",
+  "course_name": "Workshop / Manufacturing Practices (Theory)",
   "source_file": "AICTE-Scheme-and-Syllabus.pdf",
   "units": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Introduction to pattern making for metal casting, different types of carpentry tools,",
+      "title": "Introduction to pattern making for metal casting, different types of carpentry tools",
       "hours": null,
       "topics": [
         "measuring tools and marking tools, holding devices, different types of carpentry joints"
@@ -24,7 +24,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Smithy and Forging, Forging tools like chisels, hammers, types of furnaces, types of coal,",
+      "title": "Smithy and Forging, Forging tools like chisels, hammers, types of furnaces, types of coal",
       "hours": null,
       "topics": [
         "Forming operations, Hot working and Cold working of metals"
@@ -53,13 +53,8 @@
       "unit_number": 6,
       "title": "Introduction to Plastic Injection Molding",
       "hours": null,
-      "topics": [
-        "Suggested Text Book 1. \"Elements of Workshop Technology\" Hajra S.K, Choudhury A",
-        "K , Roy Nirjhar Vol",
-        "I and Vol .II, Media Promoters and Publishers Private Ltd",
-        "Mumbai"
-      ],
-      "raw_text": "Suggested Text Book 1. \"Elements of Workshop Technology\" Hajra S.K, Choudhury A. K , Roy Nirjhar Vol. I and Vol .II, Media Promoters and Publishers Private Ltd. Mumbai."
+      "topics": [],
+      "raw_text": ""
     }
   ],
   "program": "B. E",

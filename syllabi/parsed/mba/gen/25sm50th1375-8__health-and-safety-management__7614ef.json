@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Ergonomics - Human factor and systems ; Information input \u2013 Test,",
+      "title": "Introduction to Ergonomics - Human factor and systems ; Information input \u2013 Test",
       "hours": null,
       "topics": [
         "Graphics",
@@ -28,7 +28,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Workplace design \u2013 Applied Anthropometry, Workspace design and seating,",
+      "title": "Workplace design \u2013 Applied Anthropometry, Workspace design and seating",
       "hours": null,
       "topics": [
         "arrangement of components within a physical space",
@@ -51,7 +51,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Industrial accidents and hazards \u2013 Industrial accidents, nature, causes, classification,",
+      "title": "Industrial accidents and hazards \u2013 Industrial accidents, nature, causes, classification",
       "hours": null,
       "topics": [
         "types",

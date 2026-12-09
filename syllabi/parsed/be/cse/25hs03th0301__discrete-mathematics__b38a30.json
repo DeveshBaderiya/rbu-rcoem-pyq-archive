@@ -6,8 +6,8 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "(9 Lectures)",
-      "hours": null,
+      "title": "Combinatorics: Addition and multiplication rule in combinatorics",
+      "hours": 9,
       "topics": [
         "Combinatorics: Addition and multiplication rule in combinatorics",
         "Linear and Circular permutation",
@@ -23,8 +23,8 @@
     },
     {
       "unit_number": 2,
-      "title": "(8 Lectures)",
-      "hours": null,
+      "title": "Modular Arithmetic: Modular Arithmetic",
+      "hours": 8,
       "topics": [
         "Modular Arithmetic: Modular Arithmetic",
         "Euclid's Algorithm",
@@ -40,8 +40,8 @@
     },
     {
       "unit_number": 3,
-      "title": "(7 Lectures)",
-      "hours": null,
+      "title": "Mathematical Logic: Statement and notations",
+      "hours": 7,
       "topics": [
         "Mathematical Logic: Statement and notations",
         "connectives",
@@ -59,8 +59,8 @@
     },
     {
       "unit_number": 4,
-      "title": "(9 Lectures)",
-      "hours": null,
+      "title": "Groups and Fields: Group definitions and examples",
+      "hours": 9,
       "topics": [
         "Groups and Fields: Group definitions and examples",
         "cyclic group",
@@ -76,8 +76,8 @@
     },
     {
       "unit_number": 5,
-      "title": "(7 Lectures)",
-      "hours": null,
+      "title": "Lattice theory: Lattices as partially ordered set",
+      "hours": 7,
       "topics": [
         "Lattice theory: Lattices as partially ordered set",
         "Properties of Lattice",

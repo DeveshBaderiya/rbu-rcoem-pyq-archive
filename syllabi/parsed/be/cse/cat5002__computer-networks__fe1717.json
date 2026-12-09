@@ -28,8 +28,8 @@
         "UNIT \u2013 III Transport Layer: Elements of Transport protocols: Addressing",
         "Connection establishment",
         "Connection release",
-        "User Datagram Protocol (UDP",
-        "Transmission Control Protocol (TCP",
+        "User Datagram Protocol (UDP)",
+        "Transmission Control Protocol (TCP)",
         "TCP congestion control",
         "Traffic shaping Leaky Bucket and token bucket",
         "Algorithm"
@@ -38,15 +38,15 @@
     },
     {
       "unit_number": 4,
-      "title": "Application Layer: Domain Name Space (DNS), File Transfer Protocol (FTP), WWW, HTTP,",
+      "title": "Application Layer: Domain Name Space (DNS), File Transfer Protocol (FTP), WWW, HTTP",
       "hours": null,
       "topics": [
         "Network security principles and threats",
-        "Cryptographic techniques (symmetric/asymmetric encryption",
+        "Cryptographic techniques (symmetric/asymmetric encryption)",
         "SSL/TLS protocols",
         "UNIT \u2013 V Firewalls",
         "VPNs",
-        "and IPS/IDS (Intrusion Detection and Prevention Systems",
+        "and IPS/IDS (Intrusion Detection and Prevention Systems)",
         "Bluetooth",
         "Load Balancing Optimization using AI/ML, AI-based Threat Hunting in Network Security"
       ],

@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Cyber Physical Systems in the Real World, Basic Principles of Cyber Physical Systems,",
+      "title": "Cyber Physical Systems in the Real World, Basic Principles of Cyber Physical Systems",
       "hours": null,
       "topics": [
         "Industry 4.0",
@@ -25,7 +25,7 @@
       "title": "Key design drivers and quality attributes of CPS. Attributes of high confidence CPS, Hardware",
       "hours": null,
       "topics": [
-        "platforms for Cyber Physical Systems (Sensors/Actuators, Microprocessor/Microcontrollers",
+        "platforms for Cyber Physical Systems (Sensors/Actuators, Microprocessor/Microcontrollers)",
         "Wireless Technologies for Cyber Physical Systems"
       ],
       "raw_text": "platforms for Cyber Physical Systems (Sensors/Actuators, Microprocessor/Microcontrollers), Wireless Technologies for Cyber Physical Systems"

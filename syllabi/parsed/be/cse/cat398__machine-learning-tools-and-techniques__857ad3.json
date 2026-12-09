@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Machine Learning Basics: Types of ML, Data preprocessing, Over fitting and under fitting;",
+      "title": "Machine Learning Basics: Types of ML, Data preprocessing, Over fitting and under fitting",
       "hours": null,
       "topics": [
         "Introduction to IPython"
@@ -17,35 +17,47 @@
       "unit_number": 2,
       "title": "Introduction to NumPy ; Data Manipulation with Python",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Introduction to NumPy",
+        "Data Manipulation with Python"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 3,
       "title": "Visualization with Matplotlib & Scipy; Sci-kit Learn",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Visualization with Matplotlib & Scipy",
+        "Sci-kit Learn"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 4,
       "title": "Tensorflow, Pytorch",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Tensorflow, Pytorch"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 5,
       "title": "Keras, Rapid Minor",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Keras, Rapid Minor"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 6,
       "title": "Colab, Shogun, Weka",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Colab, Shogun, Weka"
+      ],
       "raw_text": ""
     }
   ],

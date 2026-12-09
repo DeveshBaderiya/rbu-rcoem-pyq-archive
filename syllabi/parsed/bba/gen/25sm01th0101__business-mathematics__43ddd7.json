@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Ratio Proportion and Set theory: Set Theory- Introduction, Definition of Set,",
+      "title": "Ratio Proportion and Set theory: Set Theory- Introduction, Definition of Set",
       "hours": null,
       "topics": [
         "Representation of a Set",
@@ -62,7 +62,7 @@
       "title": "Permutation and Combination: Permutations of \u2018n\u2019 dissimilar objects taken \u2018r\u2019",
       "hours": null,
       "topics": [
-        "at time (with or without repetition",
+        "at time (with or without repetition)",
         "Combinations of \u2018r\u2019 objects taken from \u2018n\u2019 objects",
         "problems",
         "Applications"

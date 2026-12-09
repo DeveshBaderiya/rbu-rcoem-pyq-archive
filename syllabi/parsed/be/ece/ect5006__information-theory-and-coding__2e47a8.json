@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Information Theory: Amount of information, Entropy, Joint entropy, Conditional entropy,",
+      "title": "Information Theory: Amount of information, Entropy, Joint entropy, Conditional entropy",
       "hours": null,
       "topics": [
         "Relative entropy",
@@ -33,7 +33,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Linear Block Codes: Introduction to error control codes, error detection and correction,",
+      "title": "Linear Block Codes: Introduction to error control codes, error detection and correction",
       "hours": null,
       "topics": [
         "automatic repeat request",
@@ -48,7 +48,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Cyclic Codes: Introduction, cyclic codes generation, Matrix Description of cyclic codes,",
+      "title": "Cyclic Codes: Introduction, cyclic codes generation, Matrix Description of cyclic codes",
       "hours": null,
       "topics": [
         "Burst error correction, Golay codes, CRC codes, Circuit implementation of cyclic codes",
@@ -56,11 +56,9 @@
         "BCH codes",
         "Decoding of BCH codes",
         "R S codes",
-        "Implementation of RS encoders and decoders Scheme and Syllabus",
-        "Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 121"
+        "Implementation of RS encoders and decoders"
       ],
-      "raw_text": "Burst error correction, Golay codes, CRC codes, Circuit implementation of cyclic codes. BCH and RS Codes , BCH codes, Decoding of BCH codes, R S codes, Implementation of RS encoders and decoders Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 121"
+      "raw_text": "Burst error correction, Golay codes, CRC codes, Circuit implementation of cyclic codes. BCH and RS Codes , BCH codes, Decoding of BCH codes, R S codes, Implementation of RS encoders and decoders Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 121"
     },
     {
       "unit_number": 5,

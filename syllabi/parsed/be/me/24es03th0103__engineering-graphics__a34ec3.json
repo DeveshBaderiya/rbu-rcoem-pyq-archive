@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Engineering Drawing and Engineering Curves: Principles of Engineering Graphics and their significance,",
+      "title": "Introduction to Engineering Drawing and Engineering Curves: Principles of Engineering Graphics and their significance",
       "hours": null,
       "topics": [
         "usage of drawing instruments",
@@ -36,7 +36,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Sections of Solids and Development of Surfaces: Theory of sectioning, sections of prism, pyramid, cylinder and cone,",
+      "title": "Sections of Solids and Development of Surfaces: Theory of sectioning, sections of prism, pyramid, cylinder and cone",
       "hours": null,
       "topics": [
         "Development of lateral surfaces of solids",

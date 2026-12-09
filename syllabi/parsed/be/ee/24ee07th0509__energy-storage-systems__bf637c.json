@@ -1,0 +1,69 @@
+{
+  "course_slug": "energy-storage-systems",
+  "course_code": "24EE07TH0509",
+  "course_name": "Energy Storage Systems",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_B.Tech_Electrical_AI_And_Applications_2024_25_Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Solar Energy",
+      "hours": 6,
+      "topics": [
+        "Global and Indian solar energy potential",
+        "Types of solar energy: Thermal and Photovoltaic",
+        "Basic principles of solar radiation",
+        "Solar constant",
+        "solar spectrum",
+        "Extraterrestrial and terrestrial radiation",
+        "Solar time",
+        "solar angle",
+        "sun-path diagrams",
+        "Tilt angle",
+        "tracking systems",
+        "Solar radiation data and modeling"
+      ],
+      "raw_text": "Global and Indian solar energy potential, Types of solar energy: Thermal and Photovoltaic, Basic principles of solar radiation, Solar constant, solar spectrum, Extraterrestrial and terrestrial radiation, Solar time, solar angle, sun-path diagrams, Tilt angle, tracking systems, Solar radiation data and modeling"
+    },
+    {
+      "unit_number": 3,
+      "title": "Solar PV Fundaments Introduction to photovoltaic solar cell",
+      "hours": 8,
+      "topics": [
+        "characteristics and its connections",
+        "Concept of Maximum Power Point tracking",
+        "Different PV topologies"
+      ],
+      "raw_text": "characteristics and its connections, Concept of Maximum Power Point tracking, Different PV topologies."
+    },
+    {
+      "unit_number": 3,
+      "title": "Wind Energy",
+      "hours": 6,
+      "topics": [
+        "Wind Energy Conversion",
+        "Potential",
+        "Nature of the wind",
+        "Types of wind turbines",
+        "Wind- Electric Generation"
+      ],
+      "raw_text": "Wind Energy Conversion, Potential, Nature of the wind, Types of wind turbines, Wind- Electric Generation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Other Renewable Sources",
+      "hours": 8,
+      "topics": [
+        "Introduction to hydel-power generation",
+        "tidal energy",
+        "biomass energy",
+        "geothermal energy",
+        "Other renewable Energy Sources"
+      ],
+      "raw_text": "Introduction to hydel-power generation, tidal energy, biomass energy, geothermal energy, Other renewable Energy Sources"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

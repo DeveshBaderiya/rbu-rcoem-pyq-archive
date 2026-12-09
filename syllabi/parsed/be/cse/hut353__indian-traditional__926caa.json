@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Basic Structure of Indian Traditional Knowledge: Vedas, Upavedas, Vedang, Upadang,",
+      "title": "Basic Structure of Indian Traditional Knowledge: Vedas, Upavedas, Vedang, Upadang",
       "hours": null,
       "topics": [
         "scientific approach"
@@ -17,7 +17,9 @@
       "unit_number": 2,
       "title": "Ecology and Indian Traditional Knowledge: Meaning, role, case studies",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Ecology and Indian Traditional Knowledge: Meaning, role, case studies"
+      ],
       "raw_text": ""
     },
     {
@@ -31,7 +33,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Indian Philosophical traditions: Nyay, Sankaya, Yog, Mimansa, Jainism, Buddhism,",
+      "title": "Indian Philosophical traditions: Nyay, Sankaya, Yog, Mimansa, Jainism, Buddhism",
       "hours": null,
       "topics": [
         "Sikhism, and other approaches"

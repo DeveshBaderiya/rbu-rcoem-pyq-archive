@@ -20,7 +20,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Process: Introduction, Threads, CPU Scheduling algorithms, Inter-process communication,",
+      "title": "Process: Introduction, Threads, CPU Scheduling algorithms, Inter-process communication",
       "hours": null,
       "topics": [
         "Critical section problem, Semaphores, Classical process coordination problem"
@@ -41,9 +41,9 @@
       "title": "Memory Management: Concept of Fragmentation, Swapping, Paging, Segmentation",
       "hours": null,
       "topics": [
-        "Virtual memory: Demand Paging, Page replacement algorithm, Thrashing"
+        "Virtual memory: Demand Paging, replacement algorithm, Thrashing"
       ],
-      "raw_text": "Virtual memory: Demand Paging, Page replacement algorithm, Thrashing."
+      "raw_text": "Virtual memory: Demand Paging, replacement algorithm, Thrashing."
     },
     {
       "unit_number": 5,

@@ -10,7 +10,7 @@
       "hours": 8,
       "topics": [
         "Tribology in design - bearing material its properties and construction Tribological design of oil seals and gasket",
-        "Tribology in industry (Maintenance",
+        "Tribology in industry (Maintenance)",
         "Basic modes of lubrication",
         "properties of lubricants",
         "additives",
@@ -19,7 +19,7 @@
         "oil conservation",
         "oil emulsion",
         "Bearing Terminology -Types of Sliding contact, rolling contact bearings",
-        "Comparison between sliding and rolling contact bearing. (Theoretical treatment only"
+        "Comparison between sliding and rolling contact bearing. (Theoretical treatment only)"
       ],
       "raw_text": "Tribology in design - bearing material its properties and construction Tribological design of oil seals and gasket. Tribology in industry (Maintenance). Basic modes of lubrication, properties of lubricants, additives, EP lubricants, Recycling of used oil, oil conservation, oil emulsion. Bearing Terminology -Types of Sliding contact, rolling contact bearings. Comparison between sliding and rolling contact bearing. (Theoretical treatment only)"
     },
@@ -39,7 +39,7 @@
         "factors affecting wear",
         "Theories of wear",
         "Wear measurement",
-        "Approaches to friction control and wear prevention.(Numericals"
+        "Approaches to friction control and wear prevention.(Numericals)"
       ],
       "raw_text": "Friction- classification, causes of friction, Theories of dry friction, Friction measurement, Stick-slip motion and friction instabilities. Wear - classification, wear between solids, wear between solid and liquids, factors affecting wear, Theories of wear, Wear measurement. Approaches to friction control and wear prevention.(Numericals)"
     },
@@ -60,7 +60,7 @@
         "centre of pressure",
         "frictional force equation",
         "Tiltling pad thrust bearing \u2013 bearing-Pressure equation",
-        "frictional force equation.(Numericals on Raimondi and Boyd approach and thrust bearing only"
+        "frictional force equation.(Numericals on Raimondi and Boyd approach and thrust bearing only)"
       ],
       "raw_text": "Theory of hydrodynamic lubrication, mechanism of pressure development in oil film. Two dimensional Reynold's equation and its limitations, Petroff`'s equation. 239 Shri Ramdeobaba College Of Engineering and Management, Nagpur Infinitely long journal bearing, infinitely short journal bearing and finite bearing, Designing journal bearing using Raimondi and Boyd approach. Hydrodynamic thrust bearing-Introduction, types. Flat plate thrust bearing-Pressure equation, load, centre of pressure, frictional force equation. Tiltling pad thrust bearing \u2013 bearing-Pressure equation, load, centre of pressure, frictional force equation.(Numericals on Raimondi and Boyd approach and thrust bearing only)"
     },
@@ -76,7 +76,7 @@
         "optimum design of stepped bearing",
         "compensators and their actions",
         "Squeeze film lubrication-Basic concept",
-        "circular and rectangular plate approaching a plane (Numericals on hydrostatic bearing, Squeeze film lubrication"
+        "circular and rectangular plate approaching a plane (Numericals on hydrostatic bearing, Squeeze film lubrication)"
       ],
       "raw_text": "Hydrostatic lubrication- viscous flow through rectangular slot, load carrying capacity, flow requirement of hydrostatic step bearing, energy losses, optimum design of stepped bearing, compensators and their actions. Squeeze film lubrication-Basic concept, circular and rectangular plate approaching a plane (Numericals on hydrostatic bearing, Squeeze film lubrication)."
     },
@@ -95,7 +95,7 @@
         "disadvantages",
         "applications of tilting pad bearing",
         "hydrostatic and hydrodynamic bearing with air lubrication",
-        "Active and passive magnetic bearings(working principle, types and advantages over conventional bearing).(Theoretical treatment only"
+        "Active and passive magnetic bearings(working principle, types and advantages over conventional bearing).(Theoretical treatment only)"
       ],
       "raw_text": "Elasto - hydrodynamic lubrication-Principle and applications, pressure viscosity term in Reynold's equation, Hertz theory, Ertel - Grubin equation, lubrication of spheres. Gas(air) lubricated bearings-Introduction, advantages, disadvantages, applications of tilting pad bearing, hydrostatic and hydrodynamic bearing with air lubrication, Active and passive magnetic bearings(working principle, types and advantages over conventional bearing).(Theoretical treatment only)"
     },
@@ -113,7 +113,7 @@
         "Other bearings-porous bearing",
         "foil bearing",
         "Lobe",
-        "hybrid bearing.(Theoretical treatment only"
+        "hybrid bearing.(Theoretical treatment only)"
       ],
       "raw_text": "Lubrication in rolling, forging, drawing and extrusion. Mechanics of tyre road interaction, road grip, wheel on rail road. Surface engineering for wear and corrosion resistance-diffusion, plating and coating methods, selection of coatings, properties and parameters of coatings. Other bearings-porous bearing, foil bearing, Lobe, hybrid bearing.(Theoretical treatment only)"
     }

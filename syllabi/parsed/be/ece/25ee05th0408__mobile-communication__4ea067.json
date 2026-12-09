@@ -21,7 +21,7 @@
     },
     {
       "unit_number": 2,
-      "title": "\u2013 2G and 3G Cellular Systems",
+      "title": "2G and 3G Cellular Systems",
       "hours": null,
       "topics": [
         "The Cellular Concept- frequency reuse",
@@ -37,7 +37,7 @@
     },
     {
       "unit_number": 3,
-      "title": "\u2013 Mobile Communication Standards",
+      "title": "Mobile Communication Standards",
       "hours": null,
       "topics": [
         "IEEE 802.11 WLAN standard and its variants",
@@ -51,7 +51,7 @@
     },
     {
       "unit_number": 4,
-      "title": "\u2013 Beyond 3G",
+      "title": "Beyond 3G",
       "hours": null,
       "topics": [
         "HSPA and LTE",
@@ -63,11 +63,9 @@
         "Heterogeneous Networks",
         "Internetworking",
         "MIMO Systems",
-        "Beamforming Techniques Scheme and Syllabus B",
-        "Tech",
-        "Electronics and Communication Engineering (RBU) Page 123"
+        "Beamforming Techniques 123"
       ],
-      "raw_text": "HSPA and LTE, Architecture, Radio interface and channels, Quality of Service, OFDM, NOMA, Heterogeneous Networks, Internetworking, MIMO Systems, Beamforming Techniques Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 123"
+      "raw_text": "HSPA and LTE, Architecture, Radio interface and channels, Quality of Service, OFDM, NOMA, Heterogeneous Networks, Internetworking, MIMO Systems, Beamforming Techniques Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 123"
     },
     {
       "unit_number": 5,

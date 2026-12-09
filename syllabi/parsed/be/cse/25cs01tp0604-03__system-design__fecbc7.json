@@ -17,7 +17,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Databases in Designing Systems: Relational databases, Non-relational databases,",
+      "title": "Databases in Designing Systems: Relational databases, Non-relational databases",
       "hours": null,
       "topics": [
         "How to choose a database, Database sharding and partitioning, Database indexing"

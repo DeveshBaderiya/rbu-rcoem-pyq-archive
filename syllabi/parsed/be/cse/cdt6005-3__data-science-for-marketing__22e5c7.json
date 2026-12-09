@@ -42,7 +42,7 @@
       "hours": null,
       "topics": [
         "Regression Models for Sales Forecasting",
-        "Time Series Forecasting Methods (ARIMA, Prophet",
+        "Time Series Forecasting Methods (ARIMA, Prophet)",
         "AI-Powered Recommendation Systems: Collaborative vs",
         "Content-Based Filtering",
         "Personalization Strategies in Digital Marketing",
@@ -55,10 +55,10 @@
       "title": "Marketing Campaign Analytics & A/B Testing",
       "hours": null,
       "topics": [
-        "Key Marketing KPIs (CAC, ROAS, Conversion Rate, CTR",
+        "Key Marketing KPIs (CAC, ROAS, Conversion Rate, CTR)",
         "A/B Testing & Multivariate Testing for Campaign Optimization",
-        "Attribution Models (First-Touch, Last-Touch, Multi-Touch",
-        "Web and Social Media Analytics Tools (Google Analytics, Facebook Insights",
+        "Attribution Models (First-Touch, Last-Touch, Multi-Touch)",
+        "Web and Social Media Analytics Tools (Google Analytics, Facebook Insights)",
         "Case Study: Measuring the ROI of AI-Driven Marketing"
       ],
       "raw_text": "Key Marketing KPIs (CAC, ROAS, Conversion Rate, CTR), A/B Testing & Multivariate Testing for Campaign Optimization, Attribution Models (First-Touch, Last-Touch, Multi-Touch), Web and Social Media Analytics Tools (Google Analytics, Facebook Insights), Case Study: Measuring the ROI of AI-Driven Marketing"

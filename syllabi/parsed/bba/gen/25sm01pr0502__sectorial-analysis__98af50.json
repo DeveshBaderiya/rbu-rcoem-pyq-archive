@@ -9,9 +9,9 @@
       "title": "Introduction to Sectorial Analysis",
       "hours": null,
       "topics": [
-        "\uf0b7 Meaning and Scope of Sectorial Analysis \uf0b7 Role of Sectors in Economic Development \uf0b7 Classification: Primary",
-        "Secondary",
-        "Tertiary Sectors"
+        "Meaning and Scope of Sectorial Analysis",
+        "Role of Sectors in Economic Development",
+        "Classification: Primary, Secondary, Tertiary Sectors"
       ],
       "raw_text": "\uf0b7 Meaning and Scope of Sectorial Analysis \uf0b7 Role of Sectors in Economic Development \uf0b7 Classification: Primary, Secondary, Tertiary Sectors"
     },
@@ -20,11 +20,9 @@
       "title": "Frameworks for Sectorial Analysis",
       "hours": null,
       "topics": [
-        "\uf0b7 PESTEL",
-        "SWOT",
-        "and Porter\u2019s Five Forces in sector analysis \uf0b7 Industry Life Cycle \uf0b7 Use of financial ratios",
-        "growth rates",
-        "and trend analysis"
+        "PESTEL, SWOT, and Porter\u2019s Five Forces in sector analysis",
+        "Industry Life Cycle",
+        "Use of financial ratios, growth rates, and trend analysis"
       ],
       "raw_text": "\uf0b7 PESTEL, SWOT, and Porter\u2019s Five Forces in sector analysis \uf0b7 Industry Life Cycle \uf0b7 Use of financial ratios, growth rates, and trend analysis"
     },
@@ -33,7 +31,8 @@
       "title": "Primary Sector Analysis",
       "hours": null,
       "topics": [
-        "\uf0b7 Agriculture, Mining, Forestry & Fisheries \uf0b7 Policy Impact, Current Issues"
+        "Agriculture, Mining, Forestry & Fisheries",
+        "Policy Impact, Current Issues"
       ],
       "raw_text": "\uf0b7 Agriculture, Mining, Forestry & Fisheries \uf0b7 Policy Impact, Current Issues"
     },
@@ -42,7 +41,8 @@
       "title": "Secondary Sector Analysis",
       "hours": null,
       "topics": [
-        "\uf0b7 Manufacturing and Industrial Sector \uf0b7 Make in India & Industrial Policies"
+        "Manufacturing and Industrial Sector",
+        "Make in India & Industrial Policies"
       ],
       "raw_text": "\uf0b7 Manufacturing and Industrial Sector \uf0b7 Make in India & Industrial Policies"
     },
@@ -51,10 +51,8 @@
       "title": "Tertiary Sector Analysis",
       "hours": null,
       "topics": [
-        "\uf0b7 Services Sector: IT",
-        "Banking",
-        "Tourism",
-        "Education \uf0b7 Globalization & Digitalization Impact"
+        "Services Sector: IT, Banking, Tourism, Education",
+        "Globalization & Digitalization Impact"
       ],
       "raw_text": "\uf0b7 Services Sector: IT, Banking, Tourism, Education \uf0b7 Globalization & Digitalization Impact"
     },
@@ -63,10 +61,8 @@
       "title": "Emerging Sectors & Innovation",
       "hours": null,
       "topics": [
-        "\uf0b7 Renewable Energy",
-        "E-commerce",
-        "FinTech",
-        "Start-ups \uf0b7 Role of Innovation in Sectorial Growth"
+        "Renewable Energy, E-commerce, FinTech, Start-ups",
+        "Role of Innovation in Sectorial Growth"
       ],
       "raw_text": "\uf0b7 Renewable Energy, E-commerce, FinTech, Start-ups \uf0b7 Role of Innovation in Sectorial Growth"
     },
@@ -75,9 +71,8 @@
       "title": "Sectorial Policies & Government Initiatives",
       "hours": null,
       "topics": [
-        "\uf0b7 Industrial Policy",
-        "FDI",
-        "Export-Import Policies \uf0b7 Sustainable Development Goals (SDGs) and ESG factors"
+        "Industrial Policy, FDI, Export-Import Policies",
+        "Sustainable Development Goals (SDGs) and ESG factors"
       ],
       "raw_text": "\uf0b7 Industrial Policy, FDI, Export-Import Policies \uf0b7 Sustainable Development Goals (SDGs) and ESG factors"
     },
@@ -86,7 +81,7 @@
       "title": "Practical Project & Presentation",
       "hours": null,
       "topics": [
-        "\uf0b7 Students prepare a Sectorial Analysis Report on a selected (Allotted) industry (Indian or Global"
+        "Students prepare a Sectorial Analysis Report on a selected (Allotted) industry (Indian or Global)"
       ],
       "raw_text": "\uf0b7 Students prepare a Sectorial Analysis Report on a selected (Allotted) industry (Indian or Global)"
     }

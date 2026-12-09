@@ -13,7 +13,7 @@
         "Floating Point number representation",
         "Basics of Computer Architecture and Organization",
         "Evolution of Computing System",
-        "Performance Metrics (MIPS, FLOPS, CPI, IPC, Execution time"
+        "Performance Metrics (MIPS, FLOPS, CPI, IPC, Execution time)"
       ],
       "raw_text": "Number Systems and their operations, Floating Point number representation, Basics of Computer Architecture and Organization, Evolution of Computing System, Performance Metrics (MIPS, FLOPS, CPI, IPC, Execution time)."
     },
@@ -54,7 +54,7 @@
       "topics": [
         "Introduction to I/O systems: I/O interface and bus systems",
         "Modes of data Transfer: Program I/O",
-        "Interrupt driven I/O and Direct Memory access (DMA",
+        "Interrupt driven I/O and Direct Memory access (DMA)",
         "I/O addressing Techniques",
         "Interrupts: Interrupts and interrupt handling mechanisms"
       ],

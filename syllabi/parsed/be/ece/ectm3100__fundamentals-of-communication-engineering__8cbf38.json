@@ -19,7 +19,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Introduction to Noise, Types of Noise, Noise Calculation, Noise factor, Noise Temperature,",
+      "title": "Introduction to Noise, Types of Noise, Noise Calculation, Noise factor, Noise Temperature",
       "hours": null,
       "topics": [
         "Pre-Emphasis and De-Emphasis"
@@ -46,7 +46,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Spread \u2013 Spectrum Communication: - Study of PN sequences, direct sequence methods,",
+      "title": "Spread \u2013 Spectrum Communication: - Study of PN sequences, direct sequence methods",
       "hours": null,
       "topics": [
         "Frequency hop methods, slow and fast frequency hop",

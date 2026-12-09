@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Algorithms, and the need for analysing algorithms. Mathematical foundations,",
+      "title": "Introduction to Algorithms, and the need for analysing algorithms. Mathematical foundations",
       "hours": null,
       "topics": [
         "summation of arithmetic and geometric series",
@@ -57,7 +57,7 @@
     },
     {
       "unit_number": 5,
-      "title": "P Class problems, NP class problems, NP-hard and NP-complete problems, basic concepts,",
+      "title": "P Class problems, NP class problems, NP-hard and NP-complete problems, basic concepts",
       "hours": null,
       "topics": [
         "Examples of Deterministic Versus non-deterministic algorithms",

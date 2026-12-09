@@ -42,7 +42,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Network Layer : Internet Protocol (IP) \u2013 Logical Addressing: IPV4, IPV6; Address mapping: ARP, RARP,",
+      "title": "Network Layer : Internet Protocol (IP) \u2013 Logical Addressing: IPV4, IPV6; Address mapping: ARP, RARP",
       "hours": null,
       "topics": [
         "BOOTP and DHCP\u2013Delivery, Forwarding and Unicast Routing protocols"
@@ -56,8 +56,8 @@
       "topics": [
         "release",
         "Crash recovery",
-        "User Datagram Protocol (UDP",
-        "Transmission Control Protocol(TCP",
+        "User Datagram Protocol (UDP)",
+        "Transmission Control Protocol(TCP)",
         "TCP Congestion Control",
         "Quality of Service, QoS improving techniques: Leaky Bucket and Token Bucket algorithm"
       ],

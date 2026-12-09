@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Casing the Establishment: What is foot printing, Internet Foot printing, Scanning,",
+      "title": "Casing the Establishment: What is foot printing, Internet Foot printing, Scanning",
       "hours": null,
       "topics": [
         "Enumeration, Basic Banner Grabbing, Enumerating Common Network services"
@@ -61,7 +61,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Remote Control Insecurities, Discovering Remote Control Software, Connection,",
+      "title": "Remote Control Insecurities, Discovering Remote Control Software, Connection",
       "hours": null,
       "topics": [
         "Weakness.VNC",

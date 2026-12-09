@@ -14,8 +14,8 @@
         "Problem-Solving and Search Strategies: AI as a Problem-Solving Tool",
         "State Space Representation",
         "Problem Formulation in AI",
-        "Search Strategies in AI: Uninformed Search: Breadth-First Search (BFS",
-        "Depth-First Search (DFS",
+        "Search Strategies in AI: Uninformed Search: Breadth-First Search (BFS)",
+        "Depth-First Search (DFS)",
         "Informed Search (Heuristic Search): A* Algorithm",
         "Greedy Best-First Search"
       ],
@@ -58,7 +58,7 @@
         "Logistic Regression Classification Techniques: Decision Trees",
         "Na\u00efve Bayes Classifier",
         "k-Nearest Neighbors",
-        "Support Vector Machines (SVM",
+        "Support Vector Machines (SVM)",
         "Model Evaluation Metrics: Overfitting & Underfitting, Bias-Variance Trade-off",
         "Performance Metrics: Accuracy, Precision, Recall, F1-Score, ROC Curve",
         "Unsupervised Learning: Clustering Techniques: k-Means Clustering",
@@ -79,7 +79,7 @@
         "Convolutional Neural Networks (CNNs): CNN Architecture",
         "Convolution and Pooling Layers Applications in Image Processing",
         "Recurrent Neural Networks (RNNs): Basics of RNNs",
-        "Long Short-Term Memory (LSTM) and Gated Recurrent Units (GRU",
+        "Long Short-Term Memory (LSTM) and Gated Recurrent Units (GRU)",
         "Applications in Time-Series Forecasting"
       ],
       "raw_text": "Introduction to Neural Networks: Biological Neurons vs. Artificial Neurons, Perceptron Model. Multi-Layer Perceptron (MLP) and Backpropagation: Structure of a Multi-Layer Neural Network, Backpropagation Algorithm Deep Learning Overview: Introduction to Deep Learning Architectures, Convolutional Neural Networks (CNNs): CNN Architecture, Convolution and Pooling Layers Applications in Image Processing. Recurrent Neural Networks (RNNs): Basics of RNNs, Long Short-Term Memory (LSTM) and Gated Recurrent Units (GRU), Applications in Time-Series Forecasting."
@@ -90,7 +90,7 @@
       "hours": 8,
       "topics": [
         "Reinforcement Learning (RL): Basics of Reinforcement Learning",
-        "Markov Decision Process (MDP",
+        "Markov Decision Process (MDP)",
         "Q-Learning and Deep Q-Networks",
         "Applications of RL in Gaming and Robotics",
         "Introduction to Natural Language Processing (NLP): NLP Overview and Applications",

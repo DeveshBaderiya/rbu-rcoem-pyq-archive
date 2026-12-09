@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Smart City: Concept, Definition, Criteria for smart cities, Smartness (Eg. Environment,",
+      "title": "Smart City: Concept, Definition, Criteria for smart cities, Smartness (Eg. Environment",
       "hours": null,
       "topics": [
         "Mobility, Economy, Utilities, Transportation, road Infrastructure, Health Care etc"
@@ -15,7 +15,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Sensor Characteristics: Transfer function, accuracy, calibration, hysteresis, nonlinearity,",
+      "title": "Sensor Characteristics: Transfer function, accuracy, calibration, hysteresis, nonlinearity",
       "hours": null,
       "topics": [
         "saturation",
@@ -32,7 +32,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Review of transducers for various parameters (like temperature, pressure, flow, level,",
+      "title": "Review of transducers for various parameters (like temperature, pressure, flow, level",
       "hours": null,
       "topics": [
         "humidity, acceleration, vibration etc",
@@ -49,21 +49,19 @@
     },
     {
       "unit_number": 4,
-      "title": "IEEE Standards for advance Sensors: Fundamentals, IEEE 1451 standard for smart sensors,",
+      "title": "IEEE Standards for advance Sensors: Fundamentals, IEEE 1451 standard for smart sensors",
       "hours": null,
       "topics": [
         "Sensor Signals and Systems",
         "Sensor speci\ufb01cations",
         "Sensor Characteristics",
-        "Physical principles of sensing",
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 159"
+        "Physical principles of sensing"
       ],
-      "raw_text": "Sensor Signals and Systems, Sensor speci\ufb01cations, Sensor Characteristics, Physical principles of sensing. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 159"
+      "raw_text": "Sensor Signals and Systems, Sensor speci\ufb01cations, Sensor Characteristics, Physical principles of sensing. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 159"
     },
     {
       "unit_number": 5,
-      "title": "Applications: Smart street lighting, Smart Parking, Environmental pollution monitoring,",
+      "title": "Applications: Smart street lighting, Smart Parking, Environmental pollution monitoring",
       "hours": null,
       "topics": [
         "Vehicular tracking",

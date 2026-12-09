@@ -44,12 +44,9 @@
         "Large Scale Fading",
         "Small Scale fading",
         "Error Performance in AWGN and Fading channel",
-        "Multiple Access techniques",
-        "Scheme and Syllabus B",
-        "Tech",
-        "Electronics and Communication Engineering (RBU) Page 107"
+        "Multiple Access techniques. 107"
       ],
-      "raw_text": "Basics of Cellular Systems, Wireless Channel Models, Large Scale Fading, Small Scale fading, Error Performance in AWGN and Fading channel, Multiple Access techniques. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 107"
+      "raw_text": "Basics of Cellular Systems, Wireless Channel Models, Large Scale Fading, Small Scale fading, Error Performance in AWGN and Fading channel, Multiple Access techniques. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 107"
     },
     {
       "unit_number": 4,
@@ -72,7 +69,7 @@
       "topics": [
         "Introduction to 5G and Beyond",
         "MIMO Systems and Spatial Diversity",
-        "Software-Defined Radio (SDR",
+        "Software-Defined Radio (SDR)",
         "Cognitive Radio",
         "Communication System Security and Privacy"
       ],

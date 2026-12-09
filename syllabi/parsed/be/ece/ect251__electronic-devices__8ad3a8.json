@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "P-N junction as a Diode: \u2013 Characteristics, resistance, capacitance, small signal switching models,",
+      "title": "P-N junction as a Diode: \u2013 Characteristics, resistance, capacitance, small signal switching models",
       "hours": null,
       "topics": [
         "diode switching time",
@@ -35,15 +35,14 @@
     },
     {
       "unit_number": 3,
-      "title": "Field effect Transistor: - JFET \u2013 Classification, construction, Operation, Characteristics;",
+      "title": "Field effect Transistor: - JFET \u2013 Classification, construction, Operation, Characteristics",
       "hours": null,
       "topics": [
         "various configurations of FET amplifier (CS, CD, CG) and their features",
         "Biasing schemes for FET amplifier",
-        "FET as VVR. 46",
-        "P a g e"
+        "FET as VVR"
       ],
-      "raw_text": "various configurations of FET amplifier (CS, CD, CG) and their features, Biasing schemes for FET amplifier, FET as VVR. 46 | P a g e"
+      "raw_text": "various configurations of FET amplifier (CS, CD, CG) and their features, Biasing schemes for FET amplifier, FET as VVR."
     },
     {
       "unit_number": 4,

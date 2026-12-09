@@ -74,10 +74,9 @@
         "events",
         "LDS adapters",
         "deployment via sfdx/vs code",
-        "lightning design system. 27",
-        "P a g e"
+        "lightning design system"
       ],
-      "raw_text": "Introduction, component, data binding, CSS, conditional rendering, reactive and non-reactive properties, decorators, lifecycle hooks, events, LDS adapters, deployment via sfdx/vs code, lightning design system. 27 | P a g e"
+      "raw_text": "Introduction, component, data binding, CSS, conditional rendering, reactive and non-reactive properties, decorators, lifecycle hooks, events, LDS adapters, deployment via sfdx/vs code, lightning design system."
     },
     {
       "unit_number": 5,

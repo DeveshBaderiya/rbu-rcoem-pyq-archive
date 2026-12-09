@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Foundations of Behavioral Finance - Conventional Finance: Expected utility theory,",
+      "title": "Foundations of Behavioral Finance - Conventional Finance: Expected utility theory",
       "hours": null,
       "topics": [
         "asset pricing",
@@ -22,7 +22,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Psychological Biases and Heuristics in Finance - Heuristics and biases,",
+      "title": "Psychological Biases and Heuristics in Finance - Heuristics and biases",
       "hours": null,
       "topics": [
         "Overconfidence in decision-making",

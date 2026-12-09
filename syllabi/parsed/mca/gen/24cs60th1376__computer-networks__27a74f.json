@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Computer Networks and the Internet: The Network Edge, The Network Core, Delay,",
+      "title": "Computer Networks and the Internet: The Network Edge, The Network Core, Delay",
       "hours": null,
       "topics": [
         "Loss",
@@ -49,9 +49,9 @@
       "hours": null,
       "topics": [
         "Internet Protocol (IP): IPv4, Addressing, IPv6, Generalized Forwarding and SDN",
-        "The Network Layer: Control Plane: Routing Algorithms (LS and DV",
-        "Intra-AS Routing in the Internet (OSPF",
-        "Routing Among the ISPs (BGP",
+        "The Network Layer: Control Plane: Routing Algorithms (LS and DV)",
+        "Intra-AS Routing in the Internet (OSPF)",
+        "Routing Among the ISPs (BGP)",
         "The SDN Control Plane",
         "ICMP: The Internet Control Message Protocol"
       ],

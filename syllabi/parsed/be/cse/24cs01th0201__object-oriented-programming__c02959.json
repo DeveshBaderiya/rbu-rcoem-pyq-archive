@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Features of Object-Oriented Programming languages, Abstraction, Encapsulation, Inheritance, polymorphism,",
+      "title": "Features of Object-Oriented Programming languages, Abstraction, Encapsulation, Inheritance, polymorphism",
       "hours": null,
       "topics": [
         "and late binding",
@@ -21,7 +21,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Method Overloading, Arrays and Array of objects, Wrapper classes (Integer, Double etc.), String Class,",
+      "title": "Method Overloading, Arrays and Array of objects, Wrapper classes (Integer, Double etc.), String Class",
       "hours": null,
       "topics": [
         "creating packages",
@@ -33,7 +33,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Concept of inheritance, methods of derivation, use of super keyword and final keyword in inheritance,",
+      "title": "Concept of inheritance, methods of derivation, use of super keyword and final keyword in inheritance",
       "hours": null,
       "topics": [
         "overriding",

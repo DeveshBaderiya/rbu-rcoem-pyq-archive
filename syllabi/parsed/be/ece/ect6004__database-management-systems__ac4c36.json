@@ -41,9 +41,9 @@
       "title": "File organization",
       "hours": null,
       "topics": [
-        "Storage media, Record and page formats, File organizations, Indexing, Hashing"
+        "Storage media, Record and formats, File organizations, Indexing, Hashing"
       ],
-      "raw_text": "Storage media, Record and page formats, File organizations, Indexing, Hashing"
+      "raw_text": "Storage media, Record and formats, File organizations, Indexing, Hashing"
     },
     {
       "unit_number": 4,
@@ -55,11 +55,9 @@
         "Projection operation",
         "Join operation",
         "Estimating the cost of query",
-        "Concepts of transaction, Transactions and schedules, Lock based concurrency control",
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 136"
+        "Concepts of transaction, Transactions and schedules, Lock based concurrency control"
       ],
-      "raw_text": "Introduction to query processing, Selection operation, Projection operation, Join operation, Estimating the cost of query. Concepts of transaction, Transactions and schedules, Lock based concurrency control. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 136"
+      "raw_text": "Introduction to query processing, Selection operation, Projection operation, Join operation, Estimating the cost of query. Concepts of transaction, Transactions and schedules, Lock based concurrency control. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 136"
     }
   ],
   "program": "B. E",

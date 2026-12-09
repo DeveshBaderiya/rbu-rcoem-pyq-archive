@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Artificial Intelligence: Definition and Concepts, History, Overview,",
+      "title": "Introduction to Artificial Intelligence: Definition and Concepts, History, Overview",
       "hours": null,
       "topics": [
         "Intelligent Agents",
@@ -21,7 +21,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Search and Exploration: A* search, Memory bounded heuristic search, Heuristic functions,",
+      "title": "Search and Exploration: A* search, Memory bounded heuristic search, Heuristic functions",
       "hours": null,
       "topics": [
         "inventing admissible heuristic functions",
@@ -76,7 +76,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Applications of Artificial Intelligence: Introduction to Neural networks-supervised,",
+      "title": "Applications of Artificial Intelligence: Introduction to Neural networks-supervised",
       "hours": null,
       "topics": [
         "unsupervised learning algorithms",

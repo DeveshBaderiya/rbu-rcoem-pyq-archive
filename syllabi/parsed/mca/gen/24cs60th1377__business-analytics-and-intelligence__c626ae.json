@@ -12,29 +12,29 @@
         "Business Intelligence? The Growing Role of Business Analytics",
         "Types of analytics: Descriptive",
         "Diagnostic",
-        "Predictive (excluding ML",
+        "Predictive (excluding ML)",
         "Prescriptive Components and architecture of BI systems",
         "Business decision-making models",
-        "Role of analytics in business functions (HR, Finance, Marketing, Operations"
+        "Role of analytics in business functions (HR, Finance, Marketing, Operations)"
       ],
       "raw_text": "Business Intelligence? The Growing Role of Business Analytics, Types of analytics: Descriptive, Diagnostic, Predictive (excluding ML), Prescriptive Components and architecture of BI systems, Business decision-making models, Role of analytics in business functions (HR, Finance, Marketing, Operations)"
     },
     {
       "unit_number": 2,
-      "title": "Business Data and Data Management: Types of business data: structured, semi-structured,",
+      "title": "Business Data and Data Management: Types of business data: structured, semi-structured",
       "hours": null,
       "topics": [
         "unstructured",
         "Sources: ERP",
         "CRM",
         "Web",
-        "Social-Media (overview only",
+        "Social-Media (overview only)",
         "Data Warehousing concepts: ETL",
         "OLAP vs",
         "OLTP",
         "Data Quality",
         "Data Governance",
-        "and Master Data Management (MDM",
+        "and Master Data Management (MDM)",
         "Data privacy",
         "compliance",
         "and ethical considerations"
@@ -43,7 +43,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Business Reporting and Performance Measurement: Metrics, KPIs, and business dashboards,",
+      "title": "Business Reporting and Performance Measurement: Metrics, KPIs, and business dashboards",
       "hours": null,
       "topics": [
         "Types of reports: Static",
@@ -53,13 +53,13 @@
         "Strategic",
         "Balanced Scorecard and performance monitoring",
         "Scorecards and heat maps",
-        "Executive Information Systems (EIS"
+        "Executive Information Systems (EIS)"
       ],
       "raw_text": "Types of reports: Static, Ad-hoc, Real-time, Operational, Strategic, Balanced Scorecard and performance monitoring, Scorecards and heat maps, Executive Information Systems (EIS)."
     },
     {
       "unit_number": 4,
-      "title": "Tools and Technologies for Business Intelligence: Overview of BI tools: Microsoft Power BI,",
+      "title": "Tools and Technologies for Business Intelligence: Overview of BI tools: Microsoft Power BI",
       "hours": null,
       "topics": [
         "Tableau",

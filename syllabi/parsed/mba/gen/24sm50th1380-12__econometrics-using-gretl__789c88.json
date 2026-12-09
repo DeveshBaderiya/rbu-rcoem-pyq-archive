@@ -20,7 +20,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Problems in Regression Analysis: Multicollinearity: Nature, problem and remedies,",
+      "title": "Problems in Regression Analysis: Multicollinearity: Nature, problem and remedies",
       "hours": null,
       "topics": [
         "Auto-correlation: Nature",
@@ -32,7 +32,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Regressions with Qualitative Independent Variables: Dummy variable technique \u2013",
+      "title": "Regressions with Qualitative Independent Variables: Dummy variable technique",
       "hours": null,
       "topics": [
         "Testing structural stability of regression models",
@@ -48,7 +48,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Time Series Analysis: Stationarity, Unit roots, co-integration-spurious regression,",
+      "title": "Time Series Analysis: Stationarity, Unit roots, co-integration-spurious regression",
       "hours": null,
       "topics": [
         "Dickey-Fuller test",

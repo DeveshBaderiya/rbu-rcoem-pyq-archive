@@ -12,7 +12,7 @@
         "History of Deep Learning",
         "Thresholding Logic Perceptrons",
         "Perceptron Learning Algorithm and Convergence",
-        "Multilayer Perceptrons (MLPs",
+        "Multilayer Perceptrons (MLPs)",
         "Representation Power of MLPs",
         "Sigmoid Neurons",
         "Feed forward Neural Networks"
@@ -39,7 +39,7 @@
       "title": "Optimization and Regularization",
       "hours": null,
       "topics": [
-        "Gradient Descent (GD",
+        "Gradient Descent (GD)",
         "Momentum Based GD",
         "Nesterov Accelerated GD",
         "Stochastic GD",
@@ -73,10 +73,10 @@
       "hours": null,
       "topics": [
         "Recurrent Neural Networks",
-        "Backpropagation through Time (BPTT",
+        "Backpropagation through Time (BPTT)",
         "Vanishing and Exploding Gradients",
         "Long Short Term Memory (LSTM) Cells",
-        "Gated Recurrent Units (GRUs"
+        "Gated Recurrent Units (GRUs)"
       ],
       "raw_text": "Recurrent Neural Networks, Backpropagation through Time (BPTT), Vanishing and Exploding Gradients, Long Short Term Memory (LSTM) Cells, Gated Recurrent Units (GRUs)"
     }

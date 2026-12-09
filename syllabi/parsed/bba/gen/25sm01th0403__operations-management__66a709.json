@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction: Introduction to Operations Management and Productivity,",
+      "title": "Introduction: Introduction to Operations Management and Productivity",
       "hours": null,
       "topics": [
         "Operations and Competitiveness, Operation Strategy, Decision Analysis"
@@ -24,7 +24,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Capacity Planning & Layout: Capacity & Facility Planning: Types of Layout,",
+      "title": "Capacity Planning & Layout: Capacity & Facility Planning: Types of Layout",
       "hours": null,
       "topics": [
         "Factors of Location, Location Analysis Technique"

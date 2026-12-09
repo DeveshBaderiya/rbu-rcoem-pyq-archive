@@ -1,12 +1,12 @@
 {
   "course_slug": "natural-language-processing-pe-ii",
   "course_code": "CAT6003",
-  "course_name": "Natural Language Processing(PE-II",
+  "course_name": "Natural Language Processing(PE-II)",
   "source_file": "RCOEM-CSE-AIML-NEP-2023-24_2.pdf",
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to NLP, Definition and Scope, A Brief History, Importance, Challenges,",
+      "title": "Introduction to NLP, Definition and Scope, A Brief History, Importance, Challenges",
       "hours": null,
       "topics": [
         "Tasks",
@@ -28,7 +28,7 @@
         "Based, Stochastic, Hybrid Approach, Taggers Evaluations, Tokenization with NLTK",
         "Syntax and Parsing",
         "Types of Constituents in Sentences",
-        "Context-Free Grammar (CFG",
+        "Context-Free Grammar (CFG)",
         "CFG Parsing",
         "Top-Down Parser",
         "Bottom-Up Parser",
@@ -95,7 +95,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Major NLP Applications, Information Retrieval Systems, Social Network Analysis,",
+      "title": "Major NLP Applications, Information Retrieval Systems, Social Network Analysis",
       "hours": null,
       "topics": [
         "Sentiment Analysis",

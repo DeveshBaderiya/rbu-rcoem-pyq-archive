@@ -21,7 +21,7 @@
     },
     {
       "unit_number": 2,
-      "title": "The Smith Chart- Reflection coefficient in Phasor form, Normalized Impedance equation,",
+      "title": "The Smith Chart- Reflection coefficient in Phasor form, Normalized Impedance equation",
       "hours": null,
       "topics": [
         "Parametric reflection coefficient equation",
@@ -34,10 +34,9 @@
         "Parallel connections of R and C connections",
         "Series connections of R and L connections",
         "Series connections of R and C connections",
-        "Example of a T Network. 172",
-        "P a g e"
+        "Example of a T Network"
       ],
-      "raw_text": "Parametric reflection coefficient equation, graphical representation, Impedance transformation for general load, Standing wave ratio, Special transformation conditions, Admittance Transformations: Parametric admittance equation, Parallel and series Connections: Parallel connections of R and L connections, Parallel connections of R and C connections, Series connections of R and L connections, Series connections of R and C connections, Example of a T Network. 172 | P a g e"
+      "raw_text": "Parametric reflection coefficient equation, graphical representation, Impedance transformation for general load, Standing wave ratio, Special transformation conditions, Admittance Transformations: Parametric admittance equation, Parallel and series Connections: Parallel connections of R and L connections, Parallel connections of R and C connections, Series connections of R and L connections, Series connections of R and C connections, Example of a T Network."
     },
     {
       "unit_number": 3,
@@ -69,7 +68,7 @@
     },
     {
       "unit_number": 5,
-      "title": "RF transistor amplifier: Amplifier Characteristics, Power relations, Stability considerations,",
+      "title": "RF transistor amplifier: Amplifier Characteristics, Power relations, Stability considerations",
       "hours": null,
       "topics": [
         "Gain, Noise figure, Broadband, High power multistage amplifiers"

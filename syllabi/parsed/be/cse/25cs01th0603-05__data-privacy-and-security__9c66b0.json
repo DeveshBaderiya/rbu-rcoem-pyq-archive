@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction: Security goals, Cryptographic Attacks, Services and Mechanism,",
+      "title": "Introduction: Security goals, Cryptographic Attacks, Services and Mechanism",
       "hours": null,
       "topics": [
         "Techniques",
@@ -21,7 +21,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Data Encryption Standard (DES): Introduction, DES Structure, DES Analysis,",
+      "title": "Data Encryption Standard (DES): Introduction, DES Structure, DES Analysis",
       "hours": null,
       "topics": [
         "Multiple DES, Security of DES",
@@ -40,7 +40,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Cryptographic Hash Functions: Introduction, Iterated Hash function, SHA-512,",
+      "title": "Cryptographic Hash Functions: Introduction, Iterated Hash function, SHA-512",
       "hours": null,
       "topics": [
         "WHIRLPOOL",

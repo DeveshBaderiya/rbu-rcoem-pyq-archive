@@ -13,9 +13,9 @@
         "Introduction to IS 800:2007,808,816,875 etc",
         "Design philosophies",
         "Plate(Local) buckling",
-        "Classification of cross-sections (flexure",
+        "Classification of cross-sections (flexure)",
         "Structural Steel Fasteners: Introduction",
-        "Behavior of bolted and welded connections (types, designations, properties, permissible stresses",
+        "Behavior of bolted and welded connections (types, designations, properties, permissible stresses)",
         "failure of bolted and welded joints",
         "Strength of bolt and strength of weld",
         "Efficiency of joints",
@@ -31,11 +31,11 @@
       "topics": [
         "(b) Compression members: Introduction",
         "Euler's buckling theory",
-        "Classification of cross- sections (buckling",
+        "Classification of cross- sections (buckling)",
         "Imperfection factor",
         "Analysis of roof truss of an industrial building : Introduction to different components of industrial shed",
         "types of trusses",
-        "assessment member forces under various loads (dead load, live load and wind load"
+        "assessment member forces under various loads (dead load, live load and wind load)"
       ],
       "raw_text": "(b) Compression members: Introduction, Euler's buckling theory, Classification of cross- sections (buckling), Imperfection factor. Analysis of roof truss of an industrial building : Introduction to different components of industrial shed, types of trusses, assessment member forces under various loads (dead load, live load and wind load)."
     },
@@ -57,7 +57,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Design of columns: Introduction, Design of axially loaded rolled sections, built up columns,",
+      "title": "Design of columns: Introduction, Design of axially loaded rolled sections, built up columns",
       "hours": null,
       "topics": [
         "laced and battened columns, Column base: slab base and gusseted base under axial loads"

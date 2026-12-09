@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Spread Spectrum Communications: Spreading sequences- Properties of Spreading Sequences,",
+      "title": "Spread Spectrum Communications: Spreading sequences- Properties of Spreading Sequences",
       "hours": null,
       "topics": [
         "Pseudo- noise sequence",
@@ -35,10 +35,9 @@
         "Pulse shaping in OFDM Signal and Spectral Efficiency",
         "Window in OFDM Signal and Spectrum",
         "Synchronization in OFDM",
-        "Pilot Insert in OFDM Transmission and Channel Estimation 169",
-        "P a g e"
+        "Pilot Insert in OFDM Transmission and Channel Estimation"
       ],
-      "raw_text": "Multicarrier Systems, OFDM Signal Mathematical Representation, Selection parameter for Modulation, Pulse shaping in OFDM Signal and Spectral Efficiency, Window in OFDM Signal and Spectrum, Synchronization in OFDM, Pilot Insert in OFDM Transmission and Channel Estimation 169 | P a g e"
+      "raw_text": "Multicarrier Systems, OFDM Signal Mathematical Representation, Selection parameter for Modulation, Pulse shaping in OFDM Signal and Spectral Efficiency, Window in OFDM Signal and Spectrum, Synchronization in OFDM, Pilot Insert in OFDM Transmission and Channel Estimation"
     },
     {
       "unit_number": 3,
@@ -53,7 +52,7 @@
         "MIMO Channel Modelling",
         "MIMO Channel Measurement",
         "MIMO Channel Capacity",
-        "Cyclic Delay Diversity (CDD",
+        "Cyclic Delay Diversity (CDD)",
         "Space Time Coding",
         "Advantages and Applications of MIMO in Present Context",
         "MIMO Applications in 3G Wireless System and Beyond",
@@ -86,7 +85,7 @@
     },
     {
       "unit_number": 6,
-      "title": "ATM Traffic and congestion Control: Requirements for ATM Traffic and Congestion Control,",
+      "title": "ATM Traffic and congestion Control: Requirements for ATM Traffic and Congestion Control",
       "hours": null,
       "topics": [
         "Cell Delay Variation",

@@ -53,17 +53,17 @@
     },
     {
       "unit_number": 4,
-      "title": "Exceptions, types of exception, use of try catch block, handling multiple exceptions,",
+      "title": "Exceptions, types of exception, use of try catch block, handling multiple exceptions",
       "hours": null,
       "topics": [
-        "using finally, throw and throws clause, user defined exceptions. 65",
-        "P a g e Introduction to streams",
+        "using finally, throw and throws clause, user defined exceptions",
+        "Introduction to streams",
         "byte streams",
         "character streams",
         "file handling in Java",
         "Serialization"
       ],
-      "raw_text": "using finally, throw and throws clause, user defined exceptions. 65 | P a g e Introduction to streams, byte streams, character streams, file handling in Java, Serialization."
+      "raw_text": "using finally, throw and throws clause, user defined exceptions. Introduction to streams, byte streams, character streams, file handling in Java, Serialization."
     },
     {
       "unit_number": 5,

@@ -6,8 +6,8 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "(8 Lectures)",
-      "hours": null,
+      "title": "Differential Calculus: Functions of single variable: Review of limit",
+      "hours": 8,
       "topics": [
         "Differential Calculus: Functions of single variable: Review of limit",
         "continuity and differentiability",
@@ -21,8 +21,8 @@
     },
     {
       "unit_number": 2,
-      "title": "(8 Lectures)",
-      "hours": null,
+      "title": "Partial Differentiation: Partial derivatives",
+      "hours": 8,
       "topics": [
         "Partial Differentiation: Partial derivatives",
         "Euler\u2019s Theorem",
@@ -36,8 +36,8 @@
     },
     {
       "unit_number": 3,
-      "title": "(8 Lectures)",
-      "hours": null,
+      "title": "Vector Calculus: Scalar and vector fields",
+      "hours": 8,
       "topics": [
         "Vector Calculus: Scalar and vector fields",
         "gradient of scalar point function",
@@ -49,8 +49,8 @@
     },
     {
       "unit_number": 4,
-      "title": "(8 Lectures)",
-      "hours": null,
+      "title": "Integral Calculus: Fundamental theorem of Integral calculus",
+      "hours": 8,
       "topics": [
         "Integral Calculus: Fundamental theorem of Integral calculus",
         "mean value theorems",
@@ -64,8 +64,8 @@
     },
     {
       "unit_number": 5,
-      "title": "(8 Lectures)",
-      "hours": null,
+      "title": "Infinite series: Sequences",
+      "hours": 8,
       "topics": [
         "Infinite series: Sequences",
         "Infinite series of real and complex numbers",

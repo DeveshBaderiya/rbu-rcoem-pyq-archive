@@ -86,13 +86,13 @@
         "interrupt handling with softirqs and tasklets",
         "synchronization using spinlocks and semaphores",
         "timer management",
-        "page table and memory allocation",
+        "table and memory allocation",
         "VFS internals",
         "block layer",
         "NVMe storage",
         "TCP/IP networking stack"
       ],
-      "raw_text": "Kernel architecture, system call implementation, process management using task_struct, CPU scheduling, context switching, interrupt handling with softirqs and tasklets, synchronization using spinlocks and semaphores, timer management, page table and memory allocation, VFS internals, block layer, NVMe storage, TCP/IP networking stack."
+      "raw_text": "Kernel architecture, system call implementation, process management using task_struct, CPU scheduling, context switching, interrupt handling with softirqs and tasklets, synchronization using spinlocks and semaphores, timer management, table and memory allocation, VFS internals, block layer, NVMe storage, TCP/IP networking stack."
     }
   ],
   "program": "B. E",

@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "The Evolving Role of Software - Software Characteristics, Applications, Principles and Myths;",
+      "title": "The Evolving Role of Software - Software Characteristics, Applications, Principles and Myths",
       "hours": null,
       "topics": [
         "Software Engineering as a Layered Technology",
@@ -15,7 +15,7 @@
         "Evolutionary Models",
         "Unified Process Model",
         "Agile Process Models",
-        "Extreme Programming (XP",
+        "Extreme Programming (XP)",
         "Scrum Model",
         "Requirements Engineering"
       ],
@@ -40,7 +40,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Basic concepts of Testing, Software Testing Life Cycle (STLC), Verification and Validation,",
+      "title": "Basic concepts of Testing, Software Testing Life Cycle (STLC), Verification and Validation",
       "hours": null,
       "topics": [
         "Unit Testing, Integration Testing, Validation Testing, System Testing, Art of Debugging",
@@ -60,7 +60,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Software Project management- Plans, Methods and Methodology; Project Success and Failure,",
+      "title": "Software Project management- Plans, Methods and Methodology; Project Success and Failure",
       "hours": null,
       "topics": [
         "Project Evaluation, Cost-benefit evaluation technique, Project Planning & Scheduling",
@@ -80,7 +80,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Risk management - Risk strategies, Software risks, Risk identification, Risk refinement,",
+      "title": "Risk management - Risk strategies, Software risks, Risk identification, Risk refinement",
       "hours": null,
       "topics": [
         "RMMM Risk Response development & Risk Response Control, Risk Analysis",

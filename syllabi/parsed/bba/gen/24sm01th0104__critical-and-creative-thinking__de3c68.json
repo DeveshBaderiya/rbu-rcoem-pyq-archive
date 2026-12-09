@@ -61,7 +61,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Creative Thinking: What Is Creative Thinking?, Creative Thinking vs Critical Thinking,",
+      "title": "Creative Thinking: What Is Creative Thinking?, Creative Thinking vs Critical Thinking",
       "hours": null,
       "topics": [
         "Levels of Creativity, Creative Environments, What is Creativity to you?"
@@ -72,7 +72,9 @@
       "unit_number": 6,
       "title": "Creativity Tools: Brainstorming: Principles, Techniques, Six Thinking Hats",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Creativity Tools: Brainstorming: Principles, Techniques, Six Thinking Hats"
+      ],
       "raw_text": ""
     }
   ],

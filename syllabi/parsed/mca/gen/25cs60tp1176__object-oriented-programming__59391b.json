@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Features of Object Oriented Programming languages like data encapsulation, inheritance,",
+      "title": "Features of Object Oriented Programming languages like data encapsulation, inheritance",
       "hours": null,
       "topics": [
         "polymorphism and late binding.Introduction to class and Methods",
@@ -68,7 +68,7 @@
     },
     {
       "unit_number": 5,
-      "title": "JSP-Why JSP?, JSP Directives, Writing simple JSP page, Scripting Elements, Default Objects",
+      "title": "JSP-Why JSP?, JSP Directives, Writing simple JSP , Scripting Elements, Default Objects",
       "hours": null,
       "topics": [
         "in JSP, JSP Actions,Managing Sessions using JSP, JSP with beans",

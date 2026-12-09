@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Security Security Goals, Different Types of Attacks on Networks, Threats,",
+      "title": "Introduction to Security Security Goals, Different Types of Attacks on Networks, Threats",
       "hours": null,
       "topics": [
         "Vulnerabilities",
@@ -31,7 +31,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Public key Cryptography Mathematical background, Number Theory. Modular Inverse,",
+      "title": "Public key Cryptography Mathematical background, Number Theory. Modular Inverse",
       "hours": null,
       "topics": [
         "Extended Euclid Algorithm, Fermat's Little Theorem, Euler Phi-Function, Euler's theorem",
@@ -41,11 +41,11 @@
     },
     {
       "unit_number": 4,
-      "title": "Message Authentication, Integrity and Key Management Cryptographic Hash functions,",
+      "title": "Message Authentication, Integrity and Key Management Cryptographic Hash functions",
       "hours": null,
       "topics": [
         "Authentication",
-        "Message Authentication Code (MAC",
+        "Message Authentication Code (MAC)",
         "Digital Signatures",
         "DSA Signatures",
         "Key Management",

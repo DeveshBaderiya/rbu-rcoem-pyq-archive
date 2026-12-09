@@ -19,23 +19,22 @@
     },
     {
       "unit_number": 2,
-      "title": "High frequency transistor models, frequency response of single stage and multistage amplifiers,",
+      "title": "High frequency transistor models, frequency response of single stage and multistage amplifiers",
       "hours": null,
       "topics": [
-        "various classes of operation (Class A, B, AB, C etc",
+        "various classes of operation (Class A, B, AB, C etc.)",
         "their power efficiency and linearity issues"
       ],
       "raw_text": "various classes of operation (Class A, B, AB, C etc.), their power efficiency and linearity issues."
     },
     {
       "unit_number": 3,
-      "title": "Oscillators: Review of the basic concept, Barkhausen criterion, RC oscillators (phase shift,",
+      "title": "Oscillators: Review of the basic concept, Barkhausen criterion, RC oscillators (phase shift",
       "hours": null,
       "topics": [
-        "Wien bridge etc.), LC oscillators (Hartley, Colpitt, Clapp etc) 63",
-        "P a g e"
+        "Wien bridge etc.), LC oscillators (Hartley, Colpitt, Clapp etc"
       ],
-      "raw_text": "Wien bridge etc.), LC oscillators (Hartley, Colpitt, Clapp etc) 63 | P a g e"
+      "raw_text": "Wien bridge etc.), LC oscillators (Hartley, Colpitt, Clapp etc)"
     },
     {
       "unit_number": 4,

@@ -19,7 +19,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Basic Processing Unit : Bus architecture, Execution of a Complete Instruction,",
+      "title": "Basic Processing Unit : Bus architecture, Execution of a Complete Instruction",
       "hours": null,
       "topics": [
         "sequencing of control signals, Hardwired control, Micro-programmed Control"
@@ -28,7 +28,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Data Representation : signed number representations and their operations,",
+      "title": "Data Representation : signed number representations and their operations",
       "hours": null,
       "topics": [
         "Computer arithmetic \u2013 integer addition and subtraction",
@@ -52,7 +52,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Memory Organization : Memory interleaving, concept of hierarchical memory,",
+      "title": "Memory Organization : Memory interleaving, concept of hierarchical memory",
       "hours": null,
       "topics": [
         "cache memory",
@@ -67,7 +67,7 @@
     },
     {
       "unit_number": 6,
-      "title": "Input/Output Organization : I/O mapped I/O and memory mapped I/O,",
+      "title": "Input/Output Organization : I/O mapped I/O and memory mapped I/O",
       "hours": null,
       "topics": [
         "interrupts and interrupt handling mechanisms",

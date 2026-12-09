@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to CRM and Salesforce : Definition and importance of CRM, Key CRM concepts,",
+      "title": "Introduction to CRM and Salesforce : Definition and importance of CRM, Key CRM concepts",
       "hours": null,
       "topics": [
         "Benefits of CRM for businesses",
@@ -15,7 +15,7 @@
         "Salesforce Cloud offerings",
         "Overview of Salesforce architecture",
         "Multi-tenant cloud architecture",
-        "Salesforce Data Model (Objects, Records, Fields",
+        "Salesforce Data Model (Objects, Records, Fields)",
         "Understanding Tabs",
         "Apps",
         "and Objects"
@@ -31,7 +31,7 @@
         "Profiles",
         "Roles",
         "and Permission Sets",
-        "Organizing security settings (Organization-Wide Defaults, Sharing Rules",
+        "Organizing security settings (Organization-Wide Defaults, Sharing Rules)",
         "Data Validation Rules",
         "Creating and customizing Objects",
         "Object Relationships",
@@ -62,7 +62,7 @@
       "title": "Advanced Salesforce Development \u2013 Lightning Web Components (LWC) : Overview of",
       "hours": null,
       "topics": [
-        "Lightning Web Components (LWC",
+        "Lightning Web Components (LWC)",
         "LWC architecture and lifecycle",
         "Creating and deploying LWC components",
         "Handling events in LWC",

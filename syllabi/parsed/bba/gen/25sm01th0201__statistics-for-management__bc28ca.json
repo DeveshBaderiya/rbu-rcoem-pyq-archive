@@ -15,7 +15,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Measures of Dispersion and Skewness: Introduction, range, coefficient of range,",
+      "title": "Measures of Dispersion and Skewness: Introduction, range, coefficient of range",
       "hours": null,
       "topics": [
         "inter-quartile range, quartile deviation, mean deviation, standard Deviation, variance"
@@ -45,7 +45,9 @@
       "unit_number": 5,
       "title": "Probability Distributions: Binomial, Poisson and Normal Distributions",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Probability Distributions: Binomial, Poisson and Normal Distributions"
+      ],
       "raw_text": ""
     }
   ],

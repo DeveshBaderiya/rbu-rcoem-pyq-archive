@@ -12,7 +12,7 @@
         "and quantization of an Image",
         "Basic relationship between pixels",
         "Image representation",
-        "types of images (binary, grayscale, color, indexed",
+        "types of images (binary, grayscale, color, indexed)",
         "and Mathematical operations"
       ],
       "raw_text": "and quantization of an Image, Basic relationship between pixels, Image representation, types of images (binary, grayscale, color, indexed), and Mathematical operations."
@@ -22,7 +22,7 @@
       "title": "Image Alignment: Physically and digitally corresponding points, Feature detection",
       "hours": null,
       "topics": [
-        "and description: Line detectors (Hough Transform",
+        "and description: Line detectors (Hough Transform)",
         "Corners - Harris and Hessian Affine",
         "SIFT",
         "SURF",

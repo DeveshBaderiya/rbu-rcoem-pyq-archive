@@ -44,11 +44,9 @@
         "Large Scale Fading",
         "Small Scale fading",
         "Error Performance in AWGN and Fading channel",
-        "Multiple Access techniques",
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 149"
+        "Multiple Access techniques"
       ],
-      "raw_text": "Basics of Cellular Systems, Wireless Channel Models, Large Scale Fading, Small Scale fading, Error Performance in AWGN and Fading channel, Multiple Access techniques. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 149"
+      "raw_text": "Basics of Cellular Systems, Wireless Channel Models, Large Scale Fading, Small Scale fading, Error Performance in AWGN and Fading channel, Multiple Access techniques. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 149"
     },
     {
       "unit_number": 4,
@@ -71,7 +69,7 @@
       "topics": [
         "Introduction to 5G and Beyond",
         "MIMO Systems and Spatial Diversity",
-        "Software-Defined Radio (SDR",
+        "Software-Defined Radio (SDR)",
         "Cognitive Radio",
         "Communication System Security and Privacy"
       ],

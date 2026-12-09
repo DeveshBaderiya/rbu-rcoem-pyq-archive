@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "\u2013",
+      "title": "Introduction to Logic Gates and implementation in Combinational Logic ",
       "hours": null,
       "topics": [
         "Introduction to Logic Gates and implementation in Combinational Logic Design",
@@ -18,7 +18,7 @@
     },
     {
       "unit_number": 2,
-      "title": "\u2013",
+      "title": "Modules and Ports in Verilog",
       "hours": null,
       "topics": [
         "Modules and Ports in Verilog",
@@ -32,7 +32,7 @@
     },
     {
       "unit_number": 3,
-      "title": "\u2013",
+      "title": "Combinational Circuits (using Verilog): Comparators",
       "hours": null,
       "topics": [
         "Combinational Circuits (using Verilog): Comparators",
@@ -49,17 +49,16 @@
     },
     {
       "unit_number": 4,
-      "title": "\u2013",
+      "title": "Sequential Circuits (using Verilog): Latches/buffers and Flip-Flops as",
       "hours": null,
       "topics": [
         "Sequential Circuits (using Verilog): Latches/buffers and Flip-Flops as memory storage elements",
         "Counters",
         "Shift registers and its variants",
         "Memory and its internal organization",
-        "FSM design. 49",
-        "P a g e"
+        "FSM design"
       ],
-      "raw_text": "Sequential Circuits (using Verilog): Latches/buffers and Flip-Flops as memory storage elements, Counters, Shift registers and its variants, Memory and its internal organization, FSM design. 49 | P a g e"
+      "raw_text": "Sequential Circuits (using Verilog): Latches/buffers and Flip-Flops as memory storage elements, Counters, Shift registers and its variants, Memory and its internal organization, FSM design."
     },
     {
       "unit_number": 5,
@@ -72,7 +71,7 @@
     },
     {
       "unit_number": 6,
-      "title": "Semiconductor Logic Families: TTL, ECL,CMOS and its study of Performance parameters,",
+      "title": "Semiconductor Logic Families: TTL, ECL,CMOS and its study of Performance parameters",
       "hours": null,
       "topics": [
         "Project activity based on above curriculum"

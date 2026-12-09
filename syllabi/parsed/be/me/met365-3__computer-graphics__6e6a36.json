@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to computer graphics and its application, CAD Softwares modules (Operating System,",
+      "title": "Introduction to computer graphics and its application, CAD Softwares modules (Operating System",
       "hours": null,
       "topics": [
         "Graphics, Applications, Programming, Communication",
@@ -31,12 +31,12 @@
     },
     {
       "unit_number": 3,
-      "title": "Two dimensional geometric and co-ordinate transformations like scaling, translation, rotation,",
+      "title": "Two dimensional geometric and co-ordinate transformations like scaling, translation, rotation",
       "hours": null,
       "topics": [
         "reflection, and shear",
         "Concept of homogeneous representation and concatenated transformations",
-        "Inverse transformations. (Enumeration of entity on graph paper"
+        "Inverse transformations. (Enumeration of entity on graph paper)"
       ],
       "raw_text": "reflection, and shear. Concept of homogeneous representation and concatenated transformations. Inverse transformations. (Enumeration of entity on graph paper)"
     },
@@ -47,8 +47,7 @@
       "topics": [
         "reflection",
         "Projection transformation: Parallel projection",
-        "Perspective projection 110 Programme Scheme & Syllabi B",
-        "Tech. (Mechanical Engineering"
+        "Perspective projection 110 Programme Scheme & Syllabi"
       ],
       "raw_text": "reflection. Projection transformation: Parallel projection, Perspective projection 110 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
     },
@@ -66,7 +65,10 @@
       "unit_number": 6,
       "title": "Mathematical representation of 2-D entities and Surface entities, Bezier Curve (for 4 Control points)",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Mathematical representation of 2-D entities and Surface entities",
+        "Bezier Curve (for 4 Control points)"
+      ],
       "raw_text": ""
     }
   ],

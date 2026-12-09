@@ -28,7 +28,7 @@
       "topics": [
         "Autoencoders (AE): basic",
         "denoising",
-        "and variational (VAE",
+        "and variational (VAE)",
         "Latent space interpretation and reconstruction loss",
         "GANs: Generator-Discriminator framework",
         "adversarial training",
@@ -93,7 +93,7 @@
         "Explainability in LLMs and GANs",
         "Responsible AI: principles",
         "bias and fairness in generative models",
-        "Regulatory frameworks and ethical guidelines (EU AI Act, OECD AI Principles, NIST AI Risk Framework"
+        "Regulatory frameworks and ethical guidelines (EU AI Act, OECD AI Principles, NIST AI Risk Framework)"
       ],
       "raw_text": "Explainable AI basics, XAI techniques: SHAP, LIME, Integrated Gradients, attention visualization, Explainability in LLMs and GANs. Responsible AI: principles, bias and fairness in generative models, Regulatory frameworks and ethical guidelines (EU AI Act, OECD AI Principles, NIST AI Risk Framework)"
     }

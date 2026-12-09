@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction: Meaning, nature, and scope of marketing, Concepts of marketing mix,",
+      "title": "Introduction: Meaning, nature, and scope of marketing, Concepts of marketing mix",
       "hours": null,
       "topics": [
         "Marketing concepts",
@@ -27,7 +27,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Market Segmentation: Market segmentation, Targeting, Positioning,",
+      "title": "Market Segmentation: Market segmentation, Targeting, Positioning",
       "hours": null,
       "topics": [
         "Differentiation"
@@ -54,7 +54,7 @@
       "title": "Recent Trends in Marketing: Digital marketing, Green marketing, Social media",
       "hours": null,
       "topics": [
-        "marketing, Search engine optimization (SEO), Search engine marketing (SEM"
+        "marketing, Search engine optimization (SEO), Search engine marketing (SEM)"
       ],
       "raw_text": "marketing, Search engine optimization (SEO), Search engine marketing (SEM)"
     }

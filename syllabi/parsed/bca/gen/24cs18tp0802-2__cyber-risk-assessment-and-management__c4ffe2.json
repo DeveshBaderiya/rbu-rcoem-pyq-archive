@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Defining computer security, the principles of secure software, trusted computing base, etc,",
+      "title": "Defining computer security, the principles of secure software, trusted computing base, etc",
       "hours": null,
       "topics": [
         "threat modeling",
@@ -53,14 +53,14 @@
         "Information Security",
         "Symmetric and asymmetric cryptography",
         "including public key cryptography",
-        "data encryption standard (DES",
-        "advanced encryption standard (AES",
+        "data encryption standard (DES)",
+        "advanced encryption standard (AES)",
         "algorithms for hashes and message digests",
         "Authentication",
         "authentication schemes",
         "access control models",
         "Kerberos protocol",
-        "public key infrastructure (PKI",
+        "public key infrastructure (PKI)",
         "protocols specially designed for e-commerce and web applications",
         "firewalls and VPNs"
       ],

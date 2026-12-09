@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Internet of Things: Concept and its need, architecture, scope and applications,",
+      "title": "Introduction to Internet of Things: Concept and its need, architecture, scope and applications",
       "hours": null,
       "topics": [
         "Overview of Networking and protocols applicable to IoT"
@@ -28,7 +28,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Introduction to Linux: Implications of an operating system on the behaviour of the Raspberry Pi,",
+      "title": "Introduction to Linux: Implications of an operating system on the behaviour of the Raspberry Pi",
       "hours": null,
       "topics": [
         "Overview of Linux and its terminal command",
@@ -36,10 +36,9 @@
         "apt-get-upgrade",
         "navigating the file system and managing processes",
         "text-based user interface through the shell",
-        "overview of graphic user interface. 185",
-        "P a g e"
+        "overview of graphic user interface"
       ],
-      "raw_text": "Overview of Linux and its terminal command, apt-get-update, apt-get-upgrade, navigating the file system and managing processes, text-based user interface through the shell, overview of graphic user interface. 185 | P a g e"
+      "raw_text": "Overview of Linux and its terminal command, apt-get-update, apt-get-upgrade, navigating the file system and managing processes, text-based user interface through the shell, overview of graphic user interface."
     },
     {
       "unit_number": 4,
@@ -65,7 +64,7 @@
       "hours": null,
       "topics": [
         "and Wireless communication",
-        "Communication facilities on raspberry Pi (I2C, SPI, UART",
+        "Communication facilities on raspberry Pi (I2C, SPI, UART)",
         "working with RPi",
         "GPIO library, Communication Using Raspberry Pi for IoT applications"
       ],

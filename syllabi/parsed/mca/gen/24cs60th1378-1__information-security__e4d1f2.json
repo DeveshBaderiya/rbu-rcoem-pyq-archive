@@ -58,7 +58,7 @@
         "Services",
         "Attacks on digital Signature",
         "RSA Digital Signature Scheme",
-        "Digital Signature Standard (DSS"
+        "Digital Signature Standard (DSS)"
       ],
       "raw_text": "family, cryptanalysis. Message Authentication Codes (MAC): Requirements, Functions, Security of MAC, HMAC and CMAC. Digital Signature: Process, Services, Attacks on digital Signature, RSA Digital Signature Scheme, Digital Signature Standard (DSS)."
     },
@@ -67,7 +67,7 @@
       "title": "Transport Layer Security: SSL Architecture, Four Protocols, Message Formats. IP Security",
       "hours": null,
       "topics": [
-        "Security Overview, Policy, Encapsulating Security Payload (ESP",
+        "Security Overview, Policy, Encapsulating Security Payload (ESP)",
         "E-Mail Security: Pretty Good Privacy, S/MIME",
         "System Security: Intruders, Malicious Software, Firewalls"
       ],

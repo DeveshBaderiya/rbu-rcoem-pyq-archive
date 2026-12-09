@@ -8,7 +8,9 @@
       "unit_number": 1,
       "title": "Introduction to sales management, selling skills and selling strategies, selling process",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Introduction to sales management, selling skills and selling strategies, selling process"
+      ],
       "raw_text": ""
     },
     {
@@ -34,17 +36,17 @@
     },
     {
       "unit_number": 4,
-      "title": "Introduction to distribution channel management, Distribution channel strategies,",
+      "title": "Introduction to distribution channel management, Distribution channel strategies",
       "hours": null,
       "topics": [
         "Designing Customer oriented marketing channels",
-        "business through e-commerce (Self study"
+        "business through e-commerce (Self study)"
       ],
       "raw_text": "Designing Customer oriented marketing channels, business through e-commerce (Self study)"
     },
     {
       "unit_number": 5,
-      "title": "Managing Channel member behaviour: Channel relationship, channel control,",
+      "title": "Managing Channel member behaviour: Channel relationship, channel control",
       "hours": null,
       "topics": [
         "channel power and channel conflict"

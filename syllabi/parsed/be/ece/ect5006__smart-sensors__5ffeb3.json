@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Sensor Characteristics: Transfer function, accuracy, calibration, hysteresis, nonlinearity,",
+      "title": "Sensor Characteristics: Transfer function, accuracy, calibration, hysteresis, nonlinearity",
       "hours": null,
       "topics": [
         "saturation",
@@ -23,7 +23,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Review of transducers for various parameters like temperature, pressure, flow, level,",
+      "title": "Review of transducers for various parameters like temperature, pressure, flow, level",
       "hours": null,
       "topics": [
         "humidity, acceleration, vibration etc",
@@ -45,19 +45,17 @@
     },
     {
       "unit_number": 4,
-      "title": "Sensor Materials and overview of sensor technologies: Silicon as Sensing Material, Plastics,",
+      "title": "Sensor Materials and overview of sensor technologies: Silicon as Sensing Material, Plastics",
       "hours": null,
       "topics": [
         "Metals, Ceramics, Glasses, Optical Glasses, Nanomaterials",
-        "Overview of Surface Processing technologies",
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 123"
+        "Overview of Surface Processing technologies"
       ],
-      "raw_text": "Metals, Ceramics, Glasses, Optical Glasses, Nanomaterials. Overview of Surface Processing technologies. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 123"
+      "raw_text": "Metals, Ceramics, Glasses, Optical Glasses, Nanomaterials. Overview of Surface Processing technologies. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 123"
     },
     {
       "unit_number": 5,
-      "title": "Applications ofSmart Sensors, Fiber optic sensors (Optical sensor), Accelerometer,",
+      "title": "Applications ofSmart Sensors, Fiber optic sensors (Optical sensor), Accelerometer",
       "hours": null,
       "topics": [
         "Chemical sensors",

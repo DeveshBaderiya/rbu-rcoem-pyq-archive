@@ -28,7 +28,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Virtualization Technologies: Software Virtualization, Hardware Virtualization, Application Virtualization,",
+      "title": "Virtualization Technologies: Software Virtualization, Hardware Virtualization, Application Virtualization",
       "hours": null,
       "topics": [
         "Storage Virtualization, OS Virtualization",
@@ -58,9 +58,9 @@
       "title": "Amazon Web services (AWS): AWS core services: Storage: Simple Storage service (S3), Elastic Block Store",
       "hours": null,
       "topics": [
-        "(EBS",
-        "Elastic File Store (EFS",
-        "Content Delivery Network (CDN",
+        "(EBS)",
+        "Elastic File Store (EFS)",
+        "Content Delivery Network (CDN)",
         "Cloudfront",
         "Snowball",
         "Snowmobile",
@@ -76,10 +76,9 @@
         "methods of creating resources: Azure portal",
         "Cloud shell",
         "ARM templates",
-        "Virtual Networking in cloud. 67",
-        "P a g e"
+        "Virtual Networking in cloud"
       ],
-      "raw_text": "methods of creating resources: Azure portal, Cloud shell, ARM templates, Virtual Networking in cloud. 67 | P a g e"
+      "raw_text": "methods of creating resources: Azure portal, Cloud shell, ARM templates, Virtual Networking in cloud."
     },
     {
       "unit_number": 6,
@@ -87,7 +86,7 @@
       "hours": null,
       "topics": [
         "Machine creation in Windows and Linux platform",
-        "Remote Desktop Protocol (RDP",
+        "Remote Desktop Protocol (RDP)",
         "Secure Shell (SSH) protocol",
         "Security Groups",
         "Load balancer",

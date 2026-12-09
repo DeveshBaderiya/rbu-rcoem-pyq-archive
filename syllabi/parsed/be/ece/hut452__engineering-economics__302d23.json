@@ -9,7 +9,7 @@
       "title": "Foundation of Engineering Economics: Definition of Economics, basic concepts of Economics",
       "hours": null,
       "topics": [
-        "(value, goods, wealth, income, savings, utility",
+        "(value, goods, wealth, income, savings, utility)",
         "definition and scope of engineering economics",
         "demand and supply: Laws and elasticity"
       ],
@@ -23,7 +23,7 @@
         "business",
         "types of strategic engineering economic decisions",
         "fundamental principles in engineering economics",
-        "methods to evaluate business and engineering projects (the teacher can take up one method from the text book"
+        "methods to evaluate business and engineering projects (the teacher can take up one method from the"
       ],
       "raw_text": "business, types of strategic engineering economic decisions, fundamental principles in engineering economics, methods to evaluate business and engineering projects (the teacher can take up one method from the text book)."
     },
@@ -44,14 +44,13 @@
         "Book costs",
         "life cycle cost",
         "direct and indirect costs",
-        "Application of the concepts in business/industry. 135",
-        "P a g e"
+        "Application of the concepts in business/industry"
       ],
-      "raw_text": "non-operating revenue; Cost concepts: Marginal cost, Average cost, Sunk cost, Opportunity cost, Recurring cost, Non-recurring cost, Incremental cost, Cash cost, Book costs, life cycle cost, direct and indirect costs, Application of the concepts in business/industry. 135 | P a g e"
+      "raw_text": "non-operating revenue; Cost concepts: Marginal cost, Average cost, Sunk cost, Opportunity cost, Recurring cost, Non-recurring cost, Incremental cost, Cash cost, Book costs, life cycle cost, direct and indirect costs, Application of the concepts in business/industry."
     },
     {
       "unit_number": 4,
-      "title": "Market and Pricing: Types of markets, price and output determination, Industry equilibrium;",
+      "title": "Market and Pricing: Types of markets, price and output determination, Industry equilibrium",
       "hours": null,
       "topics": [
         "Inflation: types, causes, inflation adjusted decisions",
@@ -63,7 +62,9 @@
       "unit_number": 5,
       "title": "Basic Accounting: Balance sheet, Income Statement, Ratio analysis, Depreciation",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Basic Accounting: Balance sheet, Income Statement, Ratio analysis, Depreciation"
+      ],
       "raw_text": ""
     },
     {

@@ -12,15 +12,15 @@
         "vs Project Manager",
         "Role and Characteristics of a Product Manager",
         "Ideal Workflow of a Product Manager",
-        "Key terms in product management: Minimum Viable Product (MVP",
-        "Product Requirements Document (PRD",
+        "Key terms in product management: Minimum Viable Product (MVP)",
+        "Product Requirements Document (PRD)",
         "CI/CD etc"
       ],
       "raw_text": "vs Project Manager, Role and Characteristics of a Product Manager, Ideal Workflow of a Product Manager, Key terms in product management: Minimum Viable Product (MVP), Product Requirements Document (PRD), CI/CD etc."
     },
     {
       "unit_number": 2,
-      "title": "Market Research, Competitor Analysis, Red Ocean & Blue Ocean, SWOT Analysis,",
+      "title": "Market Research, Competitor Analysis, Red Ocean & Blue Ocean, SWOT Analysis",
       "hours": null,
       "topics": [
         "Segment, Target, Position, Pricing Strategy"
@@ -31,7 +31,9 @@
       "unit_number": 3,
       "title": "User Persona & Experience, Interview your Users, Persona Builder, Wireframes",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "User Persona & Experience, Interview your Users, Persona Builder, Wireframes"
+      ],
       "raw_text": ""
     },
     {

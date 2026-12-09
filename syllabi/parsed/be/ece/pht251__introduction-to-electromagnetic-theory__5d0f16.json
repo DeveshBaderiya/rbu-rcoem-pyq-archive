@@ -31,16 +31,15 @@
     },
     {
       "unit_number": 3,
-      "title": "Time Invariant Magnetic Fields: Current density and continuity equation, Biot-Savart\u201fs law,",
+      "title": "Time Invariant Magnetic Fields: Current density and continuity equation, Biot-Savart\u201fs law",
       "hours": null,
       "topics": [
         "Ampere\u201fs circuital law and applications",
         "Magnetic flux and Flux density",
         "Boundary conditions",
-        "Classification of Magnetic Materials 71",
-        "P a g e"
+        "Classification of Magnetic Materials"
       ],
-      "raw_text": "Ampere\u201fs circuital law and applications, Magnetic flux and Flux density, Boundary conditions, Classification of Magnetic Materials 71 | P a g e"
+      "raw_text": "Ampere\u201fs circuital law and applications, Magnetic flux and Flux density, Boundary conditions, Classification of Magnetic Materials"
     },
     {
       "unit_number": 4,
@@ -50,7 +49,7 @@
         "law",
         "Lenz's law",
         "electromotive force (emf) and work",
-        "inductance (mutual and self",
+        "inductance (mutual and self)",
         "displacement current"
       ],
       "raw_text": "law, Lenz's law, electromotive force (emf) and work, inductance (mutual and self), displacement current."

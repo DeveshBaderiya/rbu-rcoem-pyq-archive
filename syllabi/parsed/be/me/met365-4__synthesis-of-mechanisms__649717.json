@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Kinematics fundamentals: Links, pairs, kinematic chains, types of mechanism, mobility of mechanisms,",
+      "title": "Kinematics fundamentals: Links, pairs, kinematic chains, types of mechanism, mobility of mechanisms",
       "hours": null,
       "topics": [
         "inversions",
@@ -37,7 +37,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Synthesis for function generation: co-ordination of input-output link motion, relative pole technique,",
+      "title": "Synthesis for function generation: co-ordination of input-output link motion, relative pole technique",
       "hours": null,
       "topics": [
         "inversion technique",
@@ -78,19 +78,9 @@
       "topics": [
         "techniques in synthesis",
         "Spatial mechanisms, kinematics of spatial mechanisms",
-        "Text Books 1",
-        "Hall",
-        "Allen S",
-        "Kinematics and Linkage Design,Prentice Hall Engineering Science series",
-        "1961 2",
-        "Sandor G.N. & Erdman A.G",
-        "Advanced Mechanism Design: Analysis and synthesis Volume-II",
-        "Prentice-Hall Englewood. 3",
-        "Uicker and Shigley, Theory of Machines and Mechanisms, Tata McGraw Hill. 4",
-        "Rattan S",
-        "S., Theory of Machines, Tata McGraw Hill"
+        "Text"
       ],
-      "raw_text": "techniques in synthesis. Spatial mechanisms, kinematics of spatial mechanisms. Text Books 1. Jr. Hall, Allen S., Kinematics and Linkage Design,Prentice Hall Engineering Science series, 1961 2. Sandor G.N. & Erdman A.G., Advanced Mechanism Design: Analysis and synthesis Volume-II, Prentice-Hall Englewood. 3. Uicker and Shigley, Theory of Machines and Mechanisms, Tata McGraw Hill. 4. Rattan S. S., Theory of Machines, Tata McGraw Hill."
+      "raw_text": "techniques in synthesis. Spatial mechanisms, kinematics of spatial mechanisms. Text"
     }
   ],
   "program": "B. E",

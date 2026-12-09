@@ -14,9 +14,9 @@
         "reasoning in a Bayesian network",
         "Causal Reasoning",
         "Evidential Reasoning",
-        "Independencies encoded by a Bayesian network (Case 1: Node and its parents",
-        "Independencies encoded by a Bayesian network (Case 2: Node and its non-parents",
-        "Independencies encoded by a Bayesian network (Case 3: Node and its descendants"
+        "Independencies encoded by a Bayesian network (Case 1: Node and its parents)",
+        "Independencies encoded by a Bayesian network (Case 2: Node and its non-parents)",
+        "Independencies encoded by a Bayesian network (Case 3: Node and its descendants)"
       ],
       "raw_text": "distribution, graphical representation of joint distribution, reasoning in a Bayesian network, Causal Reasoning, Evidential Reasoning, Independencies encoded by a Bayesian network (Case 1: Node and its parents), Independencies encoded by a Bayesian network (Case 2: Node and its non-parents), Independencies encoded by a Bayesian network (Case 3: Node and its descendants)"
     },
@@ -60,7 +60,7 @@
       "hours": null,
       "topics": [
         "Network Perspective",
-        "Variational autoencoders: (The graphical model perspective",
+        "Variational autoencoders: (The graphical model perspective)",
         "Neural Autoregressive Density Estimator",
         "Masked Autoencoder Density Estimator"
       ],

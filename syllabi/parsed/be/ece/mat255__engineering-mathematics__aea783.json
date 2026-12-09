@@ -6,8 +6,8 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Complex Variable \u2013 Differentiation: (8 lectures)",
-      "hours": null,
+      "title": "Complex Variable \u2013 Differentiation",
+      "hours": 8,
       "topics": [
         "Differentiation",
         "Cauchy-Riemann equations",
@@ -21,16 +21,16 @@
     },
     {
       "unit_number": 2,
-      "title": "Complex Variable \u2013 Integration: (9 lectures)",
-      "hours": null,
+      "title": "Complex Variable \u2013 Integration",
+      "hours": 9,
       "topics": [
         "Contour integrals",
-        "Cauchy-Goursat theorem (without proof",
-        "Cauchy Integral formula (without proof",
-        "Liouville\u201fs theorem and Maximum-Modulus theorem (without proof",
+        "Cauchy-Goursat theorem (without proof)",
+        "Cauchy Integral formula (without proof)",
+        "Liouville\u201fs theorem and Maximum-Modulus theorem (without proof)",
         "Taylor\u201fs series, zeros of analytic functions, singularities, Laurent\u201fs series",
         "Residues",
-        "Cauchy Residue theorem (without proof",
+        "Cauchy Residue theorem (without proof)",
         "Evaluation of definite integral involving sine and cosine",
         "Evaluation of certain improper integrals using the Bromwich contour"
       ],
@@ -38,8 +38,8 @@
     },
     {
       "unit_number": 3,
-      "title": "Partial Differential equations: (8 lectures)",
-      "hours": null,
+      "title": "Partial Differential equations",
+      "hours": 8,
       "topics": [
         "Partial differential equation of first order first degree i.e",
         "Lagrange\u201fs form",
@@ -51,19 +51,18 @@
     },
     {
       "unit_number": 4,
-      "title": "Laplace Transform:(10 lectures)",
-      "hours": null,
+      "title": "Laplace Transform",
+      "hours": 10,
       "topics": [
         "Laplace transforms and their properties",
-        "Application of Laplace Transform to solve differential equations. 57",
-        "P a g e"
+        "Application of Laplace Transform to solve differential equations"
       ],
-      "raw_text": "Laplace transforms and their properties, Application of Laplace Transform to solve differential equations. 57 | P a g e"
+      "raw_text": "Laplace transforms and their properties, Application of Laplace Transform to solve differential equations."
     },
     {
       "unit_number": 5,
-      "title": "Z-Transform(9 lectures)",
-      "hours": null,
+      "title": "Z-Transform",
+      "hours": 9,
       "topics": [
         "Formation and solution of difference equations",
         "definition and properties of Z- Transform",

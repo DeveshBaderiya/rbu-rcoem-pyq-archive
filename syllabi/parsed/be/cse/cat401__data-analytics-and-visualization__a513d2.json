@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Importance of analytics and visualization, data preprocessing, Data categorization,",
+      "title": "Importance of analytics and visualization, data preprocessing, Data categorization",
       "hours": null,
       "topics": [
         "Levels of Measurement",
@@ -49,7 +49,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Understanding Data Visualization Principles, Mapping Data onto Aesthetics,",
+      "title": "Understanding Data Visualization Principles, Mapping Data onto Aesthetics",
       "hours": null,
       "topics": [
         "Visualizing - Distributions, Proportions, Time Series, Trends and Uncertainty",
@@ -59,7 +59,7 @@
     },
     {
       "unit_number": 6,
-      "title": "Why Planning?, Creating Interesting Stories with Data \u2013 Reader-driven Narratives,",
+      "title": "Why Planning?, Creating Interesting Stories with Data \u2013 Reader-driven Narratives",
       "hours": null,
       "topics": [
         "Author-driven Narratives",
@@ -67,10 +67,9 @@
         "Best Practices in Visualization",
         "Interactive Visualization",
         "Event Listeners and Layouts",
-        "Case Studies for Visualization. 4",
-        "P a g e"
+        "Case Studies for Visualization"
       ],
-      "raw_text": "Author-driven Narratives; Perceptions and Presentation Methods, Best Practices in Visualization, Interactive Visualization, Event Listeners and Layouts, Case Studies for Visualization. 4 | P a g e"
+      "raw_text": "Author-driven Narratives; Perceptions and Presentation Methods, Best Practices in Visualization, Interactive Visualization, Event Listeners and Layouts, Case Studies for Visualization."
     }
   ],
   "program": "B. E",

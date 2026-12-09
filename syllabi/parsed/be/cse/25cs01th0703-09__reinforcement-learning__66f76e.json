@@ -23,7 +23,7 @@
         "optimistic initial values",
         "upper-confidence",
         "bound action selection",
-        "associative search (contextual bandits"
+        "associative search (contextual bandits)"
       ],
       "raw_text": "Introduction to Reinforcement learning, examples , Elements of reinforcement learning , Limitations and Scope, An extended example, multi-armed bandits, k-armed bandit problem, action-value methods, the 10-armed testbed, incremental implementation, tracking a nonstationary problem, optimistic initial values, upper-confidence, bound action selection, associative search (contextual bandits)"
     },
@@ -55,11 +55,11 @@
         "Monte Carlo Methods: First-Visit",
         "Every-Visit",
         "Temporal-Difference (TD) Learning",
-        "TD(0",
-        "TD(\u03bb",
+        "TD(0)",
+        "TD(\u03bb)",
         "Eligibility Traces",
-        "SARSA (on-policy control",
-        "Q-Learning (off-policy control",
+        "SARSA (on-policy control)",
+        "Q-Learning (off-policy control)",
         "\u03b5- Greedy Exploration"
       ],
       "raw_text": "Monte Carlo Methods: First-Visit, Every-Visit, Temporal-Difference (TD) Learning, TD(0), TD(\u03bb), Eligibility Traces, SARSA (on-policy control), Q-Learning (off-policy control), \u03b5- Greedy Exploration"
@@ -87,7 +87,7 @@
       "topics": [
         "Policy Gradients - Advantage Actor Critic (A2C) and Asynchronous Advantage Actor Critic (A3C) \u2013 Model based Reinforcement Learning \u2013 Challenges",
         "Exploration Strategies: Softmax",
-        "Upper Confidence Bound (UCB",
+        "Upper Confidence Bound (UCB)",
         "Entropy",
         "Multi-Agent Reinforcement Learning",
         "Ethics and Safety in RL Systems"

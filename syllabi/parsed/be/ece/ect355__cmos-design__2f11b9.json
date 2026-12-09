@@ -15,13 +15,12 @@
     },
     {
       "unit_number": 2,
-      "title": "Inverter characteristics, Integrated Circuit Layout: Design Rules, Parasitics. Delay: RC Delay model,",
+      "title": "Inverter characteristics, Integrated Circuit Layout: Design Rules, Parasitics. Delay: RC Delay model",
       "hours": null,
       "topics": [
-        "linear delay model, logical path efforts. 88",
-        "P a g e"
+        "linear delay model, logical path efforts"
       ],
-      "raw_text": "linear delay model, logical path efforts. 88 | P a g e"
+      "raw_text": "linear delay model, logical path efforts."
     },
     {
       "unit_number": 3,
@@ -55,7 +54,7 @@
     },
     {
       "unit_number": 6,
-      "title": "Sequential MOS Logic Circuits: Introduction, Behavior of Bistable Elements, The SR Latch Circuit,",
+      "title": "Sequential MOS Logic Circuits: Introduction, Behavior of Bistable Elements, The SR Latch Circuit",
       "hours": null,
       "topics": [
         "Clocked Latch & Flip-Flop Circuit, CMOS D-Latch & Edge-Triggered Flip-Flop"

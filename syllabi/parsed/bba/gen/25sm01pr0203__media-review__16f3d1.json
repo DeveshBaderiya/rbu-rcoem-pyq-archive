@@ -15,12 +15,14 @@
       "unit_number": 2,
       "title": "Print Media (Part 1) \u2013 Latest PR in newspapers, blogs etc",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Print Media (Part 1) \u2013 Latest PR in newspapers, blogs etc"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 3,
-      "title": "Print Media (Part 2) \u2013 Print Advertisements in Magazines or Newspaper,",
+      "title": "Print Media (Part 2) \u2013 Print Advertisements in Magazines or Newspaper",
       "hours": null,
       "topics": [
         "Hoardings"
@@ -62,7 +64,7 @@
       "title": "Messaging and impact of factors such as Cinematography, Background Score etc",
       "hours": null,
       "topics": [
-        "of the previously screened short film Syllabus for Semester II, BBA"
+        "of the previously screened short film"
       ],
       "raw_text": "of the previously screened short film Syllabus for Semester II, BBA"
     }

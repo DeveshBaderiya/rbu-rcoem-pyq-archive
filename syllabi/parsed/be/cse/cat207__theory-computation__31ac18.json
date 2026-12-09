@@ -28,12 +28,12 @@
     },
     {
       "unit_number": 3,
-      "title": "Regular expressions and Regular languages, Regular grammars and equivalence with finite automata,",
+      "title": "Regular expressions and Regular languages, Regular grammars and equivalence with finite automata",
       "hours": null,
       "topics": [
         "properties of regular languages",
         "pumping lemma for regular languages",
-        "Context-free grammars (CFG) and language(CFL",
+        "Context-free grammars (CFG) and language(CFL)",
         "parse trees",
         "ambiguity in CFG",
         "Reduction of CFGs",

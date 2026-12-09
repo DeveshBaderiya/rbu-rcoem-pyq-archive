@@ -38,13 +38,13 @@
       "title": "Need for secure systems: Proactive Security development process, Secure Software",
       "hours": null,
       "topics": [
-        "Development Cycle (S-SDLC",
+        "Development Cycle (S-SDLC)",
         "Security issues while writing SRS",
         "Design phase security",
         "Development Phase",
         "Test Phase",
         "Maintenance Phase",
-        "Writing Secure Code \u2013 Best Practices SD3 (Secure by design, default and deployment",
+        "Writing Secure Code \u2013 Best Practices SD3 (Secure by design, default and deployment)",
         "Security principles and Secure Product Development Timeline"
       ],
       "raw_text": "Development Cycle (S-SDLC), Security issues while writing SRS, Design phase security, Development Phase, Test Phase, Maintenance Phase, Writing Secure Code \u2013 Best Practices SD3 (Secure by design, default and deployment), Security principles and Secure Product Development Timeline"

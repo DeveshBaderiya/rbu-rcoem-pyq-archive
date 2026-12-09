@@ -35,13 +35,13 @@
         "Signed networks",
         "Strong and weak Ties",
         "Link analysis and algorithms",
-        "Page Rank",
-        "Personalized Page Rank",
+        "Rank",
+        "Personalized Rank",
         "Divrank",
         "Simrank",
         "PathSim"
       ],
-      "raw_text": "Lattice Network Model, Watts Strogatz model, Preferential Attachment model, Price's model, Local -world network growth model, Link analysis, Applications, Signed networks, Strong and weak Ties, Link analysis and algorithms, Page Rank, Personalized Page Rank, Divrank, Simrank, PathSim."
+      "raw_text": "Lattice Network Model, Watts Strogatz model, Preferential Attachment model, Price's model, Local -world network growth model, Link analysis, Applications, Signed networks, Strong and weak Ties, Link analysis and algorithms, Rank, Personalized Rank, Divrank, Simrank, PathSim."
     },
     {
       "unit_number": 3,

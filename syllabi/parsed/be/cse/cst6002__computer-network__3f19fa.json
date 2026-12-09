@@ -23,7 +23,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Network Layer: Internet Protocol (IP) \u2013 Logical Addressing: IPV4, IP addressing and subnetting, IPV6, ARP,",
+      "title": "Network Layer: Internet Protocol (IP) \u2013 Logical Addressing: IPV4, IP addressing and subnetting, IPV6, ARP",
       "hours": null,
       "topics": [
         "RARP, BOOTP and DHCP\u2013Delivery, Routing protocols"
@@ -35,7 +35,7 @@
       "title": "Transport Layer: Elements of Transport protocols: Addressing, Connection establishment, Connection",
       "hours": null,
       "topics": [
-        "release, User Datagram Protocol (UDP), Transmission Control Protocol (TCP",
+        "release, User Datagram Protocol (UDP), Transmission Control Protocol (TCP)",
         "TCP congestion control",
         "Traffic shaping Leaky Bucket and token bucket",
         "Algorithm"
@@ -48,14 +48,14 @@
       "hours": null,
       "topics": [
         "security principles and threats",
-        "Cryptographic techniques (symmetric/asymmetric encryption",
+        "Cryptographic techniques (symmetric/asymmetric encryption)",
         "SSL/TLS protocols"
       ],
       "raw_text": "security principles and threats, Cryptographic techniques (symmetric/asymmetric encryption), SSL/TLS protocols."
     },
     {
       "unit_number": 5,
-      "title": "Firewalls, VPNs, and IPS/IDS (Intrusion Detection and Prevention Systems), SDN network: architecture,",
+      "title": "Firewalls, VPNs, and IPS/IDS (Intrusion Detection and Prevention Systems), SDN network: architecture",
       "hours": null,
       "topics": [
         "controller, OpenFlow protocol and SDN communication models"

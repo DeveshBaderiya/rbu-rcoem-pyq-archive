@@ -6,8 +6,8 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "(8 Lectures)",
-      "hours": null,
+      "title": "Algebra of matrices",
+      "hours": 8,
       "topics": [
         "Algebra of matrices",
         "types of matrices",
@@ -22,8 +22,8 @@
     },
     {
       "unit_number": 2,
-      "title": "( 8 Lectures)",
-      "hours": null,
+      "title": "Rank of matrix",
+      "hours": 8,
       "topics": [
         "Rank of matrix",
         "Consistency of system of linear equations and its solution",
@@ -36,8 +36,8 @@
     },
     {
       "unit_number": 3,
-      "title": "(8 Lectures)",
-      "hours": null,
+      "title": "Differentiation: Limits of a function",
+      "hours": 8,
       "topics": [
         "Differentiation: Limits of a function",
         "Differentiability",
@@ -56,8 +56,8 @@
     },
     {
       "unit_number": 4,
-      "title": "(8 Lectures)",
-      "hours": null,
+      "title": "Partial Differentiation: Partial derivatives",
+      "hours": 8,
       "topics": [
         "Partial Differentiation: Partial derivatives",
         "higher order partial derivatives",
@@ -69,8 +69,8 @@
     },
     {
       "unit_number": 5,
-      "title": "(8 Lectures)",
-      "hours": null,
+      "title": "Application of Derivative: Monotonic increasing and decreasing functio",
+      "hours": 8,
       "topics": [
         "Application of Derivative: Monotonic increasing and decreasing functions",
         "Maxima",

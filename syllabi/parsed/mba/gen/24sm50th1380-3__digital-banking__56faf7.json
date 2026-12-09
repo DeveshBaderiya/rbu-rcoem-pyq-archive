@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction: Evolution of Banking in India, Definition and Scope of Digital Banking,",
+      "title": "Introduction: Evolution of Banking in India, Definition and Scope of Digital Banking",
       "hours": null,
       "topics": [
         "Key Stakeholders, Digital Payment Systems, Benefits & Challenges of Digital Banking"
@@ -15,7 +15,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Regulatory & Legal Framework: Role of RBI in Digital Banking, Banking Regulation,",
+      "title": "Regulatory & Legal Framework: Role of RBI in Digital Banking, Banking Regulation",
       "hours": null,
       "topics": [
         "Data Protection & Privacy Laws",
@@ -38,7 +38,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Cybersecurity & Risk Management: Common Digital Banking Frauds & Threats,",
+      "title": "Cybersecurity & Risk Management: Common Digital Banking Frauds & Threats",
       "hours": null,
       "topics": [
         "Cybersecurity Framework by RBI",

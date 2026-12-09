@@ -16,17 +16,17 @@
         "speedup",
         "efficiency",
         "overhead",
-        "strong and weak scaling (Amdahl\u2019s law, Gustafson\u2019s law",
+        "strong and weak scaling (Amdahl\u2019s law, Gustafson\u2019s law)",
         "practical considerations using parallel reduction and parallel prefix"
       ],
       "raw_text": "and brief overview of parallel architectures, practical demonstration of CCR as an example HPC center. Basic concepts in parallel processing: formal definition of parallelism, concepts of work, speedup, efficiency, overhead, strong and weak scaling (Amdahl\u2019s law, Gustafson\u2019s law), practical considerations using parallel reduction and parallel prefix."
     },
     {
       "unit_number": 2,
-      "title": "Multi-core programming: shared memory and shared address space, data and task parallelism,",
+      "title": "Multi-core programming: shared memory and shared address space, data and task parallelism",
       "hours": null,
       "topics": [
-        "summary of available APIs (OpenMP, TBB",
+        "summary of available APIs (OpenMP, TBB)",
         "Practical examples using OpenMP and parallel merge sort",
         "pointer jumping",
         "parallel BFS and basic linear algebra"
@@ -35,7 +35,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Distributed memory programming: Message Passing Interface, latency + bandwidth model,",
+      "title": "Distributed memory programming: Message Passing Interface, latency + bandwidth model",
       "hours": null,
       "topics": [
         "distributed hashing",
@@ -60,7 +60,7 @@
       "title": "Many-core programming: SIMD parallelism and massively parallel GPGPU accelerators. Brief",
       "hours": null,
       "topics": [
-        "overview of available APIs (OpenACC, oneAPI, OpenCL, SYCL",
+        "overview of available APIs (OpenACC, oneAPI, OpenCL, SYCL)",
         "Programing GPUs in NVIDIA CUDA: data movement and organization",
         "1D/2D stencils",
         "parallel prefix",

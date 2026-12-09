@@ -23,7 +23,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Syntax Analysis- Specification of syntax of programming languages using CFG, Top-down parser,",
+      "title": "Syntax Analysis- Specification of syntax of programming languages using CFG, Top-down parser",
       "hours": null,
       "topics": [
         "design of LL (1) parser",

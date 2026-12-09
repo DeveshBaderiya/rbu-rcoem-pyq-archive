@@ -29,14 +29,18 @@
       "unit_number": 4,
       "title": "Pricing, Promotion & Branding of Services",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Pricing, Promotion & Branding of Services"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 5,
       "title": "Service Innovation, Global Trends & Strategic Perspectives",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Service Innovation, Global Trends & Strategic Perspectives"
+      ],
       "raw_text": ""
     }
   ],

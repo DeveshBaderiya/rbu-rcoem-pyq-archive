@@ -35,20 +35,20 @@
     },
     {
       "unit_number": 4,
-      "title": "Transport Layer: Elements of Transport protocols: Addressing, Connection establishment,",
+      "title": "Transport Layer: Elements of Transport protocols: Addressing, Connection establishment",
       "hours": null,
       "topics": [
         "Connection release",
         "Crash recovery",
-        "User Datagram Protocol (UDP",
-        "Transmission Control Protocol (TCP",
+        "User Datagram Protocol (UDP)",
+        "Transmission Control Protocol (TCP)",
         "TCP congestion control"
       ],
       "raw_text": "Connection release, Crash recovery, User Datagram Protocol (UDP), Transmission Control Protocol (TCP). TCP congestion control."
     },
     {
       "unit_number": 5,
-      "title": "Application Layer: Domain Name Space (DNS), DDNS, File Transfer Protocol (FTP),",
+      "title": "Application Layer: Domain Name Space (DNS), DDNS, File Transfer Protocol (FTP)",
       "hours": null,
       "topics": [
         "WWW, HTTP, Bluetooth, Firewalls, SDN Network"

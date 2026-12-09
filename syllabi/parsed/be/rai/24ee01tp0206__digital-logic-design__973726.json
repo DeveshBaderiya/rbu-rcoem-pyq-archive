@@ -16,10 +16,10 @@
     },
     {
       "unit_number": 2,
-      "title": "Combinational Circuit Design: Multiplexers, De-multiplexers, Encoders, Decoders, Code Converters, Adders,",
+      "title": "Combinational Circuit Design: Multiplexers, De-multiplexers, Encoders, Decoders, Code Converters, Adders",
       "hours": null,
       "topics": [
-        "Subtractor (Half, Full",
+        "Subtractor (Half, Full)",
         "BCD Adder/ Subtractor",
         "ripple and carry look-ahead addition",
         "Unsigned Multiplier"
@@ -28,7 +28,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Sequential circuit Design-I: Storage elements, Flip-flops and latches: D, T, J/K, S/R flip-flops: level triggered,",
+      "title": "Sequential circuit Design-I: Storage elements, Flip-flops and latches: D, T, J/K, S/R flip-flops: level triggered",
       "hours": null,
       "topics": [
         "edge triggered, Master Slave flip-flop, flip flop conversion, timing analysis"
@@ -45,13 +45,13 @@
         "Johnson counter",
         "sequence generator and detector",
         "serial adder",
-        "Linear feedback shift register (LFSR"
+        "Linear feedback shift register (LFSR)"
       ],
       "raw_text": "registers, Application of shift register: ring counter, Johnson counter, sequence generator and detector, serial adder; Linear feedback shift register (LFSR)"
     },
     {
       "unit_number": 5,
-      "title": "Page 28 of 65",
+      "title": "28 of 65",
       "hours": null,
       "topics": [
         "Design of synchronous sequential circuit using Mealy model and Moore model: state transition diagram",

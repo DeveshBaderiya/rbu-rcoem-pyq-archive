@@ -6,56 +6,66 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "\u2013 Bhartiya Civilization and Development of Knowledge System",
+      "title": "Bhartiya Civilization and Development of Knowledge System",
       "hours": null,
       "topics": [],
       "raw_text": ""
     },
     {
       "unit_number": 2,
-      "title": "\u2013 Bhartiya Arts, Literature, and Scholars",
+      "title": "Bhartiya Arts, Literature, and Scholars",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Bhartiya Arts, Literature, and Scholars"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 3,
-      "title": "\u2013 Ancient Science, Astronomy, and Mathematics",
+      "title": "Ancient Science, Astronomy, and Mathematics",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Ancient Science, Astronomy, and Mathematics"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 4,
-      "title": "\u2013 Engineering, Technology, and Architecture",
+      "title": "Engineering, Technology, and Architecture",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Engineering, Technology, and Architecture"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 5,
-      "title": "\u2013 Indian Health Wellness and Psychology",
+      "title": "Indian Health Wellness and Psychology",
       "hours": null,
       "topics": [],
       "raw_text": ""
     },
     {
       "unit_number": 6,
-      "title": "\u2013 Life, Environment, and Health",
+      "title": "Life, Environment, and Health",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Life, Environment, and Health"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 7,
-      "title": "\u2013 Indian Traditional/tribal/ethnic communities, their livelihood and local wisdom",
+      "title": "Indian Traditional/tribal/ethnic communities, their livelihood and local wisdom",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Indian Traditional/tribal/ethnic communities, their livelihood and local wisdom"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 8,
-      "title": "\u2013 Protection, preservation, conservation and Management of Indian Knowledge",
+      "title": "Protection, preservation, conservation and Management of Indian Knowledge",
       "hours": null,
       "topics": [
         "System"

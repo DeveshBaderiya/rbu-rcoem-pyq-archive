@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Economics: Definition, Nature and Scope of Business Economics,",
+      "title": "Introduction to Economics: Definition, Nature and Scope of Business Economics",
       "hours": null,
       "topics": [
         "Wealth Definition",
@@ -21,7 +21,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Demand Analysis and Forecasting: Meaning of Demand, Determinants of Demand,",
+      "title": "Demand Analysis and Forecasting: Meaning of Demand, Determinants of Demand",
       "hours": null,
       "topics": [
         "Assumptions of Law of Demand",
@@ -34,7 +34,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Cost and Production Analysis: Different Concepts of Costs, Production Function,",
+      "title": "Cost and Production Analysis: Different Concepts of Costs, Production Function",
       "hours": null,
       "topics": [
         "Cost Output Relationship",

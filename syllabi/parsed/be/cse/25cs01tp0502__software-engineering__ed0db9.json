@@ -16,7 +16,7 @@
         "Evolutionary Models",
         "Unified Process Model",
         "Agile Process Models",
-        "Extreme Programming (XP",
+        "Extreme Programming (XP)",
         "Scrum Model",
         "Requirements Engineering"
       ],
@@ -41,7 +41,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Basic concepts of Testing, Software Testing Life Cycle (STLC), Verification and Validation,",
+      "title": "Basic concepts of Testing, Software Testing Life Cycle (STLC), Verification and Validation",
       "hours": null,
       "topics": [
         "Unit Testing, Integration Testing, Validation Testing, System Testing, Art of Debugging",
@@ -84,7 +84,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Risk management - Risk strategies, Software risks, Risk identification, Risk refinement,",
+      "title": "Risk management - Risk strategies, Software risks, Risk identification, Risk refinement",
       "hours": null,
       "topics": [
         "RMMM Risk Response development & Risk Response Control, Risk Analysis",

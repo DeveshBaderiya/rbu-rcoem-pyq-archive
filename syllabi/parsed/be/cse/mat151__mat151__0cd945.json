@@ -39,7 +39,7 @@
       "topics": [
         "Evaluation of definite and improper integrals",
         "Beta and Gamma functions and their properties",
-        "Tracing of curves(Cartesian form"
+        "Tracing of curves(Cartesian form)"
       ],
       "raw_text": "Evaluation of definite and improper integrals; Beta and Gamma functions and their properties; Tracing of curves(Cartesian form)"
     },
@@ -61,10 +61,10 @@
       "title": "Multivariable Calculus (Integration)",
       "hours": 7,
       "topics": [
-        "Multiple Integration: double and triple integrals (Cartesian and polar",
+        "Multiple Integration: double and triple integrals (Cartesian and polar)",
         "change of order of integration in double integrals",
-        "Change of variables (Cartesian to polar",
-        "Applications: areas and volumes by (double integration) Center of mass and Gravity (constant and variable densities"
+        "Change of variables (Cartesian to polar)",
+        "Applications: areas and volumes by (double integration) Center of mass and Gravity (constant and variable densities)"
       ],
       "raw_text": "Multiple Integration: double and triple integrals (Cartesian and polar), change of order of integration in double integrals, Change of variables (Cartesian to polar), Applications: areas and volumes by (double integration) Center of mass and Gravity (constant and variable densities)."
     },
@@ -80,7 +80,7 @@
         "curl and divergence",
         "Vector integration , Theorems of Green, Gauss and Stokes",
         "Topics for self learning Maxima and minima for function of one variable",
-        "Geometrical interpretation of Partial Differentiation (Tangent plane and Normal line",
+        "Geometrical interpretation of Partial Differentiation (Tangent plane and Normal line )",
         "Applications of definite integrals to evaluate perimeter",
         "area",
         "surface areas and volumes of revolutions"

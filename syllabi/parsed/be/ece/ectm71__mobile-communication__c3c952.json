@@ -30,7 +30,9 @@
       "unit_number": 3,
       "title": "Coding in Mobile Communications: Block Codes, Low Density Parity Check Codes",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Coding in Mobile Communications: Block Codes, Low Density Parity Check Codes"
+      ],
       "raw_text": ""
     },
     {
@@ -38,10 +40,9 @@
       "title": "Multiple access techniques: Frequency Division Multiple Access (FDMA), Time Division",
       "hours": null,
       "topics": [
-        "Multiple Access (TDMA), Space Division Multiple access (SDMA) 187",
-        "P a g e"
+        "Multiple Access (TDMA), Space Division Multiple access (SDMA)"
       ],
-      "raw_text": "Multiple Access (TDMA), Space Division Multiple access (SDMA) 187 | P a g e"
+      "raw_text": "Multiple Access (TDMA), Space Division Multiple access (SDMA)"
     },
     {
       "unit_number": 5,

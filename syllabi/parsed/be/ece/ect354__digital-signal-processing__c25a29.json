@@ -16,14 +16,13 @@
     },
     {
       "unit_number": 2,
-      "title": "Structures for realization of LTI discrete-time systems in z domain: IIR systems: Direct Form-I,",
+      "title": "Structures for realization of LTI discrete-time systems in z domain: IIR systems: Direct Form-I",
       "hours": null,
       "topics": [
         "Direct Form-II, Cascade form and parallel form",
-        "FIR systems: Direct form, cascade form and linear phase realization. 83",
-        "P a g e"
+        "FIR systems: Direct form, cascade form and linear phase realization"
       ],
-      "raw_text": "Direct Form-II, Cascade form and parallel form. FIR systems: Direct form, cascade form and linear phase realization. 83 | P a g e"
+      "raw_text": "Direct Form-II, Cascade form and parallel form. FIR systems: Direct form, cascade form and linear phase realization."
     },
     {
       "unit_number": 3,

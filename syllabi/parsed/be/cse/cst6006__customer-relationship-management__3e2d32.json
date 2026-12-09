@@ -15,7 +15,7 @@
         "Salesforce Cloud offerings",
         "Overview of Salesforce architecture",
         "Multi-tenant cloud architecture",
-        "Salesforce Data Model (Objects, Records, Fields",
+        "Salesforce Data Model (Objects, Records, Fields)",
         "Understanding Tabs",
         "Apps",
         "and Objects"
@@ -24,13 +24,13 @@
     },
     {
       "unit_number": 2,
-      "title": "Salesforce Administration Basics : Understanding Salesforce Setup menu, Creating and managing users,",
+      "title": "Salesforce Administration Basics : Understanding Salesforce Setup menu, Creating and managing users",
       "hours": null,
       "topics": [
         "Profiles",
         "Roles",
         "and Permission Sets",
-        "Organizing security settings (Organization-Wide Defaults, Sharing Rules",
+        "Organizing security settings (Organization-Wide Defaults, Sharing Rules)",
         "Data Validation Rules",
         "Creating and customizing Objects",
         "Object Relationships",
@@ -43,7 +43,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Introduction to Apex Programming : Apex basics (Syntax, Variables, Methods), Apex classes and triggers,",
+      "title": "Introduction to Apex Programming : Apex basics (Syntax, Variables, Methods), Apex classes and triggers",
       "hours": null,
       "topics": [
         "Working with SOQL and SOSL (Salesforce Object Query Language",
@@ -60,7 +60,7 @@
       "title": "Advanced Salesforce Development \u2013 Lightning Web Components (LWC) : Overview of Lightning Web",
       "hours": null,
       "topics": [
-        "Components (LWC",
+        "Components (LWC)",
         "LWC architecture and lifecycle",
         "Creating and deploying LWC components",
         "Handling events in LWC",
@@ -74,7 +74,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Salesforce Integration and Deployment, Salesforce Reports: Overview of integration in Salesforce,",
+      "title": "Salesforce Integration and Deployment, Salesforce Reports: Overview of integration in Salesforce",
       "hours": null,
       "topics": [
         "Integration tools: REST API",

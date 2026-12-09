@@ -36,7 +36,7 @@
       "hours": null,
       "topics": [
         "path",
-        "multistage graphs(backward",
+        "multistage graphs(backward)",
         "optimal binary search trees",
         "traveling salesman problem",
         "Longest Common Subsequence problem and its variations"
@@ -45,7 +45,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Basic Traversal and Search Techniques, breadth first search and depth first search,",
+      "title": "Basic Traversal and Search Techniques, breadth first search and depth first search",
       "hours": null,
       "topics": [
         "connected components",
@@ -59,7 +59,7 @@
     },
     {
       "unit_number": 5,
-      "title": "NP-hard and NP-complete problems, basic concepts, non-deterministic algorithms,",
+      "title": "NP-hard and NP-complete problems, basic concepts, non-deterministic algorithms",
       "hours": null,
       "topics": [
         "NP-hard and NP complete",

@@ -40,7 +40,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Memory & Input/output: Cache memory, Cache size vs. block size, mapping functions,",
+      "title": "Memory & Input/output: Cache memory, Cache size vs. block size, mapping functions",
       "hours": null,
       "topics": [
         "replacement algorithms",

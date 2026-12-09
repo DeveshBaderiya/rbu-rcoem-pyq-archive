@@ -110,10 +110,9 @@
         "Resource Contention",
         "Deadlocks",
         "Priority Inversion",
-        "Basics of Re-entrancy and Thread 73",
-        "P a g e Safety in Embedded Software Development"
+        "Basics of Re-entrancy and Thread Safety in Embedded Software Development"
       ],
-      "raw_text": "Basic Concepts of RTOS, Hard and Soft Real Time Systems, Tasks \u2013periodic and aperiodic tasks, Timing parameters \u2013release time, execution time, deadline, period, Basic real time Task Scheduling Algorithms, Resource Contention, Deadlocks, Priority Inversion, Basics of Re-entrancy and Thread 73 | P a g e Safety in Embedded Software Development."
+      "raw_text": "Basic Concepts of RTOS, Hard and Soft Real Time Systems, Tasks \u2013periodic and aperiodic tasks, Timing parameters \u2013release time, execution time, deadline, period, Basic real time Task Scheduling Algorithms, Resource Contention, Deadlocks, Priority Inversion, Basics of Re-entrancy and Thread Safety in Embedded Software Development."
     }
   ],
   "program": "B. E",

@@ -17,7 +17,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Basics of data preprocessing, concepts of data integration and data transformation, data reduction,",
+      "title": "Basics of data preprocessing, concepts of data integration and data transformation, data reduction",
       "hours": null,
       "topics": [
         "data summarization",
@@ -29,7 +29,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Space management in data warehouses : B-tree indexes, bitmap indexes, clusters, hash indexes,",
+      "title": "Space management in data warehouses : B-tree indexes, bitmap indexes, clusters, hash indexes",
       "hours": null,
       "topics": [
         "functional indexes, table partitioning"
@@ -38,7 +38,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Introduction to BI, Leveraging Data and knowledge for BI, BI Components, BI Dimensions,",
+      "title": "Introduction to BI, Leveraging Data and knowledge for BI, BI Components, BI Dimensions",
       "hours": null,
       "topics": [
         "Information Hierarchy, Business Intelligence and Business Analytics",

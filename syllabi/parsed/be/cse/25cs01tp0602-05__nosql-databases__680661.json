@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Why NoSQL? The Value of Relational Databases, Getting at Persistent Data, Concurrency,",
+      "title": "Why NoSQL? The Value of Relational Databases, Getting at Persistent Data, Concurrency",
       "hours": null,
       "topics": [
         "Integration",
@@ -82,7 +82,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Document oriented database: Document, Collection, Naming, Features of document database,",
+      "title": "Document oriented database: Document, Collection, Naming, Features of document database",
       "hours": null,
       "topics": [
         "CRUD operation",

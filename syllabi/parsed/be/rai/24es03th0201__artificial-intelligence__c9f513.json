@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "History and Foundations of AI, Rational Intelligent Agents, Agents and Environments, Nature of Environments,",
+      "title": "History and Foundations of AI, Rational Intelligent Agents, Agents and Environments, Nature of Environments",
       "hours": null,
       "topics": [
         "Structure of Agents"
@@ -15,7 +15,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Page 23 of 65",
+      "title": "23 of 65",
       "hours": null,
       "topics": [
         "Problem Solving by Search: Uninformed and Informed Search Strategies",
@@ -26,7 +26,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Constraint Satisfaction Problems, Inference in CSPs, Backtracking Search; Knowledge-Based Agents,",
+      "title": "Constraint Satisfaction Problems, Inference in CSPs, Backtracking Search; Knowledge-Based Agents",
       "hours": null,
       "topics": [
         "Propositional and First-Order Logic",

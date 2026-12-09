@@ -27,7 +27,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Arrays and Functions: - Concepts of array, one- and two-dimensional arrays,",
+      "title": "Arrays and Functions: - Concepts of array, one- and two-dimensional arrays",
       "hours": null,
       "topics": [
         "declaration and initialization of arrays for algorithm building",
@@ -42,7 +42,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Pointers and Structures: - Basics of pointers, pointer to pointer, pointer and array,",
+      "title": "Pointers and Structures: - Basics of pointers, pointer to pointer, pointer and array",
       "hours": null,
       "topics": [
         "pointer to array, array to pointer, function returning pointer",
@@ -61,11 +61,9 @@
       "title": "File handling: - Streams in C, Types of Files, File Input/output Operations: Modes",
       "hours": null,
       "topics": [
-        "of file opening, Reading and writing the file, Closing the files",
-        "Scheme and Syllabus Electronics and Communication Engineering (w.e.f",
-        "AY 2023-24) Page 27"
+        "of file opening, Reading and writing the file, Closing the files. 27"
       ],
-      "raw_text": "of file opening, Reading and writing the file, Closing the files. Scheme and Syllabus Electronics and Communication Engineering (w.e.f. AY 2023-24) Page 27"
+      "raw_text": "of file opening, Reading and writing the file, Closing the files. Scheme and Syllabus Electronics and Communication Engineering (w.e.f. AY 2023-24) 27"
     }
   ],
   "program": "B. E",

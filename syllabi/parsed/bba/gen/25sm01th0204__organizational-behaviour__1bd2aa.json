@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Organization Behaviour: Definition, Importance, Scope,",
+      "title": "Introduction to Organization Behaviour: Definition, Importance, Scope",
       "hours": null,
       "topics": [
         "Fundamental Concepts of OB, And Evolution of OB"
@@ -24,7 +24,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Group Dynamics & Leadership: Concept of Leadership, Theories of Leadership,",
+      "title": "Group Dynamics & Leadership: Concept of Leadership, Theories of Leadership",
       "hours": null,
       "topics": [
         "Concept of Group & Team",
@@ -54,7 +54,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Organisation Culture and Organisational Change: Organisation Climate,",
+      "title": "Organisation Culture and Organisational Change: Organisation Climate",
       "hours": null,
       "topics": [
         "Factors Affecting Organisation Climate",

@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Features of Object Oriented Programming languages, Abstraction, Encapsulation,",
+      "title": "Features of Object Oriented Programming languages, Abstraction, Encapsulation",
       "hours": null,
       "topics": [
         "Inheritance",
@@ -51,11 +51,9 @@
         "Generics",
         "generic class with two type parameter",
         "bounded generics",
-        "Collection classes: Arraylist, Linked List, Hashset, Treeset",
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 60"
+        "Collection classes: Arraylist, Linked List, Hashset, Treeset"
       ],
-      "raw_text": "exceptions, using finally, throw and throws clause, user defined exceptions, file handling in Java, Serialization, Generics, generic class with two type parameter, bounded generics. Collection classes: Arraylist, Linked List, Hashset, Treeset. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 60"
+      "raw_text": "exceptions, using finally, throw and throws clause, user defined exceptions, file handling in Java, Serialization, Generics, generic class with two type parameter, bounded generics. Collection classes: Arraylist, Linked List, Hashset, Treeset. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 60"
     },
     {
       "unit_number": 4,

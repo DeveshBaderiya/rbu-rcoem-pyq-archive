@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Organization Behaviour: Importance, Fundamental concepts of OB,",
+      "title": "Introduction to Organization Behaviour: Importance, Fundamental concepts of OB",
       "hours": null,
       "topics": [
         "Developing an OB Model, Foundations of Individual Behaviour"
@@ -38,7 +38,7 @@
         "Job Satisfaction Motivation \u2013 Definition",
         "Early Theories of Motivation",
         "Contemporary Theories of Motivation",
-        "Values \u2013 Sources and Types of Values (Values will be for self-study"
+        "Values \u2013 Sources and Types of Values (Values will be for self-study)"
       ],
       "raw_text": "Attitude \u2013 Components of Attitudes, Attitudes and Cognitive Consistency, Workplace Attitudes: Organizational Commitment, Job Satisfaction Motivation \u2013 Definition, Early Theories of Motivation, Contemporary Theories of Motivation, Values \u2013 Sources and Types of Values (Values will be for self-study)"
     },
@@ -58,7 +58,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Organization Culture: Creation of Culture, Organization Culture - Levels, Types,",
+      "title": "Organization Culture: Creation of Culture, Organization Culture - Levels, Types",
       "hours": null,
       "topics": [
         "Strategies for Sustaining Culture"

@@ -21,7 +21,7 @@
       "title": "Identity, Access Management, and Security",
       "hours": null,
       "topics": [
-        "AWS Identity and Access Management (IAM",
+        "AWS Identity and Access Management (IAM)",
         "Policies, Roles, and Permission Boundaries",
         "AWS Organizations and SCPs",
         "Key Management Service (KMS), Secrets Manager, and AWS Shield/WAF"
@@ -59,7 +59,7 @@
       "hours": null,
       "topics": [
         "AWS Pricing Calculator, Cost Explorer, Budgets, Trusted Advisor",
-        "Infrastructure as Code using AWS CloudFormation, Terraform (optional",
+        "Infrastructure as Code using AWS CloudFormation, Terraform (optional)",
         "CI/CD pipelines with CodePipeline, CodeDeploy, and GitHub",
         "Final Project: Design",
         "Document",

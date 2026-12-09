@@ -83,9 +83,9 @@
     {
       "unit_number": 6,
       "title": "Graphs",
-      "hours": null,
+      "hours": 6,
       "topics": [
-        "B.Tech Electrical Engineering Specialization AI and Applications Introduction",
+        "Introduction",
         "basic terminology",
         "graph traversal algorithm (DFS, BFS) with complexity analysis",
         "shortest path algorithms"

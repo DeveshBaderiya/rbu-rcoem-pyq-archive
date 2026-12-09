@@ -34,7 +34,7 @@
         "Creating and configuring cloud accounts",
         "Introduction to Cloud Consoles and Command-Line Interfaces",
         "Cloud billing and pricing models",
-        "Identity and Access Management (IAM"
+        "Identity and Access Management (IAM)"
       ],
       "raw_text": "Overview of AWS, Microsoft Azure, and Google Cloud Platform, Creating and configuring cloud accounts, Introduction to Cloud Consoles and Command-Line Interfaces, Cloud billing and pricing models, Identity and Access Management (IAM)."
     },
@@ -43,7 +43,7 @@
       "title": "Resource Management",
       "hours": null,
       "topics": [
-        "Launching and managing virtual machines (EC2, Azure VM",
+        "Launching and managing virtual machines (EC2, Azure VM)",
         "Configuring cloud storage: S3",
         "Blob Storage",
         "Google Cloud Storage",
@@ -66,7 +66,7 @@
         "Encryption",
         "authentication",
         "and data protection",
-        "Role-based access control (RBAC",
+        "Role-based access control (RBAC)",
         "Managing logs and auditing"
       ],
       "raw_text": "Monitoring tools: AWS CloudWatch, Azure Monitor, Alerts and notifications, Encryption, authentication, and data protection, Role-based access control (RBAC), Managing logs and auditing"
@@ -76,7 +76,7 @@
       "title": "Automation and Cloud Tools",
       "hours": null,
       "topics": [
-        "Automation with scripts (Bash, PowerShell",
+        "Automation with scripts (Bash, PowerShell)",
         "Introduction to Infrastructure as Code (IaC) \u2013 basic Terraform or AWS CloudFormation",
         "Overview of DevOps in the cloud",
         "Real-world case studies of cloud administration"

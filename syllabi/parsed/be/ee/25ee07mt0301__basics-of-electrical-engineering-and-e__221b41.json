@@ -9,7 +9,7 @@
       "title": "Introduction to Electric Circuits",
       "hours": 6,
       "topics": [
-        "Electrical circuit elements (R, L and C",
+        "Electrical circuit elements (R, L and C)",
         "voltage and current sources",
         "Kirchoff's current and voltage laws",
         "analysis of simple circuits with DC excitation"
@@ -74,8 +74,7 @@
       "topics": [
         "Basic concept of EVs and HEVs",
         "classification",
-        "various drive-train topologies and power flow control",
-        "B.Tech Electrical Engineering Specialization AI and Applications"
+        "various drive-train topologies and power flow control"
       ],
       "raw_text": "Basic concept of EVs and HEVs, classification, various drive-train topologies and power flow control. Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech Electrical Engineering Specialization AI and Applications"
     }

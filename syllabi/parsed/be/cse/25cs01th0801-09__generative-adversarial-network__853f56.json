@@ -24,7 +24,7 @@
       "hours": null,
       "topics": [
         "Building a simple GAN using PyTorch or TensorFlow \u2013 Training dynamics: convergence",
-        "instability \u2013 Vanilla GAN \u2013 Deep Convolutional GANs (DCGAN) \u2013 Conditional GANs (cGAN) \u2013 Least Squares GAN (LSGAN"
+        "instability \u2013 Vanilla GAN \u2013 Deep Convolutional GANs (DCGAN) \u2013 Conditional GANs (cGAN) \u2013 Least Squares GAN (LSGAN)"
       ],
       "raw_text": "Building a simple GAN using PyTorch or TensorFlow \u2013 Training dynamics: convergence, instability \u2013 Vanilla GAN \u2013 Deep Convolutional GANs (DCGAN) \u2013 Conditional GANs (cGAN) \u2013 Least Squares GAN (LSGAN)."
     },
@@ -43,7 +43,7 @@
       "hours": null,
       "topics": [
         "Evaluation Metrics: Inception Score",
-        "Frechet Inception Distance (FID",
+        "Frechet Inception Distance (FID)",
         "Precision & Recall \u2013 Human-centered evaluation \u2013 Challenges in GAN evaluation \u2013 Training stabilization techniques: Feature Matching",
         "Minibatch Discrimination",
         "Label Smoothing \u2013 Importance of Evaluation in Generative Modeling"
@@ -56,11 +56,11 @@
       "hours": null,
       "topics": [
         "Applications: Image Synthesis & Editing",
-        "Super-resolution (SRGAN",
+        "Super-resolution (SRGAN)",
         "Data Augmentation",
         "Video Generation",
-        "Text-to-Image Synthesis (DALL\u00b7E, AttnGAN",
-        "Image-to-Image Translation (CycleGAN, Pix2Pix",
+        "Text-to-Image Synthesis (DALL\u00b7E, AttnGAN)",
+        "Image-to-Image Translation (CycleGAN, Pix2Pix)",
         "Privacy Preservation \u2013 Ethical Considerations: Fairness",
         "Bias",
         "Deepfakes",

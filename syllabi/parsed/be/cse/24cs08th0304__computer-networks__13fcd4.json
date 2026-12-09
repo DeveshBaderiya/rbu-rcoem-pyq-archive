@@ -34,7 +34,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Medium Access Sub Layer: Switching, Random Access, Multiple access protocols - Pure ALOHA,",
+      "title": "Medium Access Sub Layer: Switching, Random Access, Multiple access protocols - Pure ALOHA",
       "hours": null,
       "topics": [
         "Slotted ALOHA, CSMA/CD, CDMA/CA, IEEE 802 standard protocols",
@@ -48,14 +48,14 @@
     },
     {
       "unit_number": 4,
-      "title": "Transport Layer: Elements of Transport protocols: Addressing, Connection establishment,",
+      "title": "Transport Layer: Elements of Transport protocols: Addressing, Connection establishment",
       "hours": null,
       "topics": [
         "Connection release",
         "Crash recovery",
-        "User Datagram Protocol (UDP",
+        "User Datagram Protocol (UDP)",
         "Transmission Control Protocol",
-        "(TCP",
+        "(TCP)",
         "TCP Congestion Control",
         "Quality of Service, QoS improving techniques: Leaky Bucket and Token Bucket algorithm"
       ],

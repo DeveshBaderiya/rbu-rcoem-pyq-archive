@@ -1,7 +1,7 @@
 {
   "course_slug": "customer-relationship-management-pe-iii",
   "course_code": "CAT6004",
-  "course_name": "Customer Relationship Management (PE-III",
+  "course_name": "Customer Relationship Management (PE-III)",
   "source_file": "RCOEM-CSE-AIML-NEP-2023-24_2.pdf",
   "units": [
     {
@@ -17,7 +17,7 @@
         "Salesforce Cloud offerings",
         "Overview of Salesforce architecture",
         "Multi-tenant cloud architecture",
-        "Salesforce Data Model (Objects, Records, Fields",
+        "Salesforce Data Model (Objects, Records, Fields)",
         "Understanding Tabs",
         "Apps",
         "and Objects"
@@ -34,7 +34,7 @@
         "Profiles",
         "Roles",
         "and Permission Sets",
-        "Organizing security settings (Organization-Wide Defaults, Sharing Rules",
+        "Organizing security settings (Organization-Wide Defaults, Sharing Rules)",
         "Data Validation Rules",
         "Creating and customizing Objects",
         "Object Relationships",
@@ -50,7 +50,7 @@
       "title": "Introduction to Apex Programming",
       "hours": null,
       "topics": [
-        "Apex basics (Syntax, Variables, Methods",
+        "Apex basics (Syntax, Variables, Methods)",
         "Apex classes and triggers",
         "Working with SOQL and SOSL (Salesforce Object Query Language",
         "Handling exceptions in Apex",
@@ -66,7 +66,7 @@
       "title": "Advanced Salesforce Development \u2013 Lightning Web Components (LWC)",
       "hours": null,
       "topics": [
-        "Overview of Lightning Web Components (LWC",
+        "Overview of Lightning Web Components (LWC)",
         "LWC architecture and lifecycle",
         "Creating and deploying LWC components",
         "Handling events in LWC",

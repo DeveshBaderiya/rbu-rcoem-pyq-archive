@@ -36,7 +36,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Analysis of Continuous Time Systems: Laplace domain analysis, region of convergence,",
+      "title": "Analysis of Continuous Time Systems: Laplace domain analysis, region of convergence",
       "hours": null,
       "topics": [
         "poles and zeros of system",
@@ -45,12 +45,9 @@
         "Inverse Laplace Transform",
         "Transfer Function",
         "Impulse and Step Response",
-        "Stability and Causality of the Continuous Time LTI system based on region of convergence in S-plane",
-        "Scheme and Syllabus B",
-        "Tech",
-        "Electronics and Communication Engineering (RBU) Page 87"
+        "Stability and Causality of the Continuous Time LTI system based on region of convergence in S-plane. 87"
       ],
-      "raw_text": "poles and zeros of system, Properties of Laplace Transform, Properties of Region of Convergence, Inverse Laplace Transform, Transfer Function, Impulse and Step Response, Stability and Causality of the Continuous Time LTI system based on region of convergence in S-plane. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 87"
+      "raw_text": "poles and zeros of system, Properties of Laplace Transform, Properties of Region of Convergence, Inverse Laplace Transform, Transfer Function, Impulse and Step Response, Stability and Causality of the Continuous Time LTI system based on region of convergence in S-plane. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 87"
     },
     {
       "unit_number": 4,

@@ -6,8 +6,8 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Power system (2 hours)\u2013 CO4",
-      "hours": null,
+      "title": "Introduction to Power system",
+      "hours": 2,
       "topics": [
         "Introduction to Power Generation (Thermal, Hydro, Nuclear, Wind, and Solar) with block schematic presentation only",
         "Single line diagram for Generation",
@@ -17,10 +17,10 @@
     },
     {
       "unit_number": 2,
-      "title": "DC Circuits & Magnetic Circuits(8 hours) - CO1",
-      "hours": null,
+      "title": "DC Circuits & Magnetic Circuits",
+      "hours": 8,
       "topics": [
-        "Electrical circuit elements (R, L and C",
+        "Electrical circuit elements (R, L and C)",
         "voltage and current sources",
         "Kirchoff's current and voltage laws",
         "analysis of simple circuits with dc excitation",
@@ -33,8 +33,8 @@
     },
     {
       "unit_number": 3,
-      "title": "Single Phase AC Circuits (6 hours) - CO1",
-      "hours": null,
+      "title": "Single Phase AC Circuits",
+      "hours": 6,
       "topics": [
         "Representation of sinusoidal waveforms",
         "peak and rms values",
@@ -44,15 +44,15 @@
         "apparent power",
         "power factor",
         "Analysis of single-phaseaccircuitsconsisting of R",
-        "RLC combinations (series and parallel",
+        "RLC combinations (series and parallel)",
         "resonance"
       ],
       "raw_text": "Representation of sinusoidal waveforms, peak and rms values, phasor representation, real power, reactive power, apparent power, power factor. Analysis of single-phaseaccircuitsconsisting of R, L, C, RL, RC, RLC combinations (series and parallel), resonance."
     },
     {
       "unit_number": 4,
-      "title": "Three Phase AC Circuits (4 hours) - CO1",
-      "hours": null,
+      "title": "Three Phase AC Circuits",
+      "hours": 4,
       "topics": [
         "Three phase Ac generation",
         "Three phase balanced circuits",
@@ -64,8 +64,8 @@
     },
     {
       "unit_number": 5,
-      "title": "Transformers (6 hours) - CO2",
-      "hours": null,
+      "title": "Transformers",
+      "hours": 6,
       "topics": [
         "Ideal and practical transformer",
         "Equivalent circuit",
@@ -78,8 +78,8 @@
     },
     {
       "unit_number": 6,
-      "title": "Electrical Machines (8 hours) - CO2",
-      "hours": null,
+      "title": "Electrical Machines",
+      "hours": 8,
       "topics": [
         "Generation of rotating magnetic fields",
         "Construction and working of a three-phase induction motor",
@@ -96,10 +96,10 @@
     },
     {
       "unit_number": 7,
-      "title": "Power Converters (4 hours) - CO3",
-      "hours": null,
+      "title": "Power Converters",
+      "hours": 4,
       "topics": [
-        "Block schematic introduction to power converters and its practical applications (DC-DC, DC-AC, AC- DC, AC- AC",
+        "Block schematic introduction to power converters and its practical applications (DC-DC, DC-AC, AC- DC, AC- AC)",
         "Types of Batteries",
         "Important Characteristics for Batteries and battery backup"
       ],
@@ -107,34 +107,18 @@
     },
     {
       "unit_number": 8,
-      "title": "Electrical Installations (4 hours) - CO4",
-      "hours": null,
+      "title": "Electrical Installations",
+      "hours": 4,
       "topics": [
-        "Components of LT Switchgear: Switch Fuse Unit (SFU",
+        "Components of LT Switchgear: Switch Fuse Unit (SFU)",
         "MCB",
         "ELCB",
         "MCCB",
         "Types of Wires and Cables",
         "Earthing",
-        "Elementary calculations for energy consumption, energy tariff",
-        "Text / References 1",
-        "Kothariand I",
-        "Nagrath, \u201cBasic Electrical Engineering\u201d, Tata McGraw Hill, 2010. 2",
-        "Kulshreshtha, \u201cBasic Electrical Engineering\u201d, Mc Graw Hill, 2009.3",
-        "Bobrow, \u201cFundamentals of Electrical Engineering\u201d, Oxford University Press, 2011. 4",
-        "Hughes, \u201cElectrical and Electronics Technology\u201d, Pearson, 2010. 5",
-        "Toro,\u201cElectrical Engineering Fundamentals\u201d, Prentice Hall India, 1989. 6",
-        "Electrical Technology: B",
-        "Thereja, S",
-        "Chand Publications. 7",
-        "Basic Electrical Engineering: S",
-        "Bodkhe, N",
-        "Deshkar, P",
-        "Pvt",
-        "Ltd. 20 Programme Scheme & Syllabi B",
-        "Tech. (Mechanical Engineering) Semester I / II"
+        "Elementary calculations for energy consumption, energy tariff"
       ],
-      "raw_text": "Components of LT Switchgear: Switch Fuse Unit (SFU), MCB, ELCB, MCCB, Types of Wires and Cables, Earthing. Elementary calculations for energy consumption, energy tariff. Text / References 1. D. P. Kothariand I. J. Nagrath, \u201cBasic Electrical Engineering\u201d, Tata McGraw Hill, 2010. 2. D. C. Kulshreshtha, \u201cBasic Electrical Engineering\u201d, Mc Graw Hill, 2009.3. L. S. Bobrow, \u201cFundamentals of Electrical Engineering\u201d, Oxford University Press, 2011. 4. E. Hughes, \u201cElectrical and Electronics Technology\u201d, Pearson, 2010. 5. V. D. Toro,\u201cElectrical Engineering Fundamentals\u201d, Prentice Hall India, 1989. 6. Electrical Technology: B. L. Thereja, S. Chand Publications. 7. Basic Electrical Engineering: S. B. Bodkhe, N. M. Deshkar, P. P. H. Pvt. Ltd. 20 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering) Semester I / II Department of Mechanical Engineering"
+      "raw_text": "Components of LT Switchgear: Switch Fuse Unit (SFU), MCB, ELCB, MCCB, Types of Wires and Cables, Earthing. Elementary calculations for energy consumption, energy tariff."
     }
   ],
   "program": "B. E",

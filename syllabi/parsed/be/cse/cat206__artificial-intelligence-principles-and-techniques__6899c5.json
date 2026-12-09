@@ -20,7 +20,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Uninformed search techniques: Depth, Breadth, Uniform Cost, Depth Limited, Iterative deepening DFS,",
+      "title": "Uninformed search techniques: Depth, Breadth, Uniform Cost, Depth Limited, Iterative deepening DFS",
       "hours": null,
       "topics": [
         "Bidirectional Search"
@@ -68,10 +68,9 @@
         "Bayes optimal classifier",
         "Na\u00efve bayes algorithm",
         "Fuzzy Logic",
-        "Introduction to expert system 57",
-        "P a g e"
+        "Introduction to expert system"
       ],
-      "raw_text": "networks, Bayes optimal classifier, Na\u00efve bayes algorithm, Fuzzy Logic, Introduction to expert system 57 | P a g e"
+      "raw_text": "networks, Bayes optimal classifier, Na\u00efve bayes algorithm, Fuzzy Logic, Introduction to expert system"
     }
   ],
   "program": "B. E",

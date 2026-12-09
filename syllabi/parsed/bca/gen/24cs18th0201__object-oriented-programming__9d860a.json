@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Features of Object-Oriented Programming languages, Abstraction, Encapsulation, Inheritance,",
+      "title": "Features of Object-Oriented Programming languages, Abstraction, Encapsulation, Inheritance",
       "hours": null,
       "topics": [
         "polymorphism, and late binding",
@@ -24,7 +24,7 @@
       "hours": null,
       "topics": [
         "Arrays and Array of objects",
-        "Wrapper classes (Integer, Double etc",
+        "Wrapper classes (Integer, Double etc.)",
         "String Class",
         "creating packages",
         "importing packages",

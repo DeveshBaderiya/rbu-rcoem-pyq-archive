@@ -1,7 +1,7 @@
 {
   "course_slug": "internet-of-things-iot",
   "course_code": "24CS03TH0401",
-  "course_name": "Internet of Things(IoT",
+  "course_name": "Internet of Things(IoT)",
   "source_file": "RBU-CSE-AIML-2024-25.pdf",
   "units": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Data Handling and Analytics, Cloud Computing, and Fog Computing,",
+      "title": "Data Handling and Analytics, Cloud Computing, and Fog Computing",
       "hours": null,
       "topics": [
         "Introduction to Industrial IoT"
@@ -51,7 +51,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Case Studies: Smart Cities and Smart Homes, Connected Vehicles, Smart Grid,",
+      "title": "Case Studies: Smart Cities and Smart Homes, Connected Vehicles, Smart Grid",
       "hours": null,
       "topics": [
         "Agriculture, Healthcare, Activity Monitoring"

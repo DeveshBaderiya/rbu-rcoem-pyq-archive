@@ -19,7 +19,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Sensors and Actuators: Types of sensors: displacement, force, pressure, temperature, proximity,",
+      "title": "Sensors and Actuators: Types of sensors: displacement, force, pressure, temperature, proximity",
       "hours": null,
       "topics": [
         "speed",
@@ -50,7 +50,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Microcontrollers and Interfacing: Architecture of microcontrollers (e.g., 8051, Arduino),",
+      "title": "Microcontrollers and Interfacing: Architecture of microcontrollers (e.g., 8051, Arduino)",
       "hours": null,
       "topics": [
         "Programming fundamentals",
@@ -68,15 +68,15 @@
     },
     {
       "unit_number": 5,
-      "title": "Programmable Logic Controllers (PLC) and System Integration: PLC architecture and working,",
+      "title": "Programmable Logic Controllers (PLC) and System Integration: PLC architecture and working",
       "hours": null,
       "topics": [
         "Ladder logic diagrams: logic gates",
         "timers",
         "counters",
         "PLC-based system control and applications",
-        "Introduction to system modeling and simulation (MATLAB/Simulink or Proteus",
-        "Mechatronic system design methodology Recommended Textbooks and References"
+        "Introduction to system modeling and simulation (MATLAB/Simulink or Proteus)",
+        "Mechatronic system design methodology Recommended"
       ],
       "raw_text": "Ladder logic diagrams: logic gates, timers, counters, PLC-based system control and applications, Introduction to system modeling and simulation (MATLAB/Simulink or Proteus), Mechatronic system design methodology Recommended Textbooks and References"
     }

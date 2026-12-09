@@ -22,7 +22,13 @@
       "unit_number": 2,
       "title": "Timing issues in Digital Circuit: Fan-In, Fan-Out, Propagation Delay, Power Dissipation, Noise Margin",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Timing issues in Digital Circuit: Fan-In",
+        "Fan-Out",
+        "Propagation Delay",
+        "Power Dissipation",
+        "Noise Margin"
+      ],
       "raw_text": ""
     },
     {

@@ -24,12 +24,14 @@
       "unit_number": 2,
       "title": "Switch case statement, Loops, Pre-processor Directives",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Switch case statement, Loops, Pre-processor Directives"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 3,
-      "title": "Concept of functions, User defined and Library Functions, parameter passing,",
+      "title": "Concept of functions, User defined and Library Functions, parameter passing",
       "hours": null,
       "topics": [
         "Recursion, Storage class, Pointers"
@@ -49,7 +51,9 @@
       "unit_number": 5,
       "title": "Structures, Simple structures, Array of Structures",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Structures, Simple structures, Array of Structures"
+      ],
       "raw_text": ""
     },
     {
@@ -57,7 +61,7 @@
       "title": "File handling Streams in C, Types of Files, File Input/ Output Operations: Modes of",
       "hours": null,
       "topics": [
-        "file opening, Reading and writing the file, Closing the files, using fflush ("
+        "file opening, Reading and writing the file, Closing the files, using fflush ()"
       ],
       "raw_text": "file opening, Reading and writing the file, Closing the files, using fflush ()."
     }

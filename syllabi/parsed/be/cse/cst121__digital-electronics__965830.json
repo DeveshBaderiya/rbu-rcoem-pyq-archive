@@ -28,7 +28,7 @@
         "Decoders",
         "Code Converters",
         "Adders",
-        "Subtractor (Half, Full",
+        "Subtractor (Half, Full)",
         "BCD Adder/ Subtractor",
         "ripple and carry look-ahead addition"
       ],
@@ -61,10 +61,14 @@
       "title": "Programmable logic Design",
       "hours": null,
       "topics": [
-        "Memory & Programmable logic Devices: RAM, Array of RAM IC's, Read only Memory, PLA, 15",
-        "P a g e PAL, Flash Memories"
+        "Memory & Programmable logic Devices: RAM",
+        "Array of RAM IC's",
+        "Read only Memory",
+        "PLA",
+        "PAL",
+        "Flash Memories"
       ],
-      "raw_text": "Memory & Programmable logic Devices: RAM, Array of RAM IC's, Read only Memory, PLA, 15 | P a g e PAL, Flash Memories"
+      "raw_text": "Memory & Programmable logic Devices: RAM, Array of RAM IC's, Read only Memory, PLA, PAL, Flash Memories"
     },
     {
       "unit_number": 6,

@@ -17,7 +17,9 @@
       "unit_number": 2,
       "title": "Wide-area wireless networks (WANs),3G and 4G Wireless Standards- GSM, GPRS, WCDMA",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Wide-area wireless networks (WANs),3G and 4G Wireless Standards- GSM, GPRS, WCDMA"
+      ],
       "raw_text": ""
     },
     {
@@ -25,10 +27,9 @@
       "title": "Long Term Evolution Technologies (LTE), OFDM, MIMO channels, LTE Advanced",
       "hours": null,
       "topics": [
-        "189",
-        "P a g e"
+        "Long Term Evolution Technologies (LTE), OFDM, MIMO channels, LTE Advanced"
       ],
-      "raw_text": "189 | P a g e"
+      "raw_text": ""
     },
     {
       "unit_number": 4,

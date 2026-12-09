@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Boolean retrieval, term vocabulary and postings lists, dictionaries and tolerant retrieval,",
+      "title": "Boolean retrieval, term vocabulary and postings lists, dictionaries and tolerant retrieval",
       "hours": null,
       "topics": [
         "index construction, index compression"
@@ -26,14 +26,18 @@
       "unit_number": 3,
       "title": "Evaluation in information retrieval, relevance feedback and query expansion",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Evaluation in information retrieval, relevance feedback and query expansion"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 4,
       "title": "Probabilistic information retrieval, language models for information retrieval",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Probabilistic information retrieval, language models for information retrieval"
+      ],
       "raw_text": ""
     },
     {

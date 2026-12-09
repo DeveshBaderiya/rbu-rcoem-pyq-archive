@@ -50,7 +50,7 @@
         "students will understand the concept of modular programming using functions",
         "They will learn how to define and call functions",
         "use parameters and return values",
-        "and understand variable scope (local and global variables",
+        "and understand variable scope (local and global variables)",
         "The unit emphasizes the importance of writing reusable and organized code through the creation of user-defined functions"
       ],
       "raw_text": "In this unit, students will understand the concept of modular programming using functions. They will learn how to define and call functions, use parameters and return values, and understand variable scope (local and global variables). The unit emphasizes the importance of writing reusable and organized code through the creation of user-defined functions."
@@ -100,12 +100,12 @@
         "random",
         "and datetime",
         "followed by a basic introduction to numpy and pandas for simple data handling tasks",
-        "The unit concludes with Page 54 of 65 the development of mini projects where students apply the knowledge and skills gained from previous units to design",
+        "The unit concludes with 54 of 65 the development of mini projects where students apply the knowledge and skills gained from previous units to design",
         "implement",
         "and demonstrate complete Python applications",
         "Semester III"
       ],
-      "raw_text": "In the final unit, students are introduced to the use of Python libraries such as math, random, and datetime, followed by a basic introduction to numpy and pandas for simple data handling tasks. The unit concludes with Page 54 of 65 the development of mini projects where students apply the knowledge and skills gained from previous units to design, implement, and demonstrate complete Python applications. Semester III"
+      "raw_text": "In the final unit, students are introduced to the use of Python libraries such as math, random, and datetime, followed by a basic introduction to numpy and pandas for simple data handling tasks. The unit concludes with 54 of 65 the development of mini projects where students apply the knowledge and skills gained from previous units to design, implement, and demonstrate complete Python applications. Semester III"
     }
   ],
   "program": "B. E",

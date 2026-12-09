@@ -29,11 +29,11 @@
     },
     {
       "unit_number": 2,
-      "title": "Introduction to Hadoop and MongoDB: Hadoop Distributed File System (HDFS),",
+      "title": "Introduction to Hadoop and MongoDB: Hadoop Distributed File System (HDFS)",
       "hours": null,
       "topics": [
         "HBase, Hadoop Map-Reduce, Map-reduce way of designing solutions with examples",
-        "Managing resources and applications with Hadoop YARN(Yet Another Resource Negotiator",
+        "Managing resources and applications with Hadoop YARN(Yet Another Resource Negotiator)",
         "NoSQL Databases: NoSQL vs",
         "Relational Database MongoDB: Create Database",
         "Create Collection",
@@ -45,7 +45,7 @@
         "creating and generating a unique key",
         "support for dynamic queries",
         "Data types in MongoDB",
-        "CRUD (Create, Read, Update, Delete",
+        "CRUD (Create, Read, Update, Delete)",
         "Aggregation",
         "Indexing",
         "Sharding",
@@ -55,7 +55,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Cassandra: Architecture, Data Replication in Cassandra, Data model: cluster, keyspace,",
+      "title": "Cassandra: Architecture, Data Replication in Cassandra, Data model: cluster, keyspace",
       "hours": null,
       "topics": [
         "column family",
@@ -73,10 +73,10 @@
     },
     {
       "unit_number": 4,
-      "title": "Introduction to Hive: What is Hive, Hive Architecture, Hive data types, Hive file formats,",
+      "title": "Introduction to Hive: What is Hive, Hive Architecture, Hive data types, Hive file formats",
       "hours": null,
       "topics": [
-        "Hive Query Language (HQL), RC File implementation, User Defined Function (UDF",
+        "Hive Query Language (HQL), RC File implementation, User Defined Function (UDF)",
         "Introduction to Pig: What is Pig",
         "Anatomy of Pig",
         "Pig on Hadoop",
@@ -98,17 +98,17 @@
     },
     {
       "unit_number": 5,
-      "title": "Spark and Big Data Analytics: Spark, Introduction to Data Analysis with Spark. Text,",
+      "title": "Spark and Big Data Analytics: Spark, Introduction to Data Analysis with Spark. Text",
       "hours": null,
       "topics": [
         "Web Content and Link Analytics: Introduction",
         "Text Mining",
         "Web Mining",
         "Web Content and Web Usage Analytics",
-        "Page Rank",
+        "Rank",
         "Structure of Web and Analyzing a Web Graph"
       ],
-      "raw_text": "Web Content and Link Analytics: Introduction, Text Mining, Web Mining, Web Content and Web Usage Analytics, Page Rank, Structure of Web and Analyzing a Web Graph."
+      "raw_text": "Web Content and Link Analytics: Introduction, Text Mining, Web Mining, Web Content and Web Usage Analytics, Rank, Structure of Web and Analyzing a Web Graph."
     }
   ],
   "program": "B. E",

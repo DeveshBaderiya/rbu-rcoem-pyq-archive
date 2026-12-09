@@ -28,7 +28,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Enumeration: Service Fingerprinting, Vulnerability Scanners, Basic Banner Grabbing,",
+      "title": "Enumeration: Service Fingerprinting, Vulnerability Scanners, Basic Banner Grabbing",
       "hours": null,
       "topics": [
         "Enumerating Common Network Services"
@@ -48,7 +48,9 @@
       "unit_number": 5,
       "title": "Hacking UNIX: The Quest for Root, Remote Access, Local Access, After Hacking Root",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Hacking UNIX: The Quest for Root, Remote Access, Local Access, After Hacking Root"
+      ],
       "raw_text": ""
     }
   ],

@@ -19,16 +19,16 @@
       "title": "Overview of SQL language statements: Data Definition Language (DDL), Data Manipulation",
       "hours": null,
       "topics": [
-        "Language (DML",
-        "Data Control Language (DCL",
-        "Transaction Control Language (TCL",
+        "Language (DML)",
+        "Data Control Language (DCL)",
+        "Transaction Control Language (TCL)",
         "Working with different clauses"
       ],
       "raw_text": "Language (DML), Data Control Language (DCL), Transaction Control Language (TCL), Working with different clauses"
     },
     {
       "unit_number": 3,
-      "title": "Understanding relational database concepts. Keys in relational databases: Primary key,",
+      "title": "Understanding relational database concepts. Keys in relational databases: Primary key",
       "hours": null,
       "topics": [
         "Foreign key",
@@ -44,10 +44,10 @@
     },
     {
       "unit_number": 4,
-      "title": "Queries with conditions, Common Table Expressions (CTEs) and Recursive Queries,",
+      "title": "Queries with conditions, Common Table Expressions (CTEs) and Recursive Queries",
       "hours": null,
       "topics": [
-        "Window Functions (ROW_NUMBER, RANK, DENSE_RANK, LEAD, LAG",
+        "Window Functions (ROW_NUMBER, RANK, DENSE_RANK, LEAD, LAG)",
         "UNION",
         "INTERSECTION",
         "and EXCEPT operations"
@@ -58,7 +58,9 @@
       "unit_number": 5,
       "title": "Building different database objects: Views, functions, stored procedures and Triggers",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Building different database objects: Views, functions, stored procedures and Triggers"
+      ],
       "raw_text": ""
     }
   ],

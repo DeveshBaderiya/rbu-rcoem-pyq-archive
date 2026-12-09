@@ -13,11 +13,11 @@
         "3Vs",
         "6Vs definition",
         "Data processing and platforms: stored data and real-time",
-        "Web data analysis: Link Analysis - Page Rank",
-        "Modified page rank",
-        "Search Engine Optimization using page rank"
+        "Web data analysis: Link Analysis - Rank",
+        "Modified rank",
+        "Search Engine Optimization using rank"
       ],
-      "raw_text": "and applications, 3Vs, 6Vs definition, Data processing and platforms: stored data and real-time. Web data analysis: Link Analysis - Page Rank, Modified page rank, Search Engine Optimization using page rank."
+      "raw_text": "and applications, 3Vs, 6Vs definition, Data processing and platforms: stored data and real-time. Web data analysis: Link Analysis - Rank, Modified rank, Search Engine Optimization using rank."
     },
     {
       "unit_number": 2,
@@ -55,7 +55,7 @@
       "hours": null,
       "topics": [
         "Vs NoSQL databases",
-        "NoSQL Solutions for Big Data Management- Consistency Availability Partition Tolerance (CAP",
+        "NoSQL Solutions for Big Data Management- Consistency Availability Partition Tolerance (CAP)",
         "NoSQL data models: key-value stores",
         "column-based stores",
         "graph- based stores",

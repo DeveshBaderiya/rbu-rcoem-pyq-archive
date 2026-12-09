@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction - Basics of pattern recognition system, various applications, Machine Perception,",
+      "title": "Introduction - Basics of pattern recognition system, various applications, Machine Perception",
       "hours": null,
       "topics": [
         "classification of pattern recognition system Statistical Pattern Recognition: Review of probability theory",
@@ -41,7 +41,7 @@
         "Cluster validation",
         "Gaussian mixture models",
         "Sequential Pattern Recognition",
-        "Hidden Markov Models (HMMs",
+        "Hidden Markov Models (HMMs)",
         "Discrete HMMs",
         "Continuous HMMs",
         "Nonparametric techniques for density estimation"
@@ -72,7 +72,7 @@
         "convolutional neural networks",
         "recurrent neural networks",
         "Non-metric methods for pattern classification: Non-numeric data or nominal data",
-        "Decision trees: Classification and Regression Trees (CART"
+        "Decision trees: Classification and Regression Trees (CART)"
       ],
       "raw_text": "introduction to deep neural networks, convolutional neural networks, recurrent neural networks. Non-metric methods for pattern classification: Non-numeric data or nominal data. Decision trees: Classification and Regression Trees (CART)."
     }

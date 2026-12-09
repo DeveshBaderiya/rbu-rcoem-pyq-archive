@@ -42,9 +42,9 @@
       "topics": [
         "Arrays: 1-D, 2-D, Character arrays and Strings",
         "Searching",
-        "Basic Sorting Algorithms (Bubble, Insertion and Selection",
+        "Basic Sorting Algorithms (Bubble, Insertion and Selection)",
         "Finding roots of equations",
-        "notion of order of complexity through example programs (no formal definition required"
+        "notion of order of complexity through example programs (no formal definition required)"
       ],
       "raw_text": "Arrays: 1-D, 2-D, Character arrays and Strings. Searching, Basic Sorting Algorithms (Bubble, Insertion and Selection), Finding roots of equations, notion of order of complexity through example programs (no formal definition required)"
     },
@@ -76,7 +76,7 @@
         "Pointer arithmetic",
         "pointer operators",
         "Use of Pointers in self-referential structures",
-        "notion of linked list (no implementation"
+        "notion of linked list (no implementation)"
       ],
       "raw_text": "Structures, Defining structures, Array of Structures, Introduction to pointers, Defining pointers, Pointer arithmetic, pointer operators, Use of Pointers in self-referential structures, notion of linked list (no implementation)"
     },
@@ -90,7 +90,7 @@
         "File Input/ Output Operations: Modes of file opening",
         "Reading and writing the file",
         "Closing the files",
-        "using fflush ("
+        "using fflush ()"
       ],
       "raw_text": "Streams in C, Types of Files, File Input/ Output Operations: Modes of file opening, Reading and writing the file, Closing the files, using fflush ()."
     }

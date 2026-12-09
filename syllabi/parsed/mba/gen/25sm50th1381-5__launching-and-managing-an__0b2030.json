@@ -23,12 +23,14 @@
       "unit_number": 2,
       "title": "Your Market: marketing for small businesses, sales promotion, export environment",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Your Market: marketing for small businesses, sales promotion, export environment"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 3,
-      "title": "Production planning and productivity: production planning and control,",
+      "title": "Production planning and productivity: production planning and control",
       "hours": null,
       "topics": [
         "innovations, quality control"
@@ -51,7 +53,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Managing IPR\u2019s: Patent, Trade mark, Copyright; who may apply?; process,",
+      "title": "Managing IPR\u2019s: Patent, Trade mark, Copyright; who may apply?; process",
       "hours": null,
       "topics": [
         "implication for entrepreneurs"

@@ -20,7 +20,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Continuous & Discrete Random Variables, Probability / Cumulative Distribution Function,",
+      "title": "Continuous & Discrete Random Variables, Probability / Cumulative Distribution Function",
       "hours": null,
       "topics": [
         "Probability Density Functions",
@@ -54,11 +54,9 @@
         "almost sure convergence",
         "convergence in Mean Square",
         "convergence in Probability",
-        "convergence in Distribution",
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 109"
+        "convergence in Distribution"
       ],
-      "raw_text": "numbers, Central limit theorem. Random sequences, Modes of convergence, almost sure convergence, convergence in Mean Square, convergence in Probability, convergence in Distribution. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 109"
+      "raw_text": "numbers, Central limit theorem. Random sequences, Modes of convergence, almost sure convergence, convergence in Mean Square, convergence in Probability, convergence in Distribution. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 109"
     },
     {
       "unit_number": 5,

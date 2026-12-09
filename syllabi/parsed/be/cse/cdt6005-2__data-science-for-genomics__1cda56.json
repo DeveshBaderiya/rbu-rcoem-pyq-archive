@@ -21,7 +21,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Genomic Data Processing & Analysis:Data Formats in Bioinformatics: FASTA, FASTQ, VCF,",
+      "title": "Genomic Data Processing & Analysis:Data Formats in Bioinformatics: FASTA, FASTQ, VCF",
       "hours": null,
       "topics": [
         "BAM",
@@ -32,8 +32,8 @@
         "Genomic Variant Calling: GATK",
         "SAMtools",
         "BCFtools",
-        "Quality Control & Preprocessing of NGS Data (FASTQC, Trimmomatic",
-        "Cloud Computing for Genomics (Google Genomics, AWS, Terra.bio"
+        "Quality Control & Preprocessing of NGS Data (FASTQC, Trimmomatic)",
+        "Cloud Computing for Genomics (Google Genomics, AWS, Terra.bio)"
       ],
       "raw_text": "BAM, GFF, Sequence Alignment Algorithms: BLAST, Needleman-Wunsch, Smith-Waterman, Genomic Variant Calling: GATK, SAMtools, BCFtools, Quality Control & Preprocessing of NGS Data (FASTQC, Trimmomatic), Cloud Computing for Genomics (Google Genomics, AWS, Terra.bio)"
     },
@@ -43,12 +43,12 @@
       "hours": null,
       "topics": [
         "Statistical Foundations: Bayesian Inference",
-        "Maximum Likelihood Estimation (MLE",
+        "Maximum Likelihood Estimation (MLE)",
         "Dimensionality Reduction: PCA",
         "t-SNE",
-        "UMAP for single-cell RNA sequencing (scRNA-seq",
-        "Supervised Learning: Gene Expression Classification (SVM, Random Forest",
-        "Unsupervised Learning: Clustering of genes (K-Means, Hierarchical Clustering",
+        "UMAP for single-cell RNA sequencing (scRNA-seq)",
+        "Supervised Learning: Gene Expression Classification (SVM, Random Forest)",
+        "Unsupervised Learning: Clustering of genes (K-Means, Hierarchical Clustering)",
         "Feature Selection & Biomarker Discovery in Genomics"
       ],
       "raw_text": "Statistical Foundations: Bayesian Inference, Maximum Likelihood Estimation (MLE), Dimensionality Reduction: PCA, t-SNE, UMAP for single-cell RNA sequencing (scRNA-seq), Supervised Learning: Gene Expression Classification (SVM, Random Forest), Unsupervised Learning: Clustering of genes (K-Means, Hierarchical Clustering), Feature Selection & Biomarker Discovery in Genomics"
@@ -62,7 +62,7 @@
         "CNN",
         "RNN",
         "CNNs for DNA Sequence Analysis & Motif Detection",
-        "Transformer Models in Genomics (e.g., DNABERT",
+        "Transformer Models in Genomics (e.g., DNABERT)",
         "Autoencoders & Variational Autoencoders (VAE) for DNA Data Augmentation",
         "Hands-on Implementation using TensorFlow/PyTorch"
       ],
@@ -74,10 +74,10 @@
       "hours": null,
       "topics": [
         "Understanding GWAS: Identifying SNPs associated with traits",
-        "Population Genetics & Linkage Disequilibrium (LD",
+        "Population Genetics & Linkage Disequilibrium (LD)",
         "Statistical Methods in GWAS: Logistic Regression",
         "Chi-square test",
-        "Disease Risk Prediction & Polygenic Risk Scores (PRS",
+        "Disease Risk Prediction & Polygenic Risk Scores (PRS)",
         "Case Study: GWAS in Cancer Research & Personalized Medicine"
       ],
       "raw_text": "Understanding GWAS: Identifying SNPs associated with traits, Population Genetics & Linkage Disequilibrium (LD), Statistical Methods in GWAS: Logistic Regression, Chi-square test, Disease Risk Prediction & Polygenic Risk Scores (PRS), Case Study: GWAS in Cancer Research & Personalized Medicine."

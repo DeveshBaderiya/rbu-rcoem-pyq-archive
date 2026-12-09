@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Data Science: What is Data Science? Evolution and scope of Data Science,",
+      "title": "Introduction to Data Science: What is Data Science? Evolution and scope of Data Science",
       "hours": null,
       "topics": [
         "Data Science vs",
@@ -21,7 +21,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Data Collection and Preprocessing: Types and sources of data: Structured, Unstructured,",
+      "title": "Data Collection and Preprocessing: Types and sources of data: Structured, Unstructured",
       "hours": null,
       "topics": [
         "Semi-structured",
@@ -43,7 +43,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Exploratory Data Analysis (EDA) and Visualization: Descriptive statistics: Mean, Median,",
+      "title": "Exploratory Data Analysis (EDA) and Visualization: Descriptive statistics: Mean, Median",
       "hours": null,
       "topics": [
         "Mode",
@@ -61,7 +61,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Probability and Statistical Inference: Basics of probability theory, Bayes\u2019 Theorem,",
+      "title": "Probability and Statistical Inference: Basics of probability theory, Bayes\u2019 Theorem",
       "hours": null,
       "topics": [
         "Probability distributions: Binomial",
@@ -77,7 +77,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Introduction to Data Mining : Supervised vs. Unsupervised Learning, Linear Regression,",
+      "title": "Introduction to Data Mining : Supervised vs. Unsupervised Learning, Linear Regression",
       "hours": null,
       "topics": [
         "Multiple Regression and Logistic Regression",

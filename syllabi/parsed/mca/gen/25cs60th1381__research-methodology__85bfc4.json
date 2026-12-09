@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Research: The concept of research, characteristics of good research,",
+      "title": "Introduction to Research: The concept of research, characteristics of good research",
       "hours": null,
       "topics": [
         "Application of Research",
@@ -22,7 +22,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Types of Research: Types of research, pure (basic, fundamental) and applied research,",
+      "title": "Types of Research: Types of research, pure (basic, fundamental) and applied research",
       "hours": null,
       "topics": [
         "qualitative and, quantitative",
@@ -40,7 +40,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Sampling, Data Collection and analysis: Types and sources of data \u2013 Primary and secondary,",
+      "title": "Sampling, Data Collection and analysis: Types and sources of data \u2013 Primary and secondary",
       "hours": null,
       "topics": [
         "Methods of collecting data",

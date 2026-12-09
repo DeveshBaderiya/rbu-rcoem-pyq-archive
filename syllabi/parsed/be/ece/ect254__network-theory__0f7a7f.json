@@ -31,10 +31,9 @@
       "title": "Analysis of RC, RL, and RLC networks with and without initial conditions using Laplace",
       "hours": null,
       "topics": [
-        "transform, transient behavior, evaluation of initial conditions, Waveform synthesis. 54",
-        "P a g e"
+        "transform, transient behavior, evaluation of initial conditions, Waveform synthesis"
       ],
-      "raw_text": "transform, transient behavior, evaluation of initial conditions, Waveform synthesis. 54 | P a g e"
+      "raw_text": "transform, transient behavior, evaluation of initial conditions, Waveform synthesis."
     },
     {
       "unit_number": 4,
@@ -59,7 +58,7 @@
     },
     {
       "unit_number": 6,
-      "title": "Two port network and interconnections, Behaviors of series and parallel resonant circuits,",
+      "title": "Two port network and interconnections, Behaviors of series and parallel resonant circuits",
       "hours": null,
       "topics": [
         "Introduction to band pass, low pass, high pass and band reject filters"

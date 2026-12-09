@@ -19,14 +19,14 @@
     },
     {
       "unit_number": 2,
-      "title": "\u2013 Combinational Circuit Design",
+      "title": "Combinational Circuit Design",
       "hours": null,
       "topics": [
         "Design procedure: Multiplexers",
         "Demultiplexer",
         "Encoders ,Decoders ,Code Converters",
         "Adders",
-        "Subtractor (Half ,Full",
+        "Subtractor (Half ,Full)",
         "BCD Adder/ Subtractor",
         "ripple and carry look-ahead addition"
       ],

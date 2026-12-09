@@ -10,7 +10,7 @@
       "hours": null,
       "topics": [
         "based systems",
-        "PEAS (Performance measure, Environment, Actuators, Sensors",
+        "PEAS (Performance measure, Environment, Actuators, Sensors)",
         "Types of agents \u2013 reflex",
         "model-based",
         "goal-based",
@@ -65,7 +65,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Applications and Ethics in Agentic AI: Applications in robotics, smart assistants,",
+      "title": "Applications and Ethics in Agentic AI: Applications in robotics, smart assistants",
       "hours": null,
       "topics": [
         "autonomous vehicles",

@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Data Warehouse, Data Warehouse basic Concepts, Architecture of Data Warehouse,",
+      "title": "Introduction to Data Warehouse, Data Warehouse basic Concepts, Architecture of Data Warehouse",
       "hours": null,
       "topics": [
         "Overview of ETL and OLAP OLTP integration \u2013 comparison of OLAP with OLTP systems",
@@ -44,7 +44,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Introduction: - What is Data mining? Data Mining on what kind of data, Data mining Functionalities,",
+      "title": "Introduction: - What is Data mining? Data Mining on what kind of data, Data mining Functionalities",
       "hours": null,
       "topics": [
         "Classification of Data Mining Systems",
@@ -56,7 +56,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Classification and Prediction:- Classification by decision tree induction, Bayesian Classification,",
+      "title": "Classification and Prediction:- Classification by decision tree induction, Bayesian Classification",
       "hours": null,
       "topics": [
         "Rulebased Classification, Associative Classification"

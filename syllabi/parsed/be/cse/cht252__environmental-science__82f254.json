@@ -6,8 +6,8 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Air pollution and its control techniques: (4 lectures)",
-      "hours": null,
+      "title": "Air pollution and its control techniques",
+      "hours": 4,
       "topics": [
         "Contaminant behaviour in the environment",
         "Air pollution due to SOx",
@@ -16,7 +16,7 @@
         "Indoor air pollution Natural pathways for degradation: Carbon cycle",
         "Sulphur cycle",
         "Nitrogen cycle",
-        "Oxygen cycle Factors responsible for altering the composition of atmosphere (deforestation, burning of fossil fuels, industrial and vehicular emissions, CFCs",
+        "Oxygen cycle Factors responsible for altering the composition of atmosphere (deforestation, burning of fossil fuels, industrial and vehicular emissions, CFCs)",
         "Techniques to control Air pollution",
         "ambient air quality and continuous air quality monitoring",
         "Control measures at source",
@@ -27,8 +27,8 @@
     },
     {
       "unit_number": 2,
-      "title": "Noise pollution and its control techniques: (2 lectures)",
-      "hours": null,
+      "title": "Noise pollution and its control techniques",
+      "hours": 2,
       "topics": [
         "Introduction to noise pollution and its causes",
         "Noise pollution control: Recent advances in noise pollution control and benefits"
@@ -37,8 +37,8 @@
     },
     {
       "unit_number": 3,
-      "title": "Soil pollution and its control techniques: (5 lectures)",
-      "hours": null,
+      "title": "Soil pollution and its control techniques",
+      "hours": 5,
       "topics": [
         "Soil pollution: Soil around us, Soil water characteristics, soil pollution",
         "Solid waste management: Composting",
@@ -55,8 +55,8 @@
     },
     {
       "unit_number": 4,
-      "title": "Water pollution and its control techniques: (8 lectures)",
-      "hours": null,
+      "title": "Water pollution and its control techniques",
+      "hours": 8,
       "topics": [
         "Major sources of water pollution: Eutrophication",
         "acid mine drains",
@@ -79,8 +79,8 @@
     },
     {
       "unit_number": 5,
-      "title": "E-wastes (2 lectures)",
-      "hours": null,
+      "title": "E-wastes",
+      "hours": 2,
       "topics": [
         "Introduction",
         "types of e-wastes",
@@ -92,8 +92,8 @@
     },
     {
       "unit_number": 6,
-      "title": "Environmental Sustainability: Role of Green technology (5 lectures)",
-      "hours": null,
+      "title": "Environmental Sustainability: Role of Green technology",
+      "hours": 5,
       "topics": [
         "Concept of green technologies",
         "categories",
@@ -106,10 +106,9 @@
         "Swacch Bharat Abhiyan",
         "National afforestation program and Act- 2016",
         "National river conservation plan",
-        "Formation of National Green Tribunal 65",
-        "P a g e"
+        "Formation of National Green Tribunal"
       ],
-      "raw_text": "Concept of green technologies, categories, goals and significance, sustainability Green energy, green chemistry, challenges to green technology, advantage and disadvantages of green processes, Eco mark certification- its importance and implementation VII- Different government initiatives (2 lectures) National ambient air quality standard 2009, Swacch Bharat Abhiyan, National afforestation program and Act- 2016, National river conservation plan, Formation of National Green Tribunal 65 | P a g e"
+      "raw_text": "Concept of green technologies, categories, goals and significance, sustainability Green energy, green chemistry, challenges to green technology, advantage and disadvantages of green processes, Eco mark certification- its importance and implementation VII- Different government initiatives (2 lectures) National ambient air quality standard 2009, Swacch Bharat Abhiyan, National afforestation program and Act- 2016, National river conservation plan, Formation of National Green Tribunal"
     }
   ],
   "program": "B. E",

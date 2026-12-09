@@ -19,15 +19,14 @@
     },
     {
       "unit_number": 2,
-      "title": "Shannon's noisy coding theorem and converse for discrete channels, channel capacity,",
+      "title": "Shannon's noisy coding theorem and converse for discrete channels, channel capacity",
       "hours": null,
       "topics": [
         "calculation of channel capacity and bounds for discrete channels",
         "application to continuous channels",
-        "redundancy and efficiency of binary symmetric channel (BSC). 86",
-        "P a g e"
+        "redundancy and efficiency of binary symmetric channel (BSC)"
       ],
-      "raw_text": "calculation of channel capacity and bounds for discrete channels, application to continuous channels, redundancy and efficiency of binary symmetric channel (BSC). 86 | P a g e"
+      "raw_text": "calculation of channel capacity and bounds for discrete channels, application to continuous channels, redundancy and efficiency of binary symmetric channel (BSC)."
     },
     {
       "unit_number": 3,

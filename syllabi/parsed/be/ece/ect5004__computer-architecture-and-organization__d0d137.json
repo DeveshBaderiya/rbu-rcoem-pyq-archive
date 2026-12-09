@@ -38,7 +38,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Control Design, Instruction sequencing, Interpretation, Hardwired control-Design methods,",
+      "title": "Control Design, Instruction sequencing, Interpretation, Hardwired control-Design methods",
       "hours": null,
       "topics": [
         "and CPU control unit",
@@ -54,15 +54,13 @@
       "title": "Memory organizations, device characteristics, RAM, ROM, Memory management, Concept",
       "hours": null,
       "topics": [
-        "of Cache & associative memories, Virtual memory",
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 117"
+        "of Cache & associative memories, Virtual memory"
       ],
-      "raw_text": "of Cache & associative memories, Virtual memory. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 117"
+      "raw_text": "of Cache & associative memories, Virtual memory. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 117"
     },
     {
       "unit_number": 5,
-      "title": "System organization, Input-Output systems, Interrupt, DMA, Standard I/O interfaces,",
+      "title": "System organization, Input-Output systems, Interrupt, DMA, Standard I/O interfaces",
       "hours": null,
       "topics": [
         "Concept of parallel processing",

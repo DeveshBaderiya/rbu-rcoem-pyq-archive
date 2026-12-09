@@ -20,8 +20,8 @@
     },
     {
       "unit_number": 2,
-      "title": "(8 Lectures)",
-      "hours": null,
+      "title": "Joint probability function",
+      "hours": 8,
       "topics": [
         "Joint probability function",
         "Introduction to stochastic process",
@@ -46,8 +46,8 @@
     },
     {
       "unit_number": 4,
-      "title": "(8 Lectures)",
-      "hours": null,
+      "title": "Sampling Distributions",
+      "hours": 8,
       "topics": [
         "Sampling Distributions",
         "Point and Interval Estimations",
@@ -57,8 +57,8 @@
     },
     {
       "unit_number": 5,
-      "title": "(7 Lectures)",
-      "hours": null,
+      "title": "Testing of Hypothesis for difference of mean and proportion",
+      "hours": 7,
       "topics": [
         "Testing of Hypothesis for difference of mean and proportion",
         "Test for ratio of variances - Chi-square test for goodness of fit and independence of attributes",

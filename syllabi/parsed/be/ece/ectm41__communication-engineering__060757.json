@@ -31,10 +31,9 @@
       "title": "Pulse modulation, Pulse code modulation (PCM), Differential pulse code modulation, Delta",
       "hours": null,
       "topics": [
-        "modulation and Adaptive Delta Modulation 181",
-        "P a g e"
+        "modulation and Adaptive Delta Modulation"
       ],
-      "raw_text": "modulation and Adaptive Delta Modulation 181 | P a g e"
+      "raw_text": "modulation and Adaptive Delta Modulation"
     },
     {
       "unit_number": 4,
@@ -47,7 +46,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Spread \u2013 Spectrum Communication: - Study of PN sequences, direct sequence methods,",
+      "title": "Spread \u2013 Spectrum Communication: - Study of PN sequences, direct sequence methods",
       "hours": null,
       "topics": [
         "Frequency hop methods, slow and fast frequency hop"
@@ -58,7 +57,9 @@
       "unit_number": 6,
       "title": "Code Division Multiple Access (CDMA), GSM, LTE, Recent Trends/Developments",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Code Division Multiple Access (CDMA), GSM, LTE, Recent Trends/Developments"
+      ],
       "raw_text": ""
     }
   ],

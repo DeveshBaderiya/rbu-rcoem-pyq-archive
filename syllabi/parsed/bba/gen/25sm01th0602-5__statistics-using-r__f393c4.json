@@ -15,13 +15,13 @@
         "Variables",
         "and Data Types",
         "In-built Functions and Installing Packages",
-        "Importing and Exporting Data (CSV, Excel, JSON, SQL"
+        "Importing and Exporting Data (CSV, Excel, JSON, SQL)"
       ],
       "raw_text": "and running R, R Sessions and Functions, Basic Math operations, Variables, and Data Types, In-built Functions and Installing Packages. Importing and Exporting Data (CSV, Excel, JSON, SQL)"
     },
     {
       "unit_number": 2,
-      "title": "Data Structures in R: Vectors: Logical, Character, Numeric, Integer, Complex,",
+      "title": "Data Structures in R: Vectors: Logical, Character, Numeric, Integer, Complex",
       "hours": null,
       "topics": [
         "Raw",
@@ -39,8 +39,8 @@
       "hours": null,
       "topics": [
         "Alternative Hypothesis",
-        "Parametric Tests: t-Test (One-sample, Two-sample, Paired",
-        "ANOVA (One-way, Two-way",
+        "Parametric Tests: t-Test (One-sample, Two-sample, Paired)",
+        "ANOVA (One-way, Two-way)",
         "Non-Parametric Tests: Chi-Square Test",
         "Mann-Whitney U Test",
         "Kruskal-Wallis Test",
@@ -50,7 +50,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Data Manipulation and Processing in R: Data Manipulation using dplyr package,",
+      "title": "Data Manipulation and Processing in R: Data Manipulation using dplyr package",
       "hours": null,
       "topics": [
         "Pipe (%>%) operator and its applications",
@@ -61,7 +61,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Statistics, and Probability in R: Data visualization using plot (), ggplot2,",
+      "title": "Statistics, and Probability in R: Data visualization using plot (), ggplot2",
       "hours": null,
       "topics": [
         "Generating and Visualizing Distributions in R",
@@ -69,7 +69,7 @@
         "Boxplots",
         "Scatter Plots",
         "Density Plots",
-        "Correlation and Regression (Simple and Multiple Linear Regression"
+        "Correlation and Regression (Simple and Multiple Linear Regression)"
       ],
       "raw_text": "Generating and Visualizing Distributions in R, Central Limit Theorem and Sampling Distribution Histograms, Boxplots, Scatter Plots, Density Plots, Correlation and Regression (Simple and Multiple Linear Regression)"
     }

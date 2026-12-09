@@ -11,7 +11,7 @@
       "topics": [
         "Generative modeling in vision: use cases and challenges",
         "Review of CNNs and image representation",
-        "Introduction to Variational Autoencoders (VAEs",
+        "Introduction to Variational Autoencoders (VAEs)",
         "Generative Adversarial Networks (GANs): architecture, loss functions",
         "Types of GANs: DCGAN, Conditional GAN, CycleGAN"
       ],
@@ -25,8 +25,8 @@
         "StyleGAN, BigGAN, and latent space manipulation",
         "Image inpainting, denoising, and super-resolution",
         "Text-to-image generation using CLIP, DALL\u00b7E, Imagen",
-        "Prompt-based visual synthesis using diffusion models (e.g., Stable Diffusion",
-        "Image editing using GenAI (e.g., Photoshop\u2019s generative fill, DreamBooth"
+        "Prompt-based visual synthesis using diffusion models (e.g., Stable Diffusion)",
+        "Image editing using GenAI (e.g., Photoshop\u2019s generative fill, DreamBooth)"
       ],
       "raw_text": "StyleGAN, BigGAN, and latent space manipulation; Image inpainting, denoising, and super-resolution; Text-to-image generation using CLIP, DALL\u00b7E, Imagen; Prompt-based visual synthesis using diffusion models (e.g., Stable Diffusion); Image editing using GenAI (e.g., Photoshop\u2019s generative fill, DreamBooth)"
     },
@@ -35,7 +35,7 @@
       "title": "Diffusion Models and Visual Transformers",
       "hours": null,
       "topics": [
-        "Basics of denoising diffusion probabilistic models (DDPMs",
+        "Basics of denoising diffusion probabilistic models (DDPMs)",
         "Training and sampling in diffusion models",
         "Vision Transformers (ViT): image classification to generation",
         "Latent diffusion and its applications in controllable image generation",
@@ -51,7 +51,7 @@
         "Video representation: frames, temporal modeling",
         "Video GANs and video-to-video synthesis",
         "Video super-resolution and frame interpolation",
-        "Text-to-video generation (overview of Sora",
+        "Text-to-video generation (overview of Sora)",
         "Lip sync",
         "video dubbing",
         "and avatar generation"

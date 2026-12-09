@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "\uf0b7 Mathematical foundations for arithmetic and geometric series, Recurrence",
+      "title": "Mathematical foundations for arithmetic and geometric series, Recurrence",
       "hours": null,
       "topics": [
         "relations and their solutions",
@@ -19,7 +19,7 @@
     },
     {
       "unit_number": 2,
-      "title": "\uf0b7 Divide and Conquer- basic strategy, Binary Search, Quick sort, Merge sort,",
+      "title": "Divide and Conquer- basic strategy, Binary Search, Quick sort, Merge sort",
       "hours": null,
       "topics": [
         "Strassen's matrix multiplication",
@@ -31,7 +31,7 @@
     },
     {
       "unit_number": 3,
-      "title": "\uf0b7 Greedy method \u2013 basic strategy, fractional knapsack problem, Minimum cost",
+      "title": "Greedy method \u2013 basic strategy, fractional knapsack problem, Minimum cost",
       "hours": null,
       "topics": [
         "spanning trees",
@@ -43,7 +43,7 @@
     },
     {
       "unit_number": 4,
-      "title": "\uf0b7 Dynamic Programming -basic strategy, Bellmen ford algorithm, all pairs shortest",
+      "title": "Dynamic Programming -basic strategy, Bellmen ford algorithm, all pairs shortest",
       "hours": null,
       "topics": [
         "path",
@@ -57,7 +57,7 @@
     },
     {
       "unit_number": 5,
-      "title": "\uf0b7 Basic Traversal and Search Techniques, breadth first search and depth first search,",
+      "title": "Basic Traversal and Search Techniques, breadth first search and depth first search",
       "hours": null,
       "topics": [
         "connected components",
@@ -72,7 +72,7 @@
     },
     {
       "unit_number": 6,
-      "title": "\uf0b7 NP-hard and NP-complete problems, basic concepts, non-deterministic algorithms,",
+      "title": "NP-hard and NP-complete problems, basic concepts, non-deterministic algorithms",
       "hours": null,
       "topics": [
         "NP-hard and NP complete",

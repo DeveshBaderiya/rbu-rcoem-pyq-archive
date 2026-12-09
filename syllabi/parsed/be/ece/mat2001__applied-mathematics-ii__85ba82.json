@@ -27,23 +27,21 @@
       "topics": [
         "Evaluation of definite and improper integrals",
         "Beta and Gamma functions and their properties",
-        "Tracing of curves (Cartesian form) Scheme and Syllabus",
-        "Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 53"
+        "Tracing of curves (Cartesian form)"
       ],
-      "raw_text": "Evaluation of definite and improper integrals; Beta and Gamma functions and their properties; Tracing of curves (Cartesian form) Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 53"
+      "raw_text": "Evaluation of definite and improper integrals; Beta and Gamma functions and their properties; Tracing of curves (Cartesian form) Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 53"
     },
     {
       "unit_number": 3,
       "title": "Multiple Integrals",
       "hours": 10,
       "topics": [
-        "Multiple Integration: Double and triple integrals (Cartesian and polar",
+        "Multiple Integration: Double and triple integrals (Cartesian and polar)",
         "change of order of integration in double integrals",
-        "Change of variables (Cartesian to polar",
+        "Change of variables (Cartesian to polar)",
         "Applications: area",
         "mass and volume by double integration",
-        "Center of mass and Gravity (basic concepts"
+        "Center of mass and Gravity (basic concepts)"
       ],
       "raw_text": "Multiple Integration: Double and triple integrals (Cartesian and polar), change of order of integration in double integrals, Change of variables (Cartesian to polar), Applications: area, mass and volume by double integration, Center of mass and Gravity (basic concepts)."
     },
@@ -65,8 +63,8 @@
     },
     {
       "unit_number": 5,
-      "title": "Vector Calculus (Integration)(7 hours)(All Branches except Biomedical",
-      "hours": null,
+      "title": "Vector Calculus (Integration)(All Branches except Biomedical",
+      "hours": 7,
       "topics": [
         "Engineering) Vector integration: Line integrals",
         "work done",

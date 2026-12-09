@@ -15,7 +15,7 @@
     },
     {
       "unit_number": 2,
-      "title": "User Journeys: Mapping the user journey, Figma Grayscales, Finding solutions & constraint cards,",
+      "title": "User Journeys: Mapping the user journey, Figma Grayscales, Finding solutions & constraint cards",
       "hours": null,
       "topics": [
         "Grayscales & User Testing: UX Principles, Figma Prototype, Understanding user testing"
@@ -26,7 +26,10 @@
       "unit_number": 3,
       "title": "UI Principles: UI Principles, Color and Font. Style Guide: Components, Responsive Design",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "UI Principles: UI Principles, Color and Font",
+        "Style Guide: Components, Responsive Design"
+      ],
       "raw_text": ""
     }
   ],

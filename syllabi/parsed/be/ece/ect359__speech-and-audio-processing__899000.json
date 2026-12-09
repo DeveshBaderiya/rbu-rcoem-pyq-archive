@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Digital speech processing and its applications, production and classification of speech sounds,",
+      "title": "Digital speech processing and its applications, production and classification of speech sounds",
       "hours": null,
       "topics": [
         "lossless tube models, digital models for speech signals",
@@ -24,10 +24,9 @@
         "estimation",
         "Discrete-time short-time Fourier transform and its application",
         "phase vocoder",
-        "channel vocoder. 106",
-        "P a g e"
+        "channel vocoder"
       ],
-      "raw_text": "estimation; Discrete-time short-time Fourier transform and its application, phase vocoder, channel vocoder. 106 | P a g e"
+      "raw_text": "estimation; Discrete-time short-time Fourier transform and its application, phase vocoder, channel vocoder."
     },
     {
       "unit_number": 3,

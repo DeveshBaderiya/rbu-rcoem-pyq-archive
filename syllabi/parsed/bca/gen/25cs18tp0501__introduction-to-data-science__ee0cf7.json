@@ -16,7 +16,7 @@
         "Data Analyst",
         "ML Engineer",
         "Data Scientist",
-        "Real-world applications (healthcare, finance, retail, social media) Overview of data formats (CSV, JSON, database tables"
+        "Real-world applications (healthcare, finance, retail, social media) Overview of data formats (CSV, JSON, database tables)"
       ],
       "raw_text": "Data Science vs. Data Analytics vs. AI, Data Science lifecycle: Collection \u2192 Cleaning \u2192 Analysis \u2192 Communication, Roles in a Data Science team: Data Engineer, Data Analyst, ML Engineer, Data Scientist, Real-world applications (healthcare, finance, retail, social media) Overview of data formats (CSV, JSON, database tables)."
     },
@@ -36,7 +36,7 @@
         "concatenating",
         "and reshaping data tables",
         "Introduction to data indexing and slicing",
-        "Data quality assessment (checking consistency, detecting anomalies"
+        "Data quality assessment (checking consistency, detecting anomalies)"
       ],
       "raw_text": "Data sources: files, APIs, and public datasets, Handling missing data, outliers, and duplicates Exploratory Data Analysis (EDA): summary statistics, correlations, Merging, concatenating, and reshaping data tables, Introduction to data indexing and slicing, Data quality assessment (checking consistency, detecting anomalies)."
     },
@@ -51,7 +51,7 @@
         "Variability: range",
         "variance",
         "standard deviation",
-        "Probability basics and common distributions (normal, binomial",
+        "Probability basics and common distributions (normal, binomial)",
         "Covariance vs. correlation",
         "scatter plots",
         "Sampling techniques and sample size basics",
@@ -70,7 +70,7 @@
         "encoding techniques: label encoding",
         "one-hot encoding",
         "Scaling: normalization and standardization methods",
-        "combining features (feature engineering basics",
+        "combining features (feature engineering basics)",
         "Handling categorical vs. continuous features",
         "Introduction to automated pipelines for preprocessing"
       ],
@@ -91,7 +91,7 @@
         "heatmaps",
         "Building simple analytical reports",
         "Storytelling with data: designing a data narrative",
-        "Introduction to dashboards (basic concept, e.g., Streamlit",
+        "Introduction to dashboards (basic concept, e.g., Streamlit)",
         "Data privacy",
         "security",
         "and bias considerations in projects"

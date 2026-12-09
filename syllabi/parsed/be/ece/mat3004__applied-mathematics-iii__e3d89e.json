@@ -15,7 +15,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Definition and properties of Z- Transform,inverse of \ud835\udc4d\u2212 transform, region of convergence,",
+      "title": "Definition and properties of Z- Transform,inverse of \ud835\udc4d\u2212 transform, region of convergence",
       "hours": null,
       "topics": [
         "and relation with Laplace transform",
@@ -28,11 +28,9 @@
       "title": "Fourier Transform \u2013 Fourier Integral Theorem, Fourier Sine and Cosine Integrals, Fourier",
       "hours": null,
       "topics": [
-        "transform and its properties,Finite Fourier Sine and Cosine Transforms",
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 84"
+        "transform and its properties,Finite Fourier Sine and Cosine Transforms"
       ],
-      "raw_text": "transform and its properties,Finite Fourier Sine and Cosine Transforms. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 84"
+      "raw_text": "transform and its properties,Finite Fourier Sine and Cosine Transforms. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 84"
     },
     {
       "unit_number": 4,
@@ -53,12 +51,12 @@
         "Riemann equations",
         "analytic functions",
         "harmonic functions",
-        "findingharmonicconjugate,Cauchy Integral formula (without proof",
+        "findingharmonicconjugate,Cauchy Integral formula (without proof)",
         "Taylor\u201fs series",
         "zeros of analytic functions",
         "singularities",
         "Laurent\u201fs series",
-        "Residues, Cauchy Residue theorem (without proof"
+        "Residues, Cauchy Residue theorem (without proof)"
       ],
       "raw_text": "Riemann equations, analytic functions, harmonic functions, findingharmonicconjugate,Cauchy Integral formula (without proof), Taylor\u201fs series, zeros of analytic functions, singularities, Laurent\u201fs series; Residues, Cauchy Residue theorem (without proof)."
     }

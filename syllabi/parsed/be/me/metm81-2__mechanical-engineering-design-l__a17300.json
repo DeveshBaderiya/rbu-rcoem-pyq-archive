@@ -6,8 +6,8 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "[10 hours] Fundamentals of Mechanical Engineering Design",
-      "hours": null,
+      "title": "Fundamentals of Mechanical Engineering Design",
+      "hours": 10,
       "topics": [
         "Mechanical engineering design",
         "Phases of design process",
@@ -45,8 +45,7 @@
         "Efficiency of square threads",
         "Trapezoidal threads",
         "Stresses in screws",
-        "Design of screw jack. 252 Programme Scheme & Syllabi B",
-        "Tech. (Mechanical Engineering"
+        "Design of screw jack. 252 Programme Scheme & Syllabi"
       ],
       "raw_text": "Mechanical Springs: Compression and tension helical springs, Design of helical springs subjected to static and fatigue loading. Power Screws: Forms of threads, multiple threads, Efficiency of square threads, Trapezoidal threads, Stresses in screws, Design of screw jack. 252 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
     },
@@ -64,8 +63,8 @@
     },
     {
       "unit_number": 5,
-      "title": "[08 hours] Design of Mechanical Drives",
-      "hours": null,
+      "title": "Design of Mechanical Drives",
+      "hours": 8,
       "topics": [
         "Power transmission and drives",
         "Belt Drives: design of v-belt drives",

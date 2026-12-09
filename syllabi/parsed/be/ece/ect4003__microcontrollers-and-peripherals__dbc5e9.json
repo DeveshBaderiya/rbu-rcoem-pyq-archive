@@ -19,7 +19,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Addressing modes, Instruction set of 8051, Organization of hardware interrupt structure,",
+      "title": "Addressing modes, Instruction set of 8051, Organization of hardware interrupt structure",
       "hours": null,
       "topics": [
         "Vector interrupt table",
@@ -49,11 +49,9 @@
       "topics": [
         "and software routine development",
         "Interrupts and Device Drivers: Exceptions and Interrupt handling Schemes \u2013Context & Periods for Context Switching",
-        "Deadline & interrupt latency",
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 94"
+        "Deadline & interrupt latency"
       ],
-      "raw_text": "and software routine development, Interrupts and Device Drivers: Exceptions and Interrupt handling Schemes \u2013Context & Periods for Context Switching, Deadline & interrupt latency. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 94"
+      "raw_text": "and software routine development, Interrupts and Device Drivers: Exceptions and Interrupt handling Schemes \u2013Context & Periods for Context Switching, Deadline & interrupt latency. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 94"
     },
     {
       "unit_number": 5,

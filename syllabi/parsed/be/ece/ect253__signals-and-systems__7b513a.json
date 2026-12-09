@@ -33,7 +33,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Laplace domain analysis of system, region of convergence, poles and zeros of system,",
+      "title": "Laplace domain analysis of system, region of convergence, poles and zeros of system",
       "hours": null,
       "topics": [
         "solution to differential equations and system behavior",
@@ -50,10 +50,9 @@
         "Relation between continuous and discrete time systems",
         "The z-Transform for discrete time signals and systems- region of convergence",
         "z-domain analysis",
-        "Concept of interpolation of signal. 52",
-        "P a g e"
+        "Concept of interpolation of signal"
       ],
-      "raw_text": "effects. Relation between continuous and discrete time systems. The z-Transform for discrete time signals and systems- region of convergence, z-domain analysis. Concept of interpolation of signal. 52 | P a g e"
+      "raw_text": "effects. Relation between continuous and discrete time systems. The z-Transform for discrete time signals and systems- region of convergence, z-domain analysis. Concept of interpolation of signal."
     },
     {
       "unit_number": 5,
@@ -63,7 +62,7 @@
         "Analysis of Signals and Systems",
         "Response of LTI systems to complex Exponentials",
         "Concept of eigen function and eigen value of a system",
-        "Fourier Series Representation of Continuous Time and Discrete Time Periodic Signals (CTFS and DTFS",
+        "Fourier Series Representation of Continuous Time and Discrete Time Periodic Signals (CTFS and DTFS)",
         "Magnitude and Phase Spectrum of Periodic Signal",
         "Dirichlet\u201fs Conditions for Convergence of Fourier Series",
         "Application of Fourier Series"
@@ -72,14 +71,14 @@
     },
     {
       "unit_number": 6,
-      "title": "Continuous Time Fourier Transform (CTFT), Discrete Time Fourier Transform (DTFT),",
+      "title": "Continuous Time Fourier Transform (CTFT), Discrete Time Fourier Transform (DTFT)",
       "hours": null,
       "topics": [
         "Magnitude and Phase Response",
         "Properties of CTFT and DTFT",
         "Continuous Time LSI system Characterized by Linear Constant Coefficient Differential Equations",
         "Discrete Time LSI System Characterized by Linear Constant coefficient Difference Equations",
-        "Introduction to the Discrete Fourier Transform (DFT",
+        "Introduction to the Discrete Fourier Transform (DFT)",
         "Parseval's theorem"
       ],
       "raw_text": "Magnitude and Phase Response, Properties of CTFT and DTFT, Continuous Time LSI system Characterized by Linear Constant Coefficient Differential Equations, Discrete Time LSI System Characterized by Linear Constant coefficient Difference Equations, Introduction to the Discrete Fourier Transform (DFT), Parseval's theorem."

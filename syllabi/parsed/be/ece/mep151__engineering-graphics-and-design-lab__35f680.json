@@ -9,7 +9,7 @@
       "title": "Introduction to Engineering Drawing",
       "hours": null,
       "topics": [
-        "Conic sections including the Rectangular Hyperbola (General method only",
+        "Conic sections including the Rectangular Hyperbola (General method only)",
         "Cycloid, Epicycloids, Hypocycloid and involutes",
         "Introduction to Scales"
       ],
@@ -51,7 +51,7 @@
         "Prism Cylinder, Pyramid, Cone - Auxilary Views",
         "Development of surfaces of Right Regular Solids Prism, Pyramid, Cylinder and Cone",
         "Draw the sectional orthographic views of geometrical solids",
-        "objects from industry and dwellings (foundation to slab only"
+        "objects from industry and dwellings (foundation to slab only)"
       ],
       "raw_text": "Prism Cylinder, Pyramid, Cone - Auxilary Views; Development of surfaces of Right Regular Solids Prism, Pyramid, Cylinder and Cone; Draw the sectional orthographic views of geometrical solids, objects from industry and dwellings (foundation to slab only)"
     },
@@ -71,11 +71,11 @@
       "title": "Overview of Computer Graphics",
       "hours": null,
       "topics": [
-        "Demonstrating knowledge of the theory of CAD software such as (the Menu System Toolbars Standard, Object Properties, Draw, Modify and Dimension",
-        "Drawing Area (Background, crosshairs, Coordinate Systems",
+        "Demonstrating knowledge of the theory of CAD software such as (the Menu System Toolbars Standard, Object Properties, Draw, Modify and Dimension)",
+        "Drawing Area (Background, crosshairs, Coordinate Systems)",
         "Dialog boxes and windows",
-        "Shortcut menus (Button Bars",
-        "The command Line (wherever applicable",
+        "Shortcut menus (Button Bars)",
+        "The command Line (wherever applicable)",
         "The Status Bar",
         "Different methods of zoom as used in CAD",
         "select and erase objects",
@@ -88,7 +88,7 @@
       "title": "Customization & CAD Drawing",
       "hours": null,
       "topics": [
-        "Setting up drawing page and the printer",
+        "Setting up drawing and the printer",
         "including scale settings",
         "Setting up of units and Drawing limits",
         "ISO and ANSI standards for coordinate dimensioning",
@@ -98,7 +98,7 @@
         "Producing drawings by using various coordinate input entry methods to draw straight lines",
         "Applying various ways of drawing circles"
       ],
-      "raw_text": "Setting up drawing page and the printer, including scale settings, Setting up of units and Drawing limits; ISO and ANSI standards for coordinate dimensioning; Orthographic constraints, map to objects, manually and automatically, Producing drawings by using various coordinate input entry methods to draw straight lines, Applying various ways of drawing circles."
+      "raw_text": "Setting up drawing and the printer, including scale settings, Setting up of units and Drawing limits; ISO and ANSI standards for coordinate dimensioning; Orthographic constraints, map to objects, manually and automatically, Producing drawings by using various coordinate input entry methods to draw straight lines, Applying various ways of drawing circles."
     },
     {
       "unit_number": 8,
@@ -106,12 +106,12 @@
       "hours": null,
       "topics": [
         "Applying dimensions to objects, applying annotations to drawings",
-        "Changing line lengths through modifying existing lines (extend/lengthen",
+        "Changing line lengths through modifying existing lines (extend/lengthen)",
         "Printing documents to paper using the print command",
         "orthographic projection techniques",
         "UNIT 9 : Demonstration of a simple team design project that illustrates Geometry and Topology of Engineered Components Creation of Engineering models and their presentation in standard 2D blueprint form and as 3D wire-frame and shaded solids",
         "Meshed toplogies for engineering",
-        "Introduction to Building Information Modeling (BIM",
+        "Introduction to Building Information Modeling (BIM)",
         "Drafting and design package",
         "3D printing",
         "List of sheets 1",
@@ -129,8 +129,7 @@
         "Tata McGraw-Hill Publishing Co",
         "Ltd., New Delhi. iii) Shah M.B. & Rana B.C. (2008), Engineering drawing and Computer Graphic, Pearson Education. iv) Agarwal B & Agarwal C.M. (2012), Engineering Graphics, TMH PUBLICATION v) Narayana",
         "K.L & P Kannaiah (2008), Text Book on Engineering Drawing, Scitech Publishers. vi) (Concesponding set of ) CAD Software Theory and USER Manuals",
-        "Syllabus for B",
-        "Tech. (Electronics and Communication Engineering) Semester I / II"
+        "Syllabus for / II"
       ],
       "raw_text": "Applying dimensions to objects, applying annotations to drawings; Changing line lengths through modifying existing lines (extend/lengthen); Printing documents to paper using the print command; orthographic projection techniques. UNIT 9 : Demonstration of a simple team design project that illustrates Geometry and Topology of Engineered Components Creation of Engineering models and their presentation in standard 2D blueprint form and as 3D wire-frame and shaded solids; Meshed toplogies for engineering, Introduction to Building Information Modeling (BIM), Drafting and design package, 3D printing. List of sheets 1. Curves (ellipse, Parabola, hyperbola, Cycloid, involute) 2. Line, Planes, Solids 3. Application of Section and development of solids 4. Orthographic Projection 5. Isometric 6. Auto CAD practic sheet 1 7. Auto CAD practice sheet 2 8. Blueprint sheet Suggested Text/ Reference Books i) Bhatt N.D. Panchal V.M. & Ingle P.R., (2014), Engineering drawing, Charotar Publiishing house ii) Jolhe D.A., (2016) Engineering drawing with an Introduction to Auto CAD\", Tata McGraw-Hill Publishing Co. Ltd., New Delhi. iii) Shah M.B. & Rana B.C. (2008), Engineering drawing and Computer Graphic, Pearson Education. iv) Agarwal B & Agarwal C.M. (2012), Engineering Graphics, TMH PUBLICATION v) Narayana, K.L & P Kannaiah (2008), Text Book on Engineering Drawing, Scitech Publishers. vi) (Concesponding set of ) CAD Software Theory and USER Manuals. Syllabus for B. Tech. (Electronics and Communication Engineering) Semester I / II"
     }

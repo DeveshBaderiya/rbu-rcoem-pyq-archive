@@ -37,7 +37,7 @@
       "title": "Model Development Using Cloud Services",
       "hours": null,
       "topics": [
-        "Loading and cleaning datasets (CSV, JSON, BigQuery, etc",
+        "Loading and cleaning datasets (CSV, JSON, BigQuery, etc.)",
         "Splitting data and feature engineering",
         "Training regression/classification models using GUI and notebook",
         "Model evaluation and tuning in the cloud"
@@ -50,10 +50,10 @@
       "hours": null,
       "topics": [
         "Vision APIs: Image labeling",
-        "object detection (AWS Rekognition, Azure Computer Vision, Google Vision AI",
+        "object detection (AWS Rekognition, Azure Computer Vision, Google Vision AI)",
         "NLP APIs: Sentiment analysis",
         "language detection",
-        "translation (Google NLP API, AWS Comprehend",
+        "translation (Google NLP API, AWS Comprehend)",
         "Speech-to-text and text-to-speech APIs"
       ],
       "raw_text": "Vision APIs: Image labeling, object detection (AWS Rekognition, Azure Computer Vision, Google Vision AI), NLP APIs: Sentiment analysis, language detection, translation (Google NLP API, AWS Comprehend), Speech-to-text and text-to-speech APIs"

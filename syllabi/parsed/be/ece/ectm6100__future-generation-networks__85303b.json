@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Overview of wireless communications and systems, Review of digital communications,",
+      "title": "Overview of wireless communications and systems, Review of digital communications",
       "hours": null,
       "topics": [
         "Cellular systems from 1G to 3G"
@@ -15,7 +15,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Wide-area wireless networks (WANs),3G and 4G Wireless Standards- GSM, GPRS,",
+      "title": "Wide-area wireless networks (WANs),3G and 4G Wireless Standards- GSM, GPRS",
       "hours": null,
       "topics": [
         "WCDMA"
@@ -26,7 +26,9 @@
       "unit_number": 3,
       "title": "Long Term Evolution Technologies (LTE), OFDM, MIMO channels, LTE Advanced",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Long Term Evolution Technologies (LTE), OFDM, MIMO channels, LTE Advanced"
+      ],
       "raw_text": ""
     },
     {
@@ -34,17 +36,13 @@
       "title": "OFDM -Introduction, Multicarrier Modulation and Cyclic Prefix, Channel model and SNR",
       "hours": null,
       "topics": [
-        "performance",
-        "OFDM Issues \u2013 PAPR",
-        "Frequency and Timing Offset Issues Scheme and Syllabus",
-        "Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 163"
+        "performance, OFDM Issues \u2013 PAPR, Frequency and Timing Offset Issues"
       ],
-      "raw_text": "performance, OFDM Issues \u2013 PAPR, Frequency and Timing Offset Issues Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 163"
+      "raw_text": "performance, OFDM Issues \u2013 PAPR, Frequency and Timing Offset Issues Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 163"
     },
     {
       "unit_number": 5,
-      "title": "MIMO -Introduction, MIMO Channel Capacity, Other Wireless systems IEEE 802.11,",
+      "title": "MIMO -Introduction, MIMO Channel Capacity, Other Wireless systems IEEE 802.11",
       "hours": null,
       "topics": [
         "WLAN (Wi-Fi) WiMAX"

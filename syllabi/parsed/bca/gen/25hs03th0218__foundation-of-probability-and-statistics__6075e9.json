@@ -35,8 +35,8 @@
     },
     {
       "unit_number": 3,
-      "title": "( 8 Lectures)",
-      "hours": null,
+      "title": "Calculation of mean",
+      "hours": 8,
       "topics": [
         "Calculation of mean",
         "median",
@@ -60,28 +60,14 @@
     },
     {
       "unit_number": 5,
-      "title": "(8 Lectures)",
-      "hours": null,
+      "title": "Sampling Distributions",
+      "hours": 8,
       "topics": [
         "Sampling Distributions",
         "Point and Interval Estimations",
-        "Testing of Hypothesis for single mean and proportion",
-        "Text / Reference Books: 1",
-        "M R",
-        "Spiegal , Theory and Problems of probability and statistics :,2nded :,Schaum series 2",
-        "Ross, A First Course in Probability, 6th Ed., Pearson Education India, 2002. 3",
-        "Maurtis Kaptein",
-        "Statistics for data science",
-        "An introduction to probability",
-        "statistics and Data Analysis",
-        "Springer 2022. 4",
-        "Jay L Devore",
-        "Probability and Statistics for Engineering and sciences",
-        "8th edition",
-        "Cenage learning",
-        "Syllabus for Semester II, Bachelor of Computer Application"
+        "Testing of Hypothesis for single mean and proportion"
       ],
-      "raw_text": "Sampling Distributions, Point and Interval Estimations, Testing of Hypothesis for single mean and proportion. Text / Reference Books: 1. M R. Spiegal , Theory and Problems of probability and statistics :,2nded :,Schaum series 2. S. Ross, A First Course in Probability, 6th Ed., Pearson Education India, 2002. 3. Maurtis Kaptein, Statistics for data science, An introduction to probability, statistics and Data Analysis, Springer 2022. 4. Jay L Devore, Probability and Statistics for Engineering and sciences, 8th edition, Cenage learning. Syllabus for Semester II, Bachelor of Computer Application"
+      "raw_text": "Sampling Distributions, Point and Interval Estimations, Testing of Hypothesis for single mean and proportion."
     }
   ],
   "program": "BCA",

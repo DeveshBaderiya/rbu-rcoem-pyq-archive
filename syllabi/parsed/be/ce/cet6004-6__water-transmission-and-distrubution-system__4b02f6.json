@@ -22,7 +22,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Analysis of Water Distribution Networks: Types and parameters, Parameter relationship,",
+      "title": "Analysis of Water Distribution Networks: Types and parameters, Parameter relationship",
       "hours": null,
       "topics": [
         "Analysis of network using Hardy Cross method",
@@ -33,7 +33,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Node Flow Analysis (NFA): Difference between Node Head and Node Flow Analysis,",
+      "title": "Node Flow Analysis (NFA): Difference between Node Head and Node Flow Analysis",
       "hours": null,
       "topics": [
         "Necessity of NFA",

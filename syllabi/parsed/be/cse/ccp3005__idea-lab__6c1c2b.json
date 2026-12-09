@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Design Thinking and Ideation, Understanding the design thinking process,",
+      "title": "Introduction to Design Thinking and Ideation, Understanding the design thinking process",
       "hours": null,
       "topics": [
         "Empathy and user-centered design",
@@ -29,7 +29,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Entrepreneurship Essentials, Introduction to entrepreneurship and lean startup methodology,",
+      "title": "Entrepreneurship Essentials, Introduction to entrepreneurship and lean startup methodology",
       "hours": null,
       "topics": [
         "developing a value proposition and business model canvas",
@@ -49,7 +49,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Project Implementation and Showcase, implementing prototypes and gathering user feedback,",
+      "title": "Project Implementation and Showcase, implementing prototypes and gathering user feedback",
       "hours": null,
       "topics": [
         "Iterating based on feedback and improving prototypes",

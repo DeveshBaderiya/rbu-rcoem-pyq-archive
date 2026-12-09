@@ -24,7 +24,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Unsupervised Learning: Clustering (K means, Fuzzy-c means), Hidden Markov Models,",
+      "title": "Unsupervised Learning: Clustering (K means, Fuzzy-c means), Hidden Markov Models",
       "hours": null,
       "topics": [
         "Gaussian Mixture Modeling, EM-algorithms"
@@ -55,7 +55,7 @@
     },
     {
       "unit_number": 6,
-      "title": "AI and ML on the Security Front: A Focus on Web Applications, Finding Anomalies,",
+      "title": "AI and ML on the Security Front: A Focus on Web Applications, Finding Anomalies",
       "hours": null,
       "topics": [
         "Bringing ML to Bot Attack Remediation",

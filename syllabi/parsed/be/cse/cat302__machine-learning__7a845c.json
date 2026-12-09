@@ -19,7 +19,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Discriminative Methods: K-nearest neighbor, Linear Discriminant Functions, Decision Tree,",
+      "title": "Discriminative Methods: K-nearest neighbor, Linear Discriminant Functions, Decision Tree",
       "hours": null,
       "topics": [
         "Random Forest algorithm, Bagging and Boosting"

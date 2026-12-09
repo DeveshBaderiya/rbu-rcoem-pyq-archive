@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "International business: Introduction, Evolution, Nature of International Business,",
+      "title": "International business: Introduction, Evolution, Nature of International Business",
       "hours": null,
       "topics": [
         "stages of Internationalization, International Business Approaches"
@@ -15,7 +15,7 @@
     },
     {
       "unit_number": 2,
-      "title": "International Business Environment: Social and Cultural Environment,",
+      "title": "International Business Environment: Social and Cultural Environment",
       "hours": null,
       "topics": [
         "Technological Environment, Economic environment, Political environment"
@@ -55,7 +55,7 @@
       "hours": null,
       "topics": [
         "Payments",
-        "Exchange Rate Theory (Purchasing Power Parity",
+        "Exchange Rate Theory (Purchasing Power Parity)",
         "Working of Foreign Exchange Markets",
         "Determination of Rate of Exchange",
         "Role of RBI",

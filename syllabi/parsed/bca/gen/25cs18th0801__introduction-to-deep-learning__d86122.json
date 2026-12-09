@@ -10,7 +10,7 @@
       "hours": null,
       "topics": [
         "Networks",
-        "Activation Functions (ReLU, Sigmoid, Tanh",
+        "Activation Functions (ReLU, Sigmoid, Tanh)",
         "Loss Functions",
         "Performance: Capacity",
         "Underfitting",
@@ -51,11 +51,11 @@
     },
     {
       "unit_number": 4,
-      "title": "Introduction to transformers and attention-based models: Attention Mechanism,",
+      "title": "Introduction to transformers and attention-based models: Attention Mechanism",
       "hours": null,
       "topics": [
         "Transformer Architecture (Encoder-Decoder), Pretrained Models: BERT, GPT",
-        "Vision Transformers (ViT",
+        "Vision Transformers (ViT)",
         "Multimodal Transformers"
       ],
       "raw_text": "Transformer Architecture (Encoder-Decoder), Pretrained Models: BERT, GPT. Vision Transformers (ViT). Multimodal Transformers."

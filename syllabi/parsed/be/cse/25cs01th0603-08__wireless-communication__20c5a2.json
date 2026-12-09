@@ -15,7 +15,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Digital Cellular Technologies: GSM: System Architecture, protocols, localization and calling,",
+      "title": "Digital Cellular Technologies: GSM: System Architecture, protocols, localization and calling",
       "hours": null,
       "topics": [
         "handover",
@@ -47,7 +47,7 @@
     },
     {
       "unit_number": 5,
-      "title": "MAC and Routing Layer Design Issues: 802.15.4 for Wireless Sensor Networks, Routing,",
+      "title": "MAC and Routing Layer Design Issues: 802.15.4 for Wireless Sensor Networks, Routing",
       "hours": null,
       "topics": [
         "Clustering Algorithms",

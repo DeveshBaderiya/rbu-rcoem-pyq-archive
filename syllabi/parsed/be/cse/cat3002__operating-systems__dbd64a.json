@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction: Concept of Operating Systems, Generations of Operating systems,",
+      "title": "Introduction: Concept of Operating Systems, Generations of Operating systems",
       "hours": null,
       "topics": [
         "Types of Operating Systems",
@@ -75,7 +75,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Deadlocks: Definition, Necessary and sufficient conditions for Deadlock,",
+      "title": "Deadlocks: Definition, Necessary and sufficient conditions for Deadlock",
       "hours": null,
       "topics": [
         "Deadlock Prevention",
@@ -86,27 +86,27 @@
     },
     {
       "unit_number": 5,
-      "title": "Memory Management: Basic concept, Logical and Physical address mapping,",
+      "title": "Memory Management: Basic concept, Logical and Physical address mapping",
       "hours": null,
       "topics": [
         "Memory allocation: Contiguous Memory allocation \u2013 Fixed and variable partition",
         "Internal and External fragmentation and Compaction",
-        "Paging: Principle of operation \u2013 Page allocation",
+        "Paging: Principle of operation \u2013 allocation",
         "Hardware support for paging",
         "Protection and sharing",
         "Advantages and Disadvantages of paging",
         "Virtual Memory: Basics of Virtual Memory",
         "Hardware and control structures",
         "Locality of reference",
-        "Page fault",
-        "Dirty page/ Dirty bit",
+        "fault",
+        "Dirty / Dirty bit",
         "Demand paging",
-        "Page Replacement",
-        "algorithms: First in First Out (FIFO",
-        "Least Recently used (LRU",
+        "Replacement",
+        "algorithms: First in First Out (FIFO)",
+        "Least Recently used (LRU)",
         "and Optimal"
       ],
-      "raw_text": "Memory allocation: Contiguous Memory allocation \u2013 Fixed and variable partition, Internal and External fragmentation and Compaction, Paging: Principle of operation \u2013 Page allocation, Hardware support for paging, Protection and sharing, Advantages and Disadvantages of paging. Virtual Memory: Basics of Virtual Memory, Hardware and control structures, Locality of reference, Page fault, Dirty page/ Dirty bit, Demand paging; Page Replacement, algorithms: First in First Out (FIFO), Least Recently used (LRU), and Optimal."
+      "raw_text": "Memory allocation: Contiguous Memory allocation \u2013 Fixed and variable partition, Internal and External fragmentation and Compaction, Paging: Principle of operation \u2013 allocation, Hardware support for paging, Protection and sharing, Advantages and Disadvantages of paging. Virtual Memory: Basics of Virtual Memory, Hardware and control structures, Locality of reference, fault, Dirty / Dirty bit, Demand paging; Replacement, algorithms: First in First Out (FIFO), Least Recently used (LRU), and Optimal."
     }
   ],
   "program": "B. E",

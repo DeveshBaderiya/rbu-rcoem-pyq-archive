@@ -15,7 +15,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Introduction to pattern making for metal casting, different types of carpentry tools, holding devices,",
+      "title": "Introduction to pattern making for metal casting, different types of carpentry tools, holding devices",
       "hours": null,
       "topics": [
         "different types of carpentry joints"
@@ -24,7 +24,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Fundamentals of metal cutting, Lathe machine specification and operations, metal cutting parameters,",
+      "title": "Fundamentals of metal cutting, Lathe machine specification and operations, metal cutting parameters",
       "hours": null,
       "topics": [
         "single point cutting tool"
@@ -44,7 +44,9 @@
       "unit_number": 5,
       "title": "Fitting operations and associated measuring and marking tools, sheet metal operations",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Fitting operations and associated measuring and marking tools, sheet metal operations"
+      ],
       "raw_text": ""
     },
     {
@@ -52,7 +54,7 @@
       "title": "Metal joining Process, types of welding, mechanics of welding, soldering and brazing",
       "hours": null,
       "topics": [
-        "64 Programme Scheme & Syllabi B.Tech. (Mechanical Engineering) Programme Scheme & Syllabi B.Tech. (Mechanical Engineering"
+        "64 Programme Scheme & Syllabi Programme Scheme & Syllabi"
       ],
       "raw_text": "64 Programme Scheme & Syllabi B.Tech. (Mechanical Engineering) Programme Scheme & Syllabi B.Tech. (Mechanical Engineering)"
     }

@@ -22,9 +22,9 @@
       "title": "Storage Services in AWS",
       "hours": null,
       "topics": [
-        "Simple Storage Service (S3",
-        "Elastic Block Store (EBS",
-        "Elastic File Store (EFS",
+        "Simple Storage Service (S3)",
+        "Elastic Block Store (EBS)",
+        "Elastic File Store (EFS)",
         "FSX",
         "FSX Lustre",
         "AWS Snowball",
@@ -39,13 +39,13 @@
       "title": "Storage Services in Ms Azure",
       "hours": null,
       "topics": [
-        "Binary Large Objects (Blobs), Block Blob, Page Blob, Append Blob",
+        "Binary Large Objects (Blobs), Block Blob, Blob, Append Blob",
         "Azure Disks",
         "Azure File Share etc",
         "Features of different storage services in Azure",
         "perform various operations through the different storage services in Azure"
       ],
-      "raw_text": "Binary Large Objects (Blobs), Block Blob, Page Blob, Append Blob; Azure Disks, Azure File Share etc., Features of different storage services in Azure, perform various operations through the different storage services in Azure."
+      "raw_text": "Binary Large Objects (Blobs), Block Blob, Blob, Append Blob; Azure Disks, Azure File Share etc., Features of different storage services in Azure, perform various operations through the different storage services in Azure."
     },
     {
       "unit_number": 4,

@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 2,
-      "title": "Transmission and driveline components, friction and fluid clutches, manual and automatic gearbox;",
+      "title": "Transmission and driveline components, friction and fluid clutches, manual and automatic gearbox",
       "hours": null,
       "topics": [
         "propeller shaft, axles, differential"
@@ -32,7 +32,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Introduction to ground vehicle aerodynamics, streamline flow, concept of drag and lift. diffusers,",
+      "title": "Introduction to ground vehicle aerodynamics, streamline flow, concept of drag and lift. diffusers",
       "hours": null,
       "topics": [
         "spoilers and wings",
@@ -42,7 +42,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Electrical systems\u2013construction. Operation and maintenance of Batteries, Alternator, starter motor,",
+      "title": "Electrical systems\u2013construction. Operation and maintenance of Batteries, Alternator, starter motor",
       "hours": null,
       "topics": [
         "Battery Ignition and magneto ignition systems",

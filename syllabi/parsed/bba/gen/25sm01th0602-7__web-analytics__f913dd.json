@@ -9,8 +9,6 @@
       "title": "Introducing Web Analytics: Introduction to Web Analytics & difference between",
       "hours": null,
       "topics": [
-        "1.0",
-        "2.0 & 3.0",
         "five pillars of the web decision program: clickstream & multiplicity Strategy",
         "The Optimal Strategy for selection of best Web Analytics tool"
       ],
@@ -22,11 +20,11 @@
       "hours": null,
       "topics": [
         "different websites",
-        "Visitor, Visits, Page views, Time on Site, Bounce Rate, Conversion Rate, Engagement",
+        "Visitor, Visits, views, Time on Site, Bounce Rate, Conversion Rate, Engagement",
         "Aligned Tactics for Impactful Web Metrics",
-        "How to Draft A Measurement Strategy (Practical"
+        "How to Draft A Measurement Strategy (Practical)"
       ],
-      "raw_text": "different websites. Visitor, Visits, Page views, Time on Site, Bounce Rate, Conversion Rate, Engagement. Aligned Tactics for Impactful Web Metrics. How to Draft A Measurement Strategy (Practical)"
+      "raw_text": "different websites. Visitor, Visits, views, Time on Site, Bounce Rate, Conversion Rate, Engagement. Aligned Tactics for Impactful Web Metrics. How to Draft A Measurement Strategy (Practical)"
     },
     {
       "unit_number": 3,
@@ -36,8 +34,8 @@
         "Reports",
         "Source of Traffic",
         "Strategies and Segmentation",
-        "Search Engine Optimization Analysis (SEO",
-        "Search Engine Marketing Analysis (SEM",
+        "Search Engine Optimization Analysis (SEO)",
+        "Search Engine Marketing Analysis (SEM)",
         "Event Tracking",
         "Clickstream Analysis in Practice: Google Analytics"
       ],
@@ -57,7 +55,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Competitive Intelligence & Emerging Analytics: CI Data Source & Types,",
+      "title": "Competitive Intelligence & Emerging Analytics: CI Data Source & Types",
       "hours": null,
       "topics": [
         "Website Traffic Analysis",
@@ -65,7 +63,7 @@
         "Audience Identification and Segmentation Analysis",
         "Emerging Analytics: Social",
         "Mobile: Measuring the New Social Web: The Data Challenge",
-        "Analysing Offline Customer Experiences (Applications"
+        "Analysing Offline Customer Experiences (Applications)"
       ],
       "raw_text": "Website Traffic Analysis, Keywords Analysis, Audience Identification and Segmentation Analysis. Emerging Analytics: Social, Mobile: Measuring the New Social Web: The Data Challenge, Analysing Offline Customer Experiences (Applications)"
     }

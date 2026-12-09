@@ -33,7 +33,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Basic Processing Unit: Bus architecture, Execution of a Complete Instruction,",
+      "title": "Basic Processing Unit: Bus architecture, Execution of a Complete Instruction",
       "hours": null,
       "topics": [
         "sequencing of control signals, Hard wired control, Micro-programmed Control"

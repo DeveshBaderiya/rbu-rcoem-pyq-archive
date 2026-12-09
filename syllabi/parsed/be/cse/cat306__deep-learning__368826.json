@@ -9,7 +9,7 @@
       "title": "Introduction to Neural Networks: FeedForward Neural Networks, Backpropagation ,Gradient",
       "hours": null,
       "topics": [
-        "Descent (GD",
+        "Descent (GD)",
         "Momentum Based GD",
         "Nesterov Accelerated GD",
         "Stochastic GD",
@@ -21,7 +21,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Principal Component Analysis: Eigenvalues and eigenvectors, Eigenvalue Decomposition, Basis,",
+      "title": "Principal Component Analysis: Eigenvalues and eigenvectors, Eigenvalue Decomposition, Basis",
       "hours": null,
       "topics": [
         "Principal Component Analysis and its interpretations, Singular Value Decomposition"
@@ -39,7 +39,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Regularization: Bias Variance Tradeoff, L2 regularization, Early stopping, Dataset augmentation,",
+      "title": "Regularization: Bias Variance Tradeoff, L2 regularization, Early stopping, Dataset augmentation",
       "hours": null,
       "topics": [
         "Parameter sharing and tying, Injecting noise at input, Ensemble methods, Dropout"
@@ -48,7 +48,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Convolutional Neural Networks: The Convolution Operation, Motivation, Pooling, LeNet, AlexNet,",
+      "title": "Convolutional Neural Networks: The Convolution Operation, Motivation, Pooling, LeNet, AlexNet",
       "hours": null,
       "topics": [
         "ZF-Net",
@@ -62,7 +62,7 @@
     },
     {
       "unit_number": 6,
-      "title": "Recurrent Neural Networks: Recurrent Neural Networks, Backpropagation through time (BPTT),",
+      "title": "Recurrent Neural Networks: Recurrent Neural Networks, Backpropagation through time (BPTT)",
       "hours": null,
       "topics": [
         "Vanishing and Exploding Gradients",

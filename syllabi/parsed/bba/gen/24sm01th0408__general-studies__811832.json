@@ -6,11 +6,11 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Business Awareness through Media: Regular readings from newspapers (e.g.,",
+      "title": "Business Awareness through Media: Regular readings from newspapers (e.g",
       "hours": null,
       "topics": [
         "Economic Times, Business Standard",
-        "insights from business magazines and articles (e.g., Business Today, Brand Equity",
+        "insights from business magazines and articles (e.g., Business Today, Brand Equity)",
         "identifying and analysing key business news"
       ],
       "raw_text": "Economic Times, Business Standard), insights from business magazines and articles (e.g., Business Today, Brand Equity), identifying and analysing key business news"
@@ -30,7 +30,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Globalization and Its Effects: Effects of globalisation on Indian society,",
+      "title": "Globalization and Its Effects: Effects of globalisation on Indian society",
       "hours": null,
       "topics": [
         "opportunities and challenges for Indian businesses, India\u2019s role in the global economy"
@@ -39,7 +39,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Social and Cultural Dimensions: Social empowerment, communalism, regionalism,",
+      "title": "Social and Cultural Dimensions: Social empowerment, communalism, regionalism",
       "hours": null,
       "topics": [
         "and secularism",
@@ -50,7 +50,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Economic and Developmental Issues: Population-related challenges and policies,",
+      "title": "Economic and Developmental Issues: Population-related challenges and policies",
       "hours": null,
       "topics": [
         "poverty and developmental issues, sustainable development and inclusive growth"
@@ -94,8 +94,7 @@
         "literature",
         "and architecture",
         "evolution from ancient to modern times",
-        "business insights from cultural heritage and traditions Syllabus for Semester IV",
-        "BBA"
+        "business insights from cultural heritage and traditions"
       ],
       "raw_text": "political leaders, leadership styles and their relevance in modern management, case discussions on strategic leadership Module 9 - World History and Its Economic Impact: Colonization and de-colonization movements, impact of colonization on trade and development, Industrial Revolution (18th century onwards) and global trade shifts Module 10 - Indian Culture and Heritage: Salient aspects of Indian art, literature, and architecture, evolution from ancient to modern times, business insights from cultural heritage and traditions Syllabus for Semester IV, BBA"
     }

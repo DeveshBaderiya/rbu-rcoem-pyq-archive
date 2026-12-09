@@ -29,7 +29,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Abstraction, Encapsulation, Inheritance and Polymorphism. Inheritance: methods of derivation,",
+      "title": "Abstraction, Encapsulation, Inheritance and Polymorphism. Inheritance: methods of derivation",
       "hours": null,
       "topics": [
         "super and final keyword",
@@ -46,14 +46,11 @@
       "hours": null,
       "topics": [
         "Notation",
-        "Abstract Data Types (ADT",
+        "Abstract Data Types (ADT)",
         "Arrays: Definition",
-        "Single & Multidimensional arrays and their complexity",
-        "Scheme and Syllabus B",
-        "Tech",
-        "Electronics and Communication Engineering (RBU) Page 44"
+        "Single & Multidimensional arrays and their complexity. 44"
       ],
-      "raw_text": "Notation, Abstract Data Types (ADT), Arrays: Definition, Single & Multidimensional arrays and their complexity. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 44"
+      "raw_text": "Notation, Abstract Data Types (ADT), Arrays: Definition, Single & Multidimensional arrays and their complexity. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 44"
     },
     {
       "unit_number": 5,
@@ -72,7 +69,7 @@
     },
     {
       "unit_number": 6,
-      "title": "Singly Linked Lists: representation in memory, algorithms of several operations: traversing,",
+      "title": "Singly Linked Lists: representation in memory, algorithms of several operations: traversing",
       "hours": null,
       "topics": [
         "searching",

@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "History and Foundations of AI, Rational Intelligent Agents, Agents and Environments, Nature of Environments,",
+      "title": "History and Foundations of AI, Rational Intelligent Agents, Agents and Environments, Nature of Environments",
       "hours": null,
       "topics": [
         "Structure of Agents"
@@ -33,7 +33,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Page 31 of 118",
+      "title": "31 of 118",
       "hours": null,
       "topics": [
         "Classical Planning: Algorithms for Planning",

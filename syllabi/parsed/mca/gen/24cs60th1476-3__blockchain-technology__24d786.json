@@ -10,8 +10,8 @@
       "hours": null,
       "topics": [
         "blockchain technology",
-        "Distributed ledger technology (DLT",
-        "Blockchain vs Traditional technologies (databases, centralized systems",
+        "Distributed ledger technology (DLT)",
+        "Blockchain vs Traditional technologies (databases, centralized systems)",
         "Types of blockchain: Public",
         "Private",
         "Consortium",
@@ -33,10 +33,10 @@
         "Public key infrastructure (PKI)Merkle Trees and their use in blockchain",
         "Immutability and tamper-proof records",
         "Blockchain security issues and mitigation",
-        "Consensus mechanisms: Proof of Work (PoW",
-        "Proof of Stake (PoS",
+        "Consensus mechanisms: Proof of Work (PoW)",
+        "Proof of Stake (PoS)",
         "Delegated PoS",
-        "Practical Byzantine Fault Tolerance (PBFT"
+        "Practical Byzantine Fault Tolerance (PBFT)"
       ],
       "raw_text": "signatures, Public key infrastructure (PKI)Merkle Trees and their use in blockchain, Immutability and tamper-proof records, Blockchain security issues and mitigation. Consensus mechanisms: Proof of Work (PoW), Proof of Stake (PoS), Delegated PoS, Practical Byzantine Fault Tolerance (PBFT)."
     },
@@ -48,7 +48,7 @@
         "mining",
         "Structure of a Bitcoin block",
         "Wallets and addresses",
-        "Blockchain forks (Soft Fork and Hard Fork",
+        "Blockchain forks (Soft Fork and Hard Fork)",
         "Limitations of Bitcoin",
         "Introduction to other cryptocurrencies: Litecoin, Ripple, and others"
       ],
@@ -56,10 +56,10 @@
     },
     {
       "unit_number": 4,
-      "title": "Smart Contracts and Blockchain Platforms: Smart contracts: Definition, benefits, limitations,",
+      "title": "Smart Contracts and Blockchain Platforms: Smart contracts: Definition, benefits, limitations",
       "hours": null,
       "topics": [
-        "Ethereum platform and architecture, Ethereum Virtual Machine (EVM",
+        "Ethereum platform and architecture, Ethereum Virtual Machine (EVM)",
         "Solidity programming basics: Structure",
         "functions",
         "events",
@@ -73,13 +73,13 @@
     },
     {
       "unit_number": 5,
-      "title": "Applications and Future of Blockchain: Blockchain in finance (DeFi), supply chain, healthcare,",
+      "title": "Applications and Future of Blockchain: Blockchain in finance (DeFi), supply chain, healthcare",
       "hours": null,
       "topics": [
         "voting systems",
         "identity management",
-        "Tokenization and NFTs (Non-Fungible Tokens",
-        "Web3 and decentralized applications (DApps",
+        "Tokenization and NFTs (Non-Fungible Tokens)",
+        "Web3 and decentralized applications (DApps)",
         "Blockchain scalability and interoperability challenges",
         "Energy and sustainability issues",
         "Future trends: CBDCs, Blockchain-as-a-Service (BaaS), Regulatory challenges"

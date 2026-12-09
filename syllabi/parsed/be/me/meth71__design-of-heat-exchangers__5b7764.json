@@ -15,7 +15,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Fluid & Heat Transfer Aspects, Basic Thermal Design: LMTD Method, LMTD Correction Factor,",
+      "title": "Fluid & Heat Transfer Aspects, Basic Thermal Design: LMTD Method, LMTD Correction Factor",
       "hours": null,
       "topics": [
         "Effectiveness of Heat Exchanger, Heat Capacity Rate Ratio, - NTU Method"
@@ -42,7 +42,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Selection of Heat Exchangers & their Components, Selection Criteria Based on Operating Parameters,",
+      "title": "Selection of Heat Exchangers & their Components, Selection Criteria Based on Operating Parameters",
       "hours": null,
       "topics": [
         "Operating Pressures and Temperatures",

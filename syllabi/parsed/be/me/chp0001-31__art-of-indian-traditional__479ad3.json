@@ -17,7 +17,9 @@
       "unit_number": 3,
       "title": "Indian Sweets - ingredients, their importance",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Indian Sweets - ingredients, their importance"
+      ],
       "raw_text": ""
     },
     {
@@ -25,9 +27,9 @@
       "title": "Presentation of Indian Meals, Menu Planning, Food CostingModule 5",
       "hours": null,
       "topics": [
-        "Food Preservatives and Safety List of experiments: 1) Introduction to cookery : does and don\u2019ts 2) Introduction to Indian cuisine, philosophy and classification. 3) Regional influence on Indian Food- factors affecting eating habits 4) Preparation of Garam masala and or Chat masala with ingredients and theirimportance 5) Preparation of different gravies such as white, yellow or brown gravieswith ingredients and theirimportance 6) Preparation of Indian sweets like Besan ke laddu with ingredients and theirimportance 7) Presentation of meal, Menu planning and Food costing 8) Common chemical food preservatives and their safety standards"
+        "Food Preservatives and Safety"
       ],
-      "raw_text": "Food Preservatives and Safety List of experiments: 1) Introduction to cookery : does and don\u2019ts 2) Introduction to Indian cuisine, philosophy and classification. 3) Regional influence on Indian Food- factors affecting eating habits 4) Preparation of Garam masala and or Chat masala with ingredients and theirimportance 5) Preparation of different gravies such as white, yellow or brown gravieswith ingredients and theirimportance 6) Preparation of Indian sweets like Besan ke laddu with ingredients and theirimportance 7) Presentation of meal, Menu planning and Food costing 8) Common chemical food preservatives and their safety standards."
+      "raw_text": "Food Preservatives and Safety"
     }
   ],
   "program": "B. E",

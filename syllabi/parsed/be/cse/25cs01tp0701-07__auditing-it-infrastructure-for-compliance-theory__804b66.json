@@ -33,7 +33,7 @@
     },
     {
       "unit_number": 3,
-      "title": "IT Application Control Elements, Selecting Applications for IT Audit Reviews,",
+      "title": "IT Application Control Elements, Selecting Applications for IT Audit Reviews",
       "hours": null,
       "topics": [
         "Auditing Applications under Development",
@@ -45,20 +45,20 @@
     },
     {
       "unit_number": 4,
-      "title": "Software Engineering Concepts, CMMI: Capability Maturity Model for Integration,",
+      "title": "Software Engineering Concepts, CMMI: Capability Maturity Model for Integration",
       "hours": null,
       "topics": [
         "IT Audit",
         "Internal Control",
         "and CMMI",
         "IT Auditing in SOA Environments",
-        "Computer-Assisted Audit Tools and Techniques (CAATTs"
+        "Computer-Assisted Audit Tools and Techniques (CAATTs)"
       ],
       "raw_text": "IT Audit, Internal Control, and CMMI, IT Auditing in SOA Environments, Computer-Assisted Audit Tools and Techniques (CAATTs)"
     },
     {
       "unit_number": 5,
-      "title": "IT Controls and the Audit Committee, Role of the Audit Committee for IT Auditors,",
+      "title": "IT Controls and the Audit Committee, Role of the Audit Committee for IT Auditors",
       "hours": null,
       "topics": [
         "Audit Committee Review and Action on Significant IT Audit Findings",

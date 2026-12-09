@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Cryptography, Symmetric key Cryptography, Asymmetric key Cryptography,",
+      "title": "Introduction to Cryptography, Symmetric key Cryptography, Asymmetric key Cryptography",
       "hours": null,
       "topics": [
         "Message Authentication",
@@ -34,12 +34,12 @@
       "hours": null,
       "topics": [
         "detection system, Firewall, DMZ",
-        "Common security problems including memory corruption, 176",
-        "P a g e integer overflows",
-        "various injection attacks (command injection, SQL injection, XSS",
+        "Common security problems including memory corruption",
+        "integer overflows",
+        "various injection attacks (command injection, SQL injection, XSS)",
         "Techniques to prevent and detect problems concerning software security"
       ],
-      "raw_text": "detection system, Firewall, DMZ. Common security problems including memory corruption, 176 | P a g e integer overflows, various injection attacks (command injection, SQL injection, XSS), Techniques to prevent and detect problems concerning software security."
+      "raw_text": "detection system, Firewall, DMZ. Common security problems including memory corruption, integer overflows, various injection attacks (command injection, SQL injection, XSS), Techniques to prevent and detect problems concerning software security."
     },
     {
       "unit_number": 4,
@@ -52,7 +52,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Economics of Information Security: Rationality in behavior, Incentives and Externalities,",
+      "title": "Economics of Information Security: Rationality in behavior, Incentives and Externalities",
       "hours": null,
       "topics": [
         "Tragedy of commons",

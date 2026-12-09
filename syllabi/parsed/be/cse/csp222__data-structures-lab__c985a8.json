@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Basics of Sets and Relation, Fundamentals of formal languages and grammars,",
+      "title": "Basics of Sets and Relation, Fundamentals of formal languages and grammars",
       "hours": null,
       "topics": [
         "Chomsky hierarchy of languages",
@@ -35,8 +35,8 @@
         "equivalence with finite automata",
         "properties of regular languages",
         "pumping lemma for regular languages",
-        "Context-free grammars (CFG",
-        "Context-free language (CFL",
+        "Context-free grammars (CFG)",
+        "Context-free language (CFL)",
         "parse trees",
         "ambiguity in CFG",
         "Reduction of CFGs",
@@ -69,15 +69,14 @@
     },
     {
       "unit_number": 6,
-      "title": "Decidability and Undecidability, Church-Turing thesis, variants of Turing Machines,",
+      "title": "Decidability and Undecidability, Church-Turing thesis, variants of Turing Machines",
       "hours": null,
       "topics": [
         "Universal Turing machine",
         "Undecidable problems about languages",
-        "Recursive Function Theory. 47",
-        "P a g e"
+        "Recursive Function Theory"
       ],
-      "raw_text": "Universal Turing machine, Undecidable problems about languages, Recursive Function Theory. 47 | P a g e"
+      "raw_text": "Universal Turing machine, Undecidable problems about languages, Recursive Function Theory."
     }
   ],
   "program": "B. E",

@@ -8,14 +8,18 @@
       "unit_number": 1,
       "title": "Understanding communication types, flow, and importance",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Understanding communication types, flow, and importance"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 2,
       "title": "Barriers in communication (physical, psychological, semantic)",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Barriers in communication (physical, psychological, semantic)"
+      ],
       "raw_text": ""
     },
     {
@@ -43,7 +47,9 @@
       "unit_number": 6,
       "title": "Memo, Notice, Agenda & Minutes",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Memo, Notice, Agenda & Minutes"
+      ],
       "raw_text": ""
     },
     {

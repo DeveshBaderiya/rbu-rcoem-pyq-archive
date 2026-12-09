@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Supply Chain Management Supply Chain Drivers and Metrics,",
+      "title": "Introduction to Supply Chain Management Supply Chain Drivers and Metrics",
       "hours": null,
       "topics": [
         "Strategic Fit and Scope",
@@ -17,7 +17,7 @@
         "Strategic Network Planning",
         "Demand Planning",
         "Master Planning",
-        "Demand fulfilment and Available-to-Promise (ATP",
+        "Demand fulfilment and Available-to-Promise (ATP)",
         "Production Planning and Scheduling",
         "Purchasing and Material Requirements Planning",
         "Distribution and Transport Planning",
@@ -28,7 +28,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Data Collection and Management Methods for Data Collection, Data Cleaning,",
+      "title": "Data Collection and Management Methods for Data Collection, Data Cleaning",
       "hours": null,
       "topics": [
         "Integration",
@@ -48,11 +48,11 @@
       "hours": null,
       "topics": [
         "Techniques",
-        "Quantitative Methods (e.g., Exponential Smoothing, ARIMA Models",
+        "Quantitative Methods (e.g., Exponential Smoothing, ARIMA Models)",
         "Managing Seasonality and Trends",
         "Demand Planning Strategies",
         "Demand fulfilment",
-        "Available-to-Promise (ATP"
+        "Available-to-Promise (ATP)"
       ],
       "raw_text": "Techniques, Quantitative Methods (e.g., Exponential Smoothing, ARIMA Models), Managing Seasonality and Trends, Demand Planning Strategies, Demand fulfilment, Available-to-Promise (ATP)."
     },
@@ -76,7 +76,7 @@
       "title": "Network Design and Optimization Principles of Network Design, Optimization",
       "hours": null,
       "topics": [
-        "Models and Tools (e.g., Excel Solver",
+        "Models and Tools (e.g., Excel Solver)",
         "Design Under Uncertainty",
         "Transportation Models and Cost Optimization",
         "Logistics Management and Distribution Strategies",

@@ -13,7 +13,7 @@
         "Types of cloud environments: IaaS, PaaS, SaaS",
         "Business drivers and challenges of cloud migration",
         "Migration phases: Assess, Mobilize, Migrate, Optimize",
-        "Cloud adoption frameworks (AWS CAF, Azure CAF, GCP CAF"
+        "Cloud adoption frameworks (AWS CAF, Azure CAF, GCP CAF)"
       ],
       "raw_text": "\u2022 Basics of cloud computing and benefits of migration \u2022 Types of cloud environments: IaaS, PaaS, SaaS \u2022 Business drivers and challenges of cloud migration \u2022 Migration phases: Assess, Mobilize, Migrate, Optimize \u2022 Cloud adoption frameworks (AWS CAF, Azure CAF, GCP CAF)"
     },
@@ -25,7 +25,7 @@
         "Workload discovery and dependency mapping",
         "Readiness assessments and application inventory",
         "Cost estimation and ROI analysis",
-        "Choosing a migration strategy: 6 R\u2019s (Rehost, Replatform, Refactor, Repurchase, Retire, Retain",
+        "Choosing a migration strategy: 6 R\u2019s (Rehost, Replatform, Refactor, Repurchase, Retire, Retain)",
         "Hands-on: Using Azure Migrate/AWS Migration Evaluator for workload assessment"
       ],
       "raw_text": "\u2022 Workload discovery and dependency mapping \u2022 Readiness assessments and application inventory \u2022 Cost estimation and ROI analysis \u2022 Choosing a migration strategy: 6 R\u2019s (Rehost, Replatform, Refactor, Repurchase, Retire, Retain) \u2022 Hands-on: Using Azure Migrate/AWS Migration Evaluator for workload assessment"
@@ -36,13 +36,13 @@
       "hours": null,
       "topics": [
         "AWS Tools: Migration Hub",
-        "Server Migration Service (SMS",
+        "Server Migration Service (SMS)",
         "Application Migration Service",
-        "Database Migration Service (DMS",
+        "Database Migration Service (DMS)",
         "Azure Tools: Azure Migrate, Database Migration Service, Site Recovery",
         "GCP Tools: Migrate for Compute Engine, Velostrata, GCP Transfer Appliances",
         "Hybrid migration options and multi-cloud considerations",
-        "Hands-on: Migrate a sample on-prem VM to cloud (Azure/AWS"
+        "Hands-on: Migrate a sample on-prem VM to cloud (Azure/AWS)"
       ],
       "raw_text": "\u2022 AWS Tools: Migration Hub, Server Migration Service (SMS), Application Migration Service, Database Migration Service (DMS) \u2022 Azure Tools: Azure Migrate, Database Migration Service, Site Recovery \u2022 GCP Tools: Migrate for Compute Engine, Velostrata, GCP Transfer Appliances \u2022 Hybrid migration options and multi-cloud considerations \u2022 Hands-on: Migrate a sample on-prem VM to cloud (Azure/AWS)"
     },
@@ -51,7 +51,7 @@
       "title": "Data Migration, Testing and Validation",
       "hours": null,
       "topics": [
-        "Storage migration (NAS to object storage, etc",
+        "Storage migration (NAS to object storage, etc.)",
         "Database migration and schema conversion tools",
         "Application testing post-migration",
         "Performance tuning and rollback planning",

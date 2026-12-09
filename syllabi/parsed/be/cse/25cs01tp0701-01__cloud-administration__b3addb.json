@@ -13,7 +13,7 @@
         "Azure portal, CLI, PowerShell, and Cloud Shell",
         "Azure regions, availability zones, and resource groups",
         "Manage Azure subscriptions and billing",
-        "Implement Role-Based Access Control (RBAC",
+        "Implement Role-Based Access Control (RBAC)",
         "Introduction to Azure Resource Manager (ARM) templates"
       ],
       "raw_text": "\u2022 Introduction to Azure architecture and services \u2022 Azure portal, CLI, PowerShell, and Cloud Shell \u2022 Azure regions, availability zones, and resource groups \u2022 Manage Azure subscriptions and billing \u2022 Implement Role-Based Access Control (RBAC) \u2022 Introduction to Azure Resource Manager (ARM) templates"
@@ -25,8 +25,8 @@
       "topics": [
         "Azure Active Directory (AAD) overview",
         "Users, groups, and roles management",
-        "Configure multi-factor authentication (MFA",
-        "Implement Conditional Access and Privileged Identity Management (PIM",
+        "Configure multi-factor authentication (MFA)",
+        "Implement Conditional Access and Privileged Identity Management (PIM)",
         "Governance: Policies, Blueprints, and Locks",
         "Hands-on: Creating users, assigning roles, configuring RBAC"
       ],
@@ -37,9 +37,9 @@
       "title": "Azure Compute, Storage and Networking",
       "hours": null,
       "topics": [
-        "Create and manage virtual machines (Linux & Windows",
+        "Create and manage virtual machines (Linux & Windows)",
         "Configure availability sets and scale sets",
-        "Configure Azure Storage (Blob, File, Queue, Table",
+        "Configure Azure Storage (Blob, File, Queue, Table)",
         "Implement Azure Disks and snapshots",
         "Create Virtual Networks (VNets), Subnets, NSGs, and route tables",
         "Deploy Load Balancers and Application Gateways",
@@ -54,7 +54,7 @@
       "topics": [
         "Azure Monitor, Metrics, Logs, and Alerts",
         "Configure Diagnostic settings and Log Analytics",
-        "Implement Azure Backup and Site Recovery (ASR",
+        "Implement Azure Backup and Site Recovery (ASR)",
         "Configure and use Azure Recovery Services vault",
         "Hands-on: Set up backup for a VM and configure monitoring with alerts"
       ],
@@ -65,7 +65,7 @@
       "title": "Automation, Optimization, and Exam Preparation",
       "hours": null,
       "topics": [
-        "Automate tasks using Azure Automation (Runbooks",
+        "Automate tasks using Azure Automation (Runbooks)",
         "Use PowerShell and CLI scripts for VM and storage tasks",
         "Cost management: Budgets, alerts, recommendations",
         "Performance tuning and rightsizing",

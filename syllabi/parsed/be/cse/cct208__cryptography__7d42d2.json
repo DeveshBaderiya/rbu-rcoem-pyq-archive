@@ -61,7 +61,7 @@
       "title": "Application Layer Security, IP Security and Key Management",
       "hours": null,
       "topics": [
-        "Electronic mail security-pretty good privacy (PGP",
+        "Electronic mail security-pretty good privacy (PGP)",
         "S/MIME",
         "IP Security: Architecture - Authentication header - Encapsulating security payloads - combining security associations - key management"
       ],

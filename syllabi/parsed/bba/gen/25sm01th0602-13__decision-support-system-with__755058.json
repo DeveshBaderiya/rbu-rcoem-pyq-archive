@@ -27,7 +27,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Optimization and Decision Models: Linear programming using Solver,",
+      "title": "Optimization and Decision Models: Linear programming using Solver",
       "hours": null,
       "topics": [
         "Transportation and assignment problems, Resource allocation models, Goal programming"
@@ -36,7 +36,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Risk Analysis and Simulation: Probability distributions, Monte Carlo simulation,",
+      "title": "Risk Analysis and Simulation: Probability distributions, Monte Carlo simulation",
       "hours": null,
       "topics": [
         "Risk analysis tools"

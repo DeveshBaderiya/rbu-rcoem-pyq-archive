@@ -29,7 +29,7 @@
       "title": "Parallel Programming Paradigms and Performance Modeling",
       "hours": null,
       "topics": [
-        "Design of parallel algorithms \u2013 Parallel algorithm paradigms \u2013 Analytical modeling of parallel programs \u2013 Amdahl\u2019s Law and Gustafson\u2019s Law \u2013 Scalability and work optimality \u2013 Message passing vs shared memory architectures \u2013 Concurrency and communication patterns \u2013 Basic operations (broadcast, scatter, gather"
+        "Design of parallel algorithms \u2013 Parallel algorithm paradigms \u2013 Analytical modeling of parallel programs \u2013 Amdahl\u2019s Law and Gustafson\u2019s Law \u2013 Scalability and work optimality \u2013 Message passing vs shared memory architectures \u2013 Concurrency and communication patterns \u2013 Basic operations (broadcast, scatter, gather)"
       ],
       "raw_text": "Design of parallel algorithms \u2013 Parallel algorithm paradigms \u2013 Analytical modeling of parallel programs \u2013 Amdahl\u2019s Law and Gustafson\u2019s Law \u2013 Scalability and work optimality \u2013 Message passing vs shared memory architectures \u2013 Concurrency and communication patterns \u2013 Basic operations (broadcast, scatter, gather)."
     },

@@ -24,7 +24,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Analysis of Algorithms: Asymptotic Notations, Analysis of algorithms, Amortized Analysis,",
+      "title": "Analysis of Algorithms: Asymptotic Notations, Analysis of algorithms, Amortized Analysis",
       "hours": null,
       "topics": [
         "Solving Recurrences Using the Characteristic Equation",
@@ -40,7 +40,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Greedy Algorithms: Introduction, Greedy Algorithms and Graphs, Minimal Spanning Trees,",
+      "title": "Greedy Algorithms: Introduction, Greedy Algorithms and Graphs, Minimal Spanning Trees",
       "hours": null,
       "topics": [
         "Shortest Paths Greedy Algorithms for Scheduling: Minimizing Time in the System",

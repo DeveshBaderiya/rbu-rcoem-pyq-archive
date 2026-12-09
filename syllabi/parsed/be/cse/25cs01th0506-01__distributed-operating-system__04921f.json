@@ -27,7 +27,7 @@
       "title": "Distributed Mutual Exclusion: Introduction, classification of mutual exclusion and associated",
       "hours": null,
       "topics": [
-        "algorithms (token based and non-token based approach",
+        "algorithms (token based and non-token based approach)",
         "a comparative performance analysis"
       ],
       "raw_text": "algorithms (token based and non-token based approach), a comparative performance analysis."
@@ -51,7 +51,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Distributed File system: Introduction to DFS , design issues , File service architecture ,",
+      "title": "Distributed File system: Introduction to DFS , design issues , File service architecture",
       "hours": null,
       "topics": [
         "Distributed shared memory: design issues",

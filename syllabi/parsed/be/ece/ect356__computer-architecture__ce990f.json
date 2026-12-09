@@ -45,10 +45,9 @@
         "Micro programmed Control- Basic concepts",
         "minimizing microinstruction size",
         "multiplier control unit",
-        "Micro programmed computers- CPU control unit. 97",
-        "P a g e"
+        "Micro programmed computers- CPU control unit"
       ],
-      "raw_text": "CPU control unit. Micro programmed Control- Basic concepts, minimizing microinstruction size, multiplier control unit. Micro programmed computers- CPU control unit. 97 | P a g e"
+      "raw_text": "CPU control unit. Micro programmed Control- Basic concepts, minimizing microinstruction size, multiplier control unit. Micro programmed computers- CPU control unit."
     },
     {
       "unit_number": 4,
@@ -63,12 +62,14 @@
       "unit_number": 5,
       "title": "System organization, Input-Output systems, Interrupt, DMA, Standard I/O interfaces",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "System organization, Input-Output systems, Interrupt, DMA, Standard I/O interfaces"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 6,
-      "title": "Concept of parallel processing, Pipelining, Forms of parallel processing, inter connect network,",
+      "title": "Concept of parallel processing, Pipelining, Forms of parallel processing, inter connect network",
       "hours": null,
       "topics": [
         "RISC & CISC architecture, Introduction to GPU, Recent Trends/Developments"

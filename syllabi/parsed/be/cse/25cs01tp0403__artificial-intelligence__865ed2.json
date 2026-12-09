@@ -11,7 +11,7 @@
       "topics": [
         "problem solving",
         "problem characteristics",
-        "problem representation (toy problems and real- world problems",
+        "problem representation (toy problems and real- world problems)",
         "Structure of agent",
         "rational agent",
         "specifying task environment",
@@ -31,7 +31,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Informed search techniques: Heuristic Based Search, Greedy Best First Search, A* Search;",
+      "title": "Informed search techniques: Heuristic Based Search, Greedy Best First Search, A* Search",
       "hours": null,
       "topics": [
         "Local Search algorithms: Hill-climbing, Genetic Algorithms"

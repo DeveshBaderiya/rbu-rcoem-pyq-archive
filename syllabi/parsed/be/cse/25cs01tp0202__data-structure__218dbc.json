@@ -70,7 +70,7 @@
         "B+- tree and operations",
         "Introduction to Graphs: Basic terminologies",
         "representation of graphs",
-        "graph traversals: depth first search (DFS) and Breadth first search (BFS"
+        "graph traversals: depth first search (DFS) and Breadth first search (BFS)"
       ],
       "raw_text": "Trees: Terminologies, Binary tree and operations, Binary search tree [BST] and operations, Threaded binary trees. Self-balancing Search Trees: Tree rotations, AVL tree and operations, B tree, B+- tree and operations. Introduction to Graphs: Basic terminologies, representation of graphs, graph traversals: depth first search (DFS) and Breadth first search (BFS)."
     },
@@ -90,7 +90,7 @@
         "binary search and complexity analysis of search methods",
         "Hash functions and hash tables",
         "closed and open hashing",
-        "randomization methods (division method, mid- square method, folding",
+        "randomization methods (division method, mid- square method, folding)",
         "collision resolution techniques"
       ],
       "raw_text": "Sorting: Internal and External sorting, Concept of Stable sort. Implementation of Shell, quick, merge, heap, counting sort, performance analysis and comparison. Searching: Revision of linear search, binary search and complexity analysis of search methods. Hash functions and hash tables, closed and open hashing, randomization methods (division method, mid- square method, folding), collision resolution techniques."

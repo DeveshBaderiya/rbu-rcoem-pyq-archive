@@ -49,7 +49,7 @@
         "Sensor deployment & Node discovery",
         "Data aggregation & dissemination",
         "IoT Physical Devices and Endpoints- Introduction to Arduino and Raspberry Pi- Installation",
-        "Interfaces (serial, SPI, I2C"
+        "Interfaces (serial, SPI, I2C)"
       ],
       "raw_text": "Wireless medium access issues, MAC protocol survey, Survey routing protocols, Sensor deployment & Node discovery, Data aggregation & dissemination. IoT Physical Devices and Endpoints- Introduction to Arduino and Raspberry Pi- Installation, Interfaces (serial, SPI, I2C)"
     },
@@ -85,8 +85,7 @@
       "topics": [
         "Introduction to Python",
         "Introduction to different IoT tools",
-        "Developing applications through 53",
-        "P a g e IoT tools",
+        "Developing applications through IoT tools",
         "Developing sensor-based applications through embedded system platform",
         "Implementing IoT concepts with python",
         "Controlling Hardware- Connecting LED",
@@ -97,7 +96,7 @@
         "speed control of DC Motor",
         "unipolar and bipolar Stepper motors"
       ],
-      "raw_text": "Introduction to Python, Introduction to different IoT tools, Developing applications through 53 | P a g e IoT tools, Developing sensor-based applications through embedded system platform, Implementing IoT concepts with python. Controlling Hardware- Connecting LED, Buzzer, Switching High Power devices with transistors, Controlling AC Power devices with Relays, Controlling servo motor, speed control of DC Motor, unipolar and bipolar Stepper motors."
+      "raw_text": "Introduction to Python, Introduction to different IoT tools, Developing applications through IoT tools, Developing sensor-based applications through embedded system platform, Implementing IoT concepts with python. Controlling Hardware- Connecting LED, Buzzer, Switching High Power devices with transistors, Controlling AC Power devices with Relays, Controlling servo motor, speed control of DC Motor, unipolar and bipolar Stepper motors."
     }
   ],
   "program": "B. E",

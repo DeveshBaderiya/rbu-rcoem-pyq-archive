@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Cryptography, Symmetric key Cryptography, Asymmetric key Cryptography,",
+      "title": "Introduction to Cryptography, Symmetric key Cryptography, Asymmetric key Cryptography",
       "hours": null,
       "topics": [
         "Message Authentication",
@@ -19,7 +19,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Security at different OSI layers: Physical Layer: Separated Networks, Data Diode;",
+      "title": "Security at different OSI layers: Physical Layer: Separated Networks, Data Diode",
       "hours": null,
       "topics": [
         "Application layer: PGP or S/MIME",
@@ -30,13 +30,13 @@
     },
     {
       "unit_number": 3,
-      "title": "Introduction to Software and System Security: Buffer overflow and malicious software,",
+      "title": "Introduction to Software and System Security: Buffer overflow and malicious software",
       "hours": null,
       "topics": [
         "Intrusion detection system, Firewall, DMZ",
         "Common security problems including memory corruption",
         "integer overflows",
-        "various injection attacks (command injection, SQL injection, XSS",
+        "various injection attacks (command injection, SQL injection, XSS)",
         "Techniques to prevent and detect problems concerning software security"
       ],
       "raw_text": "Intrusion detection system, Firewall, DMZ. Common security problems including memory corruption, integer overflows, various injection attacks (command injection, SQL injection, XSS), Techniques to prevent and detect problems concerning software security."
@@ -46,16 +46,13 @@
       "title": "Organizational Security: Information Technology and Security Management, Standards",
       "hours": null,
       "topics": [
-        "ISO27001/ ISO27002/ISO27005",
-        "Risk Management Scheme and Syllabus",
-        "Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 152"
+        "ISO27001/ ISO27002/ISO27005, Risk Management"
       ],
-      "raw_text": "ISO27001/ ISO27002/ISO27005, Risk Management Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 152"
+      "raw_text": "ISO27001/ ISO27002/ISO27005, Risk Management Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 152"
     },
     {
       "unit_number": 5,
-      "title": "Economics of Information Security: Rationality in behavior, Incentives and Externalities,",
+      "title": "Economics of Information Security: Rationality in behavior, Incentives and Externalities",
       "hours": null,
       "topics": [
         "Tragedy of commons",

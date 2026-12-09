@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to computer networks and the Internet, Network types: LAN, MAN, WAN,",
+      "title": "Introduction to computer networks and the Internet, Network types: LAN, MAN, WAN",
       "hours": null,
       "topics": [
         "Layered architecture",
@@ -60,12 +60,9 @@
         "Security Services",
         "key distribution and certification",
         "digital signature",
-        "management of public keys",
-        "Scheme and Syllabus B",
-        "Tech",
-        "Electronics and Communication Engineering (RBU) Page 100"
+        "management of public keys. 100"
       ],
-      "raw_text": "Cryptography, Security Services, key distribution and certification, digital signature, management of public keys. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 100"
+      "raw_text": "Cryptography, Security Services, key distribution and certification, digital signature, management of public keys. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 100"
     }
   ],
   "program": "B. E",

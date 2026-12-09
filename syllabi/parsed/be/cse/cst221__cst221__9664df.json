@@ -46,10 +46,9 @@
         "booth's Algorithm",
         "bit-pair recoding",
         "Integer Division- restoring and non-restoring division",
-        "Floating point numbers representation, arithmetic, guard bits and rounding. 40",
-        "P a g e"
+        "Floating point numbers representation, arithmetic, guard bits and rounding"
       ],
-      "raw_text": "add, booth's Algorithm, bit-pair recoding, Integer Division- restoring and non-restoring division. Floating point numbers representation, arithmetic, guard bits and rounding. 40 | P a g e"
+      "raw_text": "add, booth's Algorithm, bit-pair recoding, Integer Division- restoring and non-restoring division. Floating point numbers representation, arithmetic, guard bits and rounding."
     },
     {
       "unit_number": 4,
@@ -87,7 +86,7 @@
     },
     {
       "unit_number": 6,
-      "title": "Pipelining: Basic concepts of pipelining, hazards, throughput and speedup,",
+      "title": "Pipelining: Basic concepts of pipelining, hazards, throughput and speedup",
       "hours": null,
       "topics": [
         "Introduction of Parallel Computing: SISD, MISD, SIMD, MIMD"

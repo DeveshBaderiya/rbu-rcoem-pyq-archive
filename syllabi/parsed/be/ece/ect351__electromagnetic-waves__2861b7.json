@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Transmission Lines: general solution (voltage and current on transmission line),",
+      "title": "Transmission Lines: general solution (voltage and current on transmission line)",
       "hours": null,
       "topics": [
         "propagation constant and characteristic impedance",
@@ -44,10 +44,9 @@
         "at dielectric interface",
         "total internal reflection",
         "wave polarization at media interface",
-        "reflection from a conducting boundary. 75",
-        "P a g e"
+        "reflection from a conducting boundary"
       ],
-      "raw_text": "at dielectric interface, total internal reflection, wave polarization at media interface, reflection from a conducting boundary. 75 | P a g e"
+      "raw_text": "at dielectric interface, total internal reflection, wave polarization at media interface, reflection from a conducting boundary."
     },
     {
       "unit_number": 4,
@@ -74,7 +73,7 @@
     },
     {
       "unit_number": 6,
-      "title": "Radiation: concept of radiation, radiation pattern, near and far-field regions, reciprocity,",
+      "title": "Radiation: concept of radiation, radiation pattern, near and far-field regions, reciprocity",
       "hours": null,
       "topics": [
         "directivity and gain",

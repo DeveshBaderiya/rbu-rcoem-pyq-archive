@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Operations Research (OR): Origin and Development of OR, Nature of OR,",
+      "title": "Introduction to Operations Research (OR): Origin and Development of OR, Nature of OR",
       "hours": null,
       "topics": [
         "Characteristics of OR",
@@ -61,10 +61,10 @@
     },
     {
       "unit_number": 4,
-      "title": "Network Scheduling By CPM/PERT: Introduction, Basic Concept, Constraints in Network,",
+      "title": "Network Scheduling By CPM/PERT: Introduction, Basic Concept, Constraints in Network",
       "hours": null,
       "topics": [
-        "Critical Path Methods (CPM",
+        "Critical Path Methods (CPM)",
         "PERT Network",
         "PERT calculations",
         "PERTvs.CPM",
@@ -80,7 +80,7 @@
       "topics": [
         "Inventory",
         "Economic Lot Size Problem",
-        "Problem of EOQ without and with shortage(Purchase and Manufacturing Models",
+        "Problem of EOQ without and with shortage(Purchase and Manufacturing Models)",
         "Inventory Control with Price Breaks"
       ],
       "raw_text": "Inventory, Economic Lot Size Problem, Problem of EOQ without and with shortage(Purchase and Manufacturing Models) , Inventory Control with Price Breaks."

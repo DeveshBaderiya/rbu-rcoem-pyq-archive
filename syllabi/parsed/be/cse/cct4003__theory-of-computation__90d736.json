@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Basics of Sets and Relation, Countability and Diagonalisation, Principle of mathematical induction,",
+      "title": "Basics of Sets and Relation, Countability and Diagonalisation, Principle of mathematical induction",
       "hours": null,
       "topics": [
         "Pigeon-hole principle",
@@ -34,7 +34,7 @@
         "automata",
         "properties of regular languages",
         "pumping lemma for regular languages",
-        "Context- free grammars (CFG) and language (CFL",
+        "Context- free grammars (CFG) and language (CFL)",
         "parse trees",
         "ambiguity in CFG",
         "Reduction of CFGs",

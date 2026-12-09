@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Algorithm and Flowchart for problem-solving, Introduction to C language: Keywords, Constant,",
+      "title": "Algorithm and Flowchart for problem-solving, Introduction to C language: Keywords, Constant",
       "hours": null,
       "topics": [
         "Variable",
@@ -21,12 +21,14 @@
       "unit_number": 2,
       "title": "Switch case statement, Loops, Pre-processor Directives",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Switch case statement, Loops, Pre-processor Directives"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 3,
-      "title": "Concept of functions, User defined and Library Functions, parameter passing, Recursion,",
+      "title": "Concept of functions, User defined and Library Functions, parameter passing, Recursion",
       "hours": null,
       "topics": [
         "Storage class, Pointers"
@@ -35,7 +37,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Arrays: 1-D, 2-D, Searching, Basic Sorting Algorithms (Bubble, Insertion and Selection),",
+      "title": "Arrays: 1-D, 2-D, Searching, Basic Sorting Algorithms (Bubble, Insertion and Selection)",
       "hours": null,
       "topics": [
         "Pointers to the array",
@@ -51,7 +53,7 @@
       "title": "File handling Streams in C, Types of Files, File Input/ Output Operations: Modes of file",
       "hours": null,
       "topics": [
-        "opening, Reading and writing the file, Closing the files, using fflush("
+        "opening, Reading and writing the file, Closing the files, using fflush()"
       ],
       "raw_text": "opening, Reading and writing the file, Closing the files, using fflush()."
     }

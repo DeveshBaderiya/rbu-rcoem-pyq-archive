@@ -23,7 +23,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Design against static loads : Design of cotter and Knuckle joint. Design of riveted point, bolted point,",
+      "title": "Design against static loads : Design of cotter and Knuckle joint. Design of riveted point, bolted point",
       "hours": null,
       "topics": [
         "welded point subject to concentric and eccentric loading"
@@ -47,8 +47,7 @@
       "hours": null,
       "topics": [
         "toggle jack",
-        "Simple applications of power screw. 78 Programme Scheme & Syllabi B",
-        "Tech. (Mechanical Engineering) Design of Mechanical Spring : Terminology of spring and its types",
+        "Simple applications of power screw. 78 Programme Scheme & Syllabi Design of Mechanical Spring : Terminology of spring and its types",
         "Design of helical compression and tension spring",
         "Design of Leaf Spring"
       ],
@@ -56,7 +55,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Design of Flywheel : Necessity of flywheel in IC engine and punching press, design parameters,",
+      "title": "Design of Flywheel : Necessity of flywheel in IC engine and punching press, design parameters",
       "hours": null,
       "topics": [
         "stresses developed in rim, arm of flywheel",

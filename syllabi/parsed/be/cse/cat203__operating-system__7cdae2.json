@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction: Concept of Operating Systems, Generations of Operating systems, Types of Operating Systems,",
+      "title": "Introduction: Concept of Operating Systems, Generations of Operating systems, Types of Operating Systems",
       "hours": null,
       "topics": [
         "OS Services",
@@ -47,7 +47,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Inter-process Communication : Critical Section, Race Conditions, Mutual Exclusion, Peterson's solution,",
+      "title": "Inter-process Communication : Critical Section, Race Conditions, Mutual Exclusion, Peterson's solution",
       "hours": null,
       "topics": [
         "Hardware Solution",
@@ -76,7 +76,7 @@
       "topics": [
         "Contiguous Memory allocation \u2013 Fixed and variable partition",
         "Internal and External fragmentation and Compaction",
-        "Paging: Principle of operation \u2013 Page allocation",
+        "Paging: Principle of operation \u2013 allocation",
         "Hardware support for paging",
         "Protection and sharing",
         "Advantages &amp",
@@ -84,30 +84,23 @@
         "Virtual Memory: Basics of Virtual Memory",
         "Hardware and control structures",
         "Locality of reference",
-        "Page fault",
+        "fault",
         "Working Set",
-        "Dirty page/ Dirty bit",
+        "Dirty / Dirty bit",
         "Demand paging",
-        "Page Replacement",
-        "algorithms: First in First Out (FIFO",
-        "Least Recently used (LRU",
+        "Replacement",
+        "algorithms: First in First Out (FIFO)",
+        "Least Recently used (LRU)",
         "and Optimal"
       ],
-      "raw_text": "Contiguous Memory allocation \u2013 Fixed and variable partition, Internal and External fragmentation and Compaction, Paging: Principle of operation \u2013 Page allocation, Hardware support for paging, Protection and sharing, Advantages &amp; Disadvantages of paging. Virtual Memory: Basics of Virtual Memory, Hardware and control structures, Locality of reference, Page fault, Working Set, Dirty page/ Dirty bit, Demand paging; Page Replacement, algorithms: First in First Out (FIFO), Least Recently used (LRU), and Optimal."
+      "raw_text": "Contiguous Memory allocation \u2013 Fixed and variable partition, Internal and External fragmentation and Compaction, Paging: Principle of operation \u2013 allocation, Hardware support for paging, Protection and sharing, Advantages &amp; Disadvantages of paging. Virtual Memory: Basics of Virtual Memory, Hardware and control structures, Locality of reference, fault, Working Set, Dirty / Dirty bit, Demand paging; Replacement, algorithms: First in First Out (FIFO), Least Recently used (LRU), and Optimal."
     },
     {
       "unit_number": 6,
-      "title": "47 | P a g e",
+      "title": "File Management : Concept of File, Access methods, File types, File operations, Directory structure, File",
       "hours": null,
       "topics": [
-        "File Management : Concept of File",
-        "Access methods",
-        "File types",
-        "File operations",
-        "Directory structure",
-        "File System structure",
-        "Allocation methods",
-        "Free-space management",
+        "System structure, Allocation methods, Free-space management",
         "Disk Management: Disk structure",
         "Disk scheduling - FCFS",
         "SSTF",
@@ -121,7 +114,7 @@
         "Bad blocks",
         "case study on File Systems in LINUX operating System"
       ],
-      "raw_text": "File Management : Concept of File, Access methods, File types, File operations, Directory structure, File System structure, Allocation methods, Free-space management. Disk Management: Disk structure, Disk scheduling - FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK, Disk reliability, Disk formatting, Boot block, Bad blocks, case study on File Systems in LINUX operating System."
+      "raw_text": "System structure, Allocation methods, Free-space management. Disk Management: Disk structure, Disk scheduling - FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK, Disk reliability, Disk formatting, Boot block, Bad blocks, case study on File Systems in LINUX operating System."
     }
   ],
   "program": "B. E",

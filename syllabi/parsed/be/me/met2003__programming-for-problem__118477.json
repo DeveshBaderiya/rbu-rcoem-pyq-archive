@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Programming Introduction to components of a computer system (disks, memory,",
+      "title": "Introduction to Programming Introduction to components of a computer system (disks, memory",
       "hours": null,
       "topics": [
         "processor, where a program is stored and executed, operating system, compilers etc.) Idea of Algorithm: Steps to solve logical and numerical problems",
@@ -17,7 +17,7 @@
     },
     {
       "unit_number": 2,
-      "title": "C Programming Language Introduction to C language: Keywords, Constant, Variable, Data types,",
+      "title": "C Programming Language Introduction to C language: Keywords, Constant, Variable, Data types",
       "hours": null,
       "topics": [
         "Operators",
@@ -36,7 +36,7 @@
       "title": "Arrays and Basic Algorithms Arrays: 1-D, 2-D, Character arrays and Strings. Searching, Basic Sorting",
       "hours": null,
       "topics": [
-        "Algorithms, Finding roots of equations, example programs (no formal definition required",
+        "Algorithms, Finding roots of equations, example programs (no formal definition required)",
         "File handling Streams in C",
         "Types of Files",
         "File Input/ Output Operations: Modes of file opening",

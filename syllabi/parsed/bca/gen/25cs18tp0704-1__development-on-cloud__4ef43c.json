@@ -14,7 +14,7 @@
         "SaaS",
         "Comparison: Traditional vs Cloud-based application development",
         "Introduction to cloud-native development",
-        "Overview of popular cloud platforms (AWS, Azure, GCP"
+        "Overview of popular cloud platforms (AWS, Azure, GCP)"
       ],
       "raw_text": "Cloud service models: IaaS, PaaS, SaaS, Comparison: Traditional vs Cloud-based application development, Introduction to cloud-native development, Overview of popular cloud platforms (AWS, Azure, GCP)"
     },
@@ -54,7 +54,7 @@
       "hours": null,
       "topics": [
         "REST APIs & API Gateways",
-        "OAuth 2.0 and cloud-based authentication (Firebase Auth, AWS Cognito",
+        "OAuth 2.0 and cloud-based authentication (Firebase Auth, AWS Cognito)",
         "Role-based access control and permissions",
         "Serverless Architecture: Introduction to serverless computing",
         "AWS Lambda",

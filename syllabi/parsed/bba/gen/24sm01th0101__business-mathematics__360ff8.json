@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Financial Accounting: Meaning, Objectives, Scope, and Importance,",
+      "title": "Introduction to Financial Accounting: Meaning, Objectives, Scope, and Importance",
       "hours": null,
       "topics": [
         "Accounting Concepts & Conventions, Types of Accounts and Golden Rules",
@@ -39,8 +39,8 @@
       "hours": null,
       "topics": [
         "Depreciation",
-        "Methods: Straight Line Method (SLM",
-        "Written Down Value Method (WDV",
+        "Methods: Straight Line Method (SLM)",
+        "Written Down Value Method (WDV)",
         "Inventory: Inventory Valuation Methods: FIFO",
         "LIFO",
         "Numerical Problems on Depreciation and Inventory"
@@ -49,15 +49,15 @@
     },
     {
       "unit_number": 5,
-      "title": "Final Accounts of Sole Proprietorship: Trading Account, Profit & Loss Account,",
+      "title": "Final Accounts of Sole Proprietorship: Trading Account, Profit & Loss Account",
       "hours": null,
       "topics": [
-        "Balance Sheet (T Format",
+        "Balance Sheet (T Format)",
         "Balance Sheet and Income Statement as per Companies Act",
-        "2013 Schedule III of the Act (Vertical Format",
+        "2013 Schedule III of the Act (Vertical Format)",
         "Adjustments: Closing Stock",
         "Depreciation",
-        "Outstanding & Prepaid Items (Unit I: Theory, Unit II, III, IV, V: Numerical Problems"
+        "Outstanding & Prepaid Items (Unit I: Theory, Unit II, III, IV, V: Numerical Problems)"
       ],
       "raw_text": "Balance Sheet (T Format), Balance Sheet and Income Statement as per Companies Act, 2013 Schedule III of the Act (Vertical Format), Adjustments: Closing Stock, Depreciation, Outstanding & Prepaid Items (Unit I: Theory, Unit II, III, IV, V: Numerical Problems)"
     }

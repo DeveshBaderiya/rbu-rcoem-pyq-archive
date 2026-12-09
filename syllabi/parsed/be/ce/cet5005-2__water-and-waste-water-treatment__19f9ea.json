@@ -38,7 +38,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Filtration and Disinfection : Filtration: mechanism of filtration, Theory of rapid sand filters,",
+      "title": "Filtration and Disinfection : Filtration: mechanism of filtration, Theory of rapid sand filters",
       "hours": null,
       "topics": [
         "filter media specifications",
@@ -70,7 +70,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Preliminary and Primary treatment : Treatment Methods: Waste water treatment flow sheet,",
+      "title": "Preliminary and Primary treatment : Treatment Methods: Waste water treatment flow sheet",
       "hours": null,
       "topics": [
         "preliminary and primary treatment units",
@@ -81,7 +81,7 @@
     },
     {
       "unit_number": 6,
-      "title": "Secondary Treatment : Biological unit processes: principles of biological treatment processes,",
+      "title": "Secondary Treatment : Biological unit processes: principles of biological treatment processes",
       "hours": null,
       "topics": [
         "activated sludge process and its types",

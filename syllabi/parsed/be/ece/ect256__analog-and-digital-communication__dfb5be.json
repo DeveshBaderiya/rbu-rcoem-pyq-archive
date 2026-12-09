@@ -27,17 +27,16 @@
     },
     {
       "unit_number": 3,
-      "title": "Pulse modulation, Sampling process, Pulse Amplitude and Pulse code modulation (PCM),",
+      "title": "Pulse modulation, Sampling process, Pulse Amplitude and Pulse code modulation (PCM)",
       "hours": null,
       "topics": [
         "Differential pulse code modulation",
         "Delta modulation",
         "Noise considerations in PCM",
         "Time Division multiplexing",
-        "Digital Multiplexers. 60",
-        "P a g e"
+        "Digital Multiplexers"
       ],
-      "raw_text": "Differential pulse code modulation, Delta modulation, Noise considerations in PCM, Time Division multiplexing, Digital Multiplexers. 60 | P a g e"
+      "raw_text": "Differential pulse code modulation, Delta modulation, Noise considerations in PCM, Time Division multiplexing, Digital Multiplexers."
     },
     {
       "unit_number": 4,
@@ -63,7 +62,7 @@
       "title": "Digital Modulation tradeoffs. Optimum demodulation of digital signals over band-limited",
       "hours": null,
       "topics": [
-        "channels- Maximum likelihood sequence detection (Viterbi receiver",
+        "channels- Maximum likelihood sequence detection (Viterbi receiver)",
         "Equalization Techniques",
         "Synchronization and Carrier Recovery for Digital modulation",
         "Recent trends in modern communication systems"

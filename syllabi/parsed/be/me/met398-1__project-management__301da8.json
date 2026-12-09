@@ -15,7 +15,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Organizing and Staffing the Project Office, Team Management Functions in a Project Environment,",
+      "title": "Organizing and Staffing the Project Office, Team Management Functions in a Project Environment",
       "hours": null,
       "topics": [
         "the Project Organizational Chart, Management of time and stress conflicts"
@@ -39,8 +39,7 @@
       "topics": [
         "Structure",
         "WBS Decomposition Problems",
-        "Role of the Executive in Project Selection 86 Programme Scheme & Syllabi B",
-        "Tech. (Mechanical Engineering"
+        "Role of the Executive in Project Selection 86 Programme Scheme & Syllabi"
       ],
       "raw_text": "Structure, WBS Decomposition Problems, Role of the Executive in Project Selection 86 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
     },
@@ -48,12 +47,14 @@
       "unit_number": 5,
       "title": "Network Scheduling Techniques, Project Graphics",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Network Scheduling Techniques, Project Graphics"
+      ],
       "raw_text": ""
     },
     {
       "unit_number": 6,
-      "title": "Introduction, Understanding Control, the Operating Cycle, Budgets, Variance and Earned Value,",
+      "title": "Introduction, Understanding Control, the Operating Cycle, Budgets, Variance and Earned Value",
       "hours": null,
       "topics": [
         "Status the Bathtub Period, Methodology for Trade-off Analysis, Contracts"

@@ -36,7 +36,7 @@
       "hours": null,
       "topics": [
         "Image Alignment: Physically and digitally corresponding points",
-        "Feature detection and description: Line detectors (Hough Transform",
+        "Feature detection and description: Line detectors (Hough Transform)",
         "Corners - Harris and Hessian Affine",
         "SIFT",
         "SURF",

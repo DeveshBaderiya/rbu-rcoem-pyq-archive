@@ -19,7 +19,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Combinational Circuits Design in Verilog: Comparators, Multiplexers and De-multiplexer,",
+      "title": "Combinational Circuits Design in Verilog: Comparators, Multiplexers and De-multiplexer",
       "hours": null,
       "topics": [
         "Encoder",
@@ -34,7 +34,7 @@
     },
     {
       "unit_number": 3,
-      "title": "\u2013",
+      "title": "Sequential Circuits Design in Verilog: Latches/buffers and Flip-Flops ",
       "hours": null,
       "topics": [
         "Sequential Circuits Design in Verilog: Latches/buffers and Flip-Flops as memory storage elements",
@@ -46,7 +46,7 @@
     },
     {
       "unit_number": 4,
-      "title": "\u2013",
+      "title": "FSM design",
       "hours": null,
       "topics": [
         "FSM design",
@@ -63,12 +63,9 @@
       "title": "Concepts and Generic architecture of PAL, PLA, PLD and FPGA, Synthesis and",
       "hours": null,
       "topics": [
-        "Implementation of Boolean functions using programmable logic devices",
-        "Scheme and Syllabus B",
-        "Tech",
-        "Electronics and Communication Engineering (RBU) Page 81"
+        "Implementation of Boolean functions using programmable logic devices. 81"
       ],
-      "raw_text": "Implementation of Boolean functions using programmable logic devices. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 81"
+      "raw_text": "Implementation of Boolean functions using programmable logic devices. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 81"
     }
   ],
   "program": "B. E",

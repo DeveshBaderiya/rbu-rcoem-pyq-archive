@@ -6,8 +6,8 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "(8 Lectures)",
-      "hours": null,
+      "title": "Algebra of matrices",
+      "hours": 8,
       "topics": [
         "Algebra of matrices",
         "types of matrices",
@@ -22,8 +22,8 @@
     },
     {
       "unit_number": 2,
-      "title": "( 8 Lectures)",
-      "hours": null,
+      "title": "Rank of matrix",
+      "hours": 8,
       "topics": [
         "Rank of matrix",
         "Consistency of system of linear equations and its solution",
@@ -36,8 +36,8 @@
     },
     {
       "unit_number": 3,
-      "title": "(8 Lectures)",
-      "hours": null,
+      "title": "Differentiation: Limits of a function",
+      "hours": 8,
       "topics": [
         "Differentiation: Limits of a function",
         "Differentiability",
@@ -56,8 +56,8 @@
     },
     {
       "unit_number": 4,
-      "title": "(8 Lectures)",
-      "hours": null,
+      "title": "Partial Differentiation: Partial derivatives",
+      "hours": 8,
       "topics": [
         "Partial Differentiation: Partial derivatives",
         "higher order partial derivatives",
@@ -69,26 +69,16 @@
     },
     {
       "unit_number": 5,
-      "title": "(8 Lectures)",
-      "hours": null,
+      "title": "Application of Derivative: Monotonic increasing and decreasing functio",
+      "hours": 8,
       "topics": [
         "Application of Derivative: Monotonic increasing and decreasing functions",
         "Maxima",
         "and minima of functions of one variable",
         "and minima of functions of several variables",
-        "Lagrange\u2019s method for finding Maxima and Minima",
-        "Lab Syllabus: Exp",
-        "Name of Experiments Mapped COs 1 To use mathematical software as an advance calculator",
-        "CO1",
-        "CO3 2 2D Plotting and data visualization CO2,CO4",
-        "CO5 3 3D-plotting and data visualization CO2",
-        "CO4 4 Matrix Computations and Eigenvalue Analysis CO1,CO2 5 Linear Algebra with Various applications (computer Graphix , image processing) CO1",
-        "CO2 6 Differential Calculus Techniques for Modelling Engineering behavior",
-        "CO3",
-        "CO4 7 Applied optimization (Maxima, minima and Gradient descent method) CO5 8 Curve Fitting to identify trends and patterns within dataset",
-        "CO5"
+        "Lagrange\u2019s method for finding Maxima and Minima"
       ],
-      "raw_text": "Application of Derivative: Monotonic increasing and decreasing functions, Maxima, and minima of functions of one variable, Maxima, and minima of functions of several variables, Lagrange\u2019s method for finding Maxima and Minima. Lab Syllabus: Exp. No. Name of Experiments Mapped COs 1 To use mathematical software as an advance calculator . CO1, CO3 2 2D Plotting and data visualization CO2,CO4, CO5 3 3D-plotting and data visualization CO2, CO4 4 Matrix Computations and Eigenvalue Analysis CO1,CO2 5 Linear Algebra with Various applications (computer Graphix , image processing) CO1, CO2 6 Differential Calculus Techniques for Modelling Engineering behavior. CO3 , CO4 7 Applied optimization (Maxima, minima and Gradient descent method) CO5 8 Curve Fitting to identify trends and patterns within dataset . CO5"
+      "raw_text": "Application of Derivative: Monotonic increasing and decreasing functions, Maxima, and minima of functions of one variable, Maxima, and minima of functions of several variables, Lagrange\u2019s method for finding Maxima and Minima."
     }
   ],
   "program": "BCA",

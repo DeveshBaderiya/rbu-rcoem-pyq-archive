@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Evolution of Cloud Computing \u2013Underlying Principles of Parallel and Distributed Computing,",
+      "title": "Evolution of Cloud Computing \u2013Underlying Principles of Parallel and Distributed Computing",
       "hours": null,
       "topics": [
         "Cloud Fundamentals: Definition",
@@ -35,10 +35,9 @@
         "server",
         "storage- Features of virtualization- Advantages and disadvantages of different types of virtualization",
         "Data centers",
-        "virtualization of data centers. 9",
-        "P a g e"
+        "virtualization of data centers"
       ],
-      "raw_text": "of Virtualization, Virtualization Structure/Tools and Mechanisms, virtualization issues, technologies and architectures, introduction to virtual machine monitors/Hypervisors and types, Types of virtualization- hardware, operating system, server, storage- Features of virtualization- Advantages and disadvantages of different types of virtualization, Data centers, virtualization of data centers. 9 | P a g e"
+      "raw_text": "of Virtualization, Virtualization Structure/Tools and Mechanisms, virtualization issues, technologies and architectures, introduction to virtual machine monitors/Hypervisors and types, Types of virtualization- hardware, operating system, server, storage- Features of virtualization- Advantages and disadvantages of different types of virtualization, Data centers, virtualization of data centers."
     },
     {
       "unit_number": 3,

@@ -6,8 +6,8 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "( 9 Lectures) Algebra of matrices, Inverse and rank of a matrix, rank-nullity theorem;",
-      "hours": null,
+      "title": "Algebra of matrices, Inverse and rank of a matrix, rank-nullity theorem",
+      "hours": 9,
       "topics": [
         "System of linear equations",
         "orthogonal matrices",
@@ -19,8 +19,8 @@
     },
     {
       "unit_number": 2,
-      "title": "( 9 Lectures)",
-      "hours": null,
+      "title": "Ring",
+      "hours": 9,
       "topics": [
         "Ring",
         "Subring",
@@ -35,8 +35,8 @@
     },
     {
       "unit_number": 3,
-      "title": "( 12 Lectures)",
-      "hours": null,
+      "title": "Fermat\u2019s Number",
+      "hours": 12,
       "topics": [
         "Fermat\u2019s Number",
         "Fermat\u2019s theorem",
@@ -50,8 +50,8 @@
     },
     {
       "unit_number": 4,
-      "title": "( 8 Lectures)",
-      "hours": null,
+      "title": "Discrete Logarithms and the Discrete Log Problem",
+      "hours": 8,
       "topics": [
         "Discrete Logarithms and the Discrete Log Problem",
         "Pollard\u2019s \u03c1-Algorithm",

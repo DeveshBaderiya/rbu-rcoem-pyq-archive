@@ -11,14 +11,14 @@
       "topics": [
         "Definition and Need for Context-Aware Computing",
         "History and Evolution of Context-Aware Systems",
-        "Types of Context: Physical (Location, Time, Environment",
-        "Social (User Identity, Activity, Behaviour",
-        "Device Context (Battery, Network, Sensors",
+        "Types of Context: Physical (Location, Time, Environment)",
+        "Social (User Identity, Activity, Behaviour)",
+        "Device Context (Battery, Network, Sensors)",
         "Context-Aware Application Scenarios: Smart Homes",
         "Smart Healthcare",
         "Smart Classrooms and Campuses",
         "Smart Transportation Systems",
-        "Architectures of Context-Aware Systems: Components (Sensor, Context Manager, Application Layer",
+        "Architectures of Context-Aware Systems: Components (Sensor, Context Manager, Application Layer)",
         "Design Patterns for Context-Aware Systems"
       ],
       "raw_text": "Definition and Need for Context-Aware Computing, History and Evolution of Context-Aware Systems, Types of Context: Physical (Location, Time, Environment), Social (User Identity, Activity, Behaviour), Device Context (Battery, Network, Sensors), Context-Aware Application Scenarios: Smart Homes, Smart Healthcare, Smart Classrooms and Campuses, Smart Transportation Systems, Architectures of Context-Aware Systems: Components (Sensor, Context Manager, Application Layer), Design Patterns for Context-Aware Systems"
@@ -29,9 +29,9 @@
       "hours": null,
       "topics": [
         "Context Modeling Approaches: Key-Value Pairs",
-        "Markup Scheme (XML",
+        "Markup Scheme (XML)",
         "Object-Oriented Models",
-        "Ontology-Based Models (OWL, RDF",
+        "Ontology-Based Models (OWL, RDF)",
         "Graph-Based Models Context Reasoning Techniques: Rule-Based Reasoning",
         "Decision Trees",
         "Fuzzy Logic",
@@ -55,8 +55,8 @@
         "Mobile Devices",
         "Wearables",
         "Web APIs",
-        "Context Acquisition Techniques: Physical Sensors (Temperature, GPS, Motion",
-        "Logical Sensors (App Usage, Browser History",
+        "Context Acquisition Techniques: Physical Sensors (Temperature, GPS, Motion)",
+        "Logical Sensors (App Usage, Browser History)",
         "Mobile Sensing",
         "Context Aggregation and Filtering",
         "Context Storage Models: Relational",
@@ -89,7 +89,7 @@
         "Security and Ethics in Context Awareness: Data Sensitivity",
         "Anonymity",
         "User Consent Mechanisms",
-        "Regulatory and Compliance Issues (GDPR, HIPAA"
+        "Regulatory and Compliance Issues (GDPR, HIPAA)"
       ],
       "raw_text": "Service Discovery Based on Context, Context-Aware Adaptation Techniques: Application Behavior Based on Context, UI Personalization, Content Adaptation, Event-Driven vs Query- Based Context Processing, Frameworks & Tools: Android Context APIs, Java Context Frameworks, Google Awareness API, IFTTT, OpenHAB, Privacy, Security and Ethics in Context Awareness: Data Sensitivity, Anonymity, User Consent Mechanisms, Regulatory and Compliance Issues (GDPR, HIPAA)"
     },

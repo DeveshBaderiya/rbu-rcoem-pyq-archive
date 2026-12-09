@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "\u2013 Sensors And Instrumentation",
+      "title": "Sensors And Instrumentation",
       "hours": null,
       "topics": [
         "Introduction",
@@ -33,7 +33,7 @@
     },
     {
       "unit_number": 3,
-      "title": "\u2013 Networks And Protocols",
+      "title": "Networks And Protocols",
       "hours": null,
       "topics": [
         "Overview of general-purpose networks and protocols -Ethernet",
@@ -46,7 +46,7 @@
     },
     {
       "unit_number": 4,
-      "title": "\u2013 Higher Layer Protocol",
+      "title": "Higher Layer Protocol",
       "hours": null,
       "topics": [
         "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025 Introduction to CAN open \u2013TTCAN \u2013Device net -SAE J1939 - overview of data channels \u2013 Control channel-synchronous channel \u2013 asynchronous channel \u2013Logical device model \u2013 functions-methods-properties-protocol basics- Network section-data transport \u2013Blocks \u2013 frames \u2013Preamble-boundary descriptor"
@@ -55,7 +55,7 @@
     },
     {
       "unit_number": 5,
-      "title": "\u2013 Latest Trends",
+      "title": "Latest Trends",
       "hours": null,
       "topics": [
         "Car networking protocols \u2013 Networking future trends \u2013Roadmaps \u2013Competitive advantage"

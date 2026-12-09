@@ -43,7 +43,7 @@
       "topics": [
         "Trains",
         "Automobile Engineering: Layout of an Automobile",
-        "major components and their functions (Brief description only",
+        "major components and their functions (Brief description only)",
         "Transmission",
         "Clutch",
         "Differential",
@@ -87,10 +87,10 @@
     },
     {
       "unit_number": 6,
-      "title": "Energy Conversion Devices: Conventional power generation, Boiler, steam turbines, gas turbines,",
+      "title": "Energy Conversion Devices: Conventional power generation, Boiler, steam turbines, gas turbines",
       "hours": null,
       "topics": [
-        "working principle of two stroke and four stroke IC Engines (SI and CI",
+        "working principle of two stroke and four stroke IC Engines (SI and CI)",
         "Fuels",
         "CRDI",
         "MPFI",
@@ -100,7 +100,7 @@
         "wind",
         "tidal",
         "geothermal",
-        "power generation (Elementary idea only"
+        "power generation (Elementary idea only)"
       ],
       "raw_text": "working principle of two stroke and four stroke IC Engines (SI and CI), Fuels, CRDI, MPFI, Reciprocating pumps, centrifugal pumps and hydraulic turbines, solar, wind, tidal, geothermal, power generation (Elementary idea only)."
     }

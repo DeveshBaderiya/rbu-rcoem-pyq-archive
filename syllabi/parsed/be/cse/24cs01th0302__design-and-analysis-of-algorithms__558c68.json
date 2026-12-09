@@ -28,7 +28,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Dynamic Programming - Basic strategy, Bellmen ford algorithm, All pairs shortest path,",
+      "title": "Dynamic Programming - Basic strategy, Bellmen ford algorithm, All pairs shortest path",
       "hours": null,
       "topics": [
         "Multistage Graphs",

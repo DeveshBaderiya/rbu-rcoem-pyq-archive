@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Graphics: Importance of Computer Graphics, Graphics Hardware,",
+      "title": "Introduction to Graphics: Importance of Computer Graphics, Graphics Hardware",
       "hours": null,
       "topics": [
         "Application of Computer Graphics",
@@ -18,7 +18,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Polygon filling methods: Scan Conversion Algorithms: Simple Ordered edge list, Edge Fill,",
+      "title": "Polygon filling methods: Scan Conversion Algorithms: Simple Ordered edge list, Edge Fill",
       "hours": null,
       "topics": [
         "Fence Fill and Edge Flag Algorithm",
@@ -28,7 +28,7 @@
     },
     {
       "unit_number": 3,
-      "title": "2D Clipping algorithms for regular and irregular windows: Sutherland Cohen Out code,",
+      "title": "2D Clipping algorithms for regular and irregular windows: Sutherland Cohen Out code",
       "hours": null,
       "topics": [
         "Sutherland Cohen Subdivision",

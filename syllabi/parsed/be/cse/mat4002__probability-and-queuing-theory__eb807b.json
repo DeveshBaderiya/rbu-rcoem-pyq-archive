@@ -6,8 +6,8 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "( 9 Lectures) Joint probability function, Marginal and Conditional distribution, Mean , Variance,",
-      "hours": null,
+      "title": "Joint probability function, Marginal and Conditional distribution, Mean , Variance",
+      "hours": 9,
       "topics": [
         "Covariance of two dimensional random variables"
       ],
@@ -15,8 +15,8 @@
     },
     {
       "unit_number": 2,
-      "title": "( 9 Lectures)",
-      "hours": null,
+      "title": "Introduction to stochastic process",
+      "hours": 9,
       "topics": [
         "Introduction to stochastic process",
         "Poisson process",
@@ -31,8 +31,8 @@
     },
     {
       "unit_number": 3,
-      "title": "( 10 Lectures)",
-      "hours": null,
+      "title": "Modelling of queuing systems",
+      "hours": 10,
       "topics": [
         "Modelling of queuing systems",
         "queuing systems with losses",
@@ -42,14 +42,14 @@
     },
     {
       "unit_number": 4,
-      "title": "( 10 Lectures)",
-      "hours": null,
+      "title": "Markovian Models: Single server queues(M/M/1)",
+      "hours": 10,
       "topics": [
-        "Markovian Models: Single server queues(M/M/1",
-        "Multi-server Queues(M/M/C",
-        "Finite Source model M/G/1 (steady state solution only",
+        "Markovian Models: Single server queues(M/M/1)",
+        "Multi-server Queues(M/M/C)",
+        "Finite Source model M/G/1 (steady state solution only)",
         "Pollaczek Khintchine formula",
-        "Queues with unlimited service(M/M/\u221e"
+        "Queues with unlimited service(M/M/\u221e)"
       ],
       "raw_text": "Markovian Models: Single server queues(M/M/1), Multi-server Queues(M/M/C), Finite Source model M/G/1 (steady state solution only), Pollaczek Khintchine formula, Queues with unlimited service(M/M/\u221e)."
     }

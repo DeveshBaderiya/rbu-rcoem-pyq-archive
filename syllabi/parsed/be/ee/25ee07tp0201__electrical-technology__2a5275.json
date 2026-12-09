@@ -12,7 +12,7 @@
         "Magnetic circuits: Basic terminologies of magnetic circuits",
         "Analogy between magnetic and Electric circuits",
         "Kirchoff\u2019s Laws for magnetic circuits",
-        "Types of magnetic circuits (series and parallel",
+        "Types of magnetic circuits (series and parallel)",
         "B-H characteristics",
         "leakage flux and fringing"
       ],
@@ -32,7 +32,7 @@
         "Auto-transformer: Construction",
         "comparison with two winding transformers",
         "VA conducted magnetically and electrically",
-        "Accessories of oil immersed transformer (numerical excluded",
+        "Accessories of oil immersed transformer (numerical excluded)",
         "introduction to dry type transformer",
         "methods of cooling"
       ],
@@ -43,7 +43,7 @@
       "title": "DC Machines",
       "hours": 10,
       "topics": [
-        "Basic principle & operation of DC generators and DC motors (separately excited, shunt and series",
+        "Basic principle & operation of DC generators and DC motors (separately excited, shunt and series)",
         "Induced EMF equation",
         "Characteristics of DC motors",
         "speed control of DC motors",
@@ -62,7 +62,7 @@
         "types of wiring",
         "I.E. (Indian Electricity) rules of domestic wiring",
         "testing and installation of domestic wiring",
-        "Earthing formats for electrical connections Components of LT Switchgear: Switch Fuse Unit (SFU",
+        "Earthing formats for electrical connections Components of LT Switchgear: Switch Fuse Unit (SFU)",
         "MCB",
         "ELCB",
         "MCCB",
@@ -78,7 +78,7 @@
         "Types of lamps",
         "illumination schemes for domestic",
         "industrial and commercial premises",
-        "B.Tech Electrical Engineering Specialization AI and Applications lumens required for different categories"
+        "lumens required for different categories"
       ],
       "raw_text": "Types of lamps, illumination schemes for domestic, industrial and commercial premises, Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech Electrical Engineering Specialization AI and Applications lumens required for different categories."
     },

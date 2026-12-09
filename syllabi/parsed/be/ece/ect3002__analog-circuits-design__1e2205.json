@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Differential amplifier, DC and AC analysis, Biasing configurations of Differential amplifier,",
+      "title": "Differential amplifier, DC and AC analysis, Biasing configurations of Differential amplifier",
       "hours": null,
       "topics": [
         "Constant current Bias circuits",
@@ -34,7 +34,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Precision rectifiers, sinusoidal oscillators:RC phase shift, Wein bridge, Quadrature oscillator,",
+      "title": "Precision rectifiers, sinusoidal oscillators:RC phase shift, Wein bridge, Quadrature oscillator",
       "hours": null,
       "topics": [
         "with frequency and amplitude stabilization",
@@ -46,7 +46,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Op-amp\u201fs non-Linear application: Clipper, clamper, comparator, zero crossing detector ,",
+      "title": "Op-amp\u201fs non-Linear application: Clipper, clamper, comparator, zero crossing detector",
       "hours": null,
       "topics": [
         "Schmitt trigger circuits",
@@ -68,11 +68,9 @@
         "configurations and its application",
         "PLL IC 565: Operating principle lock range and capture range",
         "PLL application: frequency multiplier and FSK demodulator",
-        "Integrated Circuit Voltage Regulators",
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 73"
+        "Integrated Circuit Voltage Regulators"
       ],
-      "raw_text": "configurations and its application, PLL IC 565: Operating principle lock range and capture range, PLL application: frequency multiplier and FSK demodulator, Integrated Circuit Voltage Regulators. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 73"
+      "raw_text": "configurations and its application, PLL IC 565: Operating principle lock range and capture range, PLL application: frequency multiplier and FSK demodulator, Integrated Circuit Voltage Regulators. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 73"
     }
   ],
   "program": "B. E",

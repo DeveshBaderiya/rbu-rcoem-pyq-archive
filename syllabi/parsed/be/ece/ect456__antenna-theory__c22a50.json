@@ -38,10 +38,9 @@
       "hours": null,
       "topics": [
         "antennas",
-        "Basic characteristics of micro strip antennas, feeding methods, patch antenna. 143",
-        "P a g e"
+        "Basic characteristics of micro strip antennas, feeding methods, patch antenna"
       ],
-      "raw_text": "antennas. Basic characteristics of micro strip antennas, feeding methods, patch antenna. 143 | P a g e"
+      "raw_text": "antennas. Basic characteristics of micro strip antennas, feeding methods, patch antenna."
     },
     {
       "unit_number": 4,
@@ -68,7 +67,7 @@
     },
     {
       "unit_number": 6,
-      "title": "Architecture of smart antenna systems, applications of smart Antenna, performance improvement,",
+      "title": "Architecture of smart antenna systems, applications of smart Antenna, performance improvement",
       "hours": null,
       "topics": [
         "feasibility and system considerations, motivation and basic MIMO antenna system"

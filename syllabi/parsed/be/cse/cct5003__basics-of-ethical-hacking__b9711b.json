@@ -16,7 +16,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Vulnerability Analysis & System Hacking: Vulnerability Analysis, Types of Vulnerability Analysis,",
+      "title": "Vulnerability Analysis & System Hacking: Vulnerability Analysis, Types of Vulnerability Analysis",
       "hours": null,
       "topics": [
         "Vulnerability Assessment Tools",
@@ -41,7 +41,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Sniffing: Malware and its propagation ways, Malware components, Types of malwares, Concept of sniffing,",
+      "title": "Sniffing: Malware and its propagation ways, Malware components, Types of malwares, Concept of sniffing",
       "hours": null,
       "topics": [
         "Types of sniffing, Types of sniffing attacks"

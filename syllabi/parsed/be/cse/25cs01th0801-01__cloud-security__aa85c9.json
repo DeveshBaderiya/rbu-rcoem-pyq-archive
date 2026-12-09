@@ -9,9 +9,9 @@
       "title": "Cloud Security Fundamentals",
       "hours": null,
       "topics": [
-        "Shared Responsibility Model (AWS vs Azure",
+        "Shared Responsibility Model (AWS vs Azure)",
         "Zero Trust Security Architecture",
-        "Cloud Compliance & Regulatory Requirements (ISO, HIPAA, PCI-DSS, GDPR",
+        "Cloud Compliance & Regulatory Requirements (ISO, HIPAA, PCI-DSS, GDPR)",
         "Security posture management tools",
         "AWS: AWS Organizations, Trusted Advisor",
         "Azure: Microsoft Defender for Cloud, Compliance Manager"
@@ -26,7 +26,7 @@
         "AWS IAM: Users, Groups, Roles, Policies",
         "Azure Active Directory (AAD), RBAC, Conditional Access",
         "Identity Federation and SSO",
-        "MFA and Privileged Access Management (PAM",
+        "MFA and Privileged Access Management (PAM)",
         "Hands-on: Configuring IAM Policies in AWS & Conditional Access in Azure"
       ],
       "raw_text": "\u2022 AWS IAM: Users, Groups, Roles, Policies \u2022 Azure Active Directory (AAD), RBAC, Conditional Access \u2022 Identity Federation and SSO \u2022 MFA and Privileged Access Management (PAM) \u2022 Hands-on: Configuring IAM Policies in AWS & Conditional Access in Azure"
@@ -36,7 +36,7 @@
       "title": "Infrastructure and Network Security",
       "hours": null,
       "topics": [
-        "VPC and Subnet design (AWS), VNet and NSG (Azure",
+        "VPC and Subnet design (AWS), VNet and NSG (Azure)",
         "Security Groups, Network ACLs",
         "Firewalls: AWS WAF, Azure Firewall",
         "DDoS Protection: AWS Shield, Azure DDoS Protection",
@@ -51,7 +51,7 @@
       "hours": null,
       "topics": [
         "Encryption at rest and in transit",
-        "Key Management Service (AWS KMS, Azure Key Vault",
+        "Key Management Service (AWS KMS, Azure Key Vault)",
         "S3 Bucket Policies, Blob Storage Security",
         "Tokenization and Data Masking",
         "Hands-on: Store and retrieve secrets using Key Vault & KMS"

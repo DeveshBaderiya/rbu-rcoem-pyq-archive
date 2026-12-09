@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Compilers, Phases of Compiler, Relating Compilation Phases with Formal Systems,",
+      "title": "Introduction to Compilers, Phases of Compiler, Relating Compilation Phases with Formal Systems",
       "hours": null,
       "topics": [
         "Lexical Analysis",
@@ -38,7 +38,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Syntax directed translation- Study of syntax directed definitions & syntax directed translation schemes,",
+      "title": "Syntax directed translation- Study of syntax directed definitions & syntax directed translation schemes",
       "hours": null,
       "topics": [
         "Type and Type Checking",

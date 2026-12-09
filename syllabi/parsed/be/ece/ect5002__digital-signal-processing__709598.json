@@ -39,17 +39,15 @@
     },
     {
       "unit_number": 4,
-      "title": "Multirate signal processing, Sampling Rate Conversion, Decimation, Interpolation,",
+      "title": "Multirate signal processing, Sampling Rate Conversion, Decimation, Interpolation",
       "hours": null,
       "topics": [
         "Multistage Decimators and Interpolators design",
         "Applications of multirate signal processing such as subband coding",
         "digital filter banks",
-        "QMF filter banks",
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 111"
+        "QMF filter banks"
       ],
-      "raw_text": "Multistage Decimators and Interpolators design, Applications of multirate signal processing such as subband coding, digital filter banks, QMF filter banks. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 111"
+      "raw_text": "Multistage Decimators and Interpolators design, Applications of multirate signal processing such as subband coding, digital filter banks, QMF filter banks. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 111"
     },
     {
       "unit_number": 5,

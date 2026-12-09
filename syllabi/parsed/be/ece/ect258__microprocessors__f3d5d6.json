@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Intel\u201fs 8085 Architecture and its description along with functional pin diagram,",
+      "title": "Introduction to Intel\u201fs 8085 Architecture and its description along with functional pin diagram",
       "hours": null,
       "topics": [
         "organization of Memory in microcomputer system",
@@ -20,14 +20,13 @@
       "hours": null,
       "topics": [
         "its structure in 8085 & Interrupt service routines",
-        "Memory interfacing/ mapping with 8085 (RAM/ROM/EPROM). 66",
-        "P a g e"
+        "Memory interfacing/ mapping with 8085 (RAM/ROM/EPROM)"
       ],
-      "raw_text": "its structure in 8085 & Interrupt service routines. Memory interfacing/ mapping with 8085 (RAM/ROM/EPROM). 66 | P a g e"
+      "raw_text": "its structure in 8085 & Interrupt service routines. Memory interfacing/ mapping with 8085 (RAM/ROM/EPROM)."
     },
     {
       "unit_number": 3,
-      "title": "Architecture of 8255PPI and its interfacing with 8085, Interfacing of I/O devices like ADC,",
+      "title": "Architecture of 8255PPI and its interfacing with 8085, Interfacing of I/O devices like ADC",
       "hours": null,
       "topics": [
         "DAC, Stepper Motor, LEDs, 7-segment LED Displays using 8255"
@@ -48,7 +47,7 @@
       "title": "Instruction set, pseudo operations, assembler directives. Assembly language programming",
       "hours": null,
       "topics": [
-        "(MASM/TASM support",
+        "(MASM/TASM support)",
         "Stack concepts, Interrupts (hardware/software) and their routines"
       ],
       "raw_text": "(MASM/TASM support). Stack concepts, Interrupts (hardware/software) and their routines."

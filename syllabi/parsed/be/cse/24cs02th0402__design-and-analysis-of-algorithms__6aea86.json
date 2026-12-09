@@ -19,7 +19,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Greedy method \u2013 Basic strategy, Minimum cost spanning trees- Prim\u2019s Algorithm,",
+      "title": "Greedy method \u2013 Basic strategy, Minimum cost spanning trees- Prim\u2019s Algorithm",
       "hours": null,
       "topics": [
         "Kruskal\u2019s Algorithm",
@@ -45,7 +45,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Divide and Conquer- Basic strategy, Binary Search, Quick Sort, Merge sort,",
+      "title": "Divide and Conquer- Basic strategy, Binary Search, Quick Sort, Merge sort",
       "hours": null,
       "topics": [
         "Maximum sub-array problem, Closest pair of points problem, Convex hull problem",

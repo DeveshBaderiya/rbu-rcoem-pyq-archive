@@ -1,0 +1,99 @@
+{
+  "course_slug": "kirtan-kala",
+  "course_code": "24HS02PR0105-17",
+  "course_name": "Kirtan Kala",
+  "source_file": "RBU_ECS_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Making a case for creativity",
+        "Creative thinking as a skill",
+        "Valuing diversity in thinking: Thinking preferences",
+        "Creativity styles",
+        "Creativity in problem solving"
+      ],
+      "raw_text": "Making a case for creativity, Creative thinking as a skill, Valuing diversity in thinking: Thinking preferences, Creativity styles, Creativity in problem solving"
+    },
+    {
+      "unit_number": 2,
+      "title": "Pattern Breaking",
+      "hours": null,
+      "topics": [
+        "Thinking differently",
+        "Lateral thinking",
+        "Mind stimulation: Games",
+        "brain-twisters and puzzles",
+        "Idea-collection processes",
+        "Brainstorming/Brain-writing",
+        "The SCAMPER methods",
+        "Metaphoric thinking",
+        "Outrageous thinking",
+        "Mapping thoughts",
+        "Other (new approaches)"
+      ],
+      "raw_text": "Thinking differently, Lateral thinking, Mind stimulation: Games, brain-twisters and puzzles, Idea-collection processes, Brainstorming/Brain-writing, The SCAMPER methods, Metaphoric thinking, Outrageous thinking, Mapping thoughts, Other (new approaches)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Using Math and Science",
+      "hours": null,
+      "topics": [
+        "Systematic logical thinking",
+        "Using math concepts",
+        "Eight-Dimensional (8D) Approach to Ideation: Uniqueness",
+        "Dimensionality",
+        "Directionality",
+        "Consolidation",
+        "Segmentation",
+        "Modification",
+        "Similarity",
+        "Experimentation"
+      ],
+      "raw_text": "Systematic logical thinking, Using math concepts, Eight-Dimensional (8D) Approach to Ideation: Uniqueness, Dimensionality, Directionality, Consolidation, Segmentation, Modification, Similarity, Experimentation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Systematic Inventive Thinking",
+      "hours": null,
+      "topics": [
+        "Systematic inventive thinking: The TRIZ methodology",
+        "Decision and Evaluation: Focused thinking framework",
+        "Six thinking hats",
+        "Ethical considerations"
+      ],
+      "raw_text": "Systematic inventive thinking: The TRIZ methodology, Decision and Evaluation: Focused thinking framework, Six thinking hats, Ethical considerations"
+    },
+    {
+      "unit_number": 5,
+      "title": "Design for Innovation",
+      "hours": null,
+      "topics": [
+        "Introduction to design for interaction",
+        "Nine lessons for innovation",
+        "Difference in creativity and innovation",
+        "Building blocks for innovation"
+      ],
+      "raw_text": "Introduction to design for interaction, Nine lessons for innovation, Difference in creativity and innovation, Building blocks for innovation"
+    },
+    {
+      "unit_number": 6,
+      "title": "Intellectual Property",
+      "hours": null,
+      "topics": [
+        "Introduction to intellectual property: Patents",
+        "Copyrights",
+        "Trademarks",
+        "Trade Secret",
+        "Unfair Competition"
+      ],
+      "raw_text": "Introduction to intellectual property: Patents, Copyrights, Trademarks, Trade Secret, Unfair Competition"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

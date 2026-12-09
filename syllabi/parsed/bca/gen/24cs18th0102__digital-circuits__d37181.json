@@ -10,7 +10,7 @@
       "hours": null,
       "topics": [
         "Introduction to digital systems and their applications",
-        "number systems (binary, decimal, octal, hexadecimal",
+        "number systems (binary, decimal, octal, hexadecimal)",
         "Binary Codes: BCD",
         "Excess-3",
         "Gray",
@@ -41,7 +41,7 @@
       "hours": null,
       "topics": [
         "Design Procedure of Combinational Circuit",
-        "Arithmetic Circuits: Adder (Half, Full, Parallel, Carry look-ahead, Serial, BCD, Excess-3",
+        "Arithmetic Circuits: Adder (Half, Full, Parallel, Carry look-ahead, Serial, BCD, Excess-3)",
         "Subtractor",
         "Non-Arithmetic Circuits: Code Converter",
         "Magnitude Comparator",

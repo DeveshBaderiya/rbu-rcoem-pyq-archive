@@ -9,7 +9,7 @@
       "title": "Introduction to Trustworthy AI: Need for trustworthy AI, Principles of trustworthy AI",
       "hours": null,
       "topics": [
-        "(fairness, accountability, transparency, ethics",
+        "(fairness, accountability, transparency, ethics)",
         "Overview of AI risks including bias",
         "safety",
         "and adversarial attacks",
@@ -25,7 +25,7 @@
       "topics": [
         "white-box models",
         "Importance of model interpretability",
-        "Types of explanations (local vs global, model-specific vs model-agnostic",
+        "Types of explanations (local vs global, model-specific vs model-agnostic)",
         "Introduction to LIME",
         "SHAP",
         "partial dependence plots",
@@ -35,11 +35,11 @@
     },
     {
       "unit_number": 3,
-      "title": "Fairness, Bias, and Ethical Considerations: Types and sources of bias in AI systems,",
+      "title": "Fairness, Bias, and Ethical Considerations: Types and sources of bias in AI systems",
       "hours": null,
       "topics": [
-        "Fairness metrics (statistical parity, equal opportunity, equalized odds",
-        "Techniques for mitigating bias (pre-processing, in-processing, post-processing",
+        "Fairness metrics (statistical parity, equal opportunity, equalized odds)",
+        "Techniques for mitigating bias (pre-processing, in-processing, post-processing)",
         "Ethical implications of biased AI",
         "Introduction to ethical frameworks and responsible AI design"
       ],
@@ -47,14 +47,14 @@
     },
     {
       "unit_number": 4,
-      "title": "Robustness, Safety, and Accountability: Adversarial examples and vulnerabilities in AI,",
+      "title": "Robustness, Safety, and Accountability: Adversarial examples and vulnerabilities in AI",
       "hours": null,
       "topics": [
         "Model robustness techniques",
         "Explainability for debugging and validation",
         "Human-in-the- loop systems",
         "Accountability and auditability in AI",
-        "Overview of AI regulations (GDPR, AI Act",
+        "Overview of AI regulations (GDPR, AI Act)",
         "Safety and compliance in deployed AI systems"
       ],
       "raw_text": "Model robustness techniques, Explainability for debugging and validation, Human-in-the- loop systems, Accountability and auditability in AI, Overview of AI regulations (GDPR, AI Act), Safety and compliance in deployed AI systems"
@@ -64,7 +64,7 @@
       "title": "Applications and Tools for Trustworthy AI: Practical tools for XAI and fairness",
       "hours": null,
       "topics": [
-        "(AIF360, What-If Tool, Interpret ML",
+        "(AIF360, What-If Tool, Interpret ML)",
         "Use cases in healthcare",
         "finance",
         "and criminal justice",

@@ -19,9 +19,9 @@
       "title": "Overview of SQL language statements: Data Definition Language (DDL), Data",
       "hours": null,
       "topics": [
-        "Manipulation Language (DML",
-        "Data Control Language (DCL",
-        "Transaction Control Language (TCL",
+        "Manipulation Language (DML)",
+        "Data Control Language (DCL)",
+        "Transaction Control Language (TCL)",
         "Working with different clauses"
       ],
       "raw_text": "Manipulation Language (DML), Data Control Language (DCL), Transaction Control Language (TCL), Working with different clauses"
@@ -49,7 +49,7 @@
       "hours": null,
       "topics": [
         "Queries",
-        "Window Functions (ROW_NUMBER, RANK, DENSE_RANK, LEAD, LAG",
+        "Window Functions (ROW_NUMBER, RANK, DENSE_RANK, LEAD, LAG)",
         "UNION",
         "INTERSECTION",
         "and EXCEPT operations"

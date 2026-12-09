@@ -18,7 +18,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Types of MEMS: Optical MEMS, Bio- MEMS, RF- MEMS (Capacitor, Inductor, Resonator),",
+      "title": "Types of MEMS: Optical MEMS, Bio- MEMS, RF- MEMS (Capacitor, Inductor, Resonator)",
       "hours": null,
       "topics": [
         "Micro fluidics"
@@ -27,7 +27,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Fabrication modules: Oxidation, Deposition, Lithography, Etching. Micromachining,",
+      "title": "Fabrication modules: Oxidation, Deposition, Lithography, Etching. Micromachining",
       "hours": null,
       "topics": [
         "Wafer Bonding, Packaging"
@@ -36,7 +36,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Micro/Nano Sensors and Actuators overview: Pressure sensor, capacitive accelerometer,",
+      "title": "Micro/Nano Sensors and Actuators overview: Pressure sensor, capacitive accelerometer",
       "hours": null,
       "topics": [
         "Chemical sensor, Gas sensor and Biosensor",
@@ -53,11 +53,9 @@
         "Energy methods",
         "Overview of Finite Element Method",
         "Modeling of Coupled Electromechanical Systems",
-        "modeling based on case study of a device",
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 125"
+        "modeling based on case study of a device"
       ],
-      "raw_text": "Expansion, Bending; Energy methods, Overview of Finite Element Method, Modeling of Coupled Electromechanical Systems, modeling based on case study of a device. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 125"
+      "raw_text": "Expansion, Bending; Energy methods, Overview of Finite Element Method, Modeling of Coupled Electromechanical Systems, modeling based on case study of a device. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 125"
     }
   ],
   "program": "B. E",

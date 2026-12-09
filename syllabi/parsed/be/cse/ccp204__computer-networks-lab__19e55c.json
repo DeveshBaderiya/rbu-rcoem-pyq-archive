@@ -6,8 +6,8 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "( 10 Lectures)",
-      "hours": null,
+      "title": "Introduction \u2013 Divisibility",
+      "hours": 10,
       "topics": [
         "Introduction \u2013 Divisibility",
         "Greatest common divisor",
@@ -23,8 +23,8 @@
     },
     {
       "unit_number": 2,
-      "title": "( 10 Lectures)",
-      "hours": null,
+      "title": "Congruences: Definition",
+      "hours": 10,
       "topics": [
         "Congruences: Definition",
         "Basic properties of congruences ,Chinese remainder theorem",
@@ -34,8 +34,8 @@
     },
     {
       "unit_number": 3,
-      "title": "( 10 Lectures)",
-      "hours": null,
+      "title": "Euler\u2019s formula and roots modulo pq with its application",
+      "hours": 10,
       "topics": [
         "Euler\u2019s formula and roots modulo pq with its application",
         "Discrete Logarithms and the Discrete Log Problem",
@@ -48,8 +48,8 @@
     },
     {
       "unit_number": 4,
-      "title": "( 10 Lectures)",
-      "hours": null,
+      "title": "Groups",
+      "hours": 10,
       "topics": [
         "Groups",
         "Subgroup",

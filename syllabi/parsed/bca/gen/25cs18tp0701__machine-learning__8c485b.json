@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Machine Learning, Types of Learning: Supervised, Unsupervised,",
+      "title": "Introduction to Machine Learning, Types of Learning: Supervised, Unsupervised",
       "hours": null,
       "topics": [
         "Reinforcement",
@@ -50,7 +50,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Basics of Probability in ML, Bayes Theorem and Naive Bayes Classifier, Logistic Regression,",
+      "title": "Basics of Probability in ML, Bayes Theorem and Naive Bayes Classifier, Logistic Regression",
       "hours": null,
       "topics": [
         "Support Vector Machines (SVM), Kernel Functions and the Kernel Trick"
@@ -62,7 +62,7 @@
       "title": "Clustering Techniques: k-Means, Hierarchical Clustering, Dimensionality Reduction",
       "hours": null,
       "topics": [
-        "Principal Component Analysis (PCA",
+        "Principal Component Analysis (PCA)",
         "Association Rule Mining: Apriori Algorithm",
         "Anomaly Detection"
       ],

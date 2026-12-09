@@ -78,10 +78,10 @@
       "hours": null,
       "topics": [
         "Introduction to React Router",
-        "Routing in single page applications",
+        "Routing in single applications",
         "Browser Router and Hash Router components Configuring route with Route component"
       ],
-      "raw_text": "Introduction to React Router, Routing in single page applications, Browser Router and Hash Router components Configuring route with Route component."
+      "raw_text": "Introduction to React Router, Routing in single applications, Browser Router and Hash Router components Configuring route with Route component."
     }
   ],
   "program": "B. E",

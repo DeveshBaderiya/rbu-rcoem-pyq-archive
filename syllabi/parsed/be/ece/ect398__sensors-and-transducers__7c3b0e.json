@@ -9,7 +9,7 @@
       "title": "General Configuration and Functional Description of measuring instruments: Block",
       "hours": null,
       "topics": [
-        "schematic of general instrumentation system (Analog and Digital",
+        "schematic of general instrumentation system (Analog and Digital)",
         "Static and Dynamic Characteristics of Instrumentation system",
         "errors in instrumentation system",
         "Standards and calibration",
@@ -29,14 +29,13 @@
         "Force",
         "Strain",
         "Torque",
-        "Pressure and Acceleration transducers. 160",
-        "P a g e"
+        "Pressure and Acceleration transducers"
       ],
-      "raw_text": "transducers, vibrometers and accelerometers. Temperature Transducers: Thermistor, RTD, Thermocouple and their characteristics. Piezoelectric Transducers: Piezoelectric phenomenon, Piezoelectric materials, Force, Strain, Torque, Pressure and Acceleration transducers. 160 | P a g e"
+      "raw_text": "transducers, vibrometers and accelerometers. Temperature Transducers: Thermistor, RTD, Thermocouple and their characteristics. Piezoelectric Transducers: Piezoelectric phenomenon, Piezoelectric materials, Force, Strain, Torque, Pressure and Acceleration transducers."
     },
     {
       "unit_number": 3,
-      "title": "Magnetostrictive Transducers: Magnetostriction phenomenon, Force, Torsion transducers,",
+      "title": "Magnetostrictive Transducers: Magnetostriction phenomenon, Force, Torsion transducers",
       "hours": null,
       "topics": [
         "Hall Effect Transducers",
@@ -49,7 +48,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Photoelectric Transducers: Photoelectric phenomenon, Photoconductive, Photovoltaic,",
+      "title": "Photoelectric Transducers: Photoelectric phenomenon, Photoconductive, Photovoltaic",
       "hours": null,
       "topics": [
         "Photoemmisive"
@@ -60,7 +59,9 @@
       "unit_number": 5,
       "title": "Digital Transducers: Digital displacement transducer, Digital tachometers",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Digital Transducers: Digital displacement transducer, Digital tachometers"
+      ],
       "raw_text": ""
     },
     {

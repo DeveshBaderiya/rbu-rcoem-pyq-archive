@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Data Mining-Definition and importance of Data Mining, Knowledge,",
+      "title": "Introduction to Data Mining-Definition and importance of Data Mining, Knowledge",
       "hours": null,
       "topics": [
         "Discovery in Databases (KDD) process",
@@ -40,17 +40,17 @@
       "topics": [
         "Algorithm",
         "FP-Growth Algorithm",
-        "Evaluation of Association Rules (Support, Confidence, Lift"
+        "Evaluation of Association Rules (Support, Confidence, Lift)"
       ],
       "raw_text": "Algorithm, FP-Growth Algorithm, Evaluation of Association Rules (Support, Confidence, Lift)"
     },
     {
       "unit_number": 4,
-      "title": "Classification Techniques-Concept of Supervised Learning, Decision Trees (ID3, C4.5),",
+      "title": "Classification Techniques-Concept of Supervised Learning, Decision Trees (ID3, C4.5)",
       "hours": null,
       "topics": [
         "Na\u00efve Bayes Classifier",
-        "k-Nearest Neighbors (k-NN",
+        "k-Nearest Neighbors (k-NN)",
         "Model Evaluation: Confusion Matrix",
         "Accuracy",
         "Precision",
@@ -60,7 +60,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Clustering Techniques-Concept of Unsupervised Learning, Partitioning Methods: k-Means,",
+      "title": "Clustering Techniques-Concept of Unsupervised Learning, Partitioning Methods: k-Means",
       "hours": null,
       "topics": [
         "k-Medoids",

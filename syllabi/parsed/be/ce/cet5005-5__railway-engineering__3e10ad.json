@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Railway track gauge, alignment of railway lines, engineering surveys construction of new lines,",
+      "title": "Railway track gauge, alignment of railway lines, engineering surveys construction of new lines",
       "hours": null,
       "topics": [
         "tracks and track stresses"
@@ -15,7 +15,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Rails, sleepers; ballast; subgrade and formation, rack fittings and fastenings, creep of rails,",
+      "title": "Rails, sleepers; ballast; subgrade and formation, rack fittings and fastenings, creep of rails",
       "hours": null,
       "topics": [
         "geometric design of track, curves and super-elevation"
@@ -24,7 +24,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Points and crossings, track junctions and simple track layouts; rail joints andwelding of rails;",
+      "title": "Points and crossings, track junctions and simple track layouts; rail joints andwelding of rails",
       "hours": null,
       "topics": [
         "track maintenance, track drainage"

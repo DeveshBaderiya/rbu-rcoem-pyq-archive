@@ -40,7 +40,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Introduction to MOS and CMOS Technology: - Classification of ICs, MOS transistor,",
+      "title": "Introduction to MOS and CMOS Technology: - Classification of ICs, MOS transistor",
       "hours": null,
       "topics": [
         "MOSFETI-Vcharacteristics",
@@ -55,11 +55,9 @@
       "title": "Power Electronics Devices: Characteristics and working principle of Power devices such as",
       "hours": null,
       "topics": [
-        "SCR, UJT, TRIAC, DIAC, IGBT and PUT",
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 57"
+        "SCR, UJT, TRIAC, DIAC, IGBT and PUT"
       ],
-      "raw_text": "SCR, UJT, TRIAC, DIAC, IGBT and PUT. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 57"
+      "raw_text": "SCR, UJT, TRIAC, DIAC, IGBT and PUT. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 57"
     }
   ],
   "program": "B. E",

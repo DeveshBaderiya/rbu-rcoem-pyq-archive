@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Data Mining and Orange: Overview of Data Mining and its Importance,",
+      "title": "Introduction to Data Mining and Orange: Overview of Data Mining and its Importance",
       "hours": null,
       "topics": [
         "Introduction to Orange: Features and Interface",
@@ -35,9 +35,9 @@
       "hours": null,
       "topics": [
         "Trees",
-        "k-Nearest Neighbors (KNN",
+        "k-Nearest Neighbors (KNN)",
         "Na\u00efve Bayes",
-        "Logistic Regression and Support Vector Machines (SVM",
+        "Logistic Regression and Support Vector Machines (SVM)",
         "Model Evaluation: Confusion Matrix",
         "Accuracy",
         "Precision",

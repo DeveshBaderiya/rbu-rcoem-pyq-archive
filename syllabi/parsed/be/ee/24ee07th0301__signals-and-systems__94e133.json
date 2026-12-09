@@ -61,8 +61,8 @@
         "convolution/multiplication and their effect in the frequency domain",
         "magnitude and phase response",
         "Fourier domain duality",
-        "The Discrete- Time Fourier Transform (DTFT",
-        "the Discrete Fourier Transform (DFT) and Fast Fourier Transform (FFT"
+        "The Discrete- Time Fourier Transform (DTFT)",
+        "the Discrete Fourier Transform (DFT) and Fast Fourier Transform (FFT)"
       ],
       "raw_text": "Fourier series representation of periodic signals, Waveform Symmetries, Calculation of Fourier Coefficients. Fourier Transform, convolution/multiplication and their effect in the frequency domain, magnitude and phase response, Fourier domain duality. The Discrete- Time Fourier Transform (DTFT), the Discrete Fourier Transform (DFT) and Fast Fourier Transform (FFT)."
     },

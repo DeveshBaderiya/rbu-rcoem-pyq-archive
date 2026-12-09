@@ -9,7 +9,7 @@
       "title": "Introduction to Artificial Intelligence: History, applications, task domains, Basics of problem solving, problem",
       "hours": null,
       "topics": [
-        "characteristics, problem representation (toy problems and real-world problems",
+        "characteristics, problem representation (toy problems and real-world problems)",
         "Structure of agent",
         "rational agent",
         "specifying task environment",
@@ -20,7 +20,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Uninformed search techniques: Depth, Breadth, Uniform Cost, Depth Limited, Iterative deepening DFS,",
+      "title": "Uninformed search techniques: Depth, Breadth, Uniform Cost, Depth Limited, Iterative deepening DFS",
       "hours": null,
       "topics": [
         "Bidirectional Search"

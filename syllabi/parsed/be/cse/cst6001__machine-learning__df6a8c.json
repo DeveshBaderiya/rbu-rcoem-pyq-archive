@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Concept Learning: The concept learning task, General-to-specific ordering of hypotheses, Version spaces,",
+      "title": "Concept Learning: The concept learning task, General-to-specific ordering of hypotheses, Version spaces",
       "hours": null,
       "topics": [
         "Inductive bias",
@@ -32,7 +32,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Artificial Neural Networks: Linear threshold units, Perceptron, Multilayer networks and backpropagation,",
+      "title": "Artificial Neural Networks: Linear threshold units, Perceptron, Multilayer networks and backpropagation",
       "hours": null,
       "topics": [
         "recurrent networks"
@@ -41,7 +41,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Probabilistic Machine Learning: Maximum Likelihood Estimation, MAP, Bayes Classifiers Na\u00efve Bayes,",
+      "title": "Probabilistic Machine Learning: Maximum Likelihood Estimation, MAP, Bayes Classifiers Na\u00efve Bayes",
       "hours": null,
       "topics": [
         "Bayes optimal classifiers, Minimum description length principle",

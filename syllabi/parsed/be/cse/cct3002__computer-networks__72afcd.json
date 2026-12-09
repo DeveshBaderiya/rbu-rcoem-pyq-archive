@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "\u25cf Data communication Components: Representation of data and its flow Networks, Various",
+      "title": "Data communication Components: Representation of data and its flow Networks, Various",
       "hours": null,
       "topics": [
         "Connection Topology",
@@ -22,7 +22,7 @@
     },
     {
       "unit_number": 2,
-      "title": "\u25cf Data Link Layer: Error Detection and Error Correction - Fundamentals, Block coding,",
+      "title": "Data Link Layer: Error Detection and Error Correction - Fundamentals, Block coding",
       "hours": null,
       "topics": [
         "Hamming Distance, CRC",
@@ -34,7 +34,7 @@
     },
     {
       "unit_number": 3,
-      "title": "\u25cf Medium Access Sub Layer: Switching, Random Access, Multiple access protocols - Pure ALOHA,",
+      "title": "Medium Access Sub Layer: Switching, Random Access, Multiple access protocols - Pure ALOHA",
       "hours": null,
       "topics": [
         "Slotted ALOHA, CSMA/CD, CDMA/CA, IEEE 802 standard protocols"
@@ -43,7 +43,7 @@
     },
     {
       "unit_number": 4,
-      "title": "\u25cf Network Layer: Internet Protocol (IP) \u2013 Logical Addressing: IPV4, IPV6; Address",
+      "title": "Network Layer: Internet Protocol (IP) \u2013 Logical Addressing: IPV4, IPV6; Address",
       "hours": null,
       "topics": [
         "mapping: ARP, RARP, BOOTP and DHCP\u2013Delivery, Forwarding and Unicast Routing protocols"
@@ -52,12 +52,12 @@
     },
     {
       "unit_number": 5,
-      "title": "\u25cf Transport Layer: Elements of Transport protocols: Addressing, Connection establishment,",
+      "title": "Transport Layer: Elements of Transport protocols: Addressing, Connection establishment",
       "hours": null,
       "topics": [
         "Connection release",
         "Crash recovery",
-        "User Datagram Protocol (UDP",
+        "User Datagram Protocol (UDP)",
         "Transmission Control Protocol",
         "(TCP), TCP Congestion Control",
         "Quality of Service, QoS improving techniques: Leaky Bucket and",
@@ -67,7 +67,7 @@
     },
     {
       "unit_number": 6,
-      "title": "\u25cf Application Layer: Domain Name Space (DNS), DDNS, TELNET, EMAIL, File Transfer Protocol",
+      "title": "Application Layer: Domain Name Space (DNS), DDNS, TELNET, EMAIL, File Transfer Protocol",
       "hours": null,
       "topics": [
         "(FTP), WWW, HTTP, SNMP, Bluetooth, Firewalls"

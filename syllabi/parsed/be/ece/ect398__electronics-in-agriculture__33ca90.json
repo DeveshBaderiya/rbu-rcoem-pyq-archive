@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Role of engineering in agricultural sector, Professional responsibilities and professional ethics,",
+      "title": "Role of engineering in agricultural sector, Professional responsibilities and professional ethics",
       "hours": null,
       "topics": [
         "engineering divisions in agricultural sector",
@@ -17,7 +17,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Use of electrical energy in agriculture, electromechanical energy conversion, Electrical motors,",
+      "title": "Use of electrical energy in agriculture, electromechanical energy conversion, Electrical motors",
       "hours": null,
       "topics": [
         "Selection of motors for different farming applications, renewable energy sources"
@@ -26,7 +26,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Instrument for measurement: pH, Electrical conductivity, gas analysis, humidity, leaf area,",
+      "title": "Instrument for measurement: pH, Electrical conductivity, gas analysis, humidity, leaf area",
       "hours": null,
       "topics": [
         "chlorophyll content and soil moisture & temperature"
@@ -35,12 +35,9 @@
     },
     {
       "unit_number": 4,
-      "title": "158 | P a g e",
+      "title": "Remote Sensing and Application: data acquisitionsystems, Test sites, Common measurements",
       "hours": null,
       "topics": [
-        "Remote Sensing and Application: data acquisitionsystems",
-        "Test sites",
-        "Common measurements",
         "Geologic investigations",
         "Agriculture and Forestry investigations",
         "Atmospheric investigation",
@@ -48,7 +45,7 @@
         "digital image processing",
         "Earth resource satellite"
       ],
-      "raw_text": "Remote Sensing and Application: data acquisitionsystems, Test sites, Common measurements, Geologic investigations, Agriculture and Forestry investigations, Atmospheric investigation, visual image interpretation, digital image processing, Earth resource satellite ."
+      "raw_text": "Geologic investigations, Agriculture and Forestry investigations, Atmospheric investigation, visual image interpretation, digital image processing, Earth resource satellite ."
     },
     {
       "unit_number": 5,
@@ -70,9 +67,9 @@
       "hours": null,
       "topics": [
         "practices",
-        "Internet of Things (IoT",
+        "Internet of Things (IoT)",
         "Online Marketing of agrobased products",
-        "Information and Communication Technology (ICT",
+        "Information and Communication Technology (ICT)",
         "Mobile Technology",
         "Agricultural Drones & Robotics",
         "Artificial Intelligence (AI) based farming"

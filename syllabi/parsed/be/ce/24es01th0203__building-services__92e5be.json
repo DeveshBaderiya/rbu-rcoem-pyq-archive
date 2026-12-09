@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Water supply: Introduction, types of sources Domestic water distribution system, reservoirs,",
+      "title": "Water supply: Introduction, types of sources Domestic water distribution system, reservoirs",
       "hours": null,
       "topics": [
         "supply system layouts",
@@ -68,7 +68,9 @@
       "unit_number": 4,
       "title": "Lifts, Escalators, Freight elevators, Passenger elevators, Hospital elevators",
       "hours": null,
-      "topics": [],
+      "topics": [
+        "Lifts, Escalators, Freight elevators, Passenger elevators, Hospital elevators"
+      ],
       "raw_text": ""
     },
     {

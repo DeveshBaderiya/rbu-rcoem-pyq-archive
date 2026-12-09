@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction: IS: Concepts & Definitions, Classification and types of IS, Definition,",
+      "title": "Introduction: IS: Concepts & Definitions, Classification and types of IS, Definition",
       "hours": null,
       "topics": [
         "Purpose, Transaction Processing System, DSS, Executive Information system",
@@ -19,7 +19,7 @@
     },
     {
       "unit_number": 2,
-      "title": "System Development: Concept of System, Types of Systems - Open, Closed,",
+      "title": "System Development: Concept of System, Types of Systems - Open, Closed",
       "hours": null,
       "topics": [
         "Deterministic",

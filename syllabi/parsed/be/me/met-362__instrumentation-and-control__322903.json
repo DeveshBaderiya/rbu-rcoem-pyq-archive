@@ -25,10 +25,10 @@
     },
     {
       "unit_number": 3,
-      "title": "Sensors for Displacement (linear and angular), velocity, acceleration, force, torque, vibration,",
+      "title": "Sensors for Displacement (linear and angular), velocity, acceleration, force, torque, vibration",
       "hours": null,
       "topics": [
-        "pressure (including low pressure",
+        "pressure (including low pressure)",
         "flow (differential pressure, variable area, electromagnetic, ultrasonic, turbine and open channel flow meters) temperature (thermocouple, thermometers, RTD), thermistor, pyrometer and semiconductor",
         "liquid level, conductivity and viscosity measurement"
       ],
@@ -40,8 +40,7 @@
       "hours": null,
       "topics": [
         "conditioningUnit\u20135 Introduction of control system and concept of transfer function",
-        "system 96 Programme Scheme & Syllabi B",
-        "Tech. (Mechanical Engineering) representation through block diagram and signal flow graph",
+        "system 96 Programme Scheme & Syllabi representation through block diagram and signal flow graph",
         "transfer function through block diagram simplification and Mason's Gain formula"
       ],
       "raw_text": "conditioningUnit\u20135 Introduction of control system and concept of transfer function, system 96 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering) representation through block diagram and signal flow graph, transfer function through block diagram simplification and Mason's Gain formula"

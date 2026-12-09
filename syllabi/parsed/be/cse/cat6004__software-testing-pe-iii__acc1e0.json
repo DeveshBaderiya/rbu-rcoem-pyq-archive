@@ -1,7 +1,7 @@
 {
   "course_slug": "software-testing-pe-iii",
   "course_code": "CAT6004",
-  "course_name": "Software Testing(PE-III",
+  "course_name": "Software Testing(PE-III)",
   "source_file": "RCOEM-CSE-AIML-NEP-2023-24_2.pdf",
   "units": [
     {
@@ -10,7 +10,7 @@
       "hours": null,
       "topics": [
         "of Software Testing: Introduction to Software Testing",
-        "Software Development Life Cycle (SDLC) & Testing Life Cycle (STLC",
+        "Software Development Life Cycle (SDLC) & Testing Life Cycle (STLC)",
         "Testing Principles & Objectives",
         "Defect",
         "Bug",
@@ -43,7 +43,7 @@
         "Decision Table Testing & State Transition Testing",
         "Error Guessing Technique",
         "Test Execution & Bug Reporting",
-        "Defect Life Cycle & Bug Tracking Tools (JIRA, Bugzilla",
+        "Defect Life Cycle & Bug Tracking Tools (JIRA, Bugzilla)",
         "Test Metrics & Reporting"
       ],
       "raw_text": "Data & Test Environment Setup, Equivalence Partitioning & Boundary Value Analysis, Decision Table Testing & State Transition Testing, Error Guessing Technique, Test Execution & Bug Reporting, Defect Life Cycle & Bug Tracking Tools (JIRA, Bugzilla), Test Metrics & Reporting."
@@ -53,7 +53,7 @@
       "title": "Database Testing: Approach For Database testing, Introduction of basic of Database",
       "hours": null,
       "topics": [
-        "commands (DDL, DML, DCL",
+        "commands (DDL, DML, DCL)",
         "Application of Software Testing Techniques in Database Testing",
         "Types of testing perform in DB i.e",
         "White box testing and Black Box Testing, Typical Test scenario in DB Testing"
@@ -68,9 +68,9 @@
         "Challenges of Automation",
         "Introduction to Selenium WebDriver",
         "Writing First Test Script in Selenium",
-        "Handling Elements (Buttons, Text Fields, Dropdowns, Alerts",
+        "Handling Elements (Buttons, Text Fields, Dropdowns, Alerts)",
         "Data- Driven Testing using Excel",
-        "CI/CD in Testing (Jenkins, Git"
+        "CI/CD in Testing (Jenkins, Git)"
       ],
       "raw_text": "Challenges of Automation, Introduction to Selenium WebDriver, Writing First Test Script in Selenium, Handling Elements (Buttons, Text Fields, Dropdowns, Alerts), Data- Driven Testing using Excel, CI/CD in Testing (Jenkins, Git)."
     },
@@ -79,7 +79,7 @@
       "title": "API Testing & Performance Testing: Introduction to API Testing, Basics of REST APIs",
       "hours": null,
       "topics": [
-        "and HTTP Methods (GET, POST, PUT, DELETE",
+        "and HTTP Methods (GET, POST, PUT, DELETE)",
         "Testing APIs using Postman",
         "Introduction to Performance Testing",
         "Load Testing using Apache JMeter"

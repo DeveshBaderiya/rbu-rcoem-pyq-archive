@@ -15,7 +15,7 @@
         "PaaS",
         "SaaS - Introduction to Public Cloud Providers: AWS",
         "Azure",
-        "GCP - Cloud Terminologies & Use Cases - Overview of Global Infrastructure (Regions, Zones"
+        "GCP - Cloud Terminologies & Use Cases - Overview of Global Infrastructure (Regions, Zones)"
       ],
       "raw_text": "- Basics of Cloud Computing \u2013 Characteristics & Benefits - Cloud Deployment Models: Public, Private, Hybrid - Cloud Service Models: IaaS, PaaS, SaaS - Introduction to Public Cloud Providers: AWS, Azure, GCP - Cloud Terminologies & Use Cases - Overview of Global Infrastructure (Regions, Zones)"
     },
@@ -75,10 +75,10 @@
         "and Compliance in the Cloud - Real-world Case Studies: Multi-cloud in E-Commerce",
         "Banking",
         "EdTech - Cloud Cost Optimization Techniques - Industry-recognized certifications: AWS Cloud Practitioner",
-        "Azure Fundamentals (AZ-900",
+        "Azure Fundamentals (AZ-900)",
         "GCP ACE Suggested Lab Activities - Setting up cloud accounts (AWS, Azure, GCP) - VM creation",
         "object storage",
-        "networking on all three platforms - Role management and permissions demo - Cost estimation tasks using pricing calculators - Simple serverless app deployment (Lambda/Azure Functions/Cloud Functions"
+        "networking on all three platforms - Role management and permissions demo - Cost estimation tasks using pricing calculators - Simple serverless app deployment (Lambda/Azure Functions/Cloud Functions)"
       ],
       "raw_text": "- Cloud Migration Basics - Multi-Cloud Architecture & Vendor Lock-in Issues - Monitoring, Security, and Compliance in the Cloud - Real-world Case Studies: Multi-cloud in E-Commerce, Banking, EdTech - Cloud Cost Optimization Techniques - Industry-recognized certifications: AWS Cloud Practitioner, Azure Fundamentals (AZ-900), GCP ACE Suggested Lab Activities - Setting up cloud accounts (AWS, Azure, GCP) - VM creation, object storage, networking on all three platforms - Role management and permissions demo - Cost estimation tasks using pricing calculators - Simple serverless app deployment (Lambda/Azure Functions/Cloud Functions)"
     }

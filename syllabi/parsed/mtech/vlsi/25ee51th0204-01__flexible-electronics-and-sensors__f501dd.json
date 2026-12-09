@@ -34,7 +34,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Thin-film Deposition: Processing Methods for Flexible Devices, CVD, PECVD,",
+      "title": "Thin-film Deposition: Processing Methods for Flexible Devices, CVD, PECVD",
       "hours": null,
       "topics": [
         "PVD, etching, photolithography, low-temperature process integration"
@@ -43,7 +43,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Solution-based Processes: Ink-jet printing, imprint lithography, spray pyrolysis,",
+      "title": "Solution-based Processes: Ink-jet printing, imprint lithography, spray pyrolysis",
       "hours": null,
       "topics": [
         "gravure",

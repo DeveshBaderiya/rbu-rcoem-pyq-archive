@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Features of Object-Oriented Programming languages, Abstraction, Encapsulation, Inheritance,",
+      "title": "Features of Object-Oriented Programming languages, Abstraction, Encapsulation, Inheritance",
       "hours": null,
       "topics": [
         "polymorphism, and late binding",
@@ -21,7 +21,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Method Overloading, Arrays and Array of objects, Wrapper classes (Integer, Double etc.),",
+      "title": "Method Overloading, Arrays and Array of objects, Wrapper classes (Integer, Double etc.)",
       "hours": null,
       "topics": [
         "String Class",
@@ -64,7 +64,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Generics: type-safety, generic class with two type parameters, bounded generics, wildcard,",
+      "title": "Generics: type-safety, generic class with two type parameters, bounded generics, wildcard",
       "hours": null,
       "topics": [
         "and generic method",

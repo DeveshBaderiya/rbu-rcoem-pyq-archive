@@ -12,7 +12,7 @@
         "Introduction to control systems in robotics: open-loop vs closed-loop control",
         "Feedback and its importance in robotics",
         "Transfer functions and block diagram reduction",
-        "Mathematical modeling of robotic joints and links (DC motors, gears, inertia",
+        "Mathematical modeling of robotic joints and links (DC motors, gears, inertia)",
         "Modeling of dynamic systems: electrical",
         "mechanical",
         "and electromechanical systems"
@@ -28,9 +28,9 @@
         "Transient and steady-state response specifications",
         "Stability of linear systems: Routh-Hurwitz criterion",
         "Error constants and steady-state errors in tracking",
-        "Application to robotic joint control and actuator dynamics Page 58 of 65"
+        "Application to robotic joint control and actuator dynamics 58 of 65"
       ],
-      "raw_text": "Time response of first- and second-order systems, Transient and steady-state response specifications, Stability of linear systems: Routh-Hurwitz criterion, Error constants and steady-state errors in tracking, Application to robotic joint control and actuator dynamics Page 58 of 65"
+      "raw_text": "Time response of first- and second-order systems, Transient and steady-state response specifications, Stability of linear systems: Routh-Hurwitz criterion, Error constants and steady-state errors in tracking, Application to robotic joint control and actuator dynamics 58 of 65"
     },
     {
       "unit_number": 3,

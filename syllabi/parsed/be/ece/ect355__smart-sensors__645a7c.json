@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Sensor Characteristics: Transfer function, accuracy, calibration, hysteresis, nonlinearity,",
+      "title": "Sensor Characteristics: Transfer function, accuracy, calibration, hysteresis, nonlinearity",
       "hours": null,
       "topics": [
         "saturation",
@@ -23,7 +23,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Review of transducers for various parameters like temperature, pressure, flow, level,",
+      "title": "Review of transducers for various parameters like temperature, pressure, flow, level",
       "hours": null,
       "topics": [
         "humidity, acceleration, vibration etc"
@@ -35,14 +35,13 @@
       "title": "Sensors fabrication: Design considerations and selection criterion as per standards, Sensor",
       "hours": null,
       "topics": [
-        "fabrication techniques, process details, and latest trends in sensor fabrication. 92",
-        "P a g e"
+        "fabrication techniques, process details, and latest trends in sensor fabrication"
       ],
-      "raw_text": "fabrication techniques, process details, and latest trends in sensor fabrication. 92 | P a g e"
+      "raw_text": "fabrication techniques, process details, and latest trends in sensor fabrication."
     },
     {
       "unit_number": 4,
-      "title": "Smart sensors:Fundamentals, IEEE 1451 standard for smart sensors,Sensor Signals and Systems,",
+      "title": "Smart sensors:Fundamentals, IEEE 1451 standard for smart sensors,Sensor Signals and Systems",
       "hours": null,
       "topics": [
         "Sensor speci\ufb01cations, Sensor Characteristics, Physical principles of sensing"
@@ -51,7 +50,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Sensor Materials and overview of sensor technologies: Silicon as Sensing Material, Plastics,",
+      "title": "Sensor Materials and overview of sensor technologies: Silicon as Sensing Material, Plastics",
       "hours": null,
       "topics": [
         "Metals, Ceramics, Glasses, Optical Glasses, Nanomaterials",

@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to NLP, Definition and Scope, A Brief History, Importance, Challenges, Tasks,",
+      "title": "Introduction to NLP, Definition and Scope, A Brief History, Importance, Challenges, Tasks",
       "hours": null,
       "topics": [
         "Significance",
@@ -20,13 +20,13 @@
     },
     {
       "unit_number": 2,
-      "title": "Lexical Analysis, Part-of-Speech (POS) Tagging, Approaches for POS Tagging, Rule-Based,",
+      "title": "Lexical Analysis, Part-of-Speech (POS) Tagging, Approaches for POS Tagging, Rule-Based",
       "hours": null,
       "topics": [
         "Stochastic, Hybrid Approach, Taggers Evaluations, Applications of Tagging",
         "Syntax and Parsing",
         "Types of Constituents in Sentences",
-        "Context-Free Grammar (CFG",
+        "Context-Free Grammar (CFG)",
         "CFG Parsing",
         "Top-Down Parser",
         "Bottom-Up Parser",
@@ -43,7 +43,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Semantic Analysis, Lexical Vs Compositional Semantic Analysis, Word Senses and Relations,",
+      "title": "Semantic Analysis, Lexical Vs Compositional Semantic Analysis, Word Senses and Relations",
       "hours": null,
       "topics": [
         "Types of Lexical Semantics",

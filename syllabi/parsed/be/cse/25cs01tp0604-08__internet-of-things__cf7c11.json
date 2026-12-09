@@ -35,14 +35,14 @@
     },
     {
       "unit_number": 3,
-      "title": "Network & Communication aspects: Wireless medium access issues, MAC protocol survey,",
+      "title": "Network & Communication aspects: Wireless medium access issues, MAC protocol survey",
       "hours": null,
       "topics": [
         "Survey routing protocols",
         "Sensor deployment & Node discovery",
         "Data aggregation & dissemination",
         "IoT Physical Devices and Endpoints- Introduction to Arduino and Raspberry Pi- Installation",
-        "Interfaces (serial, SPI, I2C"
+        "Interfaces (serial, SPI, I2C)"
       ],
       "raw_text": "Survey routing protocols, Sensor deployment & Node discovery, Data aggregation & dissemination. IoT Physical Devices and Endpoints- Introduction to Arduino and Raspberry Pi- Installation, Interfaces (serial, SPI, I2C)"
     },
@@ -57,7 +57,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Domain-specific applications of IoT Home automation, City, Environment, Energy,",
+      "title": "Domain-specific applications of IoT Home automation, City, Environment, Energy",
       "hours": null,
       "topics": [
         "Agriculture",

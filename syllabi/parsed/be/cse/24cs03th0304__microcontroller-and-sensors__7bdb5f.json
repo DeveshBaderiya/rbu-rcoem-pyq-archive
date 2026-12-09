@@ -45,10 +45,10 @@
       "hours": null,
       "topics": [
         "Classification of Sensors: Analog & Digital",
-        "Working Principles of Common Sensors: Temperature-Humidity (DHT11, LM35",
-        "Pressure & Humidity (BMP180, DHT22",
-        "Motion & Proximity (IR, Ultrasonic, PIR",
-        "Light & Sound (LDR, Microphone",
+        "Working Principles of Common Sensors: Temperature-Humidity (DHT11, LM35)",
+        "Pressure & Humidity (BMP180, DHT22)",
+        "Motion & Proximity (IR, Ultrasonic, PIR)",
+        "Light & Sound (LDR, Microphone)",
         "Signal Conditioning",
         "Feature Extraction & Noise Reduction",
         "D/A and A/D converter",
@@ -65,8 +65,8 @@
         "Sensors vs",
         "Actuators",
         "Pulse width modulation",
-        "Types of Actuators: Electrical Actuators (DC Motors, Servo Motors, Stepper Motors",
-        "Mechanical Actuators (Solenoids, Relays",
+        "Types of Actuators: Electrical Actuators (DC Motors, Servo Motors, Stepper Motors)",
+        "Mechanical Actuators (Solenoids, Relays)",
         "Actuator Control"
       ],
       "raw_text": "Sensors vs. Actuators, Pulse width modulation, Types of Actuators: Electrical Actuators (DC Motors, Servo Motors, Stepper Motors), Mechanical Actuators (Solenoids, Relays), Actuator Control."
@@ -84,7 +84,7 @@
         "Zigbee",
         "Introduction to Sensor Networks & Data Collection Techniques",
         "Real-time Sensor Data Processing using Microcontrollers",
-        "Overview of other Communication Modules (GPS, GSM"
+        "Overview of other Communication Modules (GPS, GSM)"
       ],
       "raw_text": "Serial Communication: UART, SPI, I2C, Wireless Communication: Bluetooth, Wi-Fi, Zigbee, Introduction to Sensor Networks & Data Collection Techniques, Real-time Sensor Data Processing using Microcontrollers, Overview of other Communication Modules (GPS, GSM)."
     }

@@ -21,7 +21,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Waveguides: Waves between parallel planes, TE, TM, & TEM and their characteristics,",
+      "title": "Waveguides: Waves between parallel planes, TE, TM, & TEM and their characteristics",
       "hours": null,
       "topics": [
         "Attenuation in parallel plane guides wave impedances",
@@ -47,11 +47,9 @@
         "Beam width",
         "Radiation patterns",
         "FBR",
-        "Antenna bandwidth",
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 131"
+        "Antenna bandwidth"
       ],
-      "raw_text": "element, radiated resistance and power for field due to a dipole, Reciprocity theorem applied to antennas, Antenna terminology: Gain, Aperture, Radiation intensity,Directivity, Directive gain, Beam width, Radiation patterns, FBR, Antenna bandwidth. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 131"
+      "raw_text": "element, radiated resistance and power for field due to a dipole, Reciprocity theorem applied to antennas, Antenna terminology: Gain, Aperture, Radiation intensity,Directivity, Directive gain, Beam width, Radiation patterns, FBR, Antenna bandwidth. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 131"
     },
     {
       "unit_number": 4,

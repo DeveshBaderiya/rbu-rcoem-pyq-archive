@@ -20,7 +20,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Greedy method \u2013 Basic strategy, Minimum cost spanning trees- Prim\u2019s Algorithm,",
+      "title": "Greedy method \u2013 Basic strategy, Minimum cost spanning trees- Prim\u2019s Algorithm",
       "hours": null,
       "topics": [
         "Kruskal\u2019s Algorithm",
@@ -33,7 +33,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Dynamic Programming - Basic strategy, Bellmen ford algorithm, All pairs shortest path,",
+      "title": "Dynamic Programming - Basic strategy, Bellmen ford algorithm, All pairs shortest path",
       "hours": null,
       "topics": [
         "Multistage Graphs",
@@ -60,7 +60,7 @@
     },
     {
       "unit_number": 5,
-      "title": "NP Theory: Non-Deterministic Algorithms, NP, NP-hard and NP-complete problems,",
+      "title": "NP Theory: Non-Deterministic Algorithms, NP, NP-hard and NP-complete problems",
       "hours": null,
       "topics": [
         "Decision and Optimization problems",

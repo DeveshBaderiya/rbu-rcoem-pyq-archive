@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Measures of Central Tendency: Mean, median, mode. Measures of dispersion \u2013",
+      "title": "Measures of Central Tendency: Mean, median, mode. Measures of dispersion",
       "hours": null,
       "topics": [
         "Standard Deviation",
@@ -18,7 +18,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Introduction to Hypothesis Testing: Introduction and meaning of Hypothesis,",
+      "title": "Introduction to Hypothesis Testing: Introduction and meaning of Hypothesis",
       "hours": null,
       "topics": [
         "Formulation of The Null and Alternative Hypotheses",

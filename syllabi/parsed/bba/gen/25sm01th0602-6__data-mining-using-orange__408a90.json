@@ -32,13 +32,13 @@
     },
     {
       "unit_number": 3,
-      "title": "Classification and Prediction Models: Introduction to Classification Algorithms,",
+      "title": "Classification and Prediction Models: Introduction to Classification Algorithms",
       "hours": null,
       "topics": [
         "Decision Trees",
-        "k-Nearest Neighbors (KNN",
+        "k-Nearest Neighbors (KNN)",
         "Na\u00efve Bayes",
-        "Logistic Regression and Support Vector Machines (SVM",
+        "Logistic Regression and Support Vector Machines (SVM)",
         "Model Evaluation: Confusion Matrix",
         "Accuracy",
         "Precision",
@@ -50,7 +50,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Clustering and Association Rule Mining: Introduction to Clustering Techniques,",
+      "title": "Clustering and Association Rule Mining: Introduction to Clustering Techniques",
       "hours": null,
       "topics": [
         "k-Means and Hierarchical Clustering",

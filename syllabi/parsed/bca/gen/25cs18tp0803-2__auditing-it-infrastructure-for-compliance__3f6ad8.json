@@ -39,7 +39,7 @@
       "title": "Operating System & Application Audits",
       "hours": null,
       "topics": [
-        "System audit techniques (Windows, Linux",
+        "System audit techniques (Windows, Linux)",
         "Security settings and audit logs",
         "Software compliance and license management",
         "Patch and update management audits"
@@ -54,8 +54,8 @@
         "Auditing network devices",
         "firewalls",
         "routers",
-        "Intrusion Detection/Prevention Systems (IDS/IPS",
-        "Vulnerability assessment tools (Nessus, OpenVAS",
+        "Intrusion Detection/Prevention Systems (IDS/IPS)",
+        "Vulnerability assessment tools (Nessus, OpenVAS)",
         "Auditing cloud environments and shared responsibility"
       ],
       "raw_text": "Auditing network devices, firewalls, routers, Intrusion Detection/Prevention Systems (IDS/IPS), Vulnerability assessment tools (Nessus, OpenVAS), Auditing cloud environments and shared responsibility"

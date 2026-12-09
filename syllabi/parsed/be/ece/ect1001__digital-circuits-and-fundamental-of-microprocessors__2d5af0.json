@@ -19,7 +19,7 @@
     },
     {
       "unit_number": 2,
-      "title": "Analog v/s Digital systems, Number Systems, Boolean algebra, Boolean identities,",
+      "title": "Analog v/s Digital systems, Number Systems, Boolean algebra, Boolean identities",
       "hours": null,
       "topics": [
         "Digital Codes \u2013 Binary",
@@ -42,7 +42,7 @@
     },
     {
       "unit_number": 3,
-      "title": "Combinational circuits \u2013 Decoders, Encoders, Multiplexers, Demultiplexers, Adders,",
+      "title": "Combinational circuits \u2013 Decoders, Encoders, Multiplexers, Demultiplexers, Adders",
       "hours": null,
       "topics": [
         "Subtractors, and ALU"
@@ -55,11 +55,9 @@
       "hours": null,
       "topics": [
         "pin diagram, organization of Memory in microcomputer system",
-        "Flag structure",
-        "Addressing Scheme and Syllabus Electronics and Communication Engineering (w.e.f",
-        "AY 2023-24) Page 24 Modes & Instruction set of 8086"
+        "Flag structure, Addressing 24 Modes & Instruction set of 8086"
       ],
-      "raw_text": "pin diagram, organization of Memory in microcomputer system. Flag structure, Addressing Scheme and Syllabus Electronics and Communication Engineering (w.e.f. AY 2023-24) Page 24 Modes & Instruction set of 8086."
+      "raw_text": "pin diagram, organization of Memory in microcomputer system. Flag structure, Addressing Scheme and Syllabus Electronics and Communication Engineering (w.e.f. AY 2023-24) 24 Modes & Instruction set of 8086."
     },
     {
       "unit_number": 5,

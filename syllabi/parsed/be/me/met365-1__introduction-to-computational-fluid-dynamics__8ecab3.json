@@ -6,10 +6,10 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Computational Fluid Dynamics (CFD",
+      "title": "Introduction to Computational Fluid Dynamics (CFD)",
       "hours": 7,
       "topics": [
-        "Introduction to Computational Fluid Dynamics (CFD",
+        "Introduction to Computational Fluid Dynamics (CFD)",
         "Need for CFD",
         "Applications of CFD",
         "The Strategy of CFD",
@@ -54,8 +54,7 @@
         "Finite Volume Method for Diffusion problems Finite Volume Method for Convection-Diffusion Problems",
         "Central Differencing scheme",
         "The upwind differencing scheme",
-        "The Crank\u2013 Nicholson MethodMODULE IV: (7 Hrs) 104 Programme Scheme & Syllabi B",
-        "Tech. (Mechanical Engineering) TDMA",
+        "The Crank\u2013 Nicholson MethodMODULE IV: (7 Hrs) 104 Programme Scheme & Syllabi TDMA",
         "Space Marching",
         "The pressure correction formula",
         "Pressure-velocity coupling in steady flows and algorithms",

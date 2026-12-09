@@ -10,17 +10,15 @@
       "hours": null,
       "topics": [
         "History and Evolution of Internet and Web",
-        "Internet Architecture & Protocols (TCP/IP, HTTP, FTP, SMTP",
-        "Domain Name System (DNS",
+        "Internet Architecture & Protocols (TCP/IP, HTTP, FTP, SMTP)",
+        "Domain Name System (DNS)",
         "IP Addressing",
         "Web Browsers",
-        "Web Servers (Apache, Nginx",
+        "Web Servers (Apache, Nginx)",
         "URLs",
         "URIs",
         "and Search Engines",
         "Introduction to Web 1.0",
-        "2.0",
-        "3.0",
         "UNIT \u2013 II Data modeling and representation \u2013 Introduction of XML",
         "XML DTD validation",
         "Introduction to JSON",
@@ -30,7 +28,7 @@
         "UNIT \u2013 III PHP : Introduction to PHP",
         "History of PHP",
         "Installation and Configuration of PHP",
-        "Basic Web page designing",
+        "Basic Web designing",
         "processing a web form",
         "capturing form data",
         "passing information between pages",
@@ -44,7 +42,7 @@
         "Working with database: PHP supported databases, using PHP & MySQL",
         "UNIT \u2013 IV ASP.NET : DotNet Framework Introduction",
         "ASP .NET file Types",
-        "Page Class",
+        "Class",
         "Auto Postback",
         "WebControls",
         "Validation Controls",
@@ -58,7 +56,7 @@
         "Introduction to Express",
         "Implementing the MVC pattern in MEAN"
       ],
-      "raw_text": "History and Evolution of Internet and Web, Internet Architecture & Protocols (TCP/IP, HTTP, FTP, SMTP), Domain Name System (DNS), IP Addressing, Web Browsers, Web Servers (Apache, Nginx), URLs, URIs, and Search Engines, Introduction to Web 1.0, 2.0, 3.0. UNIT \u2013 II Data modeling and representation \u2013 Introduction of XML, XML DTD validation, Introduction to JSON, JSON Schema, JSON Format, API Handling etc. UNIT \u2013 III PHP : Introduction to PHP, History of PHP, Installation and Configuration of PHP, Basic Web page designing, processing a web form, capturing form data, passing information between pages, PHP $_GET, PHP $_POST, with multi value fields, validating a web form, input validation, exception and error handling, introduction to cookies and session handling. Working with database: PHP supported databases, using PHP & MySQL. UNIT \u2013 IV ASP.NET : DotNet Framework Introduction, ASP .NET file Types, Page Class, Auto Postback, WebControls, Validation Controls, Master Pages, web.config, persisting data by using Sessions and Cookies. UNIT \u2013V MEAN : Introduction to MEAN, Getting started, with Node.js, Node modules, Introduction to Express, Implementing the MVC pattern in MEAN."
+      "raw_text": "History and Evolution of Internet and Web, Internet Architecture & Protocols (TCP/IP, HTTP, FTP, SMTP), Domain Name System (DNS), IP Addressing, Web Browsers, Web Servers (Apache, Nginx), URLs, URIs, and Search Engines, Introduction to Web 1.0, 2.0, 3.0. UNIT \u2013 II Data modeling and representation \u2013 Introduction of XML, XML DTD validation, Introduction to JSON, JSON Schema, JSON Format, API Handling etc. UNIT \u2013 III PHP : Introduction to PHP, History of PHP, Installation and Configuration of PHP, Basic Web designing, processing a web form, capturing form data, passing information between pages, PHP $_GET, PHP $_POST, with multi value fields, validating a web form, input validation, exception and error handling, introduction to cookies and session handling. Working with database: PHP supported databases, using PHP & MySQL. UNIT \u2013 IV ASP.NET : DotNet Framework Introduction, ASP .NET file Types, Class, Auto Postback, WebControls, Validation Controls, Master Pages, web.config, persisting data by using Sessions and Cookies. UNIT \u2013V MEAN : Introduction to MEAN, Getting started, with Node.js, Node modules, Introduction to Express, Implementing the MVC pattern in MEAN."
     }
   ],
   "program": "BCA",

@@ -1,7 +1,7 @@
 {
   "course_slug": "compiler-design-pe-ii",
   "course_code": "CAT6003",
-  "course_name": "Compiler Design (PE-II",
+  "course_name": "Compiler Design (PE-II)",
   "source_file": "RCOEM-CSE-AIML-NEP-2023-24_2.pdf",
   "units": [
     {
@@ -55,7 +55,7 @@
     },
     {
       "unit_number": 4,
-      "title": "Code optimization- machine independent Optimisation, Local optimization techniques,",
+      "title": "Code optimization- machine independent Optimisation, Local optimization techniques",
       "hours": null,
       "topics": [
         "loop optimization- control flow analysis",
@@ -73,7 +73,7 @@
     },
     {
       "unit_number": 5,
-      "title": "Storage allocation & Error Handling- Run time storage administration, stack allocation,",
+      "title": "Storage allocation & Error Handling- Run time storage administration, stack allocation",
       "hours": null,
       "topics": [
         "Activation of Procedures",

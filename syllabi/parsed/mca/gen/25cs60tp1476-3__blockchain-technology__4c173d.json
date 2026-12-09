@@ -10,8 +10,8 @@
       "hours": null,
       "topics": [
         "blockchain technology",
-        "Distributed ledger technology (DLT",
-        "Blockchain vs Traditional technologies (databases, centralized systems",
+        "Distributed ledger technology (DLT)",
+        "Blockchain vs Traditional technologies (databases, centralized systems)",
         "Types of blockchain: Public",
         "Private",
         "Consortium",
@@ -26,29 +26,29 @@
     },
     {
       "unit_number": 2,
-      "title": "Cryptography and Blockchain Security: Cryptographic principles: Hashing, SHA-256,",
+      "title": "Cryptography and Blockchain Security: Cryptographic principles: Hashing, SHA-256",
       "hours": null,
       "topics": [
         "Digital signatures",
         "Public key infrastructure (PKI)Merkle Trees and their use in blockchain",
         "Immutability and tamper-proof records",
         "Blockchain security issues and mitigation",
-        "Consensus mechanisms: Proof of Work (PoW",
-        "Proof of Stake (PoS",
+        "Consensus mechanisms: Proof of Work (PoW)",
+        "Proof of Stake (PoS)",
         "Delegated PoS",
-        "Practical Byzantine Fault Tolerance (PBFT"
+        "Practical Byzantine Fault Tolerance (PBFT)"
       ],
       "raw_text": "Digital signatures, Public key infrastructure (PKI)Merkle Trees and their use in blockchain, Immutability and tamper-proof records, Blockchain security issues and mitigation. Consensus mechanisms: Proof of Work (PoW), Proof of Stake (PoS), Delegated PoS, Practical Byzantine Fault Tolerance (PBFT)."
     },
     {
       "unit_number": 3,
-      "title": "Bitcoin and Cryptocurrency Concepts: Overview of Bitcoin, Bitcoin network, transactions,",
+      "title": "Bitcoin and Cryptocurrency Concepts: Overview of Bitcoin, Bitcoin network, transactions",
       "hours": null,
       "topics": [
         "and mining",
         "Structure of a Bitcoin block",
         "Wallets and addresses",
-        "Blockchain forks (Soft Fork and Hard Fork",
+        "Blockchain forks (Soft Fork and Hard Fork)",
         "Limitations of Bitcoin",
         "Introduction to other cryptocurrencies: Litecoin, Ripple, and others"
       ],
@@ -56,10 +56,10 @@
     },
     {
       "unit_number": 4,
-      "title": "Smart Contracts and Blockchain Platforms: Smart contracts: Definition, benefits,",
+      "title": "Smart Contracts and Blockchain Platforms: Smart contracts: Definition, benefits",
       "hours": null,
       "topics": [
-        "limitations, Ethereum platform and architecture, Ethereum Virtual Machine (EVM",
+        "limitations, Ethereum platform and architecture, Ethereum Virtual Machine (EVM)",
         "Solidity programming basics: Structure",
         "functions",
         "events",
@@ -73,14 +73,14 @@
     },
     {
       "unit_number": 5,
-      "title": "Applications and Future of Blockchain: Blockchain in finance (DeFi), supply chain,",
+      "title": "Applications and Future of Blockchain: Blockchain in finance (DeFi), supply chain",
       "hours": null,
       "topics": [
         "healthcare",
         "voting systems",
         "identity management",
-        "Tokenization and NFTs (Non-Fungible Tokens",
-        "Web3 and decentralized applications (DApps",
+        "Tokenization and NFTs (Non-Fungible Tokens)",
+        "Web3 and decentralized applications (DApps)",
         "Blockchain scalability and interoperability challenges",
         "Energy and sustainability issues",
         "Future trends: CBDCs, Blockchain-as-a-Service (BaaS), Regulatory challenges"

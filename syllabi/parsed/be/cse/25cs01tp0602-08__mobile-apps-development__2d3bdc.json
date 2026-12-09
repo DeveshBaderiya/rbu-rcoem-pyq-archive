@@ -21,7 +21,7 @@
       "title": "Building blocks of mobiles apps: App user interface designing \u2013mobile UI resources",
       "hours": null,
       "topics": [
-        "(Layout, UI elements, Draw-able, Menu",
+        "(Layout, UI elements, Draw-able, Menu)",
         "Activity-state and life cycle",
         "interaction amongst activities",
         "App functionality beyond user interface \u2013 Threads",
@@ -38,17 +38,17 @@
       "title": "Native data handling: On device file I/O, shared preferences, Mobile databases such as",
       "hours": null,
       "topics": [
-        "SQLite, and enterprise data access (via Internet /Internet"
+        "SQLite, and enterprise data access (via Internet /Internet)"
       ],
       "raw_text": "SQLite, and enterprise data access (via Internet /Internet)"
     },
     {
       "unit_number": 4,
-      "title": "Sprucing up mobile apps: Graphics and animation \u2013 custom views, canvas, animation APIs,",
+      "title": "Sprucing up mobile apps: Graphics and animation \u2013 custom views, canvas, animation APIs",
       "hours": null,
       "topics": [
         "multimedia \u2013 audio/video playback and record",
-        "location awareness and native hardware access (sensors such as accelerometer and gyroscope"
+        "location awareness and native hardware access (sensors such as accelerometer and gyroscope)"
       ],
       "raw_text": "multimedia \u2013 audio/video playback and record, location awareness and native hardware access (sensors such as accelerometer and gyroscope)"
     },

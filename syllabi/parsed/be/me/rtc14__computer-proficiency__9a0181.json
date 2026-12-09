@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "\u2013 Machine Drawing and Solid Modeling (45 Hrs, 4 Credits)",
+      "title": "Machine Drawing and Solid Modeling (45 Hrs, 4 Credits)",
       "hours": null,
       "topics": [
         "Contents"
@@ -15,7 +15,7 @@
     },
     {
       "unit_number": 1,
-      "title": "Conventional representations of standard machine elements like: Bolts, Nuts, Washers, Rivets,",
+      "title": "Conventional representations of standard machine elements like: Bolts, Nuts, Washers, Rivets",
       "hours": null,
       "topics": [
         "and Keys & Couplings",
@@ -55,7 +55,7 @@
     },
     {
       "unit_number": 2,
-      "title": "\u2013 Technical and Soft Skills (45 Hrs. 4 Credits)",
+      "title": "Technical and Soft Skills (45 Hrs. 4 Credits)",
       "hours": null,
       "topics": [
         "Contents"

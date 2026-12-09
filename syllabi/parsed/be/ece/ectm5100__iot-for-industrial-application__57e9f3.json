@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Introduction to Internet of Things: Concept and its need, architecture, scope and applications,",
+      "title": "Introduction to Internet of Things: Concept and its need, architecture, scope and applications",
       "hours": null,
       "topics": [
         "Overview of Networking and protocols applicable to IoT"
@@ -36,11 +36,9 @@
         "apt-get-upgrade",
         "navigating the file system and managing processes",
         "text-based user interface through the shell",
-        "overview of graphic user interface",
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 161"
+        "overview of graphic user interface"
       ],
-      "raw_text": "Pi, Overview of Linux and its terminal command, apt-get-update, apt-get-upgrade, navigating the file system and managing processes, text-based user interface through the shell, overview of graphic user interface. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 161"
+      "raw_text": "Pi, Overview of Linux and its terminal command, apt-get-update, apt-get-upgrade, navigating the file system and managing processes, text-based user interface through the shell, overview of graphic user interface. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 161"
     },
     {
       "unit_number": 4,
@@ -62,11 +60,11 @@
     },
     {
       "unit_number": 5,
-      "title": "Sensors and Actuators (Light Sensors, Ultrasonic, Temperature and humidity,etc) for IoT,",
+      "title": "Sensors and Actuators (Light Sensors, Ultrasonic, Temperature and humidity,etc) for IoT",
       "hours": null,
       "topics": [
         "Wired and Wireless communication",
-        "Communication facilities on raspberry Pi (I2C, SPI, UART",
+        "Communication facilities on raspberry Pi (I2C, SPI, UART)",
         "working with RPi",
         "GPIO library, Communication Using Raspberry Pi for IoT applications"
       ],

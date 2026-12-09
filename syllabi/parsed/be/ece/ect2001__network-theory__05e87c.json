@@ -6,7 +6,7 @@
   "units": [
     {
       "unit_number": 1,
-      "title": "Node and mesh analysis, matrix approach of networks containing voltage sources,",
+      "title": "Node and mesh analysis, matrix approach of networks containing voltage sources",
       "hours": null,
       "topics": [
         "current sources",
@@ -63,12 +63,11 @@
       "title": "Two port network calculations for impedance, admittance, ABCD and hybrid",
       "hours": null,
       "topics": [
-        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
-        "AY 2023-24) Page 55 parameters",
+        "parameters",
         "Interconnections of 2-port networks",
         "Introduction to passive low-pass, high- pass, band-pass filters using RLC"
       ],
-      "raw_text": "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 55 parameters. Interconnections of 2-port networks. Introduction to passive low-pass, high- pass, band-pass filters using RLC."
+      "raw_text": "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 55 parameters. Interconnections of 2-port networks. Introduction to passive low-pass, high- pass, band-pass filters using RLC."
     }
   ],
   "program": "B. E",
