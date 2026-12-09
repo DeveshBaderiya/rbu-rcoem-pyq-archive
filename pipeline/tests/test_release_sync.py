@@ -143,3 +143,30 @@ def test_upload_with_unique_counter_bumps_on_already_exists(monkeypatch, tmp_pat
     assert len(upload_cmds) == 2
     assert all("--clobber" not in c for c in upload_cmds)
     release_sync.clear_release_caches()
+
+
+def test_upload_cleans_staged_copy_and_parses_release_urls(monkeypatch, tmp_path):
+    pdf_path = tmp_path / "source.pdf"
+    pdf_path.write_bytes(b"pdf")
+
+    def fake_run(args, **_kwargs):
+        if args[1:3] == ["release", "upload"]:
+            return subprocess.CompletedProcess(args, 1, "", "HTTP 500 server error")
+        return subprocess.CompletedProcess(args, 0, "", "")
+
+    monkeypatch.setattr(release_sync.subprocess, "run", fake_run)
+    release_sync.clear_release_caches()
+
+    try:
+        release_sync.upload_pdf_to_release("owner/repo", "pyqs-be-2025", "renamed.pdf", pdf_path)
+        raise AssertionError("Expected RuntimeError on 500")
+    except RuntimeError:
+        pass
+
+    assert not (tmp_path / "renamed.pdf").exists()
+    assert pdf_path.exists()
+    assert release_sync.parse_release_url(
+        "https://github.com/o/r/releases/download/pyqs-be-2025/paper.pdf"
+    ) == ("pyqs-be-2025", "paper.pdf")
+    assert release_sync.parse_release_url("https://example.com/other.pdf") == (None, None)
+    release_sync.clear_release_caches()

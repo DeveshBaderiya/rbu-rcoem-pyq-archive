@@ -3,10 +3,12 @@ from unittest.mock import Mock
 
 import pytest
 
+from pyq_pipeline.config import PipelineConfig
 from pyq_pipeline.ftp_crawler import (
     RemoteEntry,
     ResilientFTPClient,
     compute_diff,
+    crawl_with_fallback,
     normalize_ftp_path,
     parse_list_line,
 )
@@ -231,3 +233,86 @@ def test_compute_diff_detects_added_modified_removed():
     assert diff.modified[0]["ftp_path"].endswith("OS.pdf")
     assert diff.removed == ["/B. E/CSE/REGULAR/SUMMER-2024/OLD.pdf"]
     assert len(diff.diff_hash) == 16
+
+
+def test_walk_pdfs_parallel_with_graceful_fallback(monkeypatch):
+    listings = {
+        "/": [
+            RemoteEntry("/BE", 0, "", "BE", True),
+            RemoteEntry("/MBA", 0, "", "MBA", True),
+            RemoteEntry("/MCA", 0, "", "MCA", True),
+            RemoteEntry("/root.pdf", 10, "", "root.pdf"),
+        ],
+        "/BE": [RemoteEntry("/BE/sem1.pdf", 10, "", "sem1.pdf")],
+        "/MBA": [RemoteEntry("/MBA/fin.pdf", 10, "", "fin.pdf")],
+        "/MCA": [RemoteEntry("/MCA/os.pdf", 10, "", "os.pdf")],
+    }
+    client = ResilientFTPClient("example.invalid")
+    monkeypatch.setattr(client, "list_dir", lambda path: listings.get(path, []))
+
+    class WorkerClient:
+        def __init__(self):
+            self.closed = False
+
+        def list_dir(self, path):
+            if path == "/MCA":
+                raise RuntimeError("421 Too many connections from this IP")
+            return listings.get(path, [])
+
+        def close(self):
+            self.closed = True
+
+    spawned = []
+
+    def spawn():
+        w = WorkerClient()
+        spawned.append(w)
+        return w
+
+    monkeypatch.setattr(client, "_spawn_worker_client", spawn)
+    found = [e.ftp_path for e in client.walk_pdfs(max_workers=3)]
+    assert found == ["/BE/sem1.pdf", "/MBA/fin.pdf", "/MCA/os.pdf", "/root.pdf"]
+    assert len(spawned) == 3
+    assert all(w.closed for w in spawned)
+
+
+def test_parse_unix_list_lines_and_crawl_with_fallback(monkeypatch, tmp_path):
+    unix_dir = parse_list_line("drwxr-xr-x 2 ftp ftp 0 May 02 14:50 REGULAR", "/B. E/CSE")
+    unix_file = parse_list_line("-rw-r--r-- 1 ftp ftp 12345 Mar 25 13:56 OS.pdf", "/B. E/CSE/REGULAR")
+    assert unix_dir is not None and unix_dir.is_dir is True and unix_dir.ftp_path == "/B. E/CSE/REGULAR"
+    assert unix_file is not None and unix_file.size == 12345 and unix_file.ftp_path == "/B. E/CSE/REGULAR/OS.pdf"
+
+    tried_hosts = []
+
+    class FakeClient:
+        def __init__(self, host, **_kwargs):
+            self.host = host
+
+        def connect(self):
+            tried_hosts.append(self.host)
+            if self.host == "primary.invalid":
+                raise TimeoutError("primary offline")
+            return "220 Welcome"
+
+        def walk_pdfs(self, **_kwargs):
+            return [RemoteEntry("/a.pdf", 10, "", "a.pdf")]
+
+        def close(self):
+            pass
+
+    monkeypatch.setattr("pyq_pipeline.ftp_crawler.ResilientFTPClient", FakeClient)
+
+    cfg_with_fallback = PipelineConfig(repo_root=tmp_path, ftp_host="primary.invalid", ftp_fallback_host="lan.invalid")
+    host, entries = crawl_with_fallback(cfg_with_fallback)
+    assert host == "lan.invalid"
+    assert tried_hosts == ["primary.invalid", "lan.invalid"]
+    assert len(entries) == 1
+
+    tried_hosts.clear()
+    cfg_no_fallback = PipelineConfig(repo_root=tmp_path, ftp_host="primary.invalid", ftp_fallback_host="")
+    try:
+        crawl_with_fallback(cfg_no_fallback)
+        raise AssertionError("Expected RuntimeError when fallback disabled")
+    except RuntimeError as exc:
+        assert "primary.invalid" in str(exc)
+    assert tried_hosts == ["primary.invalid"]

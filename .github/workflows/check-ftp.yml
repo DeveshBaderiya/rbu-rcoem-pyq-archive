@@ -18,17 +18,21 @@ permissions:
 jobs:
   check-and-notify:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - name: Install pipeline
+          cache: "pip"
+          cache-dependency-path: "pipeline/pyproject.toml"
+      - name: Install lightweight pipeline watcher
         run: pip install -e ./pipeline
       - name: Check FTP diff and update status Gist
         id: ftp
         env:
           FTP_HOST: ${{ vars.FTP_HOST || '103.220.82.76' }}
+          FTP_FALLBACK_HOST: ""
           FTP_STATUS_GIST_ID: ${{ vars.FTP_STATUS_GIST_ID }}
           GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
         run: |

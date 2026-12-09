@@ -121,29 +121,34 @@ def upload_pdf_to_release(
 ) -> str:
     """Upload one OCR'd PDF to a GitHub Release, rolling over to -p2/-p3 at the 1000-asset cap."""
     staged_path = pdf_path.parent / asset_name
-    if staged_path.resolve() != pdf_path.resolve():
+    created_staged_copy = staged_path.resolve() != pdf_path.resolve()
+    if created_staged_copy:
         staged_path.write_bytes(pdf_path.read_bytes())
 
     last_error = ""
-    for candidate_tag in _candidate_release_tags(tag):
-        if (repo, candidate_tag) in _FULL_RELEASES:
-            continue
-        ensure_release_exists(repo, candidate_tag)
-        cmd = ["gh", "release", "upload", candidate_tag, str(staged_path), "--repo", repo]
-        if allow_clobber:
-            cmd.append("--clobber")
-        upload = _run_gh(cmd)
-        if upload.returncode == 0:
-            return f"https://github.com/{repo}/releases/download/{candidate_tag}/{asset_name}"
-        if _is_asset_limit_error(upload):
-            _FULL_RELEASES.add((repo, candidate_tag))
-            last_error = upload.stderr.strip() or upload.stdout.strip()
-            continue
-        if not allow_clobber and _is_already_exists_error(upload):
-            raise AssetExistsError(upload.stderr.strip() or upload.stdout.strip())
-        raise RuntimeError(f"Failed uploading {asset_name} to {candidate_tag}: {upload.stderr.strip()}")
+    try:
+        for candidate_tag in _candidate_release_tags(tag):
+            if (repo, candidate_tag) in _FULL_RELEASES:
+                continue
+            ensure_release_exists(repo, candidate_tag)
+            cmd = ["gh", "release", "upload", candidate_tag, str(staged_path), "--repo", repo]
+            if allow_clobber:
+                cmd.append("--clobber")
+            upload = _run_gh(cmd)
+            if upload.returncode == 0:
+                return f"https://github.com/{repo}/releases/download/{candidate_tag}/{asset_name}"
+            if _is_asset_limit_error(upload):
+                _FULL_RELEASES.add((repo, candidate_tag))
+                last_error = upload.stderr.strip() or upload.stdout.strip()
+                continue
+            if not allow_clobber and _is_already_exists_error(upload):
+                raise AssetExistsError(upload.stderr.strip() or upload.stdout.strip())
+            raise RuntimeError(f"Failed uploading {asset_name} to {candidate_tag}: {upload.stderr.strip()}")
 
-    raise RuntimeError(f"All overflow release buckets full for {tag}: {last_error}")
+        raise RuntimeError(f"All overflow release buckets full for {tag}: {last_error}")
+    finally:
+        if created_staged_copy and staged_path.exists():
+            staged_path.unlink(missing_ok=True)
 
 
 def upload_pdf_with_unique_counter(

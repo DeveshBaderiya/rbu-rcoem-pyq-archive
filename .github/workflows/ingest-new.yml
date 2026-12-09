@@ -3,6 +3,10 @@ name: Auto-Ingest New FTP Material
 on:
   workflow_dispatch:
 
+concurrency:
+  group: ingest-ftp-sync
+  cancel-in-progress: false
+
 permissions:
   contents: write
   actions: write
@@ -10,51 +14,62 @@ permissions:
 jobs:
   ingest-shard:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       matrix:
         shard: [0, 1, 2, 3]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "pipeline/pyproject.toml"
       - name: Install OCRmyPDF & Tesseract
         run: |
           sudo apt-get update
           sudo apt-get install -y tesseract-ocr ghostscript qpdf poppler-utils
-          pip install -r pipeline/requirements-ci.txt
-          pip install -e ./pipeline --no-deps
+          pip install -e "./pipeline[ocr]"
       - name: Process new/changed PDFs
         env:
           GH_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           FTP_HOST: ${{ vars.FTP_HOST || '103.220.82.76' }}
+          FTP_FALLBACK_HOST: ""
         run: |
           pyq sync-shard \
             --shard-index ${{ matrix.shard }} \
             --shard-count 4 \
             --upload-releases \
             --shard-out "shards/shard-${{ matrix.shard }}.json"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
+        if: always()
         with:
           name: ingest-shard-${{ matrix.shard }}
           path: shards/shard-${{ matrix.shard }}.json
+          if-no-files-found: ignore
 
   merge-and-commit:
     needs: ingest-shard
+    if: always()
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - uses: actions/download-artifact@v4
+          cache: "pip"
+          cache-dependency-path: "pipeline/pyproject.toml"
+      - uses: actions/download-artifact@v8
+        continue-on-error: true
         with:
           path: downloaded-shards
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          mkdir -p downloaded-shards
           pip install -e ./pipeline
           pyq merge-shards --shards-dir downloaded-shards
           git config user.name "DeveshBaderiya"
@@ -62,6 +77,7 @@ jobs:
           git add state/manifest/ state/texts/
           if ! git diff --cached --quiet; then
             git commit -m "chore: auto-ingest newly detected FTP PYQs"
+            git pull --rebase origin main
             git push
+            gh workflow run build-catalog.yml --repo "${{ github.repository }}"
           fi
-          gh workflow run build-site.yml --repo "${{ github.repository }}"

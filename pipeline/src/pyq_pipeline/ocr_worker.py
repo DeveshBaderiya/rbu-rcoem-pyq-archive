@@ -136,7 +136,8 @@ def process_pdf(
             page_texts, _ = extract_pdf_text_pages(output_pdf)
         else:
             # Fallback copy + inspect any embedded text if ocrmypdf hits a rare malformed PDF
-            shutil.copy2(input_pdf, output_pdf)
+            if input_pdf.resolve() != output_pdf.resolve():
+                shutil.copy2(input_pdf, output_pdf)
             ocr_engine = f"ocrmypdf-fallback(rc={proc.returncode})"
     else:
         try:
