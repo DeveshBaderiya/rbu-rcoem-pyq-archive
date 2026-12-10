@@ -99,7 +99,7 @@ export function StatusBanner() {
 
   let dotClass = "status-dot";
   let pillTone = "pill-btn--ok";
-  let shortLabel = "Last Synced";
+  let shortLabel: string;
   let detailSummary = "Monitoring campus exam archive for newly published papers.";
 
   if (!SITE_CONFIG.statusGistUrl && !SITE_CONFIG.pingWorkerUrl) {

@@ -1,10 +1,20 @@
-import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from "react";
+import {
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type KeyboardEvent as ReactKeyboardEvent,
+} from "react";
+import { buildCourseAiPrompt, copyTextToClipboard } from "../lib/aiPrompt";
 import { formatProgramLabel, inlinePdfUrl, plural } from "../lib/config";
 import {
+  computeUnitWeightageForCourse,
   filterCoursePapers,
   filterCourseQuestions,
+  formatCourseBranchLabel,
   getCoursePaperFilterOptions,
   isCourseIdentifierQuery,
+  isOcrUnavailablePaper,
 } from "../lib/filters";
 import {
   applySearchHighlights,
@@ -12,7 +22,7 @@ import {
   splitHighlightSegments,
   supportsCustomHighlight,
 } from "../lib/highlight";
-import type { CourseDetail, PaperRecord } from "../lib/types";
+import type { CourseDetail, ExtractedQuestion, PaperRecord, UnitStat } from "../lib/types";
 import type { StudyTab } from "../lib/urlState";
 
 interface Props {
@@ -95,10 +105,12 @@ export function CourseDetailView({
   const [clusterLimit, setClusterLimit] = useState<number>(CLUSTER_PAGE_SIZE);
   const [bankLimit, setBankLimit] = useState<number>(BANK_PAGE_SIZE);
   const [copiedLink, setCopiedLink] = useState<boolean>(false);
+  const [copiedAiPrompt, setCopiedAiPrompt] = useState<boolean>(false);
 
   const studioBodyRef = useRef<HTMLDivElement | null>(null);
   const ocrSheetRef = useRef<HTMLElement | null>(null);
   const tabRefs = useRef<Partial<Record<StudyTab, HTMLButtonElement | null>>>({});
+  const aiCopyTimerRef = useRef<number | null>(null);
 
   const customHighlightSupported = useMemo(() => supportsCustomHighlight(), []);
 
@@ -115,7 +127,16 @@ export function CourseDetailView({
     setRevisedOnly(false);
     setClusterLimit(CLUSTER_PAGE_SIZE);
     setBankLimit(BANK_PAGE_SIZE);
+    setCopiedAiPrompt(false);
   }, [course.course_id, globalYear]);
+
+  useEffect(() => {
+    return () => {
+      if (aiCopyTimerRef.current !== null) {
+        window.clearTimeout(aiCopyTimerRef.current);
+      }
+    };
+  }, []);
 
   useEffect(() => {
     setInheritedQueryDismissed(false);
@@ -154,17 +175,25 @@ export function CourseDetailView({
     [yearEntries]
   );
 
+  const weightage = useMemo(
+    () => computeUnitWeightageForCourse(course, selectedYear),
+    [course, selectedYear]
+  );
+
   const unitStatByNumber = useMemo(() => {
-    const map = new Map<number, (typeof course.unit_stats)[number]>();
-    for (const stat of course.unit_stats) {
+    const map = new Map<number, UnitStat>();
+    for (const stat of weightage.units) {
       map.set(stat.unit_number, stat);
     }
     return map;
-  }, [course.unit_stats]);
+  }, [weightage.units]);
 
   const sortedUnits = useMemo(
-    () => [...course.unit_stats].sort((a, b) => b.marks_share_pct - a.marks_share_pct),
-    [course.unit_stats]
+    () =>
+      [...weightage.units].sort(
+        (a, b) => b.marks_share_pct - a.marks_share_pct || b.question_count - a.question_count
+      ),
+    [weightage.units]
   );
 
   const paperById = useMemo(() => {
@@ -176,7 +205,7 @@ export function CourseDetailView({
   }, [course.papers]);
 
   const questionById = useMemo(() => {
-    const map = new Map<string, (typeof course.questions)[number]>();
+    const map = new Map<string, ExtractedQuestion>();
     for (const q of course.questions) {
       map.set(q.question_id, q);
     }
@@ -271,8 +300,7 @@ export function CourseDetailView({
     [filteredQuestions, bankLimit]
   );
 
-  const activeHighlightQuery =
-    activeTab === "bank" ? effectiveBankQuery : globalQuery.trim();
+  const activeHighlightQuery = activeTab === "bank" ? effectiveBankQuery : globalQuery.trim();
 
   useEffect(() => {
     const el = studioBodyRef.current;
@@ -292,10 +320,18 @@ export function CourseDetailView({
   ]);
 
   const activePaper = filteredPapers[selectedPaperIdx] ?? filteredPapers[0] ?? null;
+  const latestScopedPaper = filteredPapers[0] ?? course.papers[0] ?? null;
   const syllabusUnits = course.syllabus?.units ?? [];
   const primaryCodes = course.course_codes.slice(0, 3);
   const extraCodes = course.course_codes.slice(3);
-  const topUnit = sortedUnits[0] ?? null;
+  const topUnit = sortedUnits[0] && sortedUnits[0].marks_share_pct > 0 ? sortedUnits[0] : null;
+  const branchLabel = formatCourseBranchLabel(course, "General");
+  const isLegacySyllabus =
+    (course.has_syllabus || Boolean(course.syllabus)) && course.syllabus_is_latest === false;
+  const coveragePctRounded = Number.isInteger(weightage.marksCoveragePct)
+    ? String(weightage.marksCoveragePct)
+    : weightage.marksCoveragePct.toFixed(1);
+  const isProxyWeightage = weightage.marksCoveragePct < 30;
   const peakYear = useMemo(() => {
     if (!yearEntries.length) return null;
     return [...yearEntries].sort((a, b) => b[1] - a[1] || b[0] - a[0])[0];
@@ -325,6 +361,18 @@ export function CourseDetailView({
     }
   };
 
+  const handleCopyAiPrompt = async () => {
+    const promptText = buildCourseAiPrompt(course);
+    const ok = await copyTextToClipboard(promptText);
+    if (ok) {
+      setCopiedAiPrompt(true);
+      if (aiCopyTimerRef.current !== null) {
+        window.clearTimeout(aiCopyTimerRef.current);
+      }
+      aiCopyTimerRef.current = window.setTimeout(() => setCopiedAiPrompt(false), 2400);
+    }
+  };
+
   const useFallbackMark = !customHighlightSupported && activeHighlightQuery.length >= 2;
 
   return (
@@ -333,10 +381,10 @@ export function CourseDetailView({
         <div className="hero-top">
           <div className="crumb">
             <span>{formatProgramLabel(course.program)}</span>
-            {course.branches.length > 0 && (
+            {(course.branches.length > 0 || course.is_legacy) && (
               <>
                 <span aria-hidden="true">/</span>
-                <span>{course.branches.join(" · ")}</span>
+                <span>{branchLabel}</span>
               </>
             )}
             {course.semesters.length > 0 && (
@@ -347,7 +395,8 @@ export function CourseDetailView({
             )}
             <span aria-hidden="true">/</span>
             <span className="tabular">
-              {plural(course.paper_count, "paper")} · {course.question_count.toLocaleString()} questions
+              {plural(course.paper_count, "paper")} · {course.question_count.toLocaleString()}{" "}
+              questions
             </span>
           </div>
 
@@ -361,6 +410,22 @@ export function CourseDetailView({
             >
               <span aria-hidden="true">{isPinned ? "★" : "☆"}</span>
               <span>{isPinned ? "Pinned" : "Pin"}</span>
+            </button>
+
+            <button
+              type="button"
+              className={`pill-btn ai-prompt-btn ${copiedAiPrompt ? "is-copied" : ""}`}
+              onClick={() => void handleCopyAiPrompt()}
+              title="Copy a structured AI study prompt with repo clone/star instructions and course data paths"
+            >
+              {copiedAiPrompt ? (
+                <span>✓ Prompt Copied!</span>
+              ) : (
+                <>
+                  <span aria-hidden="true">✨</span>
+                  <span>Ask AI</span>
+                </>
+              )}
             </button>
 
             <button
@@ -381,10 +446,25 @@ export function CourseDetailView({
               <span>Print Cheat-Sheet</span>
             </button>
 
-            <span className={`status-badge ${course.has_syllabus ? "status-badge--ok" : "status-badge--muted"}`}>
-              {course.has_syllabus
-                ? `✓ ${course.syllabus?.course_code || "Syllabus"} Mapped`
-                : "PYQ Archive"}
+            <span
+              className={`status-badge ${
+                isLegacySyllabus
+                  ? "status-badge--warn"
+                  : course.has_syllabus
+                    ? "status-badge--ok"
+                    : "status-badge--muted"
+              }`}
+              title={
+                isLegacySyllabus
+                  ? "Syllabus belongs to an earlier scheme and is excluded from the active current-scheme syllabus filter"
+                  : undefined
+              }
+            >
+              {isLegacySyllabus
+                ? "Legacy Syllabus"
+                : course.has_syllabus
+                  ? `✓ ${course.syllabus?.course_code || "Syllabus"} Mapped`
+                  : "PYQ Archive"}
             </span>
           </div>
         </div>
@@ -542,15 +622,45 @@ export function CourseDetailView({
 
         {activeTab === "prep" && (
           <>
-            {course.unit_stats.length > 0 ? (
+            {weightage.units.length > 0 ? (
               <div className="prep-top-grid">
                 <div className="section-panel">
                   <div className="panel-title-row">
-                    <h3 className="panel-heading">Unit Weightage Blueprint</h3>
-                    <span className="muted-text">Tap unit to practice</span>
+                    <div>
+                      <h3 className="panel-heading">
+                        {weightage.isFiltered
+                          ? `${selectedYear} Weightage Blueprint (${plural(weightage.paperCount, "paper")})`
+                          : "Unit Weightage Blueprint"}
+                      </h3>
+                      <div className="blueprint-sub-row">
+                        <span
+                          className={`coverage-pill tabular ${isProxyWeightage ? "coverage-pill--proxy" : ""}`}
+                          title={`Explicit marks extracted for ${coveragePctRounded}% of mapped questions`}
+                        >
+                          {isProxyWeightage
+                            ? `Question-count proxy (${coveragePctRounded}% marks)`
+                            : `Based on ${coveragePctRounded}% extracted marks`}
+                        </span>
+                        {isLegacySyllabus && (
+                          <span className="status-badge status-badge--warn">Legacy Syllabus</span>
+                        )}
+                      </div>
+                    </div>
+                    <div className="blueprint-actions">
+                      {weightage.isFiltered && (
+                        <button
+                          type="button"
+                          className="clear-btn"
+                          onClick={() => setSelectedYear("all")}
+                        >
+                          Reset year
+                        </button>
+                      )}
+                      <span className="muted-text">Tap unit to practice</span>
+                    </div>
                   </div>
                   <div className="unit-bars">
-                    {course.unit_stats.map((u) => (
+                    {weightage.units.map((u) => (
                       <button
                         key={u.unit_number}
                         type="button"
@@ -572,7 +682,9 @@ export function CourseDetailView({
                         <div className="meter-track">
                           <div
                             className={`meter-fill ${u.weightage_tier === "High" ? "meter-fill--high" : ""}`}
-                            style={{ width: `${Math.min(100, Math.max(4, u.marks_share_pct * 1.9))}%` }}
+                            style={{
+                              width: `${Math.min(100, Math.max(4, u.marks_share_pct * 1.9))}%`,
+                            }}
                           />
                         </div>
                       </button>
@@ -580,17 +692,30 @@ export function CourseDetailView({
                   </div>
                 </div>
 
-                <div className="section-panel" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+                <div
+                  className="section-panel"
+                  style={{ display: "flex", flexDirection: "column", gap: "12px" }}
+                >
                   <h3 className="panel-heading">Study Focus Radar</h3>
                   <div className="radar-stats">
-                    {topUnit && (
-                      <div className="radar-item">
-                        <div className="radar-label">Highest Weightage Unit</div>
-                        <div className="radar-val">
-                          Unit {topUnit.unit_number} ({topUnit.marks_share_pct.toFixed(1)}% of marks)
-                        </div>
+                    <div className="radar-item">
+                      <div className="radar-label">Highest Weightage Unit</div>
+                      <div className="radar-val">
+                        {topUnit
+                          ? `Unit ${topUnit.unit_number} (${topUnit.marks_share_pct.toFixed(1)}% of marks)`
+                          : weightage.isFiltered
+                            ? `No mapped marks in ${selectedYear}`
+                            : "Not available"}
                       </div>
-                    )}
+                    </div>
+                    <div className="radar-item">
+                      <div className="radar-label">Marks Coverage</div>
+                      <div className="radar-val tabular">
+                        {isProxyWeightage
+                          ? `Question-count proxy (${coveragePctRounded}%)`
+                          : `${coveragePctRounded}% extracted marks`}
+                      </div>
+                    </div>
                     {peakYear && (
                       <div className="radar-item">
                         <div className="radar-label">Peak Exam Volume</div>
@@ -601,10 +726,10 @@ export function CourseDetailView({
                     )}
                     <div className="radar-item">
                       <div className="radar-label">Cross-Branch Coverage</div>
-                      <div className="radar-val">{course.branches.join(" · ") || "General"}</div>
+                      <div className="radar-val">{branchLabel}</div>
                     </div>
                   </div>
-                  {course.papers.length > 0 && (
+                  {latestScopedPaper && (
                     <button
                       type="button"
                       className="cta-primary"
@@ -613,7 +738,7 @@ export function CourseDetailView({
                         onTabChange("papers");
                       }}
                     >
-                      Open Latest {course.papers[0].year || "Exam"} Paper →
+                      Open Latest {latestScopedPaper.year || "Exam"} Paper →
                     </button>
                   )}
                 </div>
@@ -654,7 +779,8 @@ export function CourseDetailView({
               </div>
               {filteredClusters.length === 0 ? (
                 <div className="section-panel muted-text">
-                  No multi-year repeat clusters match the current year selection. Check Question Papers or Question Bank.
+                  No multi-year repeat clusters match the current year selection. Check Question
+                  Papers or Question Bank.
                 </div>
               ) : (
                 <>
@@ -663,7 +789,9 @@ export function CourseDetailView({
                       <article key={cluster.cluster_id} className="q-card">
                         <div className="q-meta">
                           <div className="q-tags">
-                            <span className="repeat-pill tabular">Asked {cluster.repeat_count}×</span>
+                            <span className="repeat-pill tabular">
+                              Asked {cluster.repeat_count}×
+                            </span>
                             {cluster.unit_number !== null && (
                               <span className="soft-pill">Unit {cluster.unit_number}</span>
                             )}
@@ -728,8 +856,12 @@ export function CourseDetailView({
                         className="pill-btn"
                         onClick={() => setClusterLimit((n) => n + CLUSTER_PAGE_SIZE)}
                       >
-                        Show {Math.min(CLUSTER_PAGE_SIZE, filteredClusters.length - visibleClusters.length)} more (
-                        {filteredClusters.length - visibleClusters.length} left)
+                        Show{" "}
+                        {Math.min(
+                          CLUSTER_PAGE_SIZE,
+                          filteredClusters.length - visibleClusters.length
+                        )}{" "}
+                        more ({filteredClusters.length - visibleClusters.length} left)
                       </button>
                       <button
                         type="button"
@@ -748,7 +880,8 @@ export function CourseDetailView({
 
         {activeTab === "papers" && (
           <>
-            {(paperFilterOptions.examTypes.length > 1 || paperFilterOptions.sessions.length > 1) && (
+            {(paperFilterOptions.examTypes.length > 1 ||
+              paperFilterOptions.sessions.length > 1) && (
               <div className="bank-toolbar" style={{ marginBottom: "-6px" }}>
                 {paperFilterOptions.examTypes.length > 1 && (
                   <select
@@ -810,7 +943,23 @@ export function CourseDetailView({
                           <span className="paper-session-title tabular">
                             {paper.year || "Year N/A"} {paper.session} · {paper.exam_type}
                           </span>
-                          {paper.course_code && <span className="code-tag">{paper.course_code}</span>}
+                          <div className="paper-badges-row">
+                            {isOcrUnavailablePaper(paper) && (
+                              <span
+                                className="warn-pill"
+                                title={
+                                  paper.ocr_engine
+                                    ? `OCR status: ${paper.ocr_engine}`
+                                    : "Low OCR confidence — scan may not be searchable"
+                                }
+                              >
+                                OCR unavailable / non-searchable scan
+                              </span>
+                            )}
+                            {paper.course_code && (
+                              <span className="code-tag">{paper.course_code}</span>
+                            )}
+                          </div>
                         </div>
                         <div className="muted-text tabular">
                           {[
@@ -825,7 +974,10 @@ export function CourseDetailView({
                             .join(" · ")}
                         </div>
                         {paper.asset_filename && (
-                          <div className="muted-text mono" style={{ fontSize: "12px", overflowWrap: "anywhere" }}>
+                          <div
+                            className="muted-text mono"
+                            style={{ fontSize: "12px", overflowWrap: "anywhere" }}
+                          >
                             {paper.asset_filename}
                           </div>
                         )}
@@ -881,7 +1033,11 @@ export function CourseDetailView({
                 </div>
 
                 {activePaper && (
-                  <aside ref={ocrSheetRef} className="ocr-sheet" aria-label="OCR Exam Paper Preview">
+                  <aside
+                    ref={ocrSheetRef}
+                    className="ocr-sheet"
+                    aria-label="OCR Exam Paper Preview"
+                  >
                     <div className="ocr-sheet-head">
                       <div>
                         <strong className="mono">
@@ -889,6 +1045,11 @@ export function CourseDetailView({
                             .filter(Boolean)
                             .join(" · ")}
                         </strong>
+                        {isOcrUnavailablePaper(activePaper) && (
+                          <div style={{ marginTop: "4px" }}>
+                            <span className="warn-pill">OCR unavailable / non-searchable scan</span>
+                          </div>
+                        )}
                         {activePaper.full_text_excerpt.length >= 3990 && (
                           <div className="muted-text" style={{ marginTop: "2px" }}>
                             Excerpt (first 4,000 chars) — open PDF for complete paper
@@ -926,15 +1087,29 @@ export function CourseDetailView({
           <>
             {syllabusUnits.length === 0 ? (
               <div className="section-panel muted-text">
-                No structured syllabus PDF matched {course.course_name}. Use <strong>Exam Prep</strong> or{" "}
-                <strong>Question Papers</strong> to review exam patterns.
+                No structured syllabus PDF matched {course.course_name}. Use{" "}
+                <strong>Exam Prep</strong> or <strong>Question Papers</strong> to review exam
+                patterns.
               </div>
             ) : (
               <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+                {isLegacySyllabus && (
+                  <div className="section-panel legacy-syllabus-card">
+                    <span className="status-badge status-badge--warn">Legacy Syllabus</span>
+                    <span className="muted-text">
+                      Mapped to an earlier academic scheme and excluded from the active
+                      current-scheme syllabus filter.
+                    </span>
+                  </div>
+                )}
                 {syllabusUnits.map((unit) => {
                   const stat = unitStatByNumber.get(unit.unit_number);
                   return (
-                    <details key={unit.unit_number} className="syl-card" open={unit.unit_number <= 2}>
+                    <details
+                      key={unit.unit_number}
+                      className="syl-card"
+                      open={unit.unit_number <= 2}
+                    >
                       <summary>
                         <span>
                           Unit {unit.unit_number}:{" "}
@@ -1009,7 +1184,7 @@ export function CourseDetailView({
                 placeholder={`Filter ${course.question_count.toLocaleString()} extracted questions...`}
               />
 
-              {course.unit_stats.length > 0 && (
+              {weightage.units.length > 0 && (
                 <select
                   aria-label="Filter by syllabus unit"
                   className="field-select"
@@ -1018,7 +1193,7 @@ export function CourseDetailView({
                   onChange={(e) => onUnitChange(e.target.value)}
                 >
                   <option value="all">All Units</option>
-                  {course.unit_stats.map((u) => (
+                  {weightage.units.map((u) => (
                     <option key={u.unit_number} value={String(u.unit_number)}>
                       Unit {u.unit_number} ({u.weightage_tier})
                     </option>
@@ -1203,8 +1378,9 @@ export function CourseDetailView({
                   className="pill-btn"
                   onClick={() => setBankLimit((n) => n + BANK_PAGE_SIZE)}
                 >
-                  Show {Math.min(BANK_PAGE_SIZE, filteredQuestions.length - visibleQuestions.length)} more (
-                  {filteredQuestions.length - visibleQuestions.length} left)
+                  Show{" "}
+                  {Math.min(BANK_PAGE_SIZE, filteredQuestions.length - visibleQuestions.length)}{" "}
+                  more ({filteredQuestions.length - visibleQuestions.length} left)
                 </button>
                 <button
                   type="button"

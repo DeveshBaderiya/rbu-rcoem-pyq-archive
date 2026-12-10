@@ -1,9 +1,14 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-FM9vmlRaZ7xW+4NDFVHRfTAGYFUHws/A/rfixsGYYiU='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data: blob:; worker-src 'self' blob: data:; child-src 'self' blob:; frame-src 'self' blob: https://*.workers.dev https://github.com https://*.githubusercontent.com; connect-src 'self' blob: data: https://api.github.com https://github.com https://gist.github.com https://*.githubusercontent.com https://*.workers.dev; media-src 'none'; form-action 'self'"
+    />
+    <!-- prettier-ignore -->
     <script>
       try {
         const saved = localStorage.getItem("color-scheme");
@@ -18,7 +23,7 @@
     <link rel="preload" href="%BASE_URL%data/catalog.json" as="fetch" crossorigin />
     <meta
       name="description"
-      content="Search 12,742 OCR-enabled previous year question papers (2011–2026) and 216,563 extracted questions for Ramdeobaba University (RBU) &amp; RCOEM Nagpur with syllabus unit weightage and repeated question analytics."
+      content="Search __TOTAL_PAPERS__ OCR-enabled previous year question papers (2011–2026) and __TOTAL_QUESTIONS__ extracted questions across __TOTAL_COURSES__ courses for Ramdeobaba University (RBU) &amp; RCOEM Nagpur with syllabus unit weightage and repeated question analytics."
     />
     <meta
       name="keywords"
@@ -27,26 +32,35 @@
     <link rel="canonical" href="https://deveshbaderiya.github.io/projects/1249/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="RBU &amp; RCOEM PYQ Archive" />
-    <meta property="og:title" content="RBU &amp; RCOEM PYQ Archive — Searchable Papers &amp; Syllabus Insights" />
+    <meta
+      property="og:title"
+      content="RBU &amp; RCOEM PYQ Archive — Searchable Papers &amp; Syllabus Insights"
+    />
     <meta
       property="og:description"
-      content="12,742 OCR-searchable PYQ PDFs, 216,563 extracted questions, syllabus topic filters, and unit weightage insights across B.E/B.Tech, M.Tech, MBA, MCA, BCA, and BBA."
+      content="__TOTAL_PAPERS__ OCR-searchable PYQ PDFs, __TOTAL_QUESTIONS__ extracted questions across __TOTAL_COURSES__ courses, syllabus topic filters, and unit weightage insights across B.E/B.Tech, M.Tech, MBA, MCA, BCA, and BBA."
     />
     <meta property="og:url" content="https://deveshbaderiya.github.io/projects/1249/" />
-    <meta property="og:image" content="https://deveshbaderiya.github.io/projects/1249/og-preview.png" />
+    <meta
+      property="og:image"
+      content="https://deveshbaderiya.github.io/projects/1249/og-preview.png"
+    />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta
       property="og:image:alt"
-      content="RBU &amp; RCOEM PYQ Archive — 12,742 OCR exam PDFs, 216,563 extracted questions, and syllabus unit weightage insights"
+      content="RBU &amp; RCOEM PYQ Archive — __TOTAL_PAPERS__ OCR exam PDFs, __TOTAL_QUESTIONS__ extracted questions, and syllabus unit weightage insights"
     />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="RBU &amp; RCOEM PYQ Archive — Searchable Exam Papers" />
     <meta
       name="twitter:description"
-      content="Search 12,742 OCR exam PDFs, syllabus unit weightage &amp; repeated questions for RBU &amp; RCOEM Nagpur."
+      content="Search __TOTAL_PAPERS__ OCR exam PDFs, syllabus unit weightage &amp; repeated questions for RBU &amp; RCOEM Nagpur."
     />
-    <meta name="twitter:image" content="https://deveshbaderiya.github.io/projects/1249/og-preview.png" />
+    <meta
+      name="twitter:image"
+      content="https://deveshbaderiya.github.io/projects/1249/og-preview.png"
+    />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -54,7 +68,7 @@
           {
             "@type": "Dataset",
             "name": "RBU & RCOEM PYQ Archive — Searchable Exam Papers",
-            "description": "Searchable repository of 12,742 OCR-processed university previous year question papers (2011-2026) and 216,563 extracted exam questions mapped against official syllabi.",
+            "description": "Searchable repository of __TOTAL_PAPERS__ OCR-processed university previous year question papers (2011-2026) and __TOTAL_QUESTIONS__ extracted exam questions across __TOTAL_COURSES__ courses mapped against official syllabi.",
             "url": "https://deveshbaderiya.github.io/projects/1249/",
             "sameAs": "https://github.com/DeveshBaderiya/rbu-rcoem-pyq-archive",
             "creator": {
@@ -79,7 +93,7 @@
                 "name": "Which university question papers are indexed in RBU & RCOEM PYQ Archive?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "The archive indexes 12,742 previous year question papers (2011-2026) from Ramdeobaba University (RBU), Nagpur and RCOEM across B.E/B.Tech (CSE, ECS, ECE, EE, CE, ME, RAI, First Year, Legacy), M.Tech, MBA, MBA Integrated, MCA, BCA, and BBA."
+                  "text": "The archive indexes __TOTAL_PAPERS__ previous year question papers (2011-2026) across __TOTAL_COURSES__ courses from Ramdeobaba University (RBU), Nagpur and RCOEM across B.E/B.Tech (CSE, ECS, ECE, EE, CE, ME, RAI, First Year, Legacy), M.Tech, MBA, MBA Integrated, MCA, BCA, and BBA."
                 }
               },
               {
@@ -87,7 +101,7 @@
                 "name": "Are scanned question paper PDFs searchable with Ctrl+F?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes. Scanned PDFs are processed with OCRmyPDF and Tesseract to embed a selectable Ctrl+F text layer inside every PDF, while all 216,563 extracted questions are searchable client-side via Pagefind."
+                  "text": "Yes. Scanned PDFs are processed with OCRmyPDF and Tesseract to embed a selectable Ctrl+F text layer inside every PDF, while all __TOTAL_QUESTIONS__ extracted questions are searchable client-side via Pagefind."
                 }
               },
               {
@@ -95,7 +109,7 @@
                 "name": "How are syllabus unit weightage and repeated questions calculated?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Extracted questions are mapped against 53 parsed RBU and RCOEM official syllabus PDFs using semantic embeddings and BM25 ranking to compute unit weightage tiers and recurring question clusters."
+                  "text": "Extracted questions are mapped against __SYLLABI_COUNT__ parsed RBU and RCOEM official syllabus PDFs using semantic embeddings and BM25 ranking to compute unit weightage tiers and recurring question clusters."
                 }
               }
             ]
@@ -106,15 +120,38 @@
   </head>
   <body>
     <div id="root">
-      <div style="max-width: 720px; margin: 48px auto; padding: 20px; font-family: system-ui, -apple-system, sans-serif; opacity: 0.8;">
-        <p style="margin: 0; font-weight: 600;">RBU &amp; RCOEM PYQ Archive</p>
-        <p style="margin: 6px 0 0; font-size: 14px;">Loading searchable exam papers, syllabus unit weightage, and repeated questions…</p>
+      <div
+        style="
+          max-width: 720px;
+          margin: 48px auto;
+          padding: 20px;
+          font-family:
+            system-ui,
+            -apple-system,
+            sans-serif;
+          opacity: 0.8;
+        "
+      >
+        <p style="margin: 0; font-weight: 600">RBU &amp; RCOEM PYQ Archive</p>
+        <p style="margin: 6px 0 0; font-size: 14px">
+          Loading searchable exam papers, syllabus unit weightage, and repeated questions…
+        </p>
       </div>
     </div>
     <noscript>
-      <div style="max-width: 680px; margin: 40px auto; padding: 20px; font-family: system-ui, sans-serif;">
+      <div
+        style="
+          max-width: 680px;
+          margin: 40px auto;
+          padding: 20px;
+          font-family: system-ui, sans-serif;
+        "
+      >
         <h1>RBU &amp; RCOEM PYQ Archive</h1>
-        <p>JavaScript is required to search courses, browse unit weightage analytics, and view OCR question papers.</p>
+        <p>
+          JavaScript is required to search courses, browse unit weightage analytics, and view OCR
+          question papers.
+        </p>
       </div>
     </noscript>
     <script type="module" src="/src/main.tsx"></script>

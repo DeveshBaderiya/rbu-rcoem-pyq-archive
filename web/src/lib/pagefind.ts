@@ -112,7 +112,7 @@ export async function searchPagefind(
   if (q.length < 2) return null;
 
   let pf: PagefindModule | null;
-  let filterKeys = cachedFilterKeys;
+  let filterKeys: Set<string> | null;
 
   if (customLoader) {
     pf = await customLoader();

@@ -13,15 +13,19 @@ export interface CatalogCourseSummary {
   course_name: string;
   program: string;
   branches: string[];
+  is_legacy?: boolean;
+  origin_branches?: string[];
   semesters: number[];
   course_codes: string[];
   years: number[];
   paper_count: number;
   question_count: number;
   has_syllabus: boolean;
+  syllabus_is_latest?: boolean;
   high_weightage_units: number[];
   repeated_cluster_count: number;
   topics: string[];
+  marks_coverage_pct?: number;
 }
 
 export interface CatalogIndex {
@@ -50,6 +54,7 @@ export interface UnitStat {
   papers_appeared: number;
   papers_appeared_pct: number;
   weightage_tier: "High" | "Medium" | "Standard";
+  marks_coverage_pct?: number;
 }
 
 export interface RepeatedCluster {
@@ -80,6 +85,7 @@ export interface PaperRecord {
   pages: number;
   chars_per_page: number;
   low_confidence: boolean;
+  ocr_engine?: string;
   full_text_excerpt: string;
   question_count: number;
 }

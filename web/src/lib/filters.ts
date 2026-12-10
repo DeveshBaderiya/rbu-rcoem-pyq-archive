@@ -1,11 +1,247 @@
+import { formatProgramLabel } from "./config";
 import type { PagefindHit } from "./pagefind";
 import type {
   CatalogCourseSummary,
   CourseDetail,
   ExtractedQuestion,
   PaperRecord,
+  UnitStat,
 } from "./types";
 import type { SortMode } from "./urlState";
+
+const VALID_OCR_ENGINES = new Set(["existing-text", "ocrmypdf"]);
+
+const PURE_INSTRUCTION_Q_RE = new RegExp(
+  [
+    "\\ball\\s+questions\\s+(?:are\\s+compulsory|carry\\s+(?:equal\\s+)?marks)\\b",
+    "\\b(?:due\\s+)?credit\\s+will\\s+be\\s+given\\s+to\\s+neatness\\b",
+    "\\bassume\\s+suitable\\s+data\\b",
+    "\\bdraw\\s+neat\\s+(?:sketches|diagrams|figures|arduino\\s+sketches)\\b",
+    "\\b(?:illustrate|tilustrate)\\s+(?:your\\s+)?answers\\b",
+    "\\bfigures\\s+to\\s+the\\s+right\\s+indicate\\b",
+    "\\bquestions?\\s+carry\\s+marks\\s+as\\s+indicated\\b",
+    "\\buse\\s+of\\s+(?:non-?programmable\\s+)?(?:scientific\\s+)?calculator\\s+is\\s+permitted\\b",
+    "\\bmobile\\s+phones?\\s+(?:is|are)\\s+(?:strictly\\s+)?prohibited\\b",
+    "\\binstructions\\s+to\\s+candidates\\b",
+    "\\bgive\\s+proper\\s+justification\\s+citing\\s+examples\\b",
+    "\\b(?:attempt|answer|solve)\\s+(?:any\\s+)?(?:one|two|three|four|five|six|seven|eight|\\d+)\\s+(?:questions?|of\\s+the\\s+following)\\b(?:\\s*[:.\\-]*\\s*\\d*\\s*)?$",
+    "^(?:[a-d]\\s*[.)]\\s*)?(?:all|none)\\s+of\\s+the\\s+(?:above|mentioned)\\.?$",
+  ].join("|"),
+  "i"
+);
+
+const STEM_ONLY_HEADER_RE =
+  /^(?:\(?\d{1,2}[.)]?\)?\s*)?(?:(?:[a-h]\s*\)|\([a-h]\))\s*)?(?:(?:attempt|answer|solve)\s+(?:any\s+)?(?:one|two|three|four|five|six|seven|eight|\d+)?\s*(?:of\s+the\s+following\s+)?(?:questions?|of\s+the\s+following)?|write\s+short\s+notes?\s+on(?:\s+(?:any\s+)?(?:one|two|three|\d+|the\s+following))?)\s*(?:\(\s*any\s+(?:one|two|three|four|\d+)\s*\))?\s*[.:;\-\s]*\d*\s*$/i;
+
+export function isBoilerplateQuestionText(text: string): boolean {
+  const clean = (text || "")
+    .replace(/[\u2013\u2014]/g, "-")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (!clean) return true;
+  if (PURE_INSTRUCTION_Q_RE.test(clean) && clean.length < 260) return true;
+  if (STEM_ONLY_HEADER_RE.test(clean)) return true;
+  return false;
+}
+
+export function isLegacyCourse(
+  course: Pick<CatalogCourseSummary, "branches" | "is_legacy">
+): boolean {
+  return Boolean(course.is_legacy || course.branches.includes("Legacy"));
+}
+
+export function getOriginBranches(course: Pick<CatalogCourseSummary, "origin_branches">): string[] {
+  return (course.origin_branches ?? [])
+    .map((b) => b.trim())
+    .filter((b) => Boolean(b) && b !== "Legacy");
+}
+
+export function formatCourseBranchLabel(
+  course: Pick<CatalogCourseSummary, "branches" | "is_legacy" | "origin_branches" | "program">,
+  fallback = ""
+): string {
+  if (isLegacyCourse(course)) {
+    const origins = getOriginBranches(course);
+    return origins.length > 0 ? `Legacy · ${origins.join(", ")}` : "Legacy";
+  }
+  if (course.branches.length > 0) {
+    return course.branches.join(" · ");
+  }
+  return fallback || formatProgramLabel(course.program);
+}
+
+export function isOcrUnavailablePaper(
+  paper: Pick<PaperRecord, "low_confidence" | "ocr_engine">
+): boolean {
+  if (paper.low_confidence) return true;
+  const engine = (paper.ocr_engine || "").trim();
+  return Boolean(engine && !VALID_OCR_ENGINES.has(engine));
+}
+
+export interface CourseUnitWeightageResult {
+  units: UnitStat[];
+  marksCoveragePct: number;
+  paperCount: number;
+  questionCount: number;
+  isFiltered: boolean;
+}
+
+export function computeUnitWeightageForCourse(
+  course: CourseDetail,
+  selectedYear: string
+): CourseUnitWeightageResult {
+  if (!selectedYear || selectedYear === "all") {
+    const nonBoilerplateQuestions = course.questions.filter(
+      (q) => !isBoilerplateQuestionText(q.text)
+    );
+    const questionCount =
+      course.questions.length > 0 ? nonBoilerplateQuestions.length : course.question_count;
+    const paperCount = course.papers.length || course.paper_count;
+
+    let marksCoveragePct: number;
+    if (typeof course.marks_coverage_pct === "number") {
+      marksCoveragePct = course.marks_coverage_pct;
+    } else {
+      const mapped = nonBoilerplateQuestions.filter(
+        (q) => q.unit_number !== null && q.unit_number !== undefined
+      );
+      if (mapped.length > 0) {
+        const knownCount = mapped.filter((q) => q.marks !== null && q.marks !== undefined).length;
+        marksCoveragePct = Math.round((knownCount / mapped.length) * 1000) / 10;
+      } else {
+        let weightedSum = 0;
+        let weightTotal = 0;
+        for (const stat of course.unit_stats) {
+          if (typeof stat.marks_coverage_pct === "number" && stat.question_count > 0) {
+            weightedSum += stat.marks_coverage_pct * stat.question_count;
+            weightTotal += stat.question_count;
+          }
+        }
+        marksCoveragePct = weightTotal > 0 ? Math.round((weightedSum / weightTotal) * 10) / 10 : 0;
+      }
+    }
+
+    return {
+      units: course.unit_stats,
+      marksCoveragePct,
+      paperCount,
+      questionCount,
+      isFiltered: false,
+    };
+  }
+
+  const targetYear = Number(selectedYear);
+  if (!Number.isFinite(targetYear)) {
+    return {
+      units: [],
+      marksCoveragePct: 0,
+      paperCount: 0,
+      questionCount: 0,
+      isFiltered: true,
+    };
+  }
+
+  const yearPapers = course.papers.filter((p) => p.year === targetYear);
+  const yearQuestions = course.questions.filter(
+    (q) => q.year === targetYear && !isBoilerplateQuestionText(q.text)
+  );
+
+  const paperIds = new Set<string>(yearPapers.map((p) => p.paper_id));
+  if (paperIds.size === 0) {
+    for (const q of yearQuestions) {
+      paperIds.add(q.paper_id);
+    }
+  }
+  const paperCount = paperIds.size;
+
+  const unitTitles = new Map<number, string>();
+  for (const unit of course.syllabus?.units ?? []) {
+    unitTitles.set(unit.unit_number, unit.title);
+  }
+  for (const stat of course.unit_stats) {
+    if (!unitTitles.has(stat.unit_number)) {
+      unitTitles.set(stat.unit_number, stat.unit_title);
+    }
+  }
+
+  const unitMarks = new Map<number, number>();
+  const unitQCount = new Map<number, number>();
+  const unitPapers = new Map<number, Set<string>>();
+  const unitKnownMarksCount = new Map<number, number>();
+
+  let totalMappedMarks = 0;
+  let mappedQCount = 0;
+  let mappedKnownMarksCount = 0;
+
+  for (const q of yearQuestions) {
+    if (q.unit_number === null || q.unit_number === undefined) continue;
+    const uNum = q.unit_number;
+    const pts = q.marks !== null && q.marks !== undefined ? q.marks : 5.0;
+    totalMappedMarks += pts;
+    mappedQCount += 1;
+
+    unitMarks.set(uNum, (unitMarks.get(uNum) ?? 0) + pts);
+    unitQCount.set(uNum, (unitQCount.get(uNum) ?? 0) + 1);
+    if (!unitPapers.has(uNum)) unitPapers.set(uNum, new Set());
+    unitPapers.get(uNum)!.add(q.paper_id);
+
+    if (q.marks !== null && q.marks !== undefined) {
+      mappedKnownMarksCount += 1;
+      unitKnownMarksCount.set(uNum, (unitKnownMarksCount.get(uNum) ?? 0) + 1);
+    }
+    if (q.unit_title && !unitTitles.has(uNum)) {
+      unitTitles.set(uNum, q.unit_title);
+    }
+  }
+
+  const unitNums = Array.from(new Set([...unitTitles.keys(), ...unitMarks.keys()])).sort(
+    (a, b) => a - b
+  );
+  const unitCount = unitNums.length;
+
+  const units: UnitStat[] = unitNums.map((uNum) => {
+    const marksSum = unitMarks.get(uNum) ?? 0;
+    const share = totalMappedMarks > 0 ? marksSum / totalMappedMarks : 0;
+    const qCount = unitQCount.get(uNum) ?? 0;
+    const lift = unitCount > 0 ? share * unitCount : 0;
+
+    let weightageTier: UnitStat["weightage_tier"] = "Standard";
+    if (lift >= 1.25 && (unitCount <= 1 || qCount >= 2)) {
+      weightageTier = "High";
+    } else if (lift >= 0.9) {
+      weightageTier = "Medium";
+    }
+
+    const papersAppeared = unitPapers.get(uNum)?.size ?? 0;
+    const papersAppearedPct =
+      paperCount > 0 ? Math.round((papersAppeared / paperCount) * 1000) / 10 : 0;
+    const unitCoveragePct =
+      qCount > 0 ? Math.round(((unitKnownMarksCount.get(uNum) ?? 0) / qCount) * 1000) / 10 : 0;
+
+    return {
+      unit_number: uNum,
+      unit_title: unitTitles.get(uNum) || `Unit ${uNum}`,
+      total_marks: Math.round(marksSum * 10) / 10,
+      marks_share_pct: Math.round(share * 1000) / 10,
+      question_count: qCount,
+      papers_appeared: papersAppeared,
+      papers_appeared_pct: papersAppearedPct,
+      weightage_tier: weightageTier,
+      marks_coverage_pct: unitCoveragePct,
+    };
+  });
+
+  const marksCoveragePct =
+    mappedQCount > 0 ? Math.round((mappedKnownMarksCount / mappedQCount) * 1000) / 10 : 0;
+
+  return {
+    units,
+    marksCoveragePct,
+    paperCount,
+    questionCount: yearQuestions.length,
+    isFiltered: true,
+  };
+}
 
 export function rehydrateCourseDetail(course: CourseDetail): CourseDetail {
   const questions: ExtractedQuestion[] = course.questions.map((q) =>
@@ -15,11 +251,7 @@ export function rehydrateCourseDetail(course: CourseDetail): CourseDetail {
 }
 
 export function tokenizeSearchQuery(query: string): string[] {
-  return query
-    .trim()
-    .toLowerCase()
-    .split(/\s+/)
-    .filter(Boolean);
+  return query.trim().toLowerCase().split(/\s+/).filter(Boolean);
 }
 
 export function matchesAllTokens(haystack: string, tokens: string[]): boolean {
@@ -30,14 +262,20 @@ export function matchesAllTokens(haystack: string, tokens: string[]): boolean {
 
 export function isCourseIdentifierQuery(
   query: string,
-  course: Pick<CatalogCourseSummary, "course_name" | "course_codes" | "branches">
+  course: Pick<
+    CatalogCourseSummary,
+    "course_name" | "course_codes" | "branches" | "origin_branches"
+  >
 ): boolean {
   const trimmed = query.trim().toLowerCase();
   if (trimmed.length < 2) return false;
   const compact = trimmed.replace(/[\s-]+/g, "");
 
   for (const code of course.course_codes) {
-    const codeNorm = code.trim().toLowerCase().replace(/[\s-]+/g, "");
+    const codeNorm = code
+      .trim()
+      .toLowerCase()
+      .replace(/[\s-]+/g, "");
     if (!codeNorm) continue;
     if (codeNorm === compact || codeNorm.includes(compact) || compact.includes(codeNorm)) {
       return true;
@@ -49,7 +287,10 @@ export function isCourseIdentifierQuery(
     return true;
   }
 
-  return course.branches.some((b) => b.toLowerCase() === trimmed);
+  return (
+    course.branches.some((b) => b.toLowerCase() === trimmed) ||
+    (course.origin_branches ?? []).some((b) => b.toLowerCase() === trimmed)
+  );
 }
 
 export interface ExcerptSegment {
@@ -68,10 +309,7 @@ const ENTITY_MAP: Record<string, string> = {
 };
 
 function decodeBasicEntities(input: string): string {
-  return input.replace(
-    /&(?:amp|lt|gt|quot|#39|#x27|nbsp);/g,
-    (m) => ENTITY_MAP[m] ?? m
-  );
+  return input.replace(/&(?:amp|lt|gt|quot|#39|#x27|nbsp);/g, (m) => ENTITY_MAP[m] ?? m);
 }
 
 export function parsePagefindExcerpt(excerpt: string): ExcerptSegment[] {
@@ -131,10 +369,7 @@ function getCourseRelevanceTier(
   ) {
     return 0;
   }
-  if (
-    nameLower.startsWith(qLower) ||
-    codesLower.some((code) => code.includes(qLower))
-  ) {
+  if (nameLower.startsWith(qLower) || codesLower.some((code) => code.includes(qLower))) {
     return 1;
   }
   if (matchesAllTokens(nameLower, tokens)) {
@@ -174,7 +409,13 @@ export function filterAndSortCourses(input: CourseFilterInput): CatalogCourseSum
 
   const list = courses.filter((c) => {
     if (program !== "all" && c.program !== program) return false;
-    if (branch !== "all" && !c.branches.includes(branch)) return false;
+    if (
+      branch !== "all" &&
+      !c.branches.includes(branch) &&
+      !(branch === "Legacy" && isLegacyCourse(c))
+    ) {
+      return false;
+    }
     if (semester !== "all" && !c.semesters.includes(Number(semester))) return false;
     if (year !== "all" && !c.years.includes(Number(year))) return false;
     if (onlyWithSyllabus && !c.has_syllabus) return false;
@@ -184,7 +425,8 @@ export function filterAndSortCourses(input: CourseFilterInput): CatalogCourseSum
 
     if (qLower.length >= 2) {
       if (rankMap.has(c.course_id)) return true;
-      const metaHay = `${c.course_name} ${c.course_codes.join(" ")} ${c.topics.join(" ")} ${c.branches.join(" ")}`;
+      const originBranches = (c.origin_branches ?? []).join(" ");
+      const metaHay = `${c.course_name} ${c.course_codes.join(" ")} ${c.topics.join(" ")} ${c.branches.join(" ")} ${originBranches}`;
       return matchesAllTokens(metaHay, tokens);
     }
     return true;
