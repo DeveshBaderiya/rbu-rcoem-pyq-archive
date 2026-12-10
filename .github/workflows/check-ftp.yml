@@ -10,18 +10,17 @@ concurrency:
   group: check-ftp-sync
   cancel-in-progress: false
 
-permissions:
-  contents: read
-  actions: write
-  issues: write
-
 jobs:
   check-and-notify:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    permissions:
+      contents: read
+      actions: write
+      issues: write
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
           cache: "pip"
@@ -31,7 +30,7 @@ jobs:
       - name: Check FTP diff and update status Gist
         id: ftp
         env:
-          FTP_HOST: ${{ vars.FTP_HOST || '103.220.82.76' }}
+          FTP_HOST: ${{ vars.FTP_HOST }}
           FTP_FALLBACK_HOST: ""
           FTP_STATUS_GIST_ID: ${{ vars.FTP_STATUS_GIST_ID }}
           GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
@@ -39,14 +38,42 @@ jobs:
           pyq check-ftp --status-out state/ftp-diff.json
           python - << 'EOF'
           import json, os
+          from pathlib import Path
+          from pyq_pipeline.config import PipelineConfig
+          from pyq_pipeline.ftp_crawler import load_manifest
+
+          cfg = PipelineConfig(repo_root=Path("."))
+          manifest = load_manifest(cfg.manifest_dir, cfg.manifest_path)
+          total_records = len(manifest.get("records", {}))
           data = json.load(open("state/ftp-diff.json"))["status"]
+          removed_count = int(data.get("removed_count", 0))
+          threshold = max(100, int(0.05 * total_records))
+          mass_removal = bool(data.get("accessible")) and removed_count > threshold
           with open(os.environ["GITHUB_OUTPUT"], "a") as out:
               out.write(f"changed={str(data['changed']).lower()}\n")
               out.write(f"diff_hash={data['diff_hash']}\n")
+              out.write(f"removed_count={removed_count}\n")
+              out.write(f"total_records={total_records}\n")
+              out.write(f"threshold={threshold}\n")
+              out.write(f"mass_removal={str(mass_removal).lower()}\n")
           EOF
         shell: bash
+      - name: Warn on mass FTP removal without deleting manifest records
+        if: steps.ftp.outputs.changed == 'true' && steps.ftp.outputs.mass_removal == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REMOVED_COUNT: ${{ steps.ftp.outputs.removed_count }}
+          TOTAL_RECORDS: ${{ steps.ftp.outputs.total_records }}
+          THRESHOLD: ${{ steps.ftp.outputs.threshold }}
+          DIFF_HASH: ${{ steps.ftp.outputs.diff_hash }}
+        run: |
+          echo "Mass-removal circuit breaker triggered: ${REMOVED_COUNT} missing (> threshold ${THRESHOLD} of ${TOTAL_RECORDS} manifest records)."
+          gh issue create \
+            --repo "${{ github.repository }}" \
+            --title "[PYQ Watcher WARNING] Mass FTP removal detected (${REMOVED_COUNT}/${TOTAL_RECORDS}) — auto-ingest paused" \
+            --body "Mass FTP removal circuit breaker triggered (\`${REMOVED_COUNT}\` missing files > \`${THRESHOLD}\` threshold out of \`${TOTAL_RECORDS}\` archived records; diff_hash \`${DIFF_HASH}\`). The campus FTP tree appears partial or renamed. **All existing manifest records and Release PDFs remain preserved**, and \`ingest-new.yml\` was skipped."
       - name: Notify owner on change (zero-password GitHub Issue or optional SMTP)
-        if: steps.ftp.outputs.changed == 'true'
+        if: steps.ftp.outputs.changed == 'true' && steps.ftp.outputs.mass_removal != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
@@ -58,7 +85,7 @@ jobs:
         run: |
           pyq notify --diff-file state/ftp-diff.json --site-url "https://deveshbaderiya.github.io/projects/1249/"
       - name: Trigger auto-ingest workflow
-        if: steps.ftp.outputs.changed == 'true' && vars.AUTO_INGEST != 'false'
+        if: steps.ftp.outputs.changed == 'true' && steps.ftp.outputs.mass_removal != 'true' && vars.AUTO_INGEST != 'false'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

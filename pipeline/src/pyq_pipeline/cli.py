@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import gzip
+import inspect
 import json
 import os
 import shlex
@@ -207,6 +208,7 @@ def cmd_sync_shard(args: argparse.Namespace, config: PipelineConfig) -> int:
         if (
             prev is None
             or prev.get("error")
+            or _ocr_error_reason(str(prev.get("ocr_engine") or ""))
             or int(prev.get("size", -1)) != entry.size
             or prev.get("mtime_str") != entry.mtime_str
         ):
@@ -259,7 +261,11 @@ def cmd_sync_shard(args: argparse.Namespace, config: PipelineConfig) -> int:
 
                         # Reuse existing asset slot only when replacing the exact same FTP file's unchanged slot
                         reused_slot = False
-                        if prev and not prev.get("error"):
+                        if (
+                            prev
+                            and not prev.get("error")
+                            and not _ocr_error_reason(str(prev.get("ocr_engine") or ""))
+                        ):
                             prev_tag, prev_asset = parse_release_url(prev.get("release_url"))
                             prev_meta = prev.get("metadata") or {}
                             prev_tag = prev_tag or prev_meta.get("release_tag")
@@ -323,7 +329,6 @@ def cmd_sync_shard(args: argparse.Namespace, config: PipelineConfig) -> int:
                             "low_confidence": ocr_res.low_confidence,
                             "release_url": release_url,
                             "metadata": final_meta_dict,
-                            "questions": [q.to_dict() for q in questions],
                         }
                         ocr_error = _ocr_error_reason(ocr_res.ocr_engine)
                         if ocr_error:
@@ -363,7 +368,9 @@ def cmd_merge_shards(args: argparse.Namespace, config: PipelineConfig) -> int:
             if rec.get("error") and not rec.get("metadata"):
                 skipped_errors += 1
                 continue
-            records[ftp_path] = rec
+            # Never store derived questions in manifest chunks (texts live in state/texts/);
+            # upsert only so removed FTP files remain preserved forever.
+            records[ftp_path] = {k: v for k, v in rec.items() if k != "questions"}
         for prog_slug, pmap in payload.get("texts_by_program", {}).items():
             texts_by_program.setdefault(prog_slug, {}).update(pmap)
 
@@ -402,7 +409,10 @@ def cmd_build_web(args: argparse.Namespace, config: PipelineConfig) -> int:
             copy_rec["page_texts"] = text_cache[paper_id]
         transient_records[ftp_path] = copy_rec
 
-    catalog = build_web_bundle({"records": transient_records}, config=config)
+    build_kwargs: dict = {"config": config}
+    if "require_embeddings" in inspect.signature(build_web_bundle).parameters:
+        build_kwargs["require_embeddings"] = bool(getattr(args, "require_embeddings", False))
+    catalog = build_web_bundle({"records": transient_records}, **build_kwargs)
     print(
         f"Built web catalog: {catalog['total_courses']} courses, "
         f"{catalog['total_papers']} papers, {catalog['total_questions']} questions"
@@ -455,7 +465,12 @@ def build_parser() -> argparse.ArgumentParser:
     p_syl = sub.add_parser("ingest-syllabi", help="Parse all raw syllabus files into syllabi/parsed/")
     p_syl.add_argument("--ocr-scanned", action="store_true", help="Run OCR on image-only syllabus PDFs")
 
-    sub.add_parser("build-web", help="Build sharded frontend JSON + Pagefind stubs")
+    p_web = sub.add_parser("build-web", help="Build sharded frontend JSON + Pagefind stubs")
+    p_web.add_argument(
+        "--require-embeddings",
+        action="store_true",
+        help="Fail if sentence-transformers BGE embeddings cannot be initialized",
+    )
 
     p_ren = sub.add_parser("rename-releases", help="Normalize departments/titles and rename release assets in place")
     p_ren.add_argument("--apply", action="store_true", help="Apply live GitHub Release PATCH renames and update state/manifest/")

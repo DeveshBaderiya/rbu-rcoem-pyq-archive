@@ -25,11 +25,13 @@ def test_release_existence_check_is_cached(monkeypatch, tmp_path):
     release_sync.clear_release_caches()
 
 
-def test_missing_release_is_created(monkeypatch):
+def test_missing_release_is_created_with_latest_false_and_timeout(monkeypatch):
     calls = []
+    timeouts = []
 
-    def fake_run(args, **_kwargs):
+    def fake_run(args, **kwargs):
         calls.append(args)
+        timeouts.append(kwargs.get("timeout"))
         if args[1:3] == ["release", "view"]:
             return subprocess.CompletedProcess(args, 1, "", "release not found")
         return subprocess.CompletedProcess(args, 0, "", "")
@@ -39,7 +41,31 @@ def test_missing_release_is_created(monkeypatch):
 
     release_sync.ensure_release_exists("owner/repo", "pyqs-be-2015")
 
-    assert any(args[1:3] == ["release", "create"] for args in calls)
+    create_cmds = [args for args in calls if args[1:3] == ["release", "create"]]
+    assert len(create_cmds) == 1
+    assert "--latest=false" in create_cmds[0]
+    assert timeouts and all(t == 120 for t in timeouts)
+    release_sync.clear_release_caches()
+
+
+def test_gh_timeout_raises_clean_runtime_error(monkeypatch, tmp_path):
+    pdf_path = tmp_path / "source.pdf"
+    pdf_path.write_bytes(b"pdf")
+
+    def fake_timeout(args, **kwargs):
+        assert kwargs.get("timeout") == 120
+        if args[1:3] == ["release", "upload"]:
+            raise subprocess.TimeoutExpired(cmd=args, timeout=120)
+        return subprocess.CompletedProcess(args, 0, "", "")
+
+    monkeypatch.setattr(release_sync.subprocess, "run", fake_timeout)
+    release_sync.clear_release_caches()
+
+    try:
+        release_sync.upload_pdf_to_release("owner/repo", "pyqs-be-2015", "paper.pdf", pdf_path)
+        raise AssertionError("Expected RuntimeError on gh timeout")
+    except RuntimeError as exc:
+        assert "timed out after 120s" in str(exc)
     release_sync.clear_release_caches()
 
 

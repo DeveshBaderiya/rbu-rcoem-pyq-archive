@@ -18,6 +18,7 @@ from typing import Callable, Iterable
 from .config import PROGRAM_SLUGS, SUPPORTED_EXTENSIONS, PipelineConfig
 
 _FTP_LIST_ERRORS = ftplib.all_errors + (UnicodeDecodeError,)
+_FTP_RETRY_BACKOFF = (0.5, 1.5, 3.0)
 _MANIFEST_CHUNK_MAX_BYTES = 40 * 1024 * 1024
 
 _DOS_LIST_RE = re.compile(
@@ -53,9 +54,15 @@ _SEM_ORDINAL_MAP = {
     "EIGHTH": 8,
     "8TH": 8,
     "VIII": 8,
+    "NINTH": 9,
+    "9TH": 9,
+    "IX": 9,
+    "TENTH": 10,
+    "10TH": 10,
+    "X": 10,
 }
 _SEM_SEGMENT_RE = re.compile(
-    r"\b(?:(FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|\d+(?:ST|ND|RD|TH)|I{1,3}|IV|VI{0,3})\s*SEM(?:ESTER)?|SEM(?:ESTER)?\s*[-:]?\s*(\d+|I{1,3}|IV|VI{0,3}))\b",
+    r"\b(?:(FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH|\d+(?:ST|ND|RD|TH)|I{1,3}|IV|VI{0,3}|IX|X)\s*SEM(?:ESTER)?|SEM(?:ESTER)?\s*[-:]?\s*(\d+|I{1,3}|IV|VI{0,3}|IX|X))\b",
     re.IGNORECASE,
 )
 
@@ -286,6 +293,8 @@ class ResilientFTPClient:
                     self.encoding = "cp1252"
                 if attempt < retries - 1:
                     self.close()
+                    delay = _FTP_RETRY_BACKOFF[min(attempt, len(_FTP_RETRY_BACKOFF) - 1)]
+                    time.sleep(delay)
         raise RuntimeError(f"Failed listing FTP directory {remote_dir}: {last_err}")
 
     def download_file(self, remote_path: str, local_path: Path, retries: int = 3) -> Path:
@@ -308,6 +317,8 @@ class ResilientFTPClient:
                     tmp_path.unlink(missing_ok=True)
                 if attempt < retries - 1:
                     self.close()
+                    delay = _FTP_RETRY_BACKOFF[min(attempt, len(_FTP_RETRY_BACKOFF) - 1)]
+                    time.sleep(delay)
         raise RuntimeError(f"Failed downloading {remote_path}: {last_err}")
 
     def _spawn_worker_client(self) -> ResilientFTPClient:
@@ -328,6 +339,7 @@ class ResilientFTPClient:
         on_dir: Callable[[str], None] | None = None,
         partition: tuple[int, int] | None = None,
         max_workers: int = 3,
+        parallel: bool = True,
     ) -> list[RemoteEntry]:
         """Walk roots, using bounded parallel workers or a shallow sharded frontier."""
         queue: deque[str] = deque()
@@ -336,11 +348,7 @@ class ResilientFTPClient:
 
         if partition is None:
             frontier = list(roots)
-            if max_workers > 1 and (
-                "list_dir" not in self.__dict__ and type(self).list_dir is ResilientFTPClient.list_dir
-                or "_spawn_worker_client" in self.__dict__
-                or type(self)._spawn_worker_client is not ResilientFTPClient._spawn_worker_client
-            ):
+            if parallel and max_workers > 1:
                 for _ in range(2):
                     if len(frontier) >= max_workers:
                         break
@@ -664,7 +672,11 @@ def save_manifest(path: Path, data: dict) -> None:
     if not isinstance(records, dict):
         raise ValueError("Manifest records must be a mapping")
 
-    partitions = _partition_manifest_records(records, metadata)
+    cleaned_records = {
+        ftp_path: ({k: v for k, v in rec.items() if k != "questions"} if isinstance(rec, dict) else rec)
+        for ftp_path, rec in records.items()
+    }
+    partitions = _partition_manifest_records(cleaned_records, metadata)
     output: dict[Path, bytes] = {}
     for bucket, parts in partitions.items():
         for index, chunk_records in enumerate(parts, start=1):

@@ -9,6 +9,7 @@ from functools import lru_cache
 from pathlib import Path
 
 _FULL_RELEASES: set[tuple[str, str]] = set()
+_GH_TIMEOUT_SECONDS = 120
 
 
 class AssetExistsError(RuntimeError):
@@ -40,13 +41,26 @@ def _is_already_exists_error(result: subprocess.CompletedProcess[str]) -> bool:
     return "already_exists" in message or "already exists" in message
 
 
+def _run_gh_subprocess(args: list[str]) -> subprocess.CompletedProcess[str]:
+    try:
+        return subprocess.run(
+            args,
+            capture_output=True,
+            text=True,
+            check=False,
+            timeout=_GH_TIMEOUT_SECONDS,
+        )
+    except subprocess.TimeoutExpired:
+        return subprocess.CompletedProcess(
+            args,
+            124,
+            "",
+            f"gh command timed out after {_GH_TIMEOUT_SECONDS}s",
+        )
+
+
 def _rate_limit_wait_seconds() -> float:
-    result = subprocess.run(
-        ["gh", "api", "rate_limit"],
-        capture_output=True,
-        text=True,
-        check=False,
-    )
+    result = _run_gh_subprocess(["gh", "api", "rate_limit"])
     if result.returncode == 0:
         try:
             reset = float(json.loads(result.stdout)["resources"]["core"]["reset"])
@@ -57,12 +71,12 @@ def _rate_limit_wait_seconds() -> float:
 
 
 def _run_gh(args: list[str]) -> subprocess.CompletedProcess[str]:
-    result = subprocess.run(args, capture_output=True, text=True, check=False)
+    result = _run_gh_subprocess(args)
     for _ in range(3):
         if result.returncode == 0 or not _is_rate_limit_error(result):
             return result
         time.sleep(_rate_limit_wait_seconds())
-        result = subprocess.run(args, capture_output=True, text=True, check=False)
+        result = _run_gh_subprocess(args)
     return result
 
 
@@ -81,6 +95,7 @@ def ensure_release_exists(repo: str, tag: str) -> None:
             tag,
             "--repo",
             repo,
+            "--latest=false",
             "--title",
             f"PYQ Archive ({tag})",
             "--notes",

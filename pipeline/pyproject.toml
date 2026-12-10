@@ -7,7 +7,9 @@ name = "pyq-pipeline"
 version = "0.1.0"
 description = "Cloud-native FTP crawler, free OCR pipeline, syllabus topic mapper, and weightage analyzer for university PYQs"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "pypdf>=5.0.0",
+]
 
 [project.optional-dependencies]
 ocr = [
@@ -17,18 +19,21 @@ ocr = [
     "numpy>=1.26.0",
 ]
 analytics = [
+    "pypdf>=5.0.0",
     "pymupdf>=1.24.0",
     "rank-bm25>=0.2.2",
     "numpy>=1.26.0",
     "sentence-transformers>=3.0.0",
 ]
 ci = [
+    "pypdf>=5.0.0",
     "pymupdf>=1.24.0",
     "ocrmypdf>=16.0.0",
     "rank-bm25>=0.2.2",
     "numpy>=1.26.0",
     "sentence-transformers>=3.0.0",
     "pytest>=8.0.0",
+    "ruff>=0.6.0",
 ]
 local-ocr = [
     "pymupdf>=1.24.0",
@@ -38,17 +43,21 @@ local-ocr = [
     "pytest>=8.0.0",
 ]
 dev = [
+    "pypdf>=5.0.0",
     "rank-bm25>=0.2.2",
     "numpy>=1.26.0",
     "pytest>=8.0.0",
+    "ruff>=0.6.0",
 ]
 all = [
+    "pypdf>=5.0.0",
     "pymupdf>=1.24.0",
     "ocrmypdf>=16.0.0",
     "rank-bm25>=0.2.2",
     "numpy>=1.26.0",
     "sentence-transformers>=3.0.0",
     "pytest>=8.0.0",
+    "ruff>=0.6.0",
 ]
 
 [project.scripts]

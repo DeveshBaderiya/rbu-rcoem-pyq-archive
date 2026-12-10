@@ -99,14 +99,36 @@ def test_process_pdf_ocrmypdf_success_and_fallback(tmp_path, monkeypatch):
     assert res_ok.low_confidence is False
     assert "virtual memory" in res_ok.full_text
 
-    def fake_run_fail(cmd, **_kwargs):
-        return subprocess.CompletedProcess(cmd, 8, "", "EncryptedPdfError")
+    def fake_run_fail(cmd, **kwargs):
+        assert kwargs.get("timeout") == 300
+        return subprocess.CompletedProcess(cmd, 8, "", "EncryptedPdfError " + ("x" * 350))
 
     monkeypatch.setattr("pyq_pipeline.ocr_worker.subprocess.run", fake_run_fail)
     res_fail = process_pdf(src, out_fail)
-    assert res_fail.ocr_engine == "ocrmypdf-fallback(rc=8)"
+    assert res_fail.ocr_engine.startswith("ocrmypdf-fallback(rc=8): EncryptedPdfError")
+    suffix = res_fail.ocr_engine.split(": ", 1)[1]
+    assert len(suffix) <= 300
     assert res_fail.low_confidence is True
     assert out_fail.read_bytes() == b"%PDF-scan"
+
+
+def test_process_pdf_ocrmypdf_timeout_returns_fallback(tmp_path, monkeypatch):
+    src = tmp_path / "hang.pdf"
+    out = tmp_path / "hang_out.pdf"
+    src.write_bytes(b"%PDF-hang")
+
+    monkeypatch.setitem(sys.modules, "pymupdf", types.SimpleNamespace(open=lambda _p: _FakeDoc([""])))
+    monkeypatch.setattr("pyq_pipeline.ocr_worker.shutil.which", lambda _cmd: "/usr/bin/ocrmypdf")
+
+    def fake_timeout(cmd, **kwargs):
+        assert kwargs.get("timeout") == 300
+        raise subprocess.TimeoutExpired(cmd=cmd, timeout=300)
+
+    monkeypatch.setattr("pyq_pipeline.ocr_worker.subprocess.run", fake_timeout)
+    res = process_pdf(src, out)
+    assert res.ocr_engine == "ocrmypdf-fallback(timeout=300s)"
+    assert res.low_confidence is True
+    assert out.read_bytes() == b"%PDF-hang"
 
 
 def test_process_pdf_rapidocr_fallback_and_unreadable_pdf(tmp_path, monkeypatch):

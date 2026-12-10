@@ -6,6 +6,8 @@ from unittest.mock import patch
 
 from pyq_pipeline.cli import (
     _parse_roots,
+    build_parser,
+    cmd_build_web,
     cmd_check_ftp,
     cmd_merge_shards,
     cmd_sync_shard,
@@ -327,3 +329,166 @@ def test_cli_imports_without_numpy_or_pymupdf(monkeypatch):
 
     cli_mod = importlib.import_module("pyq_pipeline.cli")
     assert hasattr(cli_mod, "main")
+
+
+def test_sync_shard_retries_legacy_failed_ocr_engine_without_error_key_and_drops_questions(tmp_path):
+    config = PipelineConfig(repo_root=tmp_path)
+    failed_ftp = "/B. E/CSE/REGULAR/SUMMER-2024/OS.pdf"
+    save_manifest(
+        config.manifest_dir,
+        {
+            "version": 1,
+            "records": {
+                failed_ftp: {
+                    "ftp_path": failed_ftp,
+                    "size": 500,
+                    "mtime_str": "01-01-25 10:00AM",
+                    "ocr_engine": "ocrmypdf-fallback(rc=8)",
+                    "release_url": "https://example.invalid/os.pdf",
+                    "metadata": {
+                        "paper_id": "ccc333333333",
+                        "ftp_path": failed_ftp,
+                        "program": "B. E",
+                        "program_slug": "be",
+                        "branch": "CSE",
+                        "raw_branch": "CSE",
+                        "course_id": "be__os",
+                        "course_code": "CST302",
+                        "course_name": "OS",
+                        "semester": 5,
+                        "exam_type": "Regular",
+                        "session": "Summer",
+                        "year": 2024,
+                        "release_tag": "pyqs-be-2024",
+                        "release_asset_name": "be_cse_os_cst302_sem5_regular_2024-summer_1.pdf",
+                    },
+                }
+            },
+        },
+    )
+
+    remote = [RemoteEntry(failed_ftp, 500, "01-01-25 10:00AM", "OS.pdf")]
+    ocr_calls = []
+
+    class FakeFTP:
+        def __init__(self, **_kwargs):
+            pass
+
+        def download_file(self, _ftp_path, local_path):
+            local_path.parent.mkdir(parents=True, exist_ok=True)
+            local_path.write_bytes(b"pdf")
+
+        def close(self):
+            pass
+
+    def fake_ocr(raw_pdf, ocr_pdf, **_kwargs):
+        ocr_calls.append(raw_pdf.name)
+        ocr_pdf.parent.mkdir(parents=True, exist_ok=True)
+        ocr_pdf.write_bytes(b"ok")
+        return OcrResult(
+            input_path=raw_pdf,
+            output_pdf_path=ocr_pdf,
+            pages=1,
+            page_texts=["1. Explain semaphores. [10 Marks]"],
+            full_text="1. Explain semaphores. [10 Marks]",
+            chars_per_page=120.0,
+            ocr_engine="ocrmypdf",
+            sha256="facefeed",
+            low_confidence=False,
+        )
+
+    shard_out = tmp_path / "shard.json"
+    args = argparse.Namespace(
+        shard_index=0,
+        shard_count=1,
+        limit=0,
+        ocr_jobs=1,
+        upload_releases=False,
+        local_pdf_out="",
+        shard_out=str(shard_out),
+        roots=None,
+        roots_raw=None,
+    )
+
+    with (
+        patch("pyq_pipeline.cli.crawl_with_fallback", return_value=("103.220.82.76", remote)),
+        patch("pyq_pipeline.cli.ResilientFTPClient", FakeFTP),
+        patch("pyq_pipeline.cli.process_pdf", side_effect=fake_ocr),
+    ):
+        assert cmd_sync_shard(args, config) == 0
+
+    assert len(ocr_calls) == 1
+    shard_payload = json.loads(shard_out.read_text(encoding="utf-8"))
+    assert "questions" not in shard_payload["records"][failed_ftp]
+
+
+def test_merge_shards_never_deletes_existing_records_and_strips_questions(tmp_path):
+    config = PipelineConfig(repo_root=tmp_path)
+    removed_from_ftp = "/B. E/LEGACY/OLD_REMOVED_FROM_FTP.pdf"
+    new_on_ftp = "/B. E/CSE/REGULAR/SUMMER-2026/NEW.pdf"
+
+    save_manifest(
+        config.manifest_dir,
+        {
+            "version": 1,
+            "records": {
+                removed_from_ftp: {
+                    "ftp_path": removed_from_ftp,
+                    "size": 123,
+                    "release_url": "https://github.com/deveshbaderiya/rbu-rcoem-pyq-archive/releases/download/pyqs-be-pre2020/old.pdf",
+                    "metadata": {"paper_id": "old111111111", "program_slug": "be", "year": 2018},
+                }
+            },
+        },
+    )
+
+    shard_dir = tmp_path / "shards"
+    shard_dir.mkdir()
+    (shard_dir / "shard-0.json").write_text(
+        json.dumps(
+            {
+                "records": {
+                    new_on_ftp: {
+                        "ftp_path": new_on_ftp,
+                        "size": 456,
+                        "release_url": "https://github.com/deveshbaderiya/rbu-rcoem-pyq-archive/releases/download/pyqs-be-2026/new.pdf",
+                        "metadata": {"paper_id": "new222222222", "program_slug": "be", "year": 2026},
+                        "questions": [{"q_num": "1", "text": "Should be stripped"}],
+                    }
+                },
+                "texts_by_program": {},
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    assert cmd_merge_shards(argparse.Namespace(shards_dir=str(shard_dir)), config) == 0
+    merged = load_manifest(config.manifest_dir, config.manifest_path)["records"]
+    assert removed_from_ftp in merged
+    assert merged[removed_from_ftp]["release_url"].endswith("/pyqs-be-pre2020/old.pdf")
+    assert new_on_ftp in merged
+    assert "questions" not in merged[new_on_ftp]
+
+
+def test_build_web_require_embeddings_flag_forwarding(tmp_path):
+    parser = build_parser()
+    args = parser.parse_args(["build-web", "--require-embeddings"])
+    assert args.require_embeddings is True
+
+    config = PipelineConfig(repo_root=tmp_path)
+    save_manifest(config.manifest_dir, {"version": 1, "records": {}})
+    seen_kwargs = {}
+
+    def fake_build_with_flag(_manifest, config, require_embeddings=False):
+        seen_kwargs["require_embeddings"] = require_embeddings
+        return {"total_courses": 0, "total_papers": 0, "total_questions": 0}
+
+    with patch("pyq_pipeline.build_catalog.build_web_bundle", fake_build_with_flag):
+        assert cmd_build_web(args, config) == 0
+    assert seen_kwargs["require_embeddings"] is True
+
+    def fake_build_legacy(_manifest, config):
+        return {"total_courses": 0, "total_papers": 0, "total_questions": 0}
+
+    with patch("pyq_pipeline.build_catalog.build_web_bundle", fake_build_legacy):
+        assert cmd_build_web(args, config) == 0

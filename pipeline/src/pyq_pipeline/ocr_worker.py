@@ -130,15 +130,24 @@ def process_pdf(
             str(input_pdf),
             str(output_pdf),
         ]
-        proc = subprocess.run(cmd, capture_output=True, text=True, check=False)
-        if proc.returncode == 0 and output_pdf.exists():
-            ocr_engine = "ocrmypdf"
-            page_texts, _ = extract_pdf_text_pages(output_pdf)
-        else:
-            # Fallback copy + inspect any embedded text if ocrmypdf hits a rare malformed PDF
+        try:
+            proc = subprocess.run(cmd, capture_output=True, text=True, check=False, timeout=300)
+        except subprocess.TimeoutExpired:
             if input_pdf.resolve() != output_pdf.resolve():
                 shutil.copy2(input_pdf, output_pdf)
-            ocr_engine = f"ocrmypdf-fallback(rc={proc.returncode})"
+            ocr_engine = "ocrmypdf-fallback(timeout=300s)"
+        else:
+            if proc.returncode == 0 and output_pdf.exists():
+                ocr_engine = "ocrmypdf"
+                page_texts, _ = extract_pdf_text_pages(output_pdf)
+            else:
+                # Fallback copy + inspect any embedded text if ocrmypdf hits a rare malformed PDF
+                if input_pdf.resolve() != output_pdf.resolve():
+                    shutil.copy2(input_pdf, output_pdf)
+                stderr_snippet = " ".join((proc.stderr or "").strip().split())[:300]
+                ocr_engine = f"ocrmypdf-fallback(rc={proc.returncode})"
+                if stderr_snippet:
+                    ocr_engine = f"{ocr_engine}: {stderr_snippet}"
     else:
         try:
             page_texts = _run_rapidocr_pages(input_pdf)

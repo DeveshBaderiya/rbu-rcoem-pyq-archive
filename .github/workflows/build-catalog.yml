@@ -17,68 +17,86 @@ on:
 
 concurrency:
   group: build-catalog-data
-  cancel-in-progress: true
-
-permissions:
-  contents: write
+  cancel-in-progress: false
 
 jobs:
   build-catalog:
     runs-on: ubuntu-latest
     timeout-minutes: 180
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
           cache: "pip"
           cache-dependency-path: "pipeline/pyproject.toml"
       - name: Cache HuggingFace embeddings model
-        uses: actions/cache@v6
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: ~/.cache/huggingface
           key: hf-bge-small-${{ runner.os }}
       - name: Cache incremental catalog analytics
-        uses: actions/cache@v6
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: state/catalog_cache
-          key: catalog-cache-${{ runner.os }}-${{ hashFiles('pipeline/src/pyq_pipeline/question_ai.py', 'pipeline/src/pyq_pipeline/build_catalog.py') }}-${{ github.run_id }}
+          key: catalog-cache-${{ runner.os }}-${{ hashFiles('pipeline/src/pyq_pipeline/question_ai.py', 'pipeline/src/pyq_pipeline/build_catalog.py', 'pipeline/src/pyq_pipeline/syllabus_parser.py') }}
           restore-keys: |
-            catalog-cache-${{ runner.os }}-${{ hashFiles('pipeline/src/pyq_pipeline/question_ai.py', 'pipeline/src/pyq_pipeline/build_catalog.py') }}-
             catalog-cache-${{ runner.os }}-
       - name: Detect syllabus changes
         id: syllabi
         env:
           GH_TOKEN: ${{ github.token }}
+          EVENT_NAME: ${{ github.event_name }}
+          REPARSE_INPUT: ${{ inputs.reparse_syllabi }}
+          EVENT_BEFORE: ${{ github.event.before }}
+          EVENT_SHA: ${{ github.sha }}
         run: |
           REPARSE="false"
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.reparse_syllabi }}" = "true" ]; then
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$REPARSE_INPUT" = "true" ]; then
             REPARSE="true"
           elif [ -z "$(find syllabi/parsed -name '*.json' -print -quit 2>/dev/null)" ]; then
             REPARSE="true"
-          elif [ "${{ github.event_name }}" = "push" ] && [ "${{ github.event.before }}" != "0000000000000000000000000000000000000000" ]; then
-            if gh api "repos/${{ github.repository }}/compare/${{ github.event.before }}...${{ github.sha }}" --jq '.files[].filename' | grep -qE '^(syllabi/raw/|pipeline/src/pyq_pipeline/syllabus_parser\.py$)'; then
+          elif [ "$EVENT_NAME" = "push" ] && [ "$EVENT_BEFORE" != "0000000000000000000000000000000000000000" ]; then
+            if gh api "repos/${{ github.repository }}/compare/${EVENT_BEFORE}...${EVENT_SHA}" --jq '.files[].filename' | grep -qE '^(syllabi/raw/|pipeline/src/pyq_pipeline/syllabus_parser\.py$)'; then
               REPARSE="true"
             fi
           fi
           echo "reparse=$REPARSE" >> "$GITHUB_OUTPUT"
       - name: Install Python analytics
         run: pip install -e "./pipeline[analytics]"
+      - name: Install OCR system tools for scanned syllabi
+        if: steps.syllabi.outputs.reparse == 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ocrmypdf tesseract-ocr ghostscript qpdf poppler-utils
       - name: Re-parse raw syllabi if changed
         if: steps.syllabi.outputs.reparse == 'true'
         run: |
-          pyq ingest-syllabi
+          pyq ingest-syllabi --ocr-scanned
           git config user.name "DeveshBaderiya"
           git config user.email "DeveshBaderiya@users.noreply.github.com"
           git add syllabi/parsed/
           if ! git diff --cached --quiet; then
             git commit -m "chore: update parsed syllabi cache"
-            git pull --rebase origin main
-            git push
+            pushed="false"
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push; then
+                pushed="true"
+                break
+              fi
+              git rebase --abort 2>/dev/null || true
+              sleep $((attempt * 5))
+            done
+            if [ "$pushed" != "true" ]; then
+              echo "Failed to push parsed syllabi updates after 3 attempts" >&2
+              exit 1
+            fi
           fi
       - name: Build catalog & package bundle
         run: |
-          pyq build-web
+          pyq build-web --require-embeddings
           paths=(web/public/data web/public/search-docs)
           [ -d web/public/c ] && paths+=(web/public/c)
           [ -f web/public/sitemap.xml ] && paths+=(web/public/sitemap.xml)
@@ -92,6 +110,7 @@ jobs:
             gh release create catalog-latest \
               --repo "${{ github.repository }}" \
               --target "${{ github.sha }}" \
+              --latest=false \
               --title "Latest Prebuilt Web Catalog Bundle" \
               --notes "Rolling prebuilt JSON catalog, Pagefind stubs, and SEO outputs for fast web deploys."
           fi
