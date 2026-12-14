@@ -87,6 +87,7 @@ def test_parse_real_rbu_course_colon_and_hours_format():
 
 def test_cleans_exam_packet_names_and_bad_syllabus_overrides(tmp_path: Path):
     import json
+
     from pyq_pipeline.metadata import (
         _extract_course_code,
         clean_subject_fragment,

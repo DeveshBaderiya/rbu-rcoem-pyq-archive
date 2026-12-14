@@ -10,7 +10,11 @@ from pathlib import Path
 
 from .config import ORDINAL_SEMESTER_MAP, ROMAN_NUMERAL_MAP
 from .ftp_crawler import NormalizedPathInfo
-from .naming import build_structured_asset_name, canonicalize_program, resolve_department
+from .naming import (
+    build_structured_asset_name,
+    canonicalize_program,
+    resolve_department,
+)
 
 _ROMAN_MAP = ROMAN_NUMERAL_MAP
 _ORDINAL_MAP = ORDINAL_SEMESTER_MAP
@@ -345,10 +349,7 @@ def is_placeholder_subject(name: str, course_code: str | None = None) -> bool:
         " ",
         re.sub(r"\bINTEFRATED\b", "INTEGRATED", stripped.upper()),
     )
-    if not re.search(r"[A-Z]{2,}", rem_scheme):
-        return True
-
-    return False
+    return not re.search(r"[A-Z]{2,}", rem_scheme)
 
 
 def _is_short_abbreviation_subject(name: str) -> bool:
@@ -397,9 +398,7 @@ def _is_valid_course_code(raw: str) -> bool:
     if not re.match(r"^(?:\d{2}[A-Z]{2}\d{2}[A-Z]{2}\d{3,4}[A-Z]?|[A-Z]{2,5}\d{2,4}[A-Z]{0,2})$", compact):
         return False
     alpha_prefix = re.match(r"^[A-Z]+", compact)
-    if alpha_prefix and alpha_prefix.group(0) in _FALSE_CODE_PREFIXES:
-        return False
-    return True
+    return not (alpha_prefix and alpha_prefix.group(0) in _FALSE_CODE_PREFIXES)
 
 
 def _extract_course_code(header_text: str) -> str | None:
@@ -552,13 +551,19 @@ def infer_program_override(
     code_up = (course_code or "").upper()
     if "mca" in path_segs and program_slug != "mca":
         return "MCA", "mca", "General"
-    if code_up.startswith("MCT") and program_slug != "mca":
-        if program_slug == "mtech" or re.search(
-            r"\b(?:M\.?\s*C\.?\s*A\.?|Master\s+(?:in|of)\s+Computer\s+Application)\b",
-            header_text or "",
-            re.IGNORECASE,
-        ):
-            return "MCA", "mca", "General"
+    if (
+        code_up.startswith("MCT")
+        and program_slug != "mca"
+        and (
+            program_slug == "mtech"
+            or re.search(
+                r"\b(?:M\.?\s*C\.?\s*A\.?|Master\s+(?:in|of)\s+Computer\s+Application)\b",
+                header_text or "",
+                re.IGNORECASE,
+            )
+        )
+    ):
+        return "MCA", "mca", "General"
     return None
 
 

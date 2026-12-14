@@ -137,9 +137,7 @@ def is_boilerplate_question(text: str) -> bool:
     if _STEM_ONLY_HEADER_RE.match(clean) or _STEM_ONLY_HEADER_RE.match(probe):
         return True
     hits = _PURE_INSTRUCTION_Q_RE.findall(clean) or _PURE_INSTRUCTION_Q_RE.findall(probe)
-    if hits and (len(clean) < 260 or (len(hits) >= 2 and len(clean) < 650)):
-        return True
-    return False
+    return bool(hits and (len(clean) < 260 or (len(hits) >= 2 and len(clean) < 650)))
 
 
 @dataclass
@@ -248,7 +246,7 @@ def split_questions(
         clean_text, marks = _clean_question_and_extract_marks(joined)
         if len(clean_text) < 12 or is_boilerplate_question(clean_text):
             return
-        qid = hashlib.sha1(f"{paper_id}:{current_label}:{clean_text[:80]}".encode("utf-8")).hexdigest()[:12]
+        qid = hashlib.sha1(f"{paper_id}:{current_label}:{clean_text[:80]}".encode()).hexdigest()[:12]
         questions.append(
             ExtractedQuestion(
                 question_id=qid,
@@ -428,7 +426,7 @@ class TextSimilarityBackend:
                 from sentence_transformers import SentenceTransformer  # type: ignore
 
                 self._st_model = SentenceTransformer(self.model_name)
-            except Exception as exc:
+            except Exception as exc:  # noqa: BLE001 - sentence_transformers/torch/HF Hub raise varied errors
                 self._st_model = None
                 if not self._warned_fallback:
                     self._warned_fallback = True
@@ -453,7 +451,7 @@ class TextSimilarityBackend:
             first_mod = model[0]
             auto_cfg = getattr(getattr(first_mod, "auto_model", None), "config", None)
             rev = getattr(auto_cfg, "_commit_hash", None)
-        except Exception:
+        except (AttributeError, IndexError, KeyError, TypeError):
             rev = None
         if not rev:
             card = getattr(model, "model_card_data", None)

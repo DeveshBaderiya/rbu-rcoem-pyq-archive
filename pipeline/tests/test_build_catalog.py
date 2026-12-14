@@ -3,8 +3,8 @@
 from __future__ import annotations
 
 import json
-import numpy as np
 
+import numpy as np
 import pyq_pipeline.build_catalog as bc
 from pyq_pipeline.build_catalog import build_web_bundle
 from pyq_pipeline.config import PipelineConfig
@@ -77,8 +77,10 @@ def test_minified_shards_topic_cap_seo_pagefind_and_cache(tmp_path, monkeypatch)
                 {
                     "paper_id": "p1",
                     "page_texts": [
-                        "RAMDEOBABA UNIVERSITY\nFIRST SEMESTER B.E.\nCourse Code : CST101\n"
-                        "1. (a) Derive Gauss elimination pivoting method step by step. 6(CO1/L2)\n"
+                        (
+                            "RAMDEOBABA UNIVERSITY\nFIRST SEMESTER B.E.\nCourse Code : CST101\n"
+                            "1. (a) Derive Gauss elimination pivoting method step by step. 6(CO1/L2)\n"
+                        )
                     ],
                 }
             )
@@ -90,8 +92,10 @@ def test_minified_shards_topic_cap_seo_pagefind_and_cache(tmp_path, monkeypatch)
             {
                 "paper_id": "p2",
                 "page_texts": [
-                    "RAMDEOBABA UNIVERSITY\nCourse Code : BCA102\nTime : 3 Hours\n"
-                    "Instructions to Candidates :-\n1. All questions carry equal marks."
+                    (
+                        "RAMDEOBABA UNIVERSITY\nCourse Code : BCA102\nTime : 3 Hours\n"
+                        "Instructions to Candidates :-\n1. All questions carry equal marks."
+                    )
                 ],
             }
         ),
@@ -224,8 +228,10 @@ def test_minified_shards_topic_cap_seo_pagefind_and_cache(tmp_path, monkeypatch)
                 {
                     "paper_id": "p1",
                     "page_texts": [
-                        "RAMDEOBABA UNIVERSITY\nFIRST SEMESTER B.E.\nCourse Code : CST101\n"
-                        "1. (a) Derive LU decomposition method carefully. 6\n"
+                        (
+                            "RAMDEOBABA UNIVERSITY\nFIRST SEMESTER B.E.\nCourse Code : CST101\n"
+                            "1. (a) Derive LU decomposition method carefully. 6\n"
+                        )
                     ],
                 }
             )

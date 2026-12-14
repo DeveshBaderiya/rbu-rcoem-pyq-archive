@@ -183,7 +183,7 @@ def _slug_words(text: str, max_len: int = 48, fallback: str = "paper") -> str:
     if len(cleaned) <= max_len:
         return cleaned
     cut = cleaned[:max_len]
-    if "-" in cut and not cleaned[max_len : max_len + 1] == "-":
+    if "-" in cut and cleaned[max_len : max_len + 1] != "-":
         word_cut = cut.rsplit("-", 1)[0]
         if len(word_cut) >= max_len // 2:
             cut = word_cut

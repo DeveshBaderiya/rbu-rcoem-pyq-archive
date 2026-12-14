@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import concurrent.futures
+import contextlib
 import ftplib
 import hashlib
 import json
@@ -10,10 +11,10 @@ import re
 import threading
 import time
 from collections import deque
+from collections.abc import Callable, Iterable
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
-from typing import Callable, Iterable
 
 from .config import PROGRAM_SLUGS, SUPPORTED_EXTENSIONS, PipelineConfig
 
@@ -259,11 +260,9 @@ class ResilientFTPClient:
         if self._ftp is not None:
             try:
                 self._ftp.quit()
-            except Exception:
-                try:
+            except (*ftplib.all_errors, OSError, EOFError):
+                with contextlib.suppress(*ftplib.all_errors, OSError, EOFError):
                     self._ftp.close()
-                except Exception:
-                    pass
             finally:
                 self._ftp = None
 
@@ -404,7 +403,7 @@ class ResilientFTPClient:
                             seed_dir = future_map[fut]
                             try:
                                 files.extend(fut.result())
-                            except Exception:
+                            except Exception:  # noqa: BLE001 - fall back to sequential crawl on any concurrent worker error
                                 # Graceful fallback to sequential crawl on primary client if FTP rejects concurrent sessions
                                 queue.append(seed_dir)
                 else:
@@ -503,7 +502,7 @@ def compute_diff(
     diff_hash = hashlib.sha256(payload_for_hash.encode("utf-8")).hexdigest()[:16] if changed else ""
 
     return DiffReport(
-        checked_at=datetime.now(timezone.utc).isoformat(),
+        checked_at=datetime.now(UTC).isoformat(),
         accessible=True,
         host=host,
         error=None,
@@ -539,7 +538,7 @@ def crawl_with_fallback(
             client.connect()
             files = client.walk_pdfs(roots=roots, partition=partition)
             return host, files
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001 - aggregate any host connection/crawl failure and try next host
             errors.append(f"{host}: {exc}")
         finally:
             client.close()
@@ -580,13 +579,13 @@ def load_manifest(path: Path, legacy_path: Path | None = None) -> dict:
         chunk = json.loads(chunk_path.read_text(encoding="utf-8"))
         chunk_records = chunk.get("records")
         if not isinstance(chunk_records, dict):
-            raise ValueError(f"Manifest chunk has no records mapping: {chunk_path}")
+            raise TypeError(f"Manifest chunk has no records mapping: {chunk_path}")
         for key, value in chunk.items():
             if key != "records":
                 manifest[key] = value
         duplicates = manifest["records"].keys() & chunk_records.keys()
         if duplicates:
-            sample = sorted(duplicates)[0]
+            sample = min(duplicates)
             raise ValueError(f"Duplicate FTP path across manifest chunks: {sample}")
         manifest["records"].update(chunk_records)
     return manifest
@@ -667,10 +666,10 @@ def save_manifest(path: Path, data: dict) -> None:
 
     path.mkdir(parents=True, exist_ok=True)
     metadata = {key: value for key, value in data.items() if key != "records"}
-    metadata["generated_at"] = datetime.now(timezone.utc).isoformat()
+    metadata["generated_at"] = datetime.now(UTC).isoformat()
     records = data.get("records", {})
     if not isinstance(records, dict):
-        raise ValueError("Manifest records must be a mapping")
+        raise TypeError("Manifest records must be a mapping")
 
     cleaned_records = {
         ftp_path: ({k: v for k, v in rec.items() if k != "questions"} if isinstance(rec, dict) else rec)
@@ -700,7 +699,7 @@ def save_manifest(path: Path, data: dict) -> None:
             temporary.write_bytes(content)
             temporary_paths.append(temporary)
         for temporary, target in zip(temporary_paths, output):
-            _retry_manifest_fs_operation(lambda: temporary.replace(target))
+            _retry_manifest_fs_operation(lambda tmp=temporary, dst=target: tmp.replace(dst))
     finally:
         for temporary in temporary_paths:
             if temporary.exists():

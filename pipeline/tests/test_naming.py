@@ -209,7 +209,6 @@ def test_raw_branch_preserved_and_resolve_department_idempotent():
 
 
 def test_build_catalog_merges_typo_duplicates_without_merging_distinct_subjects(tmp_path: Path):
-    import json
     from pyq_pipeline.build_catalog import build_web_bundle
     from pyq_pipeline.config import PipelineConfig
     from pyq_pipeline.metadata import extract_paper_metadata

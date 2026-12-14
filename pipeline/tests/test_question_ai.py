@@ -157,7 +157,11 @@ def test_marks_recovery_co_strip_inline_lists_and_paper_reset():
 
 
 def test_bm25_threshold_and_domain_conflict_guards():
-    from pyq_pipeline.question_ai import ExtractedQuestion, _has_domain_conflict, map_questions_to_syllabus
+    from pyq_pipeline.question_ai import (
+        ExtractedQuestion,
+        _has_domain_conflict,
+        map_questions_to_syllabus,
+    )
     from pyq_pipeline.syllabus_parser import ParsedSyllabus, SyllabusUnit
 
     syllabus = ParsedSyllabus(
@@ -202,6 +206,7 @@ def test_bm25_threshold_and_domain_conflict_guards():
 def test_gold_benchmark_boilerplate_lift_conflicts_and_short_clusters():
     import json
     from pathlib import Path
+
     import pytest
     from pyq_pipeline.question_ai import (
         ExtractedQuestion,
@@ -229,10 +234,11 @@ def test_gold_benchmark_boilerplate_lift_conflicts_and_short_clusters():
     assert stem_with_emdash_marks[0].marks == 10.0
 
     # 2. Backend safety warning, active_backend, and default repeat_threshold calibration
+    backend = TextSimilarityBackend()
     with pytest.warns(RuntimeWarning, match="falling back to TF-IDF"):
-        backend = TextSimilarityBackend()
-        assert backend.active_backend == "tfidf"
-        assert backend.is_st_active is False
+        active = backend.active_backend
+    assert active == "tfidf"
+    assert backend.is_st_active is False
 
     # 3. 6-unit lift, 17-topic vs 4-topic unit normalization, marks_coverage_pct, & precision/recall
     units = [SyllabusUnit(**u, raw_text="") for u in gold["syllabus"]["units"]]

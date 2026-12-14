@@ -8,7 +8,7 @@ import json
 import re
 import shutil
 from collections import Counter, defaultdict
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from difflib import SequenceMatcher
 from pathlib import Path
 
@@ -393,7 +393,7 @@ def _deduplicate_analytics_items(resolved_items: list[dict]) -> tuple[list[dict]
             unique_items.append(item)
 
     dup_to_canon_pid: dict[str, str] = {}
-    for _th, group in by_hash.items():
+    for group in by_hash.values():
         if len(group) == 1:
             unique_items.append(group[0])
             continue
@@ -458,7 +458,7 @@ def _load_course_cache(cache_file: Path, expected_key: str) -> dict | None:
         cached = json.loads(cache_file.read_text(encoding="utf-8"))
         if cached.get("cache_key") == expected_key and "analytics" in cached and "questions" in cached:
             return cached
-    except Exception:
+    except (OSError, json.JSONDecodeError, TypeError, ValueError):
         return None
     return None
 
@@ -793,7 +793,7 @@ def build_web_bundle(
         )
 
     catalog = {
-        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "generated_at": datetime.now(UTC).isoformat(),
         "total_papers": sum(c["paper_count"] for c in catalog_courses),
         "total_courses": len(catalog_courses),
         "total_questions": sum(c["question_count"] for c in catalog_courses),

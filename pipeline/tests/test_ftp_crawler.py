@@ -2,7 +2,6 @@ import ftplib
 from unittest.mock import Mock
 
 import pytest
-
 from pyq_pipeline.config import PipelineConfig
 from pyq_pipeline.ftp_crawler import (
     RemoteEntry,

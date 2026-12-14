@@ -189,6 +189,7 @@ def test_colonless_multiline_headers_and_unanchored_noise_rejection():
 
 def test_read_syllabus_text_falls_back_to_pypdf_on_wdac_and_parses_real_ecs_it(tmp_path, monkeypatch):
     from pathlib import Path
+
     from pypdf import PdfWriter
 
     pdf_path = tmp_path / "fallback.pdf"
@@ -219,6 +220,7 @@ def test_read_syllabus_text_falls_back_to_pypdf_on_wdac_and_parses_real_ecs_it(t
 
 def test_syllabus_version_ranking_ingest_load_and_latest_lookup(tmp_path):
     import json
+
     from pyq_pipeline.syllabus_parser import (
         extract_syllabus_scheme_year,
         extract_syllabus_source_date,

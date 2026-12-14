@@ -15,7 +15,12 @@ from pyq_pipeline.cli import (
     save_text_cache_by_program,
 )
 from pyq_pipeline.config import PipelineConfig
-from pyq_pipeline.ftp_crawler import RemoteEntry, load_manifest, normalize_ftp_path, save_manifest
+from pyq_pipeline.ftp_crawler import (
+    RemoteEntry,
+    load_manifest,
+    normalize_ftp_path,
+    save_manifest,
+)
 from pyq_pipeline.ocr_worker import OcrResult
 
 

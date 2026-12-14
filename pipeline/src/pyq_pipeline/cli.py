@@ -3,12 +3,14 @@
 from __future__ import annotations
 
 import argparse
+import ftplib
 import gzip
 import inspect
 import json
 import os
 import shlex
 import tempfile
+from datetime import UTC, datetime
 from pathlib import Path
 
 from .config import PipelineConfig
@@ -109,9 +111,9 @@ def cmd_check_ftp(args: argparse.Namespace, config: PipelineConfig) -> int:
             "modified": report.modified,
             "removed": report.removed,
         }
-    except Exception as exc:
+    except (*ftplib.all_errors, OSError, RuntimeError, ValueError, UnicodeDecodeError) as exc:
         status = {
-            "checked_at": __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat(),
+            "checked_at": datetime.now(UTC).isoformat(),
             "accessible": False,
             "host": config.ftp_host,
             "error": str(exc),
@@ -336,7 +338,7 @@ def cmd_sync_shard(args: argparse.Namespace, config: PipelineConfig) -> int:
                         shard_records[item.ftp_path] = record_entry
                         texts_by_program.setdefault(meta.program_slug, {})[meta.paper_id] = ocr_res.page_texts
                         print(f"  OK [{meta.program_slug}] {meta.course_name} ({meta.year}) -> {len(questions)} qs, {ocr_res.ocr_engine}")
-                    except Exception as exc:
+                    except Exception as exc:  # noqa: BLE001 - isolate single-paper ingest/OCR failures per shard
                         print(f"  ERR {item.ftp_path}: {exc}")
                         shard_records[item.ftp_path] = {
                             "ftp_path": item.ftp_path,

@@ -1,7 +1,6 @@
 import json
 
 import pytest
-
 from pyq_pipeline import ftp_crawler
 from pyq_pipeline.config import PipelineConfig
 from pyq_pipeline.ftp_crawler import load_manifest, save_manifest

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import http.client
 import json
 import os
 import smtplib
@@ -47,7 +48,7 @@ def read_github_gist_json(gist_id: str, filename: str, token: str | None = None)
             payload = json.loads(resp.read().decode("utf-8"))
         content = payload.get("files", {}).get(filename, {}).get("content", "")
         return json.loads(content) if content else {}
-    except Exception:
+    except (urllib.error.URLError, http.client.HTTPException, OSError, TimeoutError, json.JSONDecodeError, ValueError):
         return {}
 
 

@@ -76,7 +76,7 @@ def process_pdf(
 
     try:
         initial_pages, locked = extract_pdf_text_pages(input_pdf)
-    except Exception:
+    except Exception:  # noqa: BLE001 - pymupdf/pypdf raise library-specific exceptions on malformed PDFs
         if input_pdf.resolve() != output_pdf.resolve():
             shutil.copy2(input_pdf, output_pdf)
         return OcrResult(
@@ -152,7 +152,7 @@ def process_pdf(
         try:
             page_texts = _run_rapidocr_pages(input_pdf)
             ocr_engine = "rapidocr-text-only"
-        except Exception:
+        except Exception:  # noqa: BLE001 - optional rapidocr/onnxruntime fallback can fail at import or runtime
             ocr_engine = "no-ocr-engine"
         if input_pdf.resolve() != output_pdf.resolve():
             shutil.copy2(input_pdf, output_pdf)

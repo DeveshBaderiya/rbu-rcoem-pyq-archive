@@ -4,10 +4,11 @@ from __future__ import annotations
 
 import hashlib
 import json
+import logging
 import re
 import tempfile
 from dataclasses import asdict, dataclass, field
-from datetime import date, datetime, timezone
+from datetime import UTC, date, datetime
 from pathlib import Path
 
 from .config import DEPT_UI_LABELS, PROGRAM_LABELS, ROMAN_NUMERAL_MAP
@@ -21,6 +22,7 @@ from .metadata import (
 from .naming import canonicalize_program, resolve_department
 from .ocr_worker import process_pdf
 
+_LOG = logging.getLogger(__name__)
 _ZERO_WIDTH_RE = re.compile(r"[\u200b\u200c\u200d\ufeff]")
 _PAGE_HEADER_NOISE_RE = re.compile(
     r"(?:\b\d+\s*\|\s*P\s*a\s*g\s*e\b|\bP\s*a\s*g\s*e\b|\bPage\s+\d+(?:\s+of\s+\d+)?\b|"
@@ -213,8 +215,8 @@ def read_syllabus_text(path: Path, ocr_if_scanned: bool = True) -> str:
                 with tempfile.TemporaryDirectory() as tmp_dir:
                     ocr_res = process_pdf(path, Path(tmp_dir) / "ocr.pdf", min_chars_for_digital_pdf=40)
                     text = _clean_extracted_text(ocr_res.full_text)
-            except Exception:
-                pass
+            except Exception as exc:  # noqa: BLE001 - optional OCR fallback may fail if tools are absent or PDF corrupt
+                _LOG.debug("Syllabus OCR fallback skipped for %s: %s", path.name, exc)
         return text
     return _clean_extracted_text(path.read_text(encoding="utf-8", errors="replace"))
 
@@ -381,7 +383,7 @@ def _extend_wrapped_title(name: str, chunk: str) -> str:
                 and not re.match(
                     r"^(?:L\s*:|Total\s*Credits|SYLLABUS|Course\s*(?:Code|Title|Outcomes?|Objectives?)|T\s*:|P\s*:)",
                     nxt,
-                    re.I,
+                    re.IGNORECASE,
                 )
                 and len(nxt) <= 70
             ):
@@ -415,11 +417,10 @@ def _is_usable_syllabus_title(cand: str, code: str | None) -> bool:
 def _scan_chunk_course_title(lines: list[str], code: str | None) -> str:
     """Scan initial lines of a course block for an explicit `Course Title/Name` label."""
     for l_idx, raw_line in enumerate(lines):
-        if re.match(r"^Course\s*(?:Title|Name)\s*[:\-]?\s*$", raw_line, re.IGNORECASE):
-            if l_idx + 1 < len(lines):
-                line_c = _clean_course_name(lines[l_idx + 1], code)
-                if _is_usable_syllabus_title(line_c, code):
-                    return line_c
+        if re.match(r"^Course\s*(?:Title|Name)\s*[:\-]?\s*$", raw_line, re.IGNORECASE) and l_idx + 1 < len(lines):
+            line_c = _clean_course_name(lines[l_idx + 1], code)
+            if _is_usable_syllabus_title(line_c, code):
+                return line_c
         m_title_line = re.match(
             r"^Course(?!\s*(?:Outcomes?|Objectives?|Code|Category)\b)(?:\s*(?:Title|Name))?\s*(?:[:\-]\s*|\s+)(.+)$",
             raw_line,
@@ -607,8 +608,8 @@ def _extract_pdf_metadata_date(path: Path) -> int:
                 d_val = _valid_yyyymmdd(int(m.group(1)), int(m.group(2)), int(m.group(3)))
                 if d_val:
                     candidates.append(d_val)
-    except Exception:
-        pass
+    except Exception as exc:  # noqa: BLE001 - pypdf can raise varied PdfReadError subclasses on damaged headers
+        _LOG.debug("pypdf metadata date read failed for %s: %s", path.name, exc)
     if not candidates:
         try:
             raw = path.read_bytes()
@@ -617,8 +618,8 @@ def _extract_pdf_metadata_date(path: Path) -> int:
                 d_val = _valid_yyyymmdd(int(m.group(1)), int(m.group(2)), int(m.group(3)))
                 if d_val:
                     candidates.append(d_val)
-        except Exception:
-            pass
+        except OSError as exc:
+            _LOG.debug("Raw PDF metadata scan failed for %s: %s", path.name, exc)
     return max(candidates, default=0)
 
 
@@ -683,7 +684,7 @@ def extract_syllabus_source_date(
 
     # 5. File mtime fallback
     if path is not None and path.exists():
-        dt = datetime.fromtimestamp(path.stat().st_mtime, tz=timezone.utc)
+        dt = datetime.fromtimestamp(path.stat().st_mtime, tz=UTC)
         return dt.year * 10000 + dt.month * 100 + dt.day, False
 
     return 0, False
@@ -767,9 +768,7 @@ def ingest_syllabi_directory(
                 syl.is_latest = is_latest
 
                 src_hash = hashlib.sha1(
-                    f"{syl.program_slug}/{syl.dept_slug}/{syl.source_file}:{syl.course_code}:{syl.course_slug}".encode(
-                        "utf-8"
-                    )
+                    f"{syl.program_slug}/{syl.dept_slug}/{syl.source_file}:{syl.course_code}:{syl.course_slug}".encode()
                 ).hexdigest()[:6]
                 code_part = f"{syl.course_code.lower()}__" if syl.course_code else ""
                 target_dir = (
@@ -853,7 +852,7 @@ def load_parsed_syllabi(parsed_dir: Path) -> dict[str, ParsedSyllabus]:
     for entry in loaded_entries:
         by_group.setdefault((entry[0].program_slug, entry[0].dept_slug), []).append(entry)
 
-    for _grp_key, group in by_group.items():
+    for group in by_group.values():
         if all(has_flag for _s, has_flag in group):
             continue
         has_any_ver = any((s.scheme_year > 0 or s.source_date > 0) for s, _f in group)

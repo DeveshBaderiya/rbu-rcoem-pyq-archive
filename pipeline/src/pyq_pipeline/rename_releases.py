@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import concurrent.futures
+import contextlib
 import copy
 import http.client
 import json
@@ -14,17 +15,17 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from collections.abc import Callable
 from dataclasses import dataclass
-from typing import Callable
 
 from .config import PipelineConfig
 from .ftp_crawler import load_manifest, save_manifest
 from .metadata import (
+    _extract_course_code,
+    _extract_semester,
     _is_short_abbreviation_subject,
     _is_valid_course_code,
     _select_header_page,
-    _extract_course_code,
-    _extract_semester,
     clean_subject_fragment,
     format_course_title,
     is_placeholder_subject,
@@ -220,10 +221,8 @@ class GitHubReleaseClient:
     def _close_conn(self) -> None:
         conn = getattr(self._tls, "conn", None)
         if conn is not None:
-            try:
+            with contextlib.suppress(OSError, http.client.HTTPException):
                 conn.close()
-            except Exception:
-                pass
             self._tls.conn = None
 
     def _send_once(
@@ -446,11 +445,9 @@ def fetch_live_release_inventory(
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
         future_map = {pool.submit(client.list_release_assets_by_tag, tag): tag for tag in sorted_tags}
-        done_count = 0
-        for fut in concurrent.futures.as_completed(future_map):
+        for done_count, fut in enumerate(concurrent.futures.as_completed(future_map), start=1):
             tag = future_map[fut]
             inventory[tag] = fut.result()
-            done_count += 1
             if done_count % 15 == 0 or done_count == len(sorted_tags):
                 print(
                     f"Inventoried {done_count}/{len(sorted_tags)} release tags ({client.api_calls} API calls)...",
