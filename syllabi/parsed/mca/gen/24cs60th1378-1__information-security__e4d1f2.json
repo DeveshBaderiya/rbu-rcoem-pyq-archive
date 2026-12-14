@@ -74,6 +74,9 @@
       "raw_text": "Security Overview, Policy, Encapsulating Security Payload (ESP). E-Mail Security: Pretty Good Privacy, S/MIME. System Security: Intruders, Malicious Software, Firewalls."
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "MCA",
   "program_slug": "mca",
   "department": "General",

@@ -85,6 +85,9 @@
       "raw_text": "NP-hard and NP complete, decision and optimization problems, polynomial reduction, graph based problems on NP Principle , vertex cover problem, clique cover problem"
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221102,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

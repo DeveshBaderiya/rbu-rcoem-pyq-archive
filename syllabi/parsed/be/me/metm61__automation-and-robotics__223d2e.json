@@ -105,6 +105,9 @@
       "raw_text": "Path and Trajectory planning, meaning of sensing, various sensors and actuators in robotics, industrial applications of robots i.e. material handling, processing, assembly, inspection, etc. Mobile robots, In - pipe robot for cleaning and inspection, underwater robot, recent in robotic technology."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ME",

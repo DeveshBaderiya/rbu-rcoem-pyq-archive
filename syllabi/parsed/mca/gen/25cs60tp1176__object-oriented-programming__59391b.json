@@ -85,6 +85,9 @@
       "raw_text": "in JSP, JSP Actions,Managing Sessions using JSP, JSP with beans. Java Database Connectivity, Servlets - Introduction Servlets vs CGI, Servlets API Overview, Servlets Life Cycle, Coding Writing &runningsimple Servlets, Generic Servlets, HTTPServlet, Servlets Config, Servlets Contest Writing Servlets to handle Get& Post methods."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250725,
+  "is_latest": true,
   "program": "MCA",
   "program_slug": "mca",
   "department": "General",

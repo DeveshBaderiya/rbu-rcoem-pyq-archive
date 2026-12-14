@@ -1,0 +1,115 @@
+{
+  "course_slug": "block-chain",
+  "course_code": "ECST402-4",
+  "course_name": "Block Chain",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Blockchain Introduction: 5 Hours",
+      "hours": null,
+      "topics": [
+        "Overview of Block chain",
+        "History of Blockchain",
+        "Blockchain Objectives",
+        "Blockchain Technology Mechanisms & Networks",
+        "Blockchain Users & Adoption",
+        "Blockchain Challenges",
+        "P2P Systems",
+        "Hash Pointers and Data Structures",
+        "Blockchain Transaction",
+        "Types of Blockchain Platform"
+      ],
+      "raw_text": "Overview of Block chain, History of Blockchain, Blockchain Objectives, Blockchain Technology Mechanisms & Networks, Blockchain Users & Adoption, Blockchain Challenges, P2P Systems, Hash Pointers and Data Structures, Blockchain Transaction, Types of Blockchain Platform."
+    },
+    {
+      "unit_number": 2,
+      "title": "Consensus Mechanism: 5 Hours",
+      "hours": null,
+      "topics": [
+        "Permissioned Blockchain",
+        "Permisionless Blockchain",
+        "Different Consensus Mechanism",
+        "Proof of Work",
+        "Proof of Stake",
+        "Proof of Activity",
+        "Proof of Burn",
+        "Proof of Elapsed Time",
+        "Proof of Authority",
+        "Proof of Importance"
+      ],
+      "raw_text": "Permissioned Blockchain, Permisionless Blockchain , Different Consensus Mechanism, Proof of Work, Proof of Stake, Proof of Activity, Proof of Burn, Proof of Elapsed Time, Proof of Authority, Proof of Importance."
+    },
+    {
+      "unit_number": 3,
+      "title": "Cryptography Fundamentals 6 Hours",
+      "hours": null,
+      "topics": [
+        "Encryption",
+        "Digital Signatures",
+        "Public-Key Cryptography",
+        "Private Key Cryptography",
+        "Distributed Denial-of-Service (DDoS) Attack",
+        "51% Attack",
+        "Double spending problem",
+        "Merkel Tree",
+        "Security Threats to Blockchain Technology"
+      ],
+      "raw_text": "Encryption, Digital Signatures, Public-Key Cryptography, Private Key Cryptography, Distributed Denial-of-Service (DDoS) Attack, 51% Attack, Double spending problem, Merkel Tree, Security Threats to Blockchain Technology"
+    },
+    {
+      "unit_number": 4,
+      "title": "Crypto currency and Wallet 6 Hours",
+      "hours": null,
+      "topics": [
+        "Types of Wallets",
+        "Desktop Wallet",
+        "App based Wallet",
+        "Browser based wallet",
+        "MetaMask",
+        "Creating an account in MetaMask",
+        "Use of faucet to fund wallet",
+        "transfer of cryptocurrency in MetaMask"
+      ],
+      "raw_text": "Types of Wallets, Desktop Wallet, App based Wallet, Browser based wallet, MetaMask, Creating an account in MetaMask, Use of faucet to fund wallet, transfer of cryptocurrency in MetaMask."
+    },
+    {
+      "unit_number": 5,
+      "title": "Smart contract and Ethereum 7 Hours",
+      "hours": null,
+      "topics": [
+        "Overview of Ethereum",
+        "Writing Smart Contract in Solidity",
+        "Remix IDE",
+        "Different networks of Ethereum",
+        "understanding blocks in blockchain",
+        "compilation and deployment of smart contracts in Remix"
+      ],
+      "raw_text": "Overview of Ethereum, Writing Smart Contract in Solidity, Remix IDE, Different networks of Ethereum, understanding blocks in blockchain, compilation and deployment of smart contracts in Remix"
+    },
+    {
+      "unit_number": 6,
+      "title": "Use Cases 6 Hours",
+      "hours": null,
+      "topics": [
+        "Enterprise application of Block chain: Cross border payments",
+        "Know Your Customer (KYC)",
+        "Food Security",
+        "Block chain enabled Trade",
+        "We Trade \u2013 Trade Finance Network",
+        "Supply Chain Financing",
+        "Identity on Block chain",
+        "Blockchain in energy sector",
+        "Blockchain in governance"
+      ],
+      "raw_text": "Enterprise application of Block chain: Cross border payments, Know Your Customer (KYC), Food Security, Block chain enabled Trade, We Trade \u2013 Trade Finance Network, Supply Chain Financing, Identity on Block chain, Blockchain in energy sector, Blockchain in governance."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

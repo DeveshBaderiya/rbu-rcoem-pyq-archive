@@ -90,6 +90,9 @@
       "raw_text": "conditions, Time of Check Versus Time of Use and its protection mechanisms. Validating Input and Interprocess Communication, Securing Signal Handlers and File Operations. XSS scripting attack and its types \u2013 Persistent and Non persistent attack XSS Countermeasures and Bypassing the XSS Filters"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

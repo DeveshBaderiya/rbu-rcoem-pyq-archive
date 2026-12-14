@@ -84,6 +84,9 @@
       "raw_text": "Antenna, Log-Periodic Antenna, Micro strip Patch Antenna, Parabolic reflectors, Lens antenna, folded dipole, Turnstile antenna, Horn antenna, Travelling wave antenna, Cassegrain antenna"
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250701,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

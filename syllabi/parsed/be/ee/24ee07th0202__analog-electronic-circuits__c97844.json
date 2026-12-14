@@ -60,6 +60,9 @@
       "raw_text": "Op-amp linear and nonlinear applications: Voltage follower, summing amplifiers, integrators and differentiators, difference amplifiers & instrumentation amplifiers, Clipper, Clamper, Comparators, Schmitt trigger circuits"
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20250801,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "EE",

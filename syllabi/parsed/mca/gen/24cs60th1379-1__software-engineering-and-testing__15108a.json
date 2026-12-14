@@ -92,6 +92,9 @@
       "raw_text": "Test Planning, Test Case Design, and Test Data Management, Regression Testing and Performance Testing, Debugging Techniques and Tools, Software Quality Assurance (SQA) and Standards (CMMI, ISO), Testing in Agile Environments, Emerging Trends: AI in Testing, Continuous Testing in DevOps"
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "MCA",
   "program_slug": "mca",
   "department": "General",

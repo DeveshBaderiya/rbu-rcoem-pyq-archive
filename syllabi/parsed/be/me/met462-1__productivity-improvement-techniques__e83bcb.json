@@ -95,6 +95,9 @@
       "raw_text": "maintenance. Reliability and maintainability analysis Failure data analysis, reliability, MTBT, MTTR, Bath tub curve, series parallel and stand by system.TPM"
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ME",

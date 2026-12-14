@@ -92,6 +92,9 @@
       "raw_text": "\uf0b7 Goal Seek and Scenario Manager \uf0b7 Data Tables (One-Variable and Two-Variable) \uf0b7 Basic use of Solver (optional/advanced)"
     }
   ],
+  "scheme_year": 2029,
+  "source_date": 20251101,
+  "is_latest": true,
   "program": "BBA",
   "program_slug": "bba",
   "department": "General",

@@ -80,6 +80,9 @@
       "raw_text": "The basic model for Turing machines (TM), Turing recognizable recursively enumerable) and Turing-decidable (recursive) languages, variants of Turing machines, unrestricted grammars and equivalence with Turing machines, TMs as enumerators."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250618,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

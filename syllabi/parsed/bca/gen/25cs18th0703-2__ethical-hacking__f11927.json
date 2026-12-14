@@ -84,6 +84,9 @@
       "raw_text": "Weakness.VNC, Microsoft Terminal Server and Citrix ICA, Advanced Techniques Session Hijacking, Back Doors, Trojans, Cryptography, Subverting the systems Environment, Social Engineering, Web Hacking, Web server hacking web application hacking, Hacking the internet Use, Malicious Mobile code, SSL fraud, E-mail Hacking, IRC hacking, Global countermeasures to Internet User Hacking."
     }
   ],
+  "scheme_year": 2029,
+  "source_date": 20251108,
+  "is_latest": true,
   "program": "BCA",
   "program_slug": "bca",
   "department": "General",

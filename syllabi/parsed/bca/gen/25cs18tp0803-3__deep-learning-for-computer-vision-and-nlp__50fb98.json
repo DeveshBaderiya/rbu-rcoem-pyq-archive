@@ -81,6 +81,9 @@
       "raw_text": "Transformer Architecture (Encoder-Decoder), Pretrained Models: BERT, GPT. Vision Transformers (ViT). Test book: 1. Deep Learning, Ian Goodfellow, Yoshua Bengio and Aaron Courville, MIT Press 2. Speech and Language Processing by Daniel Jurafsky and James H. Martin. 3. Deep Learning for Computer Vision, by Rajalingappaa Shanmugamani packt"
     }
   ],
+  "scheme_year": 2029,
+  "source_date": 20251108,
+  "is_latest": true,
   "program": "BCA",
   "program_slug": "bca",
   "department": "General",

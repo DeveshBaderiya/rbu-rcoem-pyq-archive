@@ -73,6 +73,9 @@
       "raw_text": "Formation and solution of difference equations, definition and properties of Z- Transform, its inversion, relation with Laplace transform, application of Z-transform to solve difference equations with constant coefficient."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221031,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

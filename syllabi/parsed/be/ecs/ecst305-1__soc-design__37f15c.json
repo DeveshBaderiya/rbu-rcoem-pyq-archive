@@ -1,0 +1,102 @@
+{
+  "course_slug": "soc-design",
+  "course_code": "ECST305-1",
+  "course_name": "SOC Design",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to the Systems Approach : System Architecture: An Overvie",
+      "hours": 6,
+      "topics": [
+        "Introduction to the Systems Approach : System Architecture: An Overview",
+        "Hardware and Software: Programmability Versus Performance",
+        "Product Economics and Implications for SoC",
+        "Dealing with Design Complexity",
+        "Chip Basics: Time",
+        "Area",
+        "Power",
+        "Reliability and Configurability"
+      ],
+      "raw_text": "Introduction to the Systems Approach : System Architecture: An Overview, Hardware and Software: Programmability Versus Performance, Product Economics and Implications for SoC, Dealing with Design Complexity, Chip Basics: Time, Area, Power, Reliability and Configurability"
+    },
+    {
+      "unit_number": 2,
+      "title": "Processors: Processor Selection for SoC",
+      "hours": 6,
+      "topics": [
+        "Processors: Processor Selection for SoC",
+        "Basic concepts in Processor Micro Architecture",
+        "Instruction handling",
+        "Buffers",
+        "Branches",
+        "Vector Processors and Vector Instructions extensions",
+        "VLIW Processors",
+        "Superscalar Processors"
+      ],
+      "raw_text": "Processors: Processor Selection for SoC, Basic concepts in Processor Micro Architecture, Instruction handling. Buffers, Branches, Vector Processors and Vector Instructions extensions, VLIW Processors, Superscalar Processors."
+    },
+    {
+      "unit_number": 3,
+      "title": "Memory Design: Overview of SoC external memory and Internal Memory",
+      "hours": 6,
+      "topics": [
+        "Memory Design: Overview of SoC external memory and Internal Memory",
+        "Memory Technology: Off-Chip Memories",
+        "Embedded Memories",
+        "Cache memory",
+        "Virtual Memory",
+        "SoC Memory System",
+        "Models of Simple Processor \u2013 memory interaction"
+      ],
+      "raw_text": "Memory Design: Overview of SoC external memory and Internal Memory, Memory Technology: Off-Chip Memories, Embedded Memories, Cache memory, Virtual Memory , SoC Memory System, Models of Simple Processor \u2013 memory interaction."
+    },
+    {
+      "unit_number": 4,
+      "title": "Interconnect: Overview: Interconnect Architectures",
+      "hours": 6,
+      "topics": [
+        "Interconnect: Overview: Interconnect Architectures",
+        "Bus: SoC Standard Buses",
+        "AMBA",
+        "Core Connect",
+        "Interface Units: Bus Sockets and Bus Wrappers"
+      ],
+      "raw_text": "Interconnect: Overview: Interconnect Architectures, Bus: SoC Standard Buses, AMBA, Core Connect, Interface Units: Bus Sockets and Bus Wrappers"
+    },
+    {
+      "unit_number": 5,
+      "title": "Network on Chip: Architecture",
+      "hours": 5,
+      "topics": [
+        "Network on Chip: Architecture",
+        "Topologies",
+        "Switching strategies",
+        "Routing Algorithm",
+        "flow control techniques",
+        "Router Microarchitecture",
+        "Layered Architecture and Network Interface Unit",
+        "Performance Metrics"
+      ],
+      "raw_text": "Network on Chip: Architecture, Topologies, Switching strategies, Routing Algorithm, flow control techniques, Router Microarchitecture, Layered Architecture and Network Interface Unit, Performance Metrics"
+    },
+    {
+      "unit_number": 6,
+      "title": "Requirements and Concepts of Embedded MPSoCs",
+      "hours": 7,
+      "topics": [
+        "Requirements and Concepts of Embedded MPSoCs",
+        "MPSoC Design Techniques: Performance and Flexibility Considerations",
+        "AI and Machine Learning in SoCs"
+      ],
+      "raw_text": "Requirements and Concepts of Embedded MPSoCs, MPSoC Design Techniques: Performance and Flexibility Considerations, AI and Machine Learning in SoCs"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

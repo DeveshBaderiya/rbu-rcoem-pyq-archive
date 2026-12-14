@@ -60,6 +60,9 @@
       "raw_text": "voltage regulator, series voltage regulator with Darlington pair. Design factors to consider \u2013 output peak to peak ripple, over voltage and over load protection."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250701,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

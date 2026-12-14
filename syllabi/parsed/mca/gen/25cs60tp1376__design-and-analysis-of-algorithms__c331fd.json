@@ -84,6 +84,9 @@
       "raw_text": "Introduction to NP and Intractability: Introduction to NP-Completeness, The Classes P and NP, NP-Complete Problems, Cook's Theorem, Some Reductions, Non-determinism."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250725,
+  "is_latest": true,
   "program": "MCA",
   "program_slug": "mca",
   "department": "General",

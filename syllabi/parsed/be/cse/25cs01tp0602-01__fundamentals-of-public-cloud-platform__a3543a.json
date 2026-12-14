@@ -83,6 +83,9 @@
       "raw_text": "- Cloud Migration Basics - Multi-Cloud Architecture & Vendor Lock-in Issues - Monitoring, Security, and Compliance in the Cloud - Real-world Case Studies: Multi-cloud in E-Commerce, Banking, EdTech - Cloud Cost Optimization Techniques - Industry-recognized certifications: AWS Cloud Practitioner, Azure Fundamentals (AZ-900), GCP ACE Suggested Lab Activities - Setting up cloud accounts (AWS, Azure, GCP) - VM creation, object storage, networking on all three platforms - Role management and permissions demo - Cost estimation tasks using pricing calculators - Simple serverless app deployment (Lambda/Azure Functions/Cloud Functions)"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

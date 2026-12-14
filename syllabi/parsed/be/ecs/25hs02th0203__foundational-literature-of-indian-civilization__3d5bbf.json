@@ -1,0 +1,72 @@
+{
+  "course_slug": "foundational-literature-of-indian-civilization",
+  "course_code": "25HS02TH0203",
+  "course_name": "Foundational Literature of Indian Civilization",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-updated-on-8th-Aug.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of Indian Knowledge System",
+      "hours": null,
+      "topics": [
+        "Importance of ancient knowledge",
+        "Defining IKS",
+        "IKS classification framework",
+        "Historicity of IKS",
+        "Some unique aspects of IKS"
+      ],
+      "raw_text": "\u25cf Importance of ancient knowledge \u25cf Defining IKS \u25cf IKS classification framework \u25cf Historicity of IKS \u25cf Some unique aspects of IKS"
+    },
+    {
+      "unit_number": 2,
+      "title": "The Vedic Corpus",
+      "hours": null,
+      "topics": [
+        "Introduction to Vedas",
+        "Four Vedas and their divisions",
+        "Six Vedangas",
+        "Distinct features of Vedic life"
+      ],
+      "raw_text": "\u25cf Introduction to Vedas \u25cf Four Vedas and their divisions \u25cf Six Vedangas \u25cf Distinct features of Vedic life"
+    },
+    {
+      "unit_number": 3,
+      "title": "Indian Philosophical Systems",
+      "hours": null,
+      "topics": [
+        "Development and unique features",
+        "Vedic schools of philosophy: o Samkhya and Yoga School o Nyaya and Vaisheshika School o Purva-Mimamsa and Vedanta schools of philosophy",
+        "Non-Vedic philosophies: o Jainism, Buddhism, and other approaches"
+      ],
+      "raw_text": "\u25cf Development and unique features \u25cf Vedic schools of philosophy: o Samkhya and Yoga School o Nyaya and Vaisheshika School o Purva-Mimamsa and Vedanta schools of philosophy \u25cf Non-Vedic philosophies: o Jainism, Buddhism, and other approaches"
+    },
+    {
+      "unit_number": 4,
+      "title": "Vedic Maths -1",
+      "hours": null,
+      "topics": [
+        "Introduction of Vedic Mathematics",
+        "Bodhyan geometry",
+        "circular functions",
+        "inverse circular functions"
+      ],
+      "raw_text": "\u25cf Introduction of Vedic Mathematics \u25cf Bodhyan geometry \u25cf circular functions \u25cf inverse circular functions"
+    },
+    {
+      "unit_number": 5,
+      "title": "Vedic Maths -2",
+      "hours": null,
+      "topics": [
+        "Multiplication of polynomials using: o Nikhila\u1e43 Sutra o \u016ardhvatiryagbhy\u0101m Sutra o Verification using Gunitasamuccaya\u1e25 Sutra Division of two polynomials using: o Par\u0101vartya Yojayet Sutra HCF and LCM of two polynomials using: o \u0100dyam\u0101dyen\u0101ntyamantyena Sutra o \u0100nur\u016bpye\u1e47a Sutra Factorization of polynomials up to degree 3 using: o \u0100nur\u016bpye\u1e47a Sutra o Lopanasth\u0101pan\u0101bhy\u0101m Sutra o \u0100dyam\u0101dyen\u0101ntyamantyena Sutra"
+      ],
+      "raw_text": "Multiplication of polynomials using: o Nikhila\u1e43 Sutra o \u016ardhvatiryagbhy\u0101m Sutra o Verification using Gunitasamuccaya\u1e25 Sutra Division of two polynomials using: o Par\u0101vartya Yojayet Sutra HCF and LCM of two polynomials using: o \u0100dyam\u0101dyen\u0101ntyamantyena Sutra o \u0100nur\u016bpye\u1e47a Sutra Factorization of polynomials up to degree 3 using: o \u0100nur\u016bpye\u1e47a Sutra o Lopanasth\u0101pan\u0101bhy\u0101m Sutra o \u0100dyam\u0101dyen\u0101ntyamantyena Sutra"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250808,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -104,6 +104,9 @@
       "raw_text": "Overview of integration in Salesforce, Integration tools: REST API, SOAP API, and Bulk API, Salesforce Connect, Introduction to Mulesoft for Salesforce integration, Introduction to Salesforce DX, Source-driven development and version control, Continuous Integration and Continuous Delivery (CI/CD) in Salesforce., Introduction to reports, types of reports, report builder, formatting reports, dashboard introduction, dashboard generation, charts in dashboards, limitations of Salesforce reports."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

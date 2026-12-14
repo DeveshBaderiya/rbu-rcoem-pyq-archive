@@ -89,6 +89,9 @@
       "raw_text": "Storage allocation & Error Handling- Run time storage administration, stack allocation, Activation of Procedures, Storage Allocation Strategies, Garbage Collection, symbol table management, Error handling, Error detection and recovery- lexical, syntactic and semantic, Error recovery in LL & LR Parser"
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250618,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

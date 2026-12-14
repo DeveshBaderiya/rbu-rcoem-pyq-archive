@@ -76,6 +76,9 @@
       "raw_text": "(AIF360, What-If Tool, Interpret ML), Use cases in healthcare, finance, and criminal justice, Explainability in NLP and computer vision, Causal inference and counterfactual explanations, Design of fair and interpretable ML systems, Hands-on mini-project on building a trustworthy AI model"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

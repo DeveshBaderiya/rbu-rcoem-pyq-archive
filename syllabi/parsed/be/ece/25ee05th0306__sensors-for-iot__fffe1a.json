@@ -85,6 +85,9 @@
       "raw_text": "\uf0b7 Selection criteria for sensors and actuators: range, sensitivity, resolution, linearity, power \uf0b7 Case studies in: \uf0b7 Industrial Automation: position sensing, pressure control \uf0b7 Health Care Systems: wearable sensors, haptic feedback \uf0b7 Automotive: proximity sensors, throttle/steering actuators \uf0b7 Consumer Electronics: touch sensors, vibration motors \uf0b7 Reliability, environmental considerations, lifecycle, cost constraints"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250805,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

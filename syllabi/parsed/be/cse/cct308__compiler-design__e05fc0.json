@@ -101,6 +101,9 @@
       "raw_text": "Run time storage administration stack allocation, Activation of Procedures, Storage Allocation Strategies, symbol table management, Error detection and recovery- lexical, syntactic and semantic."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221102,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

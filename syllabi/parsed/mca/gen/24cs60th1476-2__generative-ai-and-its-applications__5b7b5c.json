@@ -35,6 +35,9 @@
       "raw_text": "attention, Scaled dot product Attention. Multi-Head Attention. UNIT \u2013 V Positional Encoding, Requirements of the Positional Embedding, Formulation of Positional Embedding Vectors, Layer Normalization: Batch Normalization, Internal covariate shift, Implementation of Transformers using PyTorch"
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "MCA",
   "program_slug": "mca",
   "department": "General",

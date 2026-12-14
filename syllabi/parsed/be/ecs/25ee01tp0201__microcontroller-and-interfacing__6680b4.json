@@ -1,0 +1,99 @@
+{
+  "course_slug": "microcontroller-and-interfacing",
+  "course_code": "25EE01TP0201",
+  "course_name": "Microcontroller and Interfacing",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-.docx.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to RISC and CISC processors",
+      "hours": 6,
+      "topics": [
+        "Introduction to RISC and CISC processors",
+        "Harvard and Von Neumann architecture",
+        "Introduction to Intel's 8086 architecture",
+        "pin diagram",
+        "bus concepts",
+        "addressing modes",
+        "segmentation",
+        "pipelining"
+      ],
+      "raw_text": "Introduction to RISC and CISC processors, Harvard and Von Neumann architecture, Introduction to Intel's 8086 architecture, pin diagram, bus concepts, addressing modes, segmentation, pipelining."
+    },
+    {
+      "unit_number": 2,
+      "title": "Instruction set",
+      "hours": 6,
+      "topics": [
+        "Instruction set",
+        "stack and subroutines- simple and nested",
+        "stack manipulation",
+        "Memory mapping",
+        "interrupts-concept and structure",
+        "interrupt service routines",
+        "simple programs"
+      ],
+      "raw_text": "Instruction set, stack and subroutines- simple and nested, stack manipulation, Memory mapping, interrupts-concept and structure, interrupt service routines, simple programs."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to x51 Family Microcontrollers",
+      "hours": 6,
+      "topics": [
+        "Introduction to x51 Family Microcontrollers",
+        "their Architecture,pindiagram,addressing mode SFRs"
+      ],
+      "raw_text": "Introduction to x51 Family Microcontrollers, their Architecture,pindiagram,addressing mode SFRs."
+    },
+    {
+      "unit_number": 4,
+      "title": "Instruction of 8051",
+      "hours": 6,
+      "topics": [
+        "Instruction of 8051",
+        "stack and subroutines- Memory concept",
+        "interrupts-concept and structure",
+        "interrupt service routines",
+        "Sleep mode",
+        "idle mode",
+        "Run Mode. simple programming"
+      ],
+      "raw_text": "Instruction of 8051 , stack and subroutines- Memory concept, interrupts-concept and structure, interrupt service routines, Sleep mode, idle mode, Run Mode. simple programming."
+    },
+    {
+      "unit_number": 5,
+      "title": "Interfacing of Switches & Relays",
+      "hours": 6,
+      "topics": [
+        "Interfacing of Switches & Relays",
+        "Stepper motor",
+        "LED",
+        "SSD",
+        "LCD",
+        "Analog-to-Digital Converter (ADC)",
+        "DC motor with x51controller"
+      ],
+      "raw_text": "Interfacing of Switches & Relays, Stepper motor, LED, SSD, LCD, Analog-to-Digital Converter (ADC), DC motor with x51controller."
+    },
+    {
+      "unit_number": 6,
+      "title": "Commutation Protocols used with microcontroller: Parallel communicatio",
+      "hours": 5,
+      "topics": [
+        "Commutation Protocols used with microcontroller: Parallel communication",
+        "Serial communication",
+        "Serial Peripheral Interface (SPI)",
+        "I2C Communication",
+        "Introduction to USB"
+      ],
+      "raw_text": "Commutation Protocols used with microcontroller: Parallel communication, Serial communication, Serial Peripheral Interface (SPI), I2C Communication, Introduction to USB."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20261214,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

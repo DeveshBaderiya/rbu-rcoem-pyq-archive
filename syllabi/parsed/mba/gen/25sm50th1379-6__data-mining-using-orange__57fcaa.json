@@ -75,6 +75,9 @@
       "raw_text": "Analysis using Orange, Dimensionality Reduction Techniques: PCA and t-SNE, Visual Analytics with Heatmaps, Scatter Plots, and Decision Boundaries, Building End-to-End Data Mining Projects in Orange"
     }
   ],
+  "scheme_year": 2027,
+  "source_date": 20251111,
+  "is_latest": true,
   "program": "MBA",
   "program_slug": "mba",
   "department": "General",

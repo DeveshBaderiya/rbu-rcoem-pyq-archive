@@ -88,6 +88,9 @@
       "raw_text": "Vector Differentiation, Directional derivatives, total derivative , Gradient, curl and divergence. Vector integration , Theorems of Green, Gauss and Stokes. Topics for self learning Maxima and minima for function of one variable, Geometrical interpretation of Partial Differentiation (Tangent plane and Normal line ) , Applications of definite integrals to evaluate perimeter, area, surface areas and volumes of revolutions."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221102,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

@@ -99,6 +99,9 @@
       "raw_text": "Policy Gradient and Actor Critic Methods, REINFORCE Algorithm and Stochastic Policy Search, Vanilla Policy Gradient (VPG), Asynchronous Advantage Actor-Critic (A3C), Generalized Advantage Estimation (GAE), Advantage Actor-Critic(A2C), Deep Deterministic Policy Gradient (DDPG)"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

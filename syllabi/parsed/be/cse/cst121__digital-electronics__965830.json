@@ -80,6 +80,9 @@
       "raw_text": "Introduction to \u00b5p 8085, Addressing modes, Instruction set, Programming of \u00b5p 8085."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

@@ -1,0 +1,45 @@
+{
+  "course_slug": "design-thinking-and-innovation",
+  "course_code": "25EE01TP0104",
+  "course_name": "Design Thinking and Innovation",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-.docx.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Understanding the Foundation of Design Thinking",
+      "hours": null,
+      "topics": [
+        "Unit 1: Introduction and Background of Design Thinking",
+        "Unit 2: Getting started with Problem Statement (Initial stages of understanding the problem)"
+      ],
+      "raw_text": "\u25cf Unit 1: Introduction and Background of Design Thinking \u25cf Unit 2: Getting started with Problem Statement (Initial stages of understanding the problem)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Deep Dive into Problem Understanding and Ideation",
+      "hours": null,
+      "topics": [
+        "Unit 2: Getting started with Problem Statement (In-depth problem analysis)",
+        "Unit 3: Identifying real problem",
+        "Unit 4: Deliver on Big Idea: Ideation and Prioritization"
+      ],
+      "raw_text": "\u25cf Unit 2: Getting started with Problem Statement (In-depth problem analysis) \u25cf Unit 3: Identifying real problem \u25cf Unit 4: Deliver on Big Idea: Ideation and Prioritization"
+    },
+    {
+      "unit_number": 3,
+      "title": "Bringing Ideas to Life and Validation",
+      "hours": null,
+      "topics": [
+        "Unit 5: Model creation and Idea pitching Syllabus"
+      ],
+      "raw_text": "\u25cf Unit 5: Model creation and Idea pitching Syllabus:"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20261214,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

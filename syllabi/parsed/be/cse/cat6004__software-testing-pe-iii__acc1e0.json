@@ -87,6 +87,9 @@
       "raw_text": "and HTTP Methods (GET, POST, PUT, DELETE), Testing APIs using Postman, Introduction to Performance Testing, Load Testing using Apache JMeter."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

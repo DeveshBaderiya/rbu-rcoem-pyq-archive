@@ -106,6 +106,9 @@
       "raw_text": "Thrust power, propulsive power. Thermal efficiency, propulsive efficiency. Overall efficiency."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ME",

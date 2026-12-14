@@ -1,0 +1,93 @@
+{
+  "course_slug": "generative-adversarial-network",
+  "course_code": "ECST407-3",
+  "course_name": "Generative Adversarial Network",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Generative Adversarial Networks (GANs)",
+      "hours": null,
+      "topics": [
+        "Overview of Generative Models",
+        "Introduction to GANs: History and Evolution",
+        "Basic Components of GANs: Generator and Discriminator",
+        "Understanding the Generative Process in GANs",
+        "Applications of GANs in Various Fields",
+        "Ethical Considerations and Challenges in GANs"
+      ],
+      "raw_text": "Overview of Generative Models, Introduction to GANs: History and Evolution, Basic Components of GANs: Generator and Discriminator, Understanding the Generative Process in GANs, Applications of GANs in Various Fields, Ethical Considerations and Challenges in GANs"
+    },
+    {
+      "unit_number": 2,
+      "title": "Fundamentals of GAN Architectures",
+      "hours": null,
+      "topics": [
+        "Architectural Overview: Vanilla GAN",
+        "DCGAN",
+        "CGAN",
+        "etc",
+        "Generator Architecture: Feedforward vs",
+        "Convolutional Networks",
+        "Discriminator Architecture: Convolutional Neural Networks (CNNs) in GANs Loss Functions in GANs: Minimax Game",
+        "Jensen-Shannon Divergence",
+        "Wasserstein Distance",
+        "Training GANs: Challenges and Strategies",
+        "Evaluating GAN Performance: Metrics and Techniques"
+      ],
+      "raw_text": "Architectural Overview: Vanilla GAN, DCGAN, CGAN, etc., Generator Architecture: Feedforward vs. Convolutional Networks, Discriminator Architecture: Convolutional Neural Networks (CNNs) in GANs Loss Functions in GANs: Minimax Game, Jensen-Shannon Divergence, Wasserstein Distance, Training GANs: Challenges and Strategies, Evaluating GAN Performance: Metrics and Techniques"
+    },
+    {
+      "unit_number": 3,
+      "title": "Advanced GAN Architectures and Techniques",
+      "hours": null,
+      "topics": [
+        "Conditional GANs (cGANs): Incorporating Auxiliary Information",
+        "Progressive GANs: Training High-Resolution Images",
+        "StyleGAN and StyleGAN2: Style-Based Generative Models",
+        "CycleGAN: Unpaired Image-to-Image Translation",
+        "Attention Mechanisms in GANs",
+        "Self-Attention Generative Adversarial Networks (SAGANs)",
+        "Other Variants and Innovations in GAN Architectures"
+      ],
+      "raw_text": "Conditional GANs (cGANs): Incorporating Auxiliary Information, Progressive GANs: Training High-Resolution Images, StyleGAN and StyleGAN2: Style-Based Generative Models, CycleGAN: Unpaired Image-to-Image Translation, Attention Mechanisms in GANs, Self-Attention Generative Adversarial Networks (SAGANs), Other Variants and Innovations in GAN Architectures"
+    },
+    {
+      "unit_number": 4,
+      "title": "Practical Implementation of GANs",
+      "hours": null,
+      "topics": [
+        "Setting up Development Environment: Python",
+        "TensorFlow",
+        "PyTorch",
+        "Data Preparation and Preprocessing for GAN Training",
+        "Implementing Vanilla GAN from Scratch",
+        "Hands-on Projects: Image Generation with DCGAN",
+        "Image-to-Image Translation with CycleGAN",
+        "Text-to-Image Generation with StackGAN,Sketch-to-Image Generation with Pix2Pix"
+      ],
+      "raw_text": "Setting up Development Environment: Python, TensorFlow, PyTorch, Data Preparation and Preprocessing for GAN Training, Implementing Vanilla GAN from Scratch, Hands-on Projects: Image Generation with DCGAN, Image-to-Image Translation with CycleGAN, Text-to-Image Generation with StackGAN,Sketch-to-Image Generation with Pix2Pix"
+    },
+    {
+      "unit_number": 5,
+      "title": "GANs in Real-world Applications and Future Directions",
+      "hours": null,
+      "topics": [
+        "GANs in Computer Vision: Image Generation, Super-Resolution, Inpainting",
+        "GANs in Natural Language Processing: Text Generation, Dialogue Generation",
+        "GANs in Healthcare: Medical Image Analysis, Drug Discovery",
+        "GANs in Creative Industries: Art Generation, Music Generation",
+        "Ethical Considerations and Societal Impact of GANs",
+        "Future Directions and Emerging Trends in GAN Research"
+      ],
+      "raw_text": "GANs in Computer Vision: Image Generation, Super-Resolution, Inpainting; GANs in Natural Language Processing: Text Generation, Dialogue Generation; GANs in Healthcare: Medical Image Analysis, Drug Discovery; GANs in Creative Industries: Art Generation, Music Generation; Ethical Considerations and Societal Impact of GANs; Future Directions and Emerging Trends in GAN Research"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

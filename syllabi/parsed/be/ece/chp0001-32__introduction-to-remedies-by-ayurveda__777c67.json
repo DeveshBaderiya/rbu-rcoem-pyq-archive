@@ -1,0 +1,47 @@
+{
+  "course_slug": "introduction-to-remedies-by-ayurveda",
+  "course_code": "CHP0001-32",
+  "course_name": "Introduction to Remedies by Ayurveda",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Ayurveda",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Different types of Ayurvedic formulations: Churn, Bhasma, Vati, Tailum",
+      "hours": null,
+      "topics": [
+        "Different types of Ayurvedic formulations: Churn, Bhasma, Vati, Tailum"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to Methods of preparation",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Characterization, applications",
+      "hours": null,
+      "topics": [
+        "Practicals based on above syllabus 1) Preparations of some medicinal oils like Bramhi tel, Bramhi Awala, Vatnashak Tel, Bhurngraj Tel etc. 2) Preparation of Churn, like Trifala Churn, Hingastak Churn, Trikut Churn etc. 3) Preparation of some Bhasmas and vati"
+      ],
+      "raw_text": "Practicals based on above syllabus 1) Preparations of some medicinal oils like Bramhi tel, Bramhi Awala, Vatnashak Tel, Bhurngraj Tel etc. 2) Preparation of Churn, like Trifala Churn, Hingastak Churn, Trikut Churn etc. 3) Preparation of some Bhasmas and vati"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250701,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

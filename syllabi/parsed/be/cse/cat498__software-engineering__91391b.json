@@ -103,6 +103,9 @@
       "raw_text": "refinement, RMMM, Risk Response development & Risk Response Control, Risk Analysis: Agile risk management using Jira, Change Management- Software Configuration Management, SCM Repository, SCM Process, Estimation, Reengineering- Software reengineering, Reverse engineering."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250107,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

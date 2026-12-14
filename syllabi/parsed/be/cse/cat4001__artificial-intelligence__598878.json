@@ -70,6 +70,9 @@
       "raw_text": "Probability and Bayes\u2019 Theorem, Statistical reasoning: Bayesian networks, Bayes optimal classifier, Na\u00efve bayes algorithm, Fuzzy Logic: properties and operations, Introduction to expert system."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

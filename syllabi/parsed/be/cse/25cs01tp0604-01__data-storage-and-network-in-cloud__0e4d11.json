@@ -85,6 +85,9 @@
       "raw_text": "Introduction to VPC, Features of default and custom VPC, Subnets, Creating a VPC along with multiple Subnets, Route Tables, Internet Gateway, NAT Gateway, NAT Instances etc., Concept on Public and Private subnets, VPC Peering. Introduction to VNET, Features of default and custom VNETs, Subnets, Creating a VNET along with multiple Subnets, VNET Peering, VPN Gateway."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

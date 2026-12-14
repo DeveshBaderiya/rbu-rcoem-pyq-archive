@@ -1,0 +1,93 @@
+{
+  "course_slug": "machine-learning",
+  "course_code": "ECST303",
+  "course_name": "Machine Learning",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations for ML: Review of Linear algebra and Optimization",
+      "hours": 4,
+      "topics": [
+        "Foundations for ML: Review of Linear algebra and Optimization",
+        "introduction to machine learning and its types",
+        "parametric vs non-parametric models",
+        "machine Learning pipeline and MLOPs"
+      ],
+      "raw_text": "Foundations for ML: Review of Linear algebra and Optimization, introduction to machine learning and its types, parametric vs non-parametric models, machine Learning pipeline and MLOPs."
+    },
+    {
+      "unit_number": 2,
+      "title": "Supervised learning algorithms: Linear and Logistic Regression \u2013 Bias/",
+      "hours": 7,
+      "topics": [
+        "Supervised learning algorithms: Linear and Logistic Regression \u2013 Bias/Variance Trade-off",
+        "overfitting and under fitting",
+        "Regularization",
+        "Multivariate and polynomial Regression",
+        "Variants of Gradient Descent algorithm",
+        "Decision Trees, Basic decision trees learning algorithm, Random Forests"
+      ],
+      "raw_text": "Supervised learning algorithms: Linear and Logistic Regression \u2013 Bias/Variance Trade-off, overfitting and under fitting, Regularization, Multivariate and polynomial Regression, Variants of Gradient Descent algorithm. Decision Trees, Basic decision trees learning algorithm, Random Forests."
+    },
+    {
+      "unit_number": 3,
+      "title": "Support Vector Machines, and Kernel functions in SVM, K-Nearest Neighb",
+      "hours": 7,
+      "topics": [
+        "Support Vector Machines, and Kernel functions in SVM, K-Nearest Neighbors",
+        "Feature selection techniques: Filter Method",
+        "Wrapper Method",
+        "Feature scaling",
+        "Evaluation and Model Selection: ROC and AUC Curves",
+        "Evaluation Measures",
+        "Cross-Validation techniques"
+      ],
+      "raw_text": "Support Vector Machines, and Kernel functions in SVM, K-Nearest Neighbors. Feature selection techniques: Filter Method, Wrapper Method, Feature scaling, Evaluation and Model Selection: ROC and AUC Curves, Evaluation Measures, Cross-Validation techniques."
+    },
+    {
+      "unit_number": 4,
+      "title": "Probabilistic Machine Learning: Bayesian learning and Bayesian network",
+      "hours": 5,
+      "topics": [
+        "Probabilistic Machine Learning: Bayesian learning and Bayesian networks",
+        "Naive Bayes classifier",
+        "Bayes optimal classifiers, Maximum Likelihood Estimation, MAP",
+        "Gaussian Discriminant Analysis"
+      ],
+      "raw_text": "Probabilistic Machine Learning: Bayesian learning and Bayesian networks, Naive Bayes classifier; Bayes optimal classifiers, Maximum Likelihood Estimation, MAP; Gaussian Discriminant Analysis."
+    },
+    {
+      "unit_number": 5,
+      "title": "Unsupervised learning algorithms: K-means clustering",
+      "hours": 6,
+      "topics": [
+        "Unsupervised learning algorithms: K-means clustering",
+        "Hierarchical Clustering",
+        "Dimensionality Reduction techniques: PCA",
+        "LDA"
+      ],
+      "raw_text": "Unsupervised learning algorithms: K-means clustering, Hierarchical Clustering, Dimensionality Reduction techniques: PCA, LDA."
+    },
+    {
+      "unit_number": 6,
+      "title": "Unsupervised learning algorithms: Hidden Markov Models",
+      "hours": 6,
+      "topics": [
+        "Unsupervised learning algorithms: Hidden Markov Models",
+        "Gaussian Mixture Modeling",
+        "EM- algorithms",
+        "Anomaly detection",
+        "Recommender System"
+      ],
+      "raw_text": "Unsupervised learning algorithms: Hidden Markov Models, Gaussian Mixture Modeling, EM- algorithms, Anomaly detection, Recommender System."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

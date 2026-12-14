@@ -99,6 +99,9 @@
       "raw_text": "Introduction to Python, Introduction to different IoT tools, Developing applications through IoT tools, Developing sensor-based applications through embedded system platform, Implementing IoT concepts with python. Controlling Hardware- Connecting LED, Buzzer, Switching High Power devices with transistors, Controlling AC Power devices with Relays, Controlling servo motor, speed control of DC Motor, unipolar and bipolar Stepper motors."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250107,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

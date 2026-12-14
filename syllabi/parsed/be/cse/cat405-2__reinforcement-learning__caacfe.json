@@ -110,6 +110,9 @@
       "raw_text": "methods, Revisiting risk minimization, gradient descent from Machine Learning, Gradient MC and Semi-gradient TD(0) algorithms, Eligibility trace for function approximation, Afterstates, Control with function approximation, Least squares, Experience replay in deep Q-Networks. Policy Gradients: Getting started with policy gradient methods, Log-derivative trick, Naive REINFORCE algorithm, bias and variance in Reinforcement Learning, Reducing variance in policy gradient estimates, baselines, advantage function, actor-critic methods."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250107,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

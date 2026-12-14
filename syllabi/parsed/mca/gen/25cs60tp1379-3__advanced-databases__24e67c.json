@@ -93,6 +93,9 @@
       "raw_text": "NoSQL Databases: Introduction, Differences from Relational Databases, Basic Schema and Data Types, Types of NoSQL Databases, Concepts of Replication, Distribution, Sharding, and Resilience, Use of NoSQL in Industry. Spatial and Geographic Data: Representation of Geometric Information, Design Databases, Applications of Geographic Data, Representation of Geographic Data, Spatial Queries, Indexing of Spatial Data Multimedia Databases, Mobility and Personal Databases."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250725,
+  "is_latest": true,
   "program": "MCA",
   "program_slug": "mca",
   "department": "General",

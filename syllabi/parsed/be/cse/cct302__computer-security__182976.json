@@ -100,6 +100,9 @@
       "raw_text": "Security Audits, Application Controls, Monitoring & Control Systems, Data Backups & Archives, Incident Response, Business Continuity & Disaster Recovery, Quantitative Risk Assessment & Risk Management."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221102,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

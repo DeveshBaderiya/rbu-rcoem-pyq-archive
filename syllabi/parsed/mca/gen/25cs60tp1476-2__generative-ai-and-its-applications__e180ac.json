@@ -56,6 +56,9 @@
       "raw_text": "Embedding Vectors, Layer Normalization: Batch Normalization, Internal covariate shift, Implementation of Transformers using PyTorch."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250725,
+  "is_latest": true,
   "program": "MCA",
   "program_slug": "mca",
   "department": "General",

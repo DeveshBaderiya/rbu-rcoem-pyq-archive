@@ -76,6 +76,9 @@
       "raw_text": "\u2022 Introduction to real-time analytics and Lambda architecture \u2022 Real-time data pipelines using Kinesis / Azure Stream Analytics / Dataflow \u2022 Data quality, governance, lineage, and compliance \u2022 Visualization and reporting: Power BI, Quick Sight, Looker Studio \u2022 Capstone Project: Design and implement a data pipeline from ingestion to visualization Suggested Lab Exercises \u2022 Load IoT/CSV data to cloud storage and run Spark job \u2022 Real-time data stream ingestion using Kafka or Kinesis \u2022 Use Azure Synapse or Big Query to run complex queries \u2022 Build ETL pipelines with AWS Glue or ADF \u2022 Monitor and orchestrate workflows with Airflow or Step Functions"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

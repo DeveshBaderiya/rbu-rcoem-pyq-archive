@@ -1,0 +1,105 @@
+{
+  "course_slug": "effective-technical-communication",
+  "course_code": "HUT260",
+  "course_name": "Effective Technical Communication",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Technical communication",
+      "hours": null,
+      "topics": [
+        "Definition",
+        "Barriers of Communication",
+        "Objectives of technical communication",
+        "Promoting the product",
+        "Audience recognition and involvement"
+      ],
+      "raw_text": "Definition, Barriers of Communication, Objectives of technical communication, Promoting the product, Audience recognition and involvement."
+    },
+    {
+      "unit_number": 2,
+      "title": "Technical Writing",
+      "hours": null,
+      "topics": [
+        "Process of Technical Writing",
+        "Types of Technical Writing Letters: Job application",
+        "Job Description",
+        "and Resume",
+        "Sales",
+        "enquiry",
+        "complaint",
+        "order",
+        "follow- up letters",
+        "Organizational announcements",
+        "Minutes of the Meeting Reports: Trip",
+        "Progress",
+        "Incident",
+        "Investigative",
+        "Feasibility/Recommendation reports",
+        "Project reports"
+      ],
+      "raw_text": "Process of Technical Writing, Types of Technical Writing Letters: Job application, Job Description, and Resume, Sales, enquiry, complaint, order, follow- up letters, Organizational announcements, Minutes of the Meeting Reports: Trip, Progress, Incident, Investigative, Feasibility/Recommendation reports, Project reports"
+    },
+    {
+      "unit_number": 3,
+      "title": "Grammar and Editing",
+      "hours": null,
+      "topics": [
+        "Functional Grammar: Punctuations",
+        "Mechanics",
+        "Active/ Passive",
+        "Transformation of sentences"
+      ],
+      "raw_text": "Functional Grammar: Punctuations, Mechanics, Active/ Passive, Transformation of sentences"
+    },
+    {
+      "unit_number": 4,
+      "title": "Orientation in Research",
+      "hours": null,
+      "topics": [
+        "Writing proposals",
+        "SOP",
+        "writing articles for journals and conferences",
+        "abstract and executive summary",
+        "thesis writing",
+        "Case Study evaluation",
+        "Case Studies 65 Programme Scheme & Syllabi"
+      ],
+      "raw_text": "Writing proposals, SOP, writing articles for journals and conferences, abstract and executive summary, thesis writing, Case Study evaluation, Case Studies 65 Programme Scheme & Syllabi B. Tech. (Civil Engineering)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Preparation of Documents",
+      "hours": null,
+      "topics": [
+        "Visual appeal: Document design",
+        "graphics",
+        "tables",
+        "poster presentations User manuals",
+        "Brochures",
+        "Fliers"
+      ],
+      "raw_text": "Visual appeal: Document design, graphics, tables, poster presentations User manuals, Brochures, Fliers"
+    },
+    {
+      "unit_number": 6,
+      "title": "Effective Oral Communication",
+      "hours": null,
+      "topics": [
+        "Non- Verbal Communication",
+        "Public speaking",
+        "Presentations",
+        "Group Discussion and Interviews"
+      ],
+      "raw_text": "Non- Verbal Communication, Public speaking, Presentations, Group Discussion and Interviews"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

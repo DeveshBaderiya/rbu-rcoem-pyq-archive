@@ -1,0 +1,80 @@
+{
+  "course_slug": "digital-logic-design",
+  "course_code": "25EE01TP0102",
+  "course_name": "Digital Logic Design",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-.docx.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Digital Electronics: Motivation for digital systems: Number Systems and arithmetic\u2019s",
+      "hours": null,
+      "topics": [
+        "Representation of Signed Numbers",
+        "Boolean algebra",
+        "Logic gates",
+        "SOP",
+        "POS",
+        "Minimization of Switching functions using Karnaugh-maps"
+      ],
+      "raw_text": "Representation of Signed Numbers, Boolean algebra, Logic gates, SOP, POS, Minimization of Switching functions using Karnaugh-maps."
+    },
+    {
+      "unit_number": 2,
+      "title": "Timing issues in Digital Circuit: Fan-In, Fan-Out, Propagation Delay, Power Dissipation, Noise Margin",
+      "hours": null,
+      "topics": [
+        "Timing issues in Digital Circuit: Fan-In",
+        "Fan-Out",
+        "Propagation Delay",
+        "Power Dissipation",
+        "Noise Margin"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Combinational Circuit Design: Adders, Subtractors, Multiplexer,,De-multiplexers, Encoders",
+      "hours": null,
+      "topics": [
+        "Decoders, Code Converters, Comparators"
+      ],
+      "raw_text": "Decoders, Code Converters, Comparators."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sequential Circuit Design-I: Storage elements, Flip-flops and latches: D, T, JK, SR flip-flops: level",
+      "hours": null,
+      "topics": [
+        "triggered",
+        "edge triggered",
+        "Master Slave flip-flop",
+        "flip flop conversion",
+        "timing analysis"
+      ],
+      "raw_text": "triggered, edge triggered, Master Slave flip-flop, flip flop conversion, timing analysis."
+    },
+    {
+      "unit_number": 5,
+      "title": "Sequential circuit Design-II: Design of asynchronous and synchronous counters, Registers & Shift",
+      "hours": null,
+      "topics": [
+        "registers, Application of shift register: Ring counter, Johnson counter"
+      ],
+      "raw_text": "registers, Application of shift register: Ring counter, Johnson counter."
+    },
+    {
+      "unit_number": 6,
+      "title": "Design of synchronous sequential circuit using Mealy model and Moore model",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20261214,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

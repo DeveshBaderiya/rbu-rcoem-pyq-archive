@@ -52,6 +52,9 @@
       "raw_text": "Checkpoints and recovery protocols Parallel Database Systems- Architecture and models (shared-nothing, shared-disk)- Intra-query and inter-query parallelism- Parallel join, partitioning, load balancing"
     }
   ],
+  "scheme_year": 2029,
+  "source_date": 20251108,
+  "is_latest": true,
   "program": "BCA",
   "program_slug": "bca",
   "department": "General",

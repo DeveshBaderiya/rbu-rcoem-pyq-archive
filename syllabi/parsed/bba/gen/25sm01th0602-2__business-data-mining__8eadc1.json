@@ -75,6 +75,9 @@
       "raw_text": "supervised learning models using AUC-ROC, F1-score, and precision-recall, Evaluating supervised models with numeric output, Attribute evaluation for mixed data types"
     }
   ],
+  "scheme_year": 2029,
+  "source_date": 20251101,
+  "is_latest": true,
   "program": "BBA",
   "program_slug": "bba",
   "department": "General",

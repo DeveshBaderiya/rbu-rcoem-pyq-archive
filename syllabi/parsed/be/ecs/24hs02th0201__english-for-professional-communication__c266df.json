@@ -1,0 +1,78 @@
+{
+  "course_slug": "english-for-professional-communication",
+  "course_code": "24HS02TH0201",
+  "course_name": "English for Professional Communication",
+  "source_file": "RBU_ECS_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Vocabulary Building",
+      "hours": null,
+      "topics": [
+        "Importance of using appropriate vocabulary",
+        "Techniques of vocabulary development",
+        "Commonly used power verbs, power adjectives, and power adverbs",
+        "Synonyms, antonyms, phrases & idioms, one-word substitutions, and standard abbreviations"
+      ],
+      "raw_text": "\uf0b7 Importance of using appropriate vocabulary \uf0b7 Techniques of vocabulary development \uf0b7 Commonly used power verbs, power adjectives, and power adverbs \uf0b7 Synonyms, antonyms, phrases & idioms, one-word substitutions, and standard abbreviations"
+    },
+    {
+      "unit_number": 2,
+      "title": "Listening and Reading Comprehension",
+      "hours": null,
+      "topics": [
+        "Listening Comprehension: active listening",
+        "reasons for poor listening",
+        "traits of a good listener",
+        "and barriers to effective listening",
+        "Reading Comprehension: types and strategies"
+      ],
+      "raw_text": "\uf0b7 Listening Comprehension: active listening, reasons for poor listening, traits of a good listener, and barriers to effective listening \uf0b7 Reading Comprehension: types and strategies"
+    },
+    {
+      "unit_number": 3,
+      "title": "Functional Grammar and Usage",
+      "hours": null,
+      "topics": [
+        "Identifying Common Errors in use of: articles",
+        "prepositions",
+        "modifiers",
+        "modal auxiliaries",
+        "redundancies",
+        "and clich\u00e9s",
+        "Tenses",
+        "Subject-verb agreement, noun-pronoun agreement",
+        "Voice"
+      ],
+      "raw_text": "\uf0b7 Identifying Common Errors in use of: articles, prepositions, modifiers, modal auxiliaries, redundancies, and clich\u00e9s \uf0b7 Tenses \uf0b7 Subject-verb agreement, noun-pronoun agreement \uf0b7 Voice"
+    },
+    {
+      "unit_number": 4,
+      "title": "Writing Skills",
+      "hours": null,
+      "topics": [
+        "Sentence Structures",
+        "Sentence Types",
+        "Paragraph Writing: Principles, Techniques, and Styles 57"
+      ],
+      "raw_text": "\uf0b7 Sentence Structures \uf0b7 Sentence Types \uf0b7 Paragraph Writing: Principles, Techniques, and Styles 57|"
+    },
+    {
+      "unit_number": 5,
+      "title": "Writing Practices",
+      "hours": null,
+      "topics": [
+        "Art of Condensation: Pr\u00e9cis, Summary, and Note Making",
+        "Correspondence writing techniques and etiquettes \u2013 academic writing, Essay Writing"
+      ],
+      "raw_text": "\uf0b7 Art of Condensation: Pr\u00e9cis, Summary, and Note Making \uf0b7 Correspondence writing techniques and etiquettes \u2013 academic writing, Essay Writing"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250718,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

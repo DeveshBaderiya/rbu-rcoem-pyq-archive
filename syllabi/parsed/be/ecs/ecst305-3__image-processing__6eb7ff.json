@@ -1,0 +1,126 @@
+{
+  "course_slug": "image-processing",
+  "course_code": "ECST305-3",
+  "course_name": "Image Processing",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Image processing: pixel",
+      "hours": 5,
+      "topics": [
+        "Fundamentals of Image processing: pixel",
+        "domain",
+        "size",
+        "resolution",
+        "and relationship between pixels",
+        "Fundamental Steps in Digital Image Processing",
+        "Elements of Visual Perception",
+        "Photometric image formation",
+        "the digital camera",
+        "2D to 3D projections",
+        "and Camera Matrix",
+        "Motion models: rotation",
+        "translation",
+        "and affine",
+        "scaling",
+        "shearing",
+        "matrix representation",
+        "low rank transforms composition of transformation"
+      ],
+      "raw_text": "Fundamentals of Image processing: pixel, domain, size, resolution, and relationship between pixels. Fundamental Steps in Digital Image Processing. Elements of Visual Perception, Photometric image formation, the digital camera, 2D to 3D projections, and Camera Matrix; Motion models: rotation, translation, and affine, scaling, shearing, matrix representation, low rank transforms composition of transformation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Image Enhancement in Spatial and Frequency Domain: Basic gray level tr",
+      "hours": 8,
+      "topics": [
+        "Image Enhancement in Spatial and Frequency Domain: Basic gray level transformations",
+        "Histogram equalization",
+        "Smoothing Spatial Filters",
+        "Order Statistic Filters",
+        "Sharpening Spatial Filters",
+        "Image smoothing and sharpening using frequency domain filters"
+      ],
+      "raw_text": "Image Enhancement in Spatial and Frequency Domain: Basic gray level transformations, Histogram equalization, Smoothing Spatial Filters, Order Statistic Filters, Sharpening Spatial Filters. Image smoothing and sharpening using frequency domain filters."
+    },
+    {
+      "unit_number": 3,
+      "title": "Image Restoration and Denoising: Model of image degradation/restoratio",
+      "hours": 7,
+      "topics": [
+        "Image Restoration and Denoising: Model of image degradation/restoration processes",
+        "Types of image blur",
+        "linear position-invariant degradation",
+        "estimation of degradation function",
+        "linear and nonlinear image restoration techniques",
+        "Inverse filtering",
+        "Wiener filtering",
+        "Constrained Least Squares Filtering",
+        "Image Denoising: Noise Models",
+        "restoration in the presence of Noise only",
+        "Introduction to latest filtering techniques: bilateral filtering",
+        "Non-local mean filter",
+        "PCA for image denoising"
+      ],
+      "raw_text": "Image Restoration and Denoising: Model of image degradation/restoration processes; Types of image blur, linear position-invariant degradation, estimation of degradation function, linear and nonlinear image restoration techniques, Inverse filtering, Wiener filtering, Constrained Least Squares Filtering. Image Denoising: Noise Models, restoration in the presence of Noise only, Introduction to latest filtering techniques: bilateral filtering, Non-local mean filter, PCA for image denoising."
+    },
+    {
+      "unit_number": 4,
+      "title": "Image Transforms and Compression models: 2D Orthogonal and Unitary Tra",
+      "hours": 8,
+      "topics": [
+        "Image Transforms and Compression models: 2D Orthogonal and Unitary Transforms",
+        "Discrete Fourier Transform",
+        "Discrete Cosine Transform",
+        "KL Transform",
+        "Wavelets and Multi resolution Processing: Multi resolution Expansions",
+        "Wavelet Transforms in 1D and 2D",
+        "The Fast Wavelet Transform",
+        "Image Compression: lossless and lossy",
+        "JPEG for gray scale and color image compression",
+        "Huffman encoding and run length encoding in JPEG",
+        "Structure of Huffman encoder and decoder"
+      ],
+      "raw_text": "Image Transforms and Compression models: 2D Orthogonal and Unitary Transforms, Discrete Fourier Transform, Discrete Cosine Transform, KL Transform, Wavelets and Multi resolution Processing: Multi resolution Expansions, Wavelet Transforms in 1D and 2D, The Fast Wavelet Transform. Image Compression: lossless and lossy, JPEG for gray scale and color image compression, Huffman encoding and run length encoding in JPEG, Structure of Huffman encoder and decoder."
+    },
+    {
+      "unit_number": 5,
+      "title": "Image Segmentation: Detection of Discontinuities",
+      "hours": 6,
+      "topics": [
+        "Image Segmentation: Detection of Discontinuities",
+        "Edge and Corner Detection",
+        "Edge linking and Boundary Detection",
+        "Hough Transform",
+        "Thresholding",
+        "Region-Based Segmentation",
+        "Graph-based segmentation",
+        "Segmentation by clustering",
+        "and normalized cuts"
+      ],
+      "raw_text": "Image Segmentation: Detection of Discontinuities, Edge and Corner Detection, Edge linking and Boundary Detection, Hough Transform, Thresholding, Region-Based Segmentation, Graph-based segmentation, Segmentation by clustering, and normalized cuts."
+    },
+    {
+      "unit_number": 6,
+      "title": "Feature Extraction and Applications of Image Processing: Boundary and ",
+      "hours": 6,
+      "topics": [
+        "Feature Extraction and Applications of Image Processing: Boundary and region feature descriptors",
+        "SIFT",
+        "HOG feature descriptors",
+        "Face Recognition",
+        "and Image Pattern Classification",
+        "Image Compositing and matting"
+      ],
+      "raw_text": "Feature Extraction and Applications of Image Processing: Boundary and region feature descriptors, SIFT, HOG feature descriptors, Face Recognition, and Image Pattern Classification, Image Compositing and matting."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

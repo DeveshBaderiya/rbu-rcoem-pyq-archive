@@ -69,6 +69,9 @@
       "raw_text": "Applications: Image Synthesis & Editing, Super-resolution (SRGAN), Data Augmentation, Video Generation, Text-to-Image Synthesis (DALL\u00b7E, AttnGAN), Image-to-Image Translation (CycleGAN, Pix2Pix), Privacy Preservation \u2013 Ethical Considerations: Fairness, Bias, Deepfakes, Adversarial Attacks & Defenses \u2013 Recent Trends: Diffusion Models vs GANs \u2013 Open Challenges and Future Directions."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

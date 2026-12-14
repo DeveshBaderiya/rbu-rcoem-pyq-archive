@@ -1,0 +1,64 @@
+{
+  "course_slug": "digital-system-design",
+  "course_code": "24EE01TH0202",
+  "course_name": "Digital System Design",
+  "source_file": "RBU_ECS_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Internet of Everything, IoT Reference Model, Different IoT models, Elements in",
+      "hours": null,
+      "topics": [
+        "IoT Infrastructure"
+      ],
+      "raw_text": "IoT Infrastructure"
+    },
+    {
+      "unit_number": 2,
+      "title": "IoT Infrastructure Elements and their roles at Different Layer in IoT Reference Model, Devices/",
+      "hours": null,
+      "topics": [
+        "Function of elements in IoT Sensors",
+        "Controllers",
+        "Network",
+        "Cloud",
+        "User Applications and Data Analytics"
+      ],
+      "raw_text": "Function of elements in IoT Sensors, Controllers, Network, Cloud, User Applications and Data Analytics"
+    },
+    {
+      "unit_number": 3,
+      "title": "Perception Layer, Network Layer, Application Layer Architecture in IoT system",
+      "hours": null,
+      "topics": [
+        "Perception Layer, Network Layer, Application Layer Architecture in IoT system"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Resources used at Perception Layer, Network Layer, Application Layer",
+      "hours": null,
+      "topics": [
+        "Resources used at Perception Layer, Network Layer, Application Layer"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Use cases of IoT Systems builds across SAM IoT/ Arduino Nano IOT/ ESP32 / Node MCU/ PI",
+      "hours": null,
+      "topics": [
+        "PICO H/W variants etc"
+      ],
+      "raw_text": "PICO H/W variants etc,"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250718,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

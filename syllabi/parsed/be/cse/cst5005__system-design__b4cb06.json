@@ -62,6 +62,9 @@
       "raw_text": "web applications, DNS and load balancing, N-tier applications, HTTP and REST, Stream processing, Caching, Machine learning and System Design, Containerization and System Design, The cloud and System Design"
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

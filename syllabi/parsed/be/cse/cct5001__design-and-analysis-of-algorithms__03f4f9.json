@@ -75,6 +75,9 @@
       "raw_text": "Backtracking basic strategy, 8-Queen's problem, graph coloring, Hamiltonian cycles, sum of subset problem, Introduction to Approximation algorithm. NP-hard and NP-complete problems, basic concepts, non-deterministic algorithms, NP-hard and NP complete, decision and optimization problems, polynomial reduction, graph-based problems on NP Principle"
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250702,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

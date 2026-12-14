@@ -1,0 +1,157 @@
+{
+  "course_slug": "biology-for-engineers-elective-i",
+  "course_code": "CET358-7",
+  "course_name": "Biology for Engineers [Elective I]",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": 2,
+      "topics": [
+        "Bring out the fundamental differences between science and engineering by drawing a comparison between eye and camera",
+        "Bird flying and aircraft",
+        "Mention the most exciting aspect of biology as an independent scientific discipline",
+        "Why we need to study biology? Discuss how biological observations of 18th Century that lead to major discoveries",
+        "Examples from Brownian motion and the origin of thermodynamics by referring to the original observation of Robert Brown and Julius Mayor",
+        "These examples will highlight the fundamental importance of observations in any scientific inquiry"
+      ],
+      "raw_text": "Bring out the fundamental differences between science and engineering by drawing a comparison between eye and camera, Bird flying and aircraft. Mention the most exciting aspect of biology as an independent scientific discipline. Why we need to study biology? Discuss how biological observations of 18th Century that lead to major discoveries. Examples from Brownian motion and the origin of thermodynamics by referring to the original observation of Robert Brown and Julius Mayor. These examples will highlight the fundamental importance of observations in any scientific inquiry."
+    },
+    {
+      "unit_number": 2,
+      "title": "Classification",
+      "hours": 3,
+      "topics": [
+        "Hierarchy of life forms at phenomenological level",
+        "A common thread weaves this hierarchy Classification",
+        "Discuss classification based on (a) cellularity- Unicellular or multicellular (b) ultrastructure- prokaryotes or eucaryotes. (c) energy and Carbon utilization-Autotrophs",
+        "heterotrophs",
+        "lithotropes (d) Ammonia excretion \u2013 aminotelic",
+        "uricoteliec",
+        "ureotelic (e) Habitata- acquatic or terrestrial (e) Molecular taxonomy- three major kingdoms of life",
+        "A given organism can come under different category based on classification",
+        "Model organisms for the study of biology come from different groups",
+        "E.coli, S.cerevisiae, D",
+        "Melanogaster, C. elegance, A",
+        "Thaliana, M. musculus"
+      ],
+      "raw_text": "Hierarchy of life forms at phenomenological level. A common thread weaves this hierarchy Classification. Discuss classification based on (a) cellularity- Unicellular or multicellular (b) ultrastructure- prokaryotes or eucaryotes. (c) energy and Carbon utilization-Autotrophs, heterotrophs, lithotropes (d) Ammonia excretion \u2013 aminotelic, uricoteliec, ureotelic (e) Habitata- acquatic or terrestrial (e) Molecular taxonomy- three major kingdoms of life. A given organism can come under different category based on classification. Model organisms for the study of biology come from different groups. E.coli, S.cerevisiae, D. Melanogaster, C. elegance, A. Thaliana, M. musculus"
+    },
+    {
+      "unit_number": 3,
+      "title": "Genetics",
+      "hours": 4,
+      "topics": [
+        "Mendel's laws, Concept of segregation and independent assortment",
+        "Concept of allele",
+        "Gene mapping, Gene interaction, Epistasis",
+        "Meiosis and Mitosis be taught as a part of genetics",
+        "Emphasis to be give not to the mechanics of cell division nor the phases but how genetic material passes from parent to offspring",
+        "Concepts of recessiveness and dominance",
+        "Concept of mapping of phenotype to genes",
+        "Discuss about the single gene disorders in humans",
+        "Discuss the concept of complementation using human genetics"
+      ],
+      "raw_text": "Mendel's laws, Concept of segregation and independent assortment. Concept of allele. Gene mapping, Gene interaction, Epistasis. Meiosis and Mitosis be taught as a part of genetics. Emphasis to be give not to the mechanics of cell division nor the phases but how genetic material passes from parent to offspring. Concepts of recessiveness and dominance. Concept of mapping of phenotype to genes. Discuss about the single gene disorders in humans. Discuss the concept of complementation using human genetics."
+    },
+    {
+      "unit_number": 4,
+      "title": "Biomolecules",
+      "hours": 4,
+      "topics": [
+        "Molecules of life",
+        "In this context discuss monomeric units and polymeric structures",
+        "Discuss about sugars, starch and cellulose",
+        "Amino acids and proteins",
+        "Nucleotides and DNA/RNA",
+        "Two carbon units 111 Programme Scheme & Syllabi and lipids.Module 5. (4 Hours)",
+        "Enzymes Purpose : To convey that without catalysis life would not have existed on earth Enzymology: How to monitor enzyme catalyzed reactions",
+        "How does an enzyme catalyzereactions",
+        "Enzyme classification",
+        "Mechanism of enzyme action",
+        "Discuss at least two examples",
+        "Enzyme kinetics and kinetic parameters",
+        "Why should we know these parameters to understand biology? RNA catalysis"
+      ],
+      "raw_text": "Molecules of life. In this context discuss monomeric units and polymeric structures. Discuss about sugars, starch and cellulose. Amino acids and proteins. Nucleotides and DNA/RNA. Two carbon units 111 Programme Scheme & Syllabi B. Tech. (Civil Engineering) and lipids.Module 5. (4 Hours). Enzymes Purpose : To convey that without catalysis life would not have existed on earth Enzymology: How to monitor enzyme catalyzed reactions. How does an enzyme catalyzereactions. Enzyme classification. Mechanism of enzyme action. Discuss at least two examples. Enzyme kinetics and kinetic parameters. Why should we know these parameters to understand biology? RNA catalysis."
+    },
+    {
+      "unit_number": 6,
+      "title": "Information Transfer",
+      "hours": 4,
+      "topics": [
+        "Purpose : The molecular basis of coding and decoding genetic information is universal Molecular basis of information transfer",
+        "DNA as a genetic material",
+        "Hierarchy of DNA structure- from single stranded to double helix to nucleosomes",
+        "Concept of genetic code",
+        "Universality and degeneracy of genetic code",
+        "Define gene in terms of complementation and recombination"
+      ],
+      "raw_text": "Purpose : The molecular basis of coding and decoding genetic information is universal Molecular basis of information transfer. DNA as a genetic material. Hierarchy of DNA structure- from single stranded to double helix to nucleosomes. Concept of genetic code. Universality and degeneracy of genetic code. Define gene in terms of complementation and recombination."
+    },
+    {
+      "unit_number": 7,
+      "title": "Macromolecular analysis",
+      "hours": 5,
+      "topics": [
+        "Purpose: How to analyses biological processes at the reductionistic level Proteins- structure and function",
+        "Hierarch in protein structure",
+        "Primary secondary, tertiary and quaternary structure",
+        "Proteins as enzymes, transporters, receptors and structural elements"
+      ],
+      "raw_text": "Purpose: How to analyses biological processes at the reductionistic level Proteins- structure and function. Hierarch in protein structure. Primary secondary, tertiary and quaternary structure. Proteins as enzymes, transporters, receptors and structural elements."
+    },
+    {
+      "unit_number": 8,
+      "title": "Metabolism",
+      "hours": 4,
+      "topics": [
+        "Purpose: The fundamental principles of energy transactions are the same in physical and biological world",
+        "Thermodynamics as applied to biological systems",
+        "Exothermic and endothermic versus endergonic and exergoinc reactions",
+        "Concept of Keq and its relation to standard free energy",
+        "Spontaneity",
+        "ATP as an energy currency",
+        "This should include the breakdown of glucose to + H2O (Glycolysis and Krebs cycle) and synthesis of glucose from and H2O (Photosynthesis)",
+        "Energy yielding and energy consuming reactions",
+        "Concept of Energy charge Module 9. (3 hours)- Microbiology Concept of single celled organisms",
+        "Concept of species and strains",
+        "Identification and classification of microorganisms",
+        "Microscopy",
+        "Ecological aspects of single celled organisms",
+        "Sterilization and media compositions",
+        "Growth kinetics",
+        "References 1) Biology: A global approach: Campbell, N",
+        "Reece, J",
+        "Urry, Lisa",
+        "Cain, M, L",
+        "Wasserman, S",
+        "Minorsky, P",
+        "Jackson, R",
+        "Pearson Education Ltd 2) Outlines of Biochemistry, Conn, E.E",
+        "Stumpf, P.K",
+        "Bruening, G",
+        "Doi, R.H., John Wileyand Sons 3) Principles of Biochemistry (V Edition), By Nelson, D",
+        "and Cox, M",
+        "M.W.H",
+        "Freeman and Company 4) Molecular Genetics (Second edition), Stent, G",
+        "and Calender, R.W.H",
+        "Freeman and company, Distributed by Satish Kumar Jain for CBS Publisher 5",
+        "Microbiology, Prescott, L.M J.P",
+        "Harley and C.A",
+        "Klein 1995. 2nd edition Wm, C",
+        "Brown Publishers 112 Shri Ramdeobaba College of Engineering and Management",
+        "Nagpur VI Semester"
+      ],
+      "raw_text": "Purpose: The fundamental principles of energy transactions are the same in physical and biological world. Thermodynamics as applied to biological systems. Exothermic and endothermic versus endergonic and exergoinc reactions. Concept of Keq and its relation to standard free energy. Spontaneity. ATP as an energy currency. This should include the breakdown of glucose to CO2 + H2O (Glycolysis and Krebs cycle) and synthesis of glucose from CO2 and H2O (Photosynthesis). Energy yielding and energy consuming reactions. Concept of Energy charge Module 9. (3 hours)- Microbiology Concept of single celled organisms. Concept of species and strains. Identification and classification of microorganisms. Microscopy. Ecological aspects of single celled organisms. Sterilization and media compositions. Growth kinetics. References 1) Biology: A global approach: Campbell, N. A.; Reece, J. B.; Urry, Lisa; Cain, M, L.; Wasserman, S. A.; Minorsky, P. V.; Jackson, R. B. Pearson Education Ltd 2) Outlines of Biochemistry, Conn, E.E; Stumpf, P.K; Bruening, G; Doi, R.H., John Wileyand Sons 3) Principles of Biochemistry (V Edition), By Nelson, D. L.; and Cox, M. M.W.H. Freeman and Company 4) Molecular Genetics (Second edition), Stent, G. S.; and Calender, R.W.H. Freeman and company, Distributed by Satish Kumar Jain for CBS Publisher 5. Microbiology, Prescott, L.M J.P. Harley and C.A. Klein 1995. 2nd edition Wm, C. Brown Publishers 112 Shri Ramdeobaba College of Engineering and Management, Nagpur VI Semester Department of Civil Engineering"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

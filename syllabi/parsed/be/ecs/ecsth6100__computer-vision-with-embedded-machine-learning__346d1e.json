@@ -1,0 +1,84 @@
+{
+  "course_slug": "computer-vision-with-embedded-machine-learning",
+  "course_code": "ECSTH6100",
+  "course_name": "Computer vision with Embedded Machine Learning",
+  "source_file": "NEP_ECS_2023_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Computer Vision",
+      "hours": 10,
+      "topics": [
+        "Introduction to Computer Vision",
+        "Key applications and use cases",
+        "Scope and significance in modern technology",
+        "Image Representation and Properties",
+        "Pixel",
+        "image resolution",
+        "and color spaces",
+        "Image formats and their differences",
+        "Image Transformation and Filtering",
+        "Convolution and correlation",
+        "Smoothing and sharpening filters",
+        "Edge Detection and Segmentation",
+        "Feature Extraction"
+      ],
+      "raw_text": "Introduction to Computer Vision, Key applications and use cases, Scope and significance in modern technology, Image Representation and Properties, Pixel, image resolution, and color spaces, Image formats and their differences, Image Transformation and Filtering, Convolution and correlation, Smoothing and sharpening filters, Edge Detection and Segmentation, Feature Extraction"
+    },
+    {
+      "unit_number": 2,
+      "title": "Convolution operation and kernels",
+      "hours": 12,
+      "topics": [
+        "Convolution operation and kernels",
+        "Layer types: convolutional",
+        "Pooling layers and their significance",
+        "fully connected",
+        "dropout",
+        "Data augmentation techniques",
+        "Common architectures: CNN",
+        "Inception V1/V2/V3",
+        "Introduction to AdaNet",
+        "Transfer learning and fine-tuning pre-trained models",
+        "Regularization techniques to prevent overfitting"
+      ],
+      "raw_text": "Convolution operation and kernels, Layer types: convolutional, Pooling layers and their significance, fully connected, dropout, Data augmentation techniques, Common architectures: CNN, Inception V1/V2/V3, Introduction to AdaNet, Transfer learning and fine-tuning pre-trained models, Regularization techniques to prevent overfitting."
+    },
+    {
+      "unit_number": 3,
+      "title": "Overview of Embedded Systems for Computer Vision",
+      "hours": 10,
+      "topics": [
+        "Overview of Embedded Systems for Computer Vision",
+        "Hardware Platforms for Computer Vision",
+        "Camera modules and interfacing techniques",
+        "Real-Time Image Processing",
+        "Techniques for real- time processing: buffering",
+        "pipelining",
+        "Optimization for speed and efficiency on embedded devices",
+        "Configuring Raspberry Pi/NVIDIA Jetson for image capture",
+        "Implementing simple image processing tasks on embedded hardware"
+      ],
+      "raw_text": "Overview of Embedded Systems for Computer Vision, Hardware Platforms for Computer Vision, Camera modules and interfacing techniques, Real-Time Image Processing, Techniques for real- time processing: buffering, pipelining, Optimization for speed and efficiency on embedded devices, Configuring Raspberry Pi/NVIDIA Jetson for image capture, Implementing simple image processing tasks on embedded hardware,"
+    },
+    {
+      "unit_number": 4,
+      "title": "Overview of object detection: key concepts and terminology",
+      "hours": 8,
+      "topics": [
+        "Overview of object detection: key concepts and terminology",
+        "Traditional Object Detection Methods",
+        "Modern Object Detection Techniques",
+        "Deploying object detection models on embedded hardware"
+      ],
+      "raw_text": "Overview of object detection: key concepts and terminology, Traditional Object Detection Methods, Modern Object Detection Techniques, Deploying object detection models on embedded hardware,"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

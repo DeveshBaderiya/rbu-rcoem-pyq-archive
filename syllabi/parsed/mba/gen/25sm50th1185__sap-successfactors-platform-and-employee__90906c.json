@@ -99,6 +99,9 @@
       "raw_text": "Using Upgrade Center to manage new releases, perform instance validation, and enable new features. Monitoring system processes using Execution Manager and Job Monitor. Generating HR and organizational reports through Canvas Reports, Story Reports, and Integration Center. Applying continuous learning through SAP Learning Hub and community forums."
     }
   ],
+  "scheme_year": 2027,
+  "source_date": 20251111,
+  "is_latest": true,
   "program": "MBA",
   "program_slug": "mba",
   "department": "General",

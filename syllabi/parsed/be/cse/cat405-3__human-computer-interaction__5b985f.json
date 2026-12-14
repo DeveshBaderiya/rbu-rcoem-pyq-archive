@@ -85,6 +85,9 @@
       "raw_text": "Styles: Command based, Context sensitive, help, documentation, wizards and assistants. Ubiquitous computing: virtual reality, augmented reality, Tools and techniques."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250107,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

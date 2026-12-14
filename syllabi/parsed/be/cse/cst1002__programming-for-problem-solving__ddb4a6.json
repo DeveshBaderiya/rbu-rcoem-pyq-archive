@@ -95,6 +95,9 @@
       "raw_text": "Streams in C, Types of Files, File Input/ Output Operations: Modes of file opening, Reading and writing the file, Closing the files, using fflush ()."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

@@ -80,6 +80,9 @@
       "raw_text": "Operational Security: Introduction to Critical Infrastructure Security, ICS/SCADA, IT VS OT. Automotive Security: Overview of In-Vehicle Architecture, Threat Landscape, Security Mechanisms. Mobile Security: Radio Access Network Security, Introduction to 2G/3G/4G security. Wi-Fi Security: Open Access vs Private Network, IEEE802.11i WLAN, WEP/WPA Security. *Recent Trends: Introduction to -Ethical Hacking/ Blockchain /Machine Learning in Cybersecurity"
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250701,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

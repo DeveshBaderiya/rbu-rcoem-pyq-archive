@@ -79,6 +79,9 @@
       "raw_text": "Trellis diagrams, Maximum likelihood decoding of convolutional codes,Viterbi algorithm, Sequential decoding ,Stack algorithm. Interleaving techniques \u2013 Block and convolutional interleaving, ARQ, Types of ARQ, Performance of ARQ, Probability of error and throughput,Iterative design of Turbo codes, Decoding of Turbo codes: Iterative map method, The BCJR algorithm."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250701,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

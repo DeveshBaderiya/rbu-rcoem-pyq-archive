@@ -103,6 +103,9 @@
       "raw_text": "Graphs: basic terminologies, representation of graphs, traversals (DFS, BFS) with complexity analysis, path finding (Dijkstra's SSSP, Floyd's APSP), and spanning tree (Prim's method) algorithms. Hashing: hash functions and hash tables, closed and open hashing, randomization methods (division method, mid-square method, folding), collision resolution techniques."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250107,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

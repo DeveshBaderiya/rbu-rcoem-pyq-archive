@@ -90,6 +90,9 @@
       "raw_text": "structures and models, coordinate systems and geo-referencing, concept of map projections, interpolation techniques, geo-spatial analysis and modeling. Applications of Geographic Information Systems Applications of GIS in flood study, water resources assessment and management, ground water potential modeling, basin erosion, sedimentation, land-use/ land-cover study, spatial water quality analysis, vulnerability assessment, hazard zoning and risk assessment, forecasting etc."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250708,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CE",

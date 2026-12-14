@@ -95,6 +95,9 @@
       "raw_text": "Machine creation in Windows and Linux platform, Remote Desktop Protocol (RDP), Secure Shell (SSH) protocol, Security Groups, Load balancer, Auto scaling."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

@@ -1,0 +1,70 @@
+{
+  "course_slug": "bioinformatics",
+  "course_code": "ECST408-4",
+  "course_name": "Bioinformatics",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Bioinformatics and Basic Programming: Bioinformatics",
+      "hours": 7,
+      "topics": [
+        "Introduction to Bioinformatics and Basic Programming: Bioinformatics",
+        "applications of Bioinformatics",
+        "Introduction to basic scripting and programming routinely used for bioinformatics analysis"
+      ],
+      "raw_text": "Introduction to Bioinformatics and Basic Programming: Bioinformatics, applications of Bioinformatics, Introduction to basic scripting and programming routinely used for bioinformatics analysis"
+    },
+    {
+      "unit_number": 2,
+      "title": "Sequence and Molecular File formats: Introduction to different file fo",
+      "hours": 7,
+      "topics": [
+        "Sequence and Molecular File formats: Introduction to different file formats used for biological data",
+        "Sequence and molecular file conversion tools"
+      ],
+      "raw_text": "Sequence and Molecular File formats: Introduction to different file formats used for biological data. Sequence and molecular file conversion tools."
+    },
+    {
+      "unit_number": 3,
+      "title": "Databases in Bioinformatics: Introduction to different biological data",
+      "hours": 7,
+      "topics": [
+        "Databases in Bioinformatics: Introduction to different biological databases",
+        "their classification schemes",
+        "and biological database retrieval systems"
+      ],
+      "raw_text": "Databases in Bioinformatics: Introduction to different biological databases, their classification schemes, and biological database retrieval systems."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sequence Alignments: Introduction to concept of alignment",
+      "hours": 7,
+      "topics": [
+        "Sequence Alignments: Introduction to concept of alignment",
+        "Scoring matrices",
+        "Alignment algorithms for pairs of sequences including Dot Matrix plot",
+        "Dynamic programming and Heuristic algorithms such as BLAST",
+        "Multiple sequence alignment (CLUSTAL)",
+        "Global and local alignment algorithms"
+      ],
+      "raw_text": "Sequence Alignments: Introduction to concept of alignment, Scoring matrices, Alignment algorithms for pairs of sequences including Dot Matrix plot, Dynamic programming and Heuristic algorithms such as BLAST, Multiple sequence alignment (CLUSTAL), Global and local alignment algorithms."
+    },
+    {
+      "unit_number": 5,
+      "title": "Motif Identification: Introduction to motif identification in DNA and ",
+      "hours": 7,
+      "topics": [
+        "Motif Identification: Introduction to motif identification in DNA and proteins including consensus and probabilistic approaches"
+      ],
+      "raw_text": "Motif Identification: Introduction to motif identification in DNA and proteins including consensus and probabilistic approaches."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

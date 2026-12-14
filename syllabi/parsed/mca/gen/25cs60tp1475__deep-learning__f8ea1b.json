@@ -81,6 +81,9 @@
       "raw_text": "Recurrent Neural Networks, Backpropagation through Time (BPTT), Vanishing and Exploding Gradients, Long Short Term Memory (LSTM) Cells, Gated Recurrent Units (GRUs)"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250725,
+  "is_latest": true,
   "program": "MCA",
   "program_slug": "mca",
   "department": "General",

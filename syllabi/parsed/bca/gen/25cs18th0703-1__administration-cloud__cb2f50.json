@@ -84,6 +84,9 @@
       "raw_text": "Automation with scripts (Bash, PowerShell), Introduction to Infrastructure as Code (IaC) \u2013 basic Terraform or AWS CloudFormation, Overview of DevOps in the cloud, Real-world case studies of cloud administration."
     }
   ],
+  "scheme_year": 2029,
+  "source_date": 20251108,
+  "is_latest": true,
   "program": "BCA",
   "program_slug": "bca",
   "department": "General",

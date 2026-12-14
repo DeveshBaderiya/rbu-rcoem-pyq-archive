@@ -74,6 +74,9 @@
       "raw_text": "Security Requirements, Rising Security Threats. Data Security and Storage: Aspects of Data Security, Data Security Mitigation, Provider Data and Its Security. UNIT \u2013 V Evolution of Security Considerations, Security Concerns of Cloud Operating Models, Identity Authentication, Secure Transmissions, Secure Storage and Computation, Security Using Encryption Keys, Challenges of Using Standard Security Algorithms, Variations and Special Cases for Security Issues with Cloud Computing, Side Channel Security Attacks in the Cloud Security Management in the Cloud- Security Management Standards, Availability Management, Access Control, Security Vulnerability, Patch, and Configuration Management ."
     }
   ],
+  "scheme_year": 2029,
+  "source_date": 20251108,
+  "is_latest": true,
   "program": "BCA",
   "program_slug": "bca",
   "department": "General",

@@ -82,6 +82,9 @@
       "raw_text": "Time (BPTT), Vanishing and Exploding Gradients, Long Short-Term Memory (LSTM) Cells, Gated Recurrent Units (GRUs). Variants of CNN and RNN Encoder-Decoder Models, Attention Mechanism, LeNet, AlexNet, ZF-Net, VGGNet, GoogLeNet, ResNet"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

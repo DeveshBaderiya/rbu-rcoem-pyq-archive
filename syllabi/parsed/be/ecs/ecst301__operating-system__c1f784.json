@@ -1,0 +1,85 @@
+{
+  "course_slug": "operating-system",
+  "course_code": "ECST301",
+  "course_name": "Operating System",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Operating Systems",
+      "hours": null,
+      "topics": [
+        "Overview of operating systems",
+        "Role and functions of operating systems",
+        "Types of operating systems",
+        "Historical perspective",
+        "Operating system structure and components"
+      ],
+      "raw_text": "Overview of operating systems, Role and functions of operating systems, Types of operating systems, Historical perspective, Operating system structure and components."
+    },
+    {
+      "unit_number": 2,
+      "title": "Process Management, Scheduling Algorithms, Process Synchronization, Threads and",
+      "hours": null,
+      "topics": [
+        "Deadlocks Process concept and management",
+        "Process states and transitions",
+        "Process scheduling algorithms",
+        "CPU scheduling",
+        "Process synchronization and concurrency",
+        "Inter-process communication",
+        "Deadlock detection and prevention",
+        "Resource allocation and management",
+        "Multiprogramming and multitasking"
+      ],
+      "raw_text": "Deadlocks Process concept and management, Process states and transitions, Process scheduling algorithms, CPU scheduling, Process synchronization and concurrency, Inter-process communication, Deadlock detection and prevention, Resource allocation and management, Multiprogramming and multitasking."
+    },
+    {
+      "unit_number": 3,
+      "title": "Memory Management",
+      "hours": null,
+      "topics": [
+        "Memory hierarchy",
+        "Memory allocation strategies",
+        "Virtual memory concept",
+        "Paging and segmentation",
+        "Memory protection and addressing",
+        "Memory management unit (MMU)"
+      ],
+      "raw_text": "Memory hierarchy, Memory allocation strategies, Virtual memory concept, Paging and segmentation, Memory protection and addressing, Memory management unit (MMU)."
+    },
+    {
+      "unit_number": 4,
+      "title": "File Systems and I/O Management",
+      "hours": null,
+      "topics": [
+        "File system organization and structure",
+        "File system implementation techniques",
+        "File system operations",
+        "Disk scheduling algorithms",
+        "Device management and drivers",
+        "Input/output operations and buffering"
+      ],
+      "raw_text": "File system organization and structure, File system implementation techniques, File system operations, Disk scheduling algorithms, Device management and drivers, Input/output operations and buffering."
+    },
+    {
+      "unit_number": 5,
+      "title": "System Security",
+      "hours": null,
+      "topics": [
+        "Basics of system security",
+        "Access control and authentication",
+        "Threats and vulnerabilities",
+        "Security mechanisms and policies"
+      ],
+      "raw_text": "Basics of system security, Access control and authentication, Threats and vulnerabilities, Security mechanisms and policies."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

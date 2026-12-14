@@ -1,0 +1,103 @@
+{
+  "course_slug": "type",
+  "course_code": "25EE10MT0401",
+  "course_name": "Type",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-updated-on-8th-Aug.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Arduino Prototyping Platform: Arduino IDE",
+      "hours": 6,
+      "topics": [
+        "Introduction to Arduino Prototyping Platform: Arduino IDE",
+        "Arduino C",
+        "Setting up the Arduino board",
+        "creating sketches,using Libraries",
+        "using example codes",
+        "Debugging Using the Serial Monitor"
+      ],
+      "raw_text": "Introduction to Arduino Prototyping Platform: Arduino IDE, Arduino C, Setting up the Arduino board, creating sketches,using Libraries, using example codes, Debugging Using the Serial Monitor."
+    },
+    {
+      "unit_number": 2,
+      "title": "Sensor interfacing with Arduino: Analog and digital sensors",
+      "hours": 7,
+      "topics": [
+        "Sensor interfacing with Arduino: Analog and digital sensors",
+        "Temperature sensors",
+        "Humidity sensors",
+        "Obstacle sensors",
+        "Ultrasonic sensor",
+        "Accelerometer and gyro",
+        "etc"
+      ],
+      "raw_text": "Sensor interfacing with Arduino: Analog and digital sensors, Temperature sensors, Humidity sensors, Obstacle sensors, Ultrasonic sensor, Accelerometer and gyro, etc."
+    },
+    {
+      "unit_number": 3,
+      "title": "Serial Communication in Arduino: Serial and parallel communication",
+      "hours": 7,
+      "topics": [
+        "Serial Communication in Arduino: Serial and parallel communication",
+        "Serial communication protocols",
+        "UART",
+        "I2C",
+        "SPI",
+        "Wired and Wireless communication",
+        "Interfacing Communication Modules with Arduino"
+      ],
+      "raw_text": "Serial Communication in Arduino: Serial and parallel communication, Serial communication protocols, UART, I2C, SPI, Wired and Wireless communication, Interfacing Communication Modules with Arduino."
+    },
+    {
+      "unit_number": 4,
+      "title": "Interfacing Displays and Actuators: 16x2 LCD",
+      "hours": 7,
+      "topics": [
+        "Interfacing Displays and Actuators: 16x2 LCD",
+        "Graphical LCD",
+        "Graphical OLED",
+        "Arduino Tone functions",
+        "Melody generation on a piezo buzzer",
+        "Speed and direction control of DC",
+        "Servo and",
+        "Stepper Motor"
+      ],
+      "raw_text": "Interfacing Displays and Actuators: 16x2 LCD, Graphical LCD, Graphical OLED, Arduino Tone functions, Melody generation on a piezo buzzer, Speed and direction control of DC, Servo and, Stepper Motor."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to ESP8266: ESP8266 development board",
+      "hours": 6,
+      "topics": [
+        "Introduction to ESP8266: ESP8266 development board",
+        "Programming ESP8266 through Arduino IDE",
+        "connecting to the internet",
+        "sending and receiving data on internet"
+      ],
+      "raw_text": "Introduction to ESP8266: ESP8266 development board, Programming ESP8266 through Arduino IDE, connecting to the internet, sending and receiving data on internet."
+    },
+    {
+      "unit_number": 6,
+      "title": "Interfacing sensors and actuators with ESP8266: LDR",
+      "hours": 7,
+      "topics": [
+        "Interfacing sensors and actuators with ESP8266: LDR",
+        "Temperature sensor",
+        "Humidity sensor",
+        "IR sensor",
+        "OLED",
+        "RGB LED",
+        "Servo motor",
+        "etc"
+      ],
+      "raw_text": "Interfacing sensors and actuators with ESP8266: LDR, Temperature sensor, Humidity sensor, IR sensor, OLED, RGB LED, Servo motor, etc."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250808,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

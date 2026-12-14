@@ -1,0 +1,56 @@
+{
+  "course_slug": "art-of-indian-traditional-cuisine",
+  "course_code": "CHP0001-31",
+  "course_name": "Art of Indian traditional cuisine",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Indian Regional foods and snacks - factors effecting eating habits",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Indian gravies \u2013 ingredients, their importance",
+      "hours": null,
+      "topics": [
+        "Indian gravies \u2013 ingredients, their importance"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Indian Sweets - ingredients, their importance",
+      "hours": null,
+      "topics": [
+        "Indian Sweets - ingredients, their importance"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Presentation of Indian Meals, Menu Planning, Food Costing",
+      "hours": null,
+      "topics": [
+        "Presentation of Indian Meals, Menu Planning, Food Costing"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Food Preservatives and Safety",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250701,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

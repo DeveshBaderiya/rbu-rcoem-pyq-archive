@@ -1,0 +1,96 @@
+{
+  "course_slug": "cloud-native-apps-development",
+  "course_code": "ITTH5100-2",
+  "course_name": "Cloud-Native Apps Development",
+  "source_file": "IT-Teaching-Scheme-Syllabus_2023-24_NEP-V-VI.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cloud-Native Development",
+      "hours": null,
+      "topics": [
+        "Overview of cloud computing and its benefits",
+        "Introduction to cloud-native architecture and design principles",
+        "Understanding microservices and containerization",
+        "Introduction to Node.js and its role in cloud-native development"
+      ],
+      "raw_text": "Overview of cloud computing and its benefits, Introduction to cloud-native architecture and design principles, Understanding microservices and containerization, Introduction to Node.js and its role in cloud-native development"
+    },
+    {
+      "unit_number": 2,
+      "title": "Building Cloud-Native Applications with Node.js",
+      "hours": null,
+      "topics": [
+        "Setting up development environment with Node.js and npm",
+        "Basics of asynchronous programming in Node.js",
+        "Designing RESTful APIs with Express.js",
+        "Integrating databases with Node.js applications (MongoDB, PostgreSQL)",
+        "Implementing authentication and authorization using Passport.js"
+      ],
+      "raw_text": "Setting up development environment with Node.js and npm, Basics of asynchronous programming in Node.js, Designing RESTful APIs with Express.js, Integrating databases with Node.js applications (MongoDB, PostgreSQL), Implementing authentication and authorization using Passport.js"
+    },
+    {
+      "unit_number": 3,
+      "title": "Containerization with Docker",
+      "hours": null,
+      "topics": [
+        "Introduction to Docker and containerization concepts",
+        "Building Docker images for Node.js applications",
+        "Managing multi-container applications with Docker Compose",
+        "Best practices for container security and optimization",
+        "Deploying Docker containers to local and cloud environments"
+      ],
+      "raw_text": "Introduction to Docker and containerization concepts, Building Docker images for Node.js applications, Managing multi-container applications with Docker Compose, Best practices for container security and optimization, Deploying Docker containers to local and cloud environments"
+    },
+    {
+      "unit_number": 4,
+      "title": "Serverless Computing",
+      "hours": null,
+      "topics": [
+        "Introduction to serverless computing and its benefits",
+        "Developing serverless functions with AWS Lambda or Google Cloud Functions",
+        "Integrating serverless functions with Node.js applications",
+        "Serverless architectures and event-driven design patterns",
+        "Deploying serverless applications to cloud platforms"
+      ],
+      "raw_text": "Introduction to serverless computing and its benefits, Developing serverless functions with AWS Lambda or Google Cloud Functions, Integrating serverless functions with Node.js applications, Serverless architectures and event-driven design patterns, Deploying serverless applications to cloud platforms"
+    },
+    {
+      "unit_number": 5,
+      "title": "CI/CD for Cloud-Native Applications",
+      "hours": null,
+      "topics": [
+        "Introduction to continuous integration and continuous deployment (CI/CD)",
+        "Setting up CI/CD pipelines for Node.js applications with Jenkins or GitLab CI",
+        "Automating testing and code quality checks in CI/CD pipelines",
+        "Deploying applications to cloud platforms using CI/CD pipelines",
+        "Implementing blue-green deployments and canary releases"
+      ],
+      "raw_text": "Introduction to continuous integration and continuous deployment (CI/CD), Setting up CI/CD pipelines for Node.js applications with Jenkins or GitLab CI, Automating testing and code quality checks in CI/CD pipelines, Deploying applications to cloud platforms using CI/CD pipelines, Implementing blue-green deployments and canary releases"
+    },
+    {
+      "unit_number": 6,
+      "title": "Cloud-Native Services and Best Practices",
+      "hours": null,
+      "topics": [
+        "Overview of cloud-native services (AWS, Azure, Google Cloud)",
+        "Leveraging managed services for databases",
+        "storage",
+        "and messaging",
+        "Implementing service mesh for microservices communication",
+        "Designing for scalability",
+        "resilience",
+        "and observability",
+        "Best practices for securing cloud-native applications"
+      ],
+      "raw_text": "Overview of cloud-native services (AWS, Azure, Google Cloud), Leveraging managed services for databases, storage, and messaging, Implementing service mesh for microservices communication, Designing for scalability, resilience, and observability, Best practices for securing cloud-native applications"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250708,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

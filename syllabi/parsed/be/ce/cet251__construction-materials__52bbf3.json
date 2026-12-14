@@ -1,0 +1,126 @@
+{
+  "course_slug": "construction-materials",
+  "course_code": "CET251",
+  "course_name": "Construction Materials",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Mineralogy : Definition and classification of minerals, silicate structure, chemical and physical",
+      "hours": null,
+      "topics": [
+        "properties of minerals Petrology : Igneous Rocks, formation, textures and structures",
+        "Classification Sedimentary rocks",
+        "formation",
+        "classification",
+        "metamorphic rocks",
+        "agents and kinds of Metamorphism",
+        "textures",
+        "structures",
+        "and classification of metamorphic rocks",
+        "grades of Metamorphism"
+      ],
+      "raw_text": "properties of minerals Petrology : Igneous Rocks, formation, textures and structures. Classification Sedimentary rocks, formation, classification, metamorphic rocks, agents and kinds of Metamorphism, textures, structures, and classification of metamorphic rocks, grades of Metamorphism."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to various building components, Building materials such as; Masonry units, Flooring",
+      "hours": null,
+      "topics": [
+        "material, Roofing materials",
+        "IS-875 Part 1",
+        "Application of geology to civil engineering projects",
+        "engineering properties of rocks,/ Building- stones",
+        "application of geology in location",
+        "design",
+        "and construction of dams",
+        "bridges and tunnels and building"
+      ],
+      "raw_text": "material, Roofing materials. IS-875 Part 1. Application of geology to civil engineering projects, engineering properties of rocks,/ Building- stones, application of geology in location, design, and construction of dams, bridges and tunnels and building."
+    },
+    {
+      "unit_number": 3,
+      "title": "Constituents of concrete and manufacturing process of concrete: batching, mixing, transporting, placing",
+      "hours": null,
+      "topics": [
+        "compacting",
+        "and finishing Concreting equipments: Weigh batcher",
+        "mixers",
+        "transportation equipments",
+        "vibrators",
+        "and batch mix plant",
+        "Workability: Factors affecting it",
+        "Testing of workability of concrete: Slump test",
+        "Compaction factor test",
+        "flow table",
+        "vee-bee consistometer",
+        "Curing of concrete: Necessity",
+        "Methods",
+        "duration and frequency of curing",
+        "Maturity of concrete"
+      ],
+      "raw_text": "compacting, and finishing Concreting equipments: Weigh batcher, mixers, transportation equipments, vibrators, and batch mix plant. Workability: Factors affecting it, Testing of workability of concrete: Slump test, Compaction factor test, flow table, vee-bee consistometer. Curing of concrete: Necessity, Methods, duration and frequency of curing, Maturity of concrete"
+    },
+    {
+      "unit_number": 4,
+      "title": "Strength of concrete",
+      "hours": null,
+      "topics": [
+        "Gain of strength of concrete, water cement ration law",
+        "Destructive test: Compressive strength",
+        "factors affecting it",
+        "determination of compressive strength",
+        "cube strength & cylinder strength",
+        "accelerated curing test",
+        "Tensile and flexural strength: 40 Programme Scheme & Syllabi Significance and testing",
+        "indirect tension test",
+        "cylinder splitting test",
+        "centre point and third point loading method",
+        "Non-destructive test: Significance",
+        "surface hardness test",
+        "pulse velocity method",
+        "semi destructive tests",
+        "x ray method",
+        "neutron tomography method",
+        "Introduction to High Strength Concrete, Interfacial transition zone (ITZ)"
+      ],
+      "raw_text": "Gain of strength of concrete, water cement ration law. Destructive test: Compressive strength, factors affecting it, determination of compressive strength, cube strength & cylinder strength, accelerated curing test. Tensile and flexural strength: 40 Programme Scheme & Syllabi B. Tech. (Civil Engineering) Significance and testing, indirect tension test, cylinder splitting test, centre point and third point loading method. Non-destructive test: Significance, surface hardness test, pulse velocity method, semi destructive tests, x ray method, neutron tomography method. Introduction to High Strength Concrete, Interfacial transition zone (ITZ)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Mix Design",
+      "hours": null,
+      "topics": [
+        "Statistical parameters of quality control Factor affecting mix proportions Method of mix design by IS: 10262- 1982 and IS: 10262-2009 Numericals based on IS method"
+      ],
+      "raw_text": "Statistical parameters of quality control Factor affecting mix proportions Method of mix design by IS: 10262- 1982 and IS: 10262-2009 Numericals based on IS method"
+    },
+    {
+      "unit_number": 6,
+      "title": "Failure modes in concrete",
+      "hours": null,
+      "topics": [
+        "Failure in plastic concrete: Segregation and bleeding Failure in hard concrete: Cracks and their causes",
+        "failure of bond between concrete & reinforcement Shrinkage: Mechanism of shrinkage",
+        "types",
+        "Factor affecting it",
+        "Creep: Factors influencing relation between creep & time, effect of creep",
+        "Permeability of concrete Sulphate attack",
+        "sea water attack",
+        "acid attack",
+        "efflorescence",
+        "corrosion of reinforcement",
+        "abrasion and cavitation",
+        "Concept of durability of concrete"
+      ],
+      "raw_text": "Failure in plastic concrete: Segregation and bleeding Failure in hard concrete: Cracks and their causes, failure of bond between concrete & reinforcement Shrinkage: Mechanism of shrinkage, types, Factor affecting it. Creep: Factors influencing relation between creep & time, effect of creep. Permeability of concrete Sulphate attack, sea water attack, acid attack, efflorescence, corrosion of reinforcement, abrasion and cavitation, Concept of durability of concrete"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

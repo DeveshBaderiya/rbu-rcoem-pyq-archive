@@ -70,6 +70,9 @@
       "raw_text": "Interrupts and its structure in 8086 & Interrupt service routines. Min/Max mode of 8086"
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250701,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

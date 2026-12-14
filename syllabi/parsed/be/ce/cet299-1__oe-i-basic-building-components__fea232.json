@@ -1,0 +1,85 @@
+{
+  "course_slug": "oe-i-basic-building-components",
+  "course_code": "CET299-1",
+  "course_name": "OE-I Basic Building Components",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Types of Civil Engineering structures : Building, Types of building, Load bearing and framed",
+      "hours": null,
+      "topics": [
+        "structures",
+        "Foundations : Necessity and types of foundations",
+        "Introduction to shallow foundations and deep foundation",
+        "Causes of failures of foundations and remedial measures"
+      ],
+      "raw_text": "structures. Foundations : Necessity and types of foundations. Introduction to shallow foundations and deep foundation. Causes of failures of foundations and remedial measures."
+    },
+    {
+      "unit_number": 2,
+      "title": "Masonry : Types of Wall: load bearing, partition, parapet wall and cavity walls, Masonry and its types",
+      "hours": null,
+      "topics": [
+        "Various building units and its terminology used header, stretcher, bonds, closure bricks",
+        "Masonry construction using various building units such as Mud bricks",
+        "stone",
+        "bricks",
+        "AAC",
+        "hallow concrete block with suitability and constrains"
+      ],
+      "raw_text": "Various building units and its terminology used header, stretcher, bonds, closure bricks. Masonry construction using various building units such as Mud bricks, stone, bricks, AAC, hallow concrete block with suitability and constrains."
+    },
+    {
+      "unit_number": 3,
+      "title": "Lintel and arches : functions and suitability, types chajjas. Pre cast lintels & Arches. Stairs: Types of stairs",
+      "hours": null,
+      "topics": [
+        "functional design of stairs",
+        "Introduction of Lift and Escalators"
+      ],
+      "raw_text": "functional design of stairs. Introduction of Lift and Escalators."
+    },
+    {
+      "unit_number": 4,
+      "title": "Floors : Necessity and Types of flooring- floor tiles, synthetic & Ceramic Tiles, vitrified tiles",
+      "hours": null,
+      "topics": [
+        "chequered tiles, paving blocks, wooden floor",
+        "Roofs : Types of Roof",
+        "roof material",
+        "Thermal Insulation treatment methods",
+        "water proofing"
+      ],
+      "raw_text": "chequered tiles, paving blocks, wooden floor. Roofs : Types of Roof, roof material, Thermal Insulation treatment methods, water proofing"
+    },
+    {
+      "unit_number": 5,
+      "title": "Doors and Windows: Purpose materials of construction and types",
+      "hours": null,
+      "topics": [
+        "67 Programme Scheme & Syllabi"
+      ],
+      "raw_text": "67 Programme Scheme & Syllabi B. Tech. (Civil Engineering)"
+    },
+    {
+      "unit_number": 6,
+      "title": "Plastering : Necessity, procedure of construction, Pointing, Mortar with its types. Painting: White",
+      "hours": null,
+      "topics": [
+        "washing, colour washing and distempering new materials & Techniques",
+        "Damp Proofing : Causes and effect of dampness",
+        "Various methods of damp proofing, Damp proofing of plinth",
+        "Heat and sound insulation"
+      ],
+      "raw_text": "washing, colour washing and distempering new materials & Techniques. Damp Proofing : Causes and effect of dampness. Various methods of damp proofing, Damp proofing of plinth. Heat and sound insulation."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

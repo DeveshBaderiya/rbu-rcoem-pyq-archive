@@ -117,6 +117,9 @@
       "raw_text": "System structure, Allocation methods, Free-space management. Disk Management: Disk structure, Disk scheduling - FCFS, SSTF, SCAN, C-SCAN, LOOK, C- LOOK, Disk reliability, Disk formatting, Boot block, Bad blocks, case study on File Systems in LINUX operating System."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250702,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

@@ -90,6 +90,9 @@
       "raw_text": "iOS Security Model, Debugging with LLDB, Networking & Interprocess Communication, Data Leakage & Injection Attacks, Encryption and Authentication, Mobile Privacy concerns."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221102,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

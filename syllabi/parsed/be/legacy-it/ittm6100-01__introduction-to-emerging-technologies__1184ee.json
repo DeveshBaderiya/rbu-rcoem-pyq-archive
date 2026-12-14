@@ -1,0 +1,78 @@
+{
+  "course_slug": "introduction-to-emerging-technologies",
+  "course_code": "ITTM6100-01",
+  "course_name": "Introduction to Emerging Technologies",
+  "source_file": "IT-Teaching-Scheme-Syllabus_2023-24_NEP-V-VI.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Internet of Things: IoT basics, Connected devices evolution, Introduction to",
+      "hours": null,
+      "topics": [
+        "communication mechanisms in IoT",
+        "Challenges with IoT",
+        "Applications of IoT",
+        "Introduction to Sensor Interfacing"
+      ],
+      "raw_text": "communication mechanisms in IoT, Challenges with IoT, Applications of IoT, Introduction to Sensor Interfacing."
+    },
+    {
+      "unit_number": 2,
+      "title": "Cloud Computing Fundamental: Concept of Virtualization, Cloud Computing definition",
+      "hours": null,
+      "topics": [
+        "Service Models in Cloud: IaaS, PaaS, SaaS",
+        "Deployment Models in Cloud: Private, Public, Community and Hybrid cloud",
+        "Benefits and challenges of Cloud Computing"
+      ],
+      "raw_text": "Service Models in Cloud: IaaS, PaaS, SaaS. Deployment Models in Cloud: Private, Public, Community and Hybrid cloud. Benefits and challenges of Cloud Computing."
+    },
+    {
+      "unit_number": 3,
+      "title": "Cloud Platform: Introduction to Amazon Web Services (AWS), Core Services offered by AWS",
+      "hours": null,
+      "topics": [
+        "for Compute, Storage and Networks"
+      ],
+      "raw_text": "for Compute, Storage and Networks."
+    },
+    {
+      "unit_number": 4,
+      "title": "Cloud Platform: Services offered by AWS for Security and Monitoring: Identity and Access",
+      "hours": null,
+      "topics": [
+        "Management (IAM)",
+        "Network Security Groups (NSGs)",
+        "CloudWatch",
+        "CloudTrail etc",
+        "Services offered by AWS for IoT application deployment"
+      ],
+      "raw_text": "Management (IAM), Network Security Groups (NSGs), CloudWatch, CloudTrail etc., Services offered by AWS for IoT application deployment."
+    },
+    {
+      "unit_number": 5,
+      "title": "Software Development Life Cycle (SDLC): Introduction to SDLC, SDLC Models: Waterfall",
+      "hours": null,
+      "topics": [
+        "Model, Agile Model etc"
+      ],
+      "raw_text": "Model, Agile Model etc."
+    },
+    {
+      "unit_number": 6,
+      "title": "Introduction to DevOps: Introduction to DevOps, DevOps Tools, CICD Pipeline, DevOps on",
+      "hours": null,
+      "topics": [
+        "Cloud"
+      ],
+      "raw_text": "Cloud."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250708,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

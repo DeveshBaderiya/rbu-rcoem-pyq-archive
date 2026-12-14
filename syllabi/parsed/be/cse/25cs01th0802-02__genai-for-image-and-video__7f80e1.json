@@ -72,6 +72,9 @@
       "raw_text": "Evaluation metrics: FID, IS, PSNR, SSIM; Dataset biases and limitations of generative models; Deepfakes: detection, risks, and countermeasures; Copyright, consent, and misinformation concerns; Real-world applications: film post-production, AR/VR, advertising, healthcare"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

@@ -75,6 +75,9 @@
       "raw_text": "Introduction to Firewalls, Types of Firewalls, Introduction to Honeypots, Case studies: various attacks scenarios and their remedies."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221102,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

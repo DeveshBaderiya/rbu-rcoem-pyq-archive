@@ -1,0 +1,88 @@
+{
+  "course_slug": "programming-for-problem-solving",
+  "course_code": "25EE01TP0202",
+  "course_name": "Programming for Problem Solving",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-updated-on-8th-Aug.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Programming: Introduction to components of a computer system (disks, memory",
+      "hours": null,
+      "topics": [
+        "processor, where a program is stored and executed, operating system, compilers etc",
+        "Idea of Algorithm: Steps to solve logical and numerical problems",
+        "Representation of Algorithm: Flowchart/Pseudocode with examples",
+        "Arithmetic expressions and precedence"
+      ],
+      "raw_text": "processor, where a program is stored and executed, operating system, compilers etc.). Idea of Algorithm: Steps to solve logical and numerical problems. Representation of Algorithm: Flowchart/Pseudocode with examples. Arithmetic expressions and precedence."
+    },
+    {
+      "unit_number": 2,
+      "title": "C Programming Language: Introduction to C language: Keywords, Constant, Variable, Data types",
+      "hours": null,
+      "topics": [
+        "Operators",
+        "Types of Statements",
+        "Pre-processor Directives",
+        "Decision Control Statement - if",
+        "if-else",
+        "nested if-else statement",
+        "switch case",
+        "Loops",
+        "and writing and evaluation of conditionals and consequent branching"
+      ],
+      "raw_text": "Operators, Types of Statements, Pre-processor Directives, Decision Control Statement - if, if-else, nested if-else statement, switch case, Loops, and writing and evaluation of conditionals and consequent branching."
+    },
+    {
+      "unit_number": 3,
+      "title": "Arrays and Basic Algorithms: Arrays: 1-D, 2-D, Character arrays and Strings",
+      "hours": null,
+      "topics": [
+        "Searching",
+        "Basic Sorting Algorithms",
+        "Finding roots of equations",
+        "notion of order of complexity through example programs (no formal definition required)"
+      ],
+      "raw_text": "Searching, Basic Sorting Algorithms, Finding roots of equations, notion of order of complexity through example programs (no formal definition required)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Functions and Recursion: User-defined and Library Functions, Parameter passing in functions, call by",
+      "hours": null,
+      "topics": [
+        "value, passing arrays to functions: idea of call by reference",
+        "Recursion: As a different way of solving problems",
+        "Example programs, such as Finding Factorial, Fibonacci series"
+      ],
+      "raw_text": "value, passing arrays to functions: idea of call by reference. Recursion: As a different way of solving problems. Example programs, such as Finding Factorial, Fibonacci series."
+    },
+    {
+      "unit_number": 5,
+      "title": "Pointers and Structures: Structures, Defining structures, Array of Structures, Introduction to pointers",
+      "hours": null,
+      "topics": [
+        "Defining pointers",
+        "Pointer arithmetic",
+        "Pointer operators",
+        "Use of Pointers in self-referential structures"
+      ],
+      "raw_text": "Defining pointers, Pointer arithmetic, Pointer operators, Use of Pointers in self-referential structures."
+    },
+    {
+      "unit_number": 6,
+      "title": "File Handling: Streams in C, Types of Files, File Input/Output Operations: Modes of file opening, Reading",
+      "hours": null,
+      "topics": [
+        "and writing the file, Closing the files using fflush()"
+      ],
+      "raw_text": "and writing the file, Closing the files using fflush()."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250808,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

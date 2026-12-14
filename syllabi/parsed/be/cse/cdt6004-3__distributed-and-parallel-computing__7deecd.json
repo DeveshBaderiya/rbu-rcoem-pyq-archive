@@ -69,6 +69,9 @@
       "raw_text": "overview of available APIs (OpenACC, oneAPI, OpenCL, SYCL). Programing GPUs in NVIDIA CUDA: data movement and organization, 1D/2D stencils, parallel prefix, matrix-matrix product."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250618,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

@@ -1,0 +1,74 @@
+{
+  "course_slug": "foundational-literature-of-indian-civilization",
+  "course_code": "24HS02TH0203",
+  "course_name": "Foundational Literature of Indian Civilization",
+  "source_file": "RBU_ECS_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of Indian Knowledge System",
+      "hours": null,
+      "topics": [
+        "Importance of ancient knowledge",
+        "defining IKS",
+        "IKS classification framework",
+        "Historicity of IKS",
+        "Some unique aspects of IKS"
+      ],
+      "raw_text": "Importance of ancient knowledge, defining IKS, IKS classification framework, Historicity of IKS, Some unique aspects of IKS."
+    },
+    {
+      "unit_number": 2,
+      "title": "The Vedic Corpus",
+      "hours": null,
+      "topics": [
+        "Introduction of Vedas",
+        "four Vedas",
+        "divisions of four Vedas",
+        "six Vedangas",
+        "Distinct features of Vedic life"
+      ],
+      "raw_text": "Introduction of Vedas, four Vedas, divisions of four Vedas, six Vedangas, Distinct features of Vedic life."
+    },
+    {
+      "unit_number": 3,
+      "title": "Indian Philosophical Systems",
+      "hours": null,
+      "topics": [
+        "Development and unique features",
+        "Vedic schools of philosophy",
+        "Samkhya and Yoga School of philosophy",
+        "Nyaya and Vaisheshika school of philosophy",
+        "Purva-mimamsa and Vedanta schools of Philosophy",
+        "Non-vedic philosophies: Jainism",
+        "Buddhism",
+        "and other approaches"
+      ],
+      "raw_text": "Development and unique features, Vedic schools of philosophy, Samkhya and Yoga School of philosophy, Nyaya and Vaisheshika school of philosophy, Purva-mimamsa and Vedanta schools of Philosophy, Non-vedic philosophies: Jainism, Buddhism, and other approaches."
+    },
+    {
+      "unit_number": 4,
+      "title": "Indian Wisdom Through Ages",
+      "hours": null,
+      "topics": [
+        "Panchatantras",
+        "Puranas: contents and issues of interests",
+        "Itihasa: uniqueness of the two epics (Ramayana and Mahabharata)",
+        "Key issues and messages from Ramayana",
+        "Mahabharata \u2013 a source of worldly wisdom",
+        "Indian ancient Sanskrit literature: Kalidas",
+        "Vishakadutta",
+        "Bhavbhuti",
+        "Shudraka \u2014 any one text as decided by the course teacher"
+      ],
+      "raw_text": "Panchatantras, Puranas: contents and issues of interests, Itihasa: uniqueness of the two epics (Ramayana and Mahabharata), Key issues and messages from Ramayana, Mahabharata \u2013 a source of worldly wisdom; Indian ancient Sanskrit literature: Kalidas, Vishakadutta, Bhavbhuti, Shudraka \u2014 any one text as decided by the course teacher."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250718,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

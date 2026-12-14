@@ -1,0 +1,88 @@
+{
+  "course_slug": "english",
+  "course_code": "HUT151",
+  "course_name": "English",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Vocabulary Building",
+      "hours": null,
+      "topics": [
+        "The concept of Word Formation",
+        "Techniques to develop word power: root words from foreign languages",
+        "affixes",
+        "games",
+        "etc",
+        "Commonly used power verbs, adjectives and adverbs",
+        "Synonyms, antonyms, phrases & idioms, one-word substitutions, and standard abbreviations"
+      ],
+      "raw_text": "The concept of Word Formation, Techniques to develop word power: root words from foreign languages, affixes, games, etc. Commonly used power verbs, adjectives and adverbs. Synonyms, antonyms, phrases & idioms, one-word substitutions, and standard abbreviations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Identifying Common Errors in Writing",
+      "hours": null,
+      "topics": [
+        "Articles, prepositions, modifiers, modal auxiliaries, tenses",
+        "Subject-verb agreement, noun-pronoun agreement",
+        "Active\u2013passive voice"
+      ],
+      "raw_text": "Articles, prepositions, modifiers, modal auxiliaries, tenses. Subject-verb agreement, noun-pronoun agreement. Active\u2013passive voice."
+    },
+    {
+      "unit_number": 3,
+      "title": "Basic Writing Skills",
+      "hours": null,
+      "topics": [
+        "Sentence Structures",
+        "Importance of proper punctuation",
+        "Creating coherence",
+        "Organizing principles of paragraphs in documents",
+        "Techniques for writing precisely"
+      ],
+      "raw_text": "Sentence Structures. Importance of proper punctuation. Creating coherence. Organizing principles of paragraphs in documents. Techniques for writing precisely."
+    },
+    {
+      "unit_number": 4,
+      "title": "Nature and Style of Sensible Writing",
+      "hours": null,
+      "topics": [
+        "Describing, Defining, Classifying",
+        "Providing examples or evidence"
+      ],
+      "raw_text": "Describing, Defining, Classifying. Providing examples or evidence."
+    },
+    {
+      "unit_number": 5,
+      "title": "Writing Practices",
+      "hours": null,
+      "topics": [
+        "Pr\u00e9cis Writing, Essay Writing, Email Writing",
+        "Note Making (with reference to GD, Meetings, Presentations, and Feedback)"
+      ],
+      "raw_text": "Pr\u00e9cis Writing, Essay Writing, Email Writing. Note Making (with reference to GD, Meetings, Presentations, and Feedback)."
+    },
+    {
+      "unit_number": 6,
+      "title": "Reading and Listening Comprehension",
+      "hours": null,
+      "topics": [
+        "Reading Comprehension: purpose, types, strategies, and practice",
+        "Listening Comprehension: active listening",
+        "reasons for poor listening",
+        "traits of a good listener",
+        "barriers in listening",
+        "and practice"
+      ],
+      "raw_text": "Reading Comprehension: purpose, types, strategies, and practice. Listening Comprehension: active listening, reasons for poor listening, traits of a good listener, barriers in listening, and practice."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

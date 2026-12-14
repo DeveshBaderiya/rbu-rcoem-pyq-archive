@@ -90,6 +90,9 @@
       "raw_text": "Network Virtualization, Network Topology and Topological Information Abstraction, Data Centric Traffic Management, Wide Area Traffic Management, Wireless networks, SDN Use Cases: Data Centers, Internet Exchange Points, Backbone Networks, Home Networks, Traffic Engineering. Failures and Robustness Issues of SDN, SDN Security"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

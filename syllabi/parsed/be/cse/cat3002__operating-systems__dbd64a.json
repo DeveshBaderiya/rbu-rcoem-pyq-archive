@@ -109,6 +109,9 @@
       "raw_text": "Memory allocation: Contiguous Memory allocation \u2013 Fixed and variable partition, Internal and External fragmentation and Compaction, Paging: Principle of operation \u2013 allocation, Hardware support for paging, Protection and sharing, Advantages and Disadvantages of paging. Virtual Memory: Basics of Virtual Memory, Hardware and control structures, Locality of reference, fault, Dirty / Dirty bit, Demand paging; Replacement, algorithms: First in First Out (FIFO), Least Recently used (LRU), and Optimal."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

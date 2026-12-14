@@ -64,6 +64,9 @@
       "raw_text": "\ue12c Introduction to Raspberry Pi hardware and setup \ue12c GPIO programming using Python \ue12c Interfacing LEDs, buttons, sensors, and motors \ue12c Serial and I2C communication \ue12c Mini project: real-world embedded application using Raspberry Pi"
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20240704,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "RAI",

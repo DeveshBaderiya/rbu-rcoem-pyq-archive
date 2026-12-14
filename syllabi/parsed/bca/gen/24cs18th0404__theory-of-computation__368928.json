@@ -78,6 +78,9 @@
       "raw_text": "The Turing Machine, Transition diagrams for Turing machines, Languages, Turing machines and Halting, Extensions to basic Turing Machine, Universal Turing Machine, Recursive and Recursively enumerable languages, Undecidable Problem, Decidability, Rice\u2019s theorem, Post\u2019s Correspondence problem, Church\u2019s Hypothesis, Recursive function theory."
     }
   ],
+  "scheme_year": 2028,
+  "source_date": 20250707,
+  "is_latest": false,
   "program": "BCA",
   "program_slug": "bca",
   "department": "General",

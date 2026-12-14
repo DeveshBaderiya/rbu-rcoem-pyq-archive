@@ -87,6 +87,9 @@
       "raw_text": "of Procedures, Storage Allocation Strategies, Garbage Collection, symbol table management, Error handling, Error detection and recovery- lexical, syntactic and semantic, Error recovery in LL & LR Parser"
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20250617,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

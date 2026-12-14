@@ -1,0 +1,122 @@
+{
+  "course_slug": "irrigation-engineering-elective-i",
+  "course_code": "CET358-2",
+  "course_name": "Irrigation Engineering (Elective I)",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction : Necessity ,Importance, Benefits and ill effects of Irrigation; Classification of Irrigation",
+      "hours": null,
+      "topics": [
+        "schemes",
+        "General principles of flow, lift, perennial, inundation Irrigation systems",
+        "Comparative study of sprinkler and drip Irrigation systems",
+        "Water Requirement of Crops : Suitability of soils for Irrigation",
+        "Standards of Irrigation water",
+        "PET-R method of crop water requirements",
+        "Depth & frequency of Irrigation",
+        "Command area classification, Relation between duty and delta",
+        "Factors affecting duty",
+        "Principal crops in India",
+        "Crop rotation",
+        "Methods of assessment of Irrigation water"
+      ],
+      "raw_text": "schemes; General principles of flow, lift, perennial, inundation Irrigation systems; Comparative study of sprinkler and drip Irrigation systems. Water Requirement of Crops : Suitability of soils for Irrigation, Standards of Irrigation water; PET-R method of crop water requirements; Depth & frequency of Irrigation; Command area classification, Relation between duty and delta; Factors affecting duty; Principal crops in India; Crop rotation; Methods of assessment of Irrigation water."
+    },
+    {
+      "unit_number": 2,
+      "title": "Dams : Classification of dams on basis of use, hydraulic design and materials; Factors governing",
+      "hours": null,
+      "topics": [
+        "selection of type of dam",
+        "Gravity Dam : Definition",
+        "forces acting on gravity dam",
+        "stability requirements",
+        "Theoretical & practical profile of gravity dam",
+        "Low & High dam",
+        "Galleries"
+      ],
+      "raw_text": "selection of type of dam. Gravity Dam : Definition; forces acting on gravity dam; stability requirements; Theoretical & practical profile of gravity dam; Low & High dam; Galleries."
+    },
+    {
+      "unit_number": 3,
+      "title": "Earthen Dams : Types and component parts of earthen dams, seepage and drainage arrangements; Failure",
+      "hours": null,
+      "topics": [
+        "of earthen dams",
+        "Plotting of pheratic line for homogeneous earthen dams with horizontal filters",
+        "Stability checks"
+      ],
+      "raw_text": "of earthen dams; Plotting of pheratic line for homogeneous earthen dams with horizontal filters; Stability checks."
+    },
+    {
+      "unit_number": 4,
+      "title": "Spillways : Types of spillway, design principles of ogee spillway; Spillway gates \u2013 vertical lift, radial, rolling",
+      "hours": null,
+      "topics": [
+        "and drum",
+        "Energy dissipation methods on downstream of spillways. 101 Programme Scheme & Syllabi Diversion Head Works : Component parts of diversion headworks",
+        "Causes of failure of weirs on permeable foundation",
+        "Bligh's Creep theory",
+        "Khosla's theory for design of weirs on permeable foundations"
+      ],
+      "raw_text": "and drum; Energy dissipation methods on downstream of spillways. 101 Programme Scheme & Syllabi B. Tech. (Civil Engineering) Diversion Head Works : Component parts of diversion headworks; Causes of failure of weirs on permeable foundation; Bligh's Creep theory; Dr. Khosla's theory for design of weirs on permeable foundations."
+    },
+    {
+      "unit_number": 5,
+      "title": "Canals: Types of canal; Alignments of canal; Cross section of Irrigation canals; Balancing depth; Losses",
+      "hours": null,
+      "topics": [
+        "in canals",
+        "Canals In Alluvial Soils : Kennedy's silt theory \u2013 Design procedure",
+        "silt supporting capacity",
+        "drawbacks",
+        "Lacey's silt theory - Definition of initial",
+        "final and permanent regime channels",
+        "Lacey's Regime equation",
+        "channel design procedure",
+        "Garret's diagram and Lacey's diagram for channel design",
+        "Lined Canals : Design procedure",
+        "types of lining",
+        "relative merits and demerits of canal lining",
+        "Economics of canal lining"
+      ],
+      "raw_text": "in canals. Canals In Alluvial Soils : Kennedy's silt theory \u2013 Design procedure, silt supporting capacity, drawbacks; Lacey's silt theory - Definition of initial, final and permanent regime channels, Lacey's Regime equation, channel design procedure, drawbacks; Garret's diagram and Lacey's diagram for channel design. Lined Canals : Design procedure, types of lining, relative merits and demerits of canal lining, Economics of canal lining"
+    },
+    {
+      "unit_number": 6,
+      "title": "Canal Regulation Works : Theoretical aspects of location, objects, classification, components and schematic",
+      "hours": null,
+      "topics": [
+        "section of Head Regulator",
+        "Cross regulators",
+        "canal escapes",
+        "Canal falls and canal outlets",
+        "Cross Drainage Works : Theoretical aspects of location",
+        "objects",
+        "classification",
+        "components and schematic section of aqueducts",
+        "siphon aqueducts",
+        "super passage",
+        "canal siphon",
+        "inlets and level crossings",
+        "Water Logging and Land Drainage : Causes",
+        "effects",
+        "preventive measures of water logging",
+        "Types of drains",
+        "Layout of tile drains system",
+        "flow of ground water to drains",
+        "Soil Erosion : Causes, effects and control"
+      ],
+      "raw_text": "section of Head Regulator, Cross regulators, canal escapes, Canal falls and canal outlets. Cross Drainage Works : Theoretical aspects of location, objects, classification, components and schematic section of aqueducts, siphon aqueducts, super passage, canal siphon, inlets and level crossings. Water Logging and Land Drainage : Causes, effects, preventive measures of water logging, Types of drains, Layout of tile drains system, flow of ground water to drains. Soil Erosion : Causes, effects and control"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

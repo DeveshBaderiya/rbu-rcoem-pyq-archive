@@ -67,6 +67,9 @@
       "raw_text": "Bringing ML to Bot Attack Remediation, Using Supervised ML-Based Defenses for Security Events, and Log Analysis, Deploying Increasingly Sophisticated Malware Detection, Using AI to Identify Bots."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221102,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

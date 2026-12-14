@@ -86,6 +86,9 @@
       "raw_text": "Differentiation, Cauchy-Riemann equations, analytic functions, harmonic functions, finding harmonic conjugate; elementary analytic functions Contour integrals, Cauchy Integral formula (Without proof), Taylor's series, zeros of analytic functions, singularities; Residues, Cauchy Residue theorem (without proof)."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ME",

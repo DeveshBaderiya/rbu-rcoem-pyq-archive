@@ -106,6 +106,9 @@
       "raw_text": "selection criteria, air alteration, types of air filters, distribution of air through ducts, Duct types & materials, pressure losses in ducts, equivalent diameter of circular duct for a rectangular duct, duct design methods, duct friction chart, duct arrangement systems. Air conditioning controls."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ME",

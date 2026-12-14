@@ -98,6 +98,9 @@
       "raw_text": "Explainable AI basics, XAI techniques: SHAP, LIME, Integrated Gradients, attention visualization, Explainability in LLMs and GANs. Responsible AI: principles, bias and fairness in generative models, Regulatory frameworks and ethical guidelines (EU AI Act, OECD AI Principles, NIST AI Risk Framework)"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

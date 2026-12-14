@@ -68,6 +68,9 @@
       "raw_text": "registration, Input Tax Credit (ITC), payment of tax, Filing of GST returns and other compliance requirements."
     }
   ],
+  "scheme_year": 2027,
+  "source_date": 20251111,
+  "is_latest": true,
   "program": "MBA",
   "program_slug": "mba",
   "department": "General",

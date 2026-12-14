@@ -84,6 +84,9 @@
       "raw_text": "Introduction, Top-Down Integration, Bi-Directional integration, System Integration; System and Acceptance Testing. Performance Testing, Introduction. Test Planning: Management, Execution and Reporting: - Test Planning, preparing a Test Plan, setting up Criteria for Testing, Test Case Specification, Developing and Executing Test Cases, Test Summary Report."
     }
   ],
+  "scheme_year": 2029,
+  "source_date": 20251108,
+  "is_latest": true,
   "program": "BCA",
   "program_slug": "bca",
   "department": "General",

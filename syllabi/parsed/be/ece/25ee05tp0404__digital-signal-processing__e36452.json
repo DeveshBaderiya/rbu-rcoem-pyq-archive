@@ -59,6 +59,9 @@
       "raw_text": "TMS320 Family DSP processors."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250805,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

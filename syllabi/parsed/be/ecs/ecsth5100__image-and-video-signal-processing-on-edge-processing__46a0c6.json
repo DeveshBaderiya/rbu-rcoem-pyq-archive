@@ -1,0 +1,111 @@
+{
+  "course_slug": "image-and-video-signal-processing-on-edge-processing",
+  "course_code": "ECSTH5100",
+  "course_name": "Image and Video Signal Processing on Edge Processing",
+  "source_file": "NEP_ECS_2023_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Image Processing and Image Transforms",
+      "hours": 7,
+      "topics": [
+        "Basics of Digital Image Processing: Image Representation",
+        "Sampling",
+        "and Quantization",
+        "Pixel Relationships and Neighbourhood Operations Image Transforms:2D Discrete Fourier Transform (DFT) and Its Properties",
+        "Discrete Cosine Transform (DCT),Hadamard Transform and Its Applications"
+      ],
+      "raw_text": "Basics of Digital Image Processing: Image Representation, Sampling, and Quantization, Pixel Relationships and Neighbourhood Operations Image Transforms:2D Discrete Fourier Transform (DFT) and Its Properties, Discrete Cosine Transform (DCT),Hadamard Transform and Its Applications"
+    },
+    {
+      "unit_number": 2,
+      "title": "Image Enhancement and Restoration",
+      "hours": 8,
+      "topics": [
+        "Spatial Domain Techniques: Histogram Processing",
+        "Fundamentals of Spatial Filtering (Smoothing and Sharpening Filters)",
+        "Frequency Domain Techniques: Basics of Frequency Filtering",
+        "Image Smoothing and Sharpening in the Frequency Domain",
+        "Image Restoration: Degradation Model",
+        "Inverse Filtering",
+        "Least Mean Square Filters",
+        "Constrained Least Squares Restoration"
+      ],
+      "raw_text": "Spatial Domain Techniques: Histogram Processing, Fundamentals of Spatial Filtering (Smoothing and Sharpening Filters), Frequency Domain Techniques: Basics of Frequency Filtering, Image Smoothing and Sharpening in the Frequency Domain, Image Restoration: Degradation Model, Inverse Filtering, Least Mean Square Filters, Constrained Least Squares Restoration"
+    },
+    {
+      "unit_number": 3,
+      "title": "Image Compression Techniques for Edge Devices",
+      "hours": 8,
+      "topics": [
+        "Fundamentals of Image Compression: Coding Redundancy",
+        "Spatial & Temporal Redundancy",
+        "Compression Models: Lossless Compression: Huffman Coding",
+        "Arithmetic Coding",
+        "Run-Length Coding",
+        "Lossy Compression: Transform Coding",
+        "Predictive Coding",
+        "JPEG Standards",
+        "Efficient Compression for Low-Power Edge Devices"
+      ],
+      "raw_text": "Fundamentals of Image Compression: Coding Redundancy, Spatial & Temporal Redundancy, Compression Models: Lossless Compression: Huffman Coding, Arithmetic Coding, Run-Length Coding, Lossy Compression: Transform Coding, Predictive Coding, JPEG Standards. Efficient Compression for Low-Power Edge Devices"
+    },
+    {
+      "unit_number": 4,
+      "title": "Basics of Video Processing for Edge Devices",
+      "hours": 7,
+      "topics": [
+        "Analog vs",
+        "Digital Video Representation",
+        "Time-Varying Image Formation Models",
+        "Geometric Image Formation and Sampling of Video Signals",
+        "Challenges in Processing Video on Edge Devices"
+      ],
+      "raw_text": "Analog vs. Digital Video Representation, Time-Varying Image Formation Models, Geometric Image Formation and Sampling of Video Signals, Challenges in Processing Video on Edge Devices"
+    },
+    {
+      "unit_number": 5,
+      "title": "Motion Estimation and Video Compression",
+      "hours": 7,
+      "topics": [
+        "2D Motion Estimation Techniques: Optical Flow",
+        "Pixel-Based and Region-Based Motion Estimation",
+        "Ulti-Resolution Motion Estimation",
+        "Applications of Motion Estimation in Video Coding",
+        "Real-Time Motion Processing on Edge Hardware"
+      ],
+      "raw_text": "2D Motion Estimation Techniques: Optical Flow, Pixel-Based and Region-Based Motion Estimation, Ulti-Resolution Motion Estimation, Applications of Motion Estimation in Video Coding, Real-Time Motion Processing on Edge Hardware"
+    },
+    {
+      "unit_number": 6,
+      "title": "Image and Video Processing on Edge Devices",
+      "hours": 8,
+      "topics": [
+        "Key Aspects of Edge-Based Image and Video ,Processing Constraints: Computational Power",
+        "Memory",
+        "Latency",
+        "Hardware Considerations: GPUs",
+        "TPUs",
+        "and AI Accelerators",
+        "Common Edge Applications",
+        "Surveillance",
+        "Autonomous Vehicles",
+        "Healthcare",
+        "Smart Cameras",
+        "Optimized Image and Video Processing Techniques for Edge: Model Pruning",
+        "Quantization",
+        "and Approximate Computing",
+        "Challenges in Edge-Based Processing: Power Efficiency",
+        "Bandwidth Limitations"
+      ],
+      "raw_text": "Key Aspects of Edge-Based Image and Video ,Processing Constraints: Computational Power, Memory, Latency, Hardware Considerations: GPUs, TPUs, and AI Accelerators, Common Edge Applications:, Surveillance, Autonomous Vehicles, Healthcare, Smart Cameras, Optimized Image and Video Processing Techniques for Edge: Model Pruning, Quantization, and Approximate Computing, Challenges in Edge-Based Processing: Power Efficiency, Latency, Bandwidth Limitations"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

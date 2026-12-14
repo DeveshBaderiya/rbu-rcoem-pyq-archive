@@ -1,0 +1,66 @@
+{
+  "course_slug": "cryptography-and-network-security",
+  "course_code": "ITT6001",
+  "course_name": "Cryptography and Network Security",
+  "source_file": "IT-Teaching-Scheme-Syllabus_2023-24_NEP-V-VI.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Types of Attacks and Software Vulnerabilities, System Security: Buffer overflow and",
+      "hours": null,
+      "topics": [
+        "malicious software, Intrusion detection system, Firewalls",
+        "Mathematics of Cryptography"
+      ],
+      "raw_text": "malicious software, Intrusion detection system, Firewalls. Mathematics of Cryptography."
+    },
+    {
+      "unit_number": 2,
+      "title": "Classical Ciphers, Modern Block Ciphers: DES, Triple DES, Blowfish, AES. Block cipher",
+      "hours": null,
+      "topics": [
+        "modes of operation, Asymmetric key ciphers: RSA"
+      ],
+      "raw_text": "modes of operation, Asymmetric key ciphers: RSA."
+    },
+    {
+      "unit_number": 3,
+      "title": "Message Integrity and Authentication: Requirements of Hash functions and MAC",
+      "hours": null,
+      "topics": [
+        "Algorithms: MD5, SHA-1, Whirlpool, HMAC",
+        "Digital Signatures: Algorithms: RSA, DSS, Attacks, variations, and applications"
+      ],
+      "raw_text": "Algorithms: MD5, SHA-1, Whirlpool, HMAC. Digital Signatures: Algorithms: RSA, DSS, Attacks, variations, and applications."
+    },
+    {
+      "unit_number": 4,
+      "title": "Key Management: Symmetric key distribution, Symmetric key agreement, Public key",
+      "hours": null,
+      "topics": [
+        "distribution",
+        "Entity Authentication: Password-based",
+        "Challenge Response protocols",
+        "Zero knowledge protocols",
+        "Biometrics"
+      ],
+      "raw_text": "distribution. Entity Authentication: Password-based, Challenge Response protocols, Zero knowledge protocols, Biometrics."
+    },
+    {
+      "unit_number": 5,
+      "title": "Security at Application layer: PGP, SET, Security at Network layer: IPSec, Security at",
+      "hours": null,
+      "topics": [
+        "Transport layer: SSL and TLS"
+      ],
+      "raw_text": "Transport layer: SSL and TLS"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250708,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

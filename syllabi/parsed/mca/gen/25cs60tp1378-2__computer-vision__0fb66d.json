@@ -77,6 +77,9 @@
       "raw_text": "Edge based segmentation, Region based segmentation, Segmentation using Clustering Methods, Recognition \u2013 object detection, face recognition, instance recognition, category recognition. Deep learning-based methods for image segmentation and recognition."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250725,
+  "is_latest": true,
   "program": "MCA",
   "program_slug": "mca",
   "department": "General",

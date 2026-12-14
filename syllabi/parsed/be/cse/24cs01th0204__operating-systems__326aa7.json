@@ -108,6 +108,9 @@
       "raw_text": "System structure, Allocation methods, Free-space management. Disk Management: Disk structure, Disk scheduling - FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK, Boot block, Bad blocks."
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

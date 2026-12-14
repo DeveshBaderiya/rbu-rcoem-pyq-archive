@@ -73,6 +73,9 @@
       "raw_text": "types, Dynamic Testing types, Debugging mobile apps , Test automation of mobile apps, JUnit for Android, Publishing Mobile Apps: Robotium, Monkey Talk ,Taking apps to market, Versioning, signing and packaging mobile apps, distributing apps on mobile market place, Localization, Prework for publishing app."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

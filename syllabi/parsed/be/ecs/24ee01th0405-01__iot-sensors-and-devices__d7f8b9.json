@@ -1,0 +1,63 @@
+{
+  "course_slug": "iot-sensors-and-devices",
+  "course_code": "24EE01TH0405-01",
+  "course_name": "IoT sensors and Devices",
+  "source_file": "RBU_ECS_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Internet of Things Network and IoT layered architecture",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Perception layer devices types and their roles as sensors, nodes, controllers. Different sensing",
+      "hours": null,
+      "topics": [
+        "elements for real world parameters like temperature",
+        "pressure",
+        "humidity",
+        "light intensity",
+        "magnetic flux",
+        "current etc"
+      ],
+      "raw_text": "elements for real world parameters like temperature, pressure, humidity, light intensity, magnetic flux, current etc,"
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to Network layer device and their role as Gateways. Actuators at the application of user",
+      "hours": null,
+      "topics": [
+        "interface"
+      ],
+      "raw_text": "interface"
+    },
+    {
+      "unit_number": 4,
+      "title": "Monitoring real world parameters like temperature, pressure, humidity, light intensity, magnetic",
+      "hours": null,
+      "topics": [
+        "flux, current etc"
+      ],
+      "raw_text": "flux, current etc,"
+    },
+    {
+      "unit_number": 5,
+      "title": "Use cases of different sensing element and their actuation, data acquisition, processing at",
+      "hours": null,
+      "topics": [
+        "sensors/node"
+      ],
+      "raw_text": "sensors/node"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250718,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -84,6 +84,9 @@
       "raw_text": "Magnitude and Phase Response, Properties of CTFT and DTFT, Continuous Time LSI system Characterized by Linear Constant Coefficient Differential Equations, Discrete Time LSI System Characterized by Linear Constant coefficient Difference Equations, Introduction to the Discrete Fourier Transform (DFT), Parseval's theorem."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221031,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

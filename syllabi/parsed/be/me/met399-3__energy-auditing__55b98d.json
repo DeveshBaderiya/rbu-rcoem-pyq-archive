@@ -1,0 +1,72 @@
+{
+  "course_slug": "energy-auditing",
+  "course_code": "MET399-3",
+  "course_name": "Energy Auditing",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Financial Management: Investment need, appraisal and criteria, financial analysis techniques-simple",
+      "hours": null,
+      "topics": [
+        "payback period",
+        "return on investment",
+        "net present value",
+        "internal rate of return",
+        "cash flows",
+        "energy performance contracts and role of Energy Service Companies (ESCOs)",
+        "Energy Monitoring and Targeting: CUSUM"
+      ],
+      "raw_text": "payback period, return on investment, net present value, internal rate of return, cash flows, energy performance contracts and role of Energy Service Companies (ESCOs). Energy Monitoring and Targeting: CUSUM."
+    },
+    {
+      "unit_number": 3,
+      "title": "Energy Audit in thermal utilities I: Steam Power Plants, Furnaces, Compressed Air System and HVAC &",
+      "hours": null,
+      "topics": [
+        "Refrigeration system"
+      ],
+      "raw_text": "Refrigeration system"
+    },
+    {
+      "unit_number": 4,
+      "title": "Energy Audit in thermal utilities II: Cogeneration, Classification of cogeneration systems, benefits of",
+      "hours": null,
+      "topics": [
+        "waste heat recovery",
+        "commercial waste heat recovery devices",
+        "Fans and blowers",
+        "Pumps and Pumping System 139 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "waste heat recovery, commercial waste heat recovery devices, Fans and blowers, Pumps and Pumping System 139 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 5,
+      "title": "Energy Audit in Electrical utilities: Electricity billing, electrical load management and maximum demand",
+      "hours": null,
+      "topics": [
+        "control, power factor improvement and its benefit, Electric motors, Lighting System"
+      ],
+      "raw_text": "control, power factor improvement and its benefit, Electric motors, Lighting System"
+    },
+    {
+      "unit_number": 6,
+      "title": "Energy Audit applied to Infrastructure Applications: Energy saving measures in New Buildings, Green",
+      "hours": null,
+      "topics": [
+        "Building",
+        "water audit and water audit methodology",
+        "Energy efficiency measures in road transport and infrastructure"
+      ],
+      "raw_text": "Building, water audit and water audit methodology, Energy efficiency measures in road transport and infrastructure."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

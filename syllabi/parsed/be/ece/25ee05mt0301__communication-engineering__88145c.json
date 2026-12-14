@@ -55,6 +55,9 @@
       "raw_text": "Frequency hop methods, slow and fast frequency hop. Code Division Multiple Access (CDMA), GSM, LTE, Recent Trends/Developments"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250805,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

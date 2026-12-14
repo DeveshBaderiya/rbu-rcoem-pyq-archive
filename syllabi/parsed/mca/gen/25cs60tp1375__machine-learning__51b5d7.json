@@ -42,6 +42,9 @@
       "raw_text": "Naive Bayes, Bayes optimal classifiers, Bayesian Networks, Inference in Bayesian Networks, Minimum description length principle. UNIT \u2013 V : Clustering and Unsupervised Learning: Unlabelled data: EM, Gaussian Mixture Models, K- means and Hierarchical Clustering., Hidden Markov Models, Support Vector Machines, Ensemble learning: boosting, bagging."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250725,
+  "is_latest": true,
   "program": "MCA",
   "program_slug": "mca",
   "department": "General",

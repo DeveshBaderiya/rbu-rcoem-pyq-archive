@@ -80,6 +80,9 @@
       "raw_text": "background modeling and foreground detection, connected component labelling, etc., Object recognition in images and videos, Viola Jones algorithm for face detection, Case study of applications like automated video surveillance."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

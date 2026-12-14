@@ -1,0 +1,109 @@
+{
+  "course_slug": "fundamentals-of-artificial-intelligence-and-edge",
+  "course_code": "ECSTH3100",
+  "course_name": "Fundamentals of Artificial Intelligence and Edge",
+  "source_file": "NEP_ECS_2023_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Edge Computing: Need",
+      "hours": 5,
+      "topics": [
+        "Introduction to Edge Computing: Need",
+        "Key Techniques",
+        "Benefits",
+        "Systems Paradigms of Edge Computing",
+        "Edge Computing Frameworks",
+        "Value Scenarios for Edge Computing",
+        "Edge Computing System Architectures",
+        "Industrial Applications of Edge Computing",
+        "Intelligent Edge and Edge Intelligence",
+        "Challenges and Opportunities in Edge Computing"
+      ],
+      "raw_text": "Introduction to Edge Computing: Need, Key Techniques, Benefits, Systems Paradigms of Edge Computing, Edge Computing Frameworks, Value Scenarios for Edge Computing, Edge Computing System Architectures, Industrial Applications of Edge Computing, Intelligent Edge and Edge Intelligence, Challenges and Opportunities in Edge Computing"
+    },
+    {
+      "unit_number": 2,
+      "title": "Paradigms of Edge Computing: Cloudlet and Micro Data Centers",
+      "hours": 7,
+      "topics": [
+        "Paradigms of Edge Computing: Cloudlet and Micro Data Centers",
+        "Fog Computing",
+        "Mobile and Multi-Access Edge Computing",
+        "Edge Computing Terminologies",
+        "AI Hardware for Edge Computing",
+        "Edge Computing Frameworks",
+        "Virtualizing the Edge"
+      ],
+      "raw_text": "Paradigms of Edge Computing: Cloudlet and Micro Data Centers, Fog Computing, Mobile and Multi-Access Edge Computing, Edge Computing Terminologies, AI Hardware for Edge Computing, Edge Computing Frameworks, Virtualizing the Edge"
+    },
+    {
+      "unit_number": 3,
+      "title": "AI Applications on Edge: Fundamentals of Artificial Intelligence: Arti",
+      "hours": 7,
+      "topics": [
+        "AI Applications on Edge: Fundamentals of Artificial Intelligence: Artificial Intelligence and Deep Learning",
+        "Neural Networks in Deep Learning",
+        "Deep Reinforcement Learning",
+        "Distributed DL Training",
+        "Potential DL Libraries for Edge",
+        "Hybrid Hierarchical Architecture at Three Levels: End, Edge and Cloud",
+        "Case Studies of Real-Time Video Analytics",
+        "Autonomous Internet of Vehicles",
+        "Intelligent Manufacturing",
+        "Smart Home and City"
+      ],
+      "raw_text": "AI Applications on Edge: Fundamentals of Artificial Intelligence: Artificial Intelligence and Deep Learning, Neural Networks in Deep Learning, Deep Reinforcement Learning, Distributed DL Training, Potential DL Libraries for Edge. Hybrid Hierarchical Architecture at Three Levels: End, Edge and Cloud; Case Studies of Real-Time Video Analytics, Autonomous Internet of Vehicles, Intelligent Manufacturing, Smart Home and City"
+    },
+    {
+      "unit_number": 4,
+      "title": "Artificial Intelligence Inference in Edge: Optimization of AI Models i",
+      "hours": 7,
+      "topics": [
+        "Artificial Intelligence Inference in Edge: Optimization of AI Models in Edge: General Methods",
+        "Edge Device",
+        "Segmentations of AI Models",
+        "Early Exit of Inference (EEoI)",
+        "Sharing of AI Computation"
+      ],
+      "raw_text": "Artificial Intelligence Inference in Edge: Optimization of AI Models in Edge: General Methods, Edge Device, Segmentations of AI Models, Early Exit of Inference (EEoI), Sharing of AI Computation"
+    },
+    {
+      "unit_number": 5,
+      "title": "Artificial Intelligence Training at Edge: Distributed Training at Edge",
+      "hours": 7,
+      "topics": [
+        "Artificial Intelligence Training at Edge: Distributed Training at Edge",
+        "Federated Learning (FL) at Edge",
+        "Communication-Efficient FL",
+        "Resource-Optimized FL",
+        "Security-Enhanced FL",
+        "Case Studies Based on Training at Edge"
+      ],
+      "raw_text": "Artificial Intelligence Training at Edge: Distributed Training at Edge, Federated Learning (FL) at Edge, Communication-Efficient FL, Resource-Optimized FL, Security-Enhanced FL, Case Studies Based on Training at Edge"
+    },
+    {
+      "unit_number": 6,
+      "title": "Artificial Intelligence Applications on Edge: Real-Time Video Analytic",
+      "hours": 7,
+      "topics": [
+        "Artificial Intelligence Applications on Edge: Real-Time Video Analytics",
+        "Autonomous Internet of Vehicles (IoVs)",
+        "Intelligent Manufacturing",
+        "Smart Home and City",
+        "Urban Healthcare",
+        "Urban Energy Management",
+        "Manufacturing",
+        "Transportation and Traffic"
+      ],
+      "raw_text": "Artificial Intelligence Applications on Edge: Real-Time Video Analytics, Autonomous Internet of Vehicles (IoVs), Intelligent Manufacturing, Smart Home and City, Urban Healthcare, Urban Energy Management, Manufacturing, Transportation and Traffic"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

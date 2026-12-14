@@ -70,6 +70,9 @@
       "raw_text": "channels- Maximum likelihood sequence detection (Viterbi receiver). Equalization Techniques. Synchronization and Carrier Recovery for Digital modulation. Recent trends in modern communication systems"
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221031,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

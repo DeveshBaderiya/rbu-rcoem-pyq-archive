@@ -1,0 +1,83 @@
+{
+  "course_slug": "cloud-computing",
+  "course_code": "ECST5005-4",
+  "course_name": "Cloud Computing",
+  "source_file": "NEP_ECS_2023_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Introduction to computer network Basics",
+        "Computing Services",
+        "Servers",
+        "Data bases",
+        "Networking software",
+        "analytics and intelligence",
+        "interconnection of peering points",
+        "Autonomous systems"
+      ],
+      "raw_text": "Introduction to computer network Basics, Computing Services, Servers, Data bases, Networking software, analytics and intelligence, interconnection of peering points, Autonomous systems."
+    },
+    {
+      "unit_number": 2,
+      "title": "Cloud formation",
+      "hours": null,
+      "topics": [
+        "ubiquitous",
+        "convenient on demand network access of pooled resource creation",
+        "configuration",
+        "customization"
+      ],
+      "raw_text": "ubiquitous, convenient on demand network access of pooled resource creation, configuration, customization."
+    },
+    {
+      "unit_number": 3,
+      "title": "Models of Cloud",
+      "hours": null,
+      "topics": [
+        "Public",
+        "Private and Hybrid Clouds",
+        "and service models - Infrastructure as a Service (IaaS)",
+        "Platform as a Service (PaaS)",
+        "Software as a Service (SaaS)methods and technology used"
+      ],
+      "raw_text": "Public, Private and Hybrid Clouds, and service models - Infrastructure as a Service (IaaS), Platform as a Service (PaaS), Software as a Service (SaaS)methods and technology used."
+    },
+    {
+      "unit_number": 4,
+      "title": "Cloud virtualization: Hardware /Software /Data servers, Networks infrastructure",
+      "hours": null,
+      "topics": [
+        "Cloud virtualization: Hardware /Software /Data servers, Networks infrastructure"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Service providers and their role infrastructure creation/support, security and",
+      "hours": null,
+      "topics": [
+        "Administration"
+      ],
+      "raw_text": "Administration"
+    },
+    {
+      "unit_number": 6,
+      "title": "Use cases and resource Provisioning Oracle cloud infrastructure configuration and",
+      "hours": null,
+      "topics": [
+        "management"
+      ],
+      "raw_text": "management"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -103,6 +103,9 @@
       "raw_text": "Steps for building an image correction system, Challenges of deploying models to production, Micro service architecture using containers."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250107,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

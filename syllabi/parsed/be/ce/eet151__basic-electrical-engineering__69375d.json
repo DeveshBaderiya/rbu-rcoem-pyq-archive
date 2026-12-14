@@ -120,6 +120,9 @@
       "raw_text": "Components of LT Switchgear: Switch Fuse Unit (SFU), MCB, ELCB, MCCB, Types of Wires and Cables, Earthing. Elementary calculations for energy consumption, energy tariff."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CE",

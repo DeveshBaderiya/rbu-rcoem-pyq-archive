@@ -82,6 +82,9 @@
       "raw_text": "Introduction to Neural Networks for NLP, Recurrent neural networks and their limitations, LSTMs/GRUs, Neural Sequence Models, Attention Mechanism, BERT"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

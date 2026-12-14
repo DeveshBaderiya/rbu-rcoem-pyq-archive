@@ -1,0 +1,87 @@
+{
+  "course_slug": "network-circuits",
+  "course_code": "ECST103",
+  "course_name": "Network Circuits",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Circuit Analysis",
+      "hours": 7,
+      "topics": [
+        "Kirchhoff\u2019s Voltage Law (KVL) and Kirchhoff\u2019s Current Law (KCL)",
+        "Circuit elements: Resistor (R), Inductor (L), Capacitor (C) in series and parallel",
+        "Voltage and current divider rules",
+        "Source transformation techniques",
+        "Duals and duality concepts",
+        "Mesh analysis and supermesh analysis",
+        "Nodal analysis and super nodal analysis"
+      ],
+      "raw_text": "\uf0b7 Kirchhoff\u2019s Voltage Law (KVL) and Kirchhoff\u2019s Current Law (KCL) \uf0b7 Circuit elements: Resistor (R), Inductor (L), Capacitor (C) in series and parallel \uf0b7 Voltage and current divider rules \uf0b7 Source transformation techniques \uf0b7 Duals and duality concepts \uf0b7 Mesh analysis and supermesh analysis \uf0b7 Nodal analysis and super nodal analysis"
+    },
+    {
+      "unit_number": 2,
+      "title": "Network Theorems",
+      "hours": 7,
+      "topics": [
+        "Superposition Theorem",
+        "Thevenin\u2019s Theorem",
+        "Norton\u2019s Theorem",
+        "Maximum Power Transfer Theorem",
+        "Reciprocity Theorem",
+        "Application of these theorems to DC and AC circuits"
+      ],
+      "raw_text": "\uf0b7 Superposition Theorem \uf0b7 Thevenin\u2019s Theorem \uf0b7 Norton\u2019s Theorem \uf0b7 Maximum Power Transfer Theorem \uf0b7 Reciprocity Theorem \uf0b7 Application of these theorems to DC and AC circuits"
+    },
+    {
+      "unit_number": 3,
+      "title": "Electrical Circuit Analysis Using Laplace Transforms",
+      "hours": 7,
+      "topics": [
+        "Review of Laplace Transform and partial fractions",
+        "Singularity functions",
+        "Analysis of electrical circuits using Laplace transform for standard inputs",
+        "Convolution integral",
+        "Inverse Laplace transform",
+        "Evaluation of initial conditions",
+        "Transformed network with initial conditions"
+      ],
+      "raw_text": "\uf0b7 Review of Laplace Transform and partial fractions \uf0b7 Singularity functions \uf0b7 Analysis of electrical circuits using Laplace transform for standard inputs \uf0b7 Convolution integral \uf0b7 Inverse Laplace transform \uf0b7 Evaluation of initial conditions \uf0b7 Transformed network with initial conditions"
+    },
+    {
+      "unit_number": 4,
+      "title": "S Domain Analysis",
+      "hours": 7,
+      "topics": [
+        "Analysis of RC",
+        "and RLC networks with and without initial conditions using Laplace transform",
+        "Transient behavior analysis",
+        "Evaluation of initial conditions",
+        "Waveform synthesis"
+      ],
+      "raw_text": "\uf0b7 Analysis of RC, RL, and RLC networks with and without initial conditions using Laplace transform \uf0b7 Transient behavior analysis \uf0b7 Evaluation of initial conditions \uf0b7 Waveform synthesis"
+    },
+    {
+      "unit_number": 5,
+      "title": "Two Port Networks",
+      "hours": 7,
+      "topics": [
+        "Concept of Two Port Networks and terminal pairs",
+        "Relationship of two-port variables",
+        "Impedance parameters (Z-parameters)",
+        "Admittance parameters (Y-parameters)",
+        "Transmission parameters (ABCD parameters)",
+        "Hybrid parameters (h-parameters)",
+        "Interconnections of two-port networks"
+      ],
+      "raw_text": "\uf0b7 Concept of Two Port Networks and terminal pairs \uf0b7 Relationship of two-port variables \uf0b7 Impedance parameters (Z-parameters) \uf0b7 Admittance parameters (Y-parameters) \uf0b7 Transmission parameters (ABCD parameters) \uf0b7 Hybrid parameters (h-parameters) \uf0b7 Interconnections of two-port networks"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

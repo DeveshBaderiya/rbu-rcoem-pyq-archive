@@ -1,0 +1,76 @@
+{
+  "course_slug": "computer-architecture-and-organization",
+  "course_code": "25EE01TP0204",
+  "course_name": "Computer Architecture and Organization",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-updated-on-8th-Aug.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to computer system and its sub modules, Introduction to RISC and CISC paradigm, Performance",
+      "hours": null,
+      "topics": [
+        "Equation",
+        "Common Principles of Computer organization: Amdahl\u2019s Law",
+        "Principle of Locality"
+      ],
+      "raw_text": "Equation, Common Principles of Computer organization: Amdahl\u2019s Law, Principle of Locality."
+    },
+    {
+      "unit_number": 2,
+      "title": "Processor organization, instruction set (RISC-V), instruction formats, Representing Instructions in the",
+      "hours": null,
+      "topics": [
+        "Computer",
+        "Translating and Starting a Program",
+        "Arithmetic for Computers: Addition and Subtraction",
+        "Multiplication",
+        "Division",
+        "IEEE 754 floating point format"
+      ],
+      "raw_text": "Computer, Translating and Starting a Program, Arithmetic for Computers: Addition and Subtraction, Multiplication, Division, IEEE 754 floating point format."
+    },
+    {
+      "unit_number": 3,
+      "title": "Processor Design-Introduction, Datapath and control unit design, Performance Considerations, Multi-cycle",
+      "hours": null,
+      "topics": [
+        "design, Micro Programmed control design, Exception Handling"
+      ],
+      "raw_text": "design, Micro Programmed control design, Exception Handling."
+    },
+    {
+      "unit_number": 4,
+      "title": "Motivation for Pipelining, Clock period and CPI, Pipelined data path, graphical representation, Pipelining",
+      "hours": null,
+      "topics": [
+        "Hazards"
+      ],
+      "raw_text": "Hazards."
+    },
+    {
+      "unit_number": 5,
+      "title": "Memory organization, concepts of semiconductor memory, memory management, concept of cache and",
+      "hours": null,
+      "topics": [
+        "associative memories, virtual memory"
+      ],
+      "raw_text": "associative memories, virtual memory."
+    },
+    {
+      "unit_number": 6,
+      "title": "Parallel processing concepts, multiprocessors and its characteristics, Input/output Subsystem: -Interfaces and",
+      "hours": null,
+      "topics": [
+        "buses, I/O Operations, Designing I/O Systems, Overview of Domain-Specific Architectures"
+      ],
+      "raw_text": "buses, I/O Operations, Designing I/O Systems, Overview of Domain-Specific Architectures"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250808,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

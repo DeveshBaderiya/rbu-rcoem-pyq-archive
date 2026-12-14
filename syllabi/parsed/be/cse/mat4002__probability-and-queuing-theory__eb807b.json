@@ -54,6 +54,9 @@
       "raw_text": "Markovian Models: Single server queues(M/M/1), Multi-server Queues(M/M/C), Finite Source model M/G/1 (steady state solution only), Pollaczek Khintchine formula, Queues with unlimited service(M/M/\u221e)."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250702,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

@@ -1,0 +1,95 @@
+{
+  "course_slug": "design-and-analysis-of-algorithms",
+  "course_code": "ECST302",
+  "course_name": "Design and Analysis of Algorithms",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Mathematical Foundations & Complexity Analysis (Hours: 7)",
+      "hours": null,
+      "topics": [
+        "Covers arithmetic and geometric series",
+        "principles of algorithm design",
+        "time and space complexity analysis using asymptotic notations such as Big-O",
+        "Big-\u03a9",
+        "and Big-\u0398",
+        "Includes worst-case",
+        "average- case",
+        "and amortized analysis",
+        "and solving recurrence relations"
+      ],
+      "raw_text": "Covers arithmetic and geometric series, principles of algorithm design, time and space complexity analysis using asymptotic notations such as Big-O, Big-\u03a9, and Big-\u0398. Includes worst-case, average- case, and amortized analysis, and solving recurrence relations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Divide and Conquer (Hours: 7)",
+      "hours": null,
+      "topics": [
+        "Introduces the divide and conquer paradigm through examples such as Quick Sort",
+        "Merge Sort",
+        "Strassen\u2019s matrix multiplication",
+        "Also includes problems like maximum sub-array, closest pair of points, and convex hull"
+      ],
+      "raw_text": "Introduces the divide and conquer paradigm through examples such as Quick Sort, Merge Sort, Strassen\u2019s matrix multiplication. Also includes problems like maximum sub-array, closest pair of points, and convex hull."
+    },
+    {
+      "unit_number": 3,
+      "title": "Greedy Method (Hours: 7)",
+      "hours": null,
+      "topics": [
+        "Explores greedy strategy through problems such as the fractional knapsack",
+        "minimum cost spanning trees (Prim\u2019s and Kruskal\u2019s)",
+        "Huffman coding",
+        "and activity selection",
+        "Also includes advanced examples like the maximum sum from three stacks and the K-Centers problem"
+      ],
+      "raw_text": "Explores greedy strategy through problems such as the fractional knapsack, minimum cost spanning trees (Prim\u2019s and Kruskal\u2019s), Huffman coding, and activity selection. Also includes advanced examples like the maximum sum from three stacks and the K-Centers problem."
+    },
+    {
+      "unit_number": 4,
+      "title": "Dynamic Programming (Hours: 7)",
+      "hours": null,
+      "topics": [
+        "Introduces dynamic programming as a problem-solving approach through algorithms like Bellman- Ford and Floyd-Warshall (all-pairs shortest path)",
+        "multistage graphs",
+        "optimal binary search trees",
+        "traveling salesman problem",
+        "string editing",
+        "and longest common subsequence and its variations"
+      ],
+      "raw_text": "Introduces dynamic programming as a problem-solving approach through algorithms like Bellman- Ford and Floyd-Warshall (all-pairs shortest path), multistage graphs, optimal binary search trees, traveling salesman problem, string editing, and longest common subsequence and its variations."
+    },
+    {
+      "unit_number": 5,
+      "title": "Backtracking and Search Techniques (Hours: 7)",
+      "hours": null,
+      "topics": [
+        "Covers basic graph traversal techniques such as breadth-first and depth-first search",
+        "and identification of connected components",
+        "Introduces the backtracking paradigm with problems like the 8-Queen\u2019s problem and subset sum problem",
+        "Also introduces approximation algorithms"
+      ],
+      "raw_text": "Covers basic graph traversal techniques such as breadth-first and depth-first search, and identification of connected components. Introduces the backtracking paradigm with problems like the 8-Queen\u2019s problem and subset sum problem. Also introduces approximation algorithms."
+    },
+    {
+      "unit_number": 6,
+      "title": "NP-Completeness and Intractability (Hours: 7)",
+      "hours": null,
+      "topics": [
+        "Focuses on NP-Hard and NP-Complete problems",
+        "non-deterministic algorithms",
+        "and polynomial reduction techniques",
+        "Discusses decision and optimization problems and graph-based NP problems including vertex cover and clique cover"
+      ],
+      "raw_text": "Focuses on NP-Hard and NP-Complete problems, non-deterministic algorithms, and polynomial reduction techniques. Discusses decision and optimization problems and graph-based NP problems including vertex cover and clique cover."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

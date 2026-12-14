@@ -1,0 +1,89 @@
+{
+  "course_slug": "digital-signal-processing",
+  "course_code": "24EE01TH0304",
+  "course_name": "Digital Signal Processing",
+  "source_file": "RBU_ECS_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Discrete Time Fourier Transform (DTFT): Analysis of LTI system using D",
+      "hours": 5,
+      "topics": [
+        "Discrete Time Fourier Transform (DTFT): Analysis of LTI system using DTFT",
+        "block diagram and signal flow graph representation of linear constant coefficient difference equations"
+      ],
+      "raw_text": "Discrete Time Fourier Transform (DTFT): Analysis of LTI system using DTFT, block diagram and signal flow graph representation of linear constant coefficient difference equations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Z-transform: Z-transform and its properties",
+      "hours": 7,
+      "topics": [
+        "Z-transform: Z-transform and its properties",
+        "analysis of LTI discrete time system using Z transform",
+        "Relation between Laplace and Z transform",
+        "Inverse Z-transform",
+        "Unilateral Z- transform"
+      ],
+      "raw_text": "Z-transform: Z-transform and its properties, analysis of LTI discrete time system using Z transform, Relation between Laplace and Z transform, Inverse Z-transform, Unilateral Z- transform."
+    },
+    {
+      "unit_number": 3,
+      "title": "Discrete Fourier Transform (DFT): Frequency Domain sampling",
+      "hours": 7,
+      "topics": [
+        "Discrete Fourier Transform (DFT): Frequency Domain sampling",
+        "DFT and its properties",
+        "filtering of long data sequences using overlap-save method and overlap-add method",
+        "Radix-2 Fast Fourier Transform (FFT) algorithms. 68"
+      ],
+      "raw_text": "Discrete Fourier Transform (DFT): Frequency Domain sampling, DFT and its properties, filtering of long data sequences using overlap-save method and overlap-add method, Radix-2 Fast Fourier Transform (FFT) algorithms. 68|"
+    },
+    {
+      "unit_number": 4,
+      "title": "Design of FIR filter: Digital filter concepts",
+      "hours": 8,
+      "topics": [
+        "Design of FIR filter: Digital filter concepts",
+        "FIR filters Design techniques: Fourier series",
+        "Windows (Rectangular, Bartlett, Hanning, Hamming, Blackman, Kaiser) and Optimal frequency sampling",
+        "structures for FIR systems"
+      ],
+      "raw_text": "Design of FIR filter: Digital filter concepts, FIR filters Design techniques: Fourier series, Windows (Rectangular, Bartlett, Hanning, Hamming, Blackman, Kaiser) and Optimal frequency sampling, structures for FIR systems"
+    },
+    {
+      "unit_number": 5,
+      "title": "Design of IIR filter: Impulse invariance transformation",
+      "hours": 5,
+      "topics": [
+        "Design of IIR filter: Impulse invariance transformation",
+        "Bilinear Transformation",
+        "Design of Butterworth and Chebyshev filters",
+        "structures for IIR systems"
+      ],
+      "raw_text": "Design of IIR filter: Impulse invariance transformation, Bilinear Transformation, Design of Butterworth and Chebyshev filters, structures for IIR systems."
+    },
+    {
+      "unit_number": 6,
+      "title": "DSP hardware",
+      "hours": 5,
+      "topics": [
+        "DSP hardware",
+        "Finite word length effects",
+        "Multirate signal processing: Quantization by truncation and Rounding",
+        "Quantization of Input data and filter coefficients",
+        "Digital Signal Processing applications",
+        "introduction to DSP processors",
+        "multirate signal processing"
+      ],
+      "raw_text": "DSP hardware, Finite word length effects, Multirate signal processing: Quantization by truncation and Rounding, Quantization of Input data and filter coefficients, Digital Signal Processing applications, introduction to DSP processors, multirate signal processing."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250718,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

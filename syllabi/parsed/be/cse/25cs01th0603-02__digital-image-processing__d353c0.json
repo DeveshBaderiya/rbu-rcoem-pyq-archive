@@ -81,6 +81,9 @@
       "raw_text": "descriptors, region descriptors, Texture analysis; Feature extraction: shape, color, texture features; Object recognition using template matching and statistical classifiers; Basics of machine learning and CNNs in image classification."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

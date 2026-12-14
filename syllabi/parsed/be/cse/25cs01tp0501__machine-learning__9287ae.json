@@ -51,6 +51,9 @@
       "raw_text": "K- means and Hierarchical Clustering. Hidden Markov Models, Reinforcement Learning, Support Vector Machines, Ensemble learning: boosting, bagging."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

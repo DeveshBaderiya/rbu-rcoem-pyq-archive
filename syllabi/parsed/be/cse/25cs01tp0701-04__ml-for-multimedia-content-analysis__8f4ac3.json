@@ -81,6 +81,9 @@
       "raw_text": "Generative models: Autoencoders and GANs \u2013 Self-supervised and contrastive learning \u2013 Audio-visual speech recognition \u2013 Streaming and real-time multimedia ML \u2013 Case studies: DeepFake detection, content moderation, content recommendation systems."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

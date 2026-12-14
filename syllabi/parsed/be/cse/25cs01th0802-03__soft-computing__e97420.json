@@ -76,6 +76,9 @@
       "raw_text": "Particle Swarm Optimization (PSO) Algorithm, Optimization using PSO. Ant Colony Optimization (ACO) concepts, Artificial Pheromone, Ant model to solve the traveling salesman problem."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

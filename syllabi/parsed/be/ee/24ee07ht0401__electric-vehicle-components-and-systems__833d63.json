@@ -63,6 +63,9 @@
       "raw_text": "Single phase and three-phase AC to DC and DC to AC converter."
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20250801,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "EE",

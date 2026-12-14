@@ -1,0 +1,93 @@
+{
+  "course_slug": "natural-language-processing",
+  "course_code": "ECST402-3",
+  "course_name": "Natural Language Processing",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": 6,
+      "topics": [
+        "NLP tasks in syntax, semantics, and pragmatics",
+        "Key issues & Applications such as information extraction",
+        "question answering",
+        "and machine translation",
+        "The problem of ambiguity",
+        "The role of machine learning",
+        "Brief history of the field"
+      ],
+      "raw_text": "NLP tasks in syntax, semantics, and pragmatics. Key issues & Applications such as information extraction, question answering, and machine translation. The problem of ambiguity. The role of machine learning. Brief history of the field."
+    },
+    {
+      "unit_number": 2,
+      "title": "N-gram Language Models",
+      "hours": 6,
+      "topics": [
+        "Role of language models",
+        "Simple N-gram models",
+        "Estimating parameters and smoothing",
+        "Evaluating language models",
+        "Part of Speech Tagging and Sequence Labeling Lexical syntax",
+        "Hidden Markov Models",
+        "Maximum Entropy models"
+      ],
+      "raw_text": "Role of language models. Simple N-gram models. Estimating parameters and smoothing. Evaluating language models. Part of Speech Tagging and Sequence Labeling Lexical syntax. Hidden Markov Models. Maximum Entropy models."
+    },
+    {
+      "unit_number": 3,
+      "title": "Syntactic Parsing",
+      "hours": 6,
+      "topics": [
+        "Grammar formalisms and tree banks",
+        "Efficient parsing for context-free grammars (CFGs)",
+        "Statistical parsing and probabilistic CFGs (PCFGs)",
+        "Lexicalized PCFGs"
+      ],
+      "raw_text": "Grammar formalisms and tree banks. Efficient parsing for context-free grammars (CFGs). Statistical parsing and probabilistic CFGs (PCFGs). Lexicalized PCFGs."
+    },
+    {
+      "unit_number": 4,
+      "title": "Semantic Analysis",
+      "hours": 7,
+      "topics": [
+        "Lexical semantics and word-sense disambiguation",
+        "Compositional semantics",
+        "Semantic Role Labeling and Semantic Parsing"
+      ],
+      "raw_text": "Lexical semantics and word-sense disambiguation. Compositional semantics. Semantic Role Labeling and Semantic Parsing."
+    },
+    {
+      "unit_number": 5,
+      "title": "Information Extraction (IE)",
+      "hours": 5,
+      "topics": [
+        "Named entity recognition and relation extraction",
+        "IE using sequence labeling",
+        "Automatic summarization",
+        "Subjectivity and sentiment analysis"
+      ],
+      "raw_text": "Named entity recognition and relation extraction. IE using sequence labeling. Automatic summarization. Subjectivity and sentiment analysis."
+    },
+    {
+      "unit_number": 6,
+      "title": "Machine Translation (MT)",
+      "hours": 5,
+      "topics": [
+        "Basic issues in MT",
+        "Statistical translation",
+        "word alignment",
+        "phrase-based translation",
+        "and synchronous grammars"
+      ],
+      "raw_text": "Basic issues in MT. Statistical translation, word alignment, phrase-based translation, and synchronous grammars."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

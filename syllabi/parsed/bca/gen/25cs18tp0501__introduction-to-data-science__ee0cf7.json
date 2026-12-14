@@ -99,6 +99,9 @@
       "raw_text": "Visualization principles: clarity, accuracy, simplicity, Plot types: bar, histogram, scatter, boxplots, heatmaps, Building simple analytical reports, Storytelling with data: designing a data narrative, Introduction to dashboards (basic concept, e.g., Streamlit), Data privacy, security, and bias considerations in projects."
     }
   ],
+  "scheme_year": 2029,
+  "source_date": 20251108,
+  "is_latest": true,
   "program": "BCA",
   "program_slug": "bca",
   "department": "General",

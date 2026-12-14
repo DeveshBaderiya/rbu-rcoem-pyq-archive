@@ -74,6 +74,9 @@
       "raw_text": "Vanishing and Exploding Gradients, Truncated BPTT, LSTMs, GRUs, Attention Mechanism and the Transformer Architecture"
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250107,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

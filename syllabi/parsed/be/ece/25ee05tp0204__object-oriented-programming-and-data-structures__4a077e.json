@@ -83,6 +83,9 @@
       "raw_text": "searching, insertion, deletion, reversal, ordering, etc. time and space complexity of these operations. Doubly Linked Lists: operations and algorithmic analysis"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250805,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

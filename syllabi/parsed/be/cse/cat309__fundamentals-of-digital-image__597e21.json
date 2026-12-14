@@ -98,6 +98,9 @@
       "raw_text": "detection, connected component labelling, etc., Object recognition in images and videos, Viola Jones algorithm for face detection, Case study of applications like automated video surveillance."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250107,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

@@ -1,0 +1,97 @@
+{
+  "course_slug": "digital-circuits",
+  "course_code": "ECST104",
+  "course_name": "Digital Circuits",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Digital Electronics: Motivation for digital systems: Number ",
+      "hours": 6,
+      "topics": [
+        "Basics of Digital Electronics: Motivation for digital systems: Number Systems and arithmetic\u2019s",
+        "Logic and Boolean algebra",
+        "logic gates & truth tables",
+        "SOP",
+        "POS",
+        "Minimization of combinational circuits using Karnaugh-maps"
+      ],
+      "raw_text": "Basics of Digital Electronics: Motivation for digital systems: Number Systems and arithmetic\u2019s, Logic and Boolean algebra, logic gates & truth tables, SOP, POS, Minimization of combinational circuits using Karnaugh-maps."
+    },
+    {
+      "unit_number": 2,
+      "title": "Combinational Circuit Design: Multiplexers",
+      "hours": 6,
+      "topics": [
+        "Combinational Circuit Design: Multiplexers",
+        "De-multiplexers",
+        "Encoders",
+        "Decoders",
+        "Code Converters",
+        "Adders",
+        "Subtractor (Half, Full)",
+        "BCD Adder/ Subtractor",
+        "ripple and carry look-ahead addition",
+        "Unsigned Multiplier"
+      ],
+      "raw_text": "Combinational Circuit Design: Multiplexers, De-multiplexers, Encoders, Decoders, Code Converters, Adders, Subtractor (Half, Full), BCD Adder/ Subtractor, ripple and carry look-ahead addition, Unsigned Multiplier."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sequential Circuit Design - I: Storage elements",
+      "hours": 6,
+      "topics": [
+        "Sequential Circuit Design - I: Storage elements",
+        "Flip-flops and latches: D",
+        "J/K",
+        "S/R flip-flops: level triggered",
+        "edge triggered",
+        "Master Slave flip-flop",
+        "flip flop conversion",
+        "timing analysis"
+      ],
+      "raw_text": "Sequential Circuit Design - I: Storage elements, Flip-flops and latches: D, T, J/K, S/R flip-flops: level triggered, edge triggered, Master Slave flip-flop, flip flop conversion, timing analysis."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sequential Circuit Design - II: Design of asynchronous and synchronous",
+      "hours": 6,
+      "topics": [
+        "Sequential Circuit Design - II: Design of asynchronous and synchronous counters",
+        "Registers & Shift registers",
+        "Application of shift register: ring counter",
+        "Johnson counter",
+        "sequence generator and detector",
+        "serial adder",
+        "Linear feedback shift register (LFSR)"
+      ],
+      "raw_text": "Sequential Circuit Design - II: Design of asynchronous and synchronous counters, Registers & Shift registers, Application of shift register: ring counter, Johnson counter, sequence generator and detector, serial adder; Linear feedback shift register (LFSR)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Design of synchronous sequential circuit using Mealy model and Moore m",
+      "hours": 6,
+      "topics": [
+        "Design of synchronous sequential circuit using Mealy model and Moore model: State transition diagram",
+        "algorithm state machine (ASM) chart"
+      ],
+      "raw_text": "Design of synchronous sequential circuit using Mealy model and Moore model: State transition diagram, algorithm state machine (ASM) chart"
+    },
+    {
+      "unit_number": 6,
+      "title": "Introduction to X86 architecture",
+      "hours": 5,
+      "topics": [
+        "Introduction to X86 architecture"
+      ],
+      "raw_text": "Introduction to X86 architecture."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

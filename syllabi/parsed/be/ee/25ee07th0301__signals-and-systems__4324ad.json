@@ -83,6 +83,9 @@
       "raw_text": "Sampling Theorem and its implications. Spectra of sampled signals. Reconstruction: ideal interpolator, zero- order hold, first-order hold. Aliasing and its effects. Relation between continuous and discrete time systems. Introduction to the applications of signal and system theory: modulation for communication, filtering, feedback control systems. Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech Electrical Engineering Specialization AI and Applications"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250806,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "EE",

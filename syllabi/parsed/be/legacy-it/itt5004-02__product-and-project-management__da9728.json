@@ -1,0 +1,65 @@
+{
+  "course_slug": "product-and-project-management",
+  "course_code": "ITT5004-02",
+  "course_name": "Product and Project Management",
+  "source_file": "IT-Teaching-Scheme-Syllabus_2023-24_NEP-V-VI.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Product Management, Product Management Lifecycle, Product Manager vs Project",
+      "hours": null,
+      "topics": [
+        "Manager",
+        "Role and Characteristics of a Product Manager",
+        "Ideal Workflow of a Product Manager",
+        "Key terms in product management: Minimum Viable Product (MVP)",
+        "Product Requirements Document (PRD)",
+        "CI/CD etc"
+      ],
+      "raw_text": "Manager, Role and Characteristics of a Product Manager, Ideal Workflow of a Product Manager, Key terms in product management: Minimum Viable Product (MVP), Product Requirements Document (PRD), CI/CD etc."
+    },
+    {
+      "unit_number": 2,
+      "title": "Market Research, Competitor Analysis, Red Ocean & Blue Ocean, SWOT Analysis, Segment",
+      "hours": null,
+      "topics": [
+        "Target, Position, Pricing Strategy"
+      ],
+      "raw_text": "Target, Position, Pricing Strategy"
+    },
+    {
+      "unit_number": 3,
+      "title": "User Persona & Experience, Interview your Users, Persona Builder, Wireframes",
+      "hours": null,
+      "topics": [
+        "User Persona & Experience, Interview your Users, Persona Builder, Wireframes"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Project Management, Project Manager Role, Triple Constraint, Project Management",
+      "hours": null,
+      "topics": [
+        "Framework, Stakeholder Engagement, Project Cycle Management"
+      ],
+      "raw_text": "Framework, Stakeholder Engagement, Project Cycle Management"
+    },
+    {
+      "unit_number": 5,
+      "title": "Project Life Cycle: Project Initiation, Execution and Closure, Project Monitoring and Risk",
+      "hours": null,
+      "topics": [
+        "Management, Case Study for Product and Project Management"
+      ],
+      "raw_text": "Management, Case Study for Product and Project Management"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250708,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

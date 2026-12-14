@@ -1,0 +1,88 @@
+{
+  "course_slug": "single-dimension-signal-processing-on-edge",
+  "course_code": "25EE01HT0401",
+  "course_name": "Single dimension signal processing on Edge",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-.docx.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Signals Processing: Types of signals",
+      "hours": 5,
+      "topics": [
+        "Introduction to Signals Processing: Types of signals",
+        "Continuous-time and discrete-time domains",
+        "sampling theorem",
+        "quantization",
+        "analog to digital conversion",
+        "understanding discrete signals in time domain and frequency domain"
+      ],
+      "raw_text": "Introduction to Signals Processing: Types of signals, Continuous-time and discrete-time domains, sampling theorem, quantization, analog to digital conversion, understanding discrete signals in time domain and frequency domain."
+    },
+    {
+      "unit_number": 2,
+      "title": "Basics of Digital Signal Processing: Representing discrete signals and",
+      "hours": 5,
+      "topics": [
+        "Basics of Digital Signal Processing: Representing discrete signals and systems in Z domain",
+        "basic operations on signals",
+        "algorithms for convolution",
+        "correlations",
+        "basic average and difference filter for single dimension signals"
+      ],
+      "raw_text": "Basics of Digital Signal Processing: Representing discrete signals and systems in Z domain, basic operations on signals, algorithms for convolution, correlations, basic average and difference filter for single dimension signals"
+    },
+    {
+      "unit_number": 3,
+      "title": "Sensor Data Processing on Edge: Sensor data acquisition systems and pr",
+      "hours": 5,
+      "topics": [
+        "Sensor Data Processing on Edge: Sensor data acquisition systems and protocols",
+        "collecting sensor data using Raspberry Pi",
+        "Feature extraction like mean",
+        "standard deviation",
+        "energy",
+        "and entropy",
+        "normalization",
+        "scaling",
+        "case studies for Edge applications \u2013 Driverless cars",
+        "Health monitoring",
+        "Smart City"
+      ],
+      "raw_text": "Sensor Data Processing on Edge: Sensor data acquisition systems and protocols, collecting sensor data using Raspberry Pi, Feature extraction like mean, standard deviation, energy, and entropy, normalization, scaling, case studies for Edge applications \u2013 Driverless cars, Health monitoring, Smart City"
+    },
+    {
+      "unit_number": 4,
+      "title": "Programming for Signal Processing: programming basic signal processing",
+      "hours": 5,
+      "topics": [
+        "Programming for Signal Processing: programming basic signal processing algorithms on edge platform: Raspberry pi",
+        "using signal processing libraries",
+        "implementing 1D convolution and cross-correlation",
+        "implementing average and difference filter on sensor data set for noise removal"
+      ],
+      "raw_text": "Programming for Signal Processing: programming basic signal processing algorithms on edge platform: Raspberry pi, using signal processing libraries, implementing 1D convolution and cross-correlation, implementing average and difference filter on sensor data set for noise removal."
+    },
+    {
+      "unit_number": 5,
+      "title": "Programming for Practical applications on Raspberry pi: Setup Raspberr",
+      "hours": 10,
+      "topics": [
+        "Programming for Practical applications on Raspberry pi: Setup Raspberry pi for single dimension signal processing application",
+        "Case studies: Implementation of Heart Rate Monitoring using peak detection",
+        "Detect noise levels in an environment using signal's RMS value",
+        "Temperature Trend Analysis",
+        "Real-Time Respiratory Rate Monitoring",
+        "obstacle detection system",
+        "Motor Speed Control Based on Sensor Data"
+      ],
+      "raw_text": "Programming for Practical applications on Raspberry pi: Setup Raspberry pi for single dimension signal processing application, Case studies: Implementation of Heart Rate Monitoring using peak detection, Detect noise levels in an environment using signal's RMS value, Temperature Trend Analysis, Real-Time Respiratory Rate Monitoring, obstacle detection system, Motor Speed Control Based on Sensor Data"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20261214,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

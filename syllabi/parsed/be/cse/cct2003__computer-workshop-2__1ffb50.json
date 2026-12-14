@@ -35,6 +35,9 @@
       "raw_text": "Introduction to React Router, Routing in single applications, Browser Router and Hash Router components Configuring route with Route component."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250702,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

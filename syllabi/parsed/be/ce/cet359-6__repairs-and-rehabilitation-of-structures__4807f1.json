@@ -1,0 +1,93 @@
+{
+  "course_slug": "repairs-and-rehabilitation-of-structures",
+  "course_code": "CET359-6",
+  "course_name": "Repairs & Rehabilitation of Structures",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Strength and Durability of structures",
+      "hours": null,
+      "topics": [
+        "10 a",
+        "Inspection",
+        "identification and diagnosis of common defects and failure with possible cause in buildings and infrastructural utilities b",
+        "Holistic Models of deterioration in RCC c",
+        "Corrosion in RCC: Type of corrosion",
+        "causes of corrosion of embedded reinforcement in concrete",
+        "effect of reinforcement",
+        "corrosion on concrete",
+        "Oxidation process between two metals in contacts and its preventive maintenance. d",
+        "Permeability in concrete"
+      ],
+      "raw_text": "10 a. Inspection, identification and diagnosis of common defects and failure with possible cause in buildings and infrastructural utilities b. Holistic Models of deterioration in RCC c. Corrosion in RCC: Type of corrosion, causes of corrosion of embedded reinforcement in concrete, effect of reinforcement, corrosion on concrete. Oxidation process between two metals in contacts and its preventive maintenance. d. Permeability in concrete"
+    },
+    {
+      "unit_number": 2,
+      "title": "Damage Assessment methods",
+      "hours": null,
+      "topics": [
+        "10 a",
+        "Concept of structural auditing b",
+        "Condition Survey c",
+        "Non Destructive testing of Structures (UPV, Rebound hammer, Half cell potentiometer, RCPT, Cover meter, Core testing, etc.) d",
+        "Performance evaluation"
+      ],
+      "raw_text": "10 a. Concept of structural auditing b. Condition Survey c. Non Destructive testing of Structures (UPV, Rebound hammer, Half cell potentiometer, RCPT, Cover meter, Core testing, etc.) d. Performance evaluation"
+    },
+    {
+      "unit_number": 3,
+      "title": "Repairing materials",
+      "hours": null,
+      "topics": [
+        "10 a",
+        "Grouts",
+        "FRP wrapping materials",
+        "Micro concrete",
+        "Adhesives and sealants",
+        "Corrosion inhibitors",
+        "Special types of concretes etc. 121 Programme Scheme & Syllabi"
+      ],
+      "raw_text": "10 a. Grouts, FRP wrapping materials, Micro concrete, Adhesives and sealants, Corrosion inhibitors, Special types of concretes etc. 121 Programme Scheme & Syllabi B. Tech. (Civil Engineering)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Techniques for Repair and Protection Methods",
+      "hours": null,
+      "topics": [
+        "10 a",
+        "Shoring",
+        "Underpinning",
+        "Jacketing",
+        "FRP application",
+        "Grouting",
+        "Guniting",
+        "Case studies References 1",
+        "Denison Campbell",
+        "Allen and Harold Roper",
+        "\u201cConcrete Structures",
+        "Materials,Maintenance and Repair\u201d",
+        "Longman Scientific and Technical UK",
+        "Shetty M.S., \"Concrete Technology -Theory and Practice\", S.Chand and Company, 2008 3",
+        "Hand Book on repair and rehabilitation of RCC building, CPWD, GOI, New Delhi 4",
+        "Ravishankar.K",
+        "Krishnamoorthy.T.S",
+        "\" Structural Health Monitoring",
+        "Repair andRehabilitation of Concrete Structures\"",
+        "Allied Publishers",
+        "Dov Kominetzky.M.S",
+        "\"Design and Construction Failures",
+        "TMH 122 Shri Ramdeobaba College of Engineering and Management",
+        "Nagpur VI Semester"
+      ],
+      "raw_text": "10 a. Shoring, Underpinning, Jacketing, FRP application, Grouting, Guniting, Case studies References 1. Denison Campbell, Allen and Harold Roper, \u201cConcrete Structures, Materials,Maintenance and Repair\u201d, Longman Scientific and Technical UK, 1991. 2. Shetty M.S., \"Concrete Technology -Theory and Practice\", S.Chand and Company, 2008 3. Hand Book on repair and rehabilitation of RCC building, CPWD, GOI, New Delhi 4. Ravishankar.K., Krishnamoorthy.T.S, \" Structural Health Monitoring, Repair andRehabilitation of Concrete Structures\", Allied Publishers, 2004. 5. Dov Kominetzky.M.S., \"Design and Construction Failures, TMH 122 Shri Ramdeobaba College of Engineering and Management, Nagpur VI Semester Department of Civil Engineering"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

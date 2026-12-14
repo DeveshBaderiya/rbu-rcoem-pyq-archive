@@ -65,6 +65,9 @@
       "raw_text": "agglomerative clustering, k-means (Lloyd\u2019s algorithm), \u2013 DBSCAN \u2013 Relative merits of each method \u2013 clustering tendency and quality."
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "MCA",
   "program_slug": "mca",
   "department": "General",

@@ -1,0 +1,111 @@
+{
+  "course_slug": "cyber-laws-and-ethics",
+  "course_code": "ECST404",
+  "course_name": "Cyber Laws and Ethics",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Cyber laws and rights in today's digital age",
+      "hours": 4,
+      "topics": [
+        "Cyber laws and rights in today's digital age",
+        "IT Act",
+        "Intellectual Property Issues connected with use and management of Digital Data",
+        "Emergence of Cyberspace",
+        "Cyber Jurisprudence"
+      ],
+      "raw_text": "Cyber laws and rights in today's digital age; IT Act, Intellectual Property Issues connected with use and management of Digital Data, Emergence of Cyberspace, Cyber Jurisprudence."
+    },
+    {
+      "unit_number": 2,
+      "title": "Cyber Crimes against Individuals",
+      "hours": 4,
+      "topics": [
+        "Cyber Crimes against Individuals",
+        "Institution and State",
+        "Hacking",
+        "Digital Forgery",
+        "Cyber Stalking/Harassment",
+        "Cyber terrorism",
+        "Cyber Defamation",
+        "Different offences under IT Act",
+        "Cyber Torts"
+      ],
+      "raw_text": "Cyber Crimes against Individuals, Institution and State, Hacking, Digital Forgery, Cyber Stalking/Harassment, Cyber terrorism, Cyber Defamation, Different offences under IT Act, 2000, Cyber Torts."
+    },
+    {
+      "unit_number": 3,
+      "title": "Ethics in business world",
+      "hours": 4,
+      "topics": [
+        "Ethics in business world",
+        "Ethics in IT",
+        "Ethics for IT professionals and IT users",
+        "IT professional malpractices",
+        "communications eavesdropping",
+        "computer break-ins",
+        "denial-of-service",
+        "destruction and modification of data",
+        "distortion and fabrication of information",
+        "Types of Exploits and Perpetrators"
+      ],
+      "raw_text": "Ethics in business world, Ethics in IT, Ethics for IT professionals and IT users, IT professional malpractices, communications eavesdropping, computer break-ins, denial-of-service, destruction and modification of data, distortion and fabrication of information, Types of Exploits and Perpetrators."
+    },
+    {
+      "unit_number": 4,
+      "title": "Intellectual Property: Copy rights",
+      "hours": 5,
+      "topics": [
+        "Intellectual Property: Copy rights",
+        "Patents",
+        "Trade Secret Laws",
+        "Key Intellectual property issues",
+        "Plagiarism",
+        "Competitive Intelligence",
+        "Cyber-squatting",
+        "Information warfare policy and ethical Issues"
+      ],
+      "raw_text": "Intellectual Property: Copy rights, Patents, Trade Secret Laws, Key Intellectual property issues, Plagiarism, Competitive Intelligence, Cyber-squatting, Information warfare policy and ethical Issues."
+    },
+    {
+      "unit_number": 5,
+      "title": "Privacy: The right of Privacy",
+      "hours": 4,
+      "topics": [
+        "Privacy: The right of Privacy",
+        "Protection",
+        "Key Privacy and Anonymity issues",
+        "Identity Theft",
+        "Consumer Profiling",
+        "Defamation",
+        "Freedom of Expression",
+        "Anonymity",
+        "National",
+        "Security Letters",
+        "Defamation and Hate Speech"
+      ],
+      "raw_text": "Privacy: The right of Privacy, Protection, Key Privacy and Anonymity issues, Identity Theft, Consumer Profiling, Defamation, Freedom of Expression, Anonymity, National, Security Letters, Defamation and Hate Speech"
+    },
+    {
+      "unit_number": 6,
+      "title": "Ethics of IT Organization: Contingent Workers H-IB Workers",
+      "hours": 4,
+      "topics": [
+        "Ethics of IT Organization: Contingent Workers H-IB Workers",
+        "Whistle-blowing",
+        "Protection forWhistleBlowers",
+        "Handling Whistle-blowing situation",
+        "Digital divide"
+      ],
+      "raw_text": "Ethics of IT Organization: Contingent Workers H-IB Workers, Whistle-blowing, Protection forWhistleBlowers, Handling Whistle-blowing situation, Digital divide."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

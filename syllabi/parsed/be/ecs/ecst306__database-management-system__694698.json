@@ -1,0 +1,120 @@
+{
+  "course_slug": "database-management-system",
+  "course_code": "ECST306",
+  "course_name": "Database Management System",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of Database systems: Basic concepts Database & Database Users",
+      "hours": 5,
+      "topics": [
+        "Overview of Database systems: Basic concepts Database & Database Users, File System vs",
+        "DBMS",
+        "Database System Concepts & Architecture",
+        "Data models",
+        "Schemas & Instances",
+        "Structure of Relational Database",
+        "The Relational Algebra-Fundamental operators and syntax",
+        "Extended Relational Algebra operations"
+      ],
+      "raw_text": "Overview of Database systems: Basic concepts Database & Database Users, File System vs. DBMS, Database System Concepts & Architecture, Data models, Schemas & Instances, Structure of Relational Database, The Relational Algebra-Fundamental operators and syntax, Extended Relational Algebra operations"
+    },
+    {
+      "unit_number": 2,
+      "title": "Entity-Relational Model: Basic concepts",
+      "hours": 7,
+      "topics": [
+        "Entity-Relational Model: Basic concepts",
+        "Constraints",
+        "Keys",
+        "Design Issues",
+        "Entity-Relational ship Diagram",
+        "Weak Entity Sets",
+        "Extended E-R Features",
+        "Design of an E-R Features",
+        "Transforming ER Model to Relational Data Model"
+      ],
+      "raw_text": "Entity-Relational Model: Basic concepts, Constraints, Keys, Design Issues, Entity-Relational ship Diagram, Weak Entity Sets, Extended E-R Features, Design of an E-R Features, Transforming ER Model to Relational Data Model."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to SQL: Basic Structure",
+      "hours": 7,
+      "topics": [
+        "Introduction to SQL: Basic Structure",
+        "DDL",
+        "DML",
+        "DCL",
+        "structure-creation",
+        "alteration",
+        "defining constraints- Primary Key",
+        "foreign key",
+        "unique key",
+        "not null",
+        "check",
+        "IN operator",
+        "Set Operations Aggregate Functions",
+        "Null Values",
+        "Nested Sub-queries",
+        "Views",
+        "Complex queries",
+        "Modification of Database",
+        "Joined Relations",
+        "Data-Definition Language",
+        "Dynamic SQL"
+      ],
+      "raw_text": "Introduction to SQL: Basic Structure, DDL, DML, DCL, structure-creation, alteration, defining constraints- Primary Key, foreign key, unique key, not null, check, IN operator, Set Operations Aggregate Functions, Null Values, Nested Sub-queries, Views, Complex queries, Modification of Database, Joined Relations, Data-Definition Language, Dynamic SQL."
+    },
+    {
+      "unit_number": 4,
+      "title": "Indexing and Hashing: Basic Concepts",
+      "hours": 6,
+      "topics": [
+        "Indexing and Hashing: Basic Concepts",
+        "Ordered Indices",
+        "B+ - Tree Index Files",
+        "B-Tree Index Files",
+        "Static Hashing",
+        "Dynamic Hashing",
+        "Comparison of Ordered Indexing and Hashing",
+        "Index Definition in SQL",
+        "Multiple-Key Access"
+      ],
+      "raw_text": "Indexing and Hashing: Basic Concepts, Ordered Indices, B+ - Tree Index Files, B-Tree Index Files, Static Hashing, Dynamic Hashing, Comparison of Ordered Indexing and Hashing, Index Definition in SQL, Multiple-Key Access."
+    },
+    {
+      "unit_number": 5,
+      "title": "Transaction Processing: Transactions",
+      "hours": 6,
+      "topics": [
+        "Transaction Processing: Transactions",
+        "ACID Properties",
+        "Transaction Schedules & Types",
+        "Serializability",
+        "Conflict \u2013 Serializability",
+        "View \u2013 Serializability",
+        "Testing for Serializability",
+        "Concurrency Control: Lock-based Protocols",
+        "Time Stamp-based Protocols",
+        "Enforcing",
+        "Different Locking Modes",
+        "2PL (Two Phase Locking protocol)",
+        "Multiple Granularity",
+        "Modules VI: (4 Hrs) Introduction to Advances in Databases: Object-Oriented Databases",
+        "Web Databases",
+        "Data Warehousing and Mining",
+        "Parallel Databases",
+        "Distributed Databases"
+      ],
+      "raw_text": "Transaction Processing: Transactions, ACID Properties, Transaction Schedules & Types, Serializability, Conflict \u2013 Serializability, View \u2013 Serializability, Testing for Serializability, Concurrency Control: Lock-based Protocols, Time Stamp-based Protocols, Enforcing, Different Locking Modes, 2PL (Two Phase Locking protocol), Multiple Granularity. Modules VI: (4 Hrs) Introduction to Advances in Databases: Object-Oriented Databases, Web Databases, Data Warehousing and Mining, Parallel Databases, Distributed Databases."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

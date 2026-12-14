@@ -91,6 +91,9 @@
       "raw_text": "directivity and gain, effective aperture, polarization, input impedance, efficiency, solution for potential function, radiation from the Hertz dipole, power radiated, receiving antenna, monopole and dipole antenna, Friis transmission equation."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221031,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

@@ -1,0 +1,105 @@
+{
+  "course_slug": "business-considerations-for-edge-computing",
+  "course_code": "ECSTH601",
+  "course_name": "Business Considerations for Edge Computing",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of Edge Computing: Evolution of Computing: Cloud vs",
+      "hours": 4,
+      "topics": [
+        "Overview of Edge Computing: Evolution of Computing: Cloud vs",
+        "Edge, Basic Edge Computing: Operation, types, architecture, needs",
+        "Key Technologies Enabling Edge Computing: 5G Connectivity",
+        "Blockchain Edge computing networks"
+      ],
+      "raw_text": "Overview of Edge Computing: Evolution of Computing: Cloud vs. Edge, Basic Edge Computing: Operation, types, architecture, needs; Key Technologies Enabling Edge Computing: 5G Connectivity, Blockchain Edge computing networks."
+    },
+    {
+      "unit_number": 2,
+      "title": "Edge Privacy and Security: Service management and operations",
+      "hours": 6,
+      "topics": [
+        "Edge Privacy and Security: Service management and operations",
+        "Threat Modelling",
+        "Physical Security",
+        "Logical Security",
+        "Common Security Issues",
+        "Application Security",
+        "security policy",
+        "Cybersecurity in Edge Networks"
+      ],
+      "raw_text": "Edge Privacy and Security: Service management and operations, Threat Modelling, Physical Security, Logical Security, Common Security Issues, Application Security, security policy. Cybersecurity in Edge Networks."
+    },
+    {
+      "unit_number": 3,
+      "title": "5G in Edge Computing: Network Slicing and Edge Computing",
+      "hours": 6,
+      "topics": [
+        "5G in Edge Computing: Network Slicing and Edge Computing",
+        "5G-Edge Integration: Technical Challenges and Opportunities",
+        "5G-Enabled Edge Computing",
+        "AI and Machine Learning at the Edge",
+        "Integration of 5G",
+        "and Edge",
+        "Decentralized Edge Computing"
+      ],
+      "raw_text": "5G in Edge Computing: Network Slicing and Edge Computing, 5G-Edge Integration: Technical Challenges and Opportunities, 5G-Enabled Edge Computing, AI and Machine Learning at the Edge, Integration of 5G, 6G, and Edge, Decentralized Edge Computing."
+    },
+    {
+      "unit_number": 4,
+      "title": "Operational Aspects of Edge Computing: Automating service delivery",
+      "hours": 5,
+      "topics": [
+        "Operational Aspects of Edge Computing: Automating service delivery",
+        "DevOps vs EDGEOPS",
+        "Infrastructure as code",
+        "Terraform vs Ansible",
+        "Edge Computing as a Service (ECaaS)",
+        "Scalability with automation",
+        "edge device and cluster prepping"
+      ],
+      "raw_text": "Operational Aspects of Edge Computing: Automating service delivery, DevOps vs EDGEOPS, Infrastructure as code, Terraform vs Ansible, Edge Computing as a Service (ECaaS), Scalability with automation, edge device and cluster prepping."
+    },
+    {
+      "unit_number": 5,
+      "title": "Legal",
+      "hours": 7,
+      "topics": [
+        "Legal",
+        "Ethical",
+        "and Compliance Considerations: Data Privacy and Protection Laws: GDPR & HIPAA",
+        "Security Challenges",
+        "Mitigating Risks Strategies",
+        "Industry Standards and Regulations compliance",
+        "Data Interoperability: Principles & Challenges"
+      ],
+      "raw_text": "Legal, Ethical, and Compliance Considerations: Data Privacy and Protection Laws: GDPR & HIPAA, Security Challenges, Mitigating Risks Strategies, Industry Standards and Regulations compliance, Data Interoperability: Principles & Challenges."
+    },
+    {
+      "unit_number": 6,
+      "title": "Role of Influencers and Open-Source Projects: Influencers and their im",
+      "hours": 7,
+      "topics": [
+        "Role of Influencers and Open-Source Projects: Influencers and their impact",
+        "Introduction to Open- Source Software",
+        "open source",
+        "edge computing",
+        "and community-driven innovation",
+        "Open source projects on EdgeX Foundry",
+        "KubeEdge",
+        "OpenEdge",
+        "Nervana Systems"
+      ],
+      "raw_text": "Role of Influencers and Open-Source Projects: Influencers and their impact, Introduction to Open- Source Software, open source, edge computing, and community-driven innovation, Open source projects on EdgeX Foundry, KubeEdge, OpenEdge, Nervana Systems."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

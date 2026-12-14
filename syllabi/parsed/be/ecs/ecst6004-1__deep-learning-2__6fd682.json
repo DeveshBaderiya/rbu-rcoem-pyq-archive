@@ -1,0 +1,97 @@
+{
+  "course_slug": "deep-learning-2",
+  "course_code": "ECST6004-1",
+  "course_name": "Deep Learning-2",
+  "source_file": "NEP_ECS_2023_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Advanced concepts in CNN Architectures: Batch Normalization",
+      "hours": 5,
+      "topics": [
+        "Advanced concepts in CNN Architectures: Batch Normalization",
+        "Better weight initialization methods",
+        "Transfer learning",
+        "Feature visualization and inversion Adversarial examples Deep Dream and neural style transfer",
+        "3D CNNs"
+      ],
+      "raw_text": "Advanced concepts in CNN Architectures: Batch Normalization, Better weight initialization methods, Transfer learning, Feature visualization and inversion Adversarial examples Deep Dream and neural style transfer, 3D CNNs."
+    },
+    {
+      "unit_number": 2,
+      "title": "Application of CNN: Object Localization and Object Detection",
+      "hours": 9,
+      "topics": [
+        "Application of CNN: Object Localization and Object Detection",
+        "Face Recognition",
+        "RCNN",
+        "Fast RCNN",
+        "Faster RCNN",
+        "YOLO",
+        "SSD",
+        "Visualizing Convolutional Neural Networks",
+        "Semantic/Instance/Panoptic segmentation"
+      ],
+      "raw_text": "Application of CNN: Object Localization and Object Detection, Face Recognition, RCNN, Fast RCNN, Faster RCNN, YOLO, SSD, Visualizing Convolutional Neural Networks, Semantic/Instance/Panoptic segmentation"
+    },
+    {
+      "unit_number": 3,
+      "title": "Learning Vectorial Representations of Words",
+      "hours": 6,
+      "topics": [
+        "Learning Vectorial Representations of Words",
+        "Language modeling",
+        "Recurrent Neural Networks",
+        "Backpropagation through time (BPTT)",
+        "Vanishing and Exploding Gradients",
+        "Truncated BPTT",
+        "GRU",
+        "LSTMs"
+      ],
+      "raw_text": "Learning Vectorial Representations of Words, Language modeling, Recurrent Neural Networks, Backpropagation through time (BPTT), Vanishing and Exploding Gradients, Truncated BPTT, GRU, LSTMs."
+    },
+    {
+      "unit_number": 4,
+      "title": "Application of RNN: Image captioning",
+      "hours": 6,
+      "topics": [
+        "Application of RNN: Image captioning",
+        "Video captioning",
+        "Video Classification",
+        "Text Summarization",
+        "Language Modelling and Generating Text"
+      ],
+      "raw_text": "Application of RNN: Image captioning, Video captioning, Video Classification, Text Summarization, Language Modelling and Generating Text."
+    },
+    {
+      "unit_number": 5,
+      "title": "Encoder Decoder Models, Attention Mechanism, Attention over images, Tr",
+      "hours": 5,
+      "topics": [
+        "Encoder Decoder Models, Attention Mechanism, Attention over images, Transformers",
+        "Speech Recognition, Neural Machine Translation",
+        "Multimodal video understanding"
+      ],
+      "raw_text": "Encoder Decoder Models, Attention Mechanism, Attention over images, Transformers. Speech Recognition, Neural Machine Translation. Multimodal video understanding."
+    },
+    {
+      "unit_number": 6,
+      "title": "Efficient Convolutional Neural Networks for mobile vision- Mobile Nets",
+      "hours": 4,
+      "topics": [
+        "Efficient Convolutional Neural Networks for mobile vision- Mobile Nets",
+        "Squeeze Net",
+        "Shuffle Net",
+        "MnasNet"
+      ],
+      "raw_text": "Efficient Convolutional Neural Networks for mobile vision- Mobile Nets, Squeeze Net, Shuffle Net, MnasNet."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -98,6 +98,9 @@
       "raw_text": "Pattern Analysis: Clustering: K-Means, K-Medoids, Classification: Supervised, Un- supervised, Semi-supervised; Classifiers: KNN, ANN models. Dimensionality Reduction: PCA, LDA; Non-parametric methods; deep neural architectures and applications."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

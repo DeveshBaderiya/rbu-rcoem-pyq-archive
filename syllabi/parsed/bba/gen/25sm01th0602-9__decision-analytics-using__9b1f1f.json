@@ -101,6 +101,9 @@
       "raw_text": "Data Manipulation Topics: Basic Functionalities of a data object, Merging of Data objects, Concatenation of data objects, Types of Joins on data objects, Exploring a Dataset, Analyzing a dataset, Matplotlib library Grids, axes, plots Markers, colors, fonts, and styling Types of plots - bar graphs, pie charts, histograms Contour plots, Visualization Basics, Business Decision support through interpretation of results, PyDash dashboards, Optimization."
     }
   ],
+  "scheme_year": 2029,
+  "source_date": 20251101,
+  "is_latest": true,
   "program": "BBA",
   "program_slug": "bba",
   "department": "General",

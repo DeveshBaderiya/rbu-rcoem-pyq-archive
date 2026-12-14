@@ -77,6 +77,9 @@
       "raw_text": "\u2022 AWS CloudTrail, CloudWatch, AWS Config \u2022 Azure Monitor, Log Analytics, Azure Policy \u2022 SIEM Integration: Azure Sentinel, AWS Security Hub \u2022 Incident response automation: Lambda functions / Azure Automation \u2022 Hands-on: Create threat alerts in Security Hub and Azure Sentinel Suggested Labs / Hands-on Exercises \u2022 Identity & Access setup in both AWS and Azure \u2022 VPC/VNet with secure routing and firewall rules \u2022 Encryption and decryption with KMS and Key Vault \u2022 Configure DDoS and WAF protection for web apps \u2022 Monitor and audit logs using AWS CloudTrail and Azure Log Analytics"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

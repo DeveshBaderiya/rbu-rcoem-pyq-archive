@@ -97,6 +97,9 @@
       "raw_text": "ARM Cortex-M Pipeline: 3-stage, 5-stage Execution, ARM Memory Interface and Bus Architecture, Basics of Real-Time Operating Systems (RTOS), RTOS Concepts: Task Scheduling, Mutex, Semaphores, Handling Priority Inversion and Deadlocks."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

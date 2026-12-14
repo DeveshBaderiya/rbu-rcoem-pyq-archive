@@ -1,0 +1,58 @@
+{
+  "course_slug": "linear-algebra",
+  "course_code": "MAT277",
+  "course_name": "Linear Algebra",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Vector Space",
+      "hours": 8,
+      "topics": [
+        "Vector Space",
+        "Subspaces",
+        "Linear Dependence and Independence",
+        "Basis",
+        "Dimension",
+        "Linear transformation",
+        "Range Space and Rank",
+        "Null Space and Nullity",
+        "Rank nullity theorem, Matrix Representation of a linear transformation",
+        "Linear Operators on \u211d\u207f and their representation as square matrices",
+        "Invertible linear operators"
+      ],
+      "raw_text": "Vector Space; Subspaces; Linear Dependence and Independence; Basis; Dimension; Linear transformation; Range Space and Rank; Null Space and Nullity; Rank nullity theorem, Matrix Representation of a linear transformation; Linear Operators on \u211d\u207f and their representation as square matrices; Invertible linear operators."
+    },
+    {
+      "unit_number": 2,
+      "title": "Linear Operators on \u211d\u207f and their representation as square matrices",
+      "hours": 8,
+      "topics": [
+        "Linear Operators on \u211d\u207f and their representation as square matrices",
+        "Invertible linear operators",
+        "Eigenvalues and Eigenvectors of a linear operator",
+        "Inner Product Spaces, Norm",
+        "Orthonormal Sets, Gram Schmidt orthogonalization process",
+        "projections"
+      ],
+      "raw_text": "Linear Operators on \u211d\u207f and their representation as square matrices; Invertible linear operators. Eigenvalues and Eigenvectors of a linear operator; Inner Product Spaces, Norm; Orthonormal Sets, Gram Schmidt orthogonalization process; projections."
+    },
+    {
+      "unit_number": 3,
+      "title": "Positive definite matrices, and Singular Value Decomposition",
+      "hours": 8,
+      "topics": [
+        "Positive definite matrices, and Singular Value Decomposition",
+        "Properties and application of SVD, Least square approximation, QR decomposition"
+      ],
+      "raw_text": "Positive definite matrices, and Singular Value Decomposition. Properties and application of SVD, Least square approximation, QR decomposition."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -77,6 +77,9 @@
       "raw_text": "constant coefficient differential equations using Laplace Transform, Representation of Discrete Time systems using Difference Equations, solution to Linear constant coefficient Difference equations using z-transform."
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20250701,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

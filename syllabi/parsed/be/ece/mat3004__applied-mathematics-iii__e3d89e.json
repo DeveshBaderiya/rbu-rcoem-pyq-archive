@@ -61,6 +61,9 @@
       "raw_text": "Riemann equations, analytic functions, harmonic functions, findingharmonicconjugate,Cauchy Integral formula (without proof), Taylor\u201fs series, zeros of analytic functions, singularities, Laurent\u201fs series; Residues, Cauchy Residue theorem (without proof)."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250701,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

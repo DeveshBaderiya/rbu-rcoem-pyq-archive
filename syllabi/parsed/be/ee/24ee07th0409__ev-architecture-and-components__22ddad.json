@@ -59,6 +59,9 @@
       "raw_text": "Basic concept of electric traction, introduction to various electric drive-train topologies, power flow control in electric drive-train topologies, fuel efficiency analysis. Modules V: Electric Vehicle Components Overview of electric motor types, Introduction to Energy Storage Systems, Auxiliary and Support Systems"
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20250801,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "EE",

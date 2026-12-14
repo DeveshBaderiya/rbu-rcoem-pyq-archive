@@ -1,0 +1,90 @@
+{
+  "course_slug": "basics-of-chip-design-using-verilog-hdl",
+  "course_code": "24EE01TH0305-02",
+  "course_name": "Basics of Chip Design using Verilog HDL",
+  "source_file": "RBU_ECS_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Digital System Design Flow",
+      "hours": 6,
+      "topics": [
+        "Digital System Design Flow",
+        "FPGA Architecture",
+        "Introduction to FPGA Development Board",
+        "Introduction to HDL",
+        "Basic Language Elements",
+        "Syntax and Semantics of HDL"
+      ],
+      "raw_text": "Digital System Design Flow, FPGA Architecture, Introduction to FPGA Development Board, Introduction to HDL, Basic Language Elements, Syntax and Semantics of HDL"
+    },
+    {
+      "unit_number": 2,
+      "title": "Gate level",
+      "hours": 8,
+      "topics": [
+        "Gate level",
+        "Dataflow and Behavioral Modeling for combinational circuits like Multiplexer",
+        "De-multiplexer",
+        "Encoder-Decoder",
+        "Flip-Flop",
+        "Counter",
+        "Writing Test Benches and Handling Text files to test the Circuits"
+      ],
+      "raw_text": "Gate level, Dataflow and Behavioral Modeling for combinational circuits like Multiplexer, De-multiplexer, Encoder-Decoder, Flip-Flop, Counter, Writing Test Benches and Handling Text files to test the Circuits."
+    },
+    {
+      "unit_number": 3,
+      "title": "Design and Analysis of Standard Combinational Blocks",
+      "hours": 6,
+      "topics": [
+        "Design and Analysis of Standard Combinational Blocks",
+        "Algorithm to Architectural Translation for Arithmetic Circuits-Adders",
+        "Subtractor",
+        "Multiplier",
+        "Divider",
+        "Shifter",
+        "ALU and Comparator"
+      ],
+      "raw_text": "Design and Analysis of Standard Combinational Blocks, Algorithm to Architectural Translation for Arithmetic Circuits-Adders, Subtractor, Multiplier, Divider, Shifter, ALU and Comparator"
+    },
+    {
+      "unit_number": 4,
+      "title": "Design and analysis of standard sequential blocks, Finite State Machin",
+      "hours": 6,
+      "topics": [
+        "Design and analysis of standard sequential blocks, Finite State Machine Design"
+      ],
+      "raw_text": "Design and analysis of standard sequential blocks, Finite State Machine Design."
+    },
+    {
+      "unit_number": 5,
+      "title": "Design of Data Path and Control unit with Case Studies",
+      "hours": 6,
+      "topics": [
+        "Design of Data Path and Control unit with Case Studies"
+      ],
+      "raw_text": "Design of Data Path and Control unit with Case Studies."
+    },
+    {
+      "unit_number": 6,
+      "title": "Logic Synthesis and Optimization Techniques for Area",
+      "hours": 6,
+      "topics": [
+        "Logic Synthesis and Optimization Techniques for Area",
+        "Power and Delay",
+        "Timing analysis- Setup and Hold Violations",
+        "Synthesis of HDL code on FPGA platforms",
+        "Concepts of Critical Path Delay 74"
+      ],
+      "raw_text": "Logic Synthesis and Optimization Techniques for Area, Power and Delay, Timing analysis- Setup and Hold Violations, Synthesis of HDL code on FPGA platforms, Concepts of Critical Path Delay 74|"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250718,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

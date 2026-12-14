@@ -80,6 +80,9 @@
       "raw_text": "equation bias and inconsistency of OLS estimates; The identification problem; Rule of identification \u2013 order and rank Conditions; Methods of estimating simultaneous equation system; Recursive methods and OLS; Indirect least squares (ILS), 2SLS \u2013 Applications. Panel Data Techniques: Panel data techniques. Random coefficients model' fix effects model; Random effect model. Applications."
     }
   ],
+  "scheme_year": 2029,
+  "source_date": 20251101,
+  "is_latest": true,
   "program": "BBA",
   "program_slug": "bba",
   "department": "General",

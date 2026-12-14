@@ -73,6 +73,9 @@
       "raw_text": "\u2022 Principles of responsible AI: fairness, reliability, privacy, security \u2022 Challenges in deploying ethical AI solutions \u2022 Cost management and monitoring in Azure AI \u2022 AI-900 certification preparation and mock tests \u2022 Final capstone project: Build and deploy a complete AI solution using Azure Suggested Lab Exercises \u2022 Create an ML model with Azure ML Studio \u2022 Perform sentiment analysis on a dataset \u2022 Build a facial recognition system with Computer Vision API \u2022 Develop a multilingual chatbot using Azure Bot Services \u2022 Apply content moderation and text translation APIs"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

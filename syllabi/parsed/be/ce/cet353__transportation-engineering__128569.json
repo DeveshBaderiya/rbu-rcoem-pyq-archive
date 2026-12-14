@@ -1,0 +1,107 @@
+{
+  "course_slug": "transportation-engineering",
+  "course_code": "CET353",
+  "course_name": "Transportation Engineering",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Highway Development & Planning",
+      "hours": null,
+      "topics": [
+        "Principles of Highway planning",
+        "Road development in India",
+        "Classification of roads",
+        "network patterns",
+        "Planning",
+        "Surveys",
+        "Highway Alignment: Requirements, Engineering Surveys"
+      ],
+      "raw_text": "Principles of Highway planning, Road development in India, Classification of roads, network patterns, Planning, Surveys. Highway Alignment: Requirements, Engineering Surveys."
+    },
+    {
+      "unit_number": 2,
+      "title": "Highway Geometric Design",
+      "hours": null,
+      "topics": [
+        "Cross Section elements",
+        "carriageways",
+        "camber",
+        "stopping & overtaking sight Distances",
+        "Horizontal alignment - Curves",
+        "design of super elevation",
+        "widening",
+        "transition curves",
+        "vertical curves"
+      ],
+      "raw_text": "Cross Section elements, carriageways, camber, stopping & overtaking sight Distances, Horizontal alignment - Curves, design of super elevation, widening, transition curves, vertical curves."
+    },
+    {
+      "unit_number": 3,
+      "title": "Pavement Design",
+      "hours": null,
+      "topics": [
+        "Types of pavements & characteristic",
+        "Design parameters",
+        "Axle & Wheel load",
+        "tyre pressure",
+        "ESWL for dual Wheels",
+        "repetitions",
+        "Group Index & IRC method of flexible pavement design",
+        "Analysis of load & temperature stresses of rigid pavement, joints"
+      ],
+      "raw_text": "Types of pavements & characteristic, Design parameters, Axle & Wheel load, tyre pressure, ESWL for dual Wheels, repetitions, Group Index & IRC method of flexible pavement design. Analysis of load & temperature stresses of rigid pavement, joints."
+    },
+    {
+      "unit_number": 4,
+      "title": "Highway Construction materials, methods & Maintenance",
+      "hours": null,
+      "topics": [
+        "Highway Materials: Properties of sub grade and pavement component materials",
+        "Tests on subgrade soils",
+        "aggregates and bituminous materials",
+        "Application of Geosynthetics",
+        "Earthen/Gravel road",
+        "Water Bound Macadam",
+        "Wet Mix macadam",
+        "Bituminous pavement",
+        "Cement Concrete pavement",
+        "Pavement failures",
+        "maintenance and strengthening measures. 80 Shri Ramdeobaba College of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "Highway Materials: Properties of sub grade and pavement component materials, Tests on subgrade soils, aggregates and bituminous materials. Application of Geosynthetics, Earthen/Gravel road, Water Bound Macadam, Wet Mix macadam, Bituminous pavement, Cement Concrete pavement. Pavement failures, maintenance and strengthening measures. 80 Shri Ramdeobaba College of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 5,
+      "title": "Traffic Engineering",
+      "hours": null,
+      "topics": [
+        "Traffic characteristics (Road User, Driver and Vehicular characteristics)",
+        "Traffic Studies (Volume studies, speed studies, parking studies and accident studies)",
+        "Traffic Safety (Causes and types of accidents, Use of intelligent transportation system)",
+        "Traffic controls (Road markings, Traffic signs, traffic signals)Text Books: 1",
+        "Khanna",
+        "S.K",
+        "Justo",
+        "C.E.G and Veeraragavan",
+        "'Highway Engineering'",
+        "Revised",
+        "10th Edition",
+        "Nem Chand & Bros",
+        "Kadiyalai, L.R., 'Traffic Engineering and Transport Planning', Khanna Publishers. 3",
+        "Partha Chakraborty and Animesh Das ' Principles of Transportation Engineering",
+        "PHI Learning",
+        "Srinivasa Kumar, R"
+      ],
+      "raw_text": "Traffic characteristics (Road User, Driver and Vehicular characteristics), Traffic Studies (Volume studies, speed studies, parking studies and accident studies), Traffic Safety (Causes and types of accidents, Use of intelligent transportation system), Traffic controls (Road markings, Traffic signs, traffic signals)Text Books: 1. Khanna, S.K., Justo, C.E.G and Veeraragavan, A, 'Highway Engineering', Revised, 10th Edition, Nem Chand & Bros, 2017 2. Kadiyalai, L.R., 'Traffic Engineering and Transport Planning', Khanna Publishers. 3. Partha Chakraborty and Animesh Das ' Principles of Transportation Engineering, PHI Learning, 4. Srinivasa Kumar, R, Textbook of Highway Engineering, Universities Press, 2011."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

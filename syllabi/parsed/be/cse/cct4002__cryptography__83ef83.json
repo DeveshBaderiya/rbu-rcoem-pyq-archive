@@ -68,6 +68,9 @@
       "raw_text": "Electronic mail security-pretty good privacy (PGP), S/MIME, IP Security: Architecture - Authentication header - Encapsulating security payloads - combining security associations- key management."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250702,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

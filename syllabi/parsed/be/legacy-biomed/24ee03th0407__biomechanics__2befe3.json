@@ -1,0 +1,99 @@
+{
+  "course_slug": "biomechanics",
+  "course_code": "24EE03TH0407",
+  "course_name": "Biomechanics",
+  "source_file": "RBU_Biomedical_2024_25.docx.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Biomechanics: Introduction to Biomechanics: Introducti",
+      "hours": 5,
+      "topics": [
+        "Introduction to Biomechanics: Introduction to Biomechanics: Introduction",
+        "Newton\u2019s law- mechanical behavior of bodies",
+        "Stress, Strain, Elasticity",
+        "Hooke\u2019s Law",
+        "Introduction to biomechanics",
+        "work",
+        "power and energy relationship \u2013 Concepts of force",
+        "Moment and reaction",
+        "Bones and Skeletal system representation as springs and their behavioral response"
+      ],
+      "raw_text": "Introduction to Biomechanics: Introduction to Biomechanics: Introduction, Newton\u2019s law- mechanical behavior of bodies; Stress, Strain, Elasticity; Hooke\u2019s Law; Introduction to biomechanics, work, power and energy relationship \u2013 Concepts of force, Moment and reaction. Bones and Skeletal system representation as springs and their behavioral response."
+    },
+    {
+      "unit_number": 2,
+      "title": "Biosolid Mechanics: Bone structure & composition",
+      "hours": 6,
+      "topics": [
+        "Biosolid Mechanics: Bone structure & composition",
+        "mechanical and viscoelastic properties of bone\u2013 Bone growth and development \u2013 Bone response to stress \u2013 Osteoporosis \u2013 causes",
+        "diagnosis",
+        "treatment \u2013 Elasticity and strength of bone",
+        "Mechanical Properties of Bones, Axial and Bending Loading on bones"
+      ],
+      "raw_text": "Biosolid Mechanics: Bone structure & composition, mechanical and viscoelastic properties of bone\u2013 Bone growth and development \u2013 Bone response to stress \u2013 Osteoporosis \u2013 causes, diagnosis, treatment \u2013 Elasticity and strength of bone. Mechanical Properties of Bones, Axial and Bending Loading on bones"
+    },
+    {
+      "unit_number": 3,
+      "title": "Soft Tissue Mechanics: Non-Linear Stress-Strain Relationship",
+      "hours": 5,
+      "topics": [
+        "Soft Tissue Mechanics: Non-Linear Stress-Strain Relationship",
+        "viscoelastic properties of cartilage \u2013 Anisotropy and composite models Structure Function and Mechanical Properties of cartilage",
+        "Ligaments and Tendons and muscles",
+        "Factors affecting muscular force generation \u2013 Muscular strength",
+        "power and endurance \u2013 Muscle injuries"
+      ],
+      "raw_text": "Soft Tissue Mechanics: Non-Linear Stress-Strain Relationship; viscoelastic properties of cartilage \u2013 Anisotropy and composite models Structure Function and Mechanical Properties of cartilage, Ligaments and Tendons and muscles. Factors affecting muscular force generation \u2013 Muscular strength, power and endurance \u2013 Muscle injuries."
+    },
+    {
+      "unit_number": 4,
+      "title": "Biofluid Mechanics: Nature of fluids, Types of flows, Newtonian Fluid",
+      "hours": 6,
+      "topics": [
+        "Biofluid Mechanics: Nature of fluids, Types of flows, Newtonian Fluid",
+        "Non- Newtonian Fluid",
+        "Viscoelastic Fluids",
+        "non-viscous fluid",
+        "Blood as Newtonian and Non-Newtonian fluid",
+        "Velocity and Pressure of Blood Flow",
+        "Continuity equation, Bernoulli\u2019s equation, Laminar flow and Hagen Poiseuille equation",
+        "Velocity and shear stress distribution, Pressure drop"
+      ],
+      "raw_text": "Biofluid Mechanics: Nature of fluids, Types of flows, Newtonian Fluid; Non- Newtonian Fluid; Viscoelastic Fluids; non-viscous fluid, Blood as Newtonian and Non-Newtonian fluid, Velocity and Pressure of Blood Flow; Continuity equation, Bernoulli\u2019s equation, Laminar flow and Hagen Poiseuille equation. Velocity and shear stress distribution, Pressure drop."
+    },
+    {
+      "unit_number": 5,
+      "title": "Cardiovascular Mechanics: Mechanical Properties of Blood Vessels: Arte",
+      "hours": 5,
+      "topics": [
+        "Cardiovascular Mechanics: Mechanical Properties of Blood Vessels: Arteries",
+        "Function of Cardiac Chambers & Valves",
+        "Mechanics of Angiography and Angioplasty",
+        "Stent Deployment & Prosthetic",
+        "Radial strain in vessels"
+      ],
+      "raw_text": "Cardiovascular Mechanics: Mechanical Properties of Blood Vessels: Arteries, Function of Cardiac Chambers & Valves; Mechanics of Angiography and Angioplasty; Stent Deployment & Prosthetic. Radial strain in vessels."
+    },
+    {
+      "unit_number": 6,
+      "title": "Case Studies in Biomechanics: Computational Biomechanics",
+      "hours": 4,
+      "topics": [
+        "Case Studies in Biomechanics: Computational Biomechanics",
+        "Tissue material models",
+        "Case studies in Biomechanical clinical research",
+        "Some Applications of Biomechanics and Sports Biomechanics"
+      ],
+      "raw_text": "Case Studies in Biomechanics: Computational Biomechanics, Tissue material models, Case studies in Biomechanical clinical research, Some Applications of Biomechanics and Sports Biomechanics"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20261214,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

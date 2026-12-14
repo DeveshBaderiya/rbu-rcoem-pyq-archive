@@ -99,6 +99,9 @@
       "raw_text": "Centralized vs Federated Learning, Privacy-preserving ML techniques, Federated Averaging FL architecture: client-server model, aggregation, Challenges in FL, Federated transfer learning, and vertical FL, MLOps and FL integration pipelines."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

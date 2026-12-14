@@ -74,6 +74,9 @@
       "raw_text": "State-space representation of robotic systems, Controllability and observability, Pole placement and state feedback control, Introduction to observers and Kalman filters in robot sensing and estimation, Multi-input multi-output (MIMO) control in robot manipulators"
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20240704,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "RAI",

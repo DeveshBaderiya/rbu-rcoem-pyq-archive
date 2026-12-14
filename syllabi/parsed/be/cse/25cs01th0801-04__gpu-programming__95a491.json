@@ -56,6 +56,9 @@
       "raw_text": "OpenMP and OpenACC for shared memory parallelism \u2013 Introduction to OpenCL and GPGPU computing \u2013 Multi-GPU systems \u2013 Interfacing with OpenGL for visualization \u2013 Case studies demonstrating real-world applications in scientific computing, image processing, and machine learning."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

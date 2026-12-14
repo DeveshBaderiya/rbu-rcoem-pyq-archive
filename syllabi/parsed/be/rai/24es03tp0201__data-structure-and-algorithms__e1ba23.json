@@ -92,6 +92,9 @@
       "raw_text": "Trees: Basic tree terminologies, binary tree and operations, binary search tree (BST) and operations with time analysis of algorithms, threaded binary trees. Self-balancing Search Trees: Tree rotations, AVL tree and operations, Graphs: Basic terminologies, representation of graphs, traversals (DFS, BFS) with complexity analysis, path finding (Dijkstra's SSSP, Floyd's APSP), and spanning tree (Prim's and Kruskal's algorithms)."
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20240704,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "RAI",

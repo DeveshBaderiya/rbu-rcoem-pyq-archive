@@ -1,0 +1,96 @@
+{
+  "course_slug": "fluid-mechanics-i",
+  "course_code": "CET252",
+  "course_name": "Fluid Mechanics I",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "a",
+      "hours": null,
+      "topics": [
+        "Fluid Properties : Concepts of fluid",
+        "difference between solid",
+        "liquid and gases",
+        "basic properties of fluids Capillarity and its effect",
+        "dynamic and kinematic viscosity",
+        "Newton's law of viscosity",
+        "rheological diagram",
+        "vapour pressure",
+        "Elasticity and compressibility",
+        "bulk modulus",
+        "Study of effect of pressure and temperature on various fluid properties"
+      ],
+      "raw_text": "Fluid Properties : Concepts of fluid, difference between solid, liquid and gases, basic properties of fluids Capillarity and its effect, dynamic and kinematic viscosity, Newton's law of viscosity, , rheological diagram, vapour pressure, Elasticity and compressibility, bulk modulus. Study of effect of pressure and temperature on various fluid properties."
+    },
+    {
+      "unit_number": 2,
+      "title": "Pressure Measurement",
+      "hours": null,
+      "topics": [
+        "Fluid pressure",
+        "Variation of fluid pressure with depth",
+        "pressure head",
+        "atmospheric",
+        "gage",
+        "vacuum pressure",
+        "relationship with diagram",
+        "pressure measurement using simple and differential manometer with formation of gage equation",
+        "Hydrostatics pressure on plane surface",
+        "Center of pressure and total pressure for fluid masses subjected to horizontal",
+        "vertical and inclined plane surface"
+      ],
+      "raw_text": "Fluid pressure, Variation of fluid pressure with depth, pressure head, atmospheric, gage, vacuum pressure, relationship with diagram, pressure measurement using simple and differential manometer with formation of gage equation. Hydrostatics pressure on plane surface, Center of pressure and total pressure for fluid masses subjected to horizontal, vertical and inclined plane surface."
+    },
+    {
+      "unit_number": 3,
+      "title": "Kinematics of flow",
+      "hours": null,
+      "topics": [
+        "Velocity and its variation with space and time",
+        "Acceleration of fluid Particles",
+        "Lagrangian and Eulerian approaches in fluid flow description",
+        "type of flows",
+        "Equation of continuity in cartesian co-ordinate systems and its application"
+      ],
+      "raw_text": "Velocity and its variation with space and time. Acceleration of fluid Particles, Lagrangian and Eulerian approaches in fluid flow description, type of flows. Equation of continuity in cartesian co-ordinate systems and its application."
+    },
+    {
+      "unit_number": 4,
+      "title": "Buoyancy and Floatation",
+      "hours": null,
+      "topics": [
+        "(a) Buoyant force and center of buoyancy, Archimedes principle, meta centre",
+        "Stability of floating bodies. (b) Liquid in relative equilibrium and its applications: fluid mass subjected to uniform linear acceleration",
+        "liquid containers subjected to constant horizontal acceleration and constant vertical acceleration",
+        "Fluid container subjected to constant rotation",
+        "Problems based on these applications. 43 Shri Ramdeobaba College of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "(a) Buoyant force and center of buoyancy, Archimedes principle, meta centre. Stability of floating bodies. (b) Liquid in relative equilibrium and its applications: fluid mass subjected to uniform linear acceleration, liquid containers subjected to constant horizontal acceleration and constant vertical acceleration. Fluid container subjected to constant rotation. Problems based on these applications. 43 Shri Ramdeobaba College of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 5,
+      "title": "Kinetics of fluid flow",
+      "hours": null,
+      "topics": [
+        "Forces influencing motion",
+        "various equations of motion",
+        "Bernoulli's equation and Its application and limitations",
+        "Kinetic energy correction factor",
+        "Momentum equation & its application",
+        "Measurement of discharge through pipes using Venturimeter",
+        "Orifice meter",
+        "Measurement of velocity using Pitot tube"
+      ],
+      "raw_text": "Forces influencing motion, various equations of motion, Bernoulli's equation and Its application and limitations, Kinetic energy correction factor. Momentum equation & its application, Measurement of discharge through pipes using Venturimeter, Orifice meter. Measurement of velocity using Pitot tube."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

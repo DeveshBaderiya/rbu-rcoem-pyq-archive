@@ -68,6 +68,9 @@
       "raw_text": "Basic concept of electric traction, introduction to various electric drive-train topologies, power flow control in electric drive-train topologies, fuel efficiency analysis. social and environmental importance of EV and HEV."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250806,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "EE",

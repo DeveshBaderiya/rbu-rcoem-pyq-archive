@@ -72,6 +72,9 @@
       "raw_text": "aperiodic tasks, Timing parameters \u2013release time, execution time, deadline, period, Basic real time Task Scheduling Algorithms, Resource Contention, Deadlocks, Priority Inversion, Basics of Re-entrancy and Thread Safety in Embedded Software Development."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250805,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

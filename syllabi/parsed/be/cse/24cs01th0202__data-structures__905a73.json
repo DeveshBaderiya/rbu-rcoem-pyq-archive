@@ -96,6 +96,9 @@
       "raw_text": "Sorting: Internal and External sorting, Concept of Stable sort. Implementation of Shell, quick, merge, heap, counting sort, performance analysis and comparison. Searching: Revision of linear search, binary search and complexity analysis of search methods. Hash functions and hash tables, closed and open hashing, randomization methods (division method, mid-square method, folding), collision resolution techniques."
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20250618,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

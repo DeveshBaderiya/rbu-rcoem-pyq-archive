@@ -1,0 +1,83 @@
+{
+  "course_slug": "oe-i-basics-of-environment-pollution",
+  "course_code": "CET299-2",
+  "course_name": "OE-I Basics of Environment Pollution",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to air pollution : definition of air pollutants, atmosphere and its zone, composition of various",
+      "hours": null,
+      "topics": [
+        "gases is clean atmosphere",
+        "air pollution episodes",
+        "classification of air pollutants with their sources",
+        "effects of air pollutants on man",
+        "animals",
+        "plants and materials Lapse rates & atmospheric stability",
+        "meteorological parameters affecting dispersion of air pollutants",
+        "plume behavior",
+        "wind rose",
+        "estimation of stack height",
+        "greenhouse effect",
+        "atmospheric ozone depletion",
+        "climate change and relevant topics"
+      ],
+      "raw_text": "gases is clean atmosphere, air pollution episodes, classification of air pollutants with their sources, effects of air pollutants on man, animals, plants and materials Lapse rates & atmospheric stability, meteorological parameters affecting dispersion of air pollutants, plume behavior, wind rose, estimation of stack height, greenhouse effect, atmospheric ozone depletion, climate change and relevant topics"
+    },
+    {
+      "unit_number": 2,
+      "title": "Ambient air sampling, stack sampling, principles of collection of particulate and gaseous pollutants. Air",
+      "hours": null,
+      "topics": [
+        "pollution control: control of air pollutants by process change and by using various equipments",
+        "Vehicular pollution : Pollutions due to diesel and petrol engines and its control",
+        "latest standards",
+        "Noise pollution: Sources, ill effects, control measures"
+      ],
+      "raw_text": "pollution control: control of air pollutants by process change and by using various equipments. Vehicular pollution : Pollutions due to diesel and petrol engines and its control, latest standards. Noise pollution: Sources, ill effects, control measures."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to solid waste management: Classification, sources, components, quantity and per capita",
+      "hours": null,
+      "topics": [
+        "contribution of solid waste",
+        "Physical and chemical characteristics, sampling and analysis of solid waste",
+        "Legislation and bylaws in SWM",
+        "Collection and transportation of solid waste: methods of collection",
+        "equipments used for collection and transportation of solid waste",
+        "Transfer stations and its economic use",
+        "Transportation routes for rejuse vehicle. 69 Programme Scheme & Syllabi"
+      ],
+      "raw_text": "contribution of solid waste. Physical and chemical characteristics, sampling and analysis of solid waste. Legislation and bylaws in SWM. Collection and transportation of solid waste: methods of collection, equipments used for collection and transportation of solid waste. Transfer stations and its economic use. Transportation routes for rejuse vehicle. 69 Programme Scheme & Syllabi B. Tech. (Civil Engineering)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Solid waste processing : Various processing methods and choice of methods",
+      "hours": null,
+      "topics": [
+        "Solid waste disposal methods : composting: Principles",
+        "methods of composting",
+        "factors affecting composting",
+        "Sanitary land filling: site requirement & various methods of sanitary land filling",
+        "Incineration: principles, types, merits and demerits",
+        "Introduction to E-waste management : Sources of E-waste",
+        "its characteristics",
+        "its effects and its disposal methodology",
+        "Concept of life cycle assessment",
+        "organic waste division",
+        "waste to wealth",
+        "climate change and circular economy"
+      ],
+      "raw_text": "Solid waste disposal methods : composting: Principles, methods of composting, factors affecting composting. Sanitary land filling: site requirement & various methods of sanitary land filling. Incineration: principles, types, merits and demerits. Introduction to E-waste management : Sources of E-waste, its characteristics, its effects and its disposal methodology. Concept of life cycle assessment, organic waste division, waste to wealth, climate change and circular economy"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

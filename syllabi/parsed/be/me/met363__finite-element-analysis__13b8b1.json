@@ -90,6 +90,9 @@
       "raw_text": "elements respectively. Introduction to Iso-parametric & Higher order elements. Preprocessing, solution & Post-processing stages in FEM."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ME",

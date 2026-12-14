@@ -87,6 +87,9 @@
       "raw_text": "Source Code, Metrics for Testing and Maintenance. Metrics for process and project - Software measurement and software quality Risk management - Risk strategies, Software risk identification, Risk refinement, RMMM, Risk Response development and Risk Response Control, Risk Analysis, Agile risk management using Jira, Software Configuration Management."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250702,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

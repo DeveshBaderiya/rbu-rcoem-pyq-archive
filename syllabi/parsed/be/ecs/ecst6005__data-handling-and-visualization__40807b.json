@@ -1,0 +1,96 @@
+{
+  "course_slug": "data-handling-and-visualization",
+  "course_code": "ECST6005",
+  "course_name": "Data Handling and Visualization",
+  "source_file": "NEP_ECS_2023_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Data Handling",
+      "hours": null,
+      "topics": [
+        "Understanding Data: Types",
+        "Sources",
+        "and Structures",
+        "Data Collection",
+        "Cleaning",
+        "and Preprocessing",
+        "Handling Missing Data and Outliers",
+        "Data Wrangling Techniques using Pandas and NumPy"
+      ],
+      "raw_text": "Understanding Data: Types, Sources, and Structures, Data Collection, Cleaning, and Preprocessing, Handling Missing Data and Outliers, Data Wrangling Techniques using Pandas and NumPy"
+    },
+    {
+      "unit_number": 2,
+      "title": "Fundamentals of Data Visualization",
+      "hours": null,
+      "topics": [
+        "Importance of Data Visualization",
+        "Basic Principles of Effective Visualization",
+        "Introduction to Matplotlib and Seaborn",
+        "Creating Line",
+        "Bar",
+        "Scatter",
+        "and Histogram Plots"
+      ],
+      "raw_text": "Importance of Data Visualization, Basic Principles of Effective Visualization, Introduction to Matplotlib and Seaborn, Creating Line, Bar, Scatter, and Histogram Plots"
+    },
+    {
+      "unit_number": 3,
+      "title": "Advanced Visualization Techniques",
+      "hours": null,
+      "topics": [
+        "Multivariate Data Visualization",
+        "Heatmaps",
+        "Boxplots",
+        "and Violin Plots",
+        "Time Series Visualization",
+        "Interactive Visualizations using Plotly and Bokeh"
+      ],
+      "raw_text": "Multivariate Data Visualization, Heatmaps, Boxplots, and Violin Plots, Time Series Visualization, Interactive Visualizations using Plotly and Bokeh"
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Visualization for Decision Making",
+      "hours": null,
+      "topics": [
+        "Storytelling with Data",
+        "Dashboards and Reports",
+        "Data Aggregation and Summary Statistics",
+        "Business Intelligence Tools (Power BI, Tableau)"
+      ],
+      "raw_text": "Storytelling with Data, Dashboards and Reports, Data Aggregation and Summary Statistics, Business Intelligence Tools (Power BI, Tableau)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Geospatial and Specialized Visualizations",
+      "hours": null,
+      "topics": [
+        "Introduction to Geospatial Data",
+        "Choropleth Maps and Spatial Data Visualization",
+        "Network Graphs and Tree Maps",
+        "Visualization in Big Data Analytics"
+      ],
+      "raw_text": "Introduction to Geospatial Data, Choropleth Maps and Spatial Data Visualization, Network Graphs and Tree Maps, Visualization in Big Data Analytics"
+    },
+    {
+      "unit_number": 6,
+      "title": "Real-World Applications and Case Studies",
+      "hours": null,
+      "topics": [
+        "Industry-Specific Visualization Techniques (Healthcare, Finance, etc.)",
+        "Best Practices and Common Pitfalls in Data Visualization",
+        "Data Ethics and Misleading Visuals",
+        "Final Project: Analyzing and Visualizing a Real Dataset"
+      ],
+      "raw_text": "Industry-Specific Visualization Techniques (Healthcare, Finance, etc.), Best Practices and Common Pitfalls in Data Visualization, Data Ethics and Misleading Visuals, Final Project: Analyzing and Visualizing a Real Dataset"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

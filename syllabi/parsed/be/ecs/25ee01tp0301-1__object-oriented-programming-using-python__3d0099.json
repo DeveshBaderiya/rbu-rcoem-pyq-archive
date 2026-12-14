@@ -1,0 +1,84 @@
+{
+  "course_slug": "object-oriented-programming-using-python",
+  "course_code": "25EE01TP0301-1",
+  "course_name": "Object Oriented Programming using Python",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-.docx.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Features of Object Oriented Programming languages, Abstraction, Encapsulation, Inheritance",
+      "hours": null,
+      "topics": [
+        "polymorphism and late binding",
+        "Concept of a class",
+        "Access control of members of a class",
+        "instantiating a class",
+        "constructor and method overloading and overriding"
+      ],
+      "raw_text": "polymorphism and late binding. Concept of a class, Access control of members of a class, instantiating a class, constructor and method overloading and overriding."
+    },
+    {
+      "unit_number": 2,
+      "title": "Concept of inheritance, methods of derivation, use of super keyword and final keyword in",
+      "hours": null,
+      "topics": [
+        "inheritance",
+        "run time polymorphism",
+        "abstract classes and methods",
+        "Interface",
+        "implementation of interface"
+      ],
+      "raw_text": "inheritance, run time polymorphism, abstract classes and methods, Interface, implementation of interface."
+    },
+    {
+      "unit_number": 3,
+      "title": "Creating packages, importing packages, static and non-static members, Lambda Expressions",
+      "hours": null,
+      "topics": [
+        "Introduction, Block, Passing Lambda expression as Argument"
+      ],
+      "raw_text": "Introduction, Block, Passing Lambda expression as Argument."
+    },
+    {
+      "unit_number": 4,
+      "title": "Exceptions, types of exception, use of try catch block, handling multiple exceptions, using",
+      "hours": null,
+      "topics": [
+        "finally",
+        "throw and throws clause",
+        "user defined exceptions",
+        "file handling in Java",
+        "Serialization"
+      ],
+      "raw_text": "finally, throw and throws clause, user defined exceptions, file handling in Java, Serialization."
+    },
+    {
+      "unit_number": 5,
+      "title": "Generics, generic class with two type parameter, bounded generics. Collection classes: Array",
+      "hours": null,
+      "topics": [
+        "list, Linked List, Hash set, Tree set, Hash Map"
+      ],
+      "raw_text": "list, Linked List, Hash set, Tree set, Hash Map."
+    },
+    {
+      "unit_number": 6,
+      "title": "Multithreading: Java Thread models, creating thread using runnable interface and extending",
+      "hours": null,
+      "topics": [
+        "Thread, thread priorities, Thread Synchronization, Inter Thread communications",
+        "Introduction to Design Patterns",
+        "Need of Design Pattern",
+        "Classification of Design Patterns"
+      ],
+      "raw_text": "Thread, thread priorities, Thread Synchronization, Inter Thread communications. Introduction to Design Patterns, Need of Design Pattern, Classification of Design Patterns."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20261214,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

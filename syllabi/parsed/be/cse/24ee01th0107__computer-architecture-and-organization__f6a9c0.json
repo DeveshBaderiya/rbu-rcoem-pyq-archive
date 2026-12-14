@@ -73,6 +73,9 @@
       "raw_text": "Pipelining and Super Scalar Execution, Parallel processing and Multicore Architecture, Flynn\u2019s Taxonomy for parallel architectures, GPUs and their role in modern computing."
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20250618,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

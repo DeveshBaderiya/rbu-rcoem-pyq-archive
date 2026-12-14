@@ -1,0 +1,96 @@
+{
+  "course_slug": "edge-for-ai-fundamentals",
+  "course_code": "ECSTH301",
+  "course_name": "Edge for AI Fundamentals",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of edge computing : Introduction to edge computing",
+      "hours": 5,
+      "topics": [
+        "Fundamentals of edge computing : Introduction to edge computing",
+        "Trends",
+        "Industrial applications",
+        "Edge intelligence and intelligent edge"
+      ],
+      "raw_text": "Fundamentals of edge computing : Introduction to edge computing, Trends, Industrial applications, Edge intelligence and intelligent edge"
+    },
+    {
+      "unit_number": 2,
+      "title": "Paradigms of Edge Computing : Cloudlet and Micro Data Centers",
+      "hours": 7,
+      "topics": [
+        "Paradigms of Edge Computing : Cloudlet and Micro Data Centers",
+        "Fog Computing",
+        "Mobile and Multi-Access Edge Computing",
+        "Edge Computing Terminologies",
+        "AI Hardware for Edge Computing",
+        "Edge Computing Frameworks",
+        "Virtualizing the Edge"
+      ],
+      "raw_text": "Paradigms of Edge Computing : Cloudlet and Micro Data Centers, Fog Computing, Mobile and Multi-Access Edge Computing, Edge Computing Terminologies, AI Hardware for Edge Computing, Edge Computing Frameworks, Virtualizing the Edge"
+    },
+    {
+      "unit_number": 3,
+      "title": "AI applications on Edge : Fundamentals of Artificial Intelligence",
+      "hours": 7,
+      "topics": [
+        "AI applications on Edge : Fundamentals of Artificial Intelligence",
+        "hybrid hierarchical architecture at three levels: end",
+        "edge and cloud",
+        "Case studies of Real time video analytics",
+        "Autonomous Internet of Vehicles",
+        "Intelligent Manufacturing",
+        "Smart Home and City"
+      ],
+      "raw_text": "AI applications on Edge : Fundamentals of Artificial Intelligence, hybrid hierarchical architecture at three levels: end, edge and cloud; Case studies of Real time video analytics, Autonomous Internet of Vehicles, Intelligent Manufacturing, Smart Home and City."
+    },
+    {
+      "unit_number": 4,
+      "title": "Artificial Intelligence Inference in Edge : Optimization of AI Models ",
+      "hours": 7,
+      "topics": [
+        "Artificial Intelligence Inference in Edge : Optimization of AI Models in Edge: General methods",
+        "Segmentations of AI models",
+        "Early Exit of Inference (EEoI)",
+        "Sharing of AI Computation"
+      ],
+      "raw_text": "Artificial Intelligence Inference in Edge : Optimization of AI Models in Edge: General methods, Segmentations of AI models, Early Exit of Inference (EEoI) , Sharing of AI Computation"
+    },
+    {
+      "unit_number": 5,
+      "title": "Artificial Intelligence Training at Edge : Distributed Training at Edg",
+      "hours": 7,
+      "topics": [
+        "Artificial Intelligence Training at Edge : Distributed Training at Edge",
+        "Vanilla Federated Learning(FL) at Edge",
+        "Communication-Efficient FL",
+        "Resource-Optimized FL",
+        "Security-Enhanced FL Case studies based on training at edge 15"
+      ],
+      "raw_text": "Artificial Intelligence Training at Edge : Distributed Training at Edge, Vanilla Federated Learning(FL) at Edge, Communication-Efficient FL, Resource-Optimized FL, Security-Enhanced FL Case studies based on training at edge 15"
+    },
+    {
+      "unit_number": 6,
+      "title": "Edge Computing for Artificial Intelligence : Edge Hardware for AI",
+      "hours": 7,
+      "topics": [
+        "Edge Computing for Artificial Intelligence : Edge Hardware for AI",
+        "Mobile CPUs and GPUs",
+        "TPU(Tensor processing unit) -Based Solutions",
+        "Edge Data Analysis for Edge AI Communication and Computation Modes for Edge AI",
+        "Tailoring Edge Frameworks for AI",
+        "Challenges and Applications"
+      ],
+      "raw_text": "Edge Computing for Artificial Intelligence : Edge Hardware for AI, Mobile CPUs and GPUs, TPU(Tensor processing unit) -Based Solutions, Edge Data Analysis for Edge AI Communication and Computation Modes for Edge AI, Tailoring Edge Frameworks for AI, Challenges and Applications"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

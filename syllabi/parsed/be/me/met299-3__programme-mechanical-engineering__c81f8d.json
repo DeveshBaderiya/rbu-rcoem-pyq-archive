@@ -91,6 +91,9 @@
       "raw_text": "Introduction to Reverse Engineering, Geometry Acquisition Hardware & Software, 3D Scanner and Data ProcessingInspection Software, Hands-on on Reverse Engineering Software,live Scan technology EinScan- 3D Scanner, real-time data capture with 3D scanner, Scanning / Inspection software. EinScan- 3D, 3D Scanning (Laser and White / Blue Light), Scanned Data to 3D Model, clean up tools, Convert raw 3D scan data into high quality models, 3D Inspection & Drag and drop Report generation"
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ME",

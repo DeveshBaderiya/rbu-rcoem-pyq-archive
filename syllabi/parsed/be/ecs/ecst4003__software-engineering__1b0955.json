@@ -1,0 +1,111 @@
+{
+  "course_slug": "software-engineering",
+  "course_code": "ECST4003",
+  "course_name": "Software Engineering",
+  "source_file": "NEP_ECS_2023_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Software Engineering, Exploratory style versus Software Engineering, Shortcoming",
+      "hours": null,
+      "topics": [
+        "of exploratory style",
+        "Basic principles to handle complexity",
+        "Some basic issues: Types of software projects",
+        "software services",
+        "Emergence of software engineering principles",
+        "Evolution of design techniques"
+      ],
+      "raw_text": "of exploratory style, Basic principles to handle complexity, Some basic issues: Types of software projects, software services, Emergence of software engineering principles, Evolution of design techniques."
+    },
+    {
+      "unit_number": 2,
+      "title": "Software Process Models, Basic concepts of classical Waterfall Model, Stages of Waterfall Model",
+      "hours": null,
+      "topics": [
+        "Iterative Waterfall Model",
+        "V-Model and Prototyping Model",
+        "Incremental Model",
+        "Evolutionary Model",
+        "Agile Model",
+        "Extreme Programming and Scrum",
+        "Scrum Life Cycle Model",
+        "Case Study on software development life cycle (SDLC)"
+      ],
+      "raw_text": "Iterative Waterfall Model, V-Model and Prototyping Model, Incremental Model, Evolutionary Model, Agile Model, Extreme Programming and Scrum, Scrum Life Cycle Model, Case Study on software development life cycle (SDLC)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Basic testing concepts, levels of testing, Errors, Faults and Failure, Unit, Integration and System",
+      "hours": null,
+      "topics": [
+        "Testing",
+        "Software Testing fundamentals",
+        "Black Box Testing",
+        "White Box Testing",
+        "Web Testing",
+        "Test case design",
+        "Path Testing",
+        "Case Study on Software Testing Life Cycle (STLC)"
+      ],
+      "raw_text": "Testing, Software Testing fundamentals, Black Box Testing, White Box Testing, Web Testing, Test case design, Path Testing, Case Study on Software Testing Life Cycle (STLC)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Software Project management - Plans, Methods and Methodology, The Business Case, Project",
+      "hours": null,
+      "topics": [
+        "Success and Failure",
+        "Project Evaluation",
+        "Cost-benefit evaluation technique",
+        "Project Planning - stepwise project Planning",
+        "Software Effort Estimation - Albrecht Function Point Analysis",
+        "COSMIC Function Point",
+        "Cost Estimation",
+        "Project Scheduling"
+      ],
+      "raw_text": "Success and Failure, Project Evaluation, Cost-benefit evaluation technique, Project Planning - stepwise project Planning, Software Effort Estimation - Albrecht Function Point Analysis, COSMIC Function Point, Cost Estimation, Project Scheduling."
+    },
+    {
+      "unit_number": 5,
+      "title": "Resource allocation: Introduction, Nature of Resources, Identifying Resource Requirement",
+      "hours": null,
+      "topics": [
+        "scheduling Resources",
+        "Project Monitoring and Control",
+        "Project Control Cycle",
+        "Configuration Management",
+        "Process",
+        "Configuration Management Tool",
+        "Project Management Tools",
+        "Contract Management: Managing Contracts",
+        "Project Close out",
+        "Project Closure process and report"
+      ],
+      "raw_text": "scheduling Resources, Project Monitoring and Control, Project Control Cycle, Configuration Management, Process, Configuration Management Tool, Project Management Tools. Contract Management: Managing Contracts, Project Close out, Project Closure process and report."
+    },
+    {
+      "unit_number": 6,
+      "title": "Software Quality Management: Introduction to Software Quality, Evolution of quality systems",
+      "hours": null,
+      "topics": [
+        "Quality Control",
+        "Quality Assurance",
+        "Total Quality Management",
+        "Process Improvement",
+        "Process and Product Quality",
+        "CMM (Capability Maturity Model)",
+        "Personal Software Process (PSP) Software Reliability",
+        "Risk management"
+      ],
+      "raw_text": "Quality Control, Quality Assurance, Total Quality Management, Process Improvement, Process and Product Quality, CMM (Capability Maturity Model), Personal Software Process (PSP) Software Reliability, Risk management"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

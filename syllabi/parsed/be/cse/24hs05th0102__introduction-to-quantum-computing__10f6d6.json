@@ -117,6 +117,9 @@
       "raw_text": "Bits and Qubits, Classical Gates and their equivalent quantum representation, Reversible Gates: CNOT, Toffoli, Fredkin, gates, outline of Pauli X, Y, Z gates, Hadamard gates, Deutsch Gate. Quantum Algorithms: Deutsch\u2019s algorithm, Grover\u2019s search algorithm. Applications of quantum computing in Cryptography, Quantum teleportation, Cybersecurity, banking, finance, advance manufacturing and artificial intelligence."
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20251008,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

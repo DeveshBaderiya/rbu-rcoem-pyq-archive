@@ -116,6 +116,9 @@
       "raw_text": "General syntax of Python Programming, Libraries (NumPy, SciPy, Pnadas, TensorFlow etc), Raspberry PI, Implementation of IoT with Python, Implementation of IoT with Raspberry PI (Domain based application), case studies in some the domains like Smart city, Smart parking, Smart home, Agriculture, Healthcare, Manufacturing, Pharma"
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ME",

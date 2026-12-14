@@ -77,6 +77,9 @@
       "raw_text": "Boosting: Features, Integral images, Boosting, cascade; Activity Recognition in videos, Dimensionality Reduction: PCA, LDA, ICA; Non-parametric methods, deep neural architectures and applications."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

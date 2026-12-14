@@ -102,6 +102,9 @@
       "raw_text": "formula, dashboard introduction, dashboard generation, charts in dashboards, limitations of Salesforce reports."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

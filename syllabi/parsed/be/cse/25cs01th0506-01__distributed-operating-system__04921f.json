@@ -91,6 +91,9 @@
       "raw_text": "systems, consistent set of check points, synchronous and asynchronous check pointing and recovery. Fault Tolerance: Introduction, Atomic Actions and committing, Commit protocols, Voting Protocols"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

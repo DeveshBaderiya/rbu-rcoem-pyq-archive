@@ -1,0 +1,46 @@
+{
+  "course_slug": "health-fitness-wellbeing-hfw",
+  "course_code": "25HS04PR0201",
+  "course_name": "Health-Fitness-Wellbeing (HFW)",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-.docx.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Warm up and Cool Down and Stretching Exercises",
+      "hours": null,
+      "topics": [
+        "General and Specific Exercises",
+        "Calculation of BMI & Resting Pulse Rate",
+        "General and Specific exercises for strength",
+        "Speed",
+        "Agility",
+        "Cardiovascular Endurance",
+        "Flexibility",
+        "Coordinative abilities",
+        "Practice of Fundamental Skills of Volleyball, Table Tennis and Chess, etc",
+        "Knowledge and practice of the Equipment used in a Gymnasium and its application"
+      ],
+      "raw_text": "\u25cf General and Specific Exercises. \u25cf Calculation of BMI & Resting Pulse Rate. \u25cf General and Specific exercises for strength, Speed, Agility, Cardiovascular Endurance, Flexibility, Coordinative abilities. \u25cf Practice of Fundamental Skills of Volleyball, Table Tennis and Chess, etc. \u25cf Knowledge and practice of the Equipment used in a Gymnasium and its application."
+    },
+    {
+      "unit_number": 2,
+      "title": "Yoga: Standing, Sitting, Prone & Supine positions",
+      "hours": null,
+      "topics": [
+        "Suryanamaskar",
+        "Pranayama, Meditation and Relaxation Techniques",
+        "Recreational Games",
+        "Practice of Fundamental Skills of Basketball, Football, Carrom, etc",
+        "Health related Physical Fitness Test"
+      ],
+      "raw_text": "\u25cf Suryanamaskar. \u25cf Pranayama, Meditation and Relaxation Techniques. \u25cf Recreational Games. \u25cf Practice of Fundamental Skills of Basketball, Football, Carrom, etc. \u25cf Health related Physical Fitness Test."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20261214,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

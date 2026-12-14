@@ -83,6 +83,9 @@
       "raw_text": "Vector integration: Line integrals, work done, conservative fields, surface integrals and volume integrals, Stoke's theorem, Gauss divergence theorem, Green's theorem and their simple applications. Topics for self learning Rolle\u2019s theorem, Mean value theorems, Indeterminate forms, Applications of definite integrals to evaluate perimeter, area, surface areas and volumes of revolutions."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CE",

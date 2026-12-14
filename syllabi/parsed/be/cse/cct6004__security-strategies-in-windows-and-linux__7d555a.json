@@ -89,6 +89,9 @@
       "raw_text": "User Privileges and Permissions, Filesystems, Volumes and Encryption, Securing Services, Networks, Firewalls, SELinux, AppArmor, Networked Filesystems & Remote Access, Networked Application Security, Kernel Security Risk Mitigation, Managing Security Alerts & Updates, Building & Maintaining a Security Baseline, Testing & Reporting, Detecting & Responding to Security Breaches, Best Practices & Emerging Technology"
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250702,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

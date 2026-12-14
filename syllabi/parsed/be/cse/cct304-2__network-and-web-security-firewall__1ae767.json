@@ -73,6 +73,9 @@
       "raw_text": "Fundamentals of VPN and its protocol, types of VPN Tunnelling, VPN proxy. Intrusion detection"
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221102,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

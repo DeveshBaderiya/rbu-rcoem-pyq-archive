@@ -1,0 +1,79 @@
+{
+  "course_slug": "reinforcement-learning",
+  "course_code": "ECST408-3",
+  "course_name": "Reinforcement Learning",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Reinforcement Learning",
+      "hours": null,
+      "topics": [
+        "Fundamental concepts: agents, environments, states, actions, rewards",
+        "Markov Decision Processes (MDPs)",
+        "Exploration vs. exploitation dilemma",
+        "Dynamic programming methods"
+      ],
+      "raw_text": "Fundamental concepts: agents, environments, states, actions, rewards; Markov Decision Processes (MDPs), Exploration vs. exploitation dilemma, Dynamic programming methods."
+    },
+    {
+      "unit_number": 2,
+      "title": "Value-Based Methods in RL",
+      "hours": null,
+      "topics": [
+        "Monte Carlo methods",
+        "Temporal Difference (TD) learning",
+        "Q-Learning algorithm",
+        "SARSA (State- Action-Reward-State-Action)"
+      ],
+      "raw_text": "Monte Carlo methods, Temporal Difference (TD) learning, Q-Learning algorithm, SARSA (State- Action-Reward-State-Action)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Policy-Based and Actor-Critic Methods",
+      "hours": null,
+      "topics": [
+        "Policy gradient methods",
+        "REINFORCE algorithm",
+        "Actor-Critic architectures",
+        "Advantage Actor-Critic (A2C)"
+      ],
+      "raw_text": "Policy gradient methods, REINFORCE algorithm, Actor-Critic architectures, Advantage Actor-Critic (A2C)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Deep Reinforcement Learning Techniques",
+      "hours": null,
+      "topics": [
+        "Introduction to neural networks in RL",
+        "Deep Q-Networks (DQN)",
+        "Double DQN and Dueling DQN",
+        "Deep Deterministic Policy Gradient (DDPG)",
+        "Trust Region Policy Optimization (TRPO) and Proximal Policy Optimization (PPO)"
+      ],
+      "raw_text": "Introduction to neural networks in RL, Deep Q-Networks (DQN), Double DQN and Dueling DQN, Deep Deterministic Policy Gradient (DDPG), Trust Region Policy Optimization (TRPO) and Proximal Policy Optimization (PPO)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced Topics and Applications",
+      "hours": null,
+      "topics": [
+        "Multi-agent reinforcement learning",
+        "Hierarchical reinforcement learning",
+        "Meta-learning in RL",
+        "Real- world applications: robotics",
+        "game playing",
+        "finance",
+        "Ethical considerations and safety in RL"
+      ],
+      "raw_text": "Multi-agent reinforcement learning, Hierarchical reinforcement learning, Meta-learning in RL, Real- world applications: robotics, game playing, finance, Ethical considerations and safety in RL."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -104,6 +104,9 @@
       "raw_text": "Singly Linked Lists: representation in memory, algorithms of several operations: traversing, searching, insertion, deletion, reversal, ordering, etc. time and space complexity of these operations. Doubly Linked Lists: operations and algorithmic analysis"
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221031,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

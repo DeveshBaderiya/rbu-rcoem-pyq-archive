@@ -1,0 +1,93 @@
+{
+  "course_slug": "human-anatomy-and-physiology-for-engineers-ii",
+  "course_code": "24EE03TH0401",
+  "course_name": "Human Anatomy and Physiology for Engineers-II",
+  "source_file": "RBU_Biomedical_2024_25.docx.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "(06 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Respiratory System: Respiratory system Anatomy",
+        "Exchange of gases, Transport of Oxygen and Carbon dioxide",
+        "Control of respiration",
+        "Development and Aging of Respiration System"
+      ],
+      "raw_text": "Respiratory System: Respiratory system Anatomy; Exchange of gases, Transport of Oxygen and Carbon dioxide; Control of respiration; Development and Aging of Respiration System"
+    },
+    {
+      "unit_number": 2,
+      "title": "(08 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Cardiovascular System: Blood and its Property and Function",
+        "Anatomy of Heart",
+        "Cardiac Muscle tissue and conduction system",
+        "the cardiac cycle and output",
+        "structure and function of blood vessels",
+        "Capillary exchange",
+        "Hemodynamics",
+        "Circulatory route",
+        "Aging and development of cardiovascular system"
+      ],
+      "raw_text": "Cardiovascular System: Blood and its Property and Function; Anatomy of Heart; Cardiac Muscle tissue and conduction system; the cardiac cycle and output; structure and function of blood vessels; Capillary exchange; Hemodynamics; Circulatory route; Aging and development of cardiovascular system"
+    },
+    {
+      "unit_number": 3,
+      "title": "Nervous System: Overview of nervous system",
+      "hours": 8,
+      "topics": [
+        "Nervous System: Overview of nervous system",
+        "Generation and transmission of electrical signals in neurons",
+        "Anatomy and Physiology of Spinal Cord",
+        "Brain",
+        "Somatic and Autonomic nervous systems"
+      ],
+      "raw_text": "Nervous System: Overview of nervous system; Generation and transmission of electrical signals in neurons; Anatomy and Physiology of Spinal Cord; Brain; Somatic and Autonomic nervous systems"
+    },
+    {
+      "unit_number": 4,
+      "title": "Fluid, Electrolyte & Acid Base Homeostasis: Fluid compartment and Bala",
+      "hours": 4,
+      "topics": [
+        "Fluid, Electrolyte & Acid Base Homeostasis: Fluid compartment and Balance",
+        "Electrolyte in Body Fluids",
+        "Acid Base balance",
+        "Aging"
+      ],
+      "raw_text": "Fluid, Electrolyte & Acid Base Homeostasis: Fluid compartment and Balance; Electrolyte in Body Fluids; Acid Base balance; Aging."
+    },
+    {
+      "unit_number": 5,
+      "title": "The Lymphatic and Immune system: Structure and Function of Lymphatic s",
+      "hours": 5,
+      "topics": [
+        "The Lymphatic and Immune system: Structure and Function of Lymphatic system",
+        "Innate and Adaptive Immunity",
+        "Ceel and Antibody Mediated Immunity",
+        "Self recognition and Self Tolerance",
+        "Aging and stress on Immunity"
+      ],
+      "raw_text": "The Lymphatic and Immune system: Structure and Function of Lymphatic system; Innate and Adaptive Immunity; Ceel and Antibody Mediated Immunity; Self recognition and Self Tolerance; Aging and stress on Immunity"
+    },
+    {
+      "unit_number": 6,
+      "title": "(05 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Reproductive system: Male and Female Reproductive system",
+        "The Female reproduction cycle",
+        "Development and Aging of reproductive systems"
+      ],
+      "raw_text": "Reproductive system: Male and Female Reproductive system; The Female reproduction cycle; Development and Aging of reproductive systems."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20261214,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

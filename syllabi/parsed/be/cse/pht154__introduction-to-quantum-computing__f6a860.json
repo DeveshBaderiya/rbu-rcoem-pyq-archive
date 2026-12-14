@@ -100,6 +100,9 @@
       "raw_text": "Deutsch\u2019s algorithm, The Deutsch-Jozsa algorithm, Simon\u2019s periodicity algorithm, Grover\u2019s search algorithm, Shor\u2019s factoring algorithm, Quantum Fourier Transform"
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221102,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

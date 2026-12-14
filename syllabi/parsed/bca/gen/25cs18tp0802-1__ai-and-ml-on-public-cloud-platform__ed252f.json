@@ -79,6 +79,9 @@
       "raw_text": "Deploying trained models on cloud endpoints, REST API generation and integration, Monitoring predictions and evaluating performance metrics, AutoML services and low-code ML workflows, Ethical AI and Case Studies: Ethics in AI: Bias, fairness and transparency, Data privacy, security and responsible AI, Case studies: AI/ML in healthcare, e-commerce, agriculture, education"
     }
   ],
+  "scheme_year": 2029,
+  "source_date": 20251108,
+  "is_latest": true,
   "program": "BCA",
   "program_slug": "bca",
   "department": "General",

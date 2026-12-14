@@ -1,0 +1,49 @@
+{
+  "course_slug": "art-of-indian-traditional-cuisine",
+  "course_code": "CHP0001-31",
+  "course_name": "Art of Indian traditional cuisine",
+  "source_file": "CSE-CYSE-PROGRAMME-SCHEME-SYLLABI-2023-24-NEP-1_6.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Indian Regional foods and snacks - factors effecting eating habits",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Indian gravies \u2013 ingredients, their importance",
+      "hours": null,
+      "topics": [
+        "Indian gravies \u2013 ingredients, their importance"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Indian Sweets - ingredients, their importance",
+      "hours": null,
+      "topics": [
+        "Indian Sweets - ingredients, their importance"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Presentation of Indian Meals, Menu Planning, Food",
+      "hours": null,
+      "topics": [
+        "Costing Module 5: Food Preservatives and Safety"
+      ],
+      "raw_text": "Costing Module 5: Food Preservatives and Safety"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250702,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

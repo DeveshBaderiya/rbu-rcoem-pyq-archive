@@ -94,6 +94,9 @@
       "raw_text": "Authentication layered architecture- Physical layer authentication, Network layer authentication, data processing layer authentication, application layer authentication, IoT node authentication-introduction, architecture, Phases-System setup phase by gateway node, sensors and user registrations, key exchange phase, login phase and authentication, password update phase, device adding phase, Cloud services and IoT \u2013 offerings related to IoT from cloud service providers \u2013 Cloud IoT security controls \u2013 An enterprise IoT cloud security architecture \u2013 New directions in cloud enabled IoT computing"
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221102,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

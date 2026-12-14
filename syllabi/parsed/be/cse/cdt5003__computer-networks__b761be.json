@@ -21,6 +21,9 @@
       "raw_text": "Network security principles and threats, Cryptographic techniques (symmetric/asymmetric encryption), SSL/TLS protocols. UNIT \u2013 V Firewalls, VPNs, and IPS/IDS (Intrusion Detection and Prevention Systems), Bluetooth. Load Balancing Optimization using AI/ML, AI-based Threat Hunting in Network Security."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250618,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

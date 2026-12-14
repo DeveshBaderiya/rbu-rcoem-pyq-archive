@@ -79,6 +79,9 @@
       "raw_text": "of classes and object\u2019s state, Reference control between objects, Behavioral Pattern types: Observer, Mediator, Memento, Interpreter, Comparative study of Behavioral patterns, and implementations based on real life applications."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

@@ -1,0 +1,24 @@
+{
+  "course_slug": "cmos-digital-circuit-design",
+  "course_code": "24EE01TH0201",
+  "course_name": "CMOS Digital Circuit Design",
+  "source_file": "RBU_ECS_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 6,
+      "title": "Clocking Strategies, CMOS Sub-system design: SRAM, DRAM",
+      "hours": 6,
+      "topics": [
+        "Clocking Strategies, CMOS Sub-system design: SRAM, DRAM"
+      ],
+      "raw_text": "Clocking Strategies, CMOS Sub-system design: SRAM, DRAM."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250718,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

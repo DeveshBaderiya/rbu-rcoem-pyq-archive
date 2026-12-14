@@ -94,6 +94,9 @@
       "raw_text": "Introduction, Methods or robot programming, Lead-through programming, Textual or computer like programming, Off-line programming, defining a robot program, Method of defining position in space, Motion interpolation, Basic programming commands in work cell control (wait, signal and delay commands), Branching, Robot programming languages/textual programming, First generation languages, Second generation languages, Future generation languages, Structure of robot language, VAL programming."
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20240704,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "RAI",

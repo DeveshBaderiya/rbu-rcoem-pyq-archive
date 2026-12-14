@@ -84,6 +84,9 @@
       "raw_text": "Introduction to containers: Docker basics, Containerizing cloud applications, Basics of Kubernetes and cloud container orchestration, Microservices architecture, CI/CD and DevOps on Cloud: DevOps lifecycle overview, Continuous Integration with GitHub Actions / AWS CodePipeline / Azure DevOps, Deployment automation and version control, Monitoring and logging cloud apps."
     }
   ],
+  "scheme_year": 2029,
+  "source_date": 20251108,
+  "is_latest": true,
   "program": "BCA",
   "program_slug": "bca",
   "department": "General",

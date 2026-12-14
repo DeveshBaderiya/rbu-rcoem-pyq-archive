@@ -108,6 +108,9 @@
       "raw_text": "In the final unit, students are introduced to the use of Python libraries such as math, random, and datetime, followed by a basic introduction to numpy and pandas for simple data handling tasks. The unit concludes with 54 of 65 the development of mini projects where students apply the knowledge and skills gained from previous units to design, implement, and demonstrate complete Python applications. Semester III"
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20240704,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "RAI",

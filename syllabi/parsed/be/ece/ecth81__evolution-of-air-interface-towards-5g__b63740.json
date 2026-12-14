@@ -59,6 +59,9 @@
       "raw_text": "MIMO in LTE \u2013 Single-user MIMO \u2013 Multi-user MIMO \u2013 Capacity of Massive MIMO \u2013 Pilot Design of Massive MIMO \u2013 Resource Allocation and Transceiver Algorithms for Massive MIMO \u2013 Fundamentals of Baseband and RF Implementation in Massive MIMO \u2013 Channel Models"
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221031,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

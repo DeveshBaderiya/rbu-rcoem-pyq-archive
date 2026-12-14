@@ -95,6 +95,9 @@
       "raw_text": "Introduction to IoT, IoT Architecture, Flawed IoT Devices, Security Requirements for IoT, IoT Threats & Attacks - Physical & Logical, IoT Security Framework, Secure IoT Design Part 2: Mobile Network & Device Security Introduction to Mobile Networks, Mobile Communication Security Challenges - Android, iOS, Windows, Mobile Device Security Models - Android, iOS, Windows, BYOD Security, Mobile Wireless Attacks & Remediation, Mobile Device Fingerprinting, Mobile Malware & Application-Based Threats."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250702,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

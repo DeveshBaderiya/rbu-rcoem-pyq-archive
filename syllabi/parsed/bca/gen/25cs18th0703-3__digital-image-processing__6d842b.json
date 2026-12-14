@@ -63,6 +63,9 @@
       "raw_text": "Basic global thresholding; Region based segmentation,region growing, region splitting and merging. Representation and Description - Representation Schemes like Chain Coding"
     }
   ],
+  "scheme_year": 2029,
+  "source_date": 20251108,
+  "is_latest": true,
   "program": "BCA",
   "program_slug": "bca",
   "department": "General",

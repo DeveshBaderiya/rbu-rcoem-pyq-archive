@@ -71,6 +71,9 @@
       "raw_text": "gravure, screen printing, multilayer patterning, and film characterization techniques, design rule considerations Module-5 Contacts and Interfaces: Schottky contacts, Ohmic contact, relevant defects, carrier recombination, conducting polymers, Carbon-based electronics, effect of applied mechanical strain Module 6: Applications of Flexible devices and sensors: Thin Film Transistors: device structure and performance, electrical characterization methods for rigid and flexible devices, Displays, Organic sensors and arrays, memory devices, MEMS devices, lab-on-a-chip devices, photovoltaic, wearable sensors, Body/textile antennas, Energy Harvesting devices"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": true,
   "program": "M. TECH",
   "program_slug": "mtech",
   "department": "VLSI Design",

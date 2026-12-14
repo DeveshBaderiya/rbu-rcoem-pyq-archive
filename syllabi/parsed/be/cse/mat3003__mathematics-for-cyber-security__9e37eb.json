@@ -62,6 +62,9 @@
       "raw_text": "Discrete Logarithms and the Discrete Log Problem, Pollard\u2019s \u03c1-Algorithm, Primality Testing- Sieving Methods, Fermat\u2019s Primality Testing, and Probabilistic Primality Testing."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250702,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

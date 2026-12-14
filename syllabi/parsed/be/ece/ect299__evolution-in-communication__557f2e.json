@@ -102,6 +102,9 @@
       "raw_text": "Cellular concepts- Cell structure, frequency reuse, cell splitting, channel assignment, handoff, interference, capacity, power control; Signal propagation-Propagation mechanism- reflection, refraction, diffraction and scattering, large scale signal propagation. Antennas for mobile terminal- monopole antennas, base station antennas and arrays."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221031,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

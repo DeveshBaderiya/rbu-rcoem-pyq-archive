@@ -1,0 +1,114 @@
+{
+  "course_slug": "discrete-mathematics",
+  "course_code": "ECST206",
+  "course_name": "Discrete Mathematics",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Mathematical Logic",
+      "hours": 6,
+      "topics": [
+        "Statement and notations",
+        "connectives",
+        "Negation",
+        "conjunction",
+        "disjunction",
+        "conditional & bi- conditional",
+        "statement formulas & truth tables",
+        "Tautologies, equivalence of formulas, Duality law, Tautological implications"
+      ],
+      "raw_text": "Statement and notations, connectives, Negation, conjunction, disjunction, conditional & bi- conditional, statement formulas & truth tables. Tautologies, equivalence of formulas, Duality law, Tautological implications."
+    },
+    {
+      "unit_number": 2,
+      "title": "Modular Arithmetic",
+      "hours": 6,
+      "topics": [
+        "Modular Arithmetic",
+        "Euclid\u2019s Algorithm",
+        "Primes",
+        "Fermat\u2019s Algorithm",
+        "Euler\u2019s Theorem",
+        "Diophantine equations",
+        "Linear Congruences",
+        "Chinese Remainder Theorem",
+        "Application to Cryptography"
+      ],
+      "raw_text": "Modular Arithmetic, Euclid\u2019s Algorithm, Primes, Fermat\u2019s Algorithm, Euler\u2019s Theorem, Diophantine equations, Linear Congruences, Chinese Remainder Theorem, Application to Cryptography."
+    },
+    {
+      "unit_number": 3,
+      "title": "Graph Theory",
+      "hours": 6,
+      "topics": [
+        "Graphs and their properties",
+        "Degree",
+        "Connectivity",
+        "Path",
+        "Cycle",
+        "Sub-Graph",
+        "Isomorphism",
+        "Eulerian and Hamiltonian Walks",
+        "Graph Colouring",
+        "Colouring maps and Planar Graphs",
+        "Perfect Graph"
+      ],
+      "raw_text": "Graphs and their properties, Degree, Connectivity, Path, Cycle, Sub-Graph, Isomorphism, Eulerian and Hamiltonian Walks, Graph Colouring, Colouring maps and Planar Graphs, Perfect Graph."
+    },
+    {
+      "unit_number": 4,
+      "title": "Combinatorics",
+      "hours": 6,
+      "topics": [
+        "Addition and multiplication rules in combinatorics",
+        "Linear and circular permutation",
+        "Combination",
+        "Inclusion and Exclusion Principle",
+        "recurrence relations",
+        "generating function",
+        "examples using ordinary power series and exponential generating functions"
+      ],
+      "raw_text": "Addition and multiplication rules in combinatorics, Linear and circular permutation, Combination, Inclusion and Exclusion Principle, recurrence relations, generating function, examples using ordinary power series and exponential generating functions."
+    },
+    {
+      "unit_number": 5,
+      "title": "Lattice Theory",
+      "hours": 6,
+      "topics": [
+        "Lattices as partially ordered set",
+        "Definitions and Examples",
+        "some properties of Lattices",
+        "Lattices as algebraic system",
+        "sub lattices",
+        "direct product",
+        "homomorphism",
+        "some special Lattices"
+      ],
+      "raw_text": "Lattices as partially ordered set, Definitions and Examples, some properties of Lattices, Lattices as algebraic system, sub lattices, direct product, homomorphism, some special Lattices."
+    },
+    {
+      "unit_number": 6,
+      "title": "Groups and Fields",
+      "hours": 6,
+      "topics": [
+        "Group definitions and examples",
+        "cyclic group",
+        "permutation groups",
+        "subgroups and homomorphism",
+        "co-sets",
+        "Lagrange's theorem",
+        "Finite field",
+        "Galois field"
+      ],
+      "raw_text": "Group definitions and examples, cyclic group, permutation groups, subgroups and homomorphism, co-sets, Lagrange's theorem, Finite field, Galois field."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

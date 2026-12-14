@@ -1,0 +1,84 @@
+{
+  "course_slug": "customer-relationship-management",
+  "course_code": "ITT5004-01",
+  "course_name": "Customer Relationship Management",
+  "source_file": "IT-Teaching-Scheme-Syllabus_2023-24_NEP-V-VI.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to CRM, Identity Confirmation: CRM functionalities, Products of Salesforce, Sales",
+      "hours": null,
+      "topics": [
+        "Architecture, Accounts, Contacts, Leads, Cases"
+      ],
+      "raw_text": "Architecture, Accounts, Contacts, Leads, Cases."
+    },
+    {
+      "unit_number": 2,
+      "title": "Customization: Create Custom Profiles and Users, Custom Objects & Custom Fields & Custom Tabs",
+      "hours": null,
+      "topics": [
+        "Customizing Relationships",
+        "Formula fields and Rollup summary fields",
+        "Define Dependent Picklists",
+        "customize Layouts",
+        "Records Types",
+        "Customize Standards related lists",
+        "Learn About Record Types & Business Processes",
+        "Use Field Level Security"
+      ],
+      "raw_text": "Customizing Relationships, Formula fields and Rollup summary fields, Define Dependent Picklists, customize Layouts, Records Types, Customize Standards related lists, Learn About Record Types & Business Processes, Use Field Level Security."
+    },
+    {
+      "unit_number": 3,
+      "title": "Security and Access: Set Organization-Wide Defaults, Role Hierarchy, Public Groups, Queues",
+      "hours": null,
+      "topics": [
+        "Permission Sets Sharing Rules",
+        "Workflow: Define Workflow",
+        "Set up workflow rules",
+        "Setup workflow tasks & Email Alerts & Field Updates",
+        "Time dependant workflows"
+      ],
+      "raw_text": "Permission Sets Sharing Rules, Workflow: Define Workflow, Set up workflow rules, Setup workflow tasks & Email Alerts & Field Updates, Time dependant workflows."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Apex: Data Types, Use DML Statements, Retrieving records from database: sObject",
+      "hours": null,
+      "topics": [
+        "Relationships",
+        "SOQL",
+        "SOSL",
+        "Apex Sharing",
+        "Sample programs using the above concepts Collections: Types of Collections",
+        "Creating an Apex Class",
+        "Calling a Class Method",
+        "Alternative Apex Class Creation",
+        "Trigger: Syntax",
+        "Events",
+        "Context Variables",
+        "Bulk Triggers",
+        "Sample Programs using above concepts"
+      ],
+      "raw_text": "Relationships, SOQL, SOSL, Apex Sharing, Sample programs using the above concepts Collections: Types of Collections, Creating an Apex Class, Calling a Class Method, Alternative Apex Class Creation, Trigger: Syntax, Events, Context Variables, Bulk Triggers, Sample Programs using above concepts."
+    },
+    {
+      "unit_number": 5,
+      "title": "Testing in Apex: Annotations, Testing Examples, Batch Apex and Debugging Apex: By using",
+      "hours": null,
+      "topics": [
+        "Changes Sets, By using Force.com IDE tool, By using Force.com Migration tool kit",
+        "Sample programs using the above concept"
+      ],
+      "raw_text": "Changes Sets, By using Force.com IDE tool, By using Force.com Migration tool kit. Sample programs using the above concept."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250708,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

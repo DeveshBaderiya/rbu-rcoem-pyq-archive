@@ -80,6 +80,9 @@
       "raw_text": "\u2022 Automate tasks using Azure Automation (Runbooks) \u2022 Use PowerShell and CLI scripts for VM and storage tasks \u2022 Cost management: Budgets, alerts, recommendations \u2022 Performance tuning and rightsizing \u2022 AZ-104 exam structure, domains, and sample questions \u2022 Final project: Deploy and administer a secure and monitored Azure infrastructure Suggested Lab Exercises \u2022 Create resource groups, VMs, and storage accounts \u2022 Configure RBAC and test access restrictions \u2022 Setup backup and disaster recovery for critical resources \u2022 Automate patch management using Azure Automation \u2022 Monitor VMs and trigger alerts on threshold breaches"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

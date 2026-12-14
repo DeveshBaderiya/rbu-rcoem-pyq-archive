@@ -72,6 +72,9 @@
       "raw_text": "Concept of sniffing, Types of sniffing, Types of sniffing attacks IDS & Firewall: Intrusion Detection System (IDS), Types of Intrusion Detection Systems, Introduction to Firewalls, Types of Firewalls, Introduction to Honeypots, Case studies: various attacks scenarios and their remedies."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

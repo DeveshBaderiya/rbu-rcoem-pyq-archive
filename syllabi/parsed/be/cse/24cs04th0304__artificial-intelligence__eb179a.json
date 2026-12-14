@@ -64,6 +64,9 @@
       "raw_text": "Semantics of FOL, Inference in FOL: Unification Algorithm, Resolution, Forward Chaining, Backward Chaining. Probability and Bayes\u2019 Theorem, Statistical reasoning: Bayesian networks, Bayes optimal classifier, Na\u00efve bayes algorithm, Introduction to expert system."
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

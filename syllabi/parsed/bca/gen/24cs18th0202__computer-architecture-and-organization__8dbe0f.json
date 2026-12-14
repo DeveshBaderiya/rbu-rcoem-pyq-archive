@@ -79,6 +79,9 @@
       "raw_text": "speedup, Introduction of Parallel Computing: SISD, MISD, SIMD, MIMD. Introduction to Higher-order Processor."
     }
   ],
+  "scheme_year": 2028,
+  "source_date": 20250707,
+  "is_latest": false,
   "program": "BCA",
   "program_slug": "bca",
   "department": "General",

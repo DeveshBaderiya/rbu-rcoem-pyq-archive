@@ -46,6 +46,9 @@
       "raw_text": "Algorithms, Finding roots of equations, example programs (no formal definition required). File handling Streams in C, Types of Files, File Input/ Output Operations: Modes of file opening, Reading, writing and closing the file."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250708,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ME",

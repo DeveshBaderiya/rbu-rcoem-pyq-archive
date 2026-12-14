@@ -1,0 +1,111 @@
+{
+  "course_slug": "estimating-and-costing",
+  "course_code": "CET355",
+  "course_name": "Estimating and Costing",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Definition and Purpose of estimate",
+      "hours": null,
+      "topics": [
+        "Definition and Purpose of estimate",
+        "Mode and Unit of measurement of various items as per IS1200",
+        "Work charge establishment",
+        "Contingencies",
+        "PWD as construction agency",
+        "Technical sanction",
+        "Administrative approval",
+        "Price escalation",
+        "Current schedule of rates . \uf06c Types of estimate",
+        "Objective",
+        "use and methods of approximate estimate",
+        "Estimate of earthwork of road & canal. \uf06c Detailed estimate of RCC members with detailed calculation of reinforcement and bar bending Schedule"
+      ],
+      "raw_text": "Definition and Purpose of estimate, Mode and Unit of measurement of various items as per IS1200 , Work charge establishment, Contingencies, PWD as construction agency, Technical sanction, Administrative approval, Price escalation, Current schedule of rates . \uf06c Types of estimate, Objective, use and methods of approximate estimate, Estimate of earthwork of road & canal. \uf06c Detailed estimate of RCC members with detailed calculation of reinforcement and bar bending Schedule."
+    },
+    {
+      "unit_number": 2,
+      "title": "Methods of detailed estimateDetailed estimate of building for RCC fram",
+      "hours": null,
+      "topics": [
+        "Methods of detailed estimateDetailed estimate of building for RCC framedtructure"
+      ],
+      "raw_text": "Methods of detailed estimateDetailed estimate of building for RCC framedtructure."
+    },
+    {
+      "unit_number": 3,
+      "title": "Contract",
+      "hours": null,
+      "topics": [
+        "Contract",
+        "Contract documents",
+        "essentials of contract",
+        "major conditions of contract & clauses",
+        "Types of contract with advantage & disadvantage and its suitability",
+        "Earnest money and Securityeposit. 91 Programme Scheme & Syllabi \uf06c Tender notice",
+        "Tender documents",
+        "Types of tender",
+        "Acceptance and rejection of tender",
+        "unbalanced tender",
+        "Pre-qualification & Post qualification of contractor",
+        "Drafting of short tender notice",
+        "Liquidated damage,rbitration"
+      ],
+      "raw_text": "Contract, Contract documents, essentials of contract, major conditions of contract & clauses, Types of contract with advantage & disadvantage and its suitability, Earnest money and Securityeposit. 91 Programme Scheme & Syllabi B. Tech. (Civil Engineering) \uf06c Tender notice, Tender documents, Types of tender, Acceptance and rejection of tender, unbalanced tender, Pre-qualification & Post qualification of contractor, Drafting of short tender notice, Liquidated damage,rbitration."
+    },
+    {
+      "unit_number": 4,
+      "title": "Specification definition",
+      "hours": null,
+      "topics": [
+        "Specification definition",
+        "Objectives",
+        "Principles of writing specification",
+        "Sources of information",
+        "Types of specifications",
+        "developing and drafting of details specifications of important items of building and roadorks. \uf06c Rate Analysis: Definition",
+        "Purpose",
+        "factors affecting",
+        "Task works per day",
+        "Rate analysis of important items of work",
+        "Comparison of analyzed rates with CSRates"
+      ],
+      "raw_text": "Specification definition, Objectives, Principles of writing specification, Sources of information, Types of specifications, developing and drafting of details specifications of important items of building and roadorks. \uf06c Rate Analysis: Definition, Purpose, factors affecting, Task works per day, Rate analysis of important items of work. Comparison of analyzed rates with CSRates."
+    },
+    {
+      "unit_number": 5,
+      "title": "Valuation: Purpose",
+      "hours": null,
+      "topics": [
+        "Valuation: Purpose",
+        "Factor affecting",
+        "Cost",
+        "price & value",
+        "Definition of various values used",
+        "Freehold & lease hold property",
+        "Methods of valuation of property",
+        "valuation of residential building \uf06c Outgoing",
+        "gross income",
+        "net income",
+        "sinking fund",
+        "rent fixation",
+        "obsolescence",
+        "depreciation and its methods .capitalized value",
+        "yearurchase",
+        "NOTE : Questions based on unit I and unit II are compulsory and set for 15 marks each",
+        "Remaining three questions set on units III",
+        "IV and V with internal choice for 10 marks each",
+        "Duration of question paper is 4 hours"
+      ],
+      "raw_text": "Valuation: Purpose, Factor affecting, Cost, price & value, Definition of various values used, Freehold & lease hold property, Methods of valuation of property, valuation of residential building \uf06c Outgoing, gross income, net income, sinking fund, rent fixation, obsolescence, depreciation and its methods .capitalized value , yearurchase. NOTE : Questions based on unit I and unit II are compulsory and set for 15 marks each. Remaining three questions set on units III, IV and V with internal choice for 10 marks each. Duration of question paper is 4 hours."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

@@ -78,6 +78,9 @@
       "raw_text": "\u2022 Monitoring and troubleshooting migrated workloads \u2022 Cost optimization using cloud-native tools \u2022 Security compliance and access management post-migration \u2022 Backup, DR, and business continuity planning \u2022 Final Project: Complete migration of a small IT workload with documentation Suggested Lab Exercises \u2022 Use Azure Migrate to assess and migrate a virtual machine \u2022 Migrate MySQL database to Amazon RDS using AWS DMS \u2022 Perform data migration using GCP Migrate for Compute Engine \u2022 Create a rollback plan and simulate a failed migration \u2022 Monitor a migrated workload and optimize cost/security settings"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

@@ -100,6 +100,9 @@
       "raw_text": "Reinforcement Learning (RL): Basics of Reinforcement Learning, Markov Decision Process (MDP), Q-Learning and Deep Q-Networks, Applications of RL in Gaming and Robotics. Introduction to Natural Language Processing (NLP): NLP Overview and Applications. NLP Techniques and Applications: Sentiment Analysis using ML and Deep Learning. Text Generation using NLP Models (GPT, Transformers), Chatbots and Virtual Assistants."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250702,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

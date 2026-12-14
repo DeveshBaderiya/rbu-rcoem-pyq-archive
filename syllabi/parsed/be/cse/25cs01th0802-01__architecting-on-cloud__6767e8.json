@@ -73,6 +73,9 @@
       "raw_text": "\u2022AWS Pricing Calculator, Cost Explorer, Budgets, Trusted Advisor \u2022Infrastructure as Code using AWS CloudFormation, Terraform (optional) \u2022CI/CD pipelines with CodePipeline, CodeDeploy, and GitHub \u2022Final Project: Design, Document, and Deploy a Full Architecture Solution on AWS Lab Activities \u2022Configure IAM roles and permissions for secure access \u2022Deploy EC2 with Auto Scaling and Elastic Load Balancer \u2022Set up VPC with public/private subnets, NAT Gateway, and security groups \u2022Monitor resources using CloudWatch alarms and dashboards \u2022Use CloudFormation templates to automate infrastructure deployment"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

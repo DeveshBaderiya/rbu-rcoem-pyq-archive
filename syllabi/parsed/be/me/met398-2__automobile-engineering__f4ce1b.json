@@ -1,0 +1,81 @@
+{
+  "course_slug": "automobile-engineering",
+  "course_code": "MET398-2",
+  "course_name": "Automobile Engineering",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Powertrain & Transmission Components: Engine types, Electronic Fuel Injection system, CRDI",
+      "hours": null,
+      "topics": [
+        "Clutch, Gearbox, driveline components, Differential"
+      ],
+      "raw_text": "Clutch, Gearbox, driveline components, Differential"
+    },
+    {
+      "unit_number": 2,
+      "title": "Running Gear and Controls: Tyres its types and application, Suspension system, Independent",
+      "hours": null,
+      "topics": [
+        "suspensions",
+        "shock absorbers",
+        "steering mechanism",
+        "power Steering brakes",
+        "drum and disc brakes",
+        "hydraulic and pneumatic brakes"
+      ],
+      "raw_text": "suspensions, shock absorbers, steering mechanism, power Steering brakes, drum and disc brakes, hydraulic and pneumatic brakes."
+    },
+    {
+      "unit_number": 3,
+      "title": "Electricals, Auto-mechatronics and Vehicle Safety: Starter Motor, Ignition system, Alternator, Active and",
+      "hours": null,
+      "topics": [
+        "Passive Safety",
+        "Airbags",
+        "Crumple Zone",
+        "Collision Avoidance",
+        "Adaptive Cruise Control",
+        "Intelligent Lighting etc. 88 Programme Scheme & Syllabi"
+      ],
+      "raw_text": "Passive Safety, Airbags, Crumple Zone, Collision Avoidance, Adaptive Cruise Control, Intelligent Lighting etc. 88 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Vehicle Emissions and Control Strategies: Causes and Methods to reduce vehicular pollution, after",
+      "hours": null,
+      "topics": [
+        "treatment devices, Catalytic Converter, EGR, SCR etc"
+      ],
+      "raw_text": "treatment devices, Catalytic Converter, EGR, SCR etc."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to Electric Vehicle: Need of EV and its types, EV configurations, factors affecting electric",
+      "hours": null,
+      "topics": [
+        "vehicle adoption",
+        "Policy, Business and Technology perspective of EV",
+        "Electric vehicle infrastructure, fast and slow charging"
+      ],
+      "raw_text": "vehicle adoption. Policy, Business and Technology perspective of EV. Electric vehicle infrastructure, fast and slow charging."
+    },
+    {
+      "unit_number": 6,
+      "title": "Electric Car Technology: Battery for EVs- types, chemistry, suitability. Motors for EVs, Fuel Cells",
+      "hours": null,
+      "topics": [
+        "Chargers, Converters"
+      ],
+      "raw_text": "Chargers, Converters."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,85 @@
+{
+  "course_slug": "creativity-innovation-and-design-thinking",
+  "course_code": "IDT151",
+  "course_name": "Creativity, Innovation & Design Thinking",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Making a case for creativity, Creative thinking as a skill, Valuing diversity",
+      "hours": null,
+      "topics": [
+        "in thinking: Thinking preferences, Creativity styles, Creativity in problem solving"
+      ],
+      "raw_text": "in thinking: Thinking preferences, Creativity styles, Creativity in problem solving"
+    },
+    {
+      "unit_number": 2,
+      "title": "Pattern Breaking: Thinking differently, Lateral thinking, Mind stimulation: games, brain",
+      "hours": null,
+      "topics": [
+        "twisters and puzzles",
+        "Idea-collection processes",
+        "Brainstorming/Brain-writing",
+        "The SCAMPER methods",
+        "Metaphoric thinking",
+        "Outrageous thinking",
+        "Mapping thoughts",
+        "Other (new approaches)"
+      ],
+      "raw_text": "twisters and puzzles, Idea-collection processes, Brainstorming/Brain-writing, The SCAMPER methods, Metaphoric thinking, Outrageous thinking, Mapping thoughts, Other (new approaches)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Using Math and Science, Systematic logical thinking, Using math concepts, Eight",
+      "hours": null,
+      "topics": [
+        "Dimensional (8D) Approach to Ideation: Uniqueness",
+        "Dimensionality",
+        "Directionality",
+        "Consolidation",
+        "Segmentation",
+        "Modification",
+        "Similarity",
+        "Experimentation"
+      ],
+      "raw_text": "Dimensional (8D) Approach to Ideation: Uniqueness, Dimensionality, Directionality, Consolidation, Segmentation, Modification, Similarity, Experimentation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Systematic Inventive Thinking: Systematic inventive thinking: The TRIZ methodology",
+      "hours": null,
+      "topics": [
+        "Decision and Evaluation: Focused thinking framework",
+        "Six thinking hats",
+        "Ethical considerations"
+      ],
+      "raw_text": "Decision and Evaluation: Focused thinking framework, Six thinking hats, Ethical considerations"
+    },
+    {
+      "unit_number": 5,
+      "title": "Design for Innovation: Introduction to design for interaction, nine lessons for innovation",
+      "hours": null,
+      "topics": [
+        "difference in creativity and innovation, Building blocks for innovation"
+      ],
+      "raw_text": "difference in creativity and innovation, Building blocks for innovation"
+    },
+    {
+      "unit_number": 6,
+      "title": "Intellectual Property: Introduction to intellectual property: Patents, Copyrights",
+      "hours": null,
+      "topics": [
+        "Trademarks, Trade Secret, Unfair Competition"
+      ],
+      "raw_text": "Trademarks, Trade Secret, Unfair Competition"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -102,6 +102,9 @@
       "raw_text": "Risk Response development and Risk Response Control, Risk Analysis, Agile risk management using Jira, Software Configuration Management, SCM Repository, SCM Process, Estimation, Software reengineering, Reverse engineering."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20221102,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

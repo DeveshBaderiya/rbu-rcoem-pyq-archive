@@ -71,6 +71,9 @@
       "raw_text": "software tools, Gene Prediction, NGS data analysis"
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250107,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

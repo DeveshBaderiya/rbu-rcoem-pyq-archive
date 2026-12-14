@@ -86,6 +86,9 @@
       "raw_text": "Inventory, Economic Lot Size Problem, Problem of EOQ without and with shortage(Purchase and Manufacturing Models) , Inventory Control with Price Breaks."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250725,
+  "is_latest": true,
   "program": "MCA",
   "program_slug": "mca",
   "department": "General",

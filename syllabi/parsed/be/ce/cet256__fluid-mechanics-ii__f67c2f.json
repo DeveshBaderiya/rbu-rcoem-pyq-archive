@@ -1,0 +1,97 @@
+{
+  "course_slug": "fluid-mechanics-ii",
+  "course_code": "CET256",
+  "course_name": "Fluid Mechanics II",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Flow through Pipes",
+      "hours": null,
+      "topics": [
+        "Hydraulically smooth and rough pipe",
+        "frictional resistance to flow",
+        "Darcy-Weisbach & Hazen- William equation, moody's diagram",
+        "Hydraulic gradient line and Total energy gradient line"
+      ],
+      "raw_text": "Hydraulically smooth and rough pipe; frictional resistance to flow; Darcy-Weisbach & Hazen- William equation, moody's diagram. Hydraulic gradient line and Total energy gradient line."
+    },
+    {
+      "unit_number": 2,
+      "title": "Pipes in series and parallel, branched pipe Water hammer pressure, three reservoir problem, flow",
+      "hours": null,
+      "topics": [
+        "through siphon",
+        "Concept of drag lift and its simple application"
+      ],
+      "raw_text": "through siphon; Concept of drag lift and its simple application."
+    },
+    {
+      "unit_number": 3,
+      "title": "Flow through Open Channel",
+      "hours": null,
+      "topics": [
+        "General : Introduction to open channel flow",
+        "Types of channel",
+        "Geometrical properties",
+        "Types of flow in open channel",
+        "Chezy's equation",
+        "Manning's equation",
+        "determination of discharge",
+        "normal depth",
+        "most economical channel section. 52 Programme Scheme & Syllabi"
+      ],
+      "raw_text": "General : Introduction to open channel flow; Types of channel , Geometrical properties, Types of flow in open channel, Chezy's equation; Manning's equation; determination of discharge; normal depth; most economical channel section. 52 Programme Scheme & Syllabi B. Tech. (Civil Engineering)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Uniform Flow : Basics.- continuity, energy and momentum equations, Characteristics of uniform flow",
+      "hours": null,
+      "topics": [
+        "computations of uniform flow",
+        "Non uniform flow (Critical Flow) : Basics and computations",
+        "Applications of specific energy concept",
+        "specific energy curve",
+        "gradual transition of channels",
+        "humps",
+        "width restrictions"
+      ],
+      "raw_text": "computations of uniform flow. Non uniform flow (Critical Flow) : Basics and computations; Applications of specific energy concept, specific energy curve, gradual transition of channels, humps, width restrictions."
+    },
+    {
+      "unit_number": 5,
+      "title": "Gradually Varied Flow (GVF): Introduction to GVF; Equation of gradually varied flow; analysis of GVF",
+      "hours": null,
+      "topics": [
+        "Classification and characteristics of surface profiles",
+        "Computations of water surface profile using direct step method",
+        "Rapidly Varied Flow (RVF)",
+        "theory and classification of hydraulic jump",
+        "Elements and characteristics of hydraulic jump in a rectangular channel",
+        "Length, height and application of hydraulic jump",
+        "Energy dissipation"
+      ],
+      "raw_text": "Classification and characteristics of surface profiles; Computations of water surface profile using direct step method. Rapidly Varied Flow (RVF):, theory and classification of hydraulic jump, Elements and characteristics of hydraulic jump in a rectangular channel. Length, height and application of hydraulic jump. Energy dissipation."
+    },
+    {
+      "unit_number": 6,
+      "title": "Dimensional analysis: Definition and use, fundamentals and derived dimensions, methods, application of methods",
+      "hours": null,
+      "topics": [
+        "to develop relationship in variables",
+        "Dimensionless numbers and its significance Theory of model : Similitude",
+        "geometric",
+        "kinematic and dynamic similarities",
+        "Reynolds and Froude number law its significance"
+      ],
+      "raw_text": "to develop relationship in variables. Dimensionless numbers and its significance Theory of model : Similitude, geometric, kinematic and dynamic similarities, Reynolds and Froude number law its significance."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

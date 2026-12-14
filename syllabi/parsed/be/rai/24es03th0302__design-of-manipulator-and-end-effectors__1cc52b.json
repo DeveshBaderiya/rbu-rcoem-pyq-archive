@@ -73,6 +73,9 @@
       "raw_text": "Force transmission and gripping forces, Structural requirements for gripper arms and fingers, Design of frames and holding mechanisms, Materials and topology selection for different end effectors, Case studies: vacuum grippers, magnetic grippers, parallel jaw gripper"
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20240704,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "RAI",

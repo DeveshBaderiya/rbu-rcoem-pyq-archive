@@ -124,6 +124,9 @@
       "raw_text": "Concept of File, Access methods, File types, File operations, Directory structure, File System structure Disk Management: Disk structure, Disk scheduling - FCFS, SSTF, SCAN, C-SCAN, LOOK, C- LOOK"
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250618,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

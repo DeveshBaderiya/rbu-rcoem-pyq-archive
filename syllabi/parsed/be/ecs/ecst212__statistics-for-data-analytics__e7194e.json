@@ -1,0 +1,79 @@
+{
+  "course_slug": "statistics-for-data-analytics",
+  "course_code": "ECST212",
+  "course_name": "Statistics for Data Analytics",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of Statistics",
+      "hours": 6,
+      "topics": [
+        "Introduction to Descriptive and Inferential Statistics",
+        "Measures of Central Tendency and Dispersion",
+        "Data Visualization Techniques"
+      ],
+      "raw_text": "Introduction to Descriptive and Inferential Statistics, Measures of Central Tendency and Dispersion, Data Visualization Techniques"
+    },
+    {
+      "unit_number": 2,
+      "title": "Distributions and Probability Theory",
+      "hours": 6,
+      "topics": [
+        "Probability theory and Probability Distributions, Sampling and Sampling Distributions"
+      ],
+      "raw_text": "Probability theory and Probability Distributions, Sampling and Sampling Distributions"
+    },
+    {
+      "unit_number": 3,
+      "title": "Exploratory Data Analysis (EDA)",
+      "hours": 7,
+      "topics": [
+        "Data Cleaning and Preprocessing",
+        "Exploratory Data Visualization",
+        "Outlier Detection and Handling",
+        "Correlation and Covariance Analysis",
+        "Feature Engineering Basics (with R Programming)"
+      ],
+      "raw_text": "Data Cleaning and Preprocessing, Exploratory Data Visualization, Outlier Detection and Handling, Correlation and Covariance Analysis, Feature Engineering Basics (with R Programming)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Statistical Inference",
+      "hours": 7,
+      "topics": [
+        "Hypothesis Testing (Parametric and Non-Parametric)",
+        "Confidence Intervals",
+        "Analysis of Variance (ANOVA)",
+        "Chi-Square Tests",
+        "Power Analysis and Sample Size Determination"
+      ],
+      "raw_text": "Hypothesis Testing (Parametric and Non-Parametric), Confidence Intervals, Analysis of Variance (ANOVA), Chi-Square Tests, Power Analysis and Sample Size Determination"
+    },
+    {
+      "unit_number": 5,
+      "title": "Queuing Theory",
+      "hours": 6,
+      "topics": [
+        "Structure of a queuing system \u2013 Operating characteristics of queuing system \u2013 Transient and steady states \u2013 Terminology of queuing systems \u2013 Arrival and service processes \u2013 Pure Birth-Death process Deterministic queuing models \u2013 M/M/1 Model of infinite queue \u2013 M/M/1 model of finite queue"
+      ],
+      "raw_text": "Structure of a queuing system \u2013 Operating characteristics of queuing system \u2013 Transient and steady states \u2013 Terminology of queuing systems \u2013 Arrival and service processes \u2013 Pure Birth-Death process Deterministic queuing models \u2013 M/M/1 Model of infinite queue \u2013 M/M/1 model of finite queue."
+    },
+    {
+      "unit_number": 6,
+      "title": "Advanced Topics in Statistics for Data Analytics",
+      "hours": 4,
+      "topics": [
+        "Predictive modeling in Data analytics, Case Studies and Real-world Applications"
+      ],
+      "raw_text": "Predictive modeling in Data analytics, Case Studies and Real-world Applications"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

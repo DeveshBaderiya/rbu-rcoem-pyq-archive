@@ -1,0 +1,71 @@
+{
+  "course_slug": "introduction-to-iot-system-design",
+  "course_code": "25EE01TH0305",
+  "course_name": "Introduction to IoT system Design",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-.docx.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Internet of Everything, IoT Reference Model, Different IoT models, Elements in IoT",
+      "hours": null,
+      "topics": [
+        "Infrastructure"
+      ],
+      "raw_text": "Infrastructure"
+    },
+    {
+      "unit_number": 2,
+      "title": "IoT Infrastructure Elements and their roles at Different Layer in IoT Reference Model, Devices/",
+      "hours": null,
+      "topics": [
+        "Function of elements in IoT Sensors",
+        "Controllers",
+        "Network",
+        "Cloud",
+        "User Applications and Data Analytics"
+      ],
+      "raw_text": "Function of elements in IoT Sensors, Controllers, Network, Cloud, User Applications and Data Analytics"
+    },
+    {
+      "unit_number": 3,
+      "title": "Logical Design using Python- Introduction, Installing Python, Python Data Types and Data",
+      "hours": null,
+      "topics": [
+        "structures",
+        "Control flow",
+        "Functions",
+        "Modules",
+        "File Handling",
+        "Operations",
+        "Classes",
+        "Python Packages of Interest for IoT"
+      ],
+      "raw_text": "structures, Control flow, Functions, Modules, File Handling, Operations, Classes, Python Packages of Interest for IoT."
+    },
+    {
+      "unit_number": 4,
+      "title": "Perception Layer, Network Layer, Application Layer Architecture in IoT system, Resources used at",
+      "hours": null,
+      "topics": [
+        "Perception Layer, Network Layer, Application Layer"
+      ],
+      "raw_text": "Perception Layer, Network Layer, Application Layer."
+    },
+    {
+      "unit_number": 5,
+      "title": "Use cases of IoT Systems builds across Raspberry Pi/ Arduino Uno/Nano IOT/ ESP32 / Node MCU/",
+      "hours": null,
+      "topics": [
+        "PI-PICO H/W variants etc"
+      ],
+      "raw_text": "PI-PICO H/W variants etc,"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20261214,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -84,6 +84,9 @@
       "raw_text": "Concept of Transaction, Serializability, locking protocols. Deadlock Detection and Recovery, Log based Recovery, Recovery with concurrent transactions. ."
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "MCA",
   "program_slug": "mca",
   "department": "General",

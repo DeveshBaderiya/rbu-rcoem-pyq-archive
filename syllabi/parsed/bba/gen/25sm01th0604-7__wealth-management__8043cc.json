@@ -75,6 +75,9 @@
       "raw_text": "Gain / Loss; Dividend Tax / Tax on Income Distributed by Mutual Funds, Securities Transaction Tax (STT). Capital Gains Taxation."
     }
   ],
+  "scheme_year": 2029,
+  "source_date": 20251101,
+  "is_latest": true,
   "program": "BBA",
   "program_slug": "bba",
   "department": "General",

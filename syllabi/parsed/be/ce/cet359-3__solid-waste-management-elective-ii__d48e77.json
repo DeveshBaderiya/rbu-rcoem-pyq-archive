@@ -1,0 +1,72 @@
+{
+  "course_slug": "solid-waste-management-elective-ii",
+  "course_code": "CET359-3",
+  "course_name": "Solid Waste Management (Elective II)",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to solid waste management: necessity, functional elements of solid waste management",
+      "hours": null,
+      "topics": [
+        "Organization structure",
+        "Impact of solid waste on environment",
+        "MSW rules 2016",
+        "Construction and demolition (C&D) waste management rule 2016",
+        "Swachh Bharat mission",
+        "PPP model"
+      ],
+      "raw_text": "Organization structure, Impact of solid waste on environment, MSW rules 2016, Construction and demolition (C&D) waste management rule 2016, Swachh Bharat mission, PPP model."
+    },
+    {
+      "unit_number": 2,
+      "title": "Characteristics of solid wastes : Classification, sources, composition, quantity, Factors affecting the quantity",
+      "hours": null,
+      "topics": [
+        "and per capita contribution of solid waste",
+        "Physical and chemical characteristics, sampling and analysis of solid waste"
+      ],
+      "raw_text": "and per capita contribution of solid waste. Physical and chemical characteristics, sampling and analysis of solid waste."
+    },
+    {
+      "unit_number": 3,
+      "title": "Segregation, Collection and transportation of solid waste : Segregation methods, methods of collection",
+      "hours": null,
+      "topics": [
+        "equipment's used for collection and transportation of solid waste",
+        "Transfer stations and its economic use",
+        "Estimation of truck capacity, vehicles routing"
+      ],
+      "raw_text": "equipment's used for collection and transportation of solid waste. Transfer stations and its economic use. Estimation of truck capacity, vehicles routing"
+    },
+    {
+      "unit_number": 4,
+      "title": "Solid waste processing : Methods of processing like Salvaging, pyrolysis, RDF, biogas recovery, choice",
+      "hours": null,
+      "topics": [
+        "of methods and merits and demerits of various processing methods"
+      ],
+      "raw_text": "of methods and merits and demerits of various processing methods."
+    },
+    {
+      "unit_number": 5,
+      "title": "Solid waste management : Composting, Principles, methods of composting, factors affecting",
+      "hours": null,
+      "topics": [
+        "composting",
+        "Design of composting pit, vermi composting",
+        "Sanitary land filling : Site requirement, methods, leachate management",
+        "Solid waste mining, design of landfills, bio-gas, bio-mining, fire hazards",
+        "Incineration : Principles, types, merits and demerits"
+      ],
+      "raw_text": "composting. Design of composting pit, vermi composting. Sanitary land filling : Site requirement, methods, leachate management. Solid waste mining, design of landfills, bio-gas, bio-mining, fire hazards. Incineration : Principles, types, merits and demerits."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

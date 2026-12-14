@@ -67,6 +67,9 @@
       "raw_text": "configurations and its application, Introduction to PLL and its application, Integrated Circuit Voltage Regulators, Serdes\u2013 serializer and deserializer, Double Data Rate \u2013 DDR, GDDR, HBM"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250805,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

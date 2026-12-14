@@ -1,0 +1,95 @@
+{
+  "course_slug": "computer-networks",
+  "course_code": "ECST307",
+  "course_name": "Computer Networks",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Computer Network, types of Networks, Concept of layered network",
+      "hours": null,
+      "topics": [
+        "architecture: OSI reference model",
+        "TCP/IP model and differences",
+        "introduction to circuit",
+        "packet and message switching",
+        "brief review on various types of transmission medium"
+      ],
+      "raw_text": "architecture: OSI reference model, TCP/IP model and differences, introduction to circuit, packet and message switching, brief review on various types of transmission medium."
+    },
+    {
+      "unit_number": 2,
+      "title": "Application layer: Standard and Nonstandard Application layer Protocols, Concept of",
+      "hours": null,
+      "topics": [
+        "Client server and peer-to-peer paradigm",
+        "Concepts of Application Programming interface",
+        "WWW and HTTP",
+        "FTP",
+        "Electronic mail",
+        "DNS",
+        "TELNET"
+      ],
+      "raw_text": "Client server and peer-to-peer paradigm, Concepts of Application Programming interface, WWW and HTTP, FTP, Electronic mail, DNS, TELNET"
+    },
+    {
+      "unit_number": 3,
+      "title": "Transport Layer Services, Transport layer protocols, UDP & TCP, Congestion control",
+      "hours": null,
+      "topics": [
+        "Transport Layer Services, Transport layer protocols, UDP & TCP, Congestion control"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Network layer Services, Performance of network layer, Network layer congestion",
+      "hours": null,
+      "topics": [
+        "Structure of router",
+        "Network layer protocols",
+        "IPv4 & IPv6 addresses",
+        "Forwarding of IP packets",
+        "Routing algorithms"
+      ],
+      "raw_text": "Structure of router, Network layer protocols, IPv4 & IPv6 addresses, Forwarding of IP packets, Routing algorithms"
+    },
+    {
+      "unit_number": 5,
+      "title": "Data link Control and protocols, Multiple access protocols, Link layer addressing, Wired",
+      "hours": null,
+      "topics": [
+        "LAN",
+        "Point to Point network",
+        "SONET",
+        "Switched ATM",
+        "Connecting Devices",
+        "overview of Wireless LAN"
+      ],
+      "raw_text": "LAN, Point to Point network, SONET, Switched ATM, Connecting Devices, overview of Wireless LAN"
+    },
+    {
+      "unit_number": 6,
+      "title": "Principles of cryptography, security and cryptography algorithms, authentication, key",
+      "hours": null,
+      "topics": [
+        "distribution and certification",
+        "symmetric key algorithm",
+        "public key algorithm",
+        "digital signature",
+        "management of public keys",
+        "communication security",
+        "email security",
+        "recent trends in networking: Software defined network"
+      ],
+      "raw_text": "distribution and certification, symmetric key algorithm, public key algorithm, digital signature, management of public keys, communication security, email security, recent trends in networking: Software defined network."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -75,6 +75,9 @@
       "raw_text": "differences, Ports and sockets (basic idea), Application layer protocols: DNS, FTP, HTTP, SMTP."
     }
   ],
+  "scheme_year": 2028,
+  "source_date": 20250707,
+  "is_latest": false,
   "program": "BCA",
   "program_slug": "bca",
   "department": "General",

@@ -1,0 +1,85 @@
+{
+  "course_slug": "safety-and-hazard-analysis",
+  "course_code": "MET399-2",
+  "course_name": "Safety and Hazard Analysis",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to safety, safety terms : definitions, accident, safety, hazard, safe, safety devices, safety",
+      "hours": null,
+      "topics": [
+        "guard, security, precaution, caution, appliance, slip, trip, fall",
+        "Ladders and scaffolding",
+        "Unsafe acts, reason for accidents, OSHA & WHO norms",
+        "Safe material handling and storage"
+      ],
+      "raw_text": "guard, security, precaution, caution, appliance, slip, trip, fall. Ladders and scaffolding. Unsafe acts, reason for accidents, OSHA & WHO norms. Safe material handling and storage."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to fire safety, Fire classes, Fire triangle, Fire extinguishers, Fire hazard and analysis",
+      "hours": null,
+      "topics": [
+        "prevention of fire",
+        "Fire protection and loss prevention, steps after occurrence of fire",
+        "Portable fire extinguishers",
+        "Fire detection, fire alarm and fire fighting systems",
+        "Safety sign boards"
+      ],
+      "raw_text": "prevention of fire. Fire protection and loss prevention, steps after occurrence of fire. Portable fire extinguishers. Fire detection, fire alarm and fire fighting systems. Safety sign boards."
+    },
+    {
+      "unit_number": 3,
+      "title": "Mechanical safety, Personal protective equipments, safety guards, SOP and safety rules to follow while",
+      "hours": null,
+      "topics": [
+        "working on Mechanical Machine Tools, Fabrication and forming equipments",
+        "Safety while handling materials and material handling devices",
+        "Introduction to chemical hazard and safety practices"
+      ],
+      "raw_text": "working on Mechanical Machine Tools, Fabrication and forming equipments. Safety while handling materials and material handling devices. Introduction to chemical hazard and safety practices."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to electrical safety, effect of electric current on human body, Electric hazards, causes and",
+      "hours": null,
+      "topics": [
+        "prevention of electrical accidents",
+        "Electric shock and safety precautions 137 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "prevention of electrical accidents, Electric shock and safety precautions 137 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 5,
+      "title": "Importance of Safety Education and Training, Identification of training needs, Training methods, Role",
+      "hours": null,
+      "topics": [
+        "of government agencies",
+        "Needs of creating awareness",
+        "safety displays",
+        "safety pledge",
+        "safety incentive scheme and safety campaign"
+      ],
+      "raw_text": "of government agencies. Needs of creating awareness, safety displays, safety pledge, safety incentive scheme and safety campaign."
+    },
+    {
+      "unit_number": 6,
+      "title": "Components of Safety Audit, types of audit, audit methodology, check list \u2013 identification of unsafe acts",
+      "hours": null,
+      "topics": [
+        "of workers and unsafe conditions on the shop floor",
+        "Case studies related to safety practices in industrial/commercial establishments"
+      ],
+      "raw_text": "of workers and unsafe conditions on the shop floor. Case studies related to safety practices in industrial/commercial establishments."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

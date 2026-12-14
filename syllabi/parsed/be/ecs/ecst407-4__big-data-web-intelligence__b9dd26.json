@@ -1,0 +1,75 @@
+{
+  "course_slug": "big-data-web-intelligence",
+  "course_code": "ECST407-4",
+  "course_name": "Big Data Web Intelligence",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Big Data Service",
+      "hours": 7,
+      "topics": [
+        "Introduction to Hadoop environment for building secure and scalable data lakes",
+        "HDFS (Hadoop Distributed File System) and other Hadoop components like Hive",
+        "HBase",
+        "Spark",
+        "and Oozie"
+      ],
+      "raw_text": "Introduction to Hadoop environment for building secure and scalable data lakes, HDFS (Hadoop Distributed File System) and other Hadoop components like Hive, HBase, Spark, and Oozie"
+    },
+    {
+      "unit_number": 2,
+      "title": "Integration of Cloud Infrastructure services for storage and compute",
+      "hours": 7,
+      "topics": [
+        "Storing and processing various data formats and types",
+        "Building data pipelines for ETL (Extract, Transform, Load) processes",
+        "Running analytics workloads on large datasets"
+      ],
+      "raw_text": "Storing and processing various data formats and types, Building data pipelines for ETL (Extract, Transform, Load) processes, Running analytics workloads on large datasets."
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Intelligence Platform",
+      "hours": 7,
+      "topics": [
+        "Connections to various data sources",
+        "including Oracle Fusion applications",
+        "databases",
+        "and cloud services. data transformation and cleansing",
+        "Supports open formats like Delta Lake",
+        "Parquet",
+        "Iceberg",
+        "and Hudi",
+        "Integration with Oracle Autonomous Data Warehouse and Oracle Analytics Cloud"
+      ],
+      "raw_text": "Connections to various data sources, including Oracle Fusion applications, databases, and cloud services. data transformation and cleansing, Supports open formats like Delta Lake, Parquet, Iceberg, and Hudi. Integration with Oracle Autonomous Data Warehouse and Oracle Analytics Cloud."
+    },
+    {
+      "unit_number": 4,
+      "title": "Oracle Analytics Cloud",
+      "hours": 8,
+      "topics": [
+        "Visual analytics",
+        "self-service discovery",
+        "and enterprise analytics",
+        "data exploration and self-service analytics"
+      ],
+      "raw_text": "Visual analytics, self-service discovery, and enterprise analytics, data exploration and self-service analytics."
+    },
+    {
+      "unit_number": 5,
+      "title": "Case Studies of big Data Cloud Service",
+      "hours": 6,
+      "topics": [],
+      "raw_text": ""
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

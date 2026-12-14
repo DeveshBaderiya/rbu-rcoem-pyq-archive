@@ -81,6 +81,9 @@
       "raw_text": "Vision Transformer (ViT), Vision and Language alignment: CLIP (Contrastive Language- Image Pretraining), Image captioning, models for text-to-image generation; Applications: Text classification, Question Answering, Sentiment Analysis."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

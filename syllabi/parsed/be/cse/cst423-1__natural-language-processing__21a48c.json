@@ -117,6 +117,9 @@
       "raw_text": "Information Extraction, Named Entity Recognition, Text Classification, Text Summarization Systems, Machine Translation, Word Alignment, Content Recommendation System, Answering Questions, Applications in Finance, E-Commerce, Travel and Hospitality, Healthcare, Supply Chain, Telecommunication, Education and Research."
     }
   ],
+  "scheme_year": 2023,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

@@ -67,6 +67,9 @@
       "raw_text": "Introduction to molecular docking, rigid docking, flexible docking, 3D pharmacophore, 3D data base searching and virtual searching, pharmacophore modelling, brief introduction about various online tools for drug designing and molecular docking."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

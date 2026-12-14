@@ -74,6 +74,9 @@
       "raw_text": "WSS Random Processes, Ergodic Random Processes, Mean, Autocorrelation Function and covariance functions, Power spectral density, Introduction to LTI systems, Transmission of random processes through LTI systems."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250701,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

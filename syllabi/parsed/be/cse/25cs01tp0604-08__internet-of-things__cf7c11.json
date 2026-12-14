@@ -79,6 +79,9 @@
       "raw_text": "Agriculture, Industry applications, Surveillance applications, and Other IoT applications Developing IoTs Introduction to Python, Introduction to different IoT tools, Developing applications through IoT tools, Developing sensor-based applications through embedded system platform, Implementing IoT concepts with python. Controlling Hardware- Connecting LED, Buzzer, Switching High Power devices with transistors, Controlling AC Power devices with Relays, Controlling servo motor, speed control of DC Motor, unipolar and bipolar Stepper motors."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

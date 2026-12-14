@@ -89,6 +89,9 @@
       "raw_text": "Language APIs, Spark concepts like DataFrames, Transformations, RDD, etc.; Spark toolset, Spark SQL, Spark streaming, programming in Spark. Large-scale machine learning: Introduction, Machine Learning with MLlib, Linear and logistic regression, classification and clustering with Big Data tool like Spark or Hadoop; cloud-native data analytics."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

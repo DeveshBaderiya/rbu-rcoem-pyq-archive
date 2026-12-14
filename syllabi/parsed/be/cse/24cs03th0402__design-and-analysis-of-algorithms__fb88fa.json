@@ -74,6 +74,9 @@
       "raw_text": "Decision and Optimization problems, Graph based problems on NP Principle, vertex cover problem, clique cover problem, Independent Set Problem, etc., Proving NP-completeness of various problems."
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

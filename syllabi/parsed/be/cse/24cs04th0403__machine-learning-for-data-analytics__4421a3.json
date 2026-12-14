@@ -91,6 +91,9 @@
       "raw_text": "Ensemble Methods: Bagging, Boosting, Random Forest, AdaBoost, Gradient Boosting, XGBoost, Bias- Variance Tradeoff, Cross-validation techniques."
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

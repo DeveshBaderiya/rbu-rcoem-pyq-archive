@@ -1,0 +1,82 @@
+{
+  "course_slug": "discrete-mathematics",
+  "course_code": "ECST3004",
+  "course_name": "Discrete Mathematics",
+  "source_file": "NEP_ECS_2023_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Modular Arithmetic",
+      "hours": 7,
+      "topics": [
+        "Modular Arithmetic",
+        "Euclid\u2019s Algorithm",
+        "Primes",
+        "Fermat\u2019s Algorithm",
+        "Euler\u2019s Theorem",
+        "Linear Congruences",
+        "Chinese Remainder Theorem",
+        "Application to Cryptography"
+      ],
+      "raw_text": "Modular Arithmetic, Euclid\u2019s Algorithm, Primes, Fermat\u2019s Algorithm, Euler\u2019s Theorem, Linear Congruences, Chinese Remainder Theorem, Application to Cryptography."
+    },
+    {
+      "unit_number": 2,
+      "title": "Graph Theory",
+      "hours": 7,
+      "topics": [
+        "Graphs and their properties",
+        "Degree",
+        "Connectivity",
+        "Path",
+        "Cycle",
+        "Sub-Graph",
+        "Isomorphism",
+        "Eulerian and Hamiltonian Walks",
+        "Graph Coloring",
+        "Coloring maps and Planar Graphs",
+        "Perfect Graph"
+      ],
+      "raw_text": "Graphs and their properties, Degree, Connectivity, Path, Cycle, Sub-Graph, Isomorphism, Eulerian and Hamiltonian Walks, Graph Coloring, Coloring maps and Planar Graphs, Perfect Graph."
+    },
+    {
+      "unit_number": 3,
+      "title": "Lattice Theory",
+      "hours": 7,
+      "topics": [
+        "Lattices as partially ordered set",
+        "Definitions and Examples",
+        "Some properties of Lattices",
+        "Lattices as algebraic system",
+        "Sub lattices",
+        "Direct product",
+        "Homomorphism",
+        "Some special Lattices"
+      ],
+      "raw_text": "Lattices as partially ordered set, Definitions and Examples, Some properties of Lattices, Lattices as algebraic system, Sub lattices, Direct product, Homomorphism, Some special Lattices."
+    },
+    {
+      "unit_number": 4,
+      "title": "Groups and Fields",
+      "hours": 8,
+      "topics": [
+        "Group definitions and examples",
+        "Cyclic group",
+        "Permutation groups",
+        "Subgroups and Homomorphism",
+        "Co-sets",
+        "Lagrange's Theorem",
+        "Finite field",
+        "Galois field"
+      ],
+      "raw_text": "Group definitions and examples, Cyclic group, Permutation groups, Subgroups and Homomorphism, Co-sets, Lagrange's Theorem, Finite field, Galois field."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -83,6 +83,9 @@
       "raw_text": "Understanding GWAS: Identifying SNPs associated with traits, Population Genetics & Linkage Disequilibrium (LD), Statistical Methods in GWAS: Logistic Regression, Chi-square test, Disease Risk Prediction & Polygenic Risk Scores (PRS), Case Study: GWAS in Cancer Research & Personalized Medicine."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250618,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

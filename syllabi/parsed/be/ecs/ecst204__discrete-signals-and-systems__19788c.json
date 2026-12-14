@@ -1,0 +1,90 @@
+{
+  "course_slug": "discrete-signals-and-systems",
+  "course_code": "ECST204",
+  "course_name": "Discrete Signals and Systems",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Elementary continuous & discrete time signals and systems",
+      "hours": 6,
+      "topics": [
+        "Elementary continuous & discrete time signals and systems",
+        "basic operations on signals",
+        "classification of signals and systems",
+        "Properties: causality",
+        "correlation",
+        "stability",
+        "step response",
+        "impulse response",
+        "sampling theorem",
+        "aliasing error"
+      ],
+      "raw_text": "Elementary continuous & discrete time signals and systems, basic operations on signals, classification of signals and systems, Properties: causality, correlation, stability, step response, impulse response, sampling theorem, aliasing error"
+    },
+    {
+      "unit_number": 2,
+      "title": "Mathematical Overview: Fourier Series",
+      "hours": 5,
+      "topics": [
+        "Mathematical Overview: Fourier Series",
+        "Fourier Transform",
+        "Discrete Time Fourier Transform",
+        "Laplace Transforms and Z Transform",
+        "Relationship of Fourier",
+        "Laplace and Z Transform",
+        "Region of Convergence and Stability Analysis"
+      ],
+      "raw_text": "Mathematical Overview: Fourier Series, Fourier Transform, Discrete Time Fourier Transform, Laplace Transforms and Z Transform. Relationship of Fourier, Laplace and Z Transform, Region of Convergence and Stability Analysis"
+    },
+    {
+      "unit_number": 3,
+      "title": "Discrete Fourier Transform",
+      "hours": 6,
+      "topics": [
+        "Discrete Fourier Transform",
+        "Fast Fourier Transform Algorithms (Decimation in Time / Frequency)"
+      ],
+      "raw_text": "Discrete Fourier Transform, Fast Fourier Transform Algorithms (Decimation in Time / Frequency)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Realization of FIR and IIR System: Direct Form I",
+      "hours": 5,
+      "topics": [
+        "Realization of FIR and IIR System: Direct Form I",
+        "Direct Form II",
+        "Cascade and Parallel Structures"
+      ],
+      "raw_text": "Realization of FIR and IIR System: Direct Form I, Direct Form II, Cascade and Parallel Structures"
+    },
+    {
+      "unit_number": 5,
+      "title": "Filter (FIR & IIR) Design: Fourier Series",
+      "hours": 8,
+      "topics": [
+        "Filter (FIR & IIR) Design: Fourier Series",
+        "Windowing",
+        "Frequency Sampling",
+        "Butterworth and Chebyshev Techniques"
+      ],
+      "raw_text": "Filter (FIR & IIR) Design: Fourier Series, Windowing, Frequency Sampling, Butterworth and Chebyshev Techniques"
+    },
+    {
+      "unit_number": 6,
+      "title": "Practical Case Studies on Image, ECG, EEG, Sound Signal Processing",
+      "hours": 5,
+      "topics": [
+        "Practical Case Studies on Image, ECG, EEG, Sound Signal Processing"
+      ],
+      "raw_text": "Practical Case Studies on Image, ECG, EEG, Sound Signal Processing"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -118,6 +118,9 @@
       "raw_text": "perceptron model, activation functions (sigmoid, tanh, ReLU), multilayer perceptron (MLP), forward and backward propagation (conceptual), gradient descent optimization, introduction to TensorFlow and Keras, image classification with MNIST, text classification with TF-IDF, real-world ML applications, ethical concerns in ML. IV Semester"
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20240704,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "RAI",

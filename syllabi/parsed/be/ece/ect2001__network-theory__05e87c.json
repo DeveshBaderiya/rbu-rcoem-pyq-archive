@@ -70,6 +70,9 @@
       "raw_text": "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 55 parameters. Interconnections of 2-port networks. Introduction to passive low-pass, high- pass, band-pass filters using RLC."
     }
   ],
+  "scheme_year": 2024,
+  "source_date": 20250701,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "ECE",

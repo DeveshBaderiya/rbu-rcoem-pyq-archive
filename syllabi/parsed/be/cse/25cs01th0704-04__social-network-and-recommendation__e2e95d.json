@@ -102,6 +102,9 @@
       "raw_text": "Recommender Systems, Components of Content-Based Systems, Preprocessing and Feature Extraction, Learning User Profiles and Filtering, Content-Based Versus Collaborative Recommendations, Using Content-Based Models for Collaborative Filtering, Constraint-Based Recommender Systems, Case-Based Recommenders, Evaluating Recommender Systems, General Goals of Evaluation Design, Accuracy Metrics in Offline Evaluation."
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": true,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

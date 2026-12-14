@@ -1,0 +1,93 @@
+{
+  "course_slug": "machine-learning-engineering",
+  "course_code": "25EE01TP0303",
+  "course_name": "Machine Learning Engineering",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-.docx.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations for ML: Review of Linear algebra and Optimization",
+      "hours": 6,
+      "topics": [
+        "Foundations for ML: Review of Linear algebra and Optimization",
+        "introduction to machine learning and its types",
+        "parametric vs non-parametric models",
+        "Machine Learning pipeline",
+        "Exploratory Data Analysis"
+      ],
+      "raw_text": "Foundations for ML: Review of Linear algebra and Optimization, introduction to machine learning and its types, parametric vs non-parametric models, Machine Learning pipeline, Exploratory Data Analysis."
+    },
+    {
+      "unit_number": 2,
+      "title": "Supervised learning algorithms: Linear and Logistic Regression \u2013 Bias/",
+      "hours": 8,
+      "topics": [
+        "Supervised learning algorithms: Linear and Logistic Regression \u2013 Bias/Variance Trade-off",
+        "overfitting and under fitting",
+        "Regularization",
+        "Multivariate and polynomial Regression",
+        "Variants of Gradient Descent algorithm",
+        "Decision Trees",
+        "Basic decision trees learning algorithm",
+        "Bagging",
+        "Boosting",
+        "and Random Forests"
+      ],
+      "raw_text": "Supervised learning algorithms: Linear and Logistic Regression \u2013 Bias/Variance Trade-off, overfitting and under fitting, Regularization, Multivariate and polynomial Regression, Variants of Gradient Descent algorithm. Decision Trees, Basic decision trees learning algorithm, Bagging, Boosting, and Random Forests."
+    },
+    {
+      "unit_number": 3,
+      "title": "Support Vector Machines, and Kernel functions in SVM, K-Nearest Neighb",
+      "hours": 8,
+      "topics": [
+        "Support Vector Machines, and Kernel functions in SVM, K-Nearest Neighbors",
+        "Feature selection techniques",
+        "Feature scaling",
+        "Evaluation and Model Selection: Performance Metrics: Accuracy",
+        "Precision",
+        "Recall",
+        "F1-score",
+        "Confusion Matrix",
+        "ROC & AUC Curves",
+        "Evaluation Measures",
+        "Cross-Validation techniques"
+      ],
+      "raw_text": "Support Vector Machines, and Kernel functions in SVM, K-Nearest Neighbors. Feature selection techniques, Feature scaling, Evaluation and Model Selection: Performance Metrics: Accuracy, Precision, Recall, F1-score, Confusion Matrix, ROC & AUC Curves, Evaluation Measures, Cross-Validation techniques."
+    },
+    {
+      "unit_number": 4,
+      "title": "Probabilistic Machine Learning: Bayesian learning and Bayesian network",
+      "hours": 6,
+      "topics": [
+        "Probabilistic Machine Learning: Bayesian learning and Bayesian networks",
+        "Naive Bayes classifier",
+        "Bayes optimal classifiers, Maximum Likelihood Estimation, MAP",
+        "Gaussian Discriminant Analysis"
+      ],
+      "raw_text": "Probabilistic Machine Learning: Bayesian learning and Bayesian networks, Naive Bayes classifier; Bayes optimal classifiers, Maximum Likelihood Estimation, MAP; Gaussian Discriminant Analysis."
+    },
+    {
+      "unit_number": 5,
+      "title": "Unsupervised learning algorithms: K-means clustering",
+      "hours": 7,
+      "topics": [
+        "Unsupervised learning algorithms: K-means clustering",
+        "Hierarchical Clustering",
+        "DBSCAN",
+        "Anomaly Detection: Isolation Forests",
+        "One-Class SVM",
+        "Dimensionality Reduction techniques: PCA",
+        "LDA",
+        "Anomaly detection, Recommender System"
+      ],
+      "raw_text": "Unsupervised learning algorithms: K-means clustering, Hierarchical Clustering, DBSCAN, Anomaly Detection: Isolation Forests, One-Class SVM., Dimensionality Reduction techniques: PCA, LDA; Anomaly detection, Recommender System."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20261214,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

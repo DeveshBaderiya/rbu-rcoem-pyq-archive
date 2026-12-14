@@ -1,0 +1,93 @@
+{
+  "course_slug": "designing-with-raspberry-pi",
+  "course_code": "ECST2990",
+  "course_name": "Designing with Raspberry Pi",
+  "source_file": "NEP_ECS_2023_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Getting started with Raspberry Pi: Basic functionality of the Raspberry Pi and its Processor, setting",
+      "hours": null,
+      "topics": [
+        "and configuring the board",
+        "differentiating Raspberry Pi from other platforms like Arduino",
+        "Beagle",
+        "Asus Thinker etc",
+        "Overclocking, Component overview"
+      ],
+      "raw_text": "and configuring the board, differentiating Raspberry Pi from other platforms like Arduino, Beagle, Asus Thinker etc. Overclocking, Component overview."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Linux: Implications of an operating system on the behavior of the Raspberry Pi",
+      "hours": null,
+      "topics": [
+        "Overview of Linux and its terminal command",
+        "apt-get update",
+        "apt-get upgrade",
+        "navigating the file system and managing processes",
+        "text-based user interface through the shell",
+        "overview of graphic user interface"
+      ],
+      "raw_text": "Overview of Linux and its terminal command, apt-get update, apt-get upgrade, navigating the file system and managing processes, text-based user interface through the shell, overview of graphic user interface."
+    },
+    {
+      "unit_number": 3,
+      "title": "Programming the Raspberry Pi: Python: Introducing to Python programming language; Python",
+      "hours": null,
+      "topics": [
+        "Programming Environment",
+        "Python Expressions",
+        "Strings",
+        "Functions",
+        "Function Arguments",
+        "Lists",
+        "List Methods",
+        "Control Flow",
+        "Numpy",
+        "PIP (Python Installation Package) and customized libraries",
+        "C++ programming: Basic C++ programming approach",
+        "header file structure and library organization",
+        "Cross Compiler and its configuration"
+      ],
+      "raw_text": "Programming Environment, Python Expressions, Strings, Functions, Function Arguments, Lists, List Methods, Control Flow, Numpy, PIP (Python Installation Package) and customized libraries. C++ programming: Basic C++ programming approach, header file structure and library organization, Cross Compiler and its configuration."
+    },
+    {
+      "unit_number": 4,
+      "title": "Exploring Electronics with the Raspberry Pi: Communication facilities on Raspberry Pi (I2C, SPI",
+      "hours": null,
+      "topics": [
+        "UART), working with RPi.GPIO library, Interfacing of Sensors and Actuators",
+        "Project 2: Set up a Pi motion detector Project 3: Set up a Pi ADC/DAC Project 4: Construct a digital weather station Project 5: Construct a Traffic Light Controller"
+      ],
+      "raw_text": "UART), working with RPi.GPIO library, Interfacing of Sensors and Actuators. Project 2: Set up a Pi motion detector Project 3: Set up a Pi ADC/DAC Project 4: Construct a digital weather station Project 5: Construct a Traffic Light Controller"
+    },
+    {
+      "unit_number": 5,
+      "title": "Communication using Raspberry Pi: Wired and Wireless communication, TCP, IP configurations",
+      "hours": null,
+      "topics": [
+        "SSH, Putty terminal usage",
+        "Project 6: Set up file server Project 7: Network your keyboard and mouse Project 8: Create a portable wireless access point Project 9: Communicate with Arduino Project 10: Construct a digital server based weather station"
+      ],
+      "raw_text": "SSH, Putty terminal usage. Project 6: Set up file server Project 7: Network your keyboard and mouse Project 8: Create a portable wireless access point Project 9: Communicate with Arduino Project 10: Construct a digital server based weather station"
+    },
+    {
+      "unit_number": 6,
+      "title": "Robotic Motion PI: DC, Servo, Stepper, Motor Drivers, Motor Shields, Camera Interfacing, remote",
+      "hours": null,
+      "topics": [
+        "data logging",
+        "Project 11: Keyboard Control Robot Project 12: Wireless Robot"
+      ],
+      "raw_text": "data logging. Project 11: Keyboard Control Robot Project 12: Wireless Robot"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

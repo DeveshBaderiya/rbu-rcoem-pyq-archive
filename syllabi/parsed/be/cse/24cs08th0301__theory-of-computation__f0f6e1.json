@@ -67,6 +67,9 @@
       "raw_text": "enumerable) and Turing-decidable (recursive) languages, variants of Turing machines, unrestricted grammars and equivalence with Turing machines, and TMs as enumerators."
     }
   ],
+  "scheme_year": 2025,
+  "source_date": 20251008,
+  "is_latest": false,
   "program": "B. E",
   "program_slug": "be",
   "department": "CSE",

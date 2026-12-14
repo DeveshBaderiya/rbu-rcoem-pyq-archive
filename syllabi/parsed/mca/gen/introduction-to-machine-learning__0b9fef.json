@@ -61,6 +61,9 @@
       "raw_text": "measures, Different clustering methods (Distance, Density, Hierarchical) k-means clustering,"
     }
   ],
+  "scheme_year": 2026,
+  "source_date": 20250725,
+  "is_latest": true,
   "program": "MCA",
   "program_slug": "mca",
   "department": "General",
