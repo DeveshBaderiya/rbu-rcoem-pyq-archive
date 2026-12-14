@@ -9,8 +9,10 @@ from pyq_pipeline.ftp_crawler import (
     ResilientFTPClient,
     compute_diff,
     crawl_with_fallback,
+    load_manifest,
     normalize_ftp_path,
     parse_list_line,
+    save_manifest,
 )
 
 
@@ -316,3 +318,75 @@ def test_parse_unix_list_lines_and_crawl_with_fallback(monkeypatch, tmp_path):
     except RuntimeError as exc:
         assert "primary.invalid" in str(exc)
     assert tried_hosts == ["primary.invalid"]
+
+
+def test_ftp_retries_use_exponential_backoff(tmp_path, monkeypatch):
+    from pyq_pipeline import ftp_crawler
+
+    sleeps: list[float] = []
+    monkeypatch.setattr(ftp_crawler.time, "sleep", sleeps.append)
+
+    ftp = Mock()
+    ftp.cwd.side_effect = ftplib.error_temp("421 temporary failure")
+    client = ResilientFTPClient("example.invalid", timeout=1)
+    client._ftp = ftp
+    monkeypatch.setattr(client, "connect", lambda: (setattr(client, "_ftp", ftp) or "220 OK"))
+
+    with pytest.raises(RuntimeError, match="Failed listing FTP directory"):
+        client.list_dir("/", retries=4)
+    assert sleeps == [0.5, 1.5, 3.0]
+
+    sleeps.clear()
+    ftp.retrbinary.side_effect = ftplib.error_temp("426 transfer aborted")
+    with pytest.raises(RuntimeError, match="Failed downloading"):
+        client.download_file("/paper.pdf", tmp_path / "paper.pdf", retries=4)
+    assert sleeps == [0.5, 1.5, 3.0]
+
+
+def test_walk_pdfs_parallel_false_runs_sequentially_without_spawning(monkeypatch):
+    listings = {
+        "/": [
+            RemoteEntry("/BE", 0, "", "BE", True),
+            RemoteEntry("/MBA", 0, "", "MBA", True),
+        ],
+        "/BE": [RemoteEntry("/BE/a.pdf", 10, "", "a.pdf")],
+        "/MBA": [RemoteEntry("/MBA/b.pdf", 10, "", "b.pdf")],
+    }
+    client = ResilientFTPClient("example.invalid")
+    monkeypatch.setattr(client, "list_dir", lambda path: listings.get(path, []))
+    monkeypatch.setattr(
+        client,
+        "_spawn_worker_client",
+        lambda: (_ for _ in ()).throw(AssertionError("_spawn_worker_client must not run when parallel=False")),
+    )
+
+    found = [e.ftp_path for e in client.walk_pdfs(max_workers=3, parallel=False)]
+    assert found == ["/BE/a.pdf", "/MBA/b.pdf"]
+
+
+def test_save_manifest_strips_derived_questions_and_parses_sem9_10(tmp_path):
+    cfg = PipelineConfig(repo_root=tmp_path)
+    save_manifest(
+        cfg.manifest_dir,
+        {
+            "version": 1,
+            "records": {
+                "/MBA(INTEGRATED)/REGULAR/WINTER-2025/NINTH SEMESTER/STRATEGIC.pdf": {
+                    "ftp_path": "/MBA(INTEGRATED)/REGULAR/WINTER-2025/NINTH SEMESTER/STRATEGIC.pdf",
+                    "size": 100,
+                    "release_url": "https://example.invalid/strategic.pdf",
+                    "metadata": {"program_slug": "mba-int", "year": 2025},
+                    "questions": [{"q_num": "1", "text": "Derived question should not persist"}],
+                }
+            },
+        },
+    )
+    loaded = load_manifest(cfg.manifest_dir)
+    rec = loaded["records"]["/MBA(INTEGRATED)/REGULAR/WINTER-2025/NINTH SEMESTER/STRATEGIC.pdf"]
+    assert "questions" not in rec
+    assert rec["release_url"] == "https://example.invalid/strategic.pdf"
+
+    p9 = normalize_ftp_path("/MBA(INTEGRATED)/REGULAR/WINTER-2025/NINTH SEMESTER/STRATEGIC.pdf")
+    p10 = normalize_ftp_path("/MBA(INTEGRATED)/REGULAR/SUMMER-2026/10TH SEM/CAPSTONE.pdf")
+    assert p9.semester_hint == 9
+    assert p10.semester_hint == 10

@@ -7,6 +7,7 @@ export interface Env {
   COOLDOWN_SECONDS: string;
   AUTO_COOLDOWN_SECONDS?: string;
   PING_RATE_LIMITER?: RateLimit;
+  PDF_RATE_LIMITER?: RateLimit;
 }
 
 interface WorkflowRunsResponse {
@@ -48,16 +49,25 @@ function corsHeaders(origin: string | null, allowedOrigin: string): Record<strin
   };
 }
 
-function pdfCorsHeaders(): Record<string, string> {
-  return {
-    "Access-Control-Allow-Origin": "*",
+function pdfCorsHeaders(origin: string | null, allowedOrigin: string): Record<string, string> {
+  const headers: Record<string, string> = {
     "Access-Control-Allow-Methods": "GET, HEAD, OPTIONS",
     "Access-Control-Allow-Headers": "Range, Content-Type",
     "Access-Control-Expose-Headers": "Accept-Ranges, Content-Length, Content-Range",
     "Cross-Origin-Resource-Policy": "cross-origin",
-    Vary: "Range",
+    Vary: "Origin, Range",
     "X-Content-Type-Options": "nosniff",
   };
+  if (isAllowedOrigin(origin, allowedOrigin)) {
+    headers["Access-Control-Allow-Origin"] = origin;
+  }
+  return headers;
+}
+
+function parsePositiveCooldown(raw: string | undefined, fallback: number): number {
+  if (!raw || !raw.trim()) return fallback;
+  const parsed = Number(raw);
+  return Number.isFinite(parsed) && parsed > 0 ? parsed : fallback;
 }
 
 export function parseAllowedReleasePdf(
@@ -95,12 +105,22 @@ function logEvent(level: "info" | "error", event: string, fields: Record<string,
 }
 
 async function handlePdfRequest(request: Request, env: Env, reqUrl: URL): Promise<Response> {
-  const baseHeaders = pdfCorsHeaders();
+  const origin = request.headers.get("Origin");
+  const baseHeaders = pdfCorsHeaders(origin, env.ALLOWED_ORIGIN);
   if (request.method === "OPTIONS") {
     return new Response(null, { status: 204, headers: baseHeaders });
   }
   if (request.method !== "GET" && request.method !== "HEAD") {
     return new Response("Method not allowed", { status: 405, headers: baseHeaders });
+  }
+
+  if (env.PDF_RATE_LIMITER) {
+    const clientIp = request.headers.get("CF-Connecting-IP") || "unknown";
+    const { success } = await env.PDF_RATE_LIMITER.limit({ key: `pdf:${clientIp}` });
+    if (!success) {
+      logEvent("info", "pdf_rate_limited", { client_ip: clientIp });
+      return new Response("Too many requests", { status: 429, headers: baseHeaders });
+    }
   }
 
   const target = parseAllowedReleasePdf(reqUrl.searchParams.get("url"), env.GITHUB_REPO);
@@ -184,6 +204,10 @@ export default {
           repo: env.GITHUB_REPO,
           workflow: env.WORKFLOW_FILE,
           rate_limiter_bound: Boolean(env.PING_RATE_LIMITER),
+          rate_limiters: {
+            ping: Boolean(env.PING_RATE_LIMITER),
+            pdf: Boolean(env.PDF_RATE_LIMITER),
+          },
         }),
         {
           status: 200,
@@ -241,8 +265,11 @@ export default {
       // Treat malformed/empty body as non-manual automatic check
     }
 
-    const manualCooldown = Math.max(60, Number(env.COOLDOWN_SECONDS || "5400"));
-    const autoCooldown = Math.max(manualCooldown, Number(env.AUTO_COOLDOWN_SECONDS || "864000"));
+    const manualCooldown = Math.max(60, parsePositiveCooldown(env.COOLDOWN_SECONDS, 5400));
+    const autoCooldown = Math.max(
+      manualCooldown,
+      parsePositiveCooldown(env.AUTO_COOLDOWN_SECONDS, 864000)
+    );
     const effectiveCooldown = isManual ? manualCooldown : autoCooldown;
 
     // Query GitHub Actions directly because caches.default is a no-op on *.workers.dev
