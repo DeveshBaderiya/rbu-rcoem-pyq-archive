@@ -68,11 +68,15 @@ def test_end_to_end_syllabus_and_catalog_build(tmp_path: Path):
     assert catalog["total_questions"] == 3
 
     course_json = json.loads(
-        (config.web_data_dir / "courses" / "be__data-structure-and-program-design.json").read_text(encoding="utf-8")
+        (config.web_data_dir / "courses" / "be__cse__data-structure-and-program-design.json").read_text(encoding="utf-8")
     )
     assert course_json["has_syllabus"] is True
+    assert course_json["syllabus_is_latest"] is True
+    assert course_json["is_legacy"] is False
+    assert course_json["origin_branches"] == ["CSE"]
+    assert course_json["marks_coverage_pct"] == 100.0
     assert len(course_json["unit_stats"]) == 2
-    assert (config.search_stubs_dir / "be__data-structure-and-program-design.html").exists()
+    assert (config.search_stubs_dir / "be__cse__data-structure-and-program-design.html").exists()
 
 
 def test_first_year_stays_separated_from_shared_syllabus_course_pages(tmp_path: Path):
@@ -151,8 +155,8 @@ def test_first_year_stays_separated_from_shared_syllabus_course_pages(tmp_path: 
     catalog = build_web_bundle(manifest, config)
     assert catalog["total_courses"] == 2
     ids = {c["course_id"]: c for c in catalog["courses"]}
-    assert "be__programming-for-problem-solving" in ids
+    assert "be__cse__programming-for-problem-solving" in ids
     assert "be__fy__programming-for-problem-solving" in ids
-    assert ids["be__programming-for-problem-solving"]["branches"] == ["CSE"]
+    assert ids["be__cse__programming-for-problem-solving"]["branches"] == ["CSE"]
     assert ids["be__fy__programming-for-problem-solving"]["branches"] == ["First Year"]
     assert ids["be__fy__programming-for-problem-solving"]["has_syllabus"] is True

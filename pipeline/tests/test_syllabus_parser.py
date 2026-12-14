@@ -118,3 +118,176 @@ def test_read_syllabus_text_triggers_ocr_below_100_chars_per_page(tmp_path, monk
     text_no_ocr = read_syllabus_text(pdf_path, ocr_if_scanned=False)
     assert len(ocr_called) == 0
     assert "CST201" not in text_no_ocr
+
+
+def test_colonless_multiline_headers_and_unanchored_noise_rejection():
+    sample = """
+    Course Code ITT5001
+    Category PCC
+    Course Title Compiler Design
+    Course Outcomes:
+    On successful completion of this course, students will be able to:
+    1. Understand lexical analysis.
+    Unit I: Lexical Analysis [8 Hrs]
+    Finite automata; Lex and Flex; Symbol table organization.
+
+    "Principles of Compiler Design", Addison-Wesley, 1986, Springer Edition.
+    https://www.example.edu/compilers
+    performed from the following list of experiments
+    Course Code
+    25EE01TP0101
+    Category
+    Engineering Science Course
+    Course Title
+    Basic Electronics and Computer Fundamentals
+    Course Objective:
+    By the end of this course, students will understand semiconductor diodes.
+    Unit I: Circuit Elements [6 Hrs]
+    Ohm law; Kirchhoff laws; Star-delta transformation.
+    """
+    parsed = parse_syllabus_text(sample, "be_ecs_2025_26.pdf")
+    assert len(parsed) == 2
+    by_code = {s.course_code: s for s in parsed}
+    assert by_code["ITT5001"].course_name == "Compiler Design"
+    assert by_code["25EE01TP0101"].course_name == "Basic Electronics and Computer Fundamentals"
+
+    noisy = """
+    Course Code: MBA101
+    At the end of this course, learners will analyze financial statements.
+    Unit I: Accounting [6 Hrs]
+    Balance sheet; Cash flow statement.
+
+    Course Code: MBA102
+    https://www.codecademy.com/learn/learn-python-3
+    Unit I: Python Basics [6 Hrs]
+    Variables; Loops; Functions.
+
+    Course Code: MBA103
+    Reinartz, Wiley Publications, 2021 Edition
+    Unit I: Analytics [6 Hrs]
+    Regression; Clustering.
+
+    Course Code: MBA104
+    performed from the following list of experiments
+    Unit I: Experiments [6 Hrs]
+    Lab one; Lab two.
+
+    Course Code: MBA105
+    and the use of brand elements in retail marketing
+    Unit I: Branding [6 Hrs]
+    Brand equity; Positioning.
+    """
+    noisy_parsed = parse_syllabus_text(noisy, "mba_2025_26.pdf")
+    for s in noisy_parsed:
+        low = s.course_name.lower()
+        assert "will" not in low
+        assert "http" not in low
+        assert "wiley" not in low
+        assert "experiments" not in low
+        assert not s.course_name[0].islower()
+
+
+def test_read_syllabus_text_falls_back_to_pypdf_on_wdac_and_parses_real_ecs_it(tmp_path, monkeypatch):
+    from pathlib import Path
+    from pypdf import PdfWriter
+
+    pdf_path = tmp_path / "fallback.pdf"
+    writer = PdfWriter()
+    writer.add_blank_page(width=200, height=200)
+    with pdf_path.open("wb") as fh:
+        writer.write(fh)
+
+    class _BlockedPymupdf:
+        def open(self, _p):
+            raise OSError("Windows WDAC blocked _mupdf.pyd")
+
+    monkeypatch.setitem(sys.modules, "pymupdf", _BlockedPymupdf())
+    assert read_syllabus_text(pdf_path, ocr_if_scanned=False) == ""
+
+    repo_root = Path(__file__).resolve().parents[2]
+    ecs_pdf = repo_root / "syllabi" / "raw" / "be" / "ecs" / "RBU_ECS_2025_26_-IBM_ECS-updated-on-8th-Aug.pdf"
+    it_pdf = repo_root / "syllabi" / "raw" / "be" / "legacy-it" / "IT-Teaching-Scheme-Syllabus_2023-24_NEP-V-VI.pdf"
+    if ecs_pdf.exists():
+        ecs_parsed = parse_syllabus_text(read_syllabus_text(ecs_pdf, ocr_if_scanned=False), ecs_pdf.name)
+        assert len(ecs_parsed) >= 20
+        assert any(s.course_code == "25EE01TP0101" and "Basic Electronics" in s.course_name for s in ecs_parsed)
+    if it_pdf.exists():
+        it_parsed = parse_syllabus_text(read_syllabus_text(it_pdf, ocr_if_scanned=False), it_pdf.name)
+        assert len(it_parsed) >= 12
+        assert any(s.course_code == "ITT5001" and s.course_name == "Compiler Design" for s in it_parsed)
+
+
+def test_syllabus_version_ranking_ingest_load_and_latest_lookup(tmp_path):
+    import json
+    from pyq_pipeline.syllabus_parser import (
+        extract_syllabus_scheme_year,
+        extract_syllabus_source_date,
+        ingest_syllabi_directory,
+        load_parsed_syllabi,
+        lookup_syllabus,
+    )
+
+    assert extract_syllabus_scheme_year("RBU-CSE-2025-26-updated.pdf") == 2026
+    assert extract_syllabus_scheme_year("2024-2028-BCA-Course-Book_07.07.2025.pdf") == 2028
+    assert extract_syllabus_scheme_year("MBA-2025-27-Scheme-Syllabus-2.pdf") == 2027
+    assert extract_syllabus_scheme_year("NEP-III-year.pdf", "To be implemented from Session: 2023-24") == 2024
+
+    assert extract_syllabus_source_date(source_name="EC_RBU_2025-26_05-August-2025.pdf", scheme_year=2026) == (20250805, True)
+    assert extract_syllabus_source_date(source_name="RBU_ECS_2025_26-updated-on-8th-Aug.pdf", scheme_year=2026) == (20250808, True)
+    assert extract_syllabus_source_date(source_name="2024-2028-BCA-Course-Book_07.07.2025.pdf", scheme_year=2028) == (20250707, True)
+    assert extract_syllabus_source_date(source_name="MCAAIML-Coursebook-2025-26-2572025-.pdf", scheme_year=2026) == (20250725, True)
+    assert extract_syllabus_source_date(source_name="MCAAIML-coursebook-2024-25-2352025.pdf", scheme_year=2025) == (20250523, True)
+
+    raw_cse = tmp_path / "raw" / "be" / "cse"
+    raw_cse.mkdir(parents=True)
+    parsed_dir = tmp_path / "parsed"
+
+    (raw_cse / "RCOEM-CSE-2022-23.txt").write_text(
+        "Course Code: CST201\nCourse Title: Legacy Structures\nUnit I: Arrays [6 Hrs]\nStatic arrays.\n",
+        encoding="utf-8",
+    )
+    (raw_cse / "RBU-CSE-2025-26-updated.txt").write_text(
+        "Course Code: 25CS01TH0301\nCourse Title: Modern Algorithms\nUnit I: Graphs [8 Hrs]\nBFS and DFS.\n",
+        encoding="utf-8",
+    )
+
+    ingested = ingest_syllabi_directory(tmp_path / "raw", parsed_dir, ocr_scanned=False)
+    by_code = {s.course_code: s for s in ingested}
+    assert by_code["CST201"].is_latest is False
+    assert by_code["25CS01TH0301"].is_latest is True
+
+    syl_map = load_parsed_syllabi(parsed_dir)
+    assert lookup_syllabus(syl_map, program_slug="be", dept_slug="cse", course_codes=["CST201"], latest_only=True) is None
+    assert lookup_syllabus(syl_map, program_slug="be", dept_slug="cse", course_codes=["CST201"], latest_only=False) is not None
+    assert lookup_syllabus(syl_map, program_slug="be", dept_slug="cse", course_codes=["25CS01TH0301"], latest_only=True) is not None
+
+    # Backward compatibility: older parsed JSON without `is_latest` key recomputes relative flags
+    legacy_json_dir = tmp_path / "old_parsed" / "be" / "ece"
+    legacy_json_dir.mkdir(parents=True)
+    (legacy_json_dir / "old.json").write_text(
+        json.dumps(
+            {
+                "course_slug": "signals",
+                "course_code": "ECT201",
+                "course_name": "Signals",
+                "source_file": "2022-23_ECE_Syllabus.pdf",
+                "units": [{"unit_number": 1, "title": "Intro", "hours": 6, "topics": ["Fourier"], "raw_text": ""}],
+            }
+        ),
+        encoding="utf-8",
+    )
+    (legacy_json_dir / "new.json").write_text(
+        json.dumps(
+            {
+                "course_slug": "vlsi-intro",
+                "course_code": "25EE05TH0101",
+                "course_name": "VLSI Intro",
+                "source_file": "EC_RBU_2025-26_05-August-2025.pdf",
+                "units": [{"unit_number": 1, "title": "MOS", "hours": 6, "topics": ["CMOS"], "raw_text": ""}],
+            }
+        ),
+        encoding="utf-8",
+    )
+    recomputed = load_parsed_syllabi(tmp_path / "old_parsed")
+    assert recomputed["be::ece::ECT201"].is_latest is False
+    assert recomputed["be::ece::25EE05TH0101"].is_latest is True

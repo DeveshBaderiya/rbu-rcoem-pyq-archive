@@ -7,6 +7,7 @@ import json
 import re
 import tempfile
 from dataclasses import asdict, dataclass, field
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 from .config import DEPT_UI_LABELS, PROGRAM_LABELS, ROMAN_NUMERAL_MAP
@@ -38,8 +39,10 @@ _PAGE_HEADER_NOISE_RE = re.compile(
 #   "25HS04PR0202 - 5 Stress Management Through Yoga & Meditation II 0 1 50"
 _COURSE_HEADER_RE = re.compile(
     r"(?:^|\n)[ \t]*(?:"
-    r"Course\s*Code\s*[:\-]\s*([A-Z0-9][A-Z0-9\-]{3,16})"
-    r"(?:[ \t]*(?:\n[ \t]*)?Course(?:\s*(?:Title|Name))?\s*[:\-][ \t]*([^\n]+))?"
+    r"Course\s*Code(?:\s*[:\-]\s*|\s+)([A-Z]{2,5}[ ]?\d{3,4}[A-Z]?(?:-\d{1,2})?|(?=[A-Z0-9\-]*\d)[A-Z0-9][A-Z0-9\-]{3,16})"
+    r"(?:[ \t]*/[ \t]*[A-Z0-9][A-Z0-9\-]{2,16}|[ \t]*[–\-][ \t]*\d{1,2})*"
+    r"(?:(?:[ \t]*\n[ \t]*(?:Category|Course\s*Category|Credits?|Semester|Type)\b[^\n]*(?:\n[ \t]*(?!Course\b)[^\n]+)?)*"
+    r"[ \t]*(?:\n[ \t]*)?Course(?!\s*(?:Outcomes?|Objectives?|Code|Category)\b)(?:\s*(?:Title|Name))?(?:\s*[:\-]\s*|\s+)([^\n]+))?"
     r"|([A-Z]{2,5}\d{3,4}[A-Z]?(?:-\d{1,2})?)\s*[:\-][ \t]*([A-Z][A-Za-z0-9 &,/()\-]{4,90})"
     r"|(\d{2}[A-Z]{2}\d{2}[A-Z]{2,4}\d{3,4}(?:-\d{1,2})?)(?:[ \t]*[–\-:][ \t]*\d{1,2})?[ \t]+([A-Za-z(][^\n]{3,100})"
     r")",
@@ -78,6 +81,9 @@ class ParsedSyllabus:
     program_slug: str = ""
     department: str = ""
     dept_slug: str = ""
+    scheme_year: int = 0
+    source_date: int = 0
+    is_latest: bool = False
 
     def to_dict(self) -> dict:
         data = {
@@ -86,6 +92,9 @@ class ParsedSyllabus:
             "course_name": self.course_name,
             "source_file": self.source_file,
             "units": [u.to_dict() for u in self.units],
+            "scheme_year": self.scheme_year,
+            "source_date": self.source_date,
+            "is_latest": self.is_latest,
         }
         if self.program:
             data["program"] = self.program
@@ -184,12 +193,19 @@ def read_syllabus_text(path: Path, ocr_if_scanned: bool = True) -> str:
     """Read plain text from PDF, Markdown, or TXT syllabus files (with optional OCR fallback)."""
     suffix = path.suffix.lower()
     if suffix == ".pdf":
-        import pymupdf
-
         chunks: list[str] = []
-        with pymupdf.open(path) as doc:
-            for page in doc:
-                chunks.append(page.get_text("text") or "")
+        try:
+            import pymupdf
+
+            with pymupdf.open(path) as doc:
+                for page in doc:
+                    chunks.append(page.get_text("text") or "")
+        except (ImportError, OSError, PermissionError):
+            from pypdf import PdfReader
+
+            reader = PdfReader(str(path))
+            for page in reader.pages:
+                chunks.append(page.extract_text() or "")
         text = _clean_extracted_text("\n".join(chunks))
         chars_per_page = len(text.strip()) / max(len(chunks), 1)
         if ocr_if_scanned and chars_per_page < 100:
@@ -270,6 +286,7 @@ def _clean_course_name(raw_name: str, code: str | None) -> str:
     name = _PAGE_HEADER_NOISE_RE.sub(" ", name)
     if code:
         name = re.sub(rf"\bCourse\s*Code\s*[:\-]?\s*{re.escape(code)}\b", "", name, flags=re.IGNORECASE)
+    name = re.sub(r"^\s*Course(?:\s*(?:Title|Name))?(?:\s*[:\-]\s*|\s+|$)", "", name, flags=re.IGNORECASE)
     name = re.sub(r"\bCourse(?:\s*(?:Title|Name))?\s*[:\-]\s*", "", name, flags=re.IGNORECASE)
     name = re.sub(r"^\s*[-–—]\s*\d{1,2}\s+", "", name)
     name = re.sub(r"\s+(?:I|II|III|IV|V|VI|VII|VIII|\d)(?:\s+\d+){2,4}\s*$", "", name, flags=re.IGNORECASE)
@@ -373,10 +390,16 @@ def _extend_wrapped_title(name: str, chunk: str) -> str:
 
 
 _SKIP_SYLLABUS_TITLE_LINE_RE = re.compile(
-    r"^(?:L\s*:|T\s*:|P\s*:|Total\s*Credits|SYLLABUS|Course\s*(?:Code|Outcomes?|Objectives?)|"
-    r"Pre-?requisites?|Co-?requisites?|Assessment|Evaluation|Teaching\s+Scheme|Examination\s+Scheme|"
-    r"Module|Unit|Text|Reference|Books?|Students?\s+will|Learners?\s+will|The\s+objective|"
-    r"To\s+equip|This\s+course|Category\s*:|Credits?\b)",
+    r"(?:^(?:L\s*:|T\s*:|P\s*:|Total\s*Credits|SYLLABUS|Course\s*(?:Code|Title|Name|Outcomes?|Objectives?)|"
+    r"(?:Course\s*)?(?:Title|Name)\s*$|Pre-?requisites?|Co-?requisites?|Assessment|Evaluation|Teaching\s+Scheme|Examination\s+Scheme|"
+    r"Module\b|Unit\b|Text\b|Reference|Books?\b|Category\b|Credits?\b|Scheme\b|By\s+|\d+\.\s+)|"
+    r"(?-i:^[a-z])|"
+    r"\b(?:students?\s+will|learners?\s+will|they\s+will|will\s+be\s+able(?:\s+to)?|"
+    r"(?:upon|on)\s+successful\s+completion|(?:at|by)\s+the\s+end\s+of\s+(?:this\s+)?course|"
+    r"the\s+objective\s+of|to\s+(?:equip|introduce)|this\s+course|"
+    r"from\s+the\s+following\s+list\s+of\s+experiments|list\s+of\s+experiments|"
+    r"Springer|Wiley|Pearson|McGraw|Elsevier|Edition|Publications?|Publishers?)\b|"
+    r"https?://|\bwww\.\S+|[\"“”\u201c\u201d]|\b(?:19|20)\d{2}\b)",
     re.IGNORECASE,
 )
 
@@ -384,14 +407,36 @@ _SKIP_SYLLABUS_TITLE_LINE_RE = re.compile(
 def _is_usable_syllabus_title(cand: str, code: str | None) -> bool:
     if not cand or len(cand) > 90 or cand.endswith("."):
         return False
-    if _SKIP_SYLLABUS_TITLE_LINE_RE.match(cand):
+    if _SKIP_SYLLABUS_TITLE_LINE_RE.search(cand):
         return False
     return not is_placeholder_subject(cand, code)
+
+
+def _scan_chunk_course_title(lines: list[str], code: str | None) -> str:
+    """Scan initial lines of a course block for an explicit `Course Title/Name` label."""
+    for l_idx, raw_line in enumerate(lines):
+        if re.match(r"^Course\s*(?:Title|Name)\s*[:\-]?\s*$", raw_line, re.IGNORECASE):
+            if l_idx + 1 < len(lines):
+                line_c = _clean_course_name(lines[l_idx + 1], code)
+                if _is_usable_syllabus_title(line_c, code):
+                    return line_c
+        m_title_line = re.match(
+            r"^Course(?!\s*(?:Outcomes?|Objectives?|Code|Category)\b)(?:\s*(?:Title|Name))?\s*(?:[:\-]\s*|\s+)(.+)$",
+            raw_line,
+            re.IGNORECASE,
+        )
+        if m_title_line:
+            line_c = _clean_course_name(m_title_line.group(1), code)
+            if _is_usable_syllabus_title(line_c, code):
+                return line_c
+    return ""
 
 
 def parse_syllabus_text(text: str, source_name: str) -> list[ParsedSyllabus]:
     """Parse one raw text blob into one or multiple ParsedSyllabus objects."""
     text = _clean_extracted_text(text)
+    scheme_year = extract_syllabus_scheme_year(source_name, text[:2500])
+    source_date, _ = extract_syllabus_source_date(source_name=source_name, scheme_year=scheme_year)
     header_matches = list(_COURSE_HEADER_RE.finditer(text))
     slices: list[tuple[str | None, str, str]] = []
 
@@ -407,19 +452,20 @@ def parse_syllabus_text(text: str, source_name: str) -> list[ParsedSyllabus]:
             if _UNIT_HEADER_RE.search(chunk):
                 cleaned_hdr = _clean_course_name(name, code)
                 if not _is_usable_syllabus_title(cleaned_hdr, code):
-                    found_alt = ""
-                    for line in chunk.splitlines()[1:8]:
-                        raw_line = line.strip()
-                        if _UNIT_HEADER_RE.match("\n" + raw_line) or _SKIP_SYLLABUS_TITLE_LINE_RE.match(raw_line):
-                            continue
-                        line_c = _clean_course_name(raw_line, code)
-                        if _is_usable_syllabus_title(line_c, code):
-                            found_alt = line_c
-                            break
+                    chunk_lines = [ln.strip() for ln in chunk.splitlines()[:12] if ln.strip()]
+                    found_alt = _scan_chunk_course_title(chunk_lines, code)
+                    if not found_alt:
+                        for raw_line in chunk_lines[1:8]:
+                            if _UNIT_HEADER_RE.match("\n" + raw_line) or _SKIP_SYLLABUS_TITLE_LINE_RE.search(raw_line):
+                                continue
+                            line_c = _clean_course_name(raw_line, code)
+                            if _is_usable_syllabus_title(line_c, code):
+                                found_alt = line_c
+                                break
                     if not found_alt and m.start() > 0:
                         pre_lines = [ln.strip() for ln in text[max(0, m.start() - 250) : m.start()].splitlines() if ln.strip()]
                         for raw_line in reversed(pre_lines[-3:]):
-                            if _UNIT_HEADER_RE.match("\n" + raw_line) or _SKIP_SYLLABUS_TITLE_LINE_RE.match(raw_line):
+                            if _UNIT_HEADER_RE.match("\n" + raw_line) or _SKIP_SYLLABUS_TITLE_LINE_RE.search(raw_line):
                                 continue
                             line_c = _clean_course_name(raw_line, code)
                             if _is_usable_syllabus_title(line_c, code):
@@ -444,6 +490,11 @@ def parse_syllabus_text(text: str, source_name: str) -> list[ParsedSyllabus]:
             candidate_name = _clean_course_name(raw_hdr, code)
             if _is_usable_syllabus_title(candidate_name, code):
                 name = candidate_name
+            else:
+                single_lines = [ln.strip() for ln in text[m0.start() : m0.start() + 800].splitlines()[:12] if ln.strip()]
+                alt = _scan_chunk_course_title(single_lines, code)
+                if alt:
+                    name = alt
         slices.append((code, name, text))
 
     results: list[ParsedSyllabus] = []
@@ -465,9 +516,182 @@ def parse_syllabus_text(text: str, source_name: str) -> list[ParsedSyllabus]:
                 course_name=clean_name,
                 source_file=source_name,
                 units=units,
+                scheme_year=scheme_year,
+                source_date=source_date,
             )
         )
     return results
+
+
+_MONTH_NUMS = {
+    "jan": 1, "january": 1,
+    "feb": 2, "february": 2,
+    "mar": 3, "march": 3,
+    "apr": 4, "april": 4,
+    "may": 5,
+    "jun": 6, "june": 6,
+    "jul": 7, "july": 7,
+    "aug": 8, "august": 8,
+    "sep": 9, "sept": 9, "september": 9,
+    "oct": 10, "october": 10,
+    "nov": 11, "november": 11,
+    "dec": 12, "december": 12,
+}
+
+
+def _parse_year_range_token(blob: str) -> int:
+    m4 = re.search(r"(20\d{2})\s*[-–_]\s*(20\d{2})", blob)
+    if m4:
+        y1, y2 = int(m4.group(1)), int(m4.group(2))
+        if 2015 <= y2 <= 2035 and 0 <= y2 - y1 <= 6:
+            return y2
+    m2 = re.search(r"(20\d{2})\s*[-–_]\s*(\d{2})(?!\d)", blob)
+    if m2:
+        y1 = int(m2.group(1))
+        y2 = (y1 // 100) * 100 + int(m2.group(2))
+        if 2015 <= y2 <= 2035 and 0 <= y2 - y1 <= 6:
+            return y2
+    ms = re.search(r"(?<!\d)(\d{2})\s*[-–_]\s*(\d{2})(?!\d)", blob)
+    if ms:
+        y1, y2 = int(ms.group(1)), int(ms.group(2))
+        if 15 <= y1 <= 35 and 1 <= y2 - y1 <= 6:
+            return 2000 + y2
+    return 0
+
+
+def extract_syllabus_scheme_year(source_name: str, header_text: str = "") -> int:
+    """Extract normalized academic scheme end-year (e.g. 2025-26 -> 2026, 2024-2028 -> 2028)."""
+    yr = _parse_year_range_token(source_name or "")
+    if yr > 0:
+        return yr
+    head = (header_text or "")[:2500]
+    if head:
+        m_sess = re.search(
+            r"(?:To\s+be\s+implemented\s+from\s+Session|Session|Academic\s+Year|w\.?\s*e\.?\s*f\.?(?:\s*AY)?)\s*[:\-]?\s*([^\n]{4,30})",
+            head,
+            re.IGNORECASE,
+        )
+        if m_sess:
+            yr = _parse_year_range_token(m_sess.group(1))
+            if yr > 0:
+                return yr
+        yr = _parse_year_range_token(head)
+        if yr > 0:
+            return yr
+    m_single = re.search(r"(20\d{2})\s*[-_ ]*scheme", source_name or "", re.IGNORECASE)
+    if m_single:
+        return int(m_single.group(1)) + 1
+    return 0
+
+
+def _valid_yyyymmdd(yr: int, mm: int, dd: int) -> int:
+    if not (2015 <= yr <= 2035):
+        return 0
+    try:
+        date(yr, mm, dd)
+        return yr * 10000 + mm * 100 + dd
+    except ValueError:
+        return 0
+
+
+def _extract_pdf_metadata_date(path: Path) -> int:
+    candidates: list[int] = []
+    try:
+        from pypdf import PdfReader
+
+        meta = PdfReader(str(path)).metadata or {}
+        for key in ("/ModDate", "/CreationDate"):
+            val = str(meta.get(key) or "")
+            m = re.search(r"D:(\d{4})(\d{2})(\d{2})", val)
+            if m:
+                d_val = _valid_yyyymmdd(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+                if d_val:
+                    candidates.append(d_val)
+    except Exception:
+        pass
+    if not candidates:
+        try:
+            raw = path.read_bytes()
+            chunk = raw[:8192] + raw[-8192:]
+            for m in re.finditer(rb"/(?:ModDate|CreationDate)\s*\(D:(\d{4})(\d{2})(\d{2})", chunk):
+                d_val = _valid_yyyymmdd(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+                if d_val:
+                    candidates.append(d_val)
+        except Exception:
+            pass
+    return max(candidates, default=0)
+
+
+def extract_syllabus_source_date(
+    path: Path | None = None,
+    *,
+    source_name: str = "",
+    scheme_year: int = 0,
+) -> tuple[int, bool]:
+    """Return `(YYYYMMDD, has_explicit_doc_date)` from filename, PDF metadata, or file mtime."""
+    name = source_name or (path.name if path else "")
+    stem = Path(name).stem if name else ""
+
+    # 1. Named month dates: 05-August-2025, 01-July-2025, 8th-Aug, 4-July
+    m_mon = re.search(
+        r"(?<!\d)(\d{1,2})(?:st|nd|rd|th)?[.\s_-]+(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)(?:[.\s_-]+(20\d{2}))?(?!\w)",
+        stem,
+        re.IGNORECASE,
+    )
+    if m_mon:
+        dd = int(m_mon.group(1))
+        mm = _MONTH_NUMS[m_mon.group(2).lower()]
+        if m_mon.group(3):
+            yr = int(m_mon.group(3))
+        elif scheme_year > 0:
+            yr = scheme_year - 1 if mm >= 6 else scheme_year
+        else:
+            yr = 0
+        d_val = _valid_yyyymmdd(yr, mm, dd)
+        if d_val:
+            return d_val, True
+
+    # 2. Dotted/dashed DD.MM.YYYY: 07.07.2025, 12.07.2025
+    m_dmy = re.search(r"(?<!\d)(\d{1,2})[._-](\d{1,2})[._-](20\d{2})(?!\d)", stem)
+    if m_dmy:
+        d_val = _valid_yyyymmdd(int(m_dmy.group(3)), int(m_dmy.group(2)), int(m_dmy.group(1)))
+        if d_val:
+            return d_val, True
+
+    # 3. Compact 7/8 digit dates: 2572025 -> 25/07/2025, 2352025 -> 23/05/2025
+    for m_comp in re.finditer(r"(?<!\d)(\d{7,8})(?!\d)", stem):
+        tok = m_comp.group(1)
+        if len(tok) == 8:
+            d_val = _valid_yyyymmdd(int(tok[:4]), int(tok[4:6]), int(tok[6:8])) or _valid_yyyymmdd(
+                int(tok[4:]), int(tok[2:4]), int(tok[:2])
+            )
+            if d_val:
+                return d_val, True
+        else:
+            yyyy = int(tok[-4:])
+            d_val = _valid_yyyymmdd(yyyy, int(tok[2:3]), int(tok[:2])) or _valid_yyyymmdd(
+                yyyy, int(tok[1:3]), int(tok[:1])
+            )
+            if d_val:
+                return d_val, True
+
+    # 4. PDF metadata /ModDate or /CreationDate
+    if path is not None and path.suffix.lower() == ".pdf" and path.exists():
+        pdf_date = _extract_pdf_metadata_date(path)
+        if pdf_date:
+            return pdf_date, True
+
+    # 5. File mtime fallback
+    if path is not None and path.exists():
+        dt = datetime.fromtimestamp(path.stat().st_mtime, tz=timezone.utc)
+        return dt.year * 10000 + dt.month * 100 + dt.day, False
+
+    return 0, False
+
+
+def _is_updated_syllabus_name(name: str) -> bool:
+    norm = re.sub(r"[_.-]+", " ", name or "")
+    return bool(re.search(r"\b(?:latest|updated|final)\b", norm, re.IGNORECASE))
 
 
 def ingest_syllabi_directory(
@@ -493,31 +717,70 @@ def ingest_syllabi_directory(
     for old_json in parsed_dir.rglob("*.json"):
         old_json.unlink()
 
-    all_syllabi: list[ParsedSyllabus] = []
+    grouped_files: dict[tuple[str, str], list[dict]] = {}
     for file_path in source_files:
         text = read_syllabus_text(file_path, ocr_if_scanned=ocr_scanned)
         parsed_list = parse_syllabus_text(text, file_path.name)
-        for syl in parsed_list:
-            prog, prog_slug, dept_label, dept_slug = resolve_syllabus_origin(
-                file_path=file_path,
-                raw_root=raw_dir,
-                source_name=syl.source_file,
-                course_code=syl.course_code,
-            )
-            syl.program = prog
-            syl.program_slug = prog_slug
-            syl.department = dept_label
-            syl.dept_slug = dept_slug
+        first_code = parsed_list[0].course_code if parsed_list else None
+        prog, prog_slug, dept_label, dept_slug = resolve_syllabus_origin(
+            file_path=file_path,
+            raw_root=raw_dir,
+            source_name=file_path.name,
+            course_code=first_code,
+        )
+        scheme_year = extract_syllabus_scheme_year(file_path.name, text[:2500])
+        source_date, has_doc_date = extract_syllabus_source_date(
+            file_path, source_name=file_path.name, scheme_year=scheme_year
+        )
+        is_updated = _is_updated_syllabus_name(file_path.name)
+        grouped_files.setdefault((prog_slug, dept_slug), []).append(
+            {
+                "file_path": file_path,
+                "parsed_list": parsed_list,
+                "origin": (prog, prog_slug, dept_label, dept_slug),
+                "scheme_year": scheme_year,
+                "source_date": source_date,
+                "rank": (scheme_year, int(has_doc_date), source_date, int(is_updated)),
+            }
+        )
 
-            src_hash = hashlib.sha1(
-                f"{prog_slug}/{dept_slug}/{syl.source_file}:{syl.course_code}:{syl.course_slug}".encode("utf-8")
-            ).hexdigest()[:6]
-            code_part = f"{syl.course_code.lower()}__" if syl.course_code else ""
-            target_dir = (parsed_dir / prog_slug / dept_slug) if (prog_slug and dept_slug) else parsed_dir
-            target_dir.mkdir(parents=True, exist_ok=True)
-            out_file = target_dir / f"{code_part}{syl.course_slug}__{src_hash}.json"
-            out_file.write_text(json.dumps(syl.to_dict(), indent=2), encoding="utf-8")
-            all_syllabi.append(syl)
+    all_syllabi: list[ParsedSyllabus] = []
+    for _grp_key, items in sorted(grouped_files.items()):
+        max_rank = max(item["rank"] for item in items)
+        for item in items:
+            file_path = item["file_path"]
+            is_latest = item["rank"] == max_rank
+            prog, prog_slug, dept_label, dept_slug = item["origin"]
+            for syl in item["parsed_list"]:
+                p_lbl, p_slug, d_lbl, d_slug = resolve_syllabus_origin(
+                    file_path=file_path,
+                    raw_root=raw_dir,
+                    source_name=syl.source_file,
+                    course_code=syl.course_code,
+                )
+                syl.program = p_lbl or prog
+                syl.program_slug = p_slug or prog_slug
+                syl.department = d_lbl or dept_label
+                syl.dept_slug = d_slug or dept_slug
+                syl.scheme_year = item["scheme_year"]
+                syl.source_date = item["source_date"]
+                syl.is_latest = is_latest
+
+                src_hash = hashlib.sha1(
+                    f"{syl.program_slug}/{syl.dept_slug}/{syl.source_file}:{syl.course_code}:{syl.course_slug}".encode(
+                        "utf-8"
+                    )
+                ).hexdigest()[:6]
+                code_part = f"{syl.course_code.lower()}__" if syl.course_code else ""
+                target_dir = (
+                    (parsed_dir / syl.program_slug / syl.dept_slug)
+                    if (syl.program_slug and syl.dept_slug)
+                    else parsed_dir
+                )
+                target_dir.mkdir(parents=True, exist_ok=True)
+                out_file = target_dir / f"{code_part}{syl.course_slug}__{src_hash}.json"
+                out_file.write_text(json.dumps(syl.to_dict(), indent=2), encoding="utf-8")
+                all_syllabi.append(syl)
 
     return all_syllabi
 
@@ -528,18 +791,16 @@ def load_parsed_syllabi(parsed_dir: Path) -> dict[str, ParsedSyllabus]:
     if not parsed_dir.exists():
         return mapping
 
+    def _syl_rank(syl: ParsedSyllabus) -> tuple[int, int, int, int, int]:
+        valid = int(not is_placeholder_subject(syl.course_name, syl.course_code))
+        return (int(syl.is_latest), syl.scheme_year, syl.source_date, valid, len(syl.units))
+
     def put_best(key: str, syl: ParsedSyllabus) -> None:
         existing = mapping.get(key)
-        if existing is None:
-            mapping[key] = syl
-            return
-        new_valid = not is_placeholder_subject(syl.course_name, syl.course_code)
-        old_valid = not is_placeholder_subject(existing.course_name, existing.course_code)
-        if new_valid and not old_valid:
-            mapping[key] = syl
-        elif new_valid == old_valid and len(syl.units) > len(existing.units):
+        if existing is None or _syl_rank(syl) > _syl_rank(existing):
             mapping[key] = syl
 
+    loaded_entries: list[tuple[ParsedSyllabus, bool]] = []
     for json_file in sorted(parsed_dir.rglob("*.json")):
         data = json.loads(json_file.read_text(encoding="utf-8"))
         units = [SyllabusUnit(**u) for u in data.get("units", [])]
@@ -561,27 +822,71 @@ def load_parsed_syllabi(parsed_dir: Path) -> dict[str, ParsedSyllabus]:
                 )
         if prog_slug or prog:
             prog, prog_slug = canonicalize_program(prog, prog_slug)
+
+        source_file = data.get("source_file", json_file.name)
+        scheme_year = int(data.get("scheme_year") or 0)
+        if scheme_year == 0:
+            scheme_year = extract_syllabus_scheme_year(source_file)
+        source_date = int(data.get("source_date") or 0)
+        if source_date == 0:
+            source_date, _ = extract_syllabus_source_date(source_name=source_file, scheme_year=scheme_year)
+
+        has_explicit_latest = "is_latest" in data
         syl = ParsedSyllabus(
             course_slug=data["course_slug"],
             course_code=data.get("course_code"),
             course_name=data["course_name"],
-            source_file=data.get("source_file", json_file.name),
+            source_file=source_file,
             units=units,
             program=prog,
             program_slug=prog_slug,
             department=dept_label,
             dept_slug=dept_slug,
+            scheme_year=scheme_year,
+            source_date=source_date,
+            is_latest=bool(data.get("is_latest", False)),
         )
+        loaded_entries.append((syl, has_explicit_latest))
+
+    # Recompute relative latest flags per (program_slug, dept_slug) if any JSON lacks explicit `is_latest`.
+    by_group: dict[tuple[str, str], list[tuple[ParsedSyllabus, bool]]] = {}
+    for entry in loaded_entries:
+        by_group.setdefault((entry[0].program_slug, entry[0].dept_slug), []).append(entry)
+
+    for _grp_key, group in by_group.items():
+        if all(has_flag for _s, has_flag in group):
+            continue
+        has_any_ver = any((s.scheme_year > 0 or s.source_date > 0) for s, _f in group)
+        if has_any_ver:
+            max_ver = max(
+                (s.scheme_year, s.source_date, int(_is_updated_syllabus_name(s.source_file)))
+                for s, _f in group
+            )
+            for s, has_flag in group:
+                if not has_flag:
+                    s.is_latest = (s.scheme_year, s.source_date, int(_is_updated_syllabus_name(s.source_file))) == max_ver
+        else:
+            max_sf = max(s.source_file for s, _f in group)
+            for s, has_flag in group:
+                if not has_flag:
+                    s.is_latest = s.source_file == max_sf
+
+    for syl, _has_flag in loaded_entries:
+        prog_slug = syl.program_slug
+        dept_slug = syl.dept_slug
+        is_legacy_dept = dept_slug.startswith("legacy")
         put_best(syl.course_slug, syl)
         if prog_slug:
-            put_best(f"{prog_slug}::{syl.course_slug}", syl)
+            if not is_legacy_dept:
+                put_best(f"{prog_slug}::{syl.course_slug}", syl)
             if dept_slug:
                 put_best(f"{prog_slug}::{dept_slug}::{syl.course_slug}", syl)
         if syl.course_code:
             code_up = syl.course_code.upper()
             put_best(code_up, syl)
             if prog_slug:
-                put_best(f"{prog_slug}::{code_up}", syl)
+                if not is_legacy_dept:
+                    put_best(f"{prog_slug}::{code_up}", syl)
                 if dept_slug:
                     put_best(f"{prog_slug}::{dept_slug}::{code_up}", syl)
     return mapping
@@ -594,21 +899,37 @@ def lookup_syllabus(
     dept_slug: str = "",
     course_codes: list[str] | tuple[str, ...] = (),
     subject_slug: str = "",
+    latest_only: bool = False,
 ) -> ParsedSyllabus | None:
-    """Resolve the best matching syllabus preferring `(program_slug, dept_slug)` before global keys."""
+    """Resolve the best matching syllabus preferring `(program_slug, dept_slug)` within program scope."""
     _, p = canonicalize_program(None, program_slug) if program_slug else ("", "")
     d = (dept_slug or "").lower().strip()
     s = (subject_slug or "").strip()
     subj_is_placeholder = not s or is_placeholder_subject(s.replace("-", " "))
+    allow_prog_wide = d in {"", "fy", "common"} or not latest_only
+
+    def _slug_keys(slug_val: str) -> tuple[str, ...]:
+        if p:
+            keys = [f"{p}::{d}::{slug_val}"] if d else []
+            if allow_prog_wide:
+                keys.append(f"{p}::{slug_val}")
+            return tuple(keys)
+        return (slug_val,)
+
+    def _code_keys(code_val: str) -> tuple[str, ...]:
+        if p:
+            keys = [f"{p}::{d}::{code_val}"] if d else []
+            if allow_prog_wide:
+                keys.append(f"{p}::{code_val}")
+            return tuple(keys)
+        return (code_val,)
 
     if s and not subj_is_placeholder:
-        for key in (
-            f"{p}::{d}::{s}" if (p and d) else "",
-            f"{p}::{s}" if p else "",
-            s,
-        ):
+        for key in _slug_keys(s):
             if key and key in syllabi_map:
                 hit = syllabi_map[key]
+                if latest_only and not hit.is_latest:
+                    continue
                 if not is_placeholder_subject(hit.course_name, hit.course_code):
                     return hit
 
@@ -617,13 +938,11 @@ def lookup_syllabus(
         c = (raw_code or "").upper().strip()
         if not c:
             continue
-        for key in (
-            f"{p}::{d}::{c}" if (p and d) else "",
-            f"{p}::{c}" if p else "",
-            c,
-        ):
+        for key in _code_keys(c):
             if key and key in syllabi_map:
                 hit = syllabi_map[key]
+                if latest_only and not hit.is_latest:
+                    continue
                 hit_placeholder = is_placeholder_subject(hit.course_name, hit.course_code)
                 if not hit_placeholder:
                     if subj_is_placeholder or slugs_compatible(s, hit.course_slug):

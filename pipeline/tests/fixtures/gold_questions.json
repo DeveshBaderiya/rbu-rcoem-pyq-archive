@@ -1,0 +1,306 @@
+{
+  "syllabus": {
+    "course_slug": "computer-science-core-benchmark",
+    "course_code": "CST301",
+    "course_name": "Algorithms, Systems & Databases",
+    "source_file": "benchmark_6unit.txt",
+    "units": [
+      {
+        "unit_number": 1,
+        "title": "Asymptotic Analysis and Recurrences",
+        "hours": 8,
+        "topics": [
+          "Asymptotic notations Big O Omega Theta",
+          "Time and space complexity analysis",
+          "Iterative algorithm loop invariant proof",
+          "Best average and worst case complexity",
+          "Substitution method for recurrences",
+          "Recursion tree method",
+          "Master theorem for divide and conquer",
+          "Amortized analysis aggregate method",
+          "Amortized accounting method",
+          "Amortized potential function method",
+          "Binary search complexity",
+          "Merge sort recurrence analysis",
+          "Quicksort partition and randomized analysis",
+          "Strassen matrix multiplication",
+          "Karatsuba fast multiplication",
+          "Lower bound decision tree sorting",
+          "Counting sort and radix sort linear time"
+        ]
+      },
+      {
+        "unit_number": 2,
+        "title": "Trees and Balanced Search Structures",
+        "hours": 8,
+        "topics": [
+          "Binary search tree insertion deletion",
+          "AVL tree LL RR LR RL rotations",
+          "Red black tree properties and insertion",
+          "B tree and B+ tree indexing",
+          "Trie and prefix search structures",
+          "Heap sort and priority queue operations"
+        ]
+      },
+      {
+        "unit_number": 3,
+        "title": "Graph Algorithms and Dynamic Programming",
+        "hours": 10,
+        "topics": [
+          "Breadth first search BFS topological sort",
+          "Depth first search DFS strongly connected components",
+          "Dijkstra single source shortest path",
+          "Bellman Ford negative cycle detection",
+          "Prim and Kruskal minimum spanning tree",
+          "0/1 knapsack dynamic programming",
+          "Longest common subsequence LCS",
+          "Floyd Warshall all pairs shortest path"
+        ]
+      },
+      {
+        "unit_number": 4,
+        "title": "Relational Databases and Normalization",
+        "hours": 8,
+        "topics": [
+          "Entity relationship ER modeling",
+          "Relational algebra selection projection join",
+          "SQL nested queries and aggregation",
+          "Functional dependencies and attribute closure",
+          "1NF 2NF 3NF and BCNF decomposition",
+          "Lossless join and dependency preservation"
+        ]
+      },
+      {
+        "unit_number": 5,
+        "title": "Transactions, Concurrency and Distributed Storage",
+        "hours": 8,
+        "topics": [
+          "ACID transaction properties and serializability",
+          "Conflict serializability precedence graph",
+          "Two phase locking 2PL protocol",
+          "Timestamp ordering concurrency control",
+          "Deadlock detection wait for graph",
+          "Write ahead logging ARIES crash recovery"
+        ]
+      },
+      {
+        "unit_number": 6,
+        "title": "Distributed Consensus and NoSQL Systems",
+        "hours": 6,
+        "topics": [
+          "CAP theorem consistency availability partition tolerance",
+          "BASE eventual consistency in NoSQL",
+          "Raft consensus leader election",
+          "Consistent hashing and sharding"
+        ]
+      }
+    ]
+  },
+  "boilerplate_traps": [
+    {"id": "bp-01", "text": "Use of Non \u2013 programmable calculator is permitted.", "is_boilerplate": true},
+    {"id": "bp-02", "text": "Use of non\u2014programmable scientific calculator is allowed.", "is_boilerplate": true},
+    {"id": "bp-03", "text": "Solve any Two :\u2014", "is_boilerplate": true},
+    {"id": "bp-04", "text": "Solve any Two :\u2013\u2013", "is_boilerplate": true},
+    {"id": "bp-05", "text": "Solve any two :\u2014 10", "is_boilerplate": true},
+    {"id": "bp-06", "text": "Attempt any Three :\u2014", "is_boilerplate": true},
+    {"id": "bp-07", "text": "Write short notes on (any two) :\u2014", "is_boilerplate": true},
+    {"id": "bp-08", "text": "Answer (any two) :", "is_boilerplate": true},
+    {"id": "bp-09", "text": "Solve (any two) \u2014", "is_boilerplate": true},
+    {"id": "bp-10", "text": "Attempt the following :", "is_boilerplate": true},
+    {"id": "bp-11", "text": "Answer the following questions.", "is_boilerplate": true},
+    {"id": "bp-12", "text": "Questions carry marks as indicated against them.", "is_boilerplate": true},
+    {"id": "bp-13", "text": "All questions carry marks as indicated against them.", "is_boilerplate": true},
+    {"id": "bp-14", "text": "1. Questions carry marks as indicated.", "is_boilerplate": true},
+    {"id": "bp-15", "text": "All the questions are compulsory. All questions carry marks as indicated against", "is_boilerplate": true},
+    {"id": "bp-16", "text": "(3) Draw neat sketches wherever Necgasary.", "is_boilerplate": true},
+    {"id": "bp-17", "text": "5. Tilustrate your answers wherever necessary with neat diagrams.", "is_boilerplate": true},
+    {"id": "bp-18", "text": "Mllustrate your answer with neat sketches wherever applicable.", "is_boilerplate": true},
+    {"id": "bp-19", "text": "Illustrate Arduino sketches wherever necessary with suitable comments.", "is_boilerplate": true},
+    {"id": "bp-20", "text": "Diagrams and chemical equations should be given wherever Necgasary.", "is_boilerplate": true},
+    {"id": "bp-21", "text": "Use examples and illustrations wherever necessary.", "is_boilerplate": true},
+    {"id": "bp-22", "text": "Explain your answer with neat sketches, wherever applicable.", "is_boilerplate": true},
+    {"id": "bp-23", "text": "Draw well labeled diagram/illustrations wherever necessary.", "is_boilerplate": true},
+    {"id": "bp-24", "text": "All of the above.", "is_boilerplate": true},
+    {"id": "bp-25", "text": "(d) All of the above.", "is_boilerplate": true},
+    {"id": "bp-26", "text": "d) None of the above", "is_boilerplate": true},
+    {"id": "bp-27", "text": "(E) None of the above.", "is_boilerplate": true},
+    {"id": "bp-28", "text": "None of the mentioned.", "is_boilerplate": true},
+    {"id": "bp-29", "text": "{a) All questions carry equal marks. Due credit will be given to neatness and adequate dimensions. Assume suitable data wherever necessary. Illustrate your answers wherever necessary.", "is_boilerplate": true},
+    {"id": "bp-30", "text": "Assume suitable data wherever necessary.", "is_boilerplate": true},
+    {"id": "bp-31", "text": "Due credit will be given to neatness and adequate dimensions.", "is_boilerplate": true},
+    {"id": "bp-32", "text": "Figures to the right indicate full marks.", "is_boilerplate": true},
+    {"id": "bp-33", "text": "Mobile phones are strictly prohibited inside the examination hall.", "is_boilerplate": true},
+    {"id": "bp-34", "text": "Instructions to Candidates :-", "is_boilerplate": true},
+    {"id": "bp-35", "text": "Give proper justification citing examples.", "is_boilerplate": true},
+    {"id": "bp-36", "text": "2. All questions carry equal marks.", "is_boilerplate": true},
+    {"id": "bp-37", "text": "(4) Solve any Four questions from the following.", "is_boilerplate": true},
+    {"id": "bp-38", "text": "Attempt any Five :", "is_boilerplate": true},
+    {"id": "bp-39", "text": "Write notes on any three of the following:", "is_boilerplate": true},
+    {"id": "bp-40", "text": "Answer any two of the following.", "is_boilerplate": true},
+    {"id": "bp-41", "text": "Discuss sensor node components and demonstrate architecture of Hogthrob sensor node with a neat sketch.", "is_boilerplate": false},
+    {"id": "bp-42", "text": "Write an Arduino sketch to change the intensity of an LED over a Bluetooth module.", "is_boilerplate": false},
+    {"id": "bp-43", "text": "What is a twist drill? Draw a neat sketch of a twist drill and show different parts on it.", "is_boilerplate": false},
+    {"id": "bp-44", "text": "Explain with neat sketch the working of a crank and slotted lever quick return mechanism.", "is_boilerplate": false},
+    {"id": "bp-45", "text": "Explain CAP theorem in DBMS.", "is_boilerplate": false}
+  ],
+  "questions": [
+    {"id": "q-001", "paper_id": "p2021", "year": 2021, "marks": 6.0, "expected_unit": 1, "is_clusterable": true, "text": "Define Big O, Omega and Theta asymptotic notations with graphical representation."},
+    {"id": "q-002", "paper_id": "p2022", "year": 2022, "marks": 6.0, "expected_unit": 1, "is_clusterable": true, "text": "Explain asymptotic notations Big O, Omega and Theta with formal mathematical definitions."},
+    {"id": "q-003", "paper_id": "p2021", "year": 2021, "marks": 7.0, "expected_unit": 1, "is_clusterable": true, "text": "Solve the recurrence relation T(n) = 2T(n/2) + n using the recursion tree method."},
+    {"id": "q-004", "paper_id": "p2022", "year": 2022, "marks": 7.0, "expected_unit": 1, "is_clusterable": true, "text": "State the Master theorem for divide and conquer recurrences and solve T(n) = 4T(n/2) + n."},
+    {"id": "q-005", "paper_id": "p2023", "year": 2023, "marks": 6.0, "expected_unit": 1, "is_clusterable": true, "text": "Perform amortized analysis of a dynamic table using the potential function method."},
+    {"id": "q-006", "paper_id": "p2024", "year": 2024, "marks": 6.0, "expected_unit": 1, "is_clusterable": true, "text": "Analyze best, average and worst case time complexity of randomized quicksort partition."},
+    {"id": "q-007", "paper_id": "p2023", "year": 2023, "marks": 5.0, "expected_unit": 1, "is_clusterable": true, "text": "Explain Strassen matrix multiplication algorithm and derive its recurrence complexity."},
+    {"id": "q-008", "paper_id": "p2024", "year": 2024, "marks": 5.0, "expected_unit": 1, "is_clusterable": true, "text": "Derive the decision tree lower bound for comparison based sorting algorithms."},
+    {"id": "q-009", "paper_id": "p2021", "year": 2021, "marks": 5.0, "expected_unit": 1, "is_clusterable": true, "text": "Write an algorithm for counting sort and radix sort and prove linear time complexity."},
+    {"id": "q-010", "paper_id": "p2022", "year": 2022, "marks": 6.0, "expected_unit": 1, "is_clusterable": true, "text": "Analyze merge sort recurrence using substitution method and derive space complexity."},
+    {"id": "q-011", "paper_id": "p2023", "year": 2023, "marks": 5.0, "expected_unit": 1, "is_clusterable": true, "text": "Explain amortized analysis aggregate method with binary counter increment example."},
+    {"id": "q-012", "paper_id": "p2024", "year": 2024, "marks": 5.0, "expected_unit": 1, "is_clusterable": true, "text": "Prove loop invariant correctness for iterative binary search algorithm."},
+    {"id": "q-013", "paper_id": "p2021", "year": 2021, "marks": 8.0, "expected_unit": 2, "is_clusterable": true, "text": "Explain AVL tree LL, RR, LR and RL rotations with an example insertion sequence."},
+    {"id": "q-014", "paper_id": "p2022", "year": 2022, "marks": 8.0, "expected_unit": 2, "is_clusterable": true, "text": "Explain AVL tree LL, RR, LR and RL rotations with a step by step insertion sequence."},
+    {"id": "q-015", "paper_id": "p2023", "year": 2023, "marks": 7.0, "expected_unit": 2, "is_clusterable": true, "text": "State the properties of a Red Black tree and explain insertion rebalancing cases."},
+    {"id": "q-016", "paper_id": "p2024", "year": 2024, "marks": 7.0, "expected_unit": 2, "is_clusterable": true, "text": "Compare B tree and B+ tree indexing structures for database file organization."},
+    {"id": "q-017", "paper_id": "p2021", "year": 2021, "marks": 6.0, "expected_unit": 2, "is_clusterable": true, "text": "Write algorithms for binary search tree insertion and deletion with three cases."},
+    {"id": "q-018", "paper_id": "p2022", "year": 2022, "marks": 5.0, "expected_unit": 2, "is_clusterable": true, "text": "Explain heap sort algorithm and priority queue extract max operation."},
+    {"id": "q-019", "paper_id": "p2023", "year": 2023, "marks": 5.0, "expected_unit": 2, "is_clusterable": true, "text": "Describe trie prefix search data structure for dictionary autocomplete."},
+    {"id": "q-020", "paper_id": "p2024", "year": 2024, "marks": 4.0, "expected_unit": 2, "is_clusterable": true, "text": "AVL tree rotation."},
+    {"id": "q-021", "paper_id": "p2021", "year": 2021, "marks": 8.0, "expected_unit": 3, "is_clusterable": true, "text": "Explain Dijkstra single source shortest path algorithm on a weighted graph."},
+    {"id": "q-022", "paper_id": "p2022", "year": 2022, "marks": 8.0, "expected_unit": 3, "is_clusterable": true, "text": "Apply Dijkstra single source shortest path algorithm on a directed weighted graph."},
+    {"id": "q-023", "paper_id": "p2023", "year": 2023, "marks": 8.0, "expected_unit": 3, "is_clusterable": true, "text": "Solve the 0/1 knapsack dynamic programming problem using bottom up tabulation."},
+    {"id": "q-024", "paper_id": "p2024", "year": 2024, "marks": 8.0, "expected_unit": 3, "is_clusterable": true, "text": "Compare Prim and Kruskal minimum spanning tree algorithms on a connected graph."},
+    {"id": "q-025", "paper_id": "p2021", "year": 2021, "marks": 7.0, "expected_unit": 3, "is_clusterable": true, "text": "Explain Bellman Ford shortest path algorithm and negative cycle detection."},
+    {"id": "q-026", "paper_id": "p2022", "year": 2022, "marks": 7.0, "expected_unit": 3, "is_clusterable": true, "text": "Find longest common subsequence LCS using dynamic programming recurrence."},
+    {"id": "q-027", "paper_id": "p2023", "year": 2023, "marks": 7.0, "expected_unit": 3, "is_clusterable": true, "text": "Explain depth first search DFS and strongly connected components algorithm."},
+    {"id": "q-028", "paper_id": "p2024", "year": 2024, "marks": 7.0, "expected_unit": 3, "is_clusterable": true, "text": "Explain breadth first search BFS and topological sort on a DAG."},
+    {"id": "q-029", "paper_id": "p2023", "year": 2023, "marks": 6.0, "expected_unit": 3, "is_clusterable": true, "text": "Write Floyd Warshall all pairs shortest path dynamic programming algorithm."},
+    {"id": "q-030", "paper_id": "p2024", "year": 2024, "marks": 4.0, "expected_unit": 3, "is_clusterable": true, "text": "Dijkstra shortest path"},
+    {"id": "q-031", "paper_id": "p2021", "year": 2021, "marks": 6.0, "expected_unit": 4, "is_clusterable": true, "text": "Explain 1NF, 2NF, 3NF and BCNF normalization with decomposition examples."},
+    {"id": "q-032", "paper_id": "p2022", "year": 2022, "marks": 6.0, "expected_unit": 4, "is_clusterable": true, "text": "Verify lossless join and dependency preservation during BCNF decomposition."},
+    {"id": "q-033", "paper_id": "p2023", "year": 2023, "marks": 6.0, "expected_unit": 4, "is_clusterable": true, "text": "Compute attribute closure from functional dependencies to determine candidate keys."},
+    {"id": "q-034", "paper_id": "p2024", "year": 2024, "marks": 6.0, "expected_unit": 4, "is_clusterable": true, "text": "Design an Entity Relationship ER diagram for a university library system."},
+    {"id": "q-035", "paper_id": "p2021", "year": 2021, "marks": 5.0, "expected_unit": 4, "is_clusterable": true, "text": "Explain relational algebra selection, projection and natural join operators."},
+    {"id": "q-036", "paper_id": "p2022", "year": 2022, "marks": 5.0, "expected_unit": 4, "is_clusterable": true, "text": "Write SQL nested queries using GROUP BY and HAVING aggregation clauses."},
+    {"id": "q-037", "paper_id": "p2021", "year": 2021, "marks": 7.0, "expected_unit": 5, "is_clusterable": true, "text": "Explain ACID transaction properties and conflict serializability precedence graph."},
+    {"id": "q-038", "paper_id": "p2022", "year": 2022, "marks": 7.0, "expected_unit": 5, "is_clusterable": true, "text": "Explain strict two phase locking 2PL concurrency control protocol."},
+    {"id": "q-039", "paper_id": "p2023", "year": 2023, "marks": 7.0, "expected_unit": 5, "is_clusterable": true, "text": "Describe write ahead logging and ARIES crash recovery phases."},
+    {"id": "q-040", "paper_id": "p2024", "year": 2024, "marks": 6.0, "expected_unit": 5, "is_clusterable": true, "text": "Explain timestamp ordering concurrency control protocol and Thomas write rule."},
+    {"id": "q-041", "paper_id": "p2023", "year": 2023, "marks": 5.0, "expected_unit": 5, "is_clusterable": true, "text": "Explain deadlock detection using wait for graph in transaction management."},
+    {"id": "q-042", "paper_id": "p2024", "year": 2024, "marks": 5.0, "expected_unit": 5, "is_clusterable": true, "text": "Check conflict serializability by constructing a precedence graph for the schedule."},
+    {"id": "q-043", "paper_id": "p2021", "year": 2021, "marks": 10.0, "expected_unit": 6, "is_clusterable": true, "text": "State and explain CAP theorem consistency, availability and partition tolerance trade-offs."},
+    {"id": "q-044", "paper_id": "p2022", "year": 2022, "marks": 10.0, "expected_unit": 6, "is_clusterable": true, "text": "CAP theorem in DBMS."},
+    {"id": "q-045", "paper_id": "p2023", "year": 2023, "marks": 10.0, "expected_unit": 6, "is_clusterable": true, "text": "CAP theorem in DBMS."},
+    {"id": "q-046", "paper_id": "p2024", "year": 2024, "marks": 10.0, "expected_unit": 6, "is_clusterable": true, "text": "Explain Raft consensus leader election and log replication mechanism."},
+    {"id": "q-047", "paper_id": "p2023", "year": 2023, "marks": 10.0, "expected_unit": 6, "is_clusterable": true, "text": "Explain consistent hashing and horizontal sharding in distributed NoSQL databases."},
+    {"id": "q-048", "paper_id": "p2024", "year": 2024, "marks": 10.0, "expected_unit": 6, "is_clusterable": true, "text": "Compare ACID transactions with BASE eventual consistency in NoSQL systems."},
+    {"id": "q-049", "paper_id": "p2025", "year": 2025, "marks": 6.0, "expected_unit": 1, "is_clusterable": true, "text": "Define Big O and Theta asymptotic complexity bounds with examples."},
+    {"id": "q-050", "paper_id": "p2025", "year": 2025, "marks": 5.0, "expected_unit": 1, "is_clusterable": true, "text": "Explain amortized potential function method for stack multipop operation."},
+    {"id": "q-051", "paper_id": "p2025", "year": 2025, "marks": 5.0, "expected_unit": 1, "is_clusterable": true, "text": "Apply Karatsuba fast multiplication algorithm and write its recurrence relation."},
+    {"id": "q-052", "paper_id": "p2025", "year": 2025, "marks": 6.0, "expected_unit": 2, "is_clusterable": true, "text": "Construct an AVL tree using LL and LR rotations for given keys."},
+    {"id": "q-053", "paper_id": "p2025", "year": 2025, "marks": 6.0, "expected_unit": 2, "is_clusterable": true, "text": "Explain B+ tree node splitting during dynamic database indexing."},
+    {"id": "q-054", "paper_id": "p2025", "year": 2025, "marks": 6.0, "expected_unit": 2, "is_clusterable": true, "text": "Write heapify procedure for heap sort and analyze its worst case complexity."},
+    {"id": "q-055", "paper_id": "p2025", "year": 2025, "marks": 7.0, "expected_unit": 3, "is_clusterable": true, "text": "Apply Kruskal minimum spanning tree algorithm using disjoint set union."},
+    {"id": "q-056", "paper_id": "p2025", "year": 2025, "marks": 7.0, "expected_unit": 3, "is_clusterable": true, "text": "Explain Bellman Ford relaxation step and detect negative weight cycles."},
+    {"id": "q-057", "paper_id": "p2025", "year": 2025, "marks": 7.0, "expected_unit": 3, "is_clusterable": true, "text": "Trace breadth first search BFS traversal and topological sort ordering."},
+    {"id": "q-058", "paper_id": "p2025", "year": 2025, "marks": 6.0, "expected_unit": 4, "is_clusterable": true, "text": "Normalize a relation up to BCNF and check lossless join property."},
+    {"id": "q-059", "paper_id": "p2025", "year": 2025, "marks": 5.0, "expected_unit": 4, "is_clusterable": true, "text": "Write relational algebra expressions using selection, projection and join."},
+    {"id": "q-060", "paper_id": "p2025", "year": 2025, "marks": 5.0, "expected_unit": 4, "is_clusterable": true, "text": "Identify functional dependencies and compute canonical cover of a schema."},
+    {"id": "q-061", "paper_id": "p2025", "year": 2025, "marks": 6.0, "expected_unit": 5, "is_clusterable": true, "text": "Explain two phase locking 2PL and how cascading rollbacks are prevented."},
+    {"id": "q-062", "paper_id": "p2025", "year": 2025, "marks": 6.0, "expected_unit": 5, "is_clusterable": true, "text": "Explain ARIES crash recovery undo and redo passes using write ahead logging."},
+    {"id": "q-063", "paper_id": "p2025", "year": 2025, "marks": 6.0, "expected_unit": 5, "is_clusterable": true, "text": "Draw wait for graph for deadlock detection in concurrent transactions."},
+    {"id": "q-064", "paper_id": "p2025", "year": 2025, "marks": 10.0, "expected_unit": 6, "is_clusterable": true, "text": "Explain CAP theorem consistency and availability trade-offs in distributed NoSQL stores."},
+    {"id": "q-065", "paper_id": "p2025", "year": 2025, "marks": 10.0, "expected_unit": 6, "is_clusterable": true, "text": "Explain Raft consensus leader election term transitions and heartbeats."},
+    {"id": "q-066", "paper_id": "p2025", "year": 2025, "marks": 10.0, "expected_unit": 6, "is_clusterable": true, "text": "Describe consistent hashing virtual nodes for balanced sharding."},
+    {"id": "q-067", "paper_id": "p2020", "year": 2020, "marks": 5.0, "expected_unit": 1, "is_clusterable": true, "text": "Analyze best and worst case complexity of quicksort partition."},
+    {"id": "q-068", "paper_id": "p2020", "year": 2020, "marks": 5.0, "expected_unit": 1, "is_clusterable": true, "text": "Explain amortized accounting method with dynamic array doubling."},
+    {"id": "q-069", "paper_id": "p2020", "year": 2020, "marks": 5.0, "expected_unit": 1, "is_clusterable": true, "text": "Solve divide and conquer recurrence using Master theorem cases."},
+    {"id": "q-070", "paper_id": "p2020", "year": 2020, "marks": 6.0, "expected_unit": 2, "is_clusterable": true, "text": "Insert keys into a Red Black tree and perform color flips and rotations."},
+    {"id": "q-071", "paper_id": "p2020", "year": 2020, "marks": 6.0, "expected_unit": 2, "is_clusterable": true, "text": "Implement trie prefix search for efficient string matching."},
+    {"id": "q-072", "paper_id": "p2020", "year": 2020, "marks": 6.0, "expected_unit": 2, "is_clusterable": true, "text": "Explain binary search tree deletion when node has two children."},
+    {"id": "q-073", "paper_id": "p2020", "year": 2020, "marks": 7.0, "expected_unit": 3, "is_clusterable": true, "text": "Use dynamic programming to compute longest common subsequence LCS."},
+    {"id": "q-074", "paper_id": "p2020", "year": 2020, "marks": 7.0, "expected_unit": 3, "is_clusterable": true, "text": "Find minimum spanning tree using Prim algorithm with priority queue."},
+    {"id": "q-075", "paper_id": "p2020", "year": 2020, "marks": 7.0, "expected_unit": 3, "is_clusterable": true, "text": "Compute strongly connected components using depth first search DFS."},
+    {"id": "q-076", "paper_id": "p2020", "year": 2020, "marks": 6.0, "expected_unit": 4, "is_clusterable": true, "text": "Decompose schema into 3NF preserving functional dependencies."},
+    {"id": "q-077", "paper_id": "p2020", "year": 2020, "marks": 6.0, "expected_unit": 4, "is_clusterable": true, "text": "Write SQL nested queries for aggregate maximum and average values."},
+    {"id": "q-078", "paper_id": "p2020", "year": 2020, "marks": 5.0, "expected_unit": 4, "is_clusterable": true, "text": "Convert Entity Relationship ER diagram with weak entities to tables."},
+    {"id": "q-079", "paper_id": "p2020", "year": 2020, "marks": 6.0, "expected_unit": 5, "is_clusterable": true, "text": "Define ACID transaction properties atomicity, consistency, isolation and durability."},
+    {"id": "q-080", "paper_id": "p2020", "year": 2020, "marks": 6.0, "expected_unit": 5, "is_clusterable": true, "text": "Check serializability using conflict serializability precedence graph."},
+    {"id": "q-081", "paper_id": "p2020", "year": 2020, "marks": 6.0, "expected_unit": 5, "is_clusterable": true, "text": "Explain timestamp ordering protocol for transaction concurrency control."},
+    {"id": "q-082", "paper_id": "p2020", "year": 2020, "marks": 10.0, "expected_unit": 6, "is_clusterable": true, "text": "Discuss BASE eventual consistency versus strict ACID consistency in NoSQL."},
+    {"id": "q-083", "paper_id": "p2020", "year": 2020, "marks": 10.0, "expected_unit": 6, "is_clusterable": true, "text": "Explain consistent hashing ring and partition tolerance under node failure."},
+    {"id": "q-084", "paper_id": "p2019", "year": 2019, "marks": 5.0, "expected_unit": 1, "is_clusterable": true, "text": "Explain counting sort and radix sort stability and linear runtime."},
+    {"id": "q-085", "paper_id": "p2019", "year": 2019, "marks": 5.0, "expected_unit": 1, "is_clusterable": true, "text": "Derive time and space complexity of merge sort recurrence."},
+    {"id": "q-086", "paper_id": "p2019", "year": 2019, "marks": 5.0, "expected_unit": 1, "is_clusterable": true, "text": "Solve recurrence using recursion tree method and verify via substitution."},
+    {"id": "q-087", "paper_id": "p2019", "year": 2019, "marks": 6.0, "expected_unit": 2, "is_clusterable": true, "text": "Explain AVL tree LR and RL double rotations with balance factors."},
+    {"id": "q-088", "paper_id": "p2019", "year": 2019, "marks": 6.0, "expected_unit": 2, "is_clusterable": true, "text": "Compare B tree and B+ tree range query performance."},
+    {"id": "q-089", "paper_id": "p2019", "year": 2019, "marks": 6.0, "expected_unit": 2, "is_clusterable": true, "text": "Build max heap priority queue and analyze heap sort runtime."},
+    {"id": "q-090", "paper_id": "p2019", "year": 2019, "marks": 7.0, "expected_unit": 3, "is_clusterable": true, "text": "Solve 0/1 knapsack dynamic programming recurrence and reconstruct chosen items."},
+    {"id": "q-091", "paper_id": "p2019", "year": 2019, "marks": 7.0, "expected_unit": 3, "is_clusterable": true, "text": "Trace Floyd Warshall all pairs shortest path distance matrix updates."},
+    {"id": "q-092", "paper_id": "p2019", "year": 2019, "marks": 7.0, "expected_unit": 3, "is_clusterable": true, "text": "Trace Dijkstra single source shortest path algorithm using min heap."},
+    {"id": "q-093", "paper_id": "p2019", "year": 2019, "marks": 6.0, "expected_unit": 4, "is_clusterable": true, "text": "Explain 1NF, 2NF, 3NF and BCNF normal forms with anomalies."},
+    {"id": "q-094", "paper_id": "p2019", "year": 2019, "marks": 6.0, "expected_unit": 4, "is_clusterable": true, "text": "Compute attribute closure and check dependency preservation in normalization."},
+    {"id": "q-095", "paper_id": "p2019", "year": 2019, "marks": 5.0, "expected_unit": 4, "is_clusterable": true, "text": "Write relational algebra selection, projection and equi join queries."},
+    {"id": "q-096", "paper_id": "p2019", "year": 2019, "marks": 6.0, "expected_unit": 5, "is_clusterable": true, "text": "Explain two phase locking 2PL protocol and deadlock prevention."},
+    {"id": "q-097", "paper_id": "p2019", "year": 2019, "marks": 6.0, "expected_unit": 5, "is_clusterable": true, "text": "Explain write ahead logging checkpoints in ARIES crash recovery."},
+    {"id": "q-098", "paper_id": "p2019", "year": 2019, "marks": 6.0, "expected_unit": 5, "is_clusterable": true, "text": "Construct wait for graph to detect deadlocks across transactions."},
+    {"id": "q-099", "paper_id": "p2019", "year": 2019, "marks": 10.0, "expected_unit": 6, "is_clusterable": true, "text": "Explain Raft consensus leader election and split vote resolution."},
+    {"id": "q-100", "paper_id": "p2019", "year": 2019, "marks": 10.0, "expected_unit": 6, "is_clusterable": true, "text": "Explain CAP theorem partition tolerance versus availability in distributed systems."},
+    {"id": "q-101", "paper_id": "p2018", "year": 2018, "marks": 5.0, "expected_unit": 1, "is_clusterable": true, "text": "Compare substitution method and Master theorem for solving recurrences."},
+    {"id": "q-102", "paper_id": "p2018", "year": 2018, "marks": 5.0, "expected_unit": 1, "is_clusterable": true, "text": "Explain decision tree lower bound for sorting n elements."},
+    {"id": "q-103", "paper_id": "p2018", "year": 2018, "marks": 6.0, "expected_unit": 2, "is_clusterable": true, "text": "Explain AVL tree rotation rebalancing after node deletion."},
+    {"id": "q-104", "paper_id": "p2018", "year": 2018, "marks": 6.0, "expected_unit": 2, "is_clusterable": true, "text": "Explain Red Black tree black height invariant and rotations."},
+    {"id": "q-105", "paper_id": "p2018", "year": 2018, "marks": 7.0, "expected_unit": 3, "is_clusterable": true, "text": "Compare Prim and Kruskal minimum spanning tree greedy algorithms."},
+    {"id": "q-106", "paper_id": "p2018", "year": 2018, "marks": 7.0, "expected_unit": 3, "is_clusterable": true, "text": "Explain Bellman Ford shortest path algorithm on weighted edges."},
+    {"id": "q-107", "paper_id": "p2018", "year": 2018, "marks": 6.0, "expected_unit": 4, "is_clusterable": true, "text": "Explain lossless join decomposition and functional dependencies."},
+    {"id": "q-108", "paper_id": "p2018", "year": 2018, "marks": 6.0, "expected_unit": 5, "is_clusterable": true, "text": "Explain ACID properties and timestamp ordering concurrency control."},
+    {"id": "q-109", "paper_id": "p2018", "year": 2018, "marks": 10.0, "expected_unit": 6, "is_clusterable": true, "text": "Explain consistent hashing and BASE eventual consistency in NoSQL."},
+    {"id": "q-110", "paper_id": "p2018", "year": 2018, "marks": 10.0, "expected_unit": 6, "is_clusterable": true, "text": "Explain CAP theorem consistency availability and sharding in distributed systems."}
+  ],
+  "conflict_pairs": [
+    [
+      "Solve the recurrence relation T(n) = 2T(n/2) + n using recursion tree.",
+      "Solve the recurrence relation T(n) = 4T(n/4) + n using recursion tree."
+    ],
+    [
+      "Solve the given recurrence relation using the recurrence tree method.",
+      "Solve the given recurrence relation using the master method."
+    ],
+    [
+      "Design a 4-bit synchronous up counter using JK flip-flops.",
+      "Design an 8-bit synchronous up counter using JK flip-flops."
+    ],
+    [
+      "Find a root of x^3 - 2x - 5 = 0 using Newton Raphson method.",
+      "Find a root of x^3 - 4x - 9 = 0 using Newton Raphson method."
+    ],
+    [
+      "Explain Class A power amplifier efficiency with neat circuit diagram.",
+      "Explain Class B power amplifier efficiency with neat circuit diagram."
+    ],
+    [
+      "Explain BFS graph traversal algorithm with a suitable example.",
+      "Explain DFS graph traversal algorithm with a suitable example."
+    ],
+    [
+      "Compare TCP congestion control and flow control mechanisms.",
+      "Compare UDP datagram header and multiplexing mechanisms."
+    ],
+    [
+      "Explain FIFO page replacement policy with reference string.",
+      "Explain LRU page replacement policy with reference string."
+    ]
+  ],
+  "repeat_pairs": [
+    [
+      "CAP theorem in DBMS.",
+      "CAP theorem in DBMS."
+    ],
+    [
+      "Explain AVL tree LL, RR, LR and RL rotations with an example insertion sequence.",
+      "Explain AVL tree LL, RR, LR and RL rotations with a step by step insertion sequence."
+    ],
+    [
+      "Explain Dijkstra single source shortest path algorithm on a weighted graph.",
+      "Apply Dijkstra single source shortest path algorithm on a directed weighted graph."
+    ]
+  ]
+}
