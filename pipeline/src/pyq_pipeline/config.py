@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import os
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 
@@ -13,7 +13,7 @@ class PipelineConfig:
 
     repo_root: Path
     ftp_host: str = "103.220.82.76"
-    ftp_fallback_host: str = "172.16.191.17"
+    ftp_fallback_host: str = field(default_factory=lambda: os.environ.get("FTP_FALLBACK_HOST", ""))
     ftp_port: int = 21
     ftp_user: str = "anonymous"
     ftp_password: str = "anonymous@example.com"
@@ -61,7 +61,7 @@ class PipelineConfig:
         return cls(
             repo_root=root,
             ftp_host=os.getenv("FTP_HOST", "103.220.82.76"),
-            ftp_fallback_host=os.getenv("FTP_FALLBACK_HOST", "172.16.191.17"),
+            ftp_fallback_host=os.environ.get("FTP_FALLBACK_HOST", ""),
             ftp_port=int(os.getenv("FTP_PORT", "21")),
             ftp_user=os.getenv("FTP_USER", "anonymous"),
             ftp_password=os.getenv("FTP_PASSWORD", "anonymous@example.com"),

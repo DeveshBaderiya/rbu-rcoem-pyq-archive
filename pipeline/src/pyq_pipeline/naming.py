@@ -15,6 +15,19 @@ class DeptInfo:
     slug: str
     ui_label: str
     is_legacy: bool = False
+    origin_label: str = ""
+
+    def __post_init__(self) -> None:
+        if not self.origin_label:
+            object.__setattr__(self, "origin_label", self.ui_label)
+
+
+_LEGACY_IT = DeptInfo("legacy-it", "Legacy", is_legacy=True, origin_label="IT")
+_LEGACY_IND = DeptInfo("legacy-ind", "Legacy", is_legacy=True, origin_label="Industrial")
+_LEGACY_ENT = DeptInfo("legacy-ent", "Legacy", is_legacy=True, origin_label="EN")
+_LEGACY_EDT = DeptInfo("legacy-edt", "Legacy", is_legacy=True, origin_label="EDT")
+_LEGACY_BIOMED = DeptInfo("legacy-biomed", "Legacy", is_legacy=True, origin_label="Biomedical")
+_LEGACY_GENERIC = DeptInfo("legacy", "Legacy", is_legacy=True, origin_label="Legacy")
 
 
 def canonicalize_program(
@@ -61,21 +74,21 @@ _BE_CODE_PREFIX_TO_DEPT: tuple[tuple[str, DeptInfo], ...] = (
     ("METM", DeptInfo("me", "ME")),
     ("MET", DeptInfo("me", "ME")),
     ("MCT", DeptInfo("me", "ME")),
-    ("ITTM", DeptInfo("legacy-it", "Legacy", is_legacy=True)),
-    ("ITTH", DeptInfo("legacy-it", "Legacy", is_legacy=True)),
-    ("ITT", DeptInfo("legacy-it", "Legacy", is_legacy=True)),
-    ("INTH", DeptInfo("legacy-ind", "Legacy", is_legacy=True)),
-    ("INTM", DeptInfo("legacy-ind", "Legacy", is_legacy=True)),
-    ("INT", DeptInfo("legacy-ind", "Legacy", is_legacy=True)),
-    ("ENTH", DeptInfo("legacy-ent", "Legacy", is_legacy=True)),
-    ("ENTM", DeptInfo("legacy-ent", "Legacy", is_legacy=True)),
-    ("ENT", DeptInfo("legacy-ent", "Legacy", is_legacy=True)),
-    ("EDTH", DeptInfo("legacy-edt", "Legacy", is_legacy=True)),
-    ("EDTM", DeptInfo("legacy-edt", "Legacy", is_legacy=True)),
-    ("EDT", DeptInfo("legacy-edt", "Legacy", is_legacy=True)),
-    ("BMTH", DeptInfo("legacy-biomed", "Legacy", is_legacy=True)),
-    ("BMTM", DeptInfo("legacy-biomed", "Legacy", is_legacy=True)),
-    ("BMT", DeptInfo("legacy-biomed", "Legacy", is_legacy=True)),
+    ("ITTM", _LEGACY_IT),
+    ("ITTH", _LEGACY_IT),
+    ("ITT", _LEGACY_IT),
+    ("INTH", _LEGACY_IND),
+    ("INTM", _LEGACY_IND),
+    ("INT", _LEGACY_IND),
+    ("ENTH", _LEGACY_ENT),
+    ("ENTM", _LEGACY_ENT),
+    ("ENT", _LEGACY_ENT),
+    ("EDTH", _LEGACY_EDT),
+    ("EDTM", _LEGACY_EDT),
+    ("EDT", _LEGACY_EDT),
+    ("BMTH", _LEGACY_BIOMED),
+    ("BMTM", _LEGACY_BIOMED),
+    ("BMT", _LEGACY_BIOMED),
     # RBU 2024/2025 NEP scheme numeric-prefixed codes
     ("24CS01", DeptInfo("cse", "CSE")),
     ("24CS02", DeptInfo("cse", "CSE")),
@@ -111,8 +124,8 @@ _BE_CODE_PREFIX_TO_DEPT: tuple[tuple[str, DeptInfo], ...] = (
     ("24ES03MT", DeptInfo("rai", "RAI")),
     ("25ES03HT", DeptInfo("rai", "RAI")),
     ("25ES03MT", DeptInfo("rai", "RAI")),
-    ("24EE03", DeptInfo("legacy-biomed", "Legacy", is_legacy=True)),
-    ("25EE03", DeptInfo("legacy-biomed", "Legacy", is_legacy=True)),
+    ("24EE03", _LEGACY_BIOMED),
+    ("25EE03", _LEGACY_BIOMED),
 )
 
 _MTECH_BRANCH_MAP: tuple[tuple[str, DeptInfo], ...] = (
@@ -220,14 +233,14 @@ def resolve_department(
         if "OPEN ELECTIVE MECHANICAL" in branch_upper:
             return DeptInfo("me", "ME")
         if "OPEN ELECTIVE IT" in branch_upper:
-            return DeptInfo("legacy-it", "Legacy", is_legacy=True)
+            return _LEGACY_IT
         if "OPEN ELECTIVE INDUSTRIAL" in branch_upper:
-            return DeptInfo("legacy-ind", "Legacy", is_legacy=True)
+            return _LEGACY_IND
         if "OPEN ELECTIVE EN & EDT" in branch_upper:
             code_dept = _dept_from_be_code(course_code)
             if code_dept is not None:
                 return code_dept
-            return DeptInfo("legacy-ent", "Legacy", is_legacy=True)
+            return _LEGACY_ENT
 
         # Cross-branch OE / Honors & Minors / Multi-Disciplinary / General:
         # route by course_code prefix first, falling back to 'common' for HUT/MAT/etc.
@@ -264,17 +277,17 @@ def resolve_department(
 
         # Legacy B.E departments (canonical `"LEGACY"` only hit if `raw_branch` unavailable)
         if branch_upper == "LEGACY":
-            return DeptInfo("legacy", "Legacy", is_legacy=True)
+            return _LEGACY_GENERIC
         if "INFORMATION TECHNOLOGY" in branch_upper:
-            return DeptInfo("legacy-it", "Legacy", is_legacy=True)
+            return _LEGACY_IT
         if "INDUSTRIAL" in branch_upper:
-            return DeptInfo("legacy-ind", "Legacy", is_legacy=True)
+            return _LEGACY_IND
         if "ELECTRONICS DESIGN TECHNOLOGY" in branch_upper:
-            return DeptInfo("legacy-edt", "Legacy", is_legacy=True)
+            return _LEGACY_EDT
         if "ELECTRONICS ENGG" in branch_upper:
-            return DeptInfo("legacy-ent", "Legacy", is_legacy=True)
+            return _LEGACY_ENT
         if "BIOMEDICAL" in branch_upper:
-            return DeptInfo("legacy-biomed", "Legacy", is_legacy=True)
+            return _LEGACY_BIOMED
 
         code_dept = _dept_from_be_code(course_code)
         if code_dept is not None:

@@ -35,7 +35,7 @@ from .question_ai import (
 )
 from .syllabus_parser import ParsedSyllabus, load_parsed_syllabi, lookup_syllabus
 
-ANALYTICS_CACHE_VERSION = "v2"
+ANALYTICS_CACHE_VERSION = "v3"
 
 _STOPWORDS_MERGE = frozenset({"and", "of", "the", "in", "for", "to", "on", "with", "using"})
 _TRAILING_PART_RE = re.compile(r"(?:\s*[-–:]\s*|\s+)(i{1,3}|iv|v|[1-4])$", re.IGNORECASE)
@@ -47,7 +47,17 @@ def _dump_minified(payload: dict) -> str:
     return json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
 
 
-def _match_syllabus(course_record: dict, syllabi_map: dict[str, ParsedSyllabus]) -> ParsedSyllabus | None:
+def _canonical_course_id(program_slug: str, dept_slug: str, subject_slug: str) -> str:
+    """Build branch-scoped canonical course_id `<program>__<dept>__<subject>`."""
+    return f"{program_slug}__{dept_slug}__{subject_slug}"
+
+
+def _match_syllabus(
+    course_record: dict,
+    syllabi_map: dict[str, ParsedSyllabus],
+    *,
+    latest_only: bool = False,
+) -> ParsedSyllabus | None:
     prog_slug = course_record.get("_program_slug", "")
     dept_slugs = course_record.get("_dept_slugs") or [""]
     codes = course_record.get("course_codes", [])
@@ -60,10 +70,11 @@ def _match_syllabus(course_record: dict, syllabi_map: dict[str, ParsedSyllabus])
             dept_slug=dept_slug,
             course_codes=codes,
             subject_slug=slug,
+            latest_only=latest_only,
         )
         if hit is not None:
             return hit
-    return lookup_syllabus(syllabi_map, course_codes=codes, subject_slug=slug)
+    return None
 
 
 def _resolve_paper_record(
@@ -118,6 +129,14 @@ def _resolve_paper_record(
         dept_slug=dept_info.slug,
         course_codes=[course_code] if course_code else (),
         subject_slug=raw_slug,
+        latest_only=True,
+    ) or lookup_syllabus(
+        syllabi_map,
+        program_slug=program_slug,
+        dept_slug=dept_info.slug,
+        course_codes=[course_code] if course_code else (),
+        subject_slug=raw_slug,
+        latest_only=False,
     )
 
     if matched_syl is not None and not is_placeholder_subject(matched_syl.course_name, course_code):
@@ -128,7 +147,7 @@ def _resolve_paper_record(
         canon_slug = raw_slug
         display_name = raw_clean_name
 
-    course_id = f"{program_slug}__fy__{canon_slug}" if dept_info.slug == "fy" else f"{program_slug}__{canon_slug}"
+    course_id = _canonical_course_id(program_slug, dept_info.slug, canon_slug)
     return {
         "rec": rec,
         "meta": meta,
@@ -156,6 +175,8 @@ def _merge_bucket_into(
     src = courses_grouped.pop(src_id)
     tgt["dept_slugs"].update(src["dept_slugs"])
     tgt["branches"].update(src["branches"])
+    tgt["origin_branches"].update(src["origin_branches"])
+    tgt["is_legacy_dept"] = tgt["is_legacy_dept"] or src["is_legacy_dept"]
     tgt["semesters"].update(src["semesters"])
     tgt["course_codes"].update(src["course_codes"])
     tgt["years"].update(src["years"])
@@ -190,7 +211,7 @@ def _merge_similar_code_buckets(
     papers_by_course: dict[str, list[dict]],
     syllabi_map: dict[str, ParsedSyllabus],
 ) -> None:
-    """Merge near-duplicate typo/plural buckets sharing `(program_slug, is_fy, course_code)` cleanly."""
+    """Merge near-duplicate typo/plural buckets sharing `(program_slug, dept_slug, course_code)` cleanly."""
     merged_into: dict[str, str] = {}
 
     def find_root(cid: str) -> str:
@@ -198,14 +219,14 @@ def _merge_similar_code_buckets(
             cid = merged_into[cid]
         return cid
 
-    by_code: dict[tuple[str, bool, str], list[str]] = defaultdict(list)
+    by_code: dict[tuple[str, tuple[str, ...], str], list[str]] = defaultdict(list)
     for cid, info in sorted(courses_grouped.items()):
-        is_fy = "fy" in info["dept_slugs"]
+        dept_key = tuple(sorted(info["dept_slugs"]))
         for code in sorted(info["course_codes"]):
             if code:
-                by_code[(info["program_slug"], is_fy, code.upper())].append(cid)
+                by_code[(info["program_slug"], dept_key, code.upper())].append(cid)
 
-    for (_prog_slug, _is_fy, _code), cids in sorted(by_code.items()):
+    for (_prog_slug, _dept_key, _code), cids in sorted(by_code.items()):
         if len(cids) < 2:
             continue
         roots: list[str] = []
@@ -273,16 +294,16 @@ def _merge_cross_scheme_buckets(
     papers_by_course: dict[str, list[dict]],
     syllabi_map: dict[str, ParsedSyllabus],
 ) -> None:
-    """Merge cross-scheme (RCOEM vs NEP) and singular/plural/typo buckets within `(program_slug, is_fy)`."""
-    groups: dict[tuple[str, bool, str, bool], list[str]] = defaultdict(list)
+    """Merge cross-scheme (RCOEM vs NEP) and singular/plural/typo buckets within `(program_slug, dept_slug)`."""
+    groups: dict[tuple[str, tuple[str, ...], str, bool], list[str]] = defaultdict(list)
     sigs: dict[str, str] = {}
     for cid, info in sorted(courses_grouped.items()):
-        is_fy = "fy" in info["dept_slugs"]
+        dept_key = tuple(sorted(info["dept_slugs"]))
         key, part_tok, is_lab = _cross_scheme_signature(info["course_name"])
         if not key:
             continue
         sigs[cid] = key
-        groups[(info["program_slug"], is_fy, part_tok, is_lab)].append(cid)
+        groups[(info["program_slug"], dept_key, part_tok, is_lab)].append(cid)
 
     for _grp_key, cids in sorted(groups.items()):
         if len(cids) < 2:
@@ -328,11 +349,72 @@ def _resolve_bucket_display_name(
     return info["course_name"]
 
 
+def _is_failed_ocr_record(rec: dict, page_texts: list[str]) -> bool:
+    engine = str(rec.get("ocr_engine") or "")
+    if engine in {"encrypted-locked", "unreadable-pdf", "no-ocr-engine"} or engine.startswith("ocrmypdf-fallback"):
+        return True
+    has_text = any((t or "").strip() for t in page_texts)
+    return not has_text and not rec.get("questions")
+
+
+def _normalized_text_hash(page_texts: list[str]) -> str:
+    norm = re.sub(r"\s+", " ", "\n".join(page_texts)).strip().lower()
+    return hashlib.sha256(norm.encode("utf-8")).hexdigest()[:16] if norm else ""
+
+
+def _item_completeness_rank(item: dict) -> tuple[int, int, int, int, int, str]:
+    meta = item["meta"]
+    dept_info: DeptInfo = item["dept_info"]
+    return (
+        int(meta.get("year") is not None),
+        int(meta.get("session", "Unknown") != "Unknown"),
+        int(meta.get("exam_type", "Unknown") != "Unknown"),
+        int(bool(item.get("course_code"))),
+        int(not dept_info.is_legacy),
+        meta.get("paper_id", ""),
+    )
+
+
+def _deduplicate_analytics_items(resolved_items: list[dict]) -> tuple[list[dict], set[str], dict[str, str]]:
+    """Quarantine failed-OCR items and deduplicate identical normalized text hashes."""
+    quarantined_pids: set[str] = set()
+    by_hash: dict[str, list[dict]] = defaultdict(list)
+    unique_items: list[dict] = []
+
+    for item in resolved_items:
+        pid = item["meta"]["paper_id"]
+        if _is_failed_ocr_record(item["rec"], item["page_texts"]):
+            quarantined_pids.add(pid)
+            continue
+        th = _normalized_text_hash(item["page_texts"])
+        if th:
+            by_hash[th].append(item)
+        else:
+            unique_items.append(item)
+
+    dup_to_canon_pid: dict[str, str] = {}
+    for _th, group in by_hash.items():
+        if len(group) == 1:
+            unique_items.append(group[0])
+            continue
+        canon = max(group, key=_item_completeness_rank)
+        canon_pid = canon["meta"]["paper_id"]
+        unique_items.append(canon)
+        for other in group:
+            other_pid = other["meta"]["paper_id"]
+            if other_pid != canon_pid:
+                dup_to_canon_pid[other_pid] = canon_pid
+
+    unique_items.sort(key=lambda x: x["meta"]["paper_id"])
+    return unique_items, quarantined_pids, dup_to_canon_pid
+
+
 def _course_analytics_cache_key(
     course_id: str,
     resolved_items: list[dict],
     syllabus: ParsedSyllabus | None,
     config: PipelineConfig,
+    backend_id: str = "tfidf",
 ) -> str:
     paper_sigs = []
     for item in sorted(resolved_items, key=lambda x: x["meta"]["paper_id"]):
@@ -345,12 +427,20 @@ def _course_analytics_cache_key(
                 _dump_minified({"questions": item["rec"].get("questions", [])}).encode("utf-8")
             ).hexdigest()[:16]
         paper_sigs.append(
-            [meta["paper_id"], text_hash, meta.get("year"), meta.get("session", "Unknown"), meta.get("exam_type", "Unknown")]
+            [
+                meta["paper_id"],
+                text_hash,
+                meta.get("year"),
+                meta.get("session", "Unknown"),
+                meta.get("exam_type", "Unknown"),
+                item["rec"].get("ocr_engine", ""),
+            ]
         )
     syl_sig = syllabus.to_dict() if syllabus is not None else None
     payload = {
         "v": ANALYTICS_CACHE_VERSION,
         "course_id": course_id,
+        "backend": backend_id,
         "model": config.embedding_model,
         "repeat": config.repeat_similarity_threshold,
         "high": config.high_weightage_share,
@@ -391,6 +481,7 @@ def build_web_bundle(
     manifest: dict,
     config: PipelineConfig,
     cache_dir: Path | None = None,
+    require_embeddings: bool = False,
 ) -> dict:
     """Generate minified catalog.json, per-course shards, Pagefind stubs, SEO pages, and sitemap.xml."""
     records: dict[str, dict] = manifest.get("records", {})
@@ -398,6 +489,13 @@ def build_web_bundle(
     needs_text_cache = any(rec.get("metadata") and not rec.get("page_texts") for rec in records.values())
     text_cache = load_page_texts_map(config.state_dir / "texts") if needs_text_cache else {}
     backend = TextSimilarityBackend(model_name=config.embedding_model)
+    if require_embeddings and not getattr(backend, "is_st_active", False):
+        raise RuntimeError(
+            f"SentenceTransformer embeddings required for '{config.embedding_model}' "
+            f"but active backend is '{getattr(backend, 'active_backend', 'unknown')}'."
+        )
+    backend_id = getattr(backend, "active_backend", getattr(backend, "model_name", "tfidf"))
+    repeat_arg = None if config.repeat_similarity_threshold == 0.80 else config.repeat_similarity_threshold
     effective_cache_dir = cache_dir if cache_dir is not None else (config.state_dir / "catalog_cache")
 
     out_data_dir = config.web_data_dir
@@ -449,6 +547,8 @@ def build_web_bundle(
                 "program_slug": resolved["program_slug"],
                 "dept_slugs": set(),
                 "branches": set(),
+                "origin_branches": set(),
+                "is_legacy_dept": False,
                 "semesters": set(),
                 "course_codes": set(),
                 "years": set(),
@@ -460,6 +560,9 @@ def build_web_bundle(
         branch_label = dept_info.ui_label
         bucket["dept_slugs"].add(dept_info.slug)
         bucket["branches"].add(branch_label)
+        bucket["origin_branches"].add(dept_info.origin_label)
+        if dept_info.is_legacy:
+            bucket["is_legacy_dept"] = True
         if resolved["semester"]:
             bucket["semesters"].add(resolved["semester"])
             facets["semesters"].add(resolved["semester"])
@@ -471,7 +574,6 @@ def build_web_bundle(
             facets["years"].add(meta["year"])
 
         facets["programs"].add(resolved["program"])
-        facets["branches"].add(branch_label)
         if meta.get("session") and meta["session"] != "Unknown":
             facets["sessions"].add(meta["session"])
         if meta.get("exam_type") and meta["exam_type"] != "Unknown":
@@ -482,36 +584,61 @@ def build_web_bundle(
     _merge_similar_code_buckets(courses_grouped, papers_by_course, syllabi_map)
     _merge_cross_scheme_buckets(courses_grouped, papers_by_course, syllabi_map)
 
+    active_syl_depts = {
+        (s.program_slug, s.dept_slug)
+        for s in syllabi_map.values()
+        if s.is_latest and s.program_slug and s.dept_slug and not s.dept_slug.startswith("legacy")
+    }
+    if any(p == "be" for p, _d in active_syl_depts):
+        active_syl_depts.add(("be", "fy"))
+
     base_url = _site_base_url(config.site_base_path)
     catalog_courses: list[dict] = []
 
     for course_id, info in sorted(courses_grouped.items()):
-        info_for_syl = {
+        info_for_match = {
             "course_id": course_id,
             "subject_slug": info["subject_slug"],
             "course_name": info["course_name"],
             "program": info["program"],
-            "branches": sorted(info["branches"]),
+            "semesters": sorted(info["semesters"]),
+            "course_codes": sorted(info["course_codes"]),
+            "years": sorted(info["years"], reverse=True),
+            "_program_slug": info["program_slug"],
+            "_dept_slugs": sorted(info["dept_slugs"]),
+        }
+        latest_syl = _match_syllabus(info_for_match, syllabi_map, latest_only=True)
+        any_syl = latest_syl or _match_syllabus(info_for_match, syllabi_map, latest_only=False)
+        syllabus = latest_syl or any_syl
+
+        in_active_dept = any((info["program_slug"], d) in active_syl_depts for d in info["dept_slugs"])
+        course_is_legacy = bool(info["is_legacy_dept"] or (in_active_dept and latest_syl is None))
+        if course_is_legacy:
+            branches_list = ["Legacy"]
+            origin_branches_list = sorted(info["origin_branches"]) or ["Legacy"]
+        else:
+            branches_list = sorted(info["branches"])
+            origin_branches_list = sorted(info["origin_branches"]) or branches_list
+
+        for b in branches_list:
+            facets["branches"].add(b)
+
+        final_course_name = _resolve_bucket_display_name(info, syllabus)
+        info_serialized = {
+            "course_id": course_id,
+            "subject_slug": info["subject_slug"],
+            "course_name": final_course_name,
+            "program": info["program"],
+            "branches": branches_list,
+            "origin_branches": origin_branches_list,
+            "is_legacy": course_is_legacy,
             "semesters": sorted(info["semesters"]),
             "course_codes": sorted(info["course_codes"]),
             "years": sorted(info["years"], reverse=True),
         }
-        syllabus = _match_syllabus(
-            {
-                **info_for_syl,
-                "_program_slug": info["program_slug"],
-                "_dept_slugs": sorted(info["dept_slugs"]),
-            },
-            syllabi_map,
-        )
-        final_course_name = _resolve_bucket_display_name(info, syllabus)
-        info_serialized = {
-            **info_for_syl,
-            "course_name": final_course_name,
-        }
 
         resolved_items = papers_by_course[course_id]
-        cache_key = _course_analytics_cache_key(course_id, resolved_items, syllabus, config)
+        cache_key = _course_analytics_cache_key(course_id, resolved_items, syllabus, config, backend_id=backend_id)
         cache_file = effective_cache_dir / f"{course_id}.json"
         cached = _load_course_cache(cache_file, cache_key)
 
@@ -524,7 +651,10 @@ def build_web_bundle(
             for q_dict in cached["questions"]:
                 raw_questions.append(ExtractedQuestion(**{**q_dict, "course_id": course_id}))
         else:
-            for item in resolved_items:
+            analytics_items, quarantined_pids, dup_to_canon_pid = _deduplicate_analytics_items(resolved_items)
+            for qpid in quarantined_pids:
+                paper_q_counts[qpid] = 0
+            for item in analytics_items:
                 meta = item["meta"]
                 page_texts = item["page_texts"]
                 if page_texts:
@@ -545,12 +675,14 @@ def build_web_bundle(
                     ]
                 paper_q_counts[meta["paper_id"]] = len(q_objs)
                 raw_questions.extend(q_objs)
+            for dup_pid, canon_pid in dup_to_canon_pid.items():
+                paper_q_counts[dup_pid] = paper_q_counts.get(canon_pid, 0)
 
             analytics = analyze_course_questions(
                 questions=raw_questions,
                 syllabus=syllabus,
                 backend=backend,
-                repeat_threshold=config.repeat_similarity_threshold,
+                repeat_threshold=repeat_arg,
                 high_weightage_share=config.high_weightage_share,
                 medium_weightage_share=config.medium_weightage_share,
             )
@@ -590,6 +722,7 @@ def build_web_bundle(
                     "pages": rec.get("pages", 0),
                     "chars_per_page": rec.get("chars_per_page", 0),
                     "low_confidence": rec.get("low_confidence", False),
+                    "ocr_engine": rec.get("ocr_engine", ""),
                     "full_text_excerpt": "\n".join(page_texts)[:4000],
                     "question_count": paper_q_counts.get(meta["paper_id"], 0),
                 }
@@ -597,12 +730,16 @@ def build_web_bundle(
 
         high_units = [u["unit_number"] for u in analytics["unit_stats"] if u["weightage_tier"] == "High"]
         serialized_questions = [{k: v for k, v in q.to_dict().items() if k != "course_id"} for q in raw_questions]
+        has_latest_syl = bool(latest_syl is not None)
+        marks_cov_pct = analytics.get("marks_coverage_pct", 0.0)
 
         course_detail = {
             **info_serialized,
             "paper_count": len(paper_entries),
             "question_count": len(raw_questions),
-            "has_syllabus": syllabus is not None,
+            "has_syllabus": has_latest_syl,
+            "syllabus_is_latest": has_latest_syl,
+            "marks_coverage_pct": marks_cov_pct,
             "syllabus": syllabus.to_dict() if syllabus else None,
             "unit_stats": analytics["unit_stats"],
             "repeated_clusters": analytics["repeated_clusters"],
@@ -628,7 +765,9 @@ def build_web_bundle(
                 **info_serialized,
                 "paper_count": len(paper_entries),
                 "question_count": len(raw_questions),
-                "has_syllabus": syllabus is not None,
+                "has_syllabus": has_latest_syl,
+                "syllabus_is_latest": has_latest_syl,
+                "marks_coverage_pct": marks_cov_pct,
                 "high_weightage_units": high_units,
                 "repeated_cluster_count": len(analytics["repeated_clusters"]),
                 "topics": trimmed_topics,
@@ -682,8 +821,10 @@ def _render_pagefind_stub(course_detail: dict) -> str:
     title = html.escape(f"{course_detail['course_name']} ({course_detail['program']})")
     codes = html.escape(" ".join(course_detail.get("course_codes", [])))
     branches_list = course_detail.get("branches", [])
+    origin_list = course_detail.get("origin_branches", [])
     semesters_list = course_detail.get("semesters", [])
     branches = html.escape(", ".join(branches_list))
+    origins = html.escape(", ".join(origin_list))
     semesters = html.escape(", ".join(str(s) for s in semesters_list))
     years = html.escape(" ".join(str(y) for y in course_detail.get("years", [])))
 
@@ -692,6 +833,8 @@ def _render_pagefind_stub(course_detail: dict) -> str:
         filter_spans.append(f"<span data-pagefind-filter='branch:{html.escape(str(b))}'></span>")
     for s in semesters_list:
         filter_spans.append(f"<span data-pagefind-filter='semester:{html.escape(str(s))}'></span>")
+    if origins and (course_detail.get("is_legacy") or origin_list != branches_list):
+        filter_spans.append(f"<span data-pagefind-meta='origin_branch:{origins}'></span>")
 
     syllabus = course_detail.get("syllabus")
     syl_blocks = []
@@ -718,6 +861,7 @@ def _render_pagefind_stub(course_detail: dict) -> str:
                     f"{html.escape(p.get('exam_type', ''))}</h2><pre>{excerpt}</pre></section>"
                 )
 
+    branch_desc = f"{branches} ({origins})" if origins and origins != branches else branches
     return (
         "<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'>"
         f"<meta name='course_id' content='{cid}'>"
@@ -727,7 +871,7 @@ def _render_pagefind_stub(course_detail: dict) -> str:
         + f"<div data-pagefind-weight='10'><h1 data-pagefind-meta='title'>{title}</h1>"
         + (f"<p>Codes: {codes}</p>" if codes else "")
         + "</div>"
-        + f"<p data-pagefind-weight='6'>Program: {program} | Branches: {branches} | Semesters: {semesters} | Years: {years}</p>"
+        + f"<p data-pagefind-weight='6'>Program: {program} | Branches: {branch_desc} | Semesters: {semesters} | Years: {years}</p>"
         + (f"<section data-pagefind-weight='4'>{''.join(syl_blocks)}</section>" if syl_blocks else "")
         + (f"<section data-pagefind-weight='1.5'>{''.join(q_blocks)}</section>" if q_blocks else "")
         + (f"<section data-pagefind-weight='0.8'>{''.join(paper_blocks)}</section>" if paper_blocks else "")

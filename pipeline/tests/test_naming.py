@@ -323,3 +323,34 @@ def test_mtech_unification_and_new_rbu_code_routing():
     assert resolve_department("be", "General", course_code="24ES03XX9999").slug == "common"
     assert resolve_department("be", "General", course_code="24ES03TH0307").slug == "me"
 
+
+def test_legacy_origin_labels_and_active_origin_parity():
+    from pyq_pipeline.naming import DeptInfo
+
+    assert resolve_department("be", "INFORMATION TECHNOLOGY II, III & IV YEAR").origin_label == "IT"
+    assert resolve_department("be", "ELECTRONICS ENGG. II, III & IV YEAR").origin_label == "EN"
+    assert resolve_department("be", "EIECTRONICS DESIGN TECHNOLOGY II, III & IV YEAR").origin_label == "EDT"
+    assert resolve_department("be", "INDUSTRIAL ENGG. I, II & III YEAR").origin_label == "Industrial"
+    assert resolve_department("be", "BIOMEDICAL ELECTRONICS ENGINEERING", "24EE03TH0201").origin_label == "Biomedical"
+    assert resolve_department("be", "LEGACY").origin_label == "Legacy"
+
+    for prog, branch, code in [
+        ("be", "CSE", None),
+        ("be", "ECS", None),
+        ("be", "ECE", None),
+        ("be", "EE", None),
+        ("be", "CE", None),
+        ("be", "ME", None),
+        ("be", "RAI", "24ES03HT0101"),
+        ("be", "FIRST YEAR", None),
+        ("be", "OPEN ELECTIV All BRANCHES", "HUT302"),
+        ("mtech", "VLSI DESIGN", None),
+        ("mba", "General", None),
+    ]:
+        info = resolve_department(prog, branch, code)
+        assert info.is_legacy is False
+        assert info.origin_label == info.ui_label
+
+    custom = DeptInfo("custom", "CustomLabel")
+    assert custom.origin_label == "CustomLabel"
+

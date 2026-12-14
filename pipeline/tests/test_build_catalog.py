@@ -197,7 +197,7 @@ def test_minified_shards_topic_cap_seo_pagefind_and_cache(tmp_path, monkeypatch)
     assert "data-pagefind-weight='10'" in fy_stub
     assert "data-pagefind-weight='0.8'" not in fy_stub
 
-    p2_cid = "bca__blueprint-notice"
+    p2_cid = "bca__gen__blueprint-notice"
     p2_stub = (cfg.search_stubs_dir / f"{p2_cid}.html").read_text(encoding="utf-8")
     assert "data-pagefind-weight='0.8'" in p2_stub
     assert "Course Code : BCA102" in p2_stub
@@ -290,3 +290,161 @@ def test_rbu_mba_mca_and_cross_scheme_merging_with_safety_guards(tmp_path, monke
     thermo = [c for c in catalog["courses"] if "Thermodynamics" in c["course_name"]]
     assert len(thermo) == 2
     assert len(cids) == 5
+
+
+def test_per_branch_split_latest_legacy_routing_dedup_quarantine_and_require_embeddings(tmp_path, monkeypatch):
+    import pytest
+
+    monkeypatch.setattr(bc, "TextSimilarityBackend", _FakeBackend)
+
+    # Setup active 2025-26 CSE syllabus + old 2022-23 CSE syllabus + legacy-it syllabus
+    syl_cse = tmp_path / "syllabi" / "parsed" / "be" / "cse"
+    syl_cse.mkdir(parents=True)
+    (syl_cse / "active_ds.json").write_text(
+        json.dumps(
+            {
+                "course_slug": "data-structures",
+                "course_code": "25CS01TH0301",
+                "course_name": "Data Structures",
+                "program": "B. E",
+                "program_slug": "be",
+                "department": "CSE",
+                "dept_slug": "cse",
+                "source_file": "RBU-CSE-2025-26-updated.pdf",
+                "scheme_year": 2026,
+                "source_date": 20250909,
+                "is_latest": True,
+                "units": [{"unit_number": 1, "title": "Trees", "hours": 8, "topics": ["AVL tree rotations"], "raw_text": ""}],
+            }
+        ),
+        encoding="utf-8",
+    )
+    (syl_cse / "old_mp.json").write_text(
+        json.dumps(
+            {
+                "course_slug": "microprocessors",
+                "course_code": "CST304",
+                "course_name": "Microprocessors",
+                "program": "B. E",
+                "program_slug": "be",
+                "department": "CSE",
+                "dept_slug": "cse",
+                "source_file": "RCOEM-Non-NEP-2022-23.pdf",
+                "scheme_year": 2023,
+                "source_date": 20230101,
+                "is_latest": False,
+                "units": [{"unit_number": 1, "title": "8086", "hours": 8, "topics": ["8086 segmentation"], "raw_text": ""}],
+            }
+        ),
+        encoding="utf-8",
+    )
+    syl_it = tmp_path / "syllabi" / "parsed" / "be" / "legacy-it"
+    syl_it.mkdir(parents=True)
+    (syl_it / "itt5001.json").write_text(
+        json.dumps(
+            {
+                "course_slug": "compiler-design",
+                "course_code": "ITT5001",
+                "course_name": "Compiler Design",
+                "program": "B. E",
+                "program_slug": "be",
+                "department": "Legacy",
+                "dept_slug": "legacy-it",
+                "source_file": "IT-Teaching-Scheme-Syllabus_2023-24.pdf",
+                "scheme_year": 2024,
+                "source_date": 20250708,
+                "is_latest": True,
+                "units": [{"unit_number": 1, "title": "Lexical", "hours": 8, "topics": ["Lexical analysis"], "raw_text": ""}],
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    same_ds_text = "1. Explain AVL tree rotations with insertion example. [8 Marks]\n2. Compare stack and queue. [6 Marks]"
+    r_cse_1 = _make_rec("c1", "/B. E/CSE/REGULAR/SUMMER-2025/DS.pdf", "B. E", "be", "CSE", 3, "Data Structures", "data-structures", "25CS01TH0301", 2025)
+    r_cse_1["page_texts"] = [same_ds_text]
+    r_cse_1["ocr_engine"] = "existing-text"
+
+    # Exact text_hash duplicate with less complete metadata (Unknown session/exam, no year)
+    r_cse_dup = _make_rec("c1dup", "/B. E/CSE/OLD/DS_DUP.pdf", "B. E", "be", "CSE", 3, "Data Structures", "data-structures", "", 2025)
+    r_cse_dup["metadata"]["year"] = None
+    r_cse_dup["metadata"]["session"] = "Unknown"
+    r_cse_dup["metadata"]["exam_type"] = "Unknown"
+    r_cse_dup["metadata"]["course_code"] = None
+    r_cse_dup["page_texts"] = ["1.  Explain AVL tree rotations with insertion example. [8 Marks]   2. Compare stack and queue. [6 Marks]"]
+    r_cse_dup["ocr_engine"] = "existing-text"
+
+    # Quarantined failed OCR paper in same course
+    r_cse_bad = _make_rec("c1bad", "/B. E/CSE/REGULAR/SUMMER-2024/DS_LOCKED.pdf", "B. E", "be", "CSE", 3, "Data Structures", "data-structures", "25CS01TH0301", 2024)
+    r_cse_bad["page_texts"] = ["1. Ignored locked text. [5 Marks]"]
+    r_cse_bad["ocr_engine"] = "encrypted-locked"
+
+    # ECS Data Structures stays separate from CSE Data Structures even with identical title
+    r_ecs = _make_rec("e1", "/B. E/ECS/REGULAR/SUMMER-2025/DS.pdf", "B. E", "be", "ECS", 3, "Data Structures", "data-structures", "25EE01TP0301", 2025)
+    r_ecs["page_texts"] = ["1. Explain AVL tree rotations in ECS. [8 Marks]"]
+    r_ecs["ocr_engine"] = "existing-text"
+
+    # Old CSE course with only non-latest 2022-23 syllabus -> routed to Legacy with origin_branches=['CSE']
+    r_old_cse = _make_rec("m1", "/B. E/CSE/REGULAR/SUMMER-2021/MP.pdf", "B. E", "be", "CSE", 5, "Microprocessors", "microprocessors", "CST304", 2021)
+    r_old_cse["page_texts"] = ["1. Explain 8086 segmentation architecture. [7 Marks]"]
+    r_old_cse["ocr_engine"] = "existing-text"
+
+    # Legacy IT course -> Legacy with origin_branches=['IT']
+    r_it = _make_rec("it1", "/B. E/INFORMATION TECHNOLOGY II, III & IV YEAR/REGULAR/SUMMER-2023/CD.pdf", "B. E", "be", "INFORMATION TECHNOLOGY II, III & IV YEAR", 5, "Compiler Design", "compiler-design", "ITT5001", 2023)
+    r_it["page_texts"] = ["1. Explain lexical analysis and finite automata. [6 Marks]"]
+    r_it["ocr_engine"] = "existing-text"
+
+    manifest = {
+        "records": {
+            r["ftp_path"]: r
+            for r in (r_cse_1, r_cse_dup, r_cse_bad, r_ecs, r_old_cse, r_it)
+        }
+    }
+    cfg = PipelineConfig(repo_root=tmp_path)
+    catalog = build_web_bundle(manifest, cfg)
+    by_id = {c["course_id"]: c for c in catalog["courses"]}
+
+    # Per-branch split: CSE and ECS are separate courses
+    assert "be__cse__data-structures" in by_id
+    assert "be__ecs__data-structures" in by_id
+
+    cse_ds = by_id["be__cse__data-structures"]
+    assert cse_ds["is_legacy"] is False
+    assert cse_ds["branches"] == ["CSE"]
+    assert cse_ds["origin_branches"] == ["CSE"]
+    assert cse_ds["has_syllabus"] is True
+    assert cse_ds["syllabus_is_latest"] is True
+    assert cse_ds["paper_count"] == 3  # all 3 papers preserved in papers[]
+    assert cse_ds["question_count"] == 2  # deduped + quarantined (NOT 4 or 5!)
+    assert cse_ds["marks_coverage_pct"] == 100.0
+
+    cse_ds_shard = json.loads((cfg.web_data_dir / "courses" / "be__cse__data-structures.json").read_text(encoding="utf-8"))
+    papers_by_pid = {p["paper_id"]: p for p in cse_ds_shard["papers"]}
+    assert papers_by_pid["c1"]["question_count"] == 2
+    assert papers_by_pid["c1dup"]["question_count"] == 2  # copied from canon_pid
+    assert papers_by_pid["c1bad"]["question_count"] == 0  # quarantined
+    assert papers_by_pid["c1bad"]["ocr_engine"] == "encrypted-locked"
+
+    # Old CSE course without 2025-26 syllabus -> Legacy with origin_branches=['CSE'], unit breakdown retained
+    old_mp = by_id["be__cse__microprocessors"]
+    assert old_mp["is_legacy"] is True
+    assert old_mp["branches"] == ["Legacy"]
+    assert old_mp["origin_branches"] == ["CSE"]
+    assert old_mp["has_syllabus"] is False
+    assert old_mp["syllabus_is_latest"] is False
+    old_mp_shard = json.loads((cfg.web_data_dir / "courses" / "be__cse__microprocessors.json").read_text(encoding="utf-8"))
+    assert old_mp_shard["syllabus"] is not None
+    assert len(old_mp_shard["unit_stats"]) == 1
+
+    # Legacy IT course -> Legacy with origin_branches=['IT'] & Pagefind filter + origin
+    it_cd = by_id["be__legacy-it__compiler-design"]
+    assert it_cd["is_legacy"] is True
+    assert it_cd["branches"] == ["Legacy"]
+    assert it_cd["origin_branches"] == ["IT"]
+    it_stub = (cfg.search_stubs_dir / "be__legacy-it__compiler-design.html").read_text(encoding="utf-8")
+    assert "data-pagefind-filter='branch:Legacy'" in it_stub
+    assert "IT" in it_stub
+
+    # require_embeddings=True raises RuntimeError when ST is inactive
+    with pytest.raises(RuntimeError, match="SentenceTransformer embeddings required"):
+        build_web_bundle(manifest, cfg, require_embeddings=True)

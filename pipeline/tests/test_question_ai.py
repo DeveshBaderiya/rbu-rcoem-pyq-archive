@@ -198,3 +198,154 @@ def test_bm25_threshold_and_domain_conflict_guards():
     assert _has_domain_conflict("Explain step up chopper circuit.", "Explain step down chopper circuit.") is True
     assert _has_domain_conflict("Explain Karnaugh map minimization Method.", "Explain Karnaugh map simplification Method.") is False
 
+
+def test_gold_benchmark_boilerplate_lift_conflicts_and_short_clusters():
+    import json
+    from pathlib import Path
+    import pytest
+    from pyq_pipeline.question_ai import (
+        ExtractedQuestion,
+        _has_domain_conflict,
+        is_boilerplate_question,
+    )
+    from pyq_pipeline.syllabus_parser import ParsedSyllabus, SyllabusUnit
+
+    fixture_path = Path(__file__).resolve().parent / "fixtures" / "gold_questions.json"
+    gold = json.loads(fixture_path.read_text(encoding="utf-8"))
+
+    # 1. Zero boilerplate leakage across 45 realistic traps & genuine sketch/Arduino questions
+    for item in gold["boilerplate_traps"]:
+        assert is_boilerplate_question(item["text"]) is item["is_boilerplate"], item
+    stem_with_emdash_marks = split_questions(
+        ["1. Solve any two :\u2014 10\n2. Explain CAP theorem in DBMS. 10"],
+        "p_stem",
+        "be__cse__dbms",
+        2024,
+        "Summer",
+        "Regular",
+    )
+    assert len(stem_with_emdash_marks) == 1
+    assert "CAP theorem" in stem_with_emdash_marks[0].text
+    assert stem_with_emdash_marks[0].marks == 10.0
+
+    # 2. Backend safety warning, active_backend, and default repeat_threshold calibration
+    with pytest.warns(RuntimeWarning, match="falling back to TF-IDF"):
+        backend = TextSimilarityBackend()
+        assert backend.active_backend == "tfidf"
+        assert backend.is_st_active is False
+
+    # 3. 6-unit lift, 17-topic vs 4-topic unit normalization, marks_coverage_pct, & precision/recall
+    units = [SyllabusUnit(**u, raw_text="") for u in gold["syllabus"]["units"]]
+    syllabus = ParsedSyllabus(
+        course_slug=gold["syllabus"]["course_slug"],
+        course_code=gold["syllabus"]["course_code"],
+        course_name=gold["syllabus"]["course_name"],
+        source_file=gold["syllabus"]["source_file"],
+        units=units,
+    )
+    q_objs = [
+        ExtractedQuestion(
+            question_id=q["id"],
+            paper_id=q["paper_id"],
+            course_id="be__cse__benchmark",
+            year=q["year"],
+            session="Summer",
+            exam_type="Regular",
+            page_number=1,
+            label="Q1",
+            text=q["text"],
+            marks=q["marks"],
+        )
+        for q in gold["questions"]
+    ]
+    # Add an unmapped question with 10 marks to prove marks_share_pct isn't diluted
+    q_objs.append(
+        ExtractedQuestion(
+            question_id="q-unmapped",
+            paper_id="p2025",
+            course_id="be__cse__benchmark",
+            year=2025,
+            session="Summer",
+            exam_type="Regular",
+            page_number=1,
+            label="Q9",
+            text="Discuss general ethics in professional engineering workplace conduct.",
+            marks=10.0,
+        )
+    )
+    # Add same-paper near-duplicate of q-044 ("CAP theorem in DBMS.") to test member_papers guard
+    q_objs.append(
+        ExtractedQuestion(
+            question_id="q-same-paper-dup",
+            paper_id="p2022",
+            course_id="be__cse__benchmark",
+            year=2022,
+            session="Summer",
+            exam_type="Regular",
+            page_number=2,
+            label="Q9",
+            text="CAP theorem in DBMS.",
+            marks=None,
+        )
+    )
+
+    analytics = analyze_course_questions(q_objs, syllabus, backend)
+    gold_by_id = {q["id"]: q for q in gold["questions"]}
+    correct = sum(
+        1
+        for q in q_objs
+        if q.question_id in gold_by_id and q.unit_number == gold_by_id[q.question_id]["expected_unit"]
+    )
+    mapped = sum(1 for q in q_objs if q.question_id in gold_by_id and q.unit_number is not None)
+    precision = correct / max(mapped, 1)
+    recall = correct / len(gold["questions"])
+    assert precision >= 0.90
+    assert recall >= 0.90
+
+    total_share = sum(u["marks_share_pct"] for u in analytics["unit_stats"])
+    assert 99.5 <= total_share <= 100.5
+    assert analytics["marks_coverage_pct"] >= 95.0
+    for u in analytics["unit_stats"]:
+        assert "marks_coverage_pct" in u
+    u6 = next(u for u in analytics["unit_stats"] if u["unit_number"] == 6)
+    assert u6["weightage_tier"] == "High"  # 6-unit lift >= 1.25 even with 4 topics vs 17-topic Unit 1
+
+    # Short question "CAP theorem in DBMS." clustered across p2022 & p2023 without duplicate p2022 entry
+    cap_cluster = next(
+        (c for c in analytics["repeated_clusters"] if "CAP theorem in DBMS" in c["representative_text"]),
+        None,
+    )
+    assert cap_cluster is not None
+    assert cap_cluster["repeat_count"] == 2
+    assert len(cap_cluster["question_ids"]) == cap_cluster["repeat_count"]
+
+    # 4. Equation / numeric / domain conflicts must reject clustering
+    for txt_a, txt_b in gold["conflict_pairs"]:
+        assert _has_domain_conflict(txt_a, txt_b) is True
+
+    # 5. Calibration check: ST backend uses 0.84 default when repeat_threshold is None
+    import numpy as np
+
+    class FakeStBackend(TextSimilarityBackend):
+        @property
+        def is_st_active(self) -> bool:
+            return True
+
+        @property
+        def active_backend(self) -> str:
+            return "bge:deadbeef"
+
+        def encode_pair_space(self, texts_a, texts_b):
+            v0 = np.array([1.0, 0.0], dtype=np.float32)
+            v1 = np.array([0.82, float(np.sqrt(1.0 - 0.82**2))], dtype=np.float32)
+            emb_a = np.vstack([v0, v1])[: len(texts_a)]
+            emb_b = np.zeros((0, 2), dtype=np.float32) if not texts_b else np.tile(v0, (len(texts_b), 1))
+            return emb_a, emb_b
+
+    st_q1 = ExtractedQuestion("s1", "p1", "c", 2023, "Summer", "Regular", 1, "Q1", "Explain virtual memory paging.", 5.0)
+    st_q2 = ExtractedQuestion("s2", "p2", "c", 2024, "Summer", "Regular", 1, "Q1", "Describe virtual memory paging.", 5.0)
+    res_bge = analyze_course_questions([st_q1, st_q2], None, FakeStBackend())
+    assert len(res_bge["repeated_clusters"]) == 0  # 0.82 < 0.84
+    res_tfidf = analyze_course_questions([st_q1, st_q2], None, FakeStBackend(), repeat_threshold=0.80)
+    assert len(res_tfidf["repeated_clusters"]) == 1  # explicit 0.80 merges 0.82
+

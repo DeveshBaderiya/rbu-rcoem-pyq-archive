@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import re
+import warnings
 from collections import defaultdict
 from dataclasses import asdict, dataclass, field
 
@@ -40,20 +41,33 @@ _INSTRUCTION_CONT_RE = re.compile(
 )
 
 _PURE_INSTRUCTION_Q_RE = re.compile(
-    r"(?:\bAll\s+questions\s+(?:are\s+compulsory|carry\s+(?:equal\s+)?marks)\b|"
-    r"\b(?:Due\s+)?credit\s+will\s+be\s+given\s+to\s+neatness\b|"
-    r"\bAssume\s+suitable\s+data\b|\bDraw\s+neat\s+(?:sketches|diagrams)\s+wherever\b|"
-    r"\bIllustrate\s+(?:your\s+)?answers\s+wherever\b|\bFigures\s+to\s+the\s+right\s+indicate\b|"
-    r"\bUse\s+of\s+(?:non-?programmable\s+)?(?:scientific\s+)?calculator\s+is\s+permitted\b|"
-    r"\bMobile\s+phones?\s+(?:is|are)\s+(?:strictly\s+)?prohibited\b|"
-    r"\bInstructions\s+to\s+Candidates\b|\bGive\s+proper\s+justification\s+citing\s+examples\b|"
-    r"\b(?:Attempt|Answer|Solve)\s+any\s+(?:one|two|three|four|five|six|seven|eight|\d+)\s+(?:questions?|of\s+the\s+following)\.?\s*$)",
+    r"(?:\b(?:all\s+(?:the\s+)?)?questions?\s+(?:are\s+compulsory|carry\s+(?:equal\s+)?marks(?:\s+as\s+indicated)?|carry\s+marks\s+as\s+indicated)\b|"
+    r"\b(?:due\s+)?credit\s+will\s+be\s+given\s+to\s+neatness\b|"
+    r"\bassume\s+suitable\s+data\b|"
+    r"\b(?:draw\s+neat|draw\s+well\s+labeled|use\s+(?:neat\s+)?(?:diagrams|examples)|"
+    r"(?:i|ti|ml)l+ustrate|explain\s+your\s+answer\s+with)\b[^.\n]{0,80}"
+    r"\b(?:sketches|diagrams?|illustrations?|arduino\s+sketches|answers?|equations)\b[^.\n]{0,60}"
+    r"\bwherever\s+(?:necessary|necc?essary|necgasary|applicable)\b|"
+    r"\bdiagrams\s+and\s+chemical\s+equations\s+should\s+be\s+given\s+wherever\s+(?:necessary|necc?essary|necgasary|applicable)\b|"
+    r"\b(?:i|ti|ml)l+ustrate\s+(?:your\s+)?(?:answers?|arduino\s+sketches)\s+wherever\s+(?:necessary|necc?essary|necgasary|applicable)\b|"
+    r"\bfigures\s+to\s+the\s+right\s+indicate\b|"
+    r"\buse\s+of\s+(?:non\s*-\s*programmable\s+)?(?:scientific\s+)?calculator\s+is\s+(?:permitted|allowed)\b|"
+    r"\bmobile\s+phones?\s+(?:is|are)\s+(?:strictly\s+)?prohibited\b|"
+    r"\binstructions\s+to\s+candidates\b|\bgive\s+proper\s+justification\s+citing\s+examples\b|"
+    r"\b(?:attempt|answer|solve)\s+(?:any\s+(?:one|two|three|four|five|six|seven|eight|\d+)\s+(?:questions?(?:\s+(?:from|of)\s+the\s+following)?|of\s+the\s+following)|the\s+following(?:\s+questions?)?)\s*[:.;\-]*\s*$)",
     re.IGNORECASE,
 )
 
 _STEM_ONLY_HEADER_RE = re.compile(
-    r"^(?:(?:Attempt|Answer|Solve)\s+(?:any\s+)?(?:one|two|three|four|five|six|seven|eight|\d+)?\s*(?:of\s+the\s+following\s+)?(?:questions?|of\s+the\s+following)?|"
-    r"Write\s+short\s+notes?\s+on(?:\s+(?:any\s+)?(?:one|two|three|\d+|the\s+following))?)\s*[.:;\-—]*$",
+    r"^(?:(?:attempt|answer|solve)\s+(?:the\s+following(?:\s+questions?)?|(?:any\s+)?(?:one|two|three|four|five|six|seven|eight|\d+)?\s*(?:\(\s*any\s+(?:one|two|three|four|\d+)\s*\)|(?:of\s+the\s+following\s+)?(?:questions?|of\s+the\s+following)?))|"
+    r"write\s+(?:short\s+)?notes?\s+on(?:\s+(?:the\s+following|(?:any\s+)?(?:one|two|three|four|\d+)(?:\s+of\s+the\s+following)?|\(\s*any\s+(?:one|two|three|four|\d+)\s*\)))?|"
+    r"(?:attempt|answer|solve)\s*\(\s*any\s+(?:one|two|three|four|\d+)\s*\))"
+    r"(?:\s*[.:;\-~\s]*\s*\d{1,2})?\s*[.:;\-~\s]*$",
+    re.IGNORECASE,
+)
+
+_MCQ_OPTION_ONLY_RE = re.compile(
+    r"^(?:all\s+of\s+the\s+above|none\s+of\s+the\s+(?:above|mentioned))\s*[.:;]*$",
     re.IGNORECASE,
 )
 
@@ -72,7 +86,7 @@ _MARKS_END_RE = re.compile(
     r"(?:\[\s*(\d{1,2}(?:\.\d+)?)\s*(?:Marks?|M)?\s*\]"
     r"|\(\s*(\d{1,2}(?:\.\d+)?)\s*(?:Marks?|M)\s*\)"
     r"|\s+(\d{1,2}(?:\.\d+)?)\s*(?:\(\s*CO\s*\d+(?:[,/\s]*(?:O?L\s*\d+|K\d+|\d+))*\s*\)|Marks?\b)"
-    r"|(?<=[?.:)])\s+(\d{1,2}))\s*$",
+    r"|(?<=[?.:)\u2013\u2014])\s+(\d{1,2})|(?<=[:;]\-)\s+(\d{1,2}))\s*$",
     re.IGNORECASE,
 )
 _INLINE_CO_PAREN_RE = re.compile(
@@ -106,14 +120,24 @@ def _content_tokens(text: str) -> list[str]:
     return [tok for tok in _tokenize(text) if tok not in _EXAM_STOPWORDS and len(tok) > 1]
 
 
+def _norm_dashes(text: str) -> str:
+    return re.sub(r"[\u2013\u2014]+", "-", text or "")
+
+
 def is_boilerplate_question(text: str) -> bool:
-    """Return True if text is an exam instruction, cover snippet, or bare stem prompt."""
-    clean = re.sub(r"\s+", " ", (text or "")).strip()
+    """Return True if text is an exam instruction, cover snippet, MCQ stub, or bare stem prompt."""
+    clean = re.sub(r"\s+", " ", _norm_dashes(text or "")).strip()
     if not clean:
         return True
-    if _PURE_INSTRUCTION_Q_RE.search(clean) and len(clean) < 260:
+    probe = re.sub(r"^(?:[\(\[\{]?[a-h0-9ivx]{1,3}[\)\]\}.:]\s*)+", "", clean, flags=re.IGNORECASE).strip()
+    if not probe:
         return True
-    if _STEM_ONLY_HEADER_RE.match(clean):
+    if _MCQ_OPTION_ONLY_RE.match(probe):
+        return True
+    if _STEM_ONLY_HEADER_RE.match(clean) or _STEM_ONLY_HEADER_RE.match(probe):
+        return True
+    hits = _PURE_INSTRUCTION_Q_RE.findall(clean) or _PURE_INSTRUCTION_Q_RE.findall(probe)
+    if hits and (len(clean) < 260 or (len(hits) >= 2 and len(clean) < 650)):
         return True
     return False
 
@@ -153,16 +177,16 @@ def _strip_marks(text: str) -> tuple[str, float | None]:
     m = _MARKS_END_RE.search(text)
     if not m:
         return text.strip(), None
-    raw_val = m.group(1) or m.group(2) or m.group(3) or m.group(4)
+    raw_val = m.group(1) or m.group(2) or m.group(3) or m.group(4) or m.group(5)
     marks = float(raw_val)
     if marks <= 0 or marks > 30:
         return text.strip(), None
     # Avoid stripping bare trailing years or standalone numbers unless preceded by punctuation or CO/Marks
-    if m.group(4) is not None:
+    if m.group(4) is not None or m.group(5) is not None:
         prefix = text[: m.start()].rstrip()
-        if not prefix or prefix[-1] not in "?.:)":
+        if not prefix or (prefix[-1] not in "?.:)\u2013\u2014" and not prefix.endswith(":-")):
             return text.strip(), None
-    cleaned = text[: m.start()].strip(" .:-")
+    cleaned = text[: m.start()].strip(" .:-–—")
     return cleaned, marks
 
 
@@ -395,6 +419,7 @@ class TextSimilarityBackend:
         self.model_name = model_name
         self._st_model = None
         self._tried_st = False
+        self._warned_fallback = False
 
     def _get_st_model(self):
         if not self._tried_st:
@@ -403,9 +428,38 @@ class TextSimilarityBackend:
                 from sentence_transformers import SentenceTransformer  # type: ignore
 
                 self._st_model = SentenceTransformer(self.model_name)
-            except Exception:
+            except Exception as exc:
                 self._st_model = None
+                if not self._warned_fallback:
+                    self._warned_fallback = True
+                    warnings.warn(
+                        f"SentenceTransformer '{self.model_name}' unavailable ({exc}); falling back to TF-IDF.",
+                        RuntimeWarning,
+                        stacklevel=2,
+                    )
         return self._st_model
+
+    @property
+    def is_st_active(self) -> bool:
+        return self._get_st_model() is not None
+
+    @property
+    def active_backend(self) -> str:
+        model = self._get_st_model()
+        if model is None:
+            return "tfidf"
+        rev = None
+        try:
+            first_mod = model[0]
+            auto_cfg = getattr(getattr(first_mod, "auto_model", None), "config", None)
+            rev = getattr(auto_cfg, "_commit_hash", None)
+        except Exception:
+            rev = None
+        if not rev:
+            card = getattr(model, "model_card_data", None)
+            rev = getattr(card, "base_model_revision", None)
+        rev_tok = str(rev)[:12] if rev else self.model_name
+        return f"bge:{rev_tok}"
 
     def encode_pair_space(self, texts_a: list[str], texts_b: list[str]) -> tuple[np.ndarray, np.ndarray]:
         """Encode two text lists into the exact same L2-normalized vector space."""
@@ -472,24 +526,37 @@ def map_questions_to_syllabus(
         return None
 
     topic_records: list[tuple[int, str, str, str]] = []
+    unit_agg_records: list[tuple[int, str, str]] = []
+    topic_indices_by_unit: dict[int, list[int]] = defaultdict(list)
+
     for unit in syllabus.units:
         candidates = unit.topics if unit.topics else [unit.title]
         for topic in candidates:
             rich_text = f"Unit {unit.unit_number} {unit.title}: {topic}"
+            topic_indices_by_unit[unit.unit_number].append(len(topic_records))
             topic_records.append((unit.unit_number, unit.title, topic, rich_text))
+        agg_text = f"Unit {unit.unit_number} {unit.title}: " + "; ".join(candidates[:12])
+        unit_agg_records.append((unit.unit_number, unit.title, agg_text))
 
     if not topic_records:
         return None
 
     q_texts = [q.text for q in questions]
     t_texts = [rec[3] for rec in topic_records]
+    u_texts = [rec[2] for rec in unit_agg_records]
 
-    q_emb, t_emb = backend.encode_pair_space(q_texts, t_texts)
-    sim_matrix = q_emb @ t_emb.T
+    q_emb, target_emb = backend.encode_pair_space(q_texts, t_texts + u_texts)
+    sim_all = q_emb @ target_emb.T
+    sim_topics = sim_all[:, : len(t_texts)]
+    sim_units = sim_all[:, len(t_texts) :]
 
-    bm25_corpus = [_content_tokens(t) or _tokenize(t) for t in t_texts]
+    bm25_topic_corpus = [_content_tokens(t) or _tokenize(t) for t in t_texts]
     topic_content_sets = [set(_content_tokens(t)) for t in t_texts]
-    bm25 = BM25Okapi(bm25_corpus)
+    bm25_topics = BM25Okapi(bm25_topic_corpus)
+
+    bm25_unit_corpus = [_content_tokens(u) or _tokenize(u) for u in u_texts]
+    unit_content_sets = [set(_content_tokens(u)) for u in u_texts]
+    bm25_units = BM25Okapi(bm25_unit_corpus)
 
     for idx, question in enumerate(questions):
         if is_boilerplate_question(question.text):
@@ -498,23 +565,36 @@ def map_questions_to_syllabus(
         if not q_ctoks:
             continue
         q_cset = set(q_ctoks)
-        bm_scores = np.asarray(bm25.get_scores(q_ctoks), dtype=np.float32)
-        max_bm = float(np.max(bm_scores)) if bm_scores.size else 0.0
-        if max_bm > 0:
-            denom = max(max_bm, 4.0)
-            bm_scores = np.clip(bm_scores / denom, 0.0, 1.0)
 
-        combined = 0.65 * sim_matrix[idx] + 0.35 * bm_scores
-        best_idx = int(np.argmax(combined))
-        best_score = float(combined[best_idx])
-        has_overlap = bool(q_cset & topic_content_sets[best_idx])
+        bm_t = np.asarray(bm25_topics.get_scores(q_ctoks), dtype=np.float32)
+        max_bm_t = float(np.max(bm_t)) if bm_t.size else 0.0
+        if max_bm_t > 0:
+            bm_t = np.clip(bm_t / max(max_bm_t, 4.0), 0.0, 1.0)
+        combined_topics = 0.65 * sim_topics[idx] + 0.35 * bm_t
 
-        if best_score >= 0.20 and (has_overlap or float(sim_matrix[idx, best_idx]) >= 0.32):
-            unit_num, unit_title, topic_name, _ = topic_records[best_idx]
-            question.unit_number = unit_num
-            question.unit_title = unit_title
-            question.topic = topic_name
-            question.topic_score = round(best_score, 3)
+        bm_u = np.asarray(bm25_units.get_scores(q_ctoks), dtype=np.float32)
+        max_bm_u = float(np.max(bm_u)) if bm_u.size else 0.0
+        if max_bm_u > 0:
+            bm_u = np.clip(bm_u / max(max_bm_u, 4.0), 0.0, 1.0)
+        combined_units = 0.65 * sim_units[idx] + 0.35 * bm_u
+
+        best_unit_score = -1.0
+        best_choice: tuple[int, str, str, bool, float] | None = None
+        for u_pos, (u_num, u_title, _u_txt) in enumerate(unit_agg_records):
+            t_indices = topic_indices_by_unit[u_num]
+            best_t_idx = max(t_indices, key=lambda ti: float(combined_topics[ti]))
+            blended = 0.70 * float(combined_topics[best_t_idx]) + 0.30 * float(combined_units[u_pos])
+            has_overlap = bool(q_cset & (topic_content_sets[best_t_idx] | unit_content_sets[u_pos]))
+            sem_best = max(float(sim_topics[idx, best_t_idx]), float(sim_units[idx, u_pos]))
+            if blended > best_unit_score:
+                best_unit_score = blended
+                best_choice = (u_num, u_title, topic_records[best_t_idx][2], has_overlap, sem_best)
+
+        if best_choice is not None and best_unit_score >= 0.20 and (best_choice[3] or best_choice[4] >= 0.32):
+            question.unit_number = best_choice[0]
+            question.unit_title = best_choice[1]
+            question.topic = best_choice[2]
+            question.topic_score = round(best_unit_score, 3)
 
     return q_emb
 
@@ -550,11 +630,14 @@ _EXCLUSIVE_CONCEPT_GROUPS: tuple[tuple[str, ...], ...] = (
     ("call by value", "call by reference"),
     ("ipv4", "ipv6"),
     ("superplasticizers", "construction chemicals"),
+    ("recurrence tree", "master method", "substitution method"),
 )
+_EQUATION_RE = re.compile(r"\b[A-Za-z]\s*\(\s*[A-Za-z0-9]\s*\)\s*=\s*[^\s,;.?]+(?:\s*[+\-*/^]\s*[^\s,;.?]+)*")
+_NUMERIC_PARAM_RE = re.compile(r"\b\d+(?:\.\d+)?\b")
 
 
 def _has_domain_conflict(text_a: str, text_b: str) -> bool:
-    """Reject near-duplicate repeat merges when domain-critical variant tokens conflict."""
+    """Reject near-duplicate repeat merges when domain-critical variant tokens or equations conflict."""
     cls_a = {m.lower() for m in _CLASS_LETTER_RE.findall(text_a)}
     cls_b = {m.lower() for m in _CLASS_LETTER_RE.findall(text_b)}
     if cls_a and cls_b and cls_a != cls_b:
@@ -570,6 +653,16 @@ def _has_domain_conflict(text_a: str, text_b: str) -> bool:
     if part_a and part_b and part_a != part_b:
         return True
 
+    eq_a = {re.sub(r"\s+", "", m.lower()) for m in _EQUATION_RE.findall(text_a)}
+    eq_b = {re.sub(r"\s+", "", m.lower()) for m in _EQUATION_RE.findall(text_b)}
+    if eq_a and eq_b and eq_a != eq_b:
+        return True
+
+    nums_a = set(_NUMERIC_PARAM_RE.findall(text_a))
+    nums_b = set(_NUMERIC_PARAM_RE.findall(text_b))
+    if nums_a and nums_b and nums_a != nums_b:
+        return True
+
     norm_a = " " + re.sub(r"[^a-z0-9]+", " ", text_a.lower()).strip() + " "
     norm_b = " " + re.sub(r"[^a-z0-9]+", " ", text_b.lower()).strip() + " "
     for group in _EXCLUSIVE_CONCEPT_GROUPS:
@@ -580,19 +673,31 @@ def _has_domain_conflict(text_a: str, text_b: str) -> bool:
     return False
 
 
+def _is_clusterable_question(text: str) -> bool:
+    clean = (text or "").strip()
+    return not is_boilerplate_question(clean) and len(clean) >= 18 and len(_content_tokens(clean)) >= 3
+
+
 def analyze_course_questions(
     questions: list[ExtractedQuestion],
     syllabus: ParsedSyllabus | None,
     backend: TextSimilarityBackend,
-    repeat_threshold: float = 0.80,
+    repeat_threshold: float | None = None,
     high_weightage_share: float = 0.22,
     medium_weightage_share: float = 0.14,
 ) -> dict:
     """Compute syllabus unit weightage shares and repeated-question clusters for one course."""
+    _ = (high_weightage_share, medium_weightage_share)
+    effective_threshold = (
+        repeat_threshold
+        if repeat_threshold is not None
+        else (0.84 if getattr(backend, "is_st_active", False) else 0.80)
+    )
     q_emb = map_questions_to_syllabus(questions, syllabus, backend)
 
     unit_marks: dict[int, float] = defaultdict(float)
     unit_q_count: dict[int, int] = defaultdict(int)
+    unit_known_marks_count: dict[int, int] = defaultdict(int)
     unit_papers: dict[int, set[str]] = defaultdict(set)
     unit_titles: dict[int, str] = {}
 
@@ -601,28 +706,38 @@ def analyze_course_questions(
             unit_titles[unit.unit_number] = unit.title
 
     all_papers = {q.paper_id for q in questions}
-    total_marks = 0.0
+    total_non_bp = 0
+    total_non_bp_known = 0
     for q in questions:
         if is_boilerplate_question(q.text):
             continue
+        total_non_bp += 1
+        if q.marks is not None:
+            total_non_bp_known += 1
         pts = q.marks if q.marks is not None else 5.0
-        total_marks += pts
         if q.unit_number is not None:
             unit_marks[q.unit_number] += pts
             unit_q_count[q.unit_number] += 1
+            if q.marks is not None:
+                unit_known_marks_count[q.unit_number] += 1
             unit_papers[q.unit_number].add(q.paper_id)
             if q.unit_title:
                 unit_titles.setdefault(q.unit_number, q.unit_title)
 
+    total_mapped_marks = sum(unit_marks.values())
     unit_stats: list[dict] = []
     tier_by_unit: dict[int, str] = {}
     unit_nums = sorted(set(unit_titles.keys()) | set(unit_marks.keys()))
+    n_units = max(len(unit_nums), 1)
     for u_num in unit_nums:
         marks_sum = unit_marks.get(u_num, 0.0)
-        share = (marks_sum / total_marks) if total_marks > 0 else 0.0
-        if share >= high_weightage_share:
+        share = (marks_sum / total_mapped_marks) if total_mapped_marks > 0 else 0.0
+        lift = share * n_units
+        q_cnt = unit_q_count.get(u_num, 0)
+        known_cnt = unit_known_marks_count.get(u_num, 0)
+        if lift >= 1.25 and (q_cnt >= 2 or n_units == 1):
             tier = "High"
-        elif share >= medium_weightage_share:
+        elif lift >= 0.90 and q_cnt >= 1:
             tier = "Medium"
         else:
             tier = "Standard"
@@ -634,12 +749,21 @@ def analyze_course_questions(
                 "unit_title": unit_titles.get(u_num, f"Unit {u_num}"),
                 "total_marks": round(marks_sum, 1),
                 "marks_share_pct": round(share * 100, 1),
-                "question_count": unit_q_count.get(u_num, 0),
+                "question_count": q_cnt,
+                "marks_coverage_pct": round((known_cnt / q_cnt) * 100.0, 1) if q_cnt else 0.0,
                 "papers_appeared": p_count,
                 "papers_appeared_pct": round((p_count / len(all_papers)) * 100, 1) if all_papers else 0.0,
                 "weightage_tier": tier,
             }
         )
+
+    total_mapped_qs = sum(unit_q_count.values())
+    total_mapped_known = sum(unit_known_marks_count.values())
+    overall_marks_coverage = (
+        round((total_mapped_known / total_mapped_qs) * 100.0, 1)
+        if total_mapped_qs
+        else (round((total_non_bp_known / total_non_bp) * 100.0, 1) if total_non_bp else 0.0)
+    )
 
     for q in questions:
         if q.unit_number is not None:
@@ -660,22 +784,24 @@ def analyze_course_questions(
             if i in visited:
                 continue
             qi = questions[i]
-            if len(qi.text.strip()) < 25 or is_boilerplate_question(qi.text):
+            if not _is_clusterable_question(qi.text):
                 visited.add(i)
                 continue
             members = [i]
+            member_papers = {qi.paper_id}
             visited.add(i)
             for j in range(i + 1, len(questions)):
                 if j in visited:
                     continue
                 qj = questions[j]
-                if qi.paper_id == qj.paper_id:
+                if qj.paper_id in member_papers:
                     continue
-                if len(qj.text.strip()) < 25 or is_boilerplate_question(qj.text):
+                if not _is_clusterable_question(qj.text):
                     visited.add(j)
                     continue
-                if float(sim[i, j]) >= repeat_threshold and not _has_domain_conflict(qi.text, qj.text):
+                if float(sim[i, j]) >= effective_threshold and not _has_domain_conflict(qi.text, qj.text):
                     members.append(j)
+                    member_papers.add(qj.paper_id)
                     visited.add(j)
 
             distinct_papers = {questions[m].paper_id for m in members}
@@ -703,4 +829,5 @@ def analyze_course_questions(
     return {
         "unit_stats": unit_stats,
         "repeated_clusters": repeated_clusters,
+        "marks_coverage_pct": overall_marks_coverage,
     }

@@ -57,3 +57,20 @@ def test_placeholder_detection_and_misfiled_mca_override():
     fy_meta = extract_paper_metadata(fy_path, ["First Semester B.E.\nCourse Code : PHT101\nEngineering Physics"])
     assert fy_meta.course_id.startswith("be__fy__")
     assert fy_meta.semester == 1
+
+
+def test_config_removes_campus_lan_fallback_ip(tmp_path, monkeypatch):
+    from pyq_pipeline.config import PipelineConfig
+
+    monkeypatch.delenv("FTP_FALLBACK_HOST", raising=False)
+    cfg_default = PipelineConfig(repo_root=tmp_path)
+    cfg_env_empty = PipelineConfig.from_env(tmp_path)
+    assert cfg_default.ftp_fallback_host == ""
+    assert cfg_env_empty.ftp_fallback_host == ""
+    assert "172.16.191.17" not in repr(cfg_default)
+
+    monkeypatch.setenv("FTP_FALLBACK_HOST", "mirror.example.edu")
+    cfg_env_set = PipelineConfig(repo_root=tmp_path)
+    cfg_from_env = PipelineConfig.from_env(tmp_path)
+    assert cfg_env_set.ftp_fallback_host == "mirror.example.edu"
+    assert cfg_from_env.ftp_fallback_host == "mirror.example.edu"
