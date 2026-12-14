@@ -7,6 +7,8 @@ import { ThemeToggle } from "./components/ThemeToggle";
 import { REPO_URL, dataUrl, formatProgramLabel, plural } from "./lib/config";
 import {
   filterAndSortCourses,
+  formatCourseBranchLabel,
+  isLegacyCourse,
   parsePagefindExcerpt,
   rehydrateCourseDetail,
 } from "./lib/filters";
@@ -29,13 +31,12 @@ import {
 } from "./lib/urlState";
 
 const COMPACT_MQ = "(max-width: 1040px)";
+const COURSE_LIST_WINDOW_SIZE = 80;
 
 export function App() {
   const initialUrl = useMemo(
     () =>
-      typeof window !== "undefined"
-        ? parseUrlState(window.location.search)
-        : parseUrlState(""),
+      typeof window !== "undefined" ? parseUrlState(window.location.search) : parseUrlState(""),
     []
   );
 
@@ -79,6 +80,7 @@ export function App() {
 
   const [pinnedCourseIds, setPinnedCourseIds] = useState<Set<string>>(loadPinnedCourses);
   const [revisedQuestionIds, setRevisedQuestionIds] = useState<Set<string>>(loadRevisedQuestions);
+  const [courseWindowLimit, setCourseWindowLimit] = useState<number>(COURSE_LIST_WINDOW_SIZE);
 
   const searchInputRef = useRef<HTMLInputElement | null>(null);
   const courseCacheRef = useRef<Map<string, CourseDetail>>(new Map());
@@ -108,8 +110,7 @@ export function App() {
           return;
         }
 
-        const isCompact =
-          typeof window !== "undefined" && window.matchMedia(COMPACT_MQ).matches;
+        const isCompact = typeof window !== "undefined" && window.matchMedia(COMPACT_MQ).matches;
         if (!isCompact) {
           const sortedFirst = [...data.courses].sort((a, b) => b.paper_count - a.paper_count)[0];
           initialAutoSelectRef.current = true;
@@ -244,9 +245,7 @@ export function App() {
       setYear(parsed.year);
       setQuery(parsed.query);
       setSelectedUnit(parsed.unit);
-      setSortMode(
-        parsed.sortMode ?? (parsed.query.trim().length >= 2 ? "relevance" : "papers")
-      );
+      setSortMode(parsed.sortMode ?? (parsed.query.trim().length >= 2 ? "relevance" : "papers"));
       setOnlyHighWeightage(Boolean(parsed.onlyHighWeightage));
       setOnlyRepeated(Boolean(parsed.onlyRepeated));
       setOnlyWithSyllabus(Boolean(parsed.onlyWithSyllabus));
@@ -288,6 +287,7 @@ export function App() {
     for (const c of catalog.courses) {
       if (c.program === program) {
         c.branches.forEach((b) => set.add(b));
+        if (isLegacyCourse(c)) set.add("Legacy");
       }
     }
     return Array.from(set).sort((a, b) => a.localeCompare(b));
@@ -350,6 +350,39 @@ export function App() {
   const searchPending =
     query.trim().length >= 2 && (isSearching || resolvedSearchQuery !== query.trim());
 
+  useEffect(() => {
+    setCourseWindowLimit(COURSE_LIST_WINDOW_SIZE);
+  }, [
+    query,
+    program,
+    branch,
+    semester,
+    year,
+    onlyHighWeightage,
+    onlyRepeated,
+    onlyWithSyllabus,
+    onlyPinned,
+    sortMode,
+  ]);
+
+  const selectedCourseIndex = useMemo(
+    () =>
+      selectedCourseId ? filteredCourses.findIndex((c) => c.course_id === selectedCourseId) : -1,
+    [filteredCourses, selectedCourseId]
+  );
+
+  const effectiveCourseLimit =
+    selectedCourseIndex >= courseWindowLimit
+      ? Math.ceil((selectedCourseIndex + 1) / COURSE_LIST_WINDOW_SIZE) * COURSE_LIST_WINDOW_SIZE
+      : courseWindowLimit;
+
+  const visibleCourses = useMemo(
+    () => filteredCourses.slice(0, effectiveCourseLimit),
+    [filteredCourses, effectiveCourseLimit]
+  );
+
+  const remainingCoursesCount = Math.max(0, filteredCourses.length - visibleCourses.length);
+
   const selectCourse = useCallback((courseId: string, resetTab = false) => {
     setSelectedCourseId((prev) => {
       if (prev && prev !== courseId) {
@@ -368,7 +401,10 @@ export function App() {
   useEffect(() => {
     if (!catalog || searchPending) return;
     if (!selectedCourseId) return;
-    if (filteredCourses.length > 0 && !filteredCourses.some((c) => c.course_id === selectedCourseId)) {
+    if (
+      filteredCourses.length > 0 &&
+      !filteredCourses.some((c) => c.course_id === selectedCourseId)
+    ) {
       if (
         initialCourseFromUrlRef.current === selectedCourseId &&
         catalog.courses.some((c) => c.course_id === selectedCourseId)
@@ -409,6 +445,7 @@ export function App() {
       for (const c of catalog.courses) {
         if (c.program === nextProg) {
           c.branches.forEach((b) => nextBranches.add(b));
+          if (isLegacyCourse(c)) nextBranches.add("Legacy");
           c.semesters.forEach((s) => nextSems.add(s));
         }
       }
@@ -477,7 +514,9 @@ export function App() {
           e.preventDefault();
           clearInitialCourseGuard();
           selectCourse(nextCourse.course_id);
-          optionRefs.current.get(nextCourse.course_id)?.scrollIntoView({ block: "nearest" });
+          window.requestAnimationFrame(() => {
+            optionRefs.current.get(nextCourse.course_id)?.scrollIntoView({ block: "nearest" });
+          });
         }
       }
     };
@@ -561,7 +600,14 @@ export function App() {
             <div className="brand-mark" aria-hidden="true">
               <svg width="34" height="34" viewBox="0 0 64 64" fill="none">
                 <defs>
-                  <linearGradient id="brandGrad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+                  <linearGradient
+                    id="brandGrad"
+                    x1="6"
+                    y1="6"
+                    x2="58"
+                    y2="58"
+                    gradientUnits="userSpaceOnUse"
+                  >
                     <stop offset="0%" stopColor="#5b8cff" />
                     <stop offset="100%" stopColor="#7c3aed" />
                   </linearGradient>
@@ -574,7 +620,12 @@ export function App() {
                   strokeLinecap="round"
                   strokeLinejoin="round"
                 />
-                <path d="M25 22h14M25 29h10" stroke="#e2e8f0" strokeWidth="2.8" strokeLinecap="round" />
+                <path
+                  d="M25 22h14M25 29h10"
+                  stroke="#e2e8f0"
+                  strokeWidth="2.8"
+                  strokeLinecap="round"
+                />
                 <circle cx="48" cy="16" r="6" fill="#34d399" stroke="#0f172a" strokeWidth="2.2" />
               </svg>
             </div>
@@ -656,7 +707,9 @@ export function App() {
               aria-controls="catalog-filter-controls"
               onClick={() => setMobileFiltersOpen((v) => !v)}
             >
-              <span>Filters{activeMobileFilterCount > 0 ? ` (${activeMobileFilterCount})` : ""}</span>
+              <span>
+                Filters{activeMobileFilterCount > 0 ? ` (${activeMobileFilterCount})` : ""}
+              </span>
               <span aria-hidden="true">{mobileFiltersOpen ? "▴" : "▾"}</span>
             </button>
             <button
@@ -867,7 +920,8 @@ export function App() {
           <div className="section-panel" style={{ gridColumn: "1 / -1" }}>
             <h2 style={{ marginTop: 0 }}>No PYQs indexed yet</h2>
             <p className="muted-text">
-              Run the <code>backfill-ocr</code> workflow to crawl the campus FTP, OCR all PDFs, upload release assets, and rebuild the site index.
+              Run the <code>backfill-ocr</code> workflow to crawl the campus FTP, OCR all PDFs,
+              upload release assets, and rebuild the site index.
             </p>
           </div>
         ) : (
@@ -876,7 +930,7 @@ export function App() {
               <div className="mobile-switcher-info">
                 <span className="mobile-switcher-sub">
                   {activeSummary
-                    ? `${formatProgramLabel(activeSummary.program)} · ${activeSummary.branches[0] || "General"}`
+                    ? `${formatProgramLabel(activeSummary.program)} · ${formatCourseBranchLabel(activeSummary, "General")}`
                     : "Select subject"}
                 </span>
                 <span className="mobile-switcher-title">
@@ -935,68 +989,85 @@ export function App() {
                     </button>
                   </li>
                 ) : (
-                  filteredCourses.map((c) => {
-                    const active = selectedCourseId === c.course_id;
-                    const isPinned = pinnedCourseIds.has(c.course_id);
-                    const pfHit = query.trim().length >= 2 ? pagefindHitMap.get(c.course_id) : undefined;
-                    const excerptSegs = pfHit?.excerpt ? parsePagefindExcerpt(pfHit.excerpt) : [];
-                    return (
-                      <li key={c.course_id} role="none">
-                        <button
-                          ref={(el) => {
-                            optionRefs.current.set(c.course_id, el);
-                          }}
-                          id={`course-opt-${c.course_id}`}
-                          type="button"
-                          role="option"
-                          aria-selected={active}
-                          className={`course-item-btn ${active ? "is-active" : ""}`}
-                          onClick={() => {
-                            clearInitialCourseGuard();
-                            selectCourse(c.course_id);
-                            setMobileRailOpen(false);
-                          }}
-                        >
-                          <span className="course-item-title">
-                            {isPinned && (
-                              <span className="course-pin-star" aria-label="Pinned">
-                                ★{" "}
-                              </span>
-                            )}
-                            {c.course_name}
-                          </span>
-                          <span className="course-item-meta">
-                            {c.course_codes[0] && (
-                              <span className="code-tag">{c.course_codes[0]}</span>
-                            )}
-                            {c.course_codes.length > 1 && (
-                              <span className="tabular">+{c.course_codes.length - 1}</span>
-                            )}
-                            <span>·</span>
-                            <span>{c.branches[0] || formatProgramLabel(c.program)}</span>
-                            <span>·</span>
-                            <span className="tabular">{plural(c.paper_count, "paper")}</span>
-                          </span>
-                          {pfHit && (
-                            <div className="course-hit-wrap">
-                              <span className="qhit-pill">Match</span>
-                              {excerptSegs.length > 0 && (
-                                <span className="course-excerpt">
-                                  {excerptSegs.map((seg, i) =>
-                                    seg.mark ? (
-                                      <mark key={i}>{seg.text}</mark>
-                                    ) : (
-                                      <span key={i}>{seg.text}</span>
-                                    )
-                                  )}
+                  <>
+                    {visibleCourses.map((c) => {
+                      const active = selectedCourseId === c.course_id;
+                      const isPinned = pinnedCourseIds.has(c.course_id);
+                      const pfHit =
+                        query.trim().length >= 2 ? pagefindHitMap.get(c.course_id) : undefined;
+                      const excerptSegs = pfHit?.excerpt ? parsePagefindExcerpt(pfHit.excerpt) : [];
+                      return (
+                        <li key={c.course_id} role="none">
+                          <button
+                            ref={(el) => {
+                              optionRefs.current.set(c.course_id, el);
+                            }}
+                            id={`course-opt-${c.course_id}`}
+                            type="button"
+                            role="option"
+                            aria-selected={active}
+                            className={`course-item-btn ${active ? "is-active" : ""}`}
+                            onClick={() => {
+                              clearInitialCourseGuard();
+                              selectCourse(c.course_id);
+                              setMobileRailOpen(false);
+                            }}
+                          >
+                            <span className="course-item-title">
+                              {isPinned && (
+                                <span className="course-pin-star" aria-label="Pinned">
+                                  ★{" "}
                                 </span>
                               )}
-                            </div>
-                          )}
+                              {c.course_name}
+                            </span>
+                            <span className="course-item-meta">
+                              {c.course_codes[0] && (
+                                <span className="code-tag">{c.course_codes[0]}</span>
+                              )}
+                              {c.course_codes.length > 1 && (
+                                <span className="tabular">+{c.course_codes.length - 1}</span>
+                              )}
+                              <span>·</span>
+                              <span>{formatCourseBranchLabel(c)}</span>
+                              <span>·</span>
+                              <span className="tabular">{plural(c.paper_count, "paper")}</span>
+                            </span>
+                            {pfHit && (
+                              <div className="course-hit-wrap">
+                                <span className="qhit-pill">Match</span>
+                                {excerptSegs.length > 0 && (
+                                  <span className="course-excerpt">
+                                    {excerptSegs.map((seg, i) =>
+                                      seg.mark ? (
+                                        <mark key={i}>{seg.text}</mark>
+                                      ) : (
+                                        <span key={i}>{seg.text}</span>
+                                      )
+                                    )}
+                                  </span>
+                                )}
+                              </div>
+                            )}
+                          </button>
+                        </li>
+                      );
+                    })}
+                    {remainingCoursesCount > 0 && (
+                      <li role="none" className="course-list-more">
+                        <button
+                          type="button"
+                          className="pill-btn course-more-btn"
+                          onClick={() =>
+                            setCourseWindowLimit(effectiveCourseLimit + COURSE_LIST_WINDOW_SIZE)
+                          }
+                        >
+                          Show {Math.min(COURSE_LIST_WINDOW_SIZE, remainingCoursesCount)} more (
+                          {remainingCoursesCount.toLocaleString()} remaining)
                         </button>
                       </li>
-                    );
-                  })
+                    )}
+                  </>
                 )}
               </ul>
             </aside>
@@ -1035,7 +1106,8 @@ export function App() {
                   </h2>
                   <p className="muted-text" style={{ margin: "0 0 14px" }}>
                     Pick a popular or pinned course below, search above, or browse all{" "}
-                    {filteredCourses.length.toLocaleString()} matching courses without downloading extra data upfront.
+                    {filteredCourses.length.toLocaleString()} matching courses without downloading
+                    extra data upfront.
                   </p>
                   {popularCourses.length > 0 && (
                     <div className="quick-pick-grid">
@@ -1077,7 +1149,10 @@ export function App() {
       </main>
 
       <footer className="site-footer">
-        <span>Served via GitHub Pages &amp; GitHub Releases · Automated archive sync &amp; OCR pipeline · </span>
+        <span>
+          Served via GitHub Pages &amp; GitHub Releases · Automated archive sync &amp; OCR pipeline
+          ·{" "}
+        </span>
         <a href={REPO_URL} target="_blank" rel="noopener noreferrer">
           Star on GitHub ★
         </a>

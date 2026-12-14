@@ -23,12 +23,15 @@ describe("studyStorage", () => {
     let pinned = loadPinnedCourses();
     expect(pinned.size).toBe(0);
     pinned = togglePinnedCourse(pinned, "be__os");
+    expect(pinned.has("be__os")).toBe(true);
     expect(loadPinnedCourses().has("be__os")).toBe(true);
     pinned = togglePinnedCourse(pinned, "be__os");
+    expect(pinned.has("be__os")).toBe(false);
     expect(loadPinnedCourses().has("be__os")).toBe(false);
 
     let revised = loadRevisedQuestions();
     revised = toggleRevisedQuestion(revised, "q_123");
+    expect(revised.has("q_123")).toBe(true);
     expect(loadRevisedQuestions().has("q_123")).toBe(true);
   });
 

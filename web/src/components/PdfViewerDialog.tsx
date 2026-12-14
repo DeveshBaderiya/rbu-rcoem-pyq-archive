@@ -7,6 +7,7 @@ import type {
 } from "pdfjs-dist";
 import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
 import { inlinePdfUrl } from "../lib/config";
+import { isOcrUnavailablePaper } from "../lib/filters";
 import type { PaperRecord } from "../lib/types";
 
 interface Props {
@@ -49,6 +50,8 @@ export function PdfViewerDialog({
   const stageRef = useRef<HTMLDivElement | null>(null);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const textLayerRef = useRef<HTMLDivElement | null>(null);
+  const initialPageRef = useRef<number>(initialPage);
+  initialPageRef.current = initialPage;
 
   const [isTouchOrCompact, setIsTouchOrCompact] = useState<boolean>(detectTouchOrCompact);
   const [modeOverride, setModeOverride] = useState<ReaderMode | null>(null);
@@ -91,6 +94,7 @@ export function PdfViewerDialog({
     }
   }, [paper]);
 
+  const paperId = paper?.paper_id ?? "";
   const viewerUrl = paper ? inlinePdfUrl(paper.pdf_url) : "";
   const iframeSrc = useMemo(() => {
     if (!viewerUrl) return "";
@@ -110,7 +114,7 @@ export function PdfViewerDialog({
 
   // Reset iframe feedback when paper or mode changes
   useEffect(() => {
-    if (!paper || effectiveMode !== "iframe") {
+    if (!paperId || effectiveMode !== "iframe") {
       setIframeLoaded(false);
       setIframeSlow(false);
       return;
@@ -119,7 +123,7 @@ export function PdfViewerDialog({
     setIframeSlow(false);
     const timer = window.setTimeout(() => setIframeSlow(true), 7500);
     return () => window.clearTimeout(timer);
-  }, [paper?.paper_id, initialPage, effectiveMode]);
+  }, [paperId, initialPage, effectiveMode]);
 
   // Measure PDF.js container width cleanly for Fit-Width scaling
   useEffect(() => {
@@ -134,11 +138,11 @@ export function PdfViewerDialog({
     const ro = new ResizeObserver(updateWidth);
     ro.observe(stage);
     return () => ro.disconnect();
-  }, [effectiveMode, paper?.paper_id]);
+  }, [effectiveMode, paperId]);
 
   // Load PDF document via PDF.js lazily when in "pdfjs" mode
   useEffect(() => {
-    if (!paper || !viewerUrl || effectiveMode !== "pdfjs") {
+    if (!paperId || !viewerUrl || effectiveMode !== "pdfjs") {
       setPdfDoc(null);
       setNumPages(0);
       setPdfLoading(false);
@@ -162,14 +166,15 @@ export function PdfViewerDialog({
         if (cancelled) return;
         loadingTask = pdfjs.getDocument({
           url: viewerUrl,
-          disableAutoFetch: false,
+          disableAutoFetch: true,
+          disableStream: false,
         });
         loadedDoc = await loadingTask.promise;
         if (cancelled) {
           void loadingTask.destroy();
           return;
         }
-        const safeInitial = Math.min(Math.max(1, initialPage || 1), loadedDoc.numPages);
+        const safeInitial = Math.min(Math.max(1, initialPageRef.current || 1), loadedDoc.numPages);
         setPdfDoc(loadedDoc);
         setNumPages(loadedDoc.numPages);
         setCurrentPage(safeInitial);
@@ -191,7 +196,7 @@ export function PdfViewerDialog({
       if (loadedDoc) void loadedDoc.cleanup();
       if (loadingTask) void loadingTask.destroy();
     };
-  }, [paper?.paper_id, viewerUrl, effectiveMode]);
+  }, [paperId, viewerUrl, effectiveMode]);
 
   // Jump cleanly if initialPage changes on same already-loaded paper
   useEffect(() => {
@@ -295,6 +300,20 @@ export function PdfViewerDialog({
                   .filter(Boolean)
                   .join(" · ")}
               </span>
+              {isOcrUnavailablePaper(paper) && (
+                <div>
+                  <span
+                    className="warn-pill"
+                    title={
+                      paper.ocr_engine
+                        ? `OCR status: ${paper.ocr_engine}`
+                        : "Low OCR confidence — scan may not be searchable"
+                    }
+                  >
+                    OCR unavailable / non-searchable scan
+                  </span>
+                </div>
+              )}
             </div>
 
             {papers.length > 1 && onSelectPaper && (
@@ -339,19 +358,12 @@ export function PdfViewerDialog({
               <button
                 type="button"
                 className="btn-ghost"
-                onClick={() =>
-                  setModeOverride(effectiveMode === "pdfjs" ? "iframe" : "pdfjs")
-                }
+                onClick={() => setModeOverride(effectiveMode === "pdfjs" ? "iframe" : "pdfjs")}
                 title="Switch between built-in PDF.js canvas reader and browser PDF frame"
               >
                 {effectiveMode === "pdfjs" ? "Browser Frame" : "Built-in Reader"}
               </button>
-              <a
-                className="btn-ghost"
-                href={viewerUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <a className="btn-ghost" href={viewerUrl} target="_blank" rel="noopener noreferrer">
                 Open Full Tab ↗
               </a>
               <a
@@ -440,7 +452,8 @@ export function PdfViewerDialog({
                 {pdfError && (
                   <div className="pdf-mobile-fallback">
                     <p className="pdf-mobile-note">
-                      Inline reader couldn&apos;t load this PDF ({pdfError}). You can open it directly in a browser tab or download it below.
+                      Inline reader couldn&apos;t load this PDF ({pdfError}). You can open it
+                      directly in a browser tab or download it below.
                     </p>
                     <div className="pdf-mobile-buttons">
                       <a
@@ -461,7 +474,10 @@ export function PdfViewerDialog({
                       </a>
                     </div>
                     {paper.full_text_excerpt && (
-                      <pre className="ocr-sheet-body" style={{ maxHeight: "42vh", marginTop: "14px" }}>
+                      <pre
+                        className="ocr-sheet-body"
+                        style={{ maxHeight: "42vh", marginTop: "14px" }}
+                      >
                         {paper.full_text_excerpt}
                       </pre>
                     )}
@@ -483,7 +499,14 @@ export function PdfViewerDialog({
                   <progress aria-label="Loading PDF preview" style={{ width: "220px" }} />
                   <span className="muted-text">Loading PDF from archive proxy…</span>
                   {iframeSlow && (
-                    <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", justifyContent: "center" }}>
+                    <div
+                      style={{
+                        display: "flex",
+                        gap: "8px",
+                        flexWrap: "wrap",
+                        justifyContent: "center",
+                      }}
+                    >
                       <button
                         type="button"
                         className="pill-btn"

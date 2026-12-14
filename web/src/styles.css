@@ -673,6 +673,15 @@ mark {
   overflow-wrap: anywhere;
 }
 
+.course-list-more {
+  padding: 8px 4px 4px;
+}
+
+.course-more-btn {
+  width: 100%;
+  justify-content: center;
+}
+
 /* ================= STUDY STUDIO ================= */
 .study-canvas {
   background: var(--bg-surface);
@@ -715,6 +724,23 @@ mark {
   background: var(--warn-soft);
 }
 
+.ai-prompt-btn {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--line-subtle));
+  background: color-mix(in srgb, var(--accent) 8%, var(--bg-surface));
+}
+
+.ai-prompt-btn:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.ai-prompt-btn.is-copied {
+  color: var(--ok);
+  border-color: color-mix(in srgb, var(--ok) 45%, var(--line-subtle));
+  background: var(--ok-soft);
+}
+
 .crumb {
   display: flex;
   align-items: center;
@@ -739,10 +765,47 @@ mark {
   color: var(--ok);
 }
 
+.status-badge--warn {
+  background: var(--warn-soft);
+  color: var(--warn);
+  border: 1px solid color-mix(in srgb, var(--warn) 35%, transparent);
+}
+
 .status-badge--muted {
   background: var(--bg-rail);
   color: var(--text-muted);
   border: 1px solid var(--line-subtle);
+}
+
+.warn-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--warn-soft);
+  color: var(--warn);
+  border: 1px solid color-mix(in srgb, var(--warn) 35%, transparent);
+}
+
+.coverage-pill {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11.5px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+  border: 1px solid var(--line-subtle);
+  color: var(--text-muted);
+}
+
+.coverage-pill--proxy {
+  color: var(--warn);
+  background: var(--warn-soft);
+  border-color: color-mix(in srgb, var(--warn) 35%, transparent);
 }
 
 .hero-grid {
@@ -976,11 +1039,34 @@ mark {
 
 .panel-title-row {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 10px;
   margin-bottom: 12px;
   flex-wrap: wrap;
+}
+
+.blueprint-sub-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.blueprint-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.legacy-syllabus-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 12px 14px;
 }
 
 .panel-heading {
@@ -1327,6 +1413,13 @@ details.q-appearances[open] summary {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  flex-wrap: wrap;
+}
+
+.paper-badges-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
   flex-wrap: wrap;
 }
 
@@ -1942,6 +2035,7 @@ dialog.pdf-dialog::backdrop {
   .star-popup,
   .site-footer,
   .hero-actions-row,
+  .blueprint-actions,
   .pagination-bar,
   .bank-toolbar,
   .inherited-query-bar,
