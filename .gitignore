@@ -8,6 +8,8 @@ pipeline/src/*.egg-info/
 # Frontend & Worker
 web/node_modules/
 web/dist/
+web/playwright-report/
+web/test-results/
 web/tsconfig.tsbuildinfo
 web/public/data/
 web/public/search-docs/

@@ -61,7 +61,9 @@ export function StatusBanner() {
     async function loadStatus() {
       if (!SITE_CONFIG.statusGistUrl) return;
       try {
-        const resp = await fetch(`${SITE_CONFIG.statusGistUrl}?t=${Math.floor(Date.now() / 60_000)}`);
+        const resp = await fetch(
+          `${SITE_CONFIG.statusGistUrl}?t=${Math.floor(Date.now() / 60_000)}`
+        );
         if (!resp.ok) return;
         const data = (await resp.json()) as FtpStatusFeed;
         if (!active) return;

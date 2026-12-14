@@ -1,17 +1,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { CatalogFilterBar } from "./components/CatalogFilterBar";
 import { CourseDetailView } from "./components/CourseDetailView";
+import { CourseSidebar } from "./components/CourseSidebar";
 import { PdfViewerDialog } from "./components/PdfViewerDialog";
 import { StarRepoButton, StarRepoPopup } from "./components/StarRepoPopup";
 import { StatusBanner } from "./components/StatusBanner";
 import { ThemeToggle } from "./components/ThemeToggle";
-import { REPO_URL, dataUrl, formatProgramLabel, plural } from "./lib/config";
-import {
-  filterAndSortCourses,
-  formatCourseBranchLabel,
-  isLegacyCourse,
-  parsePagefindExcerpt,
-  rehydrateCourseDetail,
-} from "./lib/filters";
+import { REPO_URL, dataUrl, plural } from "./lib/config";
+import { filterAndSortCourses, isLegacyCourse, rehydrateCourseDetail } from "./lib/filters";
 import { searchPagefind, type PagefindHit } from "./lib/pagefind";
 import {
   loadPinnedCourses,
@@ -698,216 +694,60 @@ export function App() {
           </div>
         </div>
 
-        <nav className="filter-bar" aria-label="Catalog filters">
-          <div className="mobile-filter-toggle-row">
-            <button
-              type="button"
-              className="pill-btn"
-              aria-expanded={mobileFiltersOpen}
-              aria-controls="catalog-filter-controls"
-              onClick={() => setMobileFiltersOpen((v) => !v)}
-            >
-              <span>
-                Filters{activeMobileFilterCount > 0 ? ` (${activeMobileFilterCount})` : ""}
-              </span>
-              <span aria-hidden="true">{mobileFiltersOpen ? "▴" : "▾"}</span>
-            </button>
-            <button
-              type="button"
-              className="toggle-chip"
-              aria-pressed={onlyPinned}
-              onClick={() => {
-                clearInitialCourseGuard();
-                setOnlyPinned((v) => !v);
-              }}
-            >
-              ★ My Semester ({pinnedCourseIds.size})
-            </button>
-            {activeMobileFilterCount > 0 && (
-              <button type="button" className="clear-btn" onClick={resetAllFilters}>
-                Reset
-              </button>
-            )}
-          </div>
-
-          <div
-            id="catalog-filter-controls"
-            className={`filter-inner ${mobileFiltersOpen ? "is-mobile-open" : ""}`}
-          >
-            <div className="field-group">
-              <label htmlFor="filter-program" className="field-label">
-                Program
-              </label>
-              <select
-                id="filter-program"
-                className="field-select"
-                value={program}
-                onChange={(e) => handleProgramChange(e.target.value)}
-              >
-                <option value="all">All Programs</option>
-                {catalog?.facets.programs.map((p) => (
-                  <option key={p} value={p}>
-                    {formatProgramLabel(p)}
-                  </option>
-                ))}
-              </select>
-            </div>
-
-            <div className="field-group">
-              <label htmlFor="filter-branch" className="field-label">
-                <span>Branch / Specialization</span>
-                <span className="muted-text">{branchOptions.length}</span>
-              </label>
-              <select
-                id="filter-branch"
-                className="field-select"
-                value={branch}
-                onChange={(e) => {
-                  clearInitialCourseGuard();
-                  setBranch(e.target.value);
-                }}
-              >
-                <option value="all">All Branches ({branchOptions.length})</option>
-                {branchOptions.map((b) => (
-                  <option key={b} value={b}>
-                    {b}
-                  </option>
-                ))}
-              </select>
-            </div>
-
-            <div className="field-group">
-              <label htmlFor="filter-semester" className="field-label">
-                Semester
-              </label>
-              <select
-                id="filter-semester"
-                className="field-select"
-                value={semester}
-                onChange={(e) => {
-                  clearInitialCourseGuard();
-                  setSemester(e.target.value);
-                }}
-              >
-                <option value="all">All Semesters</option>
-                {semesterOptions.map((s) => (
-                  <option key={s} value={String(s)}>
-                    Sem {s}
-                  </option>
-                ))}
-              </select>
-            </div>
-
-            <div className="field-group">
-              <label htmlFor="filter-sort" className="field-label">
-                Sort Order
-              </label>
-              <select
-                id="filter-sort"
-                className="field-select"
-                value={sortMode}
-                onChange={(e) => setSortMode(e.target.value as SortMode)}
-              >
-                {query.trim().length >= 2 && <option value="relevance">Best Relevance</option>}
-                <option value="papers">Most Papers</option>
-                <option value="repeats">Most Repeated</option>
-                <option value="recent">Latest Year First</option>
-                <option value="az">Course Name A → Z</option>
-              </select>
-            </div>
-
-            <div className="filter-actions-cell">
-              <button
-                type="button"
-                className="pill-btn"
-                style={{ height: "35px" }}
-                aria-expanded={studyDrawerOpen}
-                onClick={() => setStudyDrawerOpen((v) => !v)}
-              >
-                <span>Study Filters</span>
-                {activeStudyFilterCount > 0 && (
-                  <span className="mono" style={{ color: "var(--accent)" }}>
-                    ({activeStudyFilterCount})
-                  </span>
-                )}
-              </button>
-            </div>
-          </div>
-
-          {(studyDrawerOpen || (mobileFiltersOpen && activeStudyFilterCount > 0)) && (
-            <div className="study-drawer">
-              <select
-                aria-label="Filter by exam year"
-                className="field-select"
-                style={{ width: "auto", minWidth: "120px" }}
-                value={year}
-                onChange={(e) => {
-                  clearInitialCourseGuard();
-                  setYear(e.target.value);
-                }}
-              >
-                <option value="all">All Years</option>
-                {catalog?.facets.years.map((y) => (
-                  <option key={y} value={String(y)}>
-                    {y}
-                  </option>
-                ))}
-              </select>
-              <button
-                type="button"
-                className="toggle-chip"
-                aria-pressed={onlyPinned}
-                onClick={() => {
-                  clearInitialCourseGuard();
-                  setOnlyPinned((v) => !v);
-                }}
-              >
-                ★ My Semester ({pinnedCourseIds.size})
-              </button>
-              <button
-                type="button"
-                className="toggle-chip"
-                aria-pressed={onlyWithSyllabus}
-                onClick={() => {
-                  clearInitialCourseGuard();
-                  setOnlyWithSyllabus((v) => !v);
-                }}
-              >
-                ✓ Has Syllabus Mapped
-              </button>
-              <button
-                type="button"
-                className="toggle-chip"
-                aria-pressed={onlyHighWeightage}
-                onClick={() => {
-                  clearInitialCourseGuard();
-                  setOnlyHighWeightage((v) => !v);
-                }}
-              >
-                ★ High Weightage Units
-              </button>
-              <button
-                type="button"
-                className="toggle-chip"
-                aria-pressed={onlyRepeated}
-                onClick={() => {
-                  clearInitialCourseGuard();
-                  setOnlyRepeated((v) => !v);
-                }}
-              >
-                ↻ Repeated Questions (2+ Yrs)
-              </button>
-              <button
-                type="button"
-                className="clear-btn"
-                style={{ marginLeft: "auto" }}
-                onClick={resetAllFilters}
-              >
-                Reset all filters
-              </button>
-            </div>
-          )}
-        </nav>
+        <CatalogFilterBar
+          query={query}
+          program={program}
+          programs={catalog?.facets.programs ?? []}
+          branch={branch}
+          branchOptions={branchOptions}
+          semester={semester}
+          semesterOptions={semesterOptions}
+          year={year}
+          years={catalog?.facets.years ?? []}
+          sortMode={sortMode}
+          onlyPinned={onlyPinned}
+          pinnedCount={pinnedCourseIds.size}
+          onlyWithSyllabus={onlyWithSyllabus}
+          onlyHighWeightage={onlyHighWeightage}
+          onlyRepeated={onlyRepeated}
+          studyDrawerOpen={studyDrawerOpen}
+          mobileFiltersOpen={mobileFiltersOpen}
+          activeStudyFilterCount={activeStudyFilterCount}
+          activeMobileFilterCount={activeMobileFilterCount}
+          onProgramChange={handleProgramChange}
+          onBranchChange={(val) => {
+            clearInitialCourseGuard();
+            setBranch(val);
+          }}
+          onSemesterChange={(val) => {
+            clearInitialCourseGuard();
+            setSemester(val);
+          }}
+          onYearChange={(val) => {
+            clearInitialCourseGuard();
+            setYear(val);
+          }}
+          onSortModeChange={setSortMode}
+          onTogglePinned={() => {
+            clearInitialCourseGuard();
+            setOnlyPinned((v) => !v);
+          }}
+          onToggleWithSyllabus={() => {
+            clearInitialCourseGuard();
+            setOnlyWithSyllabus((v) => !v);
+          }}
+          onToggleHighWeightage={() => {
+            clearInitialCourseGuard();
+            setOnlyHighWeightage((v) => !v);
+          }}
+          onToggleRepeated={() => {
+            clearInitialCourseGuard();
+            setOnlyRepeated((v) => !v);
+          }}
+          onToggleStudyDrawer={() => setStudyDrawerOpen((v) => !v)}
+          onToggleMobileFilters={() => setMobileFiltersOpen((v) => !v)}
+          onResetAll={resetAllFilters}
+        />
       </header>
 
       <main id="main-content" tabIndex={-1} className="workspace">
@@ -926,151 +766,32 @@ export function App() {
           </div>
         ) : (
           <>
-            <div className="mobile-switcher-bar">
-              <div className="mobile-switcher-info">
-                <span className="mobile-switcher-sub">
-                  {activeSummary
-                    ? `${formatProgramLabel(activeSummary.program)} · ${formatCourseBranchLabel(activeSummary, "General")}`
-                    : "Select subject"}
-                </span>
-                <span className="mobile-switcher-title">
-                  {activeSummary?.course_name || "Browse Courses"}
-                </span>
-              </div>
-              <button
-                type="button"
-                className="pill-btn"
-                aria-expanded={mobileRailOpen}
-                aria-controls="course-rail"
-                onClick={() => setMobileRailOpen((v) => !v)}
-              >
-                <span>Courses ({filteredCourses.length})</span>
-                <span aria-hidden="true">{mobileRailOpen ? "▴" : "▾"}</span>
-              </button>
-            </div>
-
-            <aside
-              id="course-rail"
-              className={`course-rail ${mobileRailOpen ? "is-mobile-open" : ""}`}
-              aria-label="Matching courses"
-            >
-              <div className="rail-head" aria-live="polite">
-                <span>
-                  <strong className="tabular">Showing {filteredCourses.length}</strong> of{" "}
-                  {catalog ? catalog.total_courses.toLocaleString() : "…"}
-                  {query.trim().length >= 2 && pagefindTotalCount > filteredCourses.length
-                    ? ` (${pagefindTotalCount} index hits)`
-                    : ""}
-                </span>
-                <span className="mono">↑ ↓</span>
-              </div>
-              <ul
-                className="course-list"
-                role="listbox"
-                aria-label="Courses"
-                aria-activedescendant={
-                  selectedCourseId ? `course-opt-${selectedCourseId}` : undefined
-                }
-              >
-                {filteredCourses.length === 0 ? (
-                  <li role="none" style={{ padding: "22px 12px", textAlign: "center" }}>
-                    <div className="muted-text">
-                      {onlyPinned && pinnedCourseIds.size === 0
-                        ? "No courses pinned yet. Open any subject and click Pin to build My Semester."
-                        : "No subjects match those filters."}
-                    </div>
-                    <button
-                      type="button"
-                      className="btn-ghost"
-                      style={{ marginTop: "10px" }}
-                      onClick={resetAllFilters}
-                    >
-                      Reset filters
-                    </button>
-                  </li>
-                ) : (
-                  <>
-                    {visibleCourses.map((c) => {
-                      const active = selectedCourseId === c.course_id;
-                      const isPinned = pinnedCourseIds.has(c.course_id);
-                      const pfHit =
-                        query.trim().length >= 2 ? pagefindHitMap.get(c.course_id) : undefined;
-                      const excerptSegs = pfHit?.excerpt ? parsePagefindExcerpt(pfHit.excerpt) : [];
-                      return (
-                        <li key={c.course_id} role="none">
-                          <button
-                            ref={(el) => {
-                              optionRefs.current.set(c.course_id, el);
-                            }}
-                            id={`course-opt-${c.course_id}`}
-                            type="button"
-                            role="option"
-                            aria-selected={active}
-                            className={`course-item-btn ${active ? "is-active" : ""}`}
-                            onClick={() => {
-                              clearInitialCourseGuard();
-                              selectCourse(c.course_id);
-                              setMobileRailOpen(false);
-                            }}
-                          >
-                            <span className="course-item-title">
-                              {isPinned && (
-                                <span className="course-pin-star" aria-label="Pinned">
-                                  ★{" "}
-                                </span>
-                              )}
-                              {c.course_name}
-                            </span>
-                            <span className="course-item-meta">
-                              {c.course_codes[0] && (
-                                <span className="code-tag">{c.course_codes[0]}</span>
-                              )}
-                              {c.course_codes.length > 1 && (
-                                <span className="tabular">+{c.course_codes.length - 1}</span>
-                              )}
-                              <span>·</span>
-                              <span>{formatCourseBranchLabel(c)}</span>
-                              <span>·</span>
-                              <span className="tabular">{plural(c.paper_count, "paper")}</span>
-                            </span>
-                            {pfHit && (
-                              <div className="course-hit-wrap">
-                                <span className="qhit-pill">Match</span>
-                                {excerptSegs.length > 0 && (
-                                  <span className="course-excerpt">
-                                    {excerptSegs.map((seg, i) =>
-                                      seg.mark ? (
-                                        <mark key={i}>{seg.text}</mark>
-                                      ) : (
-                                        <span key={i}>{seg.text}</span>
-                                      )
-                                    )}
-                                  </span>
-                                )}
-                              </div>
-                            )}
-                          </button>
-                        </li>
-                      );
-                    })}
-                    {remainingCoursesCount > 0 && (
-                      <li role="none" className="course-list-more">
-                        <button
-                          type="button"
-                          className="pill-btn course-more-btn"
-                          onClick={() =>
-                            setCourseWindowLimit(effectiveCourseLimit + COURSE_LIST_WINDOW_SIZE)
-                          }
-                        >
-                          Show {Math.min(COURSE_LIST_WINDOW_SIZE, remainingCoursesCount)} more (
-                          {remainingCoursesCount.toLocaleString()} remaining)
-                        </button>
-                      </li>
-                    )}
-                  </>
-                )}
-              </ul>
-            </aside>
+            <CourseSidebar
+              activeSummary={activeSummary}
+              totalCatalogCourses={catalog ? catalog.total_courses : null}
+              filteredCount={filteredCourses.length}
+              visibleCourses={visibleCourses}
+              remainingCoursesCount={remainingCoursesCount}
+              windowStep={COURSE_LIST_WINDOW_SIZE}
+              query={query}
+              pagefindTotalCount={pagefindTotalCount}
+              pagefindHitMap={pagefindHitMap}
+              selectedCourseId={selectedCourseId}
+              pinnedCourseIds={pinnedCourseIds}
+              onlyPinned={onlyPinned}
+              mobileRailOpen={mobileRailOpen}
+              optionRefs={optionRefs}
+              onToggleMobileRail={() => setMobileRailOpen((v) => !v)}
+              onSelectCourse={(courseId) => {
+                clearInitialCourseGuard();
+                selectCourse(courseId);
+                setMobileRailOpen(false);
+              }}
+              onShowMoreCourses={() =>
+                setCourseWindowLimit(effectiveCourseLimit + COURSE_LIST_WINDOW_SIZE)
+              }
+              onResetFilters={resetAllFilters}
+            />
 
             <div style={{ minWidth: 0 }}>
               {loadingDetail ? (

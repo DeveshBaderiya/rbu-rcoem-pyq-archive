@@ -83,19 +83,16 @@ describe("urlState", () => {
   });
 
   it("builds clean shareable URLs preserving subpath deployment root", () => {
-    const shared = buildShareUrl(
-      "https://deveshbaderiya.github.io/projects/1249/?c=old#section",
-      {
-        courseId: "be__database-management-system",
-        tab: "papers",
-        program: "B. E",
-        branch: "CSE",
-        semester: "4",
-        year: "all",
-        query: "",
-        unit: "all",
-      }
-    );
+    const shared = buildShareUrl("https://deveshbaderiya.github.io/projects/1249/?c=old#section", {
+      courseId: "be__database-management-system",
+      tab: "papers",
+      program: "B. E",
+      branch: "CSE",
+      semester: "4",
+      year: "all",
+      query: "",
+      unit: "all",
+    });
     expect(shared).toBe(
       "https://deveshbaderiya.github.io/projects/1249/?c=be__database-management-system&tab=papers&prog=B.+E&branch=CSE&sem=4"
     );

@@ -42,14 +42,22 @@ jobs:
           node-version: "22"
           cache: "npm"
           cache-dependency-path: web/package-lock.json
-      - name: Lint, typecheck, test, and build web app
+      - name: Cache Playwright browser binaries
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('web/package-lock.json') }}
+      - name: Lint, format, typecheck, test, build, and run E2E smoke test
         working-directory: web
         run: |
           npm ci
           npm run lint
+          npm run format:check
           npx tsc -b
           npm test
           npm run build
+          npx playwright install --with-deps chromium
+          npm run test:e2e
 
   worker-checks:
     runs-on: ubuntu-latest

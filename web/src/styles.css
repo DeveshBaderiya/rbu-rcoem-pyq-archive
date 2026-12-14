@@ -274,7 +274,9 @@ mark {
   border: 1px solid var(--line-subtle);
   background: var(--bg-surface);
   font-size: 13.5px;
-  transition: border-color 140ms ease, box-shadow 140ms ease;
+  transition:
+    border-color 140ms ease,
+    box-shadow 140ms ease;
 }
 
 .search-input::placeholder {
@@ -343,7 +345,9 @@ mark {
   cursor: pointer;
   white-space: nowrap;
   text-decoration: none;
-  transition: background 140ms ease, border-color 140ms ease;
+  transition:
+    background 140ms ease,
+    border-color 140ms ease;
 }
 
 .pill-btn:hover {
@@ -452,7 +456,9 @@ mark {
   margin: 0 auto;
   padding: 9px 20px;
   display: grid;
-  grid-template-columns: minmax(175px, 1.1fr) minmax(205px, 1.35fr) minmax(145px, 0.9fr) minmax(165px, 1fr) auto;
+  grid-template-columns:
+    minmax(175px, 1.1fr) minmax(205px, 1.35fr) minmax(145px, 0.9fr) minmax(165px, 1fr)
+    auto;
   gap: 10px;
   align-items: end;
 }
@@ -598,7 +604,9 @@ mark {
   display: flex;
   flex-direction: column;
   gap: 5px;
-  transition: background 110ms ease, border-color 110ms ease;
+  transition:
+    background 110ms ease,
+    border-color 110ms ease;
 }
 
 .course-item-btn:hover {
@@ -966,7 +974,9 @@ mark {
   white-space: nowrap;
   scroll-snap-align: start;
   border-bottom: 2px solid transparent;
-  transition: color 120ms ease, border-color 120ms ease;
+  transition:
+    color 120ms ease,
+    border-color 120ms ease;
 }
 
 .tab-btn:hover {

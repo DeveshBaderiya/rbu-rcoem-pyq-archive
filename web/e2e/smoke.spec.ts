@@ -176,6 +176,13 @@ test("smoke: sidebar windowing, Legacy origin branch display, live year weightag
   await page.route("**/data/courses/*.json", async (route) => {
     await route.fulfill({ json: COMPILER_DETAIL });
   });
+  await page.route("https://github.com/**/*.pdf*", async (route) => {
+    await route.fulfill({
+      status: 200,
+      contentType: "application/pdf",
+      body: Buffer.from("%PDF-1.4\n%%EOF\n"),
+    });
+  });
 
   await page.goto("./");
 
@@ -191,7 +198,17 @@ test("smoke: sidebar windowing, Legacy origin branch display, live year weightag
   await expect(page.getByRole("heading", { name: /2024 Weightage Blueprint/i })).toBeVisible();
 
   await page.getByRole("tab", { name: /Question Papers/i }).click();
-  await expect(page.getByText("OCR unavailable / non-searchable scan")).toBeVisible();
+  await expect(page.getByText("OCR unavailable / non-searchable scan").first()).toBeVisible();
+
+  await page.getByRole("button", { name: /View PDF in Browser/i }).click();
+  const dialog = page.getByRole("dialog");
+  await expect(dialog).toBeVisible();
+  await expect(dialog.getByRole("link", { name: /Download/i })).toHaveAttribute(
+    "href",
+    "https://github.com/DeveshBaderiya/rbu-rcoem-pyq-archive/releases/download/v1/p24.pdf"
+  );
+  await dialog.getByRole("button", { name: /Close/i }).click();
+  await expect(dialog).toBeHidden();
 
   expect(pageErrors).toEqual([]);
 });

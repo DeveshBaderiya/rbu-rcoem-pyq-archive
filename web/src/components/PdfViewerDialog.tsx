@@ -168,6 +168,7 @@ export function PdfViewerDialog({
           url: viewerUrl,
           disableAutoFetch: true,
           disableStream: false,
+          rangeChunkSize: 262144,
         });
         loadedDoc = await loadingTask.promise;
         if (cancelled) {

@@ -132,9 +132,7 @@ export async function searchPagefind(
   const filterPayload = buildPagefindFilterPayload(filters, filterKeys);
   const res = await pf.search(q, filterPayload ? { filters: filterPayload } : undefined);
   const slice = res.results.slice(0, MAX_FRAGMENT_FETCH);
-  const items = await Promise.all(
-    slice.map((item) => item.data().catch(() => null))
-  );
+  const items = await Promise.all(slice.map((item) => item.data().catch(() => null)));
 
   const hits: PagefindHit[] = [];
   items.forEach((data, rank) => {

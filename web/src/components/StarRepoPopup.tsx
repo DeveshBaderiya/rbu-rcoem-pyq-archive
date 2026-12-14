@@ -150,7 +150,8 @@ export function StarRepoPopup() {
         </button>
       </div>
       <p className="star-popup-copy">
-        Star the repository on GitHub so fellow RBU &amp; RCOEM students can discover these papers and syllabus breakdowns.
+        Star the repository on GitHub so fellow RBU &amp; RCOEM students can discover these papers
+        and syllabus breakdowns.
       </p>
       <div className="star-popup-actions">
         <a

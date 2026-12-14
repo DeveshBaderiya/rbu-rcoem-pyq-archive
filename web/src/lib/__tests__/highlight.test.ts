@@ -1,10 +1,6 @@
 // @vitest-environment jsdom
 import { describe, expect, it } from "vitest";
-import {
-  applySearchHighlights,
-  clearSearchHighlights,
-  splitHighlightSegments,
-} from "../highlight";
+import { applySearchHighlights, clearSearchHighlights, splitHighlightSegments } from "../highlight";
 
 describe("highlight", () => {
   it("splits multi-word queries case-insensitively and merges overlapping spans", () => {

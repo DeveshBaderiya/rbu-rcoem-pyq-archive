@@ -1,6 +1,9 @@
-dist
-node_modules
-public/data
-public/pagefind
-playwright-report
-test-results
+dist/
+playwright-report/
+test-results/
+public/data/
+public/search-docs/
+public/c/
+public/pagefind/
+public/sitemap.xml
+package-lock.json
