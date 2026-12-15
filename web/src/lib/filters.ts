@@ -419,7 +419,8 @@ export function filterAndSortCourses(input: CourseFilterInput): CatalogCourseSum
     if (
       branch !== "all" &&
       !c.branches.includes(branch) &&
-      !(branch === "Legacy" && isLegacyCourse(c))
+      !(branch === "Legacy" && isLegacyCourse(c)) &&
+      !(!isLegacyCourse(c) && (c.origin_branches ?? []).includes(branch))
     ) {
       return false;
     }

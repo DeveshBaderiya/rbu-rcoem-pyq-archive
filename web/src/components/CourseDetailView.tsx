@@ -301,7 +301,9 @@ export function CourseDetailView({
   const topUnit = sortedUnits[0] && sortedUnits[0].marks_share_pct > 0 ? sortedUnits[0] : null;
   const branchLabel = formatCourseBranchLabel(course, "General");
   const isLegacySyllabus =
-    (course.has_syllabus || Boolean(course.syllabus)) && course.syllabus_is_latest === false;
+    Boolean(course.is_legacy) &&
+    (course.has_syllabus || Boolean(course.syllabus)) &&
+    course.syllabus_is_latest === false;
   const coveragePctRounded = Number.isInteger(weightage.marksCoveragePct)
     ? String(weightage.marksCoveragePct)
     : weightage.marksCoveragePct.toFixed(1);

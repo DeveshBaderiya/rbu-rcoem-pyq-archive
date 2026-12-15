@@ -243,6 +243,69 @@ describe("UI features", () => {
 
     expect(container.textContent).toContain("Legacy · IT");
     expect(container.textContent).toContain("Legacy Syllabus");
+
+    // Active branch (ECS) with earlier-scheme syllabus must never be badged "Legacy Syllabus"
+    const activeEcsCourse = makeSampleDetail({
+      course_id: "be__ecs__computer-networks",
+      course_name: "Computer Networks",
+      branches: ["ECS"],
+      is_legacy: false,
+      origin_branches: ["ECS"],
+      has_syllabus: true,
+      syllabus_is_latest: false,
+      syllabus: {
+        course_slug: "computer-networks",
+        course_code: "ECST307",
+        course_name: "Computer Networks",
+        source_file: "be/ecs/ECS_2022_23.pdf",
+        units: [{ unit_number: 1, title: "Intro", hours: 6, topics: ["OSI"], raw_text: "" }],
+      },
+    });
+    await act(async () => {
+      root!.render(
+        <CourseDetailView
+          course={activeEcsCourse}
+          activeTab="prep"
+          onTabChange={vi.fn()}
+          selectedUnit="all"
+          onUnitChange={vi.fn()}
+          globalQuery=""
+          globalYear="all"
+          onlyHighWeightage={false}
+          onlyRepeated={false}
+          isPinned={false}
+          onTogglePin={vi.fn()}
+          revisedQuestionIds={new Set()}
+          onToggleRevised={vi.fn()}
+          onShareLink={() => true}
+          onOpenPdf={vi.fn()}
+        />
+      );
+    });
+    expect(container.textContent).toContain("✓ ECST307 Mapped");
+    expect(container.textContent).not.toContain("Legacy Syllabus");
+
+    await act(async () => {
+      root!.render(
+        <CourseDetailView
+          course={course}
+          activeTab="prep"
+          onTabChange={vi.fn()}
+          selectedUnit="all"
+          onUnitChange={vi.fn()}
+          globalQuery=""
+          globalYear="all"
+          onlyHighWeightage={false}
+          onlyRepeated={false}
+          isPinned={false}
+          onTogglePin={vi.fn()}
+          revisedQuestionIds={new Set()}
+          onToggleRevised={vi.fn()}
+          onShareLink={() => true}
+          onOpenPdf={vi.fn()}
+        />
+      );
+    });
     expect(container.textContent).toContain("Based on 80% extracted marks");
     expect(container.textContent).toContain("Unit 1 (60.0% of marks)");
 

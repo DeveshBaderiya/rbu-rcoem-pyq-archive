@@ -239,6 +239,33 @@ describe("filters", () => {
     expect(formatCourseBranchLabel(activeCse)).toBe("CSE");
     expect(isCourseIdentifierQuery("IT", legacyIt)).toBe(true);
 
+    const activeEcsOlderScheme = makeCourse({
+      course_id: "be__ecs__computer-networks",
+      course_name: "Computer Networks",
+      branches: ["ECS"],
+      is_legacy: false,
+      origin_branches: ["ECS"],
+      has_syllabus: true,
+      syllabus_is_latest: false,
+    });
+
+    const ecsFiltered = filterAndSortCourses({
+      courses: [legacyIt, activeCse, activeEcsOlderScheme],
+      query: "",
+      program: "all",
+      branch: "ECS",
+      semester: "all",
+      year: "all",
+      onlyWithSyllabus: false,
+      onlyHighWeightage: false,
+      onlyRepeated: false,
+      onlyPinned: false,
+      pinnedIds: new Set(),
+      pagefindHits: null,
+      sortMode: "papers",
+    });
+    expect(ecsFiltered.map((c) => c.course_id)).toEqual(["be__ecs__computer-networks"]);
+
     const legacyFiltered = filterAndSortCourses({
       courses: [legacyIt, activeCse],
       query: "",

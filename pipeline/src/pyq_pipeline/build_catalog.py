@@ -697,14 +697,6 @@ def build_web_bundle(
     _merge_similar_code_buckets(courses_grouped, papers_by_course, syllabi_map)
     _merge_cross_scheme_buckets(courses_grouped, papers_by_course, syllabi_map)
 
-    active_syl_depts = {
-        (s.program_slug, s.dept_slug)
-        for s in syllabi_map.values()
-        if s.is_latest and s.program_slug and s.dept_slug and not s.dept_slug.startswith("legacy")
-    }
-    if any(p == "be" for p, _d in active_syl_depts):
-        active_syl_depts.add(("be", "fy"))
-
     base_url = _site_base_url(config.site_base_path)
     catalog_courses: list[dict] = []
 
@@ -724,8 +716,9 @@ def build_web_bundle(
         any_syl = latest_syl or _match_syllabus(info_for_match, syllabi_map, latest_only=False)
         syllabus = latest_syl or any_syl
 
-        in_active_dept = any((info["program_slug"], d) in active_syl_depts for d in info["dept_slugs"])
-        course_is_legacy = bool(info["is_legacy_dept"] or (in_active_dept and latest_syl is None))
+        # Only genuinely closed/phased-out college branches belong in Legacy;
+        # active branches keep their real branch facet even when matched to an earlier syllabus scheme.
+        course_is_legacy = bool(info["is_legacy_dept"])
         if course_is_legacy:
             branches_list = ["Legacy"]
             origin_branches_list = sorted(info["origin_branches"]) or ["Legacy"]
@@ -843,6 +836,7 @@ def build_web_bundle(
 
         high_units = [u["unit_number"] for u in analytics["unit_stats"] if u["weightage_tier"] == "High"]
         serialized_questions = [{k: v for k, v in q.to_dict().items() if k != "course_id"} for q in raw_questions]
+        has_any_syl = bool(syllabus is not None)
         has_latest_syl = bool(latest_syl is not None)
         marks_cov_pct = analytics.get("marks_coverage_pct", 0.0)
 
@@ -850,7 +844,7 @@ def build_web_bundle(
             **info_serialized,
             "paper_count": len(paper_entries),
             "question_count": len(raw_questions),
-            "has_syllabus": has_latest_syl,
+            "has_syllabus": has_any_syl,
             "syllabus_is_latest": has_latest_syl,
             "marks_coverage_pct": marks_cov_pct,
             "syllabus": syllabus.to_dict() if syllabus else None,
@@ -878,7 +872,7 @@ def build_web_bundle(
                 **info_serialized,
                 "paper_count": len(paper_entries),
                 "question_count": len(raw_questions),
-                "has_syllabus": has_latest_syl,
+                "has_syllabus": has_any_syl,
                 "syllabus_is_latest": has_latest_syl,
                 "marks_coverage_pct": marks_cov_pct,
                 "high_weightage_units": high_units,

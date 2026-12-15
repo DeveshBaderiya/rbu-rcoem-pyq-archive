@@ -431,12 +431,12 @@ def test_per_branch_split_latest_legacy_routing_dedup_quarantine_and_require_emb
     assert papers_by_pid["c1bad"]["question_count"] == 0  # quarantined
     assert papers_by_pid["c1bad"]["ocr_engine"] == "encrypted-locked"
 
-    # Old CSE course without 2025-26 syllabus -> Legacy with origin_branches=['CSE'], unit breakdown retained
+    # Old CSE course with 2022-23 syllabus stays under active CSE (not Legacy) and retains mapped syllabus
     old_mp = by_id["be__cse__microprocessors"]
-    assert old_mp["is_legacy"] is True
-    assert old_mp["branches"] == ["Legacy"]
+    assert old_mp["is_legacy"] is False
+    assert old_mp["branches"] == ["CSE"]
     assert old_mp["origin_branches"] == ["CSE"]
-    assert old_mp["has_syllabus"] is False
+    assert old_mp["has_syllabus"] is True
     assert old_mp["syllabus_is_latest"] is False
     old_mp_shard = json.loads((cfg.web_data_dir / "courses" / "be__cse__microprocessors.json").read_text(encoding="utf-8"))
     assert old_mp_shard["syllabus"] is not None
