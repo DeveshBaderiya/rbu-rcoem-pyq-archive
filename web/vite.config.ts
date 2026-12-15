@@ -12,10 +12,10 @@ interface CatalogMetrics {
 }
 
 const FALLBACK_METRICS = {
-  totalCourses: 1572,
+  totalCourses: 1834,
   totalPapers: 12742,
-  totalQuestions: 228599,
-  syllabiCount: 53,
+  totalQuestions: 213856,
+  syllabiCount: 110,
 };
 
 function countPdfFiles(dir: string): number {

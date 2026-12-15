@@ -13,12 +13,14 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=flat)](LICENSE)
 
 ![Papers Indexed](https://img.shields.io/badge/PYQ%20PDFs-12%2C742-16a34a?style=flat-square)
-![Extracted Questions](https://img.shields.io/badge/Extracted%20Questions-228%2C599-2563eb?style=flat-square)
+![Extracted Questions](https://img.shields.io/badge/Extracted%20Questions-213%2C856-2563eb?style=flat-square)
+![Courses Indexed](https://img.shields.io/badge/Courses%20Indexed-1%2C834-0284c7?style=flat-square)
 ![Years Covered](https://img.shields.io/badge/Exam%20Sessions-2011%E2%80%932026-7c3aed?style=flat-square)
 ![Tech Stack](https://img.shields.io/badge/Stack-Python%203.12%20%7C%20React%2019%20%7C%20Pagefind%20%7C%20Cloudflare%20Workers-111827?style=flat-square)
 
 [Explore Live Archive](https://deveshbaderiya.github.io/projects/1249/) •
 [Coverage & Departments](#programs--department-coverage) •
+[Known Issues & Backlog](https://github.com/DeveshBaderiya/rbu-rcoem-pyq-archive/issues/10) •
 [Architecture](#architecture) •
 [Contributing](#contributing--missing-papers) •
 [FAQ](#frequently-asked-questions) •
@@ -36,15 +38,15 @@
 
 ## Overview
 
-**Campus PYQ Archive** indexes **12,742 scanned and digital question papers** (**228,599 extracted questions**, **2011–2026**) from **Ramdeobaba University (RBU), Nagpur** (formerly **Shri Ramdeobaba College of Engineering and Management / RCOEM**). Every paper is fetched from the campus FTP archive, enhanced with an invisible `Ctrl+F`-searchable OCR text layer via `OCRmyPDF` + `Tesseract`, mapped unit-by-unit against official university syllabi, and published as a fast static web portal with client-side full-text search — with **zero paid servers or databases**.
+**Campus PYQ Archive** indexes **12,742 scanned and digital question papers** (**213,856 deduplicated clean questions** across **1,834 courses**, **2011–2026**) from **Ramdeobaba University (RBU), Nagpur** (formerly **Shri Ramdeobaba College of Engineering and Management / RCOEM**). Every paper is fetched from the campus FTP archive, enhanced with an invisible `Ctrl+F`-searchable OCR text layer via `OCRmyPDF` + `Tesseract`, mapped unit-by-unit against official university syllabi, and published as a fast static web portal with client-side full-text search — with **zero paid servers or databases**.
 
 ### Key Capabilities
 
-- **Permanent Append-Only PDF Archive:** All **12,742** indexed PDFs and **77** active GitHub Releases (76 paginated PYQ buckets `<= 1,000` assets each including `pyqs-be-pre2020`, plus `catalog-latest`) are **never deleted** — even when older files are removed or renamed on the campus FTP server.
-- **Full-Text Searchable OCR PDFs:** Converts image-only exam scans into `Ctrl+F`-searchable PDFs while preserving digital-native papers untouched.
-- **Client-Side Instant Search (Pagefind):** Searches question text, course codes, syllabus topics, and paper excerpts directly in the browser without backend search hosting.
-- **Syllabus Unit Weightage Analytics:** Maps extracted questions against **54 official RBU/RCOEM syllabus files** (**53 PDFs** + 1 Markdown spec → **1,572 parsed course syllabi**) using `BAAI/bge-small-en-v1.5` embeddings + `BM25` scoring to rank units as **High / Medium / Standard** weightage.
-- **Repeated Question Clustering & Per-Branch Separation:** Groups recurring past exam questions across years (`2011–2026`) while keeping per-branch courses (`CSE` vs `ECS`) distinct and marking legacy/archived syllabi cleanly with origin branch tags.
+- **Permanent Append-Only PDF Archive:** All **12,742** indexed PDFs and **78** active GitHub Releases (**77** paginated `pyqs-*` PDF buckets `<= 1,000` assets each including `pyqs-be-pre2020`, plus `catalog-latest`) are **never deleted** — even when older files are removed or renamed on the campus FTP server.
+- **Full-Text Searchable OCR PDFs & Quarantine Badges:** Converts image-only exam scans into `Ctrl+F`-searchable PDFs while preserving digital-native papers untouched, and flags unreadable/locked scans (`8` quarantined PDFs) in the UI while excluding them from question analytics.
+- **Client-Side Instant Search (Pagefind) & Browser PDF Reader:** Searches question text, course codes, syllabus topics, and paper excerpts directly in the browser via Pagefind, with a built-in `pdf.js` `<dialog>` viewer and a course-name search tip banner/popup.
+- **Syllabus Unit Weightage Analytics:** Maps extracted questions against **110 official RBU/RCOEM syllabus PDFs** (**107** parsed → **4,989** parsed syllabus files / **3,473** unique deduplicated syllabi; **841 / 1,834** courses mapped so far) using `BAAI/bge-small-en-v1.5` embeddings + `BM25` scoring, lift-based unit tiers (`High` / `Medium` / `Standard`), explicit marks coverage transparency (`64.9%`), and interactive year-bar weightage filtering.
+- **Repeated Question Clustering & Clean Branch Routing:** Groups recurring past exam questions across years (`2011–2026`, excluding within-course duplicate-hash copies and exam instruction boilerplate), keeps overlapping courses across branches (`CSE` vs `ECS`) distinct, and restricts **`Legacy`** strictly to closed/phased-out college branches (`Biomedical`, `EDT`, `EN`, `IT`, `Industrial`) with origin branch tags preserved.
 - **Rate-Limited FTP Watcher & Mass-Removal Guard:** Monitors the campus FTP every **10 days** (`17 3 1,11,21 * *`), pauses auto-ingest if a mass-removal circuit breaker trips (`> max(100, 5%)`), and supports on-demand checks via a Cloudflare Worker (`PING_RATE_LIMITER` + `PDF_RATE_LIMITER`, Origin allowlisting, and **90m** / **10d** workflow cooldowns).
 
 ---
@@ -54,22 +56,31 @@
 | Metric | Current Archive Value |
 |---|---|
 | Total Archived Question Papers | **12,742** (`2011–2026`, append-only / zero deletion) |
-| Total Extracted Exam Questions | **228,599** |
+| Total Courses Indexed | **1,834** (`1,438` active branch courses · `396` closed `Legacy` branch courses) |
+| Total Clean Questions Indexed | **213,856** *(deduplicated & boilerplate-filtered in live catalog)* |
 | Degree Programs Covered | **7** (`B.E / B.Tech`, `M.Tech`, `MBA (Integrated)`, `MBA`, `MCA`, `BCA`, `BBA`) |
-| Official Syllabus Files Parsed | **54 files** (**53 PDFs**) → **1,572 parsed course syllabi** |
-| Active GitHub Releases | **77** (**76** paginated PYQ PDF buckets `<= 1,000` assets + `catalog-latest`) |
+| Official Syllabus Files | **110 PDFs** under `syllabi/raw/` (**107** parsed → **4,989** JSONs / **3,473** unique syllabi) |
+| Active GitHub Releases | **78** (**77** paginated `pyqs-*` PDF buckets `<= 1,000` assets + `catalog-latest`) |
 
 ### Programs Breakdown
 
-| Program | Archived Papers | Department Structure |
-|---|---:|---|
-| **B.E. / B.Tech** | **8,758** | Active depts: **`CSE`** *(CS, AIML, AIDS, Cyber Security, Data Science, DSA & CS OE)*, **`ECS`**, **`ECE`**, **`EE`** *(incl. Electrical AI & Applications)*, **`CE`** *(incl. Civil & Infrastructure)*, **`ME`** *(incl. Automation & Smart Mfg)*, **`RAI`**, separated **`First Year`** *(Sem 1 & 2)*, **`Legacy`** *(origin marks: `IT`, `EN`, `EDT`, `Industrial`, `Biomedical`, plus courses without latest active syllabi)*, and **`Common`** |
-| **M.Tech** | **1,448** | `CSE`, `AIML`, `CE`, `EE`, `RAI`, `VLSI Design`, `Structural`, `Geotechnical`, `Power Electronics`, `Industrial`, `Heat Power`, `Environmental`, `Construction Mgmt`, `Electric Vehicle Tech`, `Open Elective` |
-| **MBA** *(incl. RBU MBA)* | **1,039** | `General` |
-| **MBA (Integrated)** | **931** | `General` *(Sem 1–10)* |
-| **MCA** *(incl. RBU MCA)* | **452** | `General` |
-| **BCA** | **66** | `General` |
-| **BBA** | **48** | `General` |
+| Program | Courses | Archived Papers | Department Structure |
+|---|---:|---:|---|
+| **B.E. / B.Tech** | **1,168** | **8,757** | Active branches: **`CSE`** *(CS, AIML, AIDS, Cyber Security, Data Science, DSA & CS OE)*, **`ECS`**, **`ECE`**, **`EE`** *(incl. Electrical AI & Applications)*, **`CE`** *(incl. Civil & Infrastructure)*, **`ME`** *(incl. Automation & Smart Mfg)*, **`RAI`**, separated **`First Year`** *(Sem 1 & 2)*, **`Common`**, and closed-branch **`Legacy`** *(origin tags: `IT`, `EN`, `EDT`, `Industrial`, `Biomedical`)* |
+| **M.Tech** | **316** | **1,447** | `CSE`, `AIML`, `CE`, `EE`, `RAI`, `VLSI Design`, `Structural`, `Geotechnical`, `Power Electronics`, `Industrial`, `Heat Power`, `Environmental`, `Construction Mgmt`, `Electric Vehicle Tech`, `Open Elective` |
+| **MBA** *(incl. RBU MBA)* | **119** | **1,039** | `General` |
+| **MBA (Integrated)** | **118** | **931** | `General` *(Sem 1–10)* |
+| **MCA** *(incl. RBU MCA)* | **73** | **454** | `General` |
+| **BCA** | **20** | **66** | `General` |
+| **BBA** | **20** | **48** | `General` |
+
+### Current Data Health & Known Gaps ([Issue #10](https://github.com/DeveshBaderiya/rbu-rcoem-pyq-archive/issues/10))
+
+> **Tip for students:** Searching directly by **course name** (e.g., `Computer Networks` or `Data Structures`) is preferred right now so papers with missing course codes or unmapped syllabi aren't missed.
+
+- **Syllabus Mapping (`841 / 1,834` mapped — `45.9%`):** `205` courses match latest-scheme syllabi and `636` match older-scheme syllabi; **`993` courses** are still unmapped (notably `MBA (Integrated)` `118/118`, older `M.Tech` tracks `249/315`, and legacy/older B.E./MBA/MCA subjects), and `3` programme-scheme-only PDFs contain credit tables without unit descriptions.
+- **Metadata & Marks Coverage:** Across `12,742` raw records, `102` lack course codes, `219` lack semesters, `60` lack years, and `2` grouped courses still carry placeholder names; explicit question marks are extracted on **`64.9%`** (`144,856 / 223,267`) of clean questions (`795` papers fall back to default mark weighting), with `8` non-searchable/quarantined scans (`6` encrypted-locked, `1` unreadable, `1` OCR fallback) visibly flagged in the UI.
+- Full audit checklist and next cleanup milestones are tracked in **[Issue #10](https://github.com/DeveshBaderiya/rbu-rcoem-pyq-archive/issues/10)**.
 
 ### Standardized PDF Filename Convention
 
@@ -94,11 +105,11 @@ Examples:
 ```mermaid
 flowchart LR
     FTP["Campus FTP Server<br/>(vars.FTP_HOST)"] -->|"10-day cron or<br/>manual worker trigger"| GHA["GitHub Actions<br/>Check & Ingest Shards"]
-    GHA -->|"OCRmyPDF + Tesseract"| REL["GitHub Releases<br/>(12,742 PDFs across 76 tags)"]
+    GHA -->|"OCRmyPDF + Tesseract"| REL["GitHub Releases<br/>(12,742 PDFs across 77 tags)"]
     GHA -->|"Append-only manifests + texts"| GIT["Git Repository<br/>state/manifest/ + state/texts/"]
-    SYL["syllabi/raw & parsed<br/>(54 files / 1,572 courses)"] --> CAT["build-catalog.yml<br/>BGE + BM25 + Incremental Cache"]
+    SYL["syllabi/raw & parsed<br/>(110 PDFs / 3,473 unique syllabi)"] --> CAT["build-catalog.yml<br/>BGE + BM25 + Incremental Cache"]
     GIT --> CAT
-    CAT -->|"catalog-latest Release (#77)<br/>(JSON + Pagefind stubs + SEO)"| SITE["build-site.yml<br/>Vite + Pagefind (~1m web deploys)"]
+    CAT -->|"catalog-latest Release (#78)<br/>(JSON + Pagefind stubs + SEO)"| SITE["build-site.yml<br/>Vite + Pagefind (~1m web deploys)"]
     SITE -->|"Deploy /projects/1249"| WEB["GitHub Pages Portal<br/>deveshbaderiya.github.io/projects/1249"]
     WEB -->|"POST / & GET /pdf"| CFW["Cloudflare Worker<br/>(Rate Limit + Origin CORS + 90m/10d Lock)"]
     CFW -->|"workflow_dispatch"| GHA
@@ -114,7 +125,7 @@ flowchart LR
   - [`question_ai.py`](pipeline/src/pyq_pipeline/question_ai.py): Segments extracted exam papers into numbered questions + marks, maps topics with `BAAI/bge-small-en-v1.5` + `BM25`, and computes unit weightage & repeated clusters.
   - [`release_sync.py`](pipeline/src/pyq_pipeline/release_sync.py) & [`rename_releases.py`](pipeline/src/pyq_pipeline/rename_releases.py): Uploads PDFs (`120s` `gh` timeout, `--latest=false`) with automatic `-p2`..`-p12` overflow handling past GitHub's `1,000`-asset release cap.
   - [`build_catalog.py`](pipeline/src/pyq_pipeline/build_catalog.py): Generates course JSON bundles (`web/public/data/`), Pagefind full-text HTML stubs (`web/public/search-docs/`), and SEO outputs (`web/public/c/`, `web/public/sitemap.xml`) with incremental caching.
-- **[`web/`](web/)**: React 19 + TypeScript 5 + Vite 6 + Pagefind static frontend synced to `https://deveshbaderiya.github.io/projects/1249/`.
+- **[`web/`](web/)**: React 19 + TypeScript 5 + Vite 6 + Pagefind static frontend (`pdf.js` `<dialog>` viewer, course-name search tip popup, Vitest + Playwright E2E suite) deployed to `https://deveshbaderiya.github.io/projects/1249/`.
 - **[`worker/`](worker/)**: Cloudflare Worker (`wrangler`) proxy with dual `[[ratelimits]]` (`PING_RATE_LIMITER` & `PDF_RATE_LIMITER`), strict Origin allowlisting on both `/` and `/pdf`, fail-closed GitHub Actions lock, and `/health` status reporting.
 - **[`.github/workflows/`](.github/workflows/)**: SHA-pinned workflows (`ci.yml`, `build-catalog.yml`, `build-site.yml`, `check-ftp.yml`, `ingest-new.yml`, `backfill-ocr.yml`, `probe-ftp.yml`).
 
@@ -163,10 +174,12 @@ pytest pipeline/tests -v
 ```bash
 cd web
 npm ci
+npm run format:check
 npm run lint
 npx tsc -b
 npm test
 npm run build   # runs tsc -b, vite build, pagefind --site dist, and cleans dist/search-docs
+npm run test:e2e
 ```
 
 ### Cloudflare Worker (`worker/`)
@@ -193,13 +206,13 @@ npx wrangler deploy --dry-run
 The archive covers previous year question papers from **Ramdeobaba University (RBU), Nagpur** and its predecessor autonomous institute **RCOEM (Shri Ramdeobaba College of Engineering and Management)** spanning **2011 to 2026** across 7 undergraduate and postgraduate programs (**12,742** PDFs total).
 
 **Are old PDFs ever deleted if the campus FTP server removes or reorganizes folders?**
-No. The archive follows a strict **no-PDF-deletion** policy: all **12,742** existing manifest records and all **76** PYQ GitHub Releases (including `pyqs-be-pre2020`) are preserved permanently even if source files disappear from FTP, and `check-ftp.yml` pauses automated ingest if a mass-removal anomaly is detected.
+No. The archive follows a strict **no-PDF-deletion** policy: all **12,742** existing manifest records and all **77** PYQ GitHub Releases (including `pyqs-be-pre2020`) are preserved permanently even if source files disappear from FTP, and `check-ftp.yml` pauses automated ingest if a mass-removal anomaly is detected.
 
 **Are scanned image PDFs searchable?**
-Yes. Every scanned PDF without an embedded text layer is processed in parallel on GitHub Actions using `OCRmyPDF` and `Tesseract`, embedding an invisible selectable `Ctrl+F` text layer directly inside the downloadable PDF as well as indexing every question in Pagefind.
+Yes. Every scanned PDF without an embedded text layer is processed in parallel on GitHub Actions using `OCRmyPDF` and `Tesseract`, embedding an invisible selectable `Ctrl+F` text layer directly inside the downloadable PDF as well as indexing every question in Pagefind (any encrypted/unreadable file that fails OCR is flagged cleanly in the UI).
 
 **How are `First Year`, branch courses, and `Legacy` papers organized?**
-In `B.E / B.Tech`, `AIML`, `AIDS`, `Cyber Security`, `Data Science`, `DSA`, and CS Open Electives are organized under **`CSE`**, department-specific Open Electives are grouped under their owning department (`CSE`, `ECS`, `ECE`, `EE`, `CE`, `ME`, `RAI`), **`First Year`** courses stay separated, overlapping courses across branches (`CSE` vs `ECS`) stay separate, and discontinued/archived-syllabus subjects sit under **`Legacy`** with their origin branch marks preserved.
+In `B.E / B.Tech`, `AIML`, `AIDS`, `Cyber Security`, `Data Science`, `DSA`, and CS Open Electives are organized under **`CSE`**, department-specific Open Electives are grouped under their owning department (`CSE`, `ECS`, `ECE`, `EE`, `CE`, `ME`, `RAI`), **`First Year`** courses stay separated, overlapping courses across branches (`CSE` vs `ECS`) stay separate, and **`Legacy`** is reserved strictly for closed/phased-out college branches (`IT`, `EN`, `EDT`, `Industrial`, `Biomedical`) with their origin branch marks preserved. Active branches (`CSE`, `ECS`, `ECE`, `EE`, `CE`, `ME`, `RAI`, etc.) keep their courses in their own branch filter regardless of syllabus mapping status.
 
 **Does the archive require any paid backend servers or databases?**
 No. PDFs are stored on public GitHub Releases, manifests and OCR caches live in Git (`state/manifest/` and `state/texts/`), search runs client-side with Pagefind on GitHub Pages, and on-demand FTP checks run through Cloudflare Workers' free tier (public-repo Actions depend on GitHub's free public-repo runner minutes).

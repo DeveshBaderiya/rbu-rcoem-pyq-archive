@@ -9,7 +9,7 @@ Thank you for helping improve the RBU & RCOEM PYQ Archive!
 - External community Pull Requests are always welcome and are reviewed and integrated cleanly onto `main`.
 
 ### Permanent Archival (No-PDF-Deletion) Policy
-- This archive is **strictly append-only** for university question papers. Even if a file is deleted, moved, or renamed on the campus FTP server, **never** delete existing records in `state/manifest/*.json` or assets across the **77 active GitHub Releases** (including `pyqs-be-pre2020`).
+- This archive is **strictly append-only** for university question papers. Even if a file is deleted, moved, or renamed on the campus FTP server, **never** delete existing records in `state/manifest/*.json` or assets across the **78 active GitHub Releases** (`77` paginated `pyqs-*` buckets including `pyqs-be-pre2020`, plus `catalog-latest`).
 - `cmd_merge_shards` only upserts records, and `check-ftp.yml` pauses auto-ingest via a mass-removal circuit breaker when `removed_count > max(100, 5% of manifest)`.
 
 ---
@@ -17,6 +17,7 @@ Thank you for helping improve the RBU & RCOEM PYQ Archive!
 ## Ways to Contribute
 
 ### 1. Request or Submit Missing Question Papers / Syllabi
+- **Tackle current data & syllabus gaps**: See **[Issue #10](https://github.com/DeveshBaderiya/rbu-rcoem-pyq-archive/issues/10)** for the audited backlog (`993` unmapped courses led by `MBA(INTEGRATED)` & older `M.Tech` tracks, unresolved codes/placeholders, `8` quarantined scans, and `795` zero-mark papers).
 - **Report a missing paper or broken PDF**: Open a [Missing or Broken PYQ / Syllabus](.github/ISSUE_TEMPLATE/missing-paper.yml) issue with the program, branch, semester, course code, and source link.
 - **Contribute official syllabi**: Drop `.pdf`, `.txt`, or `.md` syllabus files into `syllabi/raw/<program>/<dept>/` (for example `syllabi/raw/be/cse/`) and open a pull request. The `Build Catalog & Search Index` workflow automatically re-parses syllabi (`pyq ingest-syllabi --ocr-scanned`) and refreshes the portal.
 
@@ -44,10 +45,12 @@ pytest pipeline/tests -v
 ```bash
 cd web
 npm ci
+npm run format:check
 npm run lint
 npx tsc -b
 npm test
 npm run build
+npm run test:e2e
 ```
 - Optional environment variables: `VITE_BASE_PATH` (default `/projects/1249/`), `VITE_PING_WORKER_URL` (leave empty in local/fork builds to link PDFs directly without hitting upstream Worker quota), and `VITE_STATUS_GIST_URL`.
 
