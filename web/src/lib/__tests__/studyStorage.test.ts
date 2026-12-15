@@ -3,11 +3,13 @@ import { beforeEach, describe, expect, it } from "vitest";
 import {
   ENGAGED_EVENT,
   hasSessionEngagement,
+  isPopupSnoozed,
   loadPinnedCourses,
   loadRevisedQuestions,
   markPositiveEngagement,
   readCachedStarCount,
   resetSessionEngagementForTests,
+  snoozePopup,
   togglePinnedCourse,
   toggleRevisedQuestion,
   writeCachedStarCount,
@@ -50,5 +52,16 @@ describe("studyStorage", () => {
     markPositiveEngagement();
     expect(hasSessionEngagement()).toBe(true);
     expect(fired).toBe(1);
+  });
+
+  it("handles popup snooze windows and permanent keys", () => {
+    const key = "test-popup-dismiss";
+    const ttl = 7 * 24 * 60 * 60 * 1000;
+    expect(isPopupSnoozed(key, ttl, undefined, 10_000)).toBe(false);
+    snoozePopup(key, 10_000);
+    expect(isPopupSnoozed(key, ttl, undefined, 10_000 + 60_000)).toBe(true);
+    expect(isPopupSnoozed(key, ttl, undefined, 10_000 + ttl + 1)).toBe(false);
+    localStorage.setItem("perm-key", "1");
+    expect(isPopupSnoozed(key, ttl, "perm-key", 10_000 + ttl + 1)).toBe(true);
   });
 });

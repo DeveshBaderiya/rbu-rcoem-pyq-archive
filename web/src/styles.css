@@ -1776,7 +1776,19 @@ dialog.pdf-dialog::backdrop {
   gap: 8px;
 }
 
-/* ================= STAR REPO FLOATING POPUP ================= */
+/* ================= STAR REPO & SEARCH TIP FLOATING POPUPS ================= */
+.popup-stack {
+  position: fixed;
+  right: max(18px, env(safe-area-inset-right, 0px));
+  bottom: max(18px, env(safe-area-inset-bottom, 0px));
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  pointer-events: none;
+}
+
 .star-popup {
   position: fixed;
   right: max(18px, env(safe-area-inset-right, 0px));
@@ -1791,6 +1803,30 @@ dialog.pdf-dialog::backdrop {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  pointer-events: auto;
+}
+
+.popup-stack > .star-popup {
+  position: static;
+}
+
+.star-emblem--info {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.search-tip-link {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  margin-left: auto;
+}
+
+.search-tip-link:hover {
+  text-decoration: underline;
 }
 
 .star-popup-head {
@@ -2004,11 +2040,20 @@ dialog.pdf-dialog::backdrop {
     width: calc(100vw - 12px);
     height: calc(100dvh - 16px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
   }
+  .popup-stack {
+    right: max(12px, env(safe-area-inset-right, 0px));
+    left: max(12px, env(safe-area-inset-left, 0px));
+    bottom: max(12px, env(safe-area-inset-bottom, 0px));
+    align-items: stretch;
+  }
   .star-popup {
     right: max(12px, env(safe-area-inset-right, 0px));
     left: max(12px, env(safe-area-inset-left, 0px));
     bottom: max(12px, env(safe-area-inset-bottom, 0px));
     width: auto;
+  }
+  .popup-stack > .star-popup {
+    width: 100%;
   }
 }
 
@@ -2042,6 +2087,7 @@ dialog.pdf-dialog::backdrop {
   .course-rail,
   .mobile-switcher-bar,
   .studio-tabs,
+  .popup-stack,
   .star-popup,
   .site-footer,
   .hero-actions-row,

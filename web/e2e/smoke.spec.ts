@@ -186,6 +186,15 @@ test("smoke: sidebar windowing, Legacy origin branch display, live year weightag
 
   await page.goto("./");
 
+  const searchTip = page.getByRole("region", { name: /Tip: Search by course name/i });
+  await expect(searchTip).toBeVisible();
+  await expect(searchTip.getByRole("link", { name: /Known issues/i })).toHaveAttribute(
+    "href",
+    "https://github.com/DeveshBaderiya/rbu-rcoem-pyq-archive/issues/10"
+  );
+  await searchTip.getByRole("button", { name: /Got it/i }).click();
+  await expect(searchTip).toBeHidden();
+
   await expect(page.getByRole("heading", { name: "Compiler Design" })).toBeVisible();
   await expect(page.locator(".course-list")).toContainText("Legacy · IT");
   await expect(page.locator('button[role="option"]')).toHaveCount(80);

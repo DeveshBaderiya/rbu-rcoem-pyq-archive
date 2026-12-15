@@ -94,3 +94,28 @@ export function hasSessionEngagement(): boolean {
 export function resetSessionEngagementForTests(): void {
   sessionEngaged = false;
 }
+
+export function isPopupSnoozed(
+  dismissKey: string,
+  snoozeMs: number,
+  permanentKey?: string,
+  now = Date.now()
+): boolean {
+  try {
+    if (permanentKey && localStorage.getItem(permanentKey) === "1") return true;
+    const raw = localStorage.getItem(dismissKey);
+    if (!raw) return false;
+    const ts = Number(raw);
+    return !Number.isNaN(ts) && now - ts <= snoozeMs;
+  } catch {
+    return true;
+  }
+}
+
+export function snoozePopup(dismissKey: string, now = Date.now()): void {
+  try {
+    localStorage.setItem(dismissKey, String(now));
+  } catch {
+    // ignore storage errors
+  }
+}

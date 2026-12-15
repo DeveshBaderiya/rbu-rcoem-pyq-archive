@@ -5,6 +5,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { App } from "../../App";
 import { CourseDetailView } from "../CourseDetailView";
 import { PdfViewerDialog } from "../PdfViewerDialog";
+import { SearchTipPopup } from "../SearchTipPopup";
 import type {
   CatalogCourseSummary,
   CatalogIndex,
@@ -180,6 +181,7 @@ describe("UI features", () => {
   let root: Root | null = null;
 
   beforeEach(() => {
+    localStorage.clear();
     container = document.createElement("div");
     document.body.appendChild(container);
     Object.defineProperty(window, "matchMedia", {
@@ -538,5 +540,40 @@ describe("UI features", () => {
     expect(
       container.querySelector(`#course-opt-${deepCourse.course_id}`)?.getAttribute("aria-selected")
     ).toBe("true");
+  });
+
+  it("shows SearchTipPopup preferring course name search, invokes focus callback, and persists dismissal", async () => {
+    const onFocusSearch = vi.fn();
+    root = createRoot(container);
+    await act(async () => {
+      root!.render(<SearchTipPopup onFocusSearch={onFocusSearch} />);
+    });
+
+    const popup = container.querySelector('[aria-labelledby="search-tip-title"]');
+    expect(popup).not.toBeNull();
+    expect(popup?.textContent).toContain("course name");
+    const issueLink = popup?.querySelector("a.search-tip-link") as HTMLAnchorElement | null;
+    expect(issueLink?.href).toContain("/issues/10");
+
+    const focusBtn = Array.from(popup?.querySelectorAll("button") ?? []).find((btn) =>
+      btn.textContent?.includes("Search course name")
+    );
+    expect(focusBtn).toBeDefined();
+
+    await act(async () => {
+      focusBtn?.dispatchEvent(new MouseEvent("click", { bubbles: true }));
+    });
+    expect(onFocusSearch).toHaveBeenCalledTimes(1);
+    expect(container.querySelector('[aria-labelledby="search-tip-title"]')).toBeNull();
+
+    // Remounting while snoozed keeps popup hidden
+    await act(async () => {
+      root!.unmount();
+    });
+    root = createRoot(container);
+    await act(async () => {
+      root!.render(<SearchTipPopup onFocusSearch={onFocusSearch} />);
+    });
+    expect(container.querySelector('[aria-labelledby="search-tip-title"]')).toBeNull();
   });
 });

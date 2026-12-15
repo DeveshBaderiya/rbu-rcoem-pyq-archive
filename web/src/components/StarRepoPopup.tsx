@@ -1,25 +1,24 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { REPO_API_URL, REPO_URL } from "../lib/config";
 import {
   ENGAGED_EVENT,
   hasSessionEngagement,
+  isPopupSnoozed,
   readCachedStarCount,
+  snoozePopup,
   writeCachedStarCount,
 } from "../lib/studyStorage";
+import { FloatingPopupCard } from "./FloatingPopupCard";
 
 const DISMISS_KEY = "campus-pyq-star-dismissed-at";
 const STARRED_KEY = "campus-pyq-star-clicked";
 const SNOOZE_MS = 14 * 24 * 60 * 60 * 1000;
 
-function shouldShowInitialPopup(): boolean {
+function markRepoStarred(): void {
   try {
-    if (localStorage.getItem(STARRED_KEY) === "1") return false;
-    const raw = localStorage.getItem(DISMISS_KEY);
-    if (!raw) return true;
-    const ts = Number(raw);
-    return Number.isNaN(ts) || Date.now() - ts > SNOOZE_MS;
+    localStorage.setItem(STARRED_KEY, "1");
   } catch {
-    return false;
+    // ignore storage errors
   }
 }
 
@@ -52,13 +51,7 @@ export function StarRepoButton() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Star RBU & RCOEM PYQ Archive on GitHub"
-      onClick={() => {
-        try {
-          localStorage.setItem(STARRED_KEY, "1");
-        } catch {
-          // ignore
-        }
-      }}
+      onClick={markRepoStarred}
     >
       <span aria-hidden="true">★</span>
       <span>Star</span>
@@ -71,10 +64,10 @@ export function StarRepoPopup() {
   const [visible, setVisible] = useState<boolean>(false);
 
   useEffect(() => {
-    if (!shouldShowInitialPopup()) return;
+    if (isPopupSnoozed(DISMISS_KEY, SNOOZE_MS, STARRED_KEY)) return;
 
     const revealIfEligible = () => {
-      if (shouldShowInitialPopup()) {
+      if (!isPopupSnoozed(DISMISS_KEY, SNOOZE_MS, STARRED_KEY)) {
         setVisible(true);
       }
     };
@@ -93,62 +86,26 @@ export function StarRepoPopup() {
     };
   }, []);
 
-  useEffect(() => {
-    if (!visible) return;
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        try {
-          localStorage.setItem(DISMISS_KEY, String(Date.now()));
-        } catch {
-          // ignore
-        }
-        setVisible(false);
-      }
-    };
-    document.addEventListener("keydown", onKeyDown);
-    return () => document.removeEventListener("keydown", onKeyDown);
-  }, [visible]);
+  const dismiss = useCallback(() => {
+    snoozePopup(DISMISS_KEY);
+    setVisible(false);
+  }, []);
+
+  const handleStarClick = () => {
+    markRepoStarred();
+    setVisible(false);
+  };
 
   if (!visible) return null;
 
-  const dismiss = () => {
-    try {
-      localStorage.setItem(DISMISS_KEY, String(Date.now()));
-    } catch {
-      // ignore
-    }
-    setVisible(false);
-  };
-
-  const handleStarClick = () => {
-    try {
-      localStorage.setItem(STARRED_KEY, "1");
-    } catch {
-      // ignore
-    }
-    setVisible(false);
-  };
-
   return (
-    <aside className="star-popup" role="region" aria-labelledby="star-popup-title">
-      <div className="star-popup-head">
-        <div className="star-popup-title-row">
-          <span className="star-emblem" aria-hidden="true">
-            ★
-          </span>
-          <h2 id="star-popup-title" className="star-popup-title">
-            Finding this archive helpful?
-          </h2>
-        </div>
-        <button
-          type="button"
-          className="clear-btn"
-          aria-label="Dismiss Star reminder"
-          onClick={dismiss}
-        >
-          ✕
-        </button>
-      </div>
+    <FloatingPopupCard
+      titleId="star-popup-title"
+      title="Finding this archive helpful?"
+      dismissLabel="Dismiss Star reminder"
+      emblem="★"
+      onDismiss={dismiss}
+    >
       <p className="star-popup-copy">
         Star the repository on GitHub so fellow RBU &amp; RCOEM students can discover these papers
         and syllabus breakdowns.
@@ -168,6 +125,6 @@ export function StarRepoPopup() {
           Maybe later
         </button>
       </div>
-    </aside>
+    </FloatingPopupCard>
   );
 }

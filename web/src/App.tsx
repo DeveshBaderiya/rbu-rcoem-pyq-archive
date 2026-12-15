@@ -3,6 +3,7 @@ import { CatalogFilterBar } from "./components/CatalogFilterBar";
 import { CourseDetailView } from "./components/CourseDetailView";
 import { CourseSidebar } from "./components/CourseSidebar";
 import { PdfViewerDialog } from "./components/PdfViewerDialog";
+import { SearchTipPopup } from "./components/SearchTipPopup";
 import { StarRepoButton, StarRepoPopup } from "./components/StarRepoPopup";
 import { StatusBanner } from "./components/StatusBanner";
 import { ThemeToggle } from "./components/ThemeToggle";
@@ -889,7 +890,15 @@ export function App() {
         }}
         onClose={() => setActivePdfPaper(null)}
       />
-      <StarRepoPopup />
+      <div className="popup-stack">
+        <SearchTipPopup
+          onFocusSearch={() => {
+            searchInputRef.current?.focus();
+            searchInputRef.current?.select();
+          }}
+        />
+        <StarRepoPopup />
+      </div>
     </div>
   );
 }
