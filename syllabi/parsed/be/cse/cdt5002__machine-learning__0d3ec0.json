@@ -1,0 +1,90 @@
+{
+  "course_slug": "machine-learning",
+  "course_code": "CDT5002",
+  "course_name": "Machine Learning",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "UNIT \u2013 I",
+      "hours": null,
+      "topics": [
+        "Concept Learning: The concept learning task",
+        "General-to-specific ordering of hypotheses",
+        "Version spaces",
+        "Inductive bias",
+        "Decision Tree Learning",
+        "Rule Learning: Propositional and First-Order",
+        "Over-fitting",
+        "Cross Validation",
+        "Experimental Evaluation of Learning Algorithms"
+      ],
+      "raw_text": "Concept Learning: The concept learning task, General-to-specific ordering of hypotheses, Version spaces, Inductive bias, Decision Tree Learning, Rule Learning: Propositional and First-Order, Over-fitting, Cross Validation, Experimental Evaluation of Learning Algorithms."
+    },
+    {
+      "unit_number": 2,
+      "title": "UNIT \u2013 II",
+      "hours": null,
+      "topics": [
+        "Instance-Based Learning: K-Nearest neighbor algorithm",
+        "Radial basis functions",
+        "Case- based learning",
+        "Computational Learning Theory: probably approximately correct (PAC) learning",
+        "Sample complexity",
+        "Computational complexity of training",
+        "Vapnik Chervonenkis dimension"
+      ],
+      "raw_text": "Instance-Based Learning: K-Nearest neighbor algorithm, Radial basis functions, Case- based learning. Computational Learning Theory: probably approximately correct (PAC) learning, Sample complexity, Computational complexity of training, Vapnik Chervonenkis dimension."
+    },
+    {
+      "unit_number": 3,
+      "title": "UNIT \u2013 III",
+      "hours": null,
+      "topics": [
+        "Artificial Neural Networks: Linear threshold units",
+        "Perceptron",
+        "Multilayer networks and backpropagation",
+        "recurrent networks"
+      ],
+      "raw_text": "Artificial Neural Networks: Linear threshold units, Perceptron, Multilayer networks and backpropagation, recurrent networks."
+    },
+    {
+      "unit_number": 4,
+      "title": "UNIT \u2013 IV",
+      "hours": null,
+      "topics": [
+        "Probabilistic Machine Learning: Maximum Likelihood Estimation",
+        "MAP",
+        "Bayes Classifiers Na\u00efve Bayes",
+        "Bayes optimal classifiers",
+        "Minimum description length principle",
+        "Bayesian Networks, Inference in Bayesian Networks"
+      ],
+      "raw_text": "Probabilistic Machine Learning: Maximum Likelihood Estimation, MAP, Bayes Classifiers Na\u00efve Bayes, Bayes optimal classifiers, Minimum description length principle. Bayesian Networks, Inference in Bayesian Networks."
+    },
+    {
+      "unit_number": 5,
+      "title": "UNIT \u2013 V",
+      "hours": null,
+      "topics": [
+        "Expectation Maximization algorithm",
+        "preventing over fitting",
+        "Gaussian Mixture Models",
+        "K- means and Hierarchical Clustering",
+        "Hidden Markov Models",
+        "Reinforcement Learning",
+        "Support Vector Machines",
+        "Ensemble learning: boosting",
+        "bagging"
+      ],
+      "raw_text": "Expectation Maximization algorithm, preventing over fitting, Gaussian Mixture Models, K- means and Hierarchical Clustering. Hidden Markov Models, Reinforcement Learning, Support Vector Machines, Ensemble learning: boosting, bagging."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250618,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

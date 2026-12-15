@@ -1,0 +1,44 @@
+{
+  "course_slug": "self-defence-and-indian-martial-arts",
+  "course_code": "25HS04PR0401",
+  "course_name": "SELF DEFENCE & INDIAN MARTIAL ARTS",
+  "source_file": "EC_RBU_2025-26_SchemeSyllabus_16-July-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 5,
+      "title": "Weapon of Opportunity",
+      "hours": null,
+      "topics": [
+        "(contd.) Timing, precision, and legal considerations",
+        "Week 11"
+      ],
+      "raw_text": "(contd.) Timing, precision, and legal considerations. Week 11"
+    },
+    {
+      "unit_number": 6,
+      "title": "Stick Rotation",
+      "hours": null,
+      "topics": [
+        "Basics of stick (lathi/danda) handling and defence",
+        "Week 12"
+      ],
+      "raw_text": "Basics of stick (lathi/danda) handling and defence. Week 12"
+    },
+    {
+      "unit_number": 6,
+      "title": "Stick Rotation (contd.)",
+      "hours": null,
+      "topics": [
+        "Practice with focus on flow, blocking, and disarming. 111 SEMESTER \u2013 V 112"
+      ],
+      "raw_text": "Practice with focus on flow, blocking, and disarming. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 111 SEMESTER \u2013 V Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 112 Syllabus for Semester V, B. Tech. (Electronics and Communication Engineering)"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260716,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

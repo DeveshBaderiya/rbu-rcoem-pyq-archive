@@ -1,0 +1,31 @@
+{
+  "course_slug": "art-of-painting",
+  "course_code": "24HS02PR0105-08",
+  "course_name": "Art of Painting",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Orientation in painting tools & basics of lines, shapes, light, shadow",
+      "hours": null,
+      "topics": [
+        "Orientation in painting tools & basics of lines, shapes, light, shadows, and textures 2",
+        "The art of observation \u2013 how to see shapes in drawing 3",
+        "Introduction to watercolor \u2013 how to handle water paints 4",
+        "Introduction to acrylic colors \u2013 how to handle acrylic paints 5",
+        "Explore layering paint and capturing the quality of light with paint 6",
+        "Create landscape painting 7",
+        "Create abstract painting 8",
+        "Paint on canvas (try to recreate any famous painting)"
+      ],
+      "raw_text": "1. Orientation in painting tools & basics of lines, shapes, light, shadows, and textures 2. The art of observation \u2013 how to see shapes in drawing 3. Introduction to watercolor \u2013 how to handle water paints 4. Introduction to acrylic colors \u2013 how to handle acrylic paints 5. Explore layering paint and capturing the quality of light with paint 6. Create landscape painting 7. Create abstract painting 8. Paint on canvas (try to recreate any famous painting)"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

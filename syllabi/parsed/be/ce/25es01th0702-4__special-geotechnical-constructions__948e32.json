@@ -1,0 +1,40 @@
+{
+  "course_slug": "special-geotechnical-constructions",
+  "course_code": "25ES01TH0702-4",
+  "course_name": "Special Geotechnical Constructions",
+  "source_file": "RBU-B.Tech-2-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "The special geotechnical constructions and process to be studied are: ",
+      "hours": null,
+      "topics": [
+        "The special geotechnical constructions and process to be studied are: Dewatering",
+        "Braced Excavation",
+        "Diaphragm walls",
+        "Ground (soil and rock) anchors",
+        "Soil nailing",
+        "Screw piles",
+        "Secant pile walls",
+        "Gabbion walls",
+        "Deep soil mixing walls",
+        "Geofoam and Geocells",
+        "The state of the art, studying with respect to the following aspects is expected: 1",
+        "Types, uses and applications 2",
+        "Construction techniques / methods 3",
+        "Equipments, machineries required 4",
+        "General design considerations 5",
+        "Analysis and quantitative design solution 6",
+        "Important case studies ( in India and Abroad)"
+      ],
+      "raw_text": "The special geotechnical constructions and process to be studied are: Dewatering, Braced Excavation, Diaphragm walls, Ground (soil and rock) anchors, Soil nailing, Screw piles, Secant pile walls, Gabbion walls, Deep soil mixing walls, Geofoam and Geocells. The state of the art, studying with respect to the following aspects is expected: 1. Types, uses and applications 2. Construction techniques / methods 3. Equipments, machineries required 4. General design considerations 5. Analysis and quantitative design solution 6. Important case studies ( in India and Abroad)"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

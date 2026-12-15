@@ -1,0 +1,108 @@
+{
+  "course_slug": "english-for-professional-communication",
+  "course_code": "25HS02TP0101",
+  "course_name": "English for Professional communication",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Listening Comprehension and Remedial Grammar",
+      "hours": null,
+      "topics": [
+        "05 Hours Listening Comprehension: Active listening",
+        "Reasons for poor listening",
+        "Barriers to effective listening",
+        "Traits of a good listener",
+        "Note-making Remedial Grammar: Common Errors in Indian English",
+        "Subject-verb agreement",
+        "Tenses"
+      ],
+      "raw_text": "05 Hours Listening Comprehension: Active listening, Reasons for poor listening, Barriers to effective listening, Traits of a good listener, Note-making Remedial Grammar: Common Errors in Indian English, Subject-verb agreement, Tenses"
+    },
+    {
+      "unit_number": 2,
+      "title": "Structural Communication and Reading Comprehension",
+      "hours": null,
+      "topics": [
+        "05 Hours Verbal Aptitude: Para-jumbles",
+        "Analogies",
+        "Sentence completion",
+        "Syllogisms Business Vocabulary: Use of power verbs",
+        "power adjectives and power adverbs",
+        "Common technical affixes",
+        "avoiding corporate jargons Reading Comprehension: Types and Strategies"
+      ],
+      "raw_text": "05 Hours Verbal Aptitude: Para-jumbles, Analogies, Sentence completion, Syllogisms Business Vocabulary: Use of power verbs, power adjectives and power adverbs, Common technical affixes, avoiding corporate jargons Reading Comprehension: Types and Strategies"
+    },
+    {
+      "unit_number": 3,
+      "title": "Speaking Skills",
+      "hours": null,
+      "topics": [
+        "05 Hours Public Speaking: Mechanics of Public Speaking",
+        "Five-C model of storytelling (audience- centric)",
+        "principles of effective introductions and welcome addresses",
+        "and questioning techniques",
+        "Professional Oral Communication: Meetings",
+        "Seeking and giving feedback",
+        "Professional Etiquette: greetings",
+        "introductions",
+        "politeness strategies",
+        "telephone and virtual communication"
+      ],
+      "raw_text": "05 Hours Public Speaking: Mechanics of Public Speaking, Five-C model of storytelling (audience- centric), principles of effective introductions and welcome addresses, and questioning techniques. Professional Oral Communication: Meetings, Seeking and giving feedback, Professional Etiquette: greetings, introductions, politeness strategies, telephone and virtual communication"
+    },
+    {
+      "unit_number": 4,
+      "title": "Communication for Employment",
+      "hours": null,
+      "topics": [
+        "05 Hours Group Discussions: concepts",
+        "types",
+        "roles",
+        "and evaluation parameters R\u00e9sum\u00e9 Building: structure",
+        "content",
+        "and formatting techniques Introduction to Interview Skills: types of interviews",
+        "commonly asked questions",
+        "and response strategies"
+      ],
+      "raw_text": "05 Hours Group Discussions: concepts, types, roles, and evaluation parameters R\u00e9sum\u00e9 Building: structure, content, and formatting techniques Introduction to Interview Skills: types of interviews, commonly asked questions, and response strategies"
+    },
+    {
+      "unit_number": 5,
+      "title": "Professional Communication",
+      "hours": null,
+      "topics": [
+        "06 Hours Teaching and Evaluation Scheme Session: 2025-26 37 of 148 Principles of professional document design Academic and professional email writing (format, tone, etiquette) Instruction writing (clarity, sequencing, audience awareness) Statement of Purpose (SOP): structure and content Introduction to AI-assisted communication (AI prompts and applications) and Ethical considerations in the use of AI in professional communication BOOKS: 1",
+        "Communication Skills",
+        "Sanjay Kumar and PushpLata",
+        "Oxford University Press. 2011. 2",
+        "Practical English Usage",
+        "Michael Swan",
+        "OUP. 1995. 3",
+        "Remedial English Grammar",
+        "F.T",
+        "Wood",
+        "Macmillan.2007 4.On Writing Well",
+        "William Zinsser",
+        "Harper Resource Book. 2001 5.Study Writing",
+        "Liz Hamp-Lyons and Ben Heasly",
+        "Cambridge University Press. 2006. 6.The AI Prompt Handbook for Business Writing: 50+ Prompts for Professionals",
+        "Managers & Entrepreneurs (The AI Prompt Handbook Series)",
+        "Maxwell Striling",
+        "2025 Foundations of Business English Lab List of Practical Computer Assisted + Activity Based Language Learning Practical 1: Everyday Situations: Conversations and Dialogues \u2013 Listening Skills Practical 2: Reading Skills Practical 3: Everyday Situations: Conversations and Dialogues \u2013 Speaking Skills Practical 4: Pronunciation",
+        "Intonation",
+        "Stress",
+        "and Rhythm Activity Based Language Learning Practical 5: Public Speaking Practical 6: Presentation Skills: Orientation Practical 7: Presentation Skills: Mock Practical 8: Group Discussions: Practice Practical 9: Group Discussions: Mock"
+      ],
+      "raw_text": "06 Hours Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 37 of 148 Principles of professional document design Academic and professional email writing (format, tone, etiquette) Instruction writing (clarity, sequencing, audience awareness) Statement of Purpose (SOP): structure and content Introduction to AI-assisted communication (AI prompts and applications) and Ethical considerations in the use of AI in professional communication BOOKS: 1. Communication Skills. Sanjay Kumar and PushpLata. Oxford University Press. 2011. 2. Practical English Usage. Michael Swan. OUP. 1995. 3. Remedial English Grammar. F.T. Wood. Macmillan.2007 4.On Writing Well. William Zinsser. Harper Resource Book. 2001 5.Study Writing. Liz Hamp-Lyons and Ben Heasly. Cambridge University Press. 2006. 6.The AI Prompt Handbook for Business Writing: 50+ Prompts for Professionals, Managers & Entrepreneurs (The AI Prompt Handbook Series), Maxwell Striling, 2025 Foundations of Business English Lab List of Practical Computer Assisted + Activity Based Language Learning Practical 1: Everyday Situations: Conversations and Dialogues \u2013 Listening Skills Practical 2: Reading Skills Practical 3: Everyday Situations: Conversations and Dialogues \u2013 Speaking Skills Practical 4: Pronunciation, Intonation, Stress, and Rhythm Activity Based Language Learning Practical 5: Public Speaking Practical 6: Presentation Skills: Orientation Practical 7: Presentation Skills: Mock Practical 8: Group Discussions: Practice Practical 9: Group Discussions: Mock"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

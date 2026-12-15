@@ -1,0 +1,73 @@
+{
+  "course_slug": "cloud-technologies-03-00-00",
+  "course_code": "26CS01TH0607",
+  "course_name": "Cloud Technologies 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "FUNDAMENTALS OF CLOUD COMPUTING",
+      "hours": null,
+      "topics": [
+        "0 Definition and characteristics of cloud computing",
+        "basic concept of cloud service models: IaaS",
+        "PaaS and SaaS",
+        "overview of cloud deployment models",
+        "overview of popular cloud platforms (AWS, Azure, GCP)"
+      ],
+      "raw_text": "0 Definition and characteristics of cloud computing, basic concept of cloud service models: IaaS, PaaS and SaaS, overview of cloud deployment models, overview of popular cloud platforms (AWS, Azure, GCP)."
+    },
+    {
+      "unit_number": 2,
+      "title": "DEPLOYING WEB APPLICATIONS ON CLOUD",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of deploying web applications on cloud platforms",
+        "overview of cloud hosting services",
+        "basic concept of domain and DNS configuration"
+      ],
+      "raw_text": "0 Basic concept of deploying web applications on cloud platforms, overview of cloud hosting services, basic concept of domain and DNS configuration."
+    },
+    {
+      "unit_number": 3,
+      "title": "CLOUD STORAGE AND DATABASE SERVICES",
+      "hours": null,
+      "topics": [
+        "0 Overview of cloud storage services",
+        "basic concept of cloud database services (managed SQL/NoSQL)",
+        "overview of data backup and recovery in the cloud"
+      ],
+      "raw_text": "0 Overview of cloud storage services, basic concept of cloud database services (managed SQL/NoSQL), overview of data backup and recovery in the cloud."
+    },
+    {
+      "unit_number": 4,
+      "title": "CONTAINERIZATION AND ORCHESTRATION",
+      "hours": null,
+      "topics": [
+        "0 Teaching and Evaluation Scheme Session: 2026-27 231 of 257 Basic concept of containerization (Docker)",
+        "overview of container orchestration (Kubernetes)",
+        "basic concept of the benefits of containerization for web application deployment"
+      ],
+      "raw_text": "0 Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 231 of 257 Basic concept of containerization (Docker), overview of container orchestration (Kubernetes), basic concept of the benefits of containerization for web application deployment."
+    },
+    {
+      "unit_number": 5,
+      "title": "CLOUD SECURITY AND SCALABILITY",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of cloud security practices",
+        "overview of identity and access management",
+        "basic concept of load balancing and auto-scaling",
+        "overview of cost optimization considerations"
+      ],
+      "raw_text": "0 Basic concept of cloud security practices, overview of identity and access management, basic concept of load balancing and auto-scaling, overview of cost optimization considerations."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

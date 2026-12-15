@@ -1,0 +1,31 @@
+{
+  "course_slug": "introduction-to-japanese-language-and-culture",
+  "course_code": "25HS02PR0102-5",
+  "course_name": "Introduction to Japanese Language and Culture",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-B.Tech-Electrical-Engineering-Specialization-AI-and-Applications-2025-26-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical-1",
+      "hours": null,
+      "topics": [
+        "Practical-1: Orientation about Japan",
+        "its language",
+        "and its culture Practical-2: Communication Skills 1: Vocabulary for basic Japanese language Practical-3: Practice sessions Practical-4: Writing Skills 1: Reading and writing first script in Japanese Practical-5: Practice sessions Practical-6: Communication Skills 2: framing sentences Practical-7: Practice sessions Practical-8: Writing Skills 2: Write basic Japanese and practice Recommended reading: 1 Marugoto Starter (A1) Rikai - Course Book for Communicative Language Competences",
+        "by The Japan Foundation",
+        "Goyal Publishers & Distributors Pvt",
+        "Ltd (ISBN: 9788183078047) 2 Japanese Kana Script Practice Book \u2013 Vol. 1 Hiragana",
+        "by Ameya Patki",
+        "Daiichi Japanese Language Solutions (ISBN: 9788194562900)"
+      ],
+      "raw_text": "Practical-1: Orientation about Japan, its language, and its culture Practical-2: Communication Skills 1: Vocabulary for basic Japanese language Practical-3: Practice sessions Practical-4: Writing Skills 1: Reading and writing first script in Japanese Practical-5: Practice sessions Practical-6: Communication Skills 2: framing sentences Practical-7: Practice sessions Practical-8: Writing Skills 2: Write basic Japanese and practice Recommended reading: 1 Marugoto Starter (A1) Rikai - Course Book for Communicative Language Competences, by The Japan Foundation, Goyal Publishers & Distributors Pvt. Ltd (ISBN: 9788183078047) 2 Japanese Kana Script Practice Book \u2013 Vol. 1 Hiragana, by Ameya Patki, Daiichi Japanese Language Solutions (ISBN: 9788194562900)"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260724,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

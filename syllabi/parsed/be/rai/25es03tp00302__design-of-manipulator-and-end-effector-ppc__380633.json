@@ -1,0 +1,103 @@
+{
+  "course_slug": "design-of-manipulator-and-end-effector-ppc",
+  "course_code": "25ES03TP00302",
+  "course_name": "Design of Manipulator and End effector PPC",
+  "source_file": "RAI_-2025-26_Schemes-and-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Robotic Mechanical Design",
+      "hours": null,
+      "topics": [
+        "Structural requirements of robotic manipulators: rigidity",
+        "stability",
+        "and precision",
+        "Design criteria: stiffness",
+        "strength",
+        "weight optimization",
+        "natural frequency",
+        "payload capacity",
+        "Static vs dynamic loading in robotic arms (impact, inertia, cyclic loading)",
+        "Structural design vs kinematic design",
+        "Geometric considerations in link design (cross-sections, slenderness ratio)",
+        "Application of beam theory and torsion theory in robotic links",
+        "Mass distribution and centre of gravity effects on stability and control",
+        "Deformation and deflection analysis under loading conditions",
+        "Vibration and resonance considerations in robotic structures",
+        "Fatigue analysis and failure modes in repetitive robotic operations"
+      ],
+      "raw_text": "07 Hrs. Structural requirements of robotic manipulators: rigidity, stability, and precision, Design criteria: stiffness, strength, weight optimization, natural frequency, payload capacity, Static vs dynamic loading in robotic arms (impact, inertia, cyclic loading), Structural design vs kinematic design, Geometric considerations in link design (cross-sections, slenderness ratio), Application of beam theory and torsion theory in robotic links, Mass distribution and centre of gravity effects on stability and control, Deformation and deflection analysis under loading conditions, Vibration and resonance considerations in robotic structures, Fatigue analysis and failure modes in repetitive robotic operations"
+    },
+    {
+      "unit_number": 2,
+      "title": "Material Selection and Manufacturing Considerations",
+      "hours": null,
+      "topics": [
+        "Criteria for material selection: strength-to-weight ratio",
+        "stiffness",
+        "durability",
+        "cost",
+        "Mechanical properties: yield strength",
+        "modulus of elasticity",
+        "toughness",
+        "fatigue strength",
+        "Advanced materials: Composites (carbon fiber, glass fiber)",
+        "Lightweight alloys (aluminium, titanium)",
+        "Introduction to additive manufacturing (3D printing) for robotic components",
+        "Surface treatment and coatings for wear and corrosion resistance",
+        "Design for manufacturability (DFM) and design for assembly (DFA) principles"
+      ],
+      "raw_text": "07 Hrs. Criteria for material selection: strength-to-weight ratio, stiffness, durability, cost, Mechanical properties: yield strength, modulus of elasticity, toughness, fatigue strength, Advanced materials: Composites (carbon fiber, glass fiber), Lightweight alloys (aluminium, titanium), Introduction to additive manufacturing (3D printing) for robotic components, Surface treatment and coatings for wear and corrosion resistance, Design for manufacturability (DFM) and design for assembly (DFA) principles."
+    },
+    {
+      "unit_number": 3,
+      "title": "Joints and Transmission Systems",
+      "hours": null,
+      "topics": [
+        "Design of joints: revolute",
+        "prismatic",
+        "spherical joints",
+        "Bearings: types (ball, roller, plain)",
+        "selection and load considerations",
+        "Couplings: rigid and flexible couplings and their applications",
+        "Role and requirements of Power transmission in robotic systems",
+        "Gear systems: Spur",
+        "helical",
+        "bevel",
+        "and planetary gears",
+        "Gear ratio design and torque transmission",
+        "Backlash",
+        "wear",
+        "and efficiency considerations",
+        "Belt and chain drives: Kinematics and velocity ratios",
+        "Tension analysis and slip conditions",
+        "Lead screws and ball screws: efficiency and precision"
+      ],
+      "raw_text": "07 Hrs. Design of joints: revolute, prismatic, spherical joints, Bearings: types (ball, roller, plain), selection and load considerations, Couplings: rigid and flexible couplings and their applications, Role and requirements of Power transmission in robotic systems, Gear systems: Spur, helical, bevel, and planetary gears, Gear ratio design and torque transmission, Backlash, wear, and efficiency considerations, Belt and chain drives: Kinematics and velocity ratios, Tension analysis and slip conditions, Lead screws and ball screws: efficiency and precision,"
+    },
+    {
+      "unit_number": 4,
+      "title": "Force Analysis of End Effectors",
+      "hours": null,
+      "topics": [
+        "Role and classification of end effectors in robotics",
+        "Force transmission mechanisms in grippers",
+        "Gripping force calculation and safety factors",
+        "Contact mechanics and friction in gripping",
+        "Structural design of gripper arms and fingers",
+        "Design of frames",
+        "fixtures",
+        "and holding mechanisms",
+        "Material and topology selection for different applications"
+      ],
+      "raw_text": "07 Hrs. Role and classification of end effectors in robotics, Force transmission mechanisms in grippers, Gripping force calculation and safety factors, Contact mechanics and friction in gripping, Structural design of gripper arms and fingers, Design of frames, fixtures, and holding mechanisms, Material and topology selection for different applications."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

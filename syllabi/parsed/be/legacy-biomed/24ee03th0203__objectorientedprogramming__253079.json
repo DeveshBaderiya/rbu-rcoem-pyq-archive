@@ -1,0 +1,71 @@
+{
+  "course_slug": "objectorientedprogramming",
+  "course_code": "24EE03TH0203",
+  "course_name": "ObjectOrientedProgramming",
+  "source_file": "RBU_Biomedical_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Features of Object Oriented Programming languages, Abstraction, Encapsulation, Inheritance",
+      "hours": null,
+      "topics": [
+        "polymorphism and late binding",
+        "Concept of a class",
+        "Access control of members of a class",
+        "instantiating a class",
+        "constructor and method overloading and overriding"
+      ],
+      "raw_text": "polymorphism and late binding, Concept of a class, Access control of members of a class, instantiating a class, constructor and method overloading and overriding."
+    },
+    {
+      "unit_number": 2,
+      "title": "Concept of inheritance, methods of derivation, use of super keyword and final keyword in inheritance, run",
+      "hours": null,
+      "topics": [
+        "time polymorphism",
+        "abstract classes and methods",
+        "Interface",
+        "implementation of interface",
+        "creating packages",
+        "importing packages",
+        "static and non-static members",
+        "Lambda Expressions Introduction",
+        "Block",
+        "Passing Lambda expression as Argument"
+      ],
+      "raw_text": "time polymorphism, abstract classes and methods, Interface, implementation of interface, creating packages, importing packages, static and non-static members, Lambda Expressions Introduction, Block, Passing Lambda expression as Argument."
+    },
+    {
+      "unit_number": 3,
+      "title": "Exceptions, types of exception, use of try catch block, handling multiple exceptions, using finally, throw",
+      "hours": null,
+      "topics": [
+        "and throws clause",
+        "user defined exceptions",
+        "file handling in Java",
+        "Serialization",
+        "Generics",
+        "generic class with two type parameter",
+        "bounded generics",
+        "Collection classes: Arraylist,Linked List, Hashset, Treeset"
+      ],
+      "raw_text": "and throws clause, user defined exceptions, file handling in Java, Serialization, Generics, generic class with two type parameter, bounded generics. Collection classes: Arraylist,Linked List, Hashset, Treeset."
+    },
+    {
+      "unit_number": 4,
+      "title": "Multithreading: Java Thread models, creating thread using runnable interface and extending Thread",
+      "hours": null,
+      "topics": [
+        "thread priorities, Thread Synchronization, InterThread communications"
+      ],
+      "raw_text": "thread priorities, Thread Synchronization, InterThread communications."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

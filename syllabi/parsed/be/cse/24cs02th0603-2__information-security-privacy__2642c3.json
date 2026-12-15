@@ -1,0 +1,84 @@
+{
+  "course_slug": "information-security-privacy",
+  "course_code": "24CS02TH0603-2",
+  "course_name": "Information Security Privacy",
+  "source_file": "RBU-CSE-AIDS-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Information Security",
+      "hours": null,
+      "topics": [
+        "Introduction to Information Security",
+        "Security Goals (Confidentiality, Integrity, Availability)",
+        "Types of Network Attacks",
+        "Threats and Vulnerabilities",
+        "Data Integrity and Confidentiality",
+        "Authentication (Message and Entity)",
+        "Authorization",
+        "Non-repudiation",
+        "Network Security Model",
+        "Classical Encryption Techniques"
+      ],
+      "raw_text": "Introduction to Information Security, Security Goals (Confidentiality, Integrity, Availability), Types of Network Attacks, Threats and Vulnerabilities, Data Integrity and Confidentiality, Authentication (Message and Entity), Authorization, Non-repudiation, Network Security Model, Classical Encryption Techniques."
+    },
+    {
+      "unit_number": 2,
+      "title": "Symmetric Key Cryptography",
+      "hours": null,
+      "topics": [
+        "Introduction to Cryptography",
+        "Stream Ciphers and Block Ciphers",
+        "Symmetric Key Algorithms",
+        "Data Encryption Standard (DES) and its Strength",
+        "Block Cipher Modes of Operation (ECB, CBC, CFB, OFB, CTR)",
+        "Limitations and Security Issues"
+      ],
+      "raw_text": "Introduction to Cryptography, Stream Ciphers and Block Ciphers, Symmetric Key Algorithms, Data Encryption Standard (DES) and its Strength, Block Cipher Modes of Operation (ECB, CBC, CFB, OFB, CTR), Limitations and Security Issues."
+    },
+    {
+      "unit_number": 3,
+      "title": "Asymmetric Cryptography and Key Management",
+      "hours": null,
+      "topics": [
+        "Basic Mathematical Foundations (Number Theory, Modular Arithmetic)",
+        "Asymmetric Key Algorithms (RSA, Diffie-Hellman)",
+        "Key Exchange Mechanisms",
+        "Applications",
+        "Cryptographic Attacks on Public Key Systems",
+        "Unit \u2013 IV: Authentication and Security Mechanisms Hash Functions and their Security",
+        "Message Authentication Codes (MAC)",
+        "Digital Signatures",
+        "Authentication Protocols",
+        "Password-based Authentication",
+        "Biometrics",
+        "Kerberos System",
+        "Message Digest Algorithms (MD5, SHA)"
+      ],
+      "raw_text": "Basic Mathematical Foundations (Number Theory, Modular Arithmetic), Asymmetric Key Algorithms (RSA, Diffie-Hellman), Key Exchange Mechanisms, Applications, Cryptographic Attacks on Public Key Systems. Unit \u2013 IV: Authentication and Security Mechanisms Hash Functions and their Security, Message Authentication Codes (MAC), Digital Signatures, Authentication Protocols, Password-based Authentication, Biometrics, Kerberos System, Message Digest Algorithms (MD5, SHA)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Data Privacy and Protection Techniques",
+      "hours": null,
+      "topics": [
+        "Introduction to Data Privacy",
+        "Privacy Definitions and Policies",
+        "Privacy in Domains (Healthcare, Finance)",
+        "Challenges in Data Anonymization",
+        "Disclosure Risk",
+        "Suppression and Generalization Techniques",
+        "k-Anonymity",
+        "Overview of Differential Privacy and Protection Models"
+      ],
+      "raw_text": "Introduction to Data Privacy, Privacy Definitions and Policies, Privacy in Domains (Healthcare, Finance), Challenges in Data Anonymization, Disclosure Risk, Suppression and Generalization Techniques, k-Anonymity, Overview of Differential Privacy and Protection Models."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

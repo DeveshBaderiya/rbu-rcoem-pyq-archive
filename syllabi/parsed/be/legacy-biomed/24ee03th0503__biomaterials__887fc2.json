@@ -1,0 +1,105 @@
+{
+  "course_slug": "biomaterials",
+  "course_code": "24EE03TH0503",
+  "course_name": "Biomaterials",
+  "source_file": "RBU_Biomedical_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of Biomaterials: Definition of biomaterials",
+      "hours": 9,
+      "topics": [
+        "Overview of Biomaterials: Definition of biomaterials",
+        "requirements of biomaterials",
+        "classification of biomaterials",
+        "Characterization of biomaterials, Biomaterials and their properties",
+        "Applications of materials in tissue engineering",
+        "Applications of materials in medical device implants"
+      ],
+      "raw_text": "Overview of Biomaterials: Definition of biomaterials; requirements of biomaterials; classification of biomaterials; Characterization of biomaterials, Biomaterials and their properties; Applications of materials in tissue engineering; Applications of materials in medical device implants."
+    },
+    {
+      "unit_number": 2,
+      "title": "Properties of Biomaterials: Bioactivity",
+      "hours": 9,
+      "topics": [
+        "Properties of Biomaterials: Bioactivity",
+        "biocompatibility and biodegradability",
+        "Surface properties and surface characterization of biomaterials",
+        "Physicochemical surface modification of materials used in medicine",
+        "Surface patterning",
+        "Textured and porous materials",
+        "Biomimetic materials",
+        "Medical fibers",
+        "Nanostructured materials \u2013 properties",
+        "characterization and applications in biomedical engineering"
+      ],
+      "raw_text": "Properties of Biomaterials: Bioactivity; biocompatibility and biodegradability; Surface properties and surface characterization of biomaterials; Physicochemical surface modification of materials used in medicine; Surface patterning; Textured and porous materials; Biomimetic materials; Medical fibers. Nanostructured materials \u2013 properties, characterization and applications in biomedical engineering."
+    },
+    {
+      "unit_number": 3,
+      "title": "Metals & Non-Metals in Biomaterials and Medical Device Implants: Ferro",
+      "hours": 9,
+      "topics": [
+        "Metals & Non-Metals in Biomaterials and Medical Device Implants: Ferrous Materials: Iron Materials",
+        "Alloy steels like Marogim Steel",
+        "Hard Field Steel",
+        "Stainless Steel",
+        "Tool Steel",
+        "Non-ferrous metals",
+        "Polymeric Materials",
+        "Carbon fibre reinforced Plastics",
+        "Rubbers and Elastomers",
+        "Biopolymers",
+        "Composite Materials",
+        "Ceramics",
+        "Refractory materials",
+        "Electronic Materials",
+        "Metallic glasses: Biometallic ceramics",
+        "Cermets",
+        "Electrets",
+        "SMART Materials, Conducting Polymers"
+      ],
+      "raw_text": "Metals & Non-Metals in Biomaterials and Medical Device Implants: Ferrous Materials: Iron Materials, Alloy steels like Marogim Steel, Hard Field Steel. Stainless Steel. Tool Steel. Non-ferrous metals, Polymeric Materials, Carbon fibre reinforced Plastics, Rubbers and Elastomers, Biopolymers, Composite Materials, Ceramics, Refractory materials, Electronic Materials; Metallic glasses: Biometallic ceramics; Cermets; Electrets. SMART Materials, Conducting Polymers."
+    },
+    {
+      "unit_number": 4,
+      "title": "Host Reactions to Biomaterials: Inflammation",
+      "hours": 7,
+      "topics": [
+        "Host Reactions to Biomaterials: Inflammation",
+        "Wound healing and the Foreign body response",
+        "Systemic toxicity and Hypersensitivity",
+        "Blood coagulation and Blood-materials Interactions",
+        "Tumorigenesis",
+        "Degradation of Materials in Biological Environment: Degradation of Polymers",
+        "Metals and Ceramics"
+      ],
+      "raw_text": "Host Reactions to Biomaterials: Inflammation; Wound healing and the Foreign body response; Systemic toxicity and Hypersensitivity; Blood coagulation and Blood-materials Interactions; Tumorigenesis; Degradation of Materials in Biological Environment: Degradation of Polymers, Metals and Ceramics."
+    },
+    {
+      "unit_number": 5,
+      "title": "Application of Biomaterials: Cardiovascular Applications",
+      "hours": 7,
+      "topics": [
+        "Application of Biomaterials: Cardiovascular Applications",
+        "Dental implants",
+        "Adhesives and Sealants",
+        "Opthalmologic Applications",
+        "Orthopedic Applications",
+        "Drug Delivery System",
+        "Sutures",
+        "Bioelectrodes",
+        "Biomedical Sensors and Biosensors"
+      ],
+      "raw_text": "Application of Biomaterials: Cardiovascular Applications; Dental implants; Adhesives and Sealants; Opthalmologic Applications; Orthopedic Applications; Drug Delivery System; Sutures; Bioelectrodes; Biomedical Sensors and Biosensors."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

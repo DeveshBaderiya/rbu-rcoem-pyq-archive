@@ -1,0 +1,71 @@
+{
+  "course_slug": "liberal-performing-art-courses-introduction-to-french-language",
+  "course_code": "26HS02PR0105-1-1",
+  "course_name": "Liberal/Performing Art Courses Introduction to French Language",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical-1",
+      "hours": null,
+      "topics": [
+        "Practical-1: Orientation about France",
+        "the language",
+        "and culture Practical-2: Communication Skills 1: Vocabulary building for everyday conversations Engineering"
+      ],
+      "raw_text": "Practical-1: Orientation about France, the language, and culture Practical-2: Communication Skills 1: Vocabulary building for everyday conversations Engineering,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Teaching and Evaluation Scheme",
+      "hours": null,
+      "topics": [
+        "Session: 2026-27 Practical-3: Practice sessions Practical-4: Reading and writing Skills: Reading and writing simple text in French Practical-5: Practice sessions Practical-6: Communication Skills2: listening comprehension Practical-7: Practice sessions Practical-8: Writing Skills: Write basic French and practice"
+      ],
+      "raw_text": "Session: 2026-27 Practical-3: Practice sessions Practical-4: Reading and writing Skills: Reading and writing simple text in French Practical-5: Practice sessions Practical-6: Communication Skills2: listening comprehension Practical-7: Practice sessions Practical-8: Writing Skills: Write basic French and practice"
+    },
+    {
+      "unit_number": 3,
+      "title": "26HS02PR0105-1-",
+      "hours": null,
+      "topics": [
+        "1 Liberal/Performing Art Courses Course: Introduction to Basic Japanese Language"
+      ],
+      "raw_text": "1 Liberal/Performing Art Courses Course: Introduction to Basic Japanese Language"
+    },
+    {
+      "unit_number": 4,
+      "title": "Contact Hours per Week",
+      "hours": null,
+      "topics": [
+        "CA FE"
+      ],
+      "raw_text": "CA FE"
+    },
+    {
+      "unit_number": 5,
+      "title": "Credits",
+      "hours": null,
+      "topics": [
+        "L T"
+      ],
+      "raw_text": "L T"
+    },
+    {
+      "unit_number": 6,
+      "title": "D/P",
+      "hours": null,
+      "topics": [
+        "0 0 2 25 25 1 Prerequisite: None"
+      ],
+      "raw_text": "0 0 2 25 25 1 Prerequisite: None."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

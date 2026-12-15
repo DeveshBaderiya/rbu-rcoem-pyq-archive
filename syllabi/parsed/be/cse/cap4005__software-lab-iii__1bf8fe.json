@@ -1,0 +1,44 @@
+{
+  "course_slug": "software-lab-iii",
+  "course_code": "CAP4005",
+  "course_name": "Software Lab - III",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24_2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "DevOps",
+      "hours": null,
+      "topics": [
+        "Version Control (Git/GitHub): Learn the basics of version control using Git and how to use GitHub for collaboration and code sharing",
+        "Implementation of Flask application: Learn how to create and deploy a simple web application using the Flask framework and Python",
+        "Containerization (Docker, Portainer): Understand the concept of containerization and how to use Docker to create and manage containers",
+        "Learn how to use Portainer to manage Docker containers",
+        "Integration",
+        "Development",
+        "and Building (Jenkins): Learn how to use Jenkins for continuous integration and continuous development",
+        "Understand how to build and test software projects using Jenkins",
+        "Django",
+        "Docker Compose: Learn how to create and deploy a more complex web application using the Django framework and Python",
+        "Learn how to use Docker Compose to manage multiple containers for a Django application"
+      ],
+      "raw_text": "\u25cf Version Control (Git/GitHub): Learn the basics of version control using Git and how to use GitHub for collaboration and code sharing. \u25cf Implementation of Flask application: Learn how to create and deploy a simple web application using the Flask framework and Python. \u25cf Containerization (Docker, Portainer): Understand the concept of containerization and how to use Docker to create and manage containers. Learn how to use Portainer to manage Docker containers. \u25cf Integration, Development, and Building (Jenkins): Learn how to use Jenkins for continuous integration and continuous development. Understand how to build and test software projects using Jenkins. \u25cf Django, Docker Compose: Learn how to create and deploy a more complex web application using the Django framework and Python. Learn how to use Docker Compose to manage multiple containers for a Django application."
+    },
+    {
+      "unit_number": 2,
+      "title": "FPGA",
+      "hours": null,
+      "topics": [
+        "Xilinx",
+        "Vivado: Learn the basics of FPGA (Field-Programmable Gate Array) technology and how to use Xilinx Vivado to design and implement digital circuits on FPGAs"
+      ],
+      "raw_text": "\u25cf Xilinx, Vivado: Learn the basics of FPGA (Field-Programmable Gate Array) technology and how to use Xilinx Vivado to design and implement digital circuits on FPGAs."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

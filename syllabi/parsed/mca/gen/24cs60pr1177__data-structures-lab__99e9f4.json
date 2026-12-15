@@ -1,0 +1,31 @@
+{
+  "course_slug": "data-structures-lab",
+  "course_code": "24CS60PR1177",
+  "course_name": "Data Structures Lab",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Minimum 10 practicals and assignments based on but not limited to the ",
+      "hours": null,
+      "topics": [
+        "Minimum 10 practicals and assignments based on but not limited to the following topics: 1",
+        "Arrays 2",
+        "Sorting and Searching Techniques 3",
+        "Link list 4",
+        "Stacks 5",
+        "Queues 6",
+        "Trees 7",
+        "Hashing Techniques SYLLABUS OF SEMESTER - I, MCA (MASTER OF COMPUTER APPLICATIONS)"
+      ],
+      "raw_text": "Minimum 10 practicals and assignments based on but not limited to the following topics: 1. Arrays 2. Sorting and Searching Techniques 3. Link list 4. Stacks 5. Queues 6. Trees 7. Hashing Techniques SYLLABUS OF SEMESTER - I, MCA (MASTER OF COMPUTER APPLICATIONS)"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

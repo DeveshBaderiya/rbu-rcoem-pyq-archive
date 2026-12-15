@@ -1,0 +1,44 @@
+{
+  "course_slug": "introductiontofrenchlanguage",
+  "course_code": "24HS02PR0105-06",
+  "course_name": "IntroductiontoFrenchLanguage",
+  "source_file": "RBU-Civil-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "ListofPracticals",
+      "hours": null,
+      "topics": [
+        "Practical-1:OrientationaboutFrance,thelanguage,andculture Practical-2:CommunicationSkills1:Vocabularybuildingforeverydayconversations Practical-3:Practicesessions Practical-4:ReadingandwritingSkills:ReadingandwritingsimpletextinFrench Practical-5: Practicesessions Practical-6:CommunicationSkills2:listeningcomprehension Practical-7: Practicesessions Practical-8:WritingSkills:WritebasicFrenchandpractice"
+      ],
+      "raw_text": "Practical-1:OrientationaboutFrance,thelanguage,andculture Practical-2:CommunicationSkills1:Vocabularybuildingforeverydayconversations Practical-3:Practicesessions Practical-4:ReadingandwritingSkills:ReadingandwritingsimpletextinFrench Practical-5: Practicesessions Practical-6:CommunicationSkills2:listeningcomprehension Practical-7: Practicesessions Practical-8:WritingSkills:WritebasicFrenchandpractice"
+    },
+    {
+      "unit_number": 2,
+      "title": "Recommendedreading",
+      "hours": null,
+      "topics": [
+        "1. 15-minuteFrenchbyCarolineLemoine 2",
+        "CoursdeLangueetdeCivilisationFran\u00e7aisesbyG.MaugerVol.1.1 3",
+        "CosmopoliteIbyNatalieHirschsprung,TonyTricot"
+      ],
+      "raw_text": "1. 15-minuteFrenchbyCarolineLemoine 2. CoursdeLangueetdeCivilisationFran\u00e7aisesbyG.MaugerVol.1.1 3. CosmopoliteIbyNatalieHirschsprung,TonyTricot"
+    },
+    {
+      "unit_number": 3,
+      "title": "Course NameArtofPainting",
+      "hours": null,
+      "topics": [
+        "L :0 Hrs., 0: 0 hr P : 2 Hrs., Per Week Credits: 1"
+      ],
+      "raw_text": "L :0 Hrs., 0: 0 hr P : 2 Hrs., Per Week Credits: 1"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

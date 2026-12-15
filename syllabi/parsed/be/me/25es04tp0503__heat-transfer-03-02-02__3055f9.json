@@ -1,0 +1,79 @@
+{
+  "course_slug": "heat-transfer-03-02-02",
+  "course_code": "25ES04TP0503",
+  "course_name": "Heat Transfer 03-02-02",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "CONDUCTION HEAT TRANSFER",
+      "hours": null,
+      "topics": [
+        "Modes of heat transfer",
+        "Fourier's law of conduction",
+        "one-dimensional steady state conduction through plane and composite walls",
+        "cylinders and spheres",
+        "basic concept of thermal contact resistance"
+      ],
+      "raw_text": "06 Hrs. Modes of heat transfer, Fourier's law of conduction, one-dimensional steady state conduction through plane and composite walls, cylinders and spheres, basic concept of thermal contact resistance."
+    },
+    {
+      "unit_number": 2,
+      "title": "EXTENDED SURFACES AND UNSTEADY STATE CONDUCTION",
+      "hours": null,
+      "topics": [
+        "Heat transfer through fins: types and performance",
+        "fin efficiency and effectiveness",
+        "unsteady state conduction: lumped capacitance method",
+        "basic use of Heisler charts"
+      ],
+      "raw_text": "08 Hrs. Heat transfer through fins: types and performance, fin efficiency and effectiveness, unsteady state conduction: lumped capacitance method, basic use of Heisler charts."
+    },
+    {
+      "unit_number": 3,
+      "title": "CONVECTION HEAT TRANSFER",
+      "hours": null,
+      "topics": [
+        "Basic concepts of convection",
+        "dimensionless numbers in convection",
+        "forced convection: overview of flow over a flat plate and inside tubes",
+        "free convection: basic concepts and correlations"
+      ],
+      "raw_text": "08 Hrs. Basic concepts of convection, dimensionless numbers in convection, forced convection: overview of flow over a flat plate and inside tubes, free convection: basic concepts and correlations."
+    },
+    {
+      "unit_number": 4,
+      "title": "RADIATION HEAT TRANSFER",
+      "hours": null,
+      "topics": [
+        "Basic laws of radiation: Planck's law",
+        "Stefan-Boltzmann law and Kirchhoff's law",
+        "black body and grey body radiation",
+        "basic concept of view factor",
+        "radiation heat exchange between surfaces"
+      ],
+      "raw_text": "09 Hrs. Basic laws of radiation: Planck's law, Stefan-Boltzmann law and Kirchhoff's law, black body and grey body radiation, basic concept of view factor, radiation heat exchange between surfaces."
+    },
+    {
+      "unit_number": 5,
+      "title": "HEAT EXCHANGERS",
+      "hours": null,
+      "topics": [
+        "Types of heat exchangers",
+        "overall heat transfer coefficient",
+        "LMTD method",
+        "effectiveness-NTU method",
+        "basic concept of fouling factor",
+        "applications of heat exchangers in industry"
+      ],
+      "raw_text": "08 Hrs. Types of heat exchangers, overall heat transfer coefficient, LMTD method, effectiveness-NTU method, basic concept of fouling factor, applications of heat exchangers in industry."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,115 @@
+{
+  "course_slug": "fluid-mechanics-and-hydraulic-machines",
+  "course_code": "25ES04TP0403",
+  "course_name": "Fluid Mechanics and Hydraulic machines",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Fluid Mechanics, Flow types and Flow Through Pipes",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2026-27 103 of 257 Definition of fluid",
+        "Newton's law of viscosity,properties of fluids:mass density",
+        "specific volume",
+        "specific gravity",
+        "viscosity",
+        "compressibility",
+        "and surface tension",
+        "Types of flow, Reynolds number and significance",
+        "flow of viscous fluids through",
+        "boundary layer concepts types of boundary layers",
+        "Flow through pipes, energy losses in pipes",
+        "pipes in series and parallel"
+      ],
+      "raw_text": "8 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 103 of 257 Definition of fluid, Newton's law of viscosity,properties of fluids:mass density, specific volume, specific gravity, viscosity, compressibility, and surface tension; Types of flow, Reynolds number and significance; flow of viscous fluids through; boundary layer concepts types of boundary layers; Flow through pipes, energy losses in pipes; pipes in series and parallel."
+    },
+    {
+      "unit_number": 2,
+      "title": "Fluid Kinematics and Dynamics",
+      "hours": null,
+      "topics": [
+        "Application of continuity equation and momentum equation",
+        "incompressible flow Continuity equation in one & three dimensions",
+        "differential velocity field",
+        "stream function and streamlines",
+        "types of flow",
+        "basics of kinematics of flow",
+        "Euler\u2018s equation of motion",
+        "Bernoulli\u2018s equation, assumptions and limitations",
+        "applications of Bernoulli\u2018s theorem:Venturimeter, orifice meter, and pitot tube"
+      ],
+      "raw_text": "8 Hrs. Application of continuity equation and momentum equation; incompressible flow Continuity equation in one & three dimensions; differential velocity field; stream function and streamlines; types of flow; basics of kinematics of flow; Euler\u2018s equation of motion; Bernoulli\u2018s equation, assumptions and limitations; applications of Bernoulli\u2018s theorem:Venturimeter, orifice meter, and pitot tube."
+    },
+    {
+      "unit_number": 3,
+      "title": "Impact of Jet and Hydropower Systems",
+      "hours": null,
+      "topics": [
+        "Impact of jet and jet propulsion: Momemtum principle",
+        "Dynamic action of jet on fixed and moving plates",
+        "curved vanes",
+        "series of plates and vanes",
+        "velocity triangles and their analysis",
+        "Introduction to hydroelectric power plant"
+      ],
+      "raw_text": "8 Hrs. Impact of jet and jet propulsion: Momemtum principle, Dynamic action of jet on fixed and moving plates, curved vanes, series of plates and vanes, velocity triangles and their analysis, Introduction to hydroelectric power plant."
+    },
+    {
+      "unit_number": 4,
+      "title": "Hydraulic Turbines",
+      "hours": null,
+      "topics": [
+        "Classification of water turbines",
+        "heads and efficiencies",
+        "velocity triangles- Axial",
+        "radial and mixed flow turbines- Pelton wheel",
+        "Francis turbine and Kaplan turbines",
+        "working principles \u2013draft tube- Specific speed",
+        "unit quantities",
+        "performance curves for turbines ,governing of turbines"
+      ],
+      "raw_text": "7 Hrs. Classification of water turbines, heads and efficiencies, velocity triangles- Axial, radial and mixed flow turbines- Pelton wheel, Francis turbine and Kaplan turbines, working principles \u2013draft tube- Specific speed, unit quantities, performance curves for turbines ,governing of turbines."
+    },
+    {
+      "unit_number": 5,
+      "title": "Hydraulic Pumps",
+      "hours": null,
+      "topics": [
+        "Theory of Rotodynamic machines \u2013 Various efficiencies",
+        "velocity components at entry and exit of the rotor",
+        "velocity triangles \u2013 Centrifugal pumps",
+        "working principle",
+        "work done by the impeller",
+        "performance curves",
+        "concept of NPSH \u2013 (net positive suction head),priming,cavitation in pumps",
+        "Reciprocating pump \u2013 working principle"
+      ],
+      "raw_text": "7 Hrs. Theory of Rotodynamic machines \u2013 Various efficiencies, velocity components at entry and exit of the rotor, velocity triangles \u2013 Centrifugal pumps, working principle, work done by the impeller, performance curves , concept of NPSH \u2013 (net positive suction head),priming,cavitation in pumps, Reciprocating pump \u2013 working principle"
+    },
+    {
+      "unit_number": 6,
+      "title": "Hydraulic Machines",
+      "hours": null,
+      "topics": [
+        "Theory of Rotodynamic machines :Various efficiencies",
+        "velocity components at entry and exit of the rotor",
+        "velocity triangles :Centrifugal pumps",
+        "working principle",
+        "work done by the impeller",
+        "performance curves",
+        "concept of Net positive suction head",
+        "priming,cavitation in pumps",
+        "Reciprocating pump \u2013 working principle"
+      ],
+      "raw_text": "7 Hrs. Theory of Rotodynamic machines :Various efficiencies , velocity components at entry and exit of the rotor, velocity triangles :Centrifugal pumps, working principle, work done by the impeller, performance curves , concept of Net positive suction head, priming,cavitation in pumps, Reciprocating pump \u2013 working principle."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

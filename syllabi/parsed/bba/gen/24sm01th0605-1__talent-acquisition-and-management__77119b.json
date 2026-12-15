@@ -1,0 +1,74 @@
+{
+  "course_slug": "talent-acquisition-and-management",
+  "course_code": "24SM01TH0605-1",
+  "course_name": "Talent Acquisition and Management",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Talent Acquisition & Management Strategy: Staffing: Nature, Models, Strategy, The",
+      "hours": null,
+      "topics": [
+        "Employment Relationship",
+        "Types of Employees",
+        "Turnover and Its Causes",
+        "Retention Initiatives: Voluntary Turnover",
+        "Discharge",
+        "Downsizing"
+      ],
+      "raw_text": "Employment Relationship, Types of Employees, Turnover and Its Causes, Retention Initiatives: Voluntary Turnover, Discharge, Downsizing"
+    },
+    {
+      "unit_number": 2,
+      "title": "Strategic HRP & its Impact: Staffing Planning, Diversity Planning, Impact of Mergers &",
+      "hours": null,
+      "topics": [
+        "Acquisition and Outsourcing on staffing",
+        "Impact of AI and contemporary technology on staffing"
+      ],
+      "raw_text": "Acquisition and Outsourcing on staffing, Impact of AI and contemporary technology on staffing"
+    },
+    {
+      "unit_number": 3,
+      "title": "Talent Acquisition I: External and Internal Recruitment: Strategic Recruitment Planning",
+      "hours": null,
+      "topics": [
+        "Applicant Reactions, Communication, Strategy Implementation, Transition to Selection"
+      ],
+      "raw_text": "Applicant Reactions, Communication, Strategy Implementation, Transition to Selection"
+    },
+    {
+      "unit_number": 4,
+      "title": "Talent Acquisition II: External and Internal Selection: Importance and Use of Measures",
+      "hours": null,
+      "topics": [
+        "Quality of Measures",
+        "Preliminary Issues",
+        "Substantive Assessment Methods",
+        "Discretionary Assessment Methods",
+        "Contingent Assessment Methods"
+      ],
+      "raw_text": "Quality of Measures, Preliminary Issues, Substantive Assessment Methods, Discretionary Assessment Methods, Contingent Assessment Methods"
+    },
+    {
+      "unit_number": 5,
+      "title": "The Employment Decision: Choice of Assessment Method, Determining Assessment",
+      "hours": null,
+      "topics": [
+        "Scores",
+        "Decision Makers",
+        "Employment Contracts",
+        "Job Offer Process",
+        "New Employee Orientation and Socialization"
+      ],
+      "raw_text": "Scores, Decision Makers, Employment Contracts, Job Offer Process, New Employee Orientation and Socialization"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

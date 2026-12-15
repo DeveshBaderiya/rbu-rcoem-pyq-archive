@@ -1,0 +1,109 @@
+{
+  "course_slug": "computer-aided-engineering",
+  "course_code": "24ES04TP0602",
+  "course_name": "Computer Aided Engineering",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "8Hrs",
+      "hours": null,
+      "topics": [
+        "Fundamental concepts of FEM, Historical background, Scope of FEM in Engg",
+        "Applications",
+        "Fundamentals of stress & strain",
+        "stress & strain components",
+        "stress-strain relationship",
+        "Elastic constants",
+        "plane stress",
+        "plane strain condition",
+        "differential equation of equilibrium",
+        "compatibility equations",
+        "boundary conditions",
+        "Saint Venant's principle",
+        "sky line approach"
+      ],
+      "raw_text": "Fundamental concepts of FEM, Historical background, Scope of FEM in Engg. Applications, Fundamentals of stress & strain, stress & strain components, stress-strain relationship, Elastic constants, plane stress, plane strain condition, differential equation of equilibrium, compatibility equations, boundary conditions, Saint Venant's principle, sky line approach."
+    },
+    {
+      "unit_number": 2,
+      "title": "8Hrs",
+      "hours": null,
+      "topics": [
+        "Comparison of FEM with other approaches like Galerkin",
+        "Petro-Galerkin",
+        "Least square and Sub- domain method",
+        "Rayleigh-Ritz method",
+        "Principle of minimum potential energy",
+        "Basic steps in FEM",
+        "Methods for solution of simultaneous equations like Gauss elimination",
+        "Concept of discritization of body into elements",
+        "types of coordinate system degrees of freedom",
+        "bandwidth",
+        "Basic types of 1-D",
+        "2- D & 3-D elements",
+        "displacement models",
+        "convergence requirements"
+      ],
+      "raw_text": "Comparison of FEM with other approaches like Galerkin, Petro-Galerkin, Least square and Sub- domain method. Rayleigh-Ritz method, Principle of minimum potential energy, Basic steps in FEM, Methods for solution of simultaneous equations like Gauss elimination, Concept of discritization of body into elements, types of coordinate system degrees of freedom, bandwidth, Basic types of 1-D, 2- D & 3-D elements, displacement models, convergence requirements."
+    },
+    {
+      "unit_number": 3,
+      "title": "8Hrs",
+      "hours": null,
+      "topics": [
+        "Analysis of one-dimensional and spring element",
+        "significance of shape function",
+        "Derivation of stiffness matrix",
+        "load vector",
+        "stress and strain calculation",
+        "temperature effects",
+        "Analysis of one- dimensional subjected to torsion, Analysis of two-dimensional trusses"
+      ],
+      "raw_text": "Analysis of one-dimensional and spring element, significance of shape function, Derivation of stiffness matrix, load vector, stress and strain calculation, temperature effects. Analysis of one- dimensional subjected to torsion, Analysis of two-dimensional trusses."
+    },
+    {
+      "unit_number": 4,
+      "title": "Two dimensional problems using CST (Constant Strain Triangle), elemental stiffness matrix, global",
+      "hours": null,
+      "topics": [
+        "stiffness matrix, stress and strain calculation",
+        "Analysis of axi-symmetric solid subjected to axi- symmetric loading using CST element",
+        "Introduction to LST"
+      ],
+      "raw_text": "stiffness matrix, stress and strain calculation. Analysis of axi-symmetric solid subjected to axi- symmetric loading using CST element. Introduction to LST."
+    },
+    {
+      "unit_number": 5,
+      "title": "8Hrs",
+      "hours": null,
+      "topics": [
+        "Finite element modeling of Beam element",
+        "derivation of stiffness matrix and load vector",
+        "boundary conditions",
+        "Introduction to dynamic analysis",
+        "formulation of mass matrix for one- dimensional bar element",
+        "free vibration analysis using one-dimensional bar element"
+      ],
+      "raw_text": "Finite element modeling of Beam element, derivation of stiffness matrix and load vector, boundary conditions. Introduction to dynamic analysis, formulation of mass matrix for one- dimensional bar element, free vibration analysis using one-dimensional bar element."
+    },
+    {
+      "unit_number": 6,
+      "title": "8Hrs",
+      "hours": null,
+      "topics": [
+        "Steady state one dimensional and two-dimensional heat conduction problems using I-D and triangular elements respectively",
+        "Introduction to Iso-parametric & Higher order elements",
+        "Preprocessing, solution & Post-processing stages in FEM"
+      ],
+      "raw_text": "Steady state one dimensional and two-dimensional heat conduction problems using I-D and triangular elements respectively. Introduction to Iso-parametric & Higher order elements. Preprocessing, solution & Post-processing stages in FEM."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

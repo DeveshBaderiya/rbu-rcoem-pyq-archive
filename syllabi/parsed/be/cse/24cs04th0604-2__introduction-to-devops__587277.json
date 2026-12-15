@@ -1,0 +1,123 @@
+{
+  "course_slug": "introduction-to-devops",
+  "course_code": "24CS04TH0604-2",
+  "course_name": "Introduction to DevOps",
+  "source_file": "RBU-CSE-DSA-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to DevOps & Version Control",
+      "hours": null,
+      "topics": [
+        "Evolution of Software Development: Waterfall \u2192 Agile \u2192 DevOps",
+        "DevOps Principles: CI/CD",
+        "Automation",
+        "Collaboration",
+        "Feedback loops",
+        "DevOps Lifecycle",
+        "Introduction to Git and GitHub",
+        "Git Commands: clone",
+        "commit",
+        "push",
+        "pull",
+        "branch",
+        "merge",
+        "Git workflows: GitFlow",
+        "Trunk-based development",
+        "Code collaboration: Pull Requests",
+        "Code Reviews",
+        "Setting up Git repositories",
+        "Branching and merging strategies",
+        "Resolving merge conflicts"
+      ],
+      "raw_text": "Evolution of Software Development: Waterfall \u2192 Agile \u2192 DevOps, DevOps Principles: CI/CD, Automation, Collaboration, Feedback loops, DevOps Lifecycle, Introduction to Git and GitHub, Git Commands: clone, commit, push, pull, branch, merge, Git workflows: GitFlow, Trunk-based development, Code collaboration: Pull Requests, Code Reviews, Setting up Git repositories, Branching and merging strategies, Resolving merge conflicts"
+    },
+    {
+      "unit_number": 2,
+      "title": "CI/CD Pipelines & AWS DevOps Tools",
+      "hours": null,
+      "topics": [
+        "CI/CD concepts and pipeline stages",
+        "Jenkins pipelines (Declarative and Scripted)",
+        "AWS DevOps Services: AWS CodeCommit",
+        "AWS CodeBuild",
+        "AWS CodeDeploy",
+        "AWS CodePipeline",
+        "Build tools: Maven",
+        "Gradle",
+        "Automated testing integration",
+        "End-to-end CI/CD pipeline (Git \u2192 Build \u2192 Test \u2192 Deploy)",
+        "Comparison: Jenkins vs AWS-native CI/CD"
+      ],
+      "raw_text": "CI/CD concepts and pipeline stages, Jenkins pipelines (Declarative and Scripted), AWS DevOps Services: AWS CodeCommit, AWS CodeBuild, AWS CodeDeploy, AWS CodePipeline, Build tools: Maven, Gradle, Automated testing integration, End-to-end CI/CD pipeline (Git \u2192 Build \u2192 Test \u2192 Deploy), Comparison: Jenkins vs AWS-native CI/CD"
+    },
+    {
+      "unit_number": 3,
+      "title": "Containerization & Orchestration",
+      "hours": null,
+      "topics": [
+        "Virtualization vs Containerization",
+        "Docker Architecture and Components",
+        "Dockerfile",
+        "Images",
+        "Containers",
+        "Docker Compose",
+        "Kubernetes Architecture (Master, Node, Pods)",
+        "Kubernetes Objects: Pods",
+        "Services",
+        "Deployments",
+        "Scaling and Load Balancing",
+        "Building Docker images",
+        "Deploying multi-container applications",
+        "Kubernetes cluster deployment (Minikube or Cloud)"
+      ],
+      "raw_text": "Virtualization vs Containerization, Docker Architecture and Components, Dockerfile, Images, Containers, Docker Compose, Kubernetes Architecture (Master, Node, Pods), Kubernetes Objects: Pods, Services, Deployments, Scaling and Load Balancing, Building Docker images, Deploying multi-container applications, Kubernetes cluster deployment (Minikube or Cloud)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Infrastructure as Code (IaC) & Cloud DevOps",
+      "hours": null,
+      "topics": [
+        "Infrastructure as Code concepts",
+        "Tools: Terraform",
+        "AWS CloudFormation",
+        "Configuration Management: Ansible",
+        "Cloud Platforms: AWS",
+        "Azure basics",
+        "Serverless basics",
+        "Writing Terraform scripts",
+        "Automating server provisioning",
+        "Deploying applications on AWS and Azure"
+      ],
+      "raw_text": "Infrastructure as Code concepts, Tools: Terraform, AWS CloudFormation, Configuration Management: Ansible, Cloud Platforms: AWS, Azure basics, Serverless basics, Writing Terraform scripts, Automating server provisioning, Deploying applications on AWS and Azure"
+    },
+    {
+      "unit_number": 5,
+      "title": "Monitoring, Logging, Security & DevSecOps",
+      "hours": null,
+      "topics": [
+        "Monitoring tools: Prometheus",
+        "Grafana",
+        "AWS CloudWatch",
+        "Logging tools: ELK Stack (Elasticsearch, Logstash, Kibana, CloudWatch Logs)",
+        "DevSecOps principles",
+        "Security in CI/CD pipeline",
+        "Container security",
+        "Security tools",
+        "Site Reliability Engineering (SRE) basics",
+        "Incident management and alerting",
+        "Setting up monitoring dashboards",
+        "Log analysis",
+        "Securing pipelines and applications"
+      ],
+      "raw_text": "Monitoring tools: Prometheus, Grafana, AWS CloudWatch, Logging tools: ELK Stack (Elasticsearch, Logstash, Kibana, CloudWatch Logs), DevSecOps principles, Security in CI/CD pipeline, Container security, Security tools, Site Reliability Engineering (SRE) basics, Incident management and alerting, Setting up monitoring dashboards, Log analysis, Securing pipelines and applications"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

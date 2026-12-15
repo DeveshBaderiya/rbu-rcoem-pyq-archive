@@ -1,0 +1,95 @@
+{
+  "course_slug": "introduction-to-python",
+  "course_code": "25ES03TP0304",
+  "course_name": "Introduction to Python",
+  "source_file": "RAI_-2025-26_Schemes-and-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO PYTHON AND PROGRAMMING FUNDAMENTALS (04 HRS.)",
+      "hours": null,
+      "topics": [
+        "Introduction to Python",
+        "installation of Python",
+        "Python IDEs (IDLE and VS Code)",
+        "structure of a Python program",
+        "Python syntax",
+        "keywords and identifiers",
+        "variables",
+        "data types",
+        "type casting",
+        "input and output functions",
+        "comments",
+        "and indentation"
+      ],
+      "raw_text": "Introduction to Python, installation of Python, Python IDEs (IDLE and VS Code), structure of a Python program, Python syntax, keywords and identifiers, variables, data types, type casting, input and output functions, comments, and indentation."
+    },
+    {
+      "unit_number": 2,
+      "title": "OPERATORS AND CONTROL STRUCTURES (07 HRS.)",
+      "hours": null,
+      "topics": [
+        "Arithmetic, relational, logical, assignment, and membership operators",
+        "conditional statements including if, if- else, nested if, and elif ladder",
+        "looping statements using while and for loops",
+        "loop control statements including break, continue, and pass",
+        "development of simple programs using control structures"
+      ],
+      "raw_text": "Arithmetic, relational, logical, assignment, and membership operators; conditional statements including if, if- else, nested if, and elif ladder; looping statements using while and for loops; loop control statements including break, continue, and pass; development of simple programs using control structures."
+    },
+    {
+      "unit_number": 3,
+      "title": "FUNCTIONS AND BUILT-IN DATA STRUCTURES (06 HRS.)",
+      "hours": null,
+      "topics": [
+        "Function definition and function calling",
+        "parameters and return values",
+        "local and global variables",
+        "user-defined functions",
+        "strings and string methods",
+        "lists",
+        "tuples",
+        "dictionaries",
+        "sets",
+        "iteration through collections",
+        "and selection of appropriate data structures for solving programming problems"
+      ],
+      "raw_text": "Function definition and function calling, parameters and return values, local and global variables, user-defined functions, strings and string methods, lists, tuples, dictionaries, sets, iteration through collections, and selection of appropriate data structures for solving programming problems."
+    },
+    {
+      "unit_number": 4,
+      "title": "FILE HANDLING, EXCEPTION HANDLING AND PYTHON LIBRARIES (07 HRS.)",
+      "hours": null,
+      "topics": [
+        "File operations including reading, writing, and appending files",
+        "working with CSV files",
+        "exception handling using try, except, finally, and raise statements",
+        "use of Python standard libraries such as math, random, and datetime",
+        "introduction to NumPy and Pandas for basic numerical computation and data handling"
+      ],
+      "raw_text": "File operations including reading, writing, and appending files; working with CSV files; exception handling using try, except, finally, and raise statements; use of Python standard libraries such as math, random, and datetime; introduction to NumPy and Pandas for basic numerical computation and data handling."
+    },
+    {
+      "unit_number": 5,
+      "title": "PYTHON APPLICATIONS AND MINI PROJECT (06HRS.)",
+      "hours": null,
+      "topics": [
+        "Data processing and data cleaning using Python",
+        "problem identification",
+        "algorithm development",
+        "coding and debugging",
+        "testing and documentation",
+        "development of a mini project by integrating Python programming concepts",
+        "and project presentation"
+      ],
+      "raw_text": "Data processing and data cleaning using Python, problem identification, algorithm development, coding and debugging, testing and documentation, development of a mini project by integrating Python programming concepts, and project presentation."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

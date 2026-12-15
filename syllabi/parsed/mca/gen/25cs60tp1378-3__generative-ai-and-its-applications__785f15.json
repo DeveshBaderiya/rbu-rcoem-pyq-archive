@@ -1,0 +1,70 @@
+{
+  "course_slug": "generative-ai-and-its-applications",
+  "course_code": "25CS60TP1378-3",
+  "course_name": "Generative AI and its Applications",
+  "source_file": "MCAAIML-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Course Introduction, Introduction to NLP (NLP Pipeline, Applications of NLP), Word",
+      "hours": null,
+      "topics": [
+        "Embeddings",
+        "Word2Vec",
+        "Types of Word2Vec",
+        "Continuous Bag of Words [CBOW]",
+        "Skip- gram",
+        "Evaluation Metrics"
+      ],
+      "raw_text": "Embeddings, Word2Vec, Types of Word2Vec, Continuous Bag of Words [CBOW], Skip- gram, Evaluation Metrics."
+    },
+    {
+      "unit_number": 2,
+      "title": "Neural Language Models, CNN, RNN, LSTM, GRU, Encoder Decoder Architecture, Problems",
+      "hours": null,
+      "topics": [
+        "in encoder decoder Architecture"
+      ],
+      "raw_text": "in encoder decoder Architecture."
+    },
+    {
+      "unit_number": 3,
+      "title": "Attention Mechanism in Encoder Decoder Architecture, Variants of Attention Mechanism",
+      "hours": null,
+      "topics": [
+        "Introduction to Transformers"
+      ],
+      "raw_text": "Introduction to Transformers."
+    },
+    {
+      "unit_number": 4,
+      "title": "Self-Attention, The Problem of average meaning, Query, Key and Value Vectors in self",
+      "hours": null,
+      "topics": [
+        "attention, Scaled dot product Attention",
+        "Multi-Head Attention"
+      ],
+      "raw_text": "attention, Scaled dot product Attention. Multi-Head Attention."
+    },
+    {
+      "unit_number": 5,
+      "title": "Positional Embedding, Types of Positional Embeddings, Internal covariate shift, Batch",
+      "hours": null,
+      "topics": [
+        "Normalization",
+        "Layer Normalization",
+        "Transformer Encoder block",
+        "Transformer Decoder",
+        "Block"
+      ],
+      "raw_text": "Normalization, Layer Normalization, Transformer Encoder block, Transformer Decoder, Block"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

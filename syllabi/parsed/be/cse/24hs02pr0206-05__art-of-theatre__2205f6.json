@@ -1,0 +1,24 @@
+{
+  "course_slug": "art-of-theatre",
+  "course_code": "24HS02PR0206-05",
+  "course_name": "Art of Theatre",
+  "source_file": "RBU-CSE-AIML-2024-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical 1",
+      "hours": null,
+      "topics": [
+        "Practical 1: Orientation in theatre Practical 2: Voice and Speech training Practical 3: Voice and Speech training: practice sessions Practical 4: Art of acting Practical 5: Art of acting: practice sessions Practical 6: Art of script writing Practical 7: Art of script writing: practice sessions Practical 8: Final performances"
+      ],
+      "raw_text": "Practical 1: Orientation in theatre Practical 2: Voice and Speech training Practical 3: Voice and Speech training: practice sessions Practical 4: Art of acting Practical 5: Art of acting: practice sessions Practical 6: Art of script writing Practical 7: Art of script writing: practice sessions Practical 8: Final performances"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260507,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,77 @@
+{
+  "course_slug": "additive-manufacturing-techniques-honors",
+  "course_code": "25ES04HT0501",
+  "course_name": "Additive Manufacturing Techniques Honors",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO ADDITIVE MANUFACTURING",
+      "hours": null,
+      "topics": [
+        "Definition and evolution of additive manufacturing",
+        "classification of AM processes",
+        "generic AM process chain",
+        "advantages and limitations of AM",
+        "applications of AM in mechanical engineering"
+      ],
+      "raw_text": "10 Hrs. Definition and evolution of additive manufacturing, classification of AM processes, generic AM process chain, advantages and limitations of AM, applications of AM in mechanical engineering."
+    },
+    {
+      "unit_number": 2,
+      "title": "LIQUID-BASED AND SOLID-BASED AM PROCESSES",
+      "hours": null,
+      "topics": [
+        "Stereolithography (SLA): principle and process",
+        "Fused Deposition Modeling (FDM): principle and process",
+        "overview of Digital Light Processing (DLP)",
+        "applications and limitations of liquid and solid- based processes"
+      ],
+      "raw_text": "11 Hrs. Stereolithography (SLA): principle and process, Fused Deposition Modeling (FDM): principle and process, overview of Digital Light Processing (DLP), applications and limitations of liquid and solid- based processes."
+    },
+    {
+      "unit_number": 3,
+      "title": "POWDER-BASED AM PROCESSES",
+      "hours": null,
+      "topics": [
+        "Selective Laser Sintering (SLS): principle and process",
+        "overview of Direct Metal Laser Sintering (DMLS) and Selective Laser Melting (SLM)",
+        "basic concept of Binder Jetting",
+        "applications of powder-based AM processes"
+      ],
+      "raw_text": "10 Hrs. Selective Laser Sintering (SLS): principle and process, overview of Direct Metal Laser Sintering (DMLS) and Selective Laser Melting (SLM), basic concept of Binder Jetting, applications of powder-based AM processes."
+    },
+    {
+      "unit_number": 4,
+      "title": "DESIGN FOR ADDITIVE MANUFACTURING",
+      "hours": null,
+      "topics": [
+        "Design for additive manufacturing (DfAM) principles",
+        "part orientation and support structure design",
+        "material selection for AM processes",
+        "basic concept of topology optimization for AM"
+      ],
+      "raw_text": "10 Hrs. Design for additive manufacturing (DfAM) principles, part orientation and support structure design, material selection for AM processes, basic concept of topology optimization for AM."
+    },
+    {
+      "unit_number": 5,
+      "title": "POST-PROCESSING AND QUALITY CONTROL",
+      "hours": null,
+      "topics": [
+        "Post-processing techniques: support removal",
+        "surface finishing and heat treatment",
+        "dimensional accuracy and quality control in AM",
+        "defects in AM parts and their causes",
+        "applications and case studies of AM in industry"
+      ],
+      "raw_text": "11 Hrs. Post-processing techniques: support removal, surface finishing and heat treatment, dimensional accuracy and quality control in AM, defects in AM parts and their causes, applications and case studies of AM in industry."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

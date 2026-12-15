@@ -1,0 +1,42 @@
+{
+  "course_slug": "computer-workshop-1",
+  "course_code": "CDT1003",
+  "course_name": "Computer Workshop-1",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "UI/UX Overview: Introduction to UI/UX, Principles of UI/UX, UI Components, Design",
+      "hours": null,
+      "topics": [
+        "Thinking, Interaction Design, Usability"
+      ],
+      "raw_text": "Thinking, Interaction Design, Usability."
+    },
+    {
+      "unit_number": 2,
+      "title": "UI Programming: Basic of HTML5, Elements of HTML5, Background of CSS, Bootstrap CSS",
+      "hours": null,
+      "topics": [
+        "Fundamentals of JavaScript, HTML DOM Manipulations"
+      ],
+      "raw_text": "Fundamentals of JavaScript, HTML DOM Manipulations."
+    },
+    {
+      "unit_number": 3,
+      "title": "UX Programming: Figma Basics, How to identify user needs, Wireframe and Prototype, Digital",
+      "hours": null,
+      "topics": [
+        "Storytelling"
+      ],
+      "raw_text": "Storytelling."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

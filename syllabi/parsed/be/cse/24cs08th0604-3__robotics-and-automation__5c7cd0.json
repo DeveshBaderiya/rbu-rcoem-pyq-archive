@@ -1,0 +1,60 @@
+{
+  "course_slug": "robotics-and-automation",
+  "course_code": "24CS08TH0604-3",
+  "course_name": "Robotics and Automation",
+  "source_file": "RBU-CSE-CS-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Robotics: History, types of robots (Industrial, Service",
+      "hours": null,
+      "topics": [
+        "Mobile), Laws of Robotics, Robot anatomy and Coordinate systems"
+      ],
+      "raw_text": "Mobile), Laws of Robotics, Robot anatomy and Coordinate systems. \u2022"
+    },
+    {
+      "unit_number": 2,
+      "title": "Sensors and Actuators: Internal and External sensors, Vision systems, DC",
+      "hours": null,
+      "topics": [
+        "Motors, Stepper motors, Hydraulic and Pneumatic systems"
+      ],
+      "raw_text": "Motors, Stepper motors, Hydraulic and Pneumatic systems. \u2022"
+    },
+    {
+      "unit_number": 3,
+      "title": "Robot Kinematics: Direct and Inverse kinematics, Homogeneous",
+      "hours": null,
+      "topics": [
+        "transformations, Jacobian and Trajectory planning"
+      ],
+      "raw_text": "transformations, Jacobian and Trajectory planning. \u2022"
+    },
+    {
+      "unit_number": 4,
+      "title": "Robot Control & Programming: Control loops, PID control, Introduction to",
+      "hours": null,
+      "topics": [
+        "Robot Operating System (ROS), Programming languages for automation"
+      ],
+      "raw_text": "Robot Operating System (ROS), Programming languages for automation. \u2022"
+    },
+    {
+      "unit_number": 5,
+      "title": "Security in Automation: Threats to Industrial Control Systems (ICS), Robot",
+      "hours": null,
+      "topics": [
+        "hijacking, Sensor spoofing, Secure Human-Robot Collaboration"
+      ],
+      "raw_text": "hijacking, Sensor spoofing, Secure Human-Robot Collaboration."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

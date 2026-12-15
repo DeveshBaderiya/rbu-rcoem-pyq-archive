@@ -1,0 +1,98 @@
+{
+  "course_slug": "smart-antennas",
+  "course_code": "ECT7003",
+  "course_name": "Smart Antennas",
+  "source_file": "EC_NEP_2023-24_SchemeSyllabus_17-September-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "5G Concepts: 5G Objectives and Usage Scenarios, 5G Activities, Channel Access",
+      "hours": null,
+      "topics": [
+        "Method/Air Interface",
+        "5G Policy",
+        "5G Timelines",
+        "4G/5G Radio Access Network",
+        "5G system concept",
+        "LTE-Advanced",
+        "LTE-Advanced Pro",
+        "5G NR",
+        "The 5G architecture",
+        "Spectrum Analysis and Regulations for 5G"
+      ],
+      "raw_text": "Method/Air Interface, 5G Policy, 5G Timelines, 4G/5G Radio Access Network, 5G system concept, LTE-Advanced, LTE-Advanced Pro, 5G NR, The 5G architecture, Spectrum Analysis and Regulations for 5G"
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to smart antenna: Introduction to Smart Antennas, Architecture of a Smart",
+      "hours": null,
+      "topics": [
+        "Antenna System: Transmitter and Receiver",
+        "Types of Smart Antennas",
+        "Benefits and Drawbacks of Smart Antennas",
+        "Applications of Smart Antennas"
+      ],
+      "raw_text": "Antenna System: Transmitter and Receiver, Types of Smart Antennas, Benefits and Drawbacks of Smart Antennas, Applications of Smart Antennas."
+    },
+    {
+      "unit_number": 3,
+      "title": "Smart Antenna Configurations: Fixed Sidelobe Canceling, Retrodirective Arrays",
+      "hours": null,
+      "topics": [
+        "Beamforming",
+        "Adaptive Arrays",
+        "Butler Matrix",
+        "Spatial Filtering with Beamformers",
+        "Switched Beam Systems",
+        "Multiple Fixed Beam System",
+        "Uplink Processing",
+        "Diversity Techniques",
+        "Angle Diversity",
+        "Maximum Ratio Combining",
+        "Adaptive Beamforming",
+        "Fixed Multiple Beams versus Adaptive Beamforming",
+        "Downlink Processing"
+      ],
+      "raw_text": "Beamforming, Adaptive Arrays, Butler Matrix, Spatial Filtering with Beamformers, Switched Beam Systems, Multiple Fixed Beam System. Uplink Processing, Diversity Techniques, Angle Diversity, Maximum Ratio Combining, Adaptive Beamforming, Fixed Multiple Beams versus Adaptive Beamforming, Downlink Processing. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 211"
+    },
+    {
+      "unit_number": 4,
+      "title": "Angle-of-Arrival Estimation: Fundamentals of Matrix Algebra, Array Correlation Matrix",
+      "hours": null,
+      "topics": [
+        "AOA Estimation Methods: Bartlett AOA Estimate",
+        "Capon AOA Estimate",
+        "Linear Prediction AOA Estimate",
+        "Maximum Entropy AOA Estimate",
+        "Pisarenko Harmonic Decomposition AOA Estimate",
+        "Min-Norm AOA Estimate",
+        "MUSIC AOA Estimate",
+        "ESPRIT AOA Estimate"
+      ],
+      "raw_text": "AOA Estimation Methods: Bartlett AOA Estimate, Capon AOA Estimate, Linear Prediction AOA Estimate, Maximum Entropy AOA Estimate, Pisarenko Harmonic Decomposition AOA Estimate, Min-Norm AOA Estimate, MUSIC AOA Estimate, ESPRIT AOA Estimate."
+    },
+    {
+      "unit_number": 5,
+      "title": "MIMO Antennas: Introduction, Multiple-Antenna MS Design, RAKE Receiver Size",
+      "hours": null,
+      "topics": [
+        "Mutual Coupling Effects",
+        "Dual-Antenna Performance Improvements",
+        "Downlink Capacity Gains",
+        "Principles of MIMO systems: SISO",
+        "SIMO",
+        "MISO,MIMO",
+        "Hybrid antenna array for mmWave massive MIMO: Massive Hybrid Array Architectures",
+        "Hardware Design for Analog Subarray"
+      ],
+      "raw_text": "Mutual Coupling Effects, Dual-Antenna Performance Improvements, Downlink Capacity Gains, Principles of MIMO systems: SISO, SIMO, MISO,MIMO, Hybrid antenna array for mmWave massive MIMO: Massive Hybrid Array Architectures, Hardware Design for Analog Subarray."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260917,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

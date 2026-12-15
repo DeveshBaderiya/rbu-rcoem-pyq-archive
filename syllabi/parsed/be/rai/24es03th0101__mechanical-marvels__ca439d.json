@@ -1,0 +1,63 @@
+{
+  "course_slug": "mechanical-marvels",
+  "course_code": "24ES03TH0101",
+  "course_name": "Mechanical Marvels",
+  "source_file": "0.-Latest.RAI-Scheme-Syllabus-2024-25.4-July.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Industrial Revolutions (Industry 1.0 to Industry 5.0)",
+      "hours": null,
+      "topics": [
+        "Industrial Revolutions (Industry 1.0 to Industry 5.0)"
+      ],
+      "raw_text": "\u25cf Industrial Revolutions (Industry 1.0 to Industry 5.0) \u25cf"
+    },
+    {
+      "unit_number": 2,
+      "title": "Mechanical Engineering in day to day life",
+      "hours": null,
+      "topics": [
+        "Technical Disruptions",
+        "Cutting edge technologies Drone, Robots, Electric vehicles, UAS",
+        "Space Technology"
+      ],
+      "raw_text": "\u25cf Technical Disruptions \u25cf Cutting edge technologies Drone, Robots, Electric vehicles, UAS \u25cf Space Technology, \u25cf"
+    },
+    {
+      "unit_number": 3,
+      "title": "Defence Technology",
+      "hours": null,
+      "topics": [
+        "Marine Technology"
+      ],
+      "raw_text": "\u25cf Marine Technology \u25cf"
+    },
+    {
+      "unit_number": 4,
+      "title": "Future Fuels",
+      "hours": null,
+      "topics": [
+        "Advanced Materials"
+      ],
+      "raw_text": "\u25cf Advanced Materials"
+    },
+    {
+      "unit_number": 5,
+      "title": "13 of 65",
+      "hours": null,
+      "topics": [
+        "Green manufacturing",
+        "Modern machines and infrastructure etc"
+      ],
+      "raw_text": "\u25cf Green manufacturing \u25cf Modern machines and infrastructure etc."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20240704,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

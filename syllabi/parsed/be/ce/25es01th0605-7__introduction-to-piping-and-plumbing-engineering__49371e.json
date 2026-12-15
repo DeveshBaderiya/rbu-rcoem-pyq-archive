@@ -1,0 +1,95 @@
+{
+  "course_slug": "introduction-to-piping-and-plumbing-engineering",
+  "course_code": "25ES01TH0605-7",
+  "course_name": "Introduction to Piping and Plumbing Engineering",
+  "source_file": "RBU-B.Tech-CIVIL-INFRA-3-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Plumbing Engineering",
+      "hours": 6,
+      "topics": [
+        "Definition and scope of plumbing engineering",
+        "Importance in civil infrastructure and public health",
+        "Components of plumbing systems",
+        "Types of plumbing systems: \u25cb Water supply system \u25cb Sanitary drainage system \u25cb Stormwater drainage",
+        "Plumbing terminology and symbols"
+      ],
+      "raw_text": "\u25cf Definition and scope of plumbing engineering \u25cf Importance in civil infrastructure and public health \u25cf Components of plumbing systems \u25cf Types of plumbing systems: \u25cb Water supply system \u25cb Sanitary drainage system \u25cb Stormwater drainage \u25cf Plumbing terminology and symbols"
+    },
+    {
+      "unit_number": 2,
+      "title": "Pipes, Materials, and Fittings",
+      "hours": 8,
+      "topics": [
+        "Types of pipes: \u25cb Metallic: GI, steel, copper \u25cb Non-metallic: PVC, CPVC, HDPE, PEX",
+        "Properties, advantages, and limitations",
+        "Pipe fittings, valves, and joints",
+        "Selection criteria for piping materials",
+        "Corrosion and protection methods"
+      ],
+      "raw_text": "\u25cf Types of pipes: \u25cb Metallic: GI, steel, copper \u25cb Non-metallic: PVC, CPVC, HDPE, PEX \u25cf Properties, advantages, and limitations \u25cf Pipe fittings, valves, and joints \u25cf Selection criteria for piping materials \u25cf Corrosion and protection methods"
+    },
+    {
+      "unit_number": 3,
+      "title": "Water Supply Systems in Buildings",
+      "hours": 8,
+      "topics": [
+        "Sources of water supply",
+        "Water demand estimation",
+        "Storage systems: overhead tanks, underground tanks",
+        "Distribution systems: \u25cb Direct supply system \u25cb Indirect supply system",
+        "Pipe sizing basics (continuity and flow principles)",
+        "Pumps and pumping systems (introductory)"
+      ],
+      "raw_text": "\u25cf Sources of water supply \u25cf Water demand estimation \u25cf Storage systems: overhead tanks, underground tanks \u25cf Distribution systems: \u25cb Direct supply system \u25cb Indirect supply system \u25cf Pipe sizing basics (continuity and flow principles) \u25cf Pumps and pumping systems (introductory)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Sanitary Plumbing and Drainage",
+      "hours": 8,
+      "topics": [
+        "Types of wastewater: greywater, blackwater",
+        "Traps: types and functions (P-trap, S-trap, bottle trap)",
+        "Ventilation systems in plumbing",
+        "House drainage system layout",
+        "Sewer connections and inspection chambers",
+        "Principles of gradient and flow in drainage"
+      ],
+      "raw_text": "\u25cf Types of wastewater: greywater, blackwater \u25cf Traps: types and functions (P-trap, S-trap, bottle trap) \u25cf Ventilation systems in plumbing \u25cf House drainage system layout \u25cf Sewer connections and inspection chambers \u25cf Principles of gradient and flow in drainage"
+    },
+    {
+      "unit_number": 5,
+      "title": "Plumbing Fixtures and Installation",
+      "hours": 6,
+      "topics": [
+        "Common plumbing fixtures: \u25cb Toilets, wash basins, sinks, urinals, showers",
+        "Fixture materials and standards",
+        "Installation practices and guidelines",
+        "Leak detection and maintenance",
+        "Testing of plumbing systems"
+      ],
+      "raw_text": "\u25cf Common plumbing fixtures: \u25cb Toilets, wash basins, sinks, urinals, showers \u25cf Fixture materials and standards \u25cf Installation practices and guidelines \u25cf Leak detection and maintenance \u25cf Testing of plumbing systems"
+    },
+    {
+      "unit_number": 6,
+      "title": "Codes, Standards, and Sustainable Plumbing",
+      "hours": 6,
+      "topics": [
+        "Overview of plumbing codes (Indian and international)",
+        "Introduction to Bureau of Indian Standards (BIS) guidelines",
+        "Water conservation techniques: \u25cb Rainwater harvesting integration \u25cb Low-flow fixtures",
+        "Greywater reuse systems",
+        "Introduction to green building concepts in plumbing"
+      ],
+      "raw_text": "\u25cf Overview of plumbing codes (Indian and international) \u25cf Introduction to Bureau of Indian Standards (BIS) guidelines \u25cf Water conservation techniques: \u25cb Rainwater harvesting integration \u25cb Low-flow fixtures \u25cf Greywater reuse systems \u25cf Introduction to green building concepts in plumbing"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

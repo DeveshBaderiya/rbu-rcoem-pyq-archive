@@ -1,0 +1,39 @@
+{
+  "course_slug": "fundamentals-of-electrical-and-electronics-engineering",
+  "course_code": "BMT1001",
+  "course_name": "Fundamentals of Electrical and Electronics Engineering",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 5,
+      "title": "PN diode operation- forward bias and reverse bias , Volt-Ampere characteristics of p-n diode",
+      "hours": null,
+      "topics": [
+        "Temperature dependence of VI characteristics",
+        "Current components in p-n diode",
+        "Diode equation",
+        "Transition and Diffusion capacitances",
+        "Breakdown Mechanisms in Semiconductor diodes",
+        "Rectifiers: half wave and full wave",
+        "Wave shaping circuits"
+      ],
+      "raw_text": "Temperature dependence of VI characteristics, Current components in p-n diode, Diode equation, Transition and Diffusion capacitances, Breakdown Mechanisms in Semiconductor diodes, Rectifiers: half wave and full wave, Wave shaping circuits"
+    },
+    {
+      "unit_number": 6,
+      "title": "Zener diode characteristics and application, Tunnel Diode, LED, LDR, Varactor, Photo diode, PIN",
+      "hours": null,
+      "topics": [
+        "diode, Schottky diode, LASER, Applications"
+      ],
+      "raw_text": "diode, Schottky diode, LASER, Applications."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

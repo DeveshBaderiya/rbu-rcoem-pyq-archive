@@ -1,0 +1,99 @@
+{
+  "course_slug": "data-warehousing-and-business-intelligence",
+  "course_code": "ITTM5100-1",
+  "course_name": "Data Warehousing and Business Intelligence",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundation: Introduction to DATA Warehousing. Client/Server Computing model & Data Warehousing",
+      "hours": null,
+      "topics": [
+        "Parallel processors & Cluster Systems",
+        "Distributed DBMS implementations",
+        "Client/Server RDBMS Solutions",
+        "Data Warehousing: Data Warehousing Components",
+        "Building a Data Warehouse",
+        "Mapping the Data Warehousing to a Multiprocessor Architecture"
+      ],
+      "raw_text": "Parallel processors & Cluster Systems. Distributed DBMS implementations. Client/Server RDBMS Solutions. Data Warehousing: Data Warehousing Components. Building a Data Warehouse. Mapping the Data Warehousing to a Multiprocessor Architecture."
+    },
+    {
+      "unit_number": 2,
+      "title": "DBMS Schemas for Decision Support. Data Extraction, Cleanup and Transformation Tools",
+      "hours": null,
+      "topics": [
+        "Metadata",
+        "Business Analysis: Reporting & Query Tools & Applications",
+        "On line Analytical Processing (OLAP)"
+      ],
+      "raw_text": "Metadata. Business Analysis: Reporting & Query Tools & Applications. On line Analytical Processing (OLAP)."
+    },
+    {
+      "unit_number": 3,
+      "title": "BI Definitions & Concepts, Business Applications of BI, BI Framework, Role of Data Warehousing in",
+      "hours": null,
+      "topics": [
+        "BI Infrastructure Components \u2013 BI Process",
+        "BI Technology",
+        "BI Roles & Responsibilities"
+      ],
+      "raw_text": "BI, BI Infrastructure Components \u2013 BI Process, BI Technology, BI Roles & Responsibilities"
+    },
+    {
+      "unit_number": 4,
+      "title": "Concepts of Data Integration Need and Advantages of Using Data Integration, Introduction to Common",
+      "hours": null,
+      "topics": [
+        "Data Integration Approaches",
+        "Introduction to ETL",
+        "Introduction to Data Quality",
+        "Data Profiling Concepts and Applications",
+        "PROGRAM"
+      ],
+      "raw_text": "Data Integration Approaches, Introduction to ETL, Introduction to Data Quality, Data Profiling Concepts and Applications. PROGRAM SCHEME & SYLLABUS B. TECH. (INFORMATION TECHNOLOGY) 2023-27 (NEP)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to Data and Dimension Modeling, Multidimensional Data Model, ER Modeling Vs. Multi",
+      "hours": null,
+      "topics": [
+        "Dimensional Modeling",
+        "Concepts of Dimensions",
+        "Facts",
+        "Cubes",
+        "Attribute",
+        "Hierarchies",
+        "Star and Snowflake Schema",
+        "Introduction to Business Metrics and KPIS",
+        "Creating Cubes Using SSAS",
+        "Introduction to Enterprise Reporting",
+        "Concepts of Dashboards",
+        "Balanced Scorecards",
+        "and Overall Architecture"
+      ],
+      "raw_text": "Dimensional Modeling, Concepts of Dimensions, Facts, Cubes, Attribute, Hierarchies, Star and Snowflake Schema, Introduction to Business Metrics and KPIS, Creating Cubes Using SSAS, Introduction to Enterprise Reporting, Concepts of Dashboards, Balanced Scorecards, and Overall Architecture."
+    },
+    {
+      "unit_number": 6,
+      "title": "Data Mining: Introduction to Data Mining, Mining Multimedia Databases, Mining Time Series and",
+      "hours": null,
+      "topics": [
+        "Sequence Data",
+        "Mining Text Database",
+        "Mining World Wide Web",
+        "Data Mining Applications",
+        "Additional themes on Data Mining",
+        "Social Impacts of Data Mining"
+      ],
+      "raw_text": "Sequence Data, Mining Text Database, Mining World Wide Web, Data Mining Applications, Additional themes on Data Mining, Social Impacts of Data Mining."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

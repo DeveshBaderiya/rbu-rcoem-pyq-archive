@@ -1,0 +1,33 @@
+{
+  "course_slug": "english-language-lab",
+  "course_code": "24SM01PR0101",
+  "course_name": "English Language Lab",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Usage of Words, Verbs and Tenses, Articles, Subject Verb Agreement, Active-Passive voice",
+      "hours": null,
+      "topics": [
+        "Sentence Structures"
+      ],
+      "raw_text": "Sentence Structures."
+    },
+    {
+      "unit_number": 2,
+      "title": "Comprehending and summarizing oral communication, Pronunciations, non-verbal",
+      "hours": null,
+      "topics": [
+        "communication, Oral Communication: Presentations, Debates, Speeches"
+      ],
+      "raw_text": "communication, Oral Communication: Presentations, Debates, Speeches"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

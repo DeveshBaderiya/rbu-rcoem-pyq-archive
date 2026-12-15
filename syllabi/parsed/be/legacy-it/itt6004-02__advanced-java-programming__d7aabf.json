@@ -1,0 +1,84 @@
+{
+  "course_slug": "advanced-java-programming",
+  "course_code": "ITT6004-02",
+  "course_name": "Advanced Java Programming",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "J2EE and Web Applications: J2EE architecture, Enterprise application concepts, n-tier",
+      "hours": null,
+      "topics": [
+        "application concepts",
+        "J2EE platform",
+        "HTTP protocol",
+        "web application",
+        "Web containers and Application servers",
+        "Set up Tomcat Container on a machine",
+        "Web application project structure"
+      ],
+      "raw_text": "application concepts, J2EE platform, HTTP protocol, web application, Web containers and Application servers, Set up Tomcat Container on a machine, Web application project structure."
+    },
+    {
+      "unit_number": 2,
+      "title": "JDBC and Database Connectivity: Creating a Database and Tables, Getting Information from",
+      "hours": null,
+      "topics": [
+        "Database",
+        "Obtaining Result Set Information",
+        "connecting a Java program to a Database",
+        "Prepared Statements and Statement Classes in Java",
+        "Inserting",
+        "Updating & Deleting Table data"
+      ],
+      "raw_text": "Database, Obtaining Result Set Information, connecting a Java program to a Database, Prepared Statements and Statement Classes in Java, Inserting, Updating & Deleting Table data"
+    },
+    {
+      "unit_number": 3,
+      "title": "Servlets and JSP: Web Applications and Java Servlets, Servlet lifecycle and session",
+      "hours": null,
+      "topics": [
+        "management",
+        "Building and deploying Servlets",
+        "Introduction to JSP (JSP Life Cycle, Basic Tags, JSP Tag Library)",
+        "Implementing MVC Architecture with JSP",
+        "developing dynamic web pages using JSP and Servlets"
+      ],
+      "raw_text": "management, Building and deploying Servlets, Introduction to JSP (JSP Life Cycle, Basic Tags, JSP Tag Library), Implementing MVC Architecture with JSP, developing dynamic web pages using JSP and Servlets"
+    },
+    {
+      "unit_number": 4,
+      "title": "Struts and Hibernate: Struts Framework: Introduction to MVC1 and MVC2 Architecture",
+      "hours": null,
+      "topics": [
+        "Overview of Struts Framework",
+        "Action Classes",
+        "Handling Requests",
+        "Generating Views",
+        "Form Validation (Validator Plug-in)",
+        "Using Struts Tiles for UI Layout Management Hibernate Framework: Introduction to Hibernate and ORM (Object Relational Mapping)",
+        "Persistent Classes",
+        "Mapping Collections",
+        "Hibernate Query Language (HQL)",
+        "Caching and Transactions"
+      ],
+      "raw_text": "Overview of Struts Framework, Action Classes, Handling Requests, Generating Views, Form Validation (Validator Plug-in), Using Struts Tiles for UI Layout Management Hibernate Framework: Introduction to Hibernate and ORM (Object Relational Mapping), Persistent Classes, Mapping Collections, Hibernate Query Language (HQL), Caching and Transactions"
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to Spring Framework, Spring Framework Architecture, Spring bean wiring, AOP",
+      "hours": null,
+      "topics": [
+        "with Spring, Transactions management, Spring with database"
+      ],
+      "raw_text": "with Spring, Transactions management, Spring with database"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

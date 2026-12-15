@@ -1,0 +1,79 @@
+{
+  "course_slug": "sports-yoga-recreation-cca",
+  "course_code": "24HS04PR0201",
+  "course_name": "Sports-Yoga-Recreation CCA",
+  "source_file": "RAI-2024-25_scheme-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Theory:Introduction",
+      "hours": null,
+      "topics": [
+        "Meaning,DefinitionandImportanceofHealth&Wellness",
+        "DimensionsofHealthandWellness",
+        "FactorsinfluencingHealthandWellness",
+        "PhysicalFitness,Nutrition,Habits,Age,Gender,Lifestyle,BodyTypes",
+        "Health & Wellness through Physical Activities",
+        "Sports",
+        "Games",
+        "Yoga and Recreationactivities",
+        "CausesofStress&StressreliefthroughExerciseandYoga",
+        "SafetyinSports"
+      ],
+      "raw_text": "\uf0b7 Meaning,DefinitionandImportanceofHealth&Wellness \uf0b7 DimensionsofHealthandWellness \uf0b7 FactorsinfluencingHealthandWellness \uf0b7 PhysicalFitness,Nutrition,Habits,Age,Gender,Lifestyle,BodyTypes \uf0b7 Health & Wellness through Physical Activities, Sports, Games, Yoga and Recreationactivities \uf0b7 CausesofStress&StressreliefthroughExerciseandYoga \uf0b7 SafetyinSports"
+    },
+    {
+      "unit_number": 2,
+      "title": "Practical- Exercises for Health and Wellness",
+      "hours": null,
+      "topics": [
+        "Warm-Up and Cool Down - General & Specific Exercises",
+        "Physical Fitness Activities",
+        "Stretching Exercises 60 RBU, Nagpur (",
+        "General & Specific Exercises for Strength",
+        "Speed",
+        "Agility",
+        "Flexibility",
+        "coordinative abilities",
+        "Cardiovascular Exercises",
+        "Assessment of BMI",
+        "Relaxation techniques",
+        "Physical Efficiency Tests"
+      ],
+      "raw_text": "\uf0b7 Warm-Up and Cool Down - General & Specific Exercises \uf0b7 Physical Fitness Activities \uf0b7 Stretching Exercises 60 RBU, Nagpur (B. Tech. Robotics &AI) \uf0b7 General & Specific Exercises for Strength, Speed, Agility, Flexibility, coordinative abilities \uf0b7 Cardiovascular Exercises \uf0b7 Assessment of BMI \uf0b7 Relaxation techniques \uf0b7 Physical Efficiency Tests"
+    },
+    {
+      "unit_number": 3,
+      "title": "Yoga",
+      "hours": null,
+      "topics": [
+        "ShukshmaVyayam",
+        "Suryanamaskar",
+        "Basic Set of Yogasanas \u2013 Sitting, standing, supine and prone position",
+        "Basic Set of Pranayama & Meditation References: 1",
+        "Russell, R.P. (1994)",
+        "Health and Fitness Through Physical Education",
+        "USA:Human Kinetics. 2",
+        "Uppal, A.K. (1992)",
+        "Physical Fitness",
+        "New Delhi: FriendsPublication. 3",
+        "AAPHERD \u2015Health related Physical Fitness Test Manual.\u20161980 Published by AssociationdriveRestonVirginia 4",
+        "Kumar,Ajith.(1984)YogaPravesha.Bengaluru:RashtrothannaPrakashana. 5",
+        "Dr.Devinder K",
+        "Kansal",
+        "A Textbook of Test Evaluation",
+        "Accreditation",
+        "Measurementsand Standards(TEAMS\u2017Science) 61 RBU",
+        "Nagpur ( Semester III SEMESTER III"
+      ],
+      "raw_text": "\uf0b7 ShukshmaVyayam \uf0b7 Suryanamaskar \uf0b7 Basic Set of Yogasanas \u2013 Sitting, standing, supine and prone position \uf0b7 Basic Set of Pranayama & Meditation References: 1. Russell, R.P. (1994). Health and Fitness Through Physical Education. USA:Human Kinetics. 2. Uppal, A.K. (1992). Physical Fitness. New Delhi: FriendsPublication. 3. AAPHERD \u2015Health related Physical Fitness Test Manual.\u20161980 Published by AssociationdriveRestonVirginia 4. Kumar,Ajith.(1984)YogaPravesha.Bengaluru:RashtrothannaPrakashana. 5. Dr.Devinder K. Kansal, A Textbook of Test Evaluation, Accreditation, Measurementsand Standards(TEAMS\u2017Science) 61 RBU, Nagpur (B. Tech. Robotics &AI) Semester III SEMESTER III"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

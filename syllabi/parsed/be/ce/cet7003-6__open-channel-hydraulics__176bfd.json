@@ -1,0 +1,90 @@
+{
+  "course_slug": "open-channel-hydraulics",
+  "course_code": "CET7003-6",
+  "course_name": "Open Channel Hydraulics",
+  "source_file": "RCOEM-B.Tech-NEP-4-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Open channel Flow : Review of types of channels and its suitability",
+      "hours": null,
+      "topics": [
+        "Geometrical parameters of channel",
+        "Classification of flow",
+        "Basics equations and velocity distribution of channel sections"
+      ],
+      "raw_text": "Geometrical parameters of channel, Classification of flow, Basics equations and velocity distribution of channel sections."
+    },
+    {
+      "unit_number": 2,
+      "title": "Uniform Flow in rigid Boundary channels : Characteristics of Uniform Flow, Chezy's",
+      "hours": null,
+      "topics": [
+        "formula",
+        "Manning's formula",
+        "factors affecting roughness coefficient",
+        "Most economical section of channels",
+        "computation of uniform flow",
+        "Design of Rigid boundary channels"
+      ],
+      "raw_text": "formula, Manning's formula , factors affecting roughness coefficient, Most economical section of channels, computation of uniform flow. Design of Rigid boundary channels."
+    },
+    {
+      "unit_number": 3,
+      "title": "Non Uniform flow (Energy and momentum principles) : Specific energy curve, critical",
+      "hours": null,
+      "topics": [
+        "flowcomputations, first and second hydraulic exponent, specific force",
+        "Measurement of Discharge and velocity:- Venturi Flume",
+        "Standing wave flume",
+        "Broad crested weir",
+        "Current meter"
+      ],
+      "raw_text": "flowcomputations, first and second hydraulic exponent, specific force. Measurement of Discharge and velocity:- Venturi Flume , Standing wave flume, Broad crested weir, Current meter."
+    },
+    {
+      "unit_number": 4,
+      "title": "Gradually Varied Flow Theory : Dynamic equation of GVF, Classification of channels bed",
+      "hours": null,
+      "topics": [
+        "slope ,surface profiles for combination of slopes",
+        "control sections",
+        "transitional depth",
+        "analysis of GVF"
+      ],
+      "raw_text": "slope ,surface profiles for combination of slopes, control sections, transitional depth, analysis of GVF."
+    },
+    {
+      "unit_number": 5,
+      "title": "Gradually Varied Flow Computation : Computation of water surface profile by numerical",
+      "hours": null,
+      "topics": [
+        "and analytical approaches, Direct step method, Direct Integration method",
+        "Bresse's method , advanced numerical method"
+      ],
+      "raw_text": "and analytical approaches, Direct step method, Direct Integration method. Bresse's method , advanced numerical method."
+    },
+    {
+      "unit_number": 6,
+      "title": "Rapidly Varied flow- Hydraulic Jump : Theory, Elements and Characteristics of hydraulic",
+      "hours": null,
+      "topics": [
+        "Jump in Rectangular channel",
+        "Length",
+        "Height and Location of jump",
+        "types of jump",
+        "general equation for jump in Prismatic channels",
+        "jump in horizontal and sloping rectangular channel",
+        "Energy dissipation and other uses of jump, Ogee spillway, Culverts hydraulics"
+      ],
+      "raw_text": "Jump in Rectangular channel, Length, Height and Location of jump, types of jump, general equation for jump in Prismatic channels, jump in horizontal and sloping rectangular channel. Energy dissipation and other uses of jump, Ogee spillway, Culverts hydraulics."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

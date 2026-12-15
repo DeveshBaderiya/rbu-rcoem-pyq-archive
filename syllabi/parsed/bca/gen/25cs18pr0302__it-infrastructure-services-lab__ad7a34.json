@@ -1,0 +1,31 @@
+{
+  "course_slug": "it-infrastructure-services-lab",
+  "course_code": "25CS18PR0302",
+  "course_name": "IT Infrastructure Services Lab",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Minimum 4-5 practicals and assignments based on but not limited to the",
+      "hours": null,
+      "topics": [
+        "Minimum 4-5 practicals and assignments based on but not limited to the following topics",
+        "Identifying hardware components and assembling a computer",
+        "Installing and configuring operating systems",
+        "Setting up and troubleshooting network connections",
+        "Configuring user access and permissions in a server environment",
+        "Implementing firewalls and security configurations",
+        "Monitoring system performance and troubleshooting common issues",
+        "Understanding and configuring backup and recovery solutions"
+      ],
+      "raw_text": "Minimum 4-5 practicals and assignments based on but not limited to the following topics: \u2022 Identifying hardware components and assembling a computer. \u2022 Installing and configuring operating systems. \u2022 Setting up and troubleshooting network connections. \u2022 Configuring user access and permissions in a server environment. \u2022 Implementing firewalls and security configurations. \u2022 Monitoring system performance and troubleshooting common issues. \u2022 Understanding and configuring backup and recovery solutions."
+    }
+  ],
+  "scheme_year": 2029,
+  "source_date": 20251108,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

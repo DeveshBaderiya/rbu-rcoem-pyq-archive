@@ -1,0 +1,77 @@
+{
+  "course_slug": "foundation-of-data-science",
+  "course_code": "CDTM3100-1",
+  "course_name": "Foundation of Data Science",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Introduction to Data Science",
+        "Benefits and uses",
+        "Facets of data",
+        "Evolution of Data Science \u2013 Data Science Roles \u2013 Data science process \u2013 Applications of Data Science in various fields \u2013 Data Security Issues"
+      ],
+      "raw_text": "Introduction to Data Science, Benefits and uses, Facets of data, Evolution of Data Science \u2013 Data Science Roles \u2013 Data science process \u2013 Applications of Data Science in various fields \u2013 Data Security Issues."
+    },
+    {
+      "unit_number": 2,
+      "title": "Python Basics",
+      "hours": null,
+      "topics": [
+        "Basics of Python including data types",
+        "operators",
+        "variables",
+        "expressions",
+        "control structures using sample dataset",
+        "objects and functions",
+        "Class \u2013 Constructors \u2013 Object Creation \u2013 Inheritance \u2013 Overloading",
+        "Text Files and Binary Files \u2013 Reading and Writing, Decorators"
+      ],
+      "raw_text": "Basics of Python including data types, operators, variables, expressions, control structures using sample dataset, objects and functions, Class \u2013 Constructors \u2013 Object Creation \u2013 Inheritance \u2013 Overloading. Text Files and Binary Files \u2013 Reading and Writing, Decorators"
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Structures",
+      "hours": null,
+      "topics": [
+        "Python sequence data structures including \u2013 creation and manipulation String",
+        "Array",
+        "List",
+        "Tuple",
+        "Set",
+        "and Dictionary",
+        "Introduction to various python libraries for data science \u2013 Numpy",
+        "Pandas",
+        "seaborn",
+        "matplotlib",
+        "SciPy",
+        "Unit \u2013 IV: Numpy and Pandas Packages NumPy - NumPy ndarray:- Vectorization Operation - Array Indexing and Slicing - Transposing Array and Swapping Axes - Saving and Loading Array - Universal Functions - Mathematical and Statistical Functions in Numpy",
+        "Series and DataFrame in pandas \u2013 Creating",
+        "manipulating and reading DataFrames",
+        "Panda\u2019s Index Objects - Reindexing Series and DataFrames - Dropping entries from Series and Data Frames - Indexing",
+        "Selection and Filtering in Series and Data Frames - Arithmetic Operations between Data Frames and Series - Function Application and Mapping"
+      ],
+      "raw_text": "Python sequence data structures including \u2013 creation and manipulation String, Array, List, Tuple, Set, and Dictionary. Introduction to various python libraries for data science \u2013 Numpy, Pandas, seaborn, matplotlib, SciPy. Unit \u2013 IV: Numpy and Pandas Packages NumPy - NumPy ndarray:- Vectorization Operation - Array Indexing and Slicing - Transposing Array and Swapping Axes - Saving and Loading Array - Universal Functions - Mathematical and Statistical Functions in Numpy. Series and DataFrame in pandas \u2013 Creating, manipulating and reading DataFrames, Panda\u2019s Index Objects - Reindexing Series and DataFrames - Dropping entries from Series and Data Frames - Indexing, Selection and Filtering in Series and Data Frames - Arithmetic Operations between Data Frames and Series - Function Application and Mapping."
+    },
+    {
+      "unit_number": 5,
+      "title": "Data Wrangling \u2013 Clean, Transfer, Merge and Reshape",
+      "hours": null,
+      "topics": [
+        "Combining and Merging Data Sets \u2013 Reshaping and Pivoting \u2013 Data Transformation \u2013 String manipulations \u2013 Regular Expressions",
+        "Unit \u2013 VI: Data Aggregation and Group Operations GroupBy Mechanics \u2013 Data Aggregation \u2013 GroupWise Operations and Transformations \u2013 Pivot Tables and Cross Tabulations \u2013 Date and Time data types"
+      ],
+      "raw_text": "Combining and Merging Data Sets \u2013 Reshaping and Pivoting \u2013 Data Transformation \u2013 String manipulations \u2013 Regular Expressions. Unit \u2013 VI: Data Aggregation and Group Operations GroupBy Mechanics \u2013 Data Aggregation \u2013 GroupWise Operations and Transformations \u2013 Pivot Tables and Cross Tabulations \u2013 Date and Time data types."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

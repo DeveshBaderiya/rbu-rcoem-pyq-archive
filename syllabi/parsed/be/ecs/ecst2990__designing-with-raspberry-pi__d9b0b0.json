@@ -1,0 +1,35 @@
+{
+  "course_slug": "designing-with-raspberry-pi",
+  "course_code": "ECST2990",
+  "course_name": "Designing with Raspberry Pi",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 5,
+      "title": "Communication using Raspberry Pi: Wired and Wireless communication, TCP, IP configurations",
+      "hours": null,
+      "topics": [
+        "SSH, Putty terminal usage",
+        "Project 6: Set up file server Project 7: Network your keyboard and mouse Project 8: Create a portable wireless access point Project 9: Communicate with Arduino Project 10: Construct a digital server based weather station"
+      ],
+      "raw_text": "SSH, Putty terminal usage. Project 6: Set up file server Project 7: Network your keyboard and mouse Project 8: Create a portable wireless access point Project 9: Communicate with Arduino Project 10: Construct a digital server based weather station"
+    },
+    {
+      "unit_number": 6,
+      "title": "Robotic Motion PI: DC, Servo, Stepper, Motor Drivers, Motor Shields, Camera Interfacing, remote",
+      "hours": null,
+      "topics": [
+        "data logging",
+        "Project 11: Keyboard Control Robot Project 12: Wireless Robot"
+      ],
+      "raw_text": "data logging. Project 11: Keyboard Control Robot Project 12: Wireless Robot"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

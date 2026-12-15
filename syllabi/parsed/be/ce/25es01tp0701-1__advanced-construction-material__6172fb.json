@@ -1,0 +1,108 @@
+{
+  "course_slug": "advanced-construction-material",
+  "course_code": "25ES01TP0701-1",
+  "course_name": "Advanced Construction Material",
+  "source_file": "RBU-B.Tech-2-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Construction Materials : Classifications, selection criteria for construction materials. Materials",
+      "hours": null,
+      "topics": [
+        "engineering concept: Consideration of physical",
+        "Mechanical",
+        "thermal",
+        "and other Properties",
+        "Nature of materials",
+        "Laboratory measuring devices : Introduction of Dial gauge",
+        "LVDT",
+        "strain gauge",
+        "proving ring",
+        "load cell"
+      ],
+      "raw_text": "engineering concept: Consideration of physical, Mechanical, thermal, and other Properties. Nature of materials. Laboratory measuring devices : Introduction of Dial gauge, LVDT, strain gauge, proving ring, load cell"
+    },
+    {
+      "unit_number": 2,
+      "title": "Ceramic Materials : Mechanical, thermal and electrical properties. Processing of ceramic",
+      "hours": null,
+      "topics": [
+        "classification,refractories,glass,usesandapplication Polymeric Materials : Plastic as engineering material",
+        "Thermoplastics",
+        "Thermosetting plastic",
+        "Elastomers",
+        "Properties",
+        "additives and compounding of polymers",
+        "methods of processing of polymers",
+        "uses andapplication,Scopeofpolymersincivilengineering"
+      ],
+      "raw_text": "classification,refractories,glass,usesandapplication Polymeric Materials : Plastic as engineering material, Thermoplastics, Thermosetting plastic, Elastomers. Properties, additives and compounding of polymers, methods of processing of polymers, uses andapplication,Scopeofpolymersincivilengineering"
+    },
+    {
+      "unit_number": 3,
+      "title": "Ferro-cement, Fibre reinforced concrete, high performance concrete, special types of concretes",
+      "hours": null,
+      "topics": [
+        "Stucco plaster",
+        "new construction materials e.g. cladding",
+        "false ceiling and panelling",
+        "etc"
+      ],
+      "raw_text": "Stucco plaster, new construction materials e.g. cladding, false ceiling and panelling, etc."
+    },
+    {
+      "unit_number": 4,
+      "title": "Composites : requirements, classification, microscopic composites, macroscopic composites",
+      "hours": null,
+      "topics": [
+        "their applicationsandproperties",
+        "Thermal performance of materials and insulating materials Acoustics and sound proofing methods and materials"
+      ],
+      "raw_text": "their applicationsandproperties. Thermal performance of materials and insulating materials Acoustics and sound proofing methods and materials"
+    },
+    {
+      "unit_number": 5,
+      "title": "Engineering wood products Use of waste products and industrial by-products: Fly ash, micro",
+      "hours": null,
+      "topics": [
+        "silica, GGBFS and other mineral products Geo-textiles and geo-synthetics, geogrids"
+      ],
+      "raw_text": "silica, GGBFS and other mineral products Geo-textiles and geo-synthetics, geogrids"
+    },
+    {
+      "unit_number": 6,
+      "title": "Construction Chemicals : Property modifiers, materials for repair and retrofitting, water proofing",
+      "hours": null,
+      "topics": [
+        "materialandprocessofconstruction, References 1",
+        "Engineering materials: Polymers",
+        "Ceramics and composites",
+        "Bhargava A K",
+        "PHI Publications",
+        "Secondedition,2012 2",
+        "Materials for Civil and Construction engineers",
+        "Michael S Mamlouk",
+        "John P Zeniewski",
+        "Pearson Publications",
+        "EngineeringMaterials,RangawalaS.C.,Chortor Publications 4",
+        "Building Materials, S.K.Duggal,NewAge International Publications, Fourth edition, 2012 5",
+        "Building Materials Technology Structural Performance & Environmental Impact, L",
+        "Reed Brantley,RuthT.Brantley,McGrawHillIncPublications 6",
+        "Chudley, R., Greeno (2006), 'Building Construction Handbook' (6th ed.),R",
+        "Butterworth- Heinemann 7",
+        "Concrete: Microstructure, properties and materials, P.K",
+        "Mehta and P.J.M",
+        "Monteiro,McGrawHill, 2006",
+        "Course Name: Advanced Construction Material lab Assignments (minimum 8) based on above said syllabus & case studies on Advanced Construction Material Syllabus for Semester"
+      ],
+      "raw_text": "materialandprocessofconstruction, References 1. Engineering materials: Polymers, Ceramics and composites, Bhargava A K, PHI Publications, Secondedition,2012 2. Materials for Civil and Construction engineers, Michael S Mamlouk, John P Zeniewski, Pearson Publications, 3. EngineeringMaterials,RangawalaS.C.,Chortor Publications 4. Building Materials, S.K.Duggal,NewAge International Publications, Fourth edition, 2012 5. Building Materials Technology Structural Performance & Environmental Impact, L. Reed Brantley,RuthT.Brantley,McGrawHillIncPublications 6. Chudley, R., Greeno (2006), 'Building Construction Handbook' (6th ed.),R. Butterworth- Heinemann 7. Concrete: Microstructure, properties and materials, P.K. Mehta and P.J.M. Monteiro,McGrawHill, 2006. Course Name: Advanced Construction Material lab Assignments (minimum 8) based on above said syllabus & case studies on Advanced Construction Material Ramdeobaba University, Nagpur Department of Civil Engineering Syllabus for Semester B.Tech VII"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

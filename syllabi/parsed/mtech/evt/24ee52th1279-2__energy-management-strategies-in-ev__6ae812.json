@@ -1,0 +1,58 @@
+{
+  "course_slug": "energy-management-strategies-in-ev",
+  "course_code": "24EE52TH1279-2",
+  "course_name": "Energy Management Strategies in EV",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_M.Tech-Electrical-Vehicle-Technology-2024-25-onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Energy Sources for Electric Vehicle",
+      "hours": null,
+      "topics": [
+        "Battery: Types, structure, working, characteristics and properties",
+        "Comparative study and application in Electric Vehicle",
+        "Super capacitor: Features",
+        "construction",
+        "working",
+        "types",
+        "modelling equation and performance",
+        "Comparative study with electrolytic capacitor and battery (Ragone plot analysis)",
+        "super capacitor technologies and applications",
+        "Fuel cell: Features, construction, working, types and characteristics",
+        "Hybrid Energy Storage Systems for Electric Vehicle: Reason for hybridization",
+        "its impact on vehicle performance",
+        "merits and limitations",
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025 Battery and Super capacitor as hybrid energy storage system (HESS): selection of battery rating for selected motor",
+        "selection of the super capacitor rating",
+        "topologies",
+        "modelling equations Fuel cell and super capacitor as HESS: rating for selected motor load",
+        "modelling equations",
+        "Energy Management Strategies (EMS): EMS",
+        "Functions of EMS",
+        "role of EMS in electric vehicle",
+        "types of EMS (rule based and optimization based)",
+        "Problem formulation",
+        "Design of Hybrid Energy Storage Systems for Electric Vehicle Design of an electric vehicle (e-rickshaw) by considering battery and super capacitor/Fuel Cell as HESS",
+        "suitable topology",
+        "EMS and motor for selected speed and load conditions"
+      ],
+      "raw_text": "Battery: Types, structure, working, characteristics and properties. Comparative study and application in Electric Vehicle. Super capacitor: Features, construction, working, types, modelling equation and performance. Comparative study with electrolytic capacitor and battery (Ragone plot analysis), super capacitor technologies and applications. Fuel cell: Features, construction, working, types and characteristics. Hybrid Energy Storage Systems for Electric Vehicle: Reason for hybridization, its impact on vehicle performance, merits and limitations. M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025 Battery and Super capacitor as hybrid energy storage system (HESS): selection of battery rating for selected motor, selection of the super capacitor rating, topologies, modelling equations Fuel cell and super capacitor as HESS: rating for selected motor load, topologies, modelling equations. Energy Management Strategies (EMS): EMS, Functions of EMS, role of EMS in electric vehicle, types of EMS (rule based and optimization based), Problem formulation. Design of Hybrid Energy Storage Systems for Electric Vehicle Design of an electric vehicle (e-rickshaw) by considering battery and super capacitor/Fuel Cell as HESS, suitable topology, EMS and motor for selected speed and load conditions."
+    },
+    {
+      "unit_number": 2,
+      "title": "Energy Management strategy for Hybrid Electric Vehicle (HEV)",
+      "hours": null,
+      "topics": [
+        "Introduction, Modelling of HEV, Energy Management problem in HEV and case study"
+      ],
+      "raw_text": "Introduction, Modelling of HEV, Energy Management problem in HEV and case study."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250711,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "Electric Vehicle Tech",
+  "dept_slug": "evt"
+}

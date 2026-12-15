@@ -1,0 +1,24 @@
+{
+  "course_slug": "art-of-basic-film-making",
+  "course_code": "26HS02PR0102-25",
+  "course_name": "Art of Basic Film Making",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-B.Tech-Electrical-Engineering-Specialization-AI-and-Applications-2026-27-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical 1",
+      "hours": null,
+      "topics": [
+        "Practical 1: Introduction and Orientation to Film Making Practical 2: Basics of Visual Storytelling and Cinematic Language Practical 3: Camera Handling and Shot Composition Practical 4: Lighting and Sound Techniques Practical 5: Scripting and Storyboarding Practical 6: Shooting Exercises and On-Set Practice Practical 7: Basics of Editing and Post-Production Practical 8: Final Short Film Project and Screening"
+      ],
+      "raw_text": "Practical 1: Introduction and Orientation to Film Making Practical 2: Basics of Visual Storytelling and Cinematic Language Practical 3: Camera Handling and Shot Composition Practical 4: Lighting and Sound Techniques Practical 5: Scripting and Storyboarding Practical 6: Shooting Exercises and On-Set Practice Practical 7: Basics of Editing and Post-Production Practical 8: Final Short Film Project and Screening"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260723,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

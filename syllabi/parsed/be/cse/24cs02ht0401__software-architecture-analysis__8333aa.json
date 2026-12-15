@@ -1,0 +1,90 @@
+{
+  "course_slug": "software-architecture-analysis",
+  "course_code": "24CS02HT0401",
+  "course_name": "Software Architecture Analysis",
+  "source_file": "RBU-CSE-DSA-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Key issues in design and architecture fundamentals (general concepts, context",
+      "hours": null,
+      "topics": [
+        "process, principles",
+        "Architectural structure and viewpoints: architectural styles",
+        "patterns",
+        "and frameworks",
+        "architectural trade-offs among various attributes"
+      ],
+      "raw_text": "process, principles), Architectural structure and viewpoints: architectural styles, patterns, and frameworks, architectural trade-offs among various attributes,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Hardware and systems engineering issues in software architecture, requirements",
+      "hours": null,
+      "topics": [
+        "traceability in architecture",
+        "service-oriented architectures",
+        "architectures for network",
+        "mobile",
+        "and embedded systems",
+        "Architecture in the Cloud"
+      ],
+      "raw_text": "traceability in architecture, service-oriented architectures, architectures for network, mobile, and embedded systems, Architecture in the Cloud."
+    },
+    {
+      "unit_number": 3,
+      "title": "User interface: General human-computer interaction design principles, use of",
+      "hours": null,
+      "topics": [
+        "modes and navigation",
+        "coding techniques and visual design",
+        "response time and feedback",
+        "design modalities",
+        "localization and internationalization",
+        "human-computer interaction design methods",
+        "interface modalities",
+        "metaphors and conceptual models",
+        "HCI"
+      ],
+      "raw_text": "modes and navigation, coding techniques and visual design, response time and feedback, design modalities, localization and internationalization, human-computer interaction design methods, interface modalities, metaphors and conceptual models, HCI."
+    },
+    {
+      "unit_number": 4,
+      "title": "Detailed design for software: database design, design notations, Developing",
+      "hours": null,
+      "topics": [
+        "secure software, secure design principles and patterns"
+      ],
+      "raw_text": "secure software, secure design principles and patterns"
+    },
+    {
+      "unit_number": 5,
+      "title": "Creating systems which can evolve, Documenting designs, Software design tools",
+      "hours": null,
+      "topics": [
+        "Reinforce design issues and strategies"
+      ],
+      "raw_text": "Reinforce design issues and strategies"
+    },
+    {
+      "unit_number": 6,
+      "title": "Design concepts, process and principles, concurrency, control and handling of",
+      "hours": null,
+      "topics": [
+        "events",
+        "error and exception handling",
+        "interaction and presentation",
+        "data structure centered design",
+        "aspect-oriented design"
+      ],
+      "raw_text": "events, error and exception handling, interaction and presentation, data structure centered design, aspect-oriented design"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

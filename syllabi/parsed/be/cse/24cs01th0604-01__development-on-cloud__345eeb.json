@@ -1,0 +1,112 @@
+{
+  "course_slug": "development-on-cloud",
+  "course_code": "24CS01TH0604-01",
+  "course_name": "Development on Cloud",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Compute and Storage",
+      "hours": null,
+      "topics": [
+        "Understanding Amazon machine image (AMI)",
+        "various network interfaces",
+        "IP classification",
+        "instance and types of Instances",
+        "and creating",
+        "managing",
+        "and troubleshooting instances",
+        "storage gateway and security",
+        "principles of Amazon S3",
+        "encryption and S3",
+        "S3 CORS",
+        "snowball",
+        "and storage troubleshooting"
+      ],
+      "raw_text": "Understanding Amazon machine image (AMI), various network interfaces, IP classification, instance and types of Instances, and creating, managing, and troubleshooting instances, storage gateway and security, principles of Amazon S3, encryption and S3, S3 CORS, snowball, and storage troubleshooting."
+    },
+    {
+      "unit_number": 2,
+      "title": "Autoscaling and Load Balancing",
+      "hours": null,
+      "topics": [
+        "Autoscaling",
+        "version updates using autoscaling",
+        "load balancing with AWS",
+        "classic load balancer",
+        "application load balancer",
+        "identifying and distinguishing high availability on AWS"
+      ],
+      "raw_text": "Autoscaling, version updates using autoscaling, load balancing with AWS, classic load balancer, application load balancer, identifying and distinguishing high availability on AWS"
+    },
+    {
+      "unit_number": 3,
+      "title": "Development with AWS Services",
+      "hours": null,
+      "topics": [
+        "Procedure for Boto3 Python",
+        "writing code using AWS SDKs",
+        "AWS API Gateway",
+        "and AWS CLI",
+        "coding for serverless applications",
+        "accessing AWS resources",
+        "and creating sample programs through Boto3 Python",
+        "refactoring the current on-premise application code",
+        "and moving it to AWS",
+        "application optimization to get the best results from AWS features"
+      ],
+      "raw_text": "Procedure for Boto3 Python, writing code using AWS SDKs, AWS API Gateway, and AWS CLI, coding for serverless applications, accessing AWS resources, and creating sample programs through Boto3 Python, refactoring the current on-premise application code, and moving it to AWS, application optimization to get the best results from AWS features"
+    },
+    {
+      "unit_number": 4,
+      "title": "Monitoring and Troubleshooting",
+      "hours": null,
+      "topics": [
+        "Introduction to cloud monitoring",
+        "concepts of CloudWatch",
+        "logging basics",
+        "tracking API usage and user action with AWS CloudTrail",
+        "and troubleshooting"
+      ],
+      "raw_text": "Introduction to cloud monitoring, concepts of CloudWatch, logging basics, tracking API usage and user action with AWS CloudTrail, and troubleshooting"
+    },
+    {
+      "unit_number": 5,
+      "title": "CI/CD and Containerization in AWS",
+      "hours": null,
+      "topics": [
+        "Containerization overview",
+        "Introduction to Docker",
+        "Common Docker Commands",
+        "Introduction to ECS",
+        "CI/CD overview",
+        "CI/CD in AWS: AWS CodePipeline",
+        "AWS CodeDeploy",
+        "AWS CodeCommit"
+      ],
+      "raw_text": "Containerization overview, Introduction to Docker, Common Docker Commands, Introduction to ECS, CI/CD overview, CI/CD in AWS: AWS CodePipeline, AWS CodeDeploy, AWS CodeCommit."
+    },
+    {
+      "unit_number": 6,
+      "title": "Security",
+      "hours": null,
+      "topics": [
+        "Introduction to IAM",
+        "groups",
+        "user administration and permission",
+        "security of AWS account",
+        "MFA",
+        "security and logging",
+        "and policies within the shared responsibility model"
+      ],
+      "raw_text": "Introduction to IAM, groups, user administration and permission, security of AWS account, MFA, security and logging, and policies within the shared responsibility model"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

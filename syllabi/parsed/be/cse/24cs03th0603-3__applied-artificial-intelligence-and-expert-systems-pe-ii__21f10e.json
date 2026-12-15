@@ -1,0 +1,96 @@
+{
+  "course_slug": "applied-artificial-intelligence-and-expert-systems-pe-ii",
+  "course_code": "24CS03TH0603-3",
+  "course_name": "Applied Artificial Intelligence and Expert Systems (PE-II)",
+  "source_file": "RBU-CSE-AIML-2024-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Applied Artificial Intelligence: Introduction to AI, AI programming",
+      "hours": null,
+      "topics": [
+        "languages (LISP, Prolog)",
+        "Overview of AI applications in real-world systems",
+        "Inconsistencies and uncertainties",
+        "Truth maintenance systems",
+        "default reasoning and closed world assumption",
+        "Model and temporary logic"
+      ],
+      "raw_text": "languages (LISP, Prolog), Overview of AI applications in real-world systems, Inconsistencies and uncertainties, Truth maintenance systems, default reasoning and closed world assumption, Model and temporary logic."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Artificial Intelligence Agents: Intelligent Systems: Representing and",
+      "hours": null,
+      "topics": [
+        "Using Domain Knowledge",
+        "Introduction to modern intelligent systems",
+        "Intelligent agents and environments",
+        "Agents: Definition of agents",
+        "Agent architectures (e.g., reactive, layered, cognitive)",
+        "Multi-agent systems- Collaborating agents",
+        "Competitive agents",
+        "Swarm systems and biologically inspired models"
+      ],
+      "raw_text": "Using Domain Knowledge, Introduction to modern intelligent systems, Intelligent agents and environments. Agents: Definition of agents, Agent architectures (e.g., reactive, layered, cognitive), Multi-agent systems- Collaborating agents, Competitive agents, Swarm systems and biologically inspired models."
+    },
+    {
+      "unit_number": 3,
+      "title": "Knowledge Representation and Reasoning: Semantic networks, Frames and",
+      "hours": null,
+      "topics": [
+        "inheritance",
+        "Rule-based systems",
+        "Resolution and inference mechanisms",
+        "Reasoning under uncertainty",
+        "Knowledge organization- Indexing and retrieval techniques",
+        "integration of knowledge in memory organization systems",
+        "Matching techniques"
+      ],
+      "raw_text": "inheritance, Rule-based systems, Resolution and inference mechanisms, Reasoning under uncertainty, Knowledge organization- Indexing and retrieval techniques, integration of knowledge in memory organization systems, Matching techniques."
+    },
+    {
+      "unit_number": 4,
+      "title": "Expert Systems Design and Development: Introduction to expert systems",
+      "hours": null,
+      "topics": [
+        "Architecture of expert systems",
+        "Knowledge acquisition techniques",
+        "Knowledge base design",
+        "Inference engine",
+        "Explanation systems",
+        "Tools for expert system development (CLIPS, Prolog)",
+        "Stages in expert system development"
+      ],
+      "raw_text": "Architecture of expert systems, Knowledge acquisition techniques, Knowledge base design, Inference engine, Explanation systems, Tools for expert system development (CLIPS, Prolog), Stages in expert system development."
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications and Advanced Topics",
+      "hours": null,
+      "topics": [
+        "Applications of AI and expert systems in healthcare",
+        "finance",
+        "and industry",
+        "Machine learning integration in expert systems",
+        "Case studies (MYCIN, DART)",
+        "Limitations and challenges of expert systems",
+        "Ethical and societal issues in AI",
+        "types of learning- general learning model",
+        "performance measures",
+        "learning automate genetic algorithm",
+        "learning by induction -LEX",
+        "ID3",
+        "INDUCE systems"
+      ],
+      "raw_text": "Applications of AI and expert systems in healthcare, finance, and industry, Machine learning integration in expert systems, Case studies (MYCIN, DART), Limitations and challenges of expert systems, Ethical and societal issues in AI, types of learning- general learning model, performance measures, learning automate genetic algorithm, learning by induction -LEX, ID3, INDUCE systems."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260507,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

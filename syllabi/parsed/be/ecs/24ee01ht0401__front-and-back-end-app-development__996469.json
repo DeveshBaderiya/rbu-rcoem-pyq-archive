@@ -1,0 +1,81 @@
+{
+  "course_slug": "front-and-back-end-app-development",
+  "course_code": "24EE01HT0401",
+  "course_name": "Front and Back-End App Development",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Full-Stack Development",
+      "hours": 9,
+      "topics": [
+        "Overview of Front-End",
+        "Back-End",
+        "and Full-Stack Development",
+        "Understanding the MERN (MongoDB, Express.js, React.js, Node.js) and MEVN (MongoDB, Express.js, Vue.js, Node.js) stacks",
+        "Setting up a development environment (Node.js, npm, Git, VS Code)",
+        "Introduction to RESTful APIs and MVC architecture"
+      ],
+      "raw_text": "Overview of Front-End, Back-End, and Full-Stack Development, Understanding the MERN (MongoDB, Express.js, React.js, Node.js) and MEVN (MongoDB, Express.js, Vue.js, Node.js) stacks, Setting up a development environment (Node.js, npm, Git, VS Code), Introduction to RESTful APIs and MVC architecture."
+    },
+    {
+      "unit_number": 2,
+      "title": "Front-End Development with React.js",
+      "hours": 10,
+      "topics": [
+        "Understanding React.js fundamentals (Components, Props, State, JSX)",
+        "React Hooks and Functional Components",
+        "React Router for navigation and single- applications (SPA)",
+        "Styling in React (CSS Modules, Styled Components, Tailwind CSS)",
+        "API integration in React using Fetch and Axios"
+      ],
+      "raw_text": "Understanding React.js fundamentals (Components, Props, State, JSX), React Hooks and Functional Components, React Router for navigation and single- applications (SPA), Styling in React (CSS Modules, Styled Components, Tailwind CSS), API integration in React using Fetch and Axios."
+    },
+    {
+      "unit_number": 3,
+      "title": "Back-End Development with Node.js and Express.js",
+      "hours": 9,
+      "topics": [
+        "Introduction to Node.js (Event Loop, Async/Await, Modules)",
+        "Building RESTful APIs using Express.js",
+        "Middleware and Routing in Express.js",
+        "Connecting to a database (MongoDB with Mongoose ORM)",
+        "User authentication with JWT (JSON Web Tokens)"
+      ],
+      "raw_text": "Introduction to Node.js (Event Loop, Async/Await, Modules), Building RESTful APIs using Express.js, Middleware and Routing in Express.js, Connecting to a database (MongoDB with Mongoose ORM), User authentication with JWT (JSON Web Tokens)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Database Management with MongoDB",
+      "hours": 9,
+      "topics": [
+        "Understanding NoSQL vs SQL databases",
+        "CRUD operations in MongoDB",
+        "Designing database schemas using Mongoose",
+        "Aggregation and indexing in MongoDB",
+        "Cloud-based database solutions (MongoDB Atlas)"
+      ],
+      "raw_text": "Understanding NoSQL vs SQL databases, CRUD operations in MongoDB, Designing database schemas using Mongoose, Aggregation and indexing in MongoDB, Cloud-based database solutions (MongoDB Atlas)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Deployment, Testing, and Optimization",
+      "hours": 8,
+      "topics": [
+        "Introduction to DevOps for full-stack applications",
+        "Deploying front-end apps (Vercel, Netlify)",
+        "Deploying back-end apps (Heroku, Render)",
+        "Testing APIs with Postman",
+        "Debugging and performance optimization in full-stack applications"
+      ],
+      "raw_text": "Introduction to DevOps for full-stack applications, Deploying front-end apps (Vercel, Netlify), Deploying back-end apps (Heroku, Render), Testing APIs with Postman, Debugging and performance optimization in full-stack applications."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

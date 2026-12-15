@@ -1,0 +1,107 @@
+{
+  "course_slug": "introduction-to-web-programming",
+  "course_code": "26BC18TP0203",
+  "course_name": "Introduction to Web Programming",
+  "source_file": "BCA-2026-2030.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Internet and Web The basics of Internet, World Wide Web, Web , Home , Web",
+      "hours": null,
+      "topics": [
+        "site",
+        "Static",
+        "Dynamic and Active web",
+        "Overview of Protocols \u2013 Simple Mail Transfer Protocol",
+        "Gopher",
+        "Telnet",
+        "Emails",
+        "TFTP",
+        "Simple Network Management Protocol",
+        "Hyper Text Transfer Protocol",
+        "Client-server computing concepts"
+      ],
+      "raw_text": "site, Static, Dynamic and Active web , Overview of Protocols \u2013 Simple Mail Transfer Protocol, Gopher, Telnet, Emails, TFTP, Simple Network Management Protocol, Hyper Text Transfer Protocol, Client-server computing concepts."
+    },
+    {
+      "unit_number": 2,
+      "title": "Web Client and Web Server, Web Browser, Browsers e.g., Netscape Navigator, Internet Explorer",
+      "hours": null,
+      "topics": [
+        "Mozilla Firefox",
+        "ClientSide Scripting Languages- VB Script and JavaScript",
+        "Active X control and Plug-ins",
+        "Web Server Architecture, Image maps, CGI"
+      ],
+      "raw_text": "Mozilla Firefox, ClientSide Scripting Languages- VB Script and JavaScript, Active X control and Plug-ins; Web Server Architecture, Image maps, CGI."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to HTML Introduction to HTML, Essential Tags, Tags and Attributes, Text Styles and",
+      "hours": null,
+      "topics": [
+        "Text Arrangements",
+        "Text",
+        "Effects",
+        "Exposure to Various Tags (DIV, MARQUEE, NOBR, DFN, HR, LISTING, Comment, IMG)",
+        "Color and Background of Web Pages",
+        "Lists and their Types",
+        "Attributes of Image Tag",
+        "Hypertext",
+        "Hyperlink and Hypermedia",
+        "Links",
+        "Anchors and URLs",
+        "Links to External Documents",
+        "Different Section of a and Graphics",
+        "Footnote and eMailing",
+        "Creating Table",
+        "Frame",
+        "Form and Style Sheet"
+      ],
+      "raw_text": "Text Arrangements, Text, Effects, Exposure to Various Tags (DIV, MARQUEE, NOBR, DFN, HR, LISTING, Comment, IMG), Color and Background of Web Pages, Lists and their Types, Attributes of Image Tag, Hypertext, Hyperlink and Hypermedia, Links, Anchors and URLs, Links to External Documents, Different Section of a and Graphics, Footnote and eMailing, Creating Table, Frame, Form and Style Sheet."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to CSS: Introduction to CSS, Block and Inline Elements, Inline Styles, using internal",
+      "hours": null,
+      "topics": [
+        "and external CSS",
+        "How CSS rules cascade",
+        "inheritance",
+        "CSS3 Basics: CSS selectors",
+        "Layout and Positioning : Layout: layout with float",
+        "fixed width layout",
+        "liquid layout",
+        "layout grids",
+        "images: controlling size of images in CSS",
+        "gradients",
+        "Media Queries"
+      ],
+      "raw_text": "and external CSS, How CSS rules cascade, inheritance, CSS3 Basics: CSS selectors, Layout and Positioning : Layout: layout with float, fixed width layout, liquid layout, layout grids, images: controlling size of images in CSS, gradients, Media Queries."
+    },
+    {
+      "unit_number": 5,
+      "title": "JavaScript Objects, Methods, Events and Functions, Tags, Operators, Data Types, Literals and Type",
+      "hours": null,
+      "topics": [
+        "Casting in JavaScript, Programming Constructs, Array and Dialogue Boxes",
+        "DOM Introduction",
+        "DOM Methods",
+        "DOM Document",
+        "DOM Events",
+        "JavaScript Window Screen",
+        "JavaScript Window Location",
+        "JavaScript Window Navigator",
+        "JavaScript Popup Boxes"
+      ],
+      "raw_text": "Casting in JavaScript, Programming Constructs, Array and Dialogue Boxes. DOM Introduction, DOM Methods, DOM Document, DOM Events, JavaScript Window Screen, JavaScript Window Location, JavaScript Window Navigator, JavaScript Popup Boxes"
+    }
+  ],
+  "scheme_year": 2030,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

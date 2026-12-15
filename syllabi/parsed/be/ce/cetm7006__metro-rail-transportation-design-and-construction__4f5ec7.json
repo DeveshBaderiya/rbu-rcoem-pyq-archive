@@ -1,0 +1,78 @@
+{
+  "course_slug": "metro-rail-transportation-design-and-construction",
+  "course_code": "CETM7006",
+  "course_name": "Metro Rail Transportation Design and Construction",
+  "source_file": "RCOEM-B.Tech-NEP-4-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to MRTS and Metro Rail Systems",
+      "hours": null,
+      "topics": [
+        "Urban transportation problems",
+        "Mass Rapid Transit Systems (MRTS) \u2013 Types and characteristics",
+        "Role of metro rail in sustainable urban development",
+        "Case studies of Indian metro systems"
+      ],
+      "raw_text": "\u25cf Urban transportation problems \u25cf Mass Rapid Transit Systems (MRTS) \u2013 Types and characteristics \u25cf Role of metro rail in sustainable urban development \u25cf Case studies of Indian metro systems"
+    },
+    {
+      "unit_number": 2,
+      "title": "Planning of Metro Rail Systems",
+      "hours": null,
+      "topics": [
+        "Urban transport planning principles",
+        "Demand forecasting techniques",
+        "Route alignment and corridor selection",
+        "Transit-Oriented Development (TOD) concepts",
+        "Integration with other transport modes"
+      ],
+      "raw_text": "\u25cf Urban transport planning principles \u25cf Demand forecasting techniques \u25cf Route alignment and corridor selection \u25cf Transit-Oriented Development (TOD) concepts \u25cf Integration with other transport modes"
+    },
+    {
+      "unit_number": 3,
+      "title": "Design Components of Metro Rail",
+      "hours": null,
+      "topics": [
+        "Track structure (ballasted and ballastless track)",
+        "Rolling stock basics",
+        "Station planning and design",
+        "Signaling and control systems",
+        "Power supply and electrification"
+      ],
+      "raw_text": "\u25cf Track structure (ballasted and ballastless track) \u25cf Rolling stock basics \u25cf Station planning and design \u25cf Signaling and control systems \u25cf Power supply and electrification"
+    },
+    {
+      "unit_number": 4,
+      "title": "Construction of Metro Rail Systems",
+      "hours": null,
+      "topics": [
+        "Construction methodologies (elevated, at-grade, underground)",
+        "Tunneling methods: \u25cb Tunnel Boring Machine \u25cb New Austrian Tunneling Method",
+        "Cut-and-cover construction",
+        "Pre-excavation and ground support systems"
+      ],
+      "raw_text": "\u25cf Construction methodologies (elevated, at-grade, underground) \u25cf Tunneling methods: \u25cb Tunnel Boring Machine \u25cb New Austrian Tunneling Method \u25cf Cut-and-cover construction \u25cf Pre-excavation and ground support systems"
+    },
+    {
+      "unit_number": 5,
+      "title": "Instrumentation, Monitoring & Safety",
+      "hours": null,
+      "topics": [
+        "Tunnel instrumentation systems",
+        "Ground movement monitoring",
+        "Risk assessment and safety practices",
+        "Quality control in metro construction",
+        "Environmental and social impacts"
+      ],
+      "raw_text": "\u25cf Tunnel instrumentation systems \u25cf Ground movement monitoring \u25cf Risk assessment and safety practices \u25cf Quality control in metro construction \u25cf Environmental and social impacts"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

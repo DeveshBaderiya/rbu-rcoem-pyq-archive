@@ -1,0 +1,98 @@
+{
+  "course_slug": "python-programming",
+  "course_code": "26EE01TP0103-1",
+  "course_name": "Python Programming",
+  "source_file": "ECS-Scheme-and-Syllabus_RBU_2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Python Programming",
+      "hours": 8,
+      "topics": [
+        "Python Fundamentals",
+        "Python Basics Variables and Data Types",
+        "Operators and Expressions",
+        "Input and Output Operations",
+        "Control Statements: Conditional Statements (if, elif, else)",
+        "Switch-Case (if-elif-else)",
+        "Loops (For, While, For loops)"
+      ],
+      "raw_text": "Python Fundamentals, Python Basics Variables and Data Types, Operators and Expressions, Input and Output Operations, Control Statements: Conditional Statements (if, elif, else), Switch-Case (if-elif-else), Loops (For, While, For loops)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Object-Oriented Programming (OOP) in Python",
+      "hours": 9,
+      "topics": [
+        "OOP Principles: lasses and Objects",
+        "Inheritance and Polymorphism",
+        "Encapsulation and Abstraction Advanced OOP Concepts: Constructors and Destructors",
+        "Method Overloading and Overriding",
+        "Class Variables and Instance Variables"
+      ],
+      "raw_text": "OOP Principles: lasses and Objects, Inheritance and Polymorphism, Encapsulation and Abstraction Advanced OOP Concepts: Constructors and Destructors, Method Overloading and Overriding, Class Variables and Instance Variables"
+    },
+    {
+      "unit_number": 3,
+      "title": "Error Handling, Exception Handling and Libraries",
+      "hours": 9,
+      "topics": [
+        "Exception Handling: Common Built-in Exceptions",
+        "Handling Exceptions with try and except",
+        "Custom Exceptions",
+        "File Handling (I/O)",
+        "Regular Expressions: Introduction to Regular Expressions",
+        "Pattern Matching and Text Processing",
+        "Regular Expressions",
+        "Modules and Libraries: Creating and Using Modules",
+        "Third-party Libraries and Packages"
+      ],
+      "raw_text": "Exception Handling: Common Built-in Exceptions, Handling Exceptions with try and except, Custom Exceptions, File Handling (I/O), Regular Expressions: Introduction to Regular Expressions, Pattern Matching and Text Processing, Regular Expressions, Modules and Libraries: Creating and Using Modules, Third-party Libraries and Packages"
+    },
+    {
+      "unit_number": 4,
+      "title": "Graphical User Interfaces (GUI) and Web Programming",
+      "hours": 9,
+      "topics": [
+        "GUI Development: Introduction to GUI Programming",
+        "Widgets and Event Handling",
+        "Creating Widgets (Buttons, Labels)",
+        "Handling User Events (Clicks, Input)",
+        "Web Programming with CGI: Introduction to CGI",
+        "CGI in Web Development",
+        "Handling HTTP Requests",
+        "Building Interactive Web Applications",
+        "Implementing Data Processing"
+      ],
+      "raw_text": "GUI Development: Introduction to GUI Programming, Widgets and Event Handling, Creating Widgets (Buttons, Labels), Handling User Events (Clicks, Input), Web Programming with CGI: Introduction to CGI, CGI in Web Development, Handling HTTP Requests, Building Interactive Web Applications, Implementing Data Processing"
+    },
+    {
+      "unit_number": 5,
+      "title": "Python Applications",
+      "hours": 10,
+      "topics": [
+        "Networking and Serialization",
+        "Networking Basics in Python",
+        "Networking Protocols",
+        "Creating Client and Server Sockets",
+        "Socket Programming",
+        "Serialization (JSON and Pickle)",
+        "Data Processing and Analysis: Introduction to NumPy and Pandas",
+        "Data Manipulation with NumPy",
+        "Array Operations and Manipulation",
+        "Data Analysis with Pandas",
+        "Database Applications",
+        "SQL Queries and Database Operations",
+        "Building Database-driven Applications"
+      ],
+      "raw_text": "Networking and Serialization, Networking Basics in Python, Networking Protocols, Creating Client and Server Sockets, Socket Programming, Serialization (JSON and Pickle), Data Processing and Analysis: Introduction to NumPy and Pandas, Data Manipulation with NumPy, Array Operations and Manipulation, Data Analysis with Pandas, Database Applications, SQL Queries and Database Operations, Building Database-driven Applications"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

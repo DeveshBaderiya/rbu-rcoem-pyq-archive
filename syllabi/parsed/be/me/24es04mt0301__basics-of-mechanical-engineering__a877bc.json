@@ -1,0 +1,79 @@
+{
+  "course_slug": "basics-of-mechanical-engineering",
+  "course_code": "24ES04MT0301",
+  "course_name": "Basics of Mechanical Engineering",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Thermodynamics and Heat Engines",
+      "hours": null,
+      "topics": [
+        "Basic Concepts: System, Boundary, Properties, State, Process, Cycle",
+        "Zeroth, First and Second Laws of Thermodynamics",
+        "Types of Heat Engines and Efficiencies",
+        "Concept of Entropy (Introductory)",
+        "Working of Carnot and Rankine Cycles"
+      ],
+      "raw_text": "09 Hrs. \u2022 Basic Concepts: System, Boundary, Properties, State, Process, Cycle \u2022 Zeroth, First and Second Laws of Thermodynamics \u2022 Types of Heat Engines and Efficiencies \u2022 Concept of Entropy (Introductory) \u2022 Working of Carnot and Rankine Cycles"
+    },
+    {
+      "unit_number": 2,
+      "title": "Internal Combustion (IC) Engines and Power Plants",
+      "hours": null,
+      "topics": [
+        "IC Engines: Classification",
+        "Components",
+        "Working of 2-Stroke and 4-Stroke Petrol and Diesel Engines",
+        "Performance Parameters",
+        "Overview of Power Plants: Thermal, Hydro, Nuclear, and Solar",
+        "Introduction to Renewable Energy Sources"
+      ],
+      "raw_text": "09 Hrs. \u2022 IC Engines: Classification, Components, Working of 2-Stroke and 4-Stroke Petrol and Diesel Engines \u2022 Performance Parameters \u2022 Overview of Power Plants: Thermal, Hydro, Nuclear, and Solar \u2022 Introduction to Renewable Energy Sources"
+    },
+    {
+      "unit_number": 3,
+      "title": "Refrigeration and Air Conditioning",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2024-25 138 of 151",
+        "Basic Concepts of Refrigeration",
+        "Working Principle of Vapour Compression and Vapour Absorption Systems",
+        "Air Conditioning: Summer and Winter AC Systems",
+        "Applications in Domestic and Industrial Sectors"
+      ],
+      "raw_text": "09 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 138 of 151 \u2022 Basic Concepts of Refrigeration \u2022 Working Principle of Vapour Compression and Vapour Absorption Systems \u2022 Air Conditioning: Summer and Winter AC Systems \u2022 Applications in Domestic and Industrial Sectors"
+    },
+    {
+      "unit_number": 4,
+      "title": "Engineering Materials and Manufacturing Processes",
+      "hours": null,
+      "topics": [
+        "Classification of Materials: Metals, Polymers, Ceramics, Composites",
+        "Properties: Mechanical, Thermal, Electrical",
+        "Manufacturing Processes: Casting, Forging, Welding, Machining, 3D Printing",
+        "Introduction to CNC and Automation in Manufacturing"
+      ],
+      "raw_text": "09 Hrs. \u2022 Classification of Materials: Metals, Polymers, Ceramics, Composites \u2022 Properties: Mechanical, Thermal, Electrical \u2022 Manufacturing Processes: Casting, Forging, Welding, Machining, 3D Printing \u2022 Introduction to CNC and Automation in Manufacturing"
+    },
+    {
+      "unit_number": 5,
+      "title": "Mechanical Systems and Power Transmission",
+      "hours": null,
+      "topics": [
+        "Mechanisms: Slider Crank, Four-Bar, Cam-Follower (Basic Types)",
+        "Power Transmission: Belts, Chains, Gears, Couplings",
+        "Basic Concepts of Bearings and Clutches",
+        "Introduction to Pumps and Compressors"
+      ],
+      "raw_text": "09 Hrs. \u2022 Mechanisms: Slider Crank, Four-Bar, Cam-Follower (Basic Types) \u2022 Power Transmission: Belts, Chains, Gears, Couplings \u2022 Basic Concepts of Bearings and Clutches \u2022 Introduction to Pumps and Compressors"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

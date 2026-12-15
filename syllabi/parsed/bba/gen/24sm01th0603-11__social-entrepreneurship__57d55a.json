@@ -1,0 +1,65 @@
+{
+  "course_slug": "social-entrepreneurship",
+  "course_code": "24SM01TH0603-11",
+  "course_name": "Social Entrepreneurship",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Social Entrepreneurship: Features of Social entrepreneurship, Difference",
+      "hours": null,
+      "topics": [
+        "between social and Business entrepreneurship",
+        "Difference between social entrepreneurship and activism",
+        "relationship of social enterprises to other companies",
+        "government agencies",
+        "and markets"
+      ],
+      "raw_text": "between social and Business entrepreneurship. Difference between social entrepreneurship and activism; relationship of social enterprises to other companies, government agencies, and markets."
+    },
+    {
+      "unit_number": 2,
+      "title": "Legal setup: legal setup for \u2018Not for Profit\u2019 organization and \u2018For Profit\u2019 social enterprise",
+      "hours": null,
+      "topics": [
+        "Forms of Organization"
+      ],
+      "raw_text": "Forms of Organization."
+    },
+    {
+      "unit_number": 3,
+      "title": "Social innovation and entrepreneurship in India: Education, Agriculture, Healthcare",
+      "hours": null,
+      "topics": [
+        "Renewable Energy, Manufacturing, and Skill Development"
+      ],
+      "raw_text": "Renewable Energy, Manufacturing, and Skill Development."
+    },
+    {
+      "unit_number": 4,
+      "title": "Challenges: Financial constraints: Funding, Incubation and Micro Financing. Social",
+      "hours": null,
+      "topics": [
+        "challenges"
+      ],
+      "raw_text": "challenges."
+    },
+    {
+      "unit_number": 5,
+      "title": "Wealth Creation: Economic value, social innovation and sustainability. Case studies",
+      "hours": null,
+      "topics": [
+        "Wealth Creation: Economic value, social innovation and sustainability",
+        "Case studies"
+      ],
+      "raw_text": ""
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

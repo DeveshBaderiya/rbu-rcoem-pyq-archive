@@ -1,0 +1,71 @@
+{
+  "course_slug": "construction-materials-and-technology",
+  "course_code": "24ES01TH0404",
+  "course_name": "Construction Materials and Technology",
+  "source_file": "Civil_Track_Civil-Engineering-for-Sustainable-Development-1.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic Building Materials I",
+      "hours": null,
+      "topics": [
+        "Aggregate: Classification",
+        "Physical and mechanical properties",
+        "Bricks and Masonry Blocks: Types",
+        "properties and field and laboratory tests to evaluate quality Lime: classification",
+        "properties Cement: types",
+        "Portland cement: fly ash: properties and use in manufacturing of bricks and cement"
+      ],
+      "raw_text": "Aggregate: Classification, Physical and mechanical properties, Bricks and Masonry Blocks: Types, properties and field and laboratory tests to evaluate quality Lime: classification, properties Cement: types, Portland cement: fly ash: properties and use in manufacturing of bricks and cement."
+    },
+    {
+      "unit_number": 2,
+      "title": "Mortar: Types and tests on mortars",
+      "hours": null,
+      "topics": [
+        "Concrete: Production",
+        "mix proportions and grades of concrete",
+        "fresh",
+        "mechanical and durability properties of concrete",
+        "factors affecting properties of concrete",
+        "tests on concrete"
+      ],
+      "raw_text": "Concrete: Production, mix proportions and grades of concrete, fresh, mechanical and durability properties of concrete, factors affecting properties of concrete, tests on concrete,"
+    },
+    {
+      "unit_number": 3,
+      "title": "Basic Building Materials II",
+      "hours": null,
+      "topics": [
+        "Building stone: classifications, properties and structural requirements",
+        "Wood and Wood products: introduction to wood products- veneers",
+        "plywoods",
+        "Metals: Steel: Important properties and uses of Iron (Cast iron, wroght iron and steel)",
+        "Important tests on steel rebar",
+        "Glass: types and uses"
+      ],
+      "raw_text": "Building stone: classifications, properties and structural requirements; Wood and Wood products: introduction to wood products- veneers, plywoods, Metals: Steel: Important properties and uses of Iron (Cast iron, wroght iron and steel), Important tests on steel rebar, Glass: types and uses,"
+    },
+    {
+      "unit_number": 4,
+      "title": "[ other Materials]",
+      "hours": null,
+      "topics": [
+        "paint: types",
+        "distemper",
+        "varnish",
+        "Adhesive: Types",
+        "Bitumen: types",
+        "properties and tests"
+      ],
+      "raw_text": "paint: types, distemper, varnish, Adhesive: Types, Bitumen: types, properties and tests."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250705,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

@@ -1,0 +1,36 @@
+{
+  "course_slug": "english-for-professional-communication-lab",
+  "course_code": "HUP1002",
+  "course_name": "English for Professional Communication Lab",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Computer Assisted + Activity Based Language Learning",
+      "hours": null,
+      "topics": [
+        "Practical 1: Everyday Situations: Conversations and Dialogues \u2013 Speaking Skills Practical 2: Pronunciation",
+        "Intonation",
+        "Stress",
+        "and Rhythm Practical 3: Everyday Situations: Conversations and Dialogues \u2013 Listening Skills Activity Based Language"
+      ],
+      "raw_text": "Practical 1: Everyday Situations: Conversations and Dialogues \u2013 Speaking Skills Practical 2: Pronunciation, Intonation, Stress, and Rhythm Practical 3: Everyday Situations: Conversations and Dialogues \u2013 Listening Skills Activity Based Language"
+    },
+    {
+      "unit_number": 2,
+      "title": "Learning",
+      "hours": null,
+      "topics": [
+        "Practical 4: Presentation Skills: Orientation & Mock Session Practical 5: Presentation Skills: Practice Practical 6: Group Discussions: Orientation & Mock Session Practical 7: Group Discussions: Practice Practical 8: Personal Interviews: Orientation & Mock Session Practical 9: Personal Interviews: Practice"
+      ],
+      "raw_text": "Practical 4: Presentation Skills: Orientation & Mock Session Practical 5: Presentation Skills: Practice Practical 6: Group Discussions: Orientation & Mock Session Practical 7: Group Discussions: Practice Practical 8: Personal Interviews: Orientation & Mock Session Practical 9: Personal Interviews: Practice"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

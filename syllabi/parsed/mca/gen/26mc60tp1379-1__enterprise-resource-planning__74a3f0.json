@@ -1,0 +1,99 @@
+{
+  "course_slug": "enterprise-resource-planning",
+  "course_code": "26MC60TP1379-1",
+  "course_name": "Enterprise Resource Planning",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to ERP",
+      "hours": null,
+      "topics": [
+        "Introduction to Enterprise Resource Planning (ERP)",
+        "evolution from MRP to MRP II to ERP",
+        "need and benefits of ERP systems",
+        "characteristics and advantages of ERP",
+        "ERP architecture including client-server and three-tier architecture",
+        "Business Process Reengineering (BPR)",
+        "comparison of ERP with traditional systems"
+      ],
+      "raw_text": "Introduction to Enterprise Resource Planning (ERP), evolution from MRP to MRP II to ERP, need and benefits of ERP systems, characteristics and advantages of ERP, ERP architecture including client-server and three-tier architecture, Business Process Reengineering (BPR), comparison of ERP with traditional systems"
+    },
+    {
+      "unit_number": 2,
+      "title": "ERP Modules and Functional Areas",
+      "hours": null,
+      "topics": [
+        "Core ERP modules including Finance and Accounting",
+        "Human Resource Management",
+        "Manufacturing/Production",
+        "Sales and Distribution",
+        "Materials Management",
+        "Supply Chain Management",
+        "integration of Customer Relationship Management (CRM) and Supplier Relationship Management (SRM)",
+        "data warehousing and data mining in ERP",
+        "inter-module integration and data flow 44"
+      ],
+      "raw_text": "Core ERP modules including Finance and Accounting, Human Resource Management, Manufacturing/Production, Sales and Distribution, Materials Management, Supply Chain Management, integration of Customer Relationship Management (CRM) and Supplier Relationship Management (SRM), data warehousing and data mining in ERP, inter-module integration and data flow 44"
+    },
+    {
+      "unit_number": 3,
+      "title": "ERP System Design and Architecture",
+      "hours": null,
+      "topics": [
+        "ERP system design principles",
+        "ERP life cycle",
+        "System Development Life Cycle (SDLC) for ERP",
+        "customization versus standardization",
+        "ERP selection criteria",
+        "ERP architecture models",
+        "overview of ERP vendors such as SAP",
+        "Oracle",
+        "Microsoft",
+        "cloud ERP versus on-premise ERP"
+      ],
+      "raw_text": "ERP system design principles, ERP life cycle, System Development Life Cycle (SDLC) for ERP, customization versus standardization, ERP selection criteria, ERP architecture models, overview of ERP vendors such as SAP, Oracle, Microsoft, cloud ERP versus on-premise ERP"
+    },
+    {
+      "unit_number": 4,
+      "title": "ERP Implementation Lifecycle",
+      "hours": null,
+      "topics": [
+        "ERP implementation phases including pre-implementation",
+        "implementation and post- implementation",
+        "ERP project planning and management",
+        "change management and user training",
+        "success and failure factors in ERP implementation",
+        "risk management in ERP projects",
+        "case studies of ERP implementation"
+      ],
+      "raw_text": "ERP implementation phases including pre-implementation, implementation and post- implementation, ERP project planning and management, change management and user training, success and failure factors in ERP implementation, risk management in ERP projects, case studies of ERP implementation"
+    },
+    {
+      "unit_number": 5,
+      "title": "ERP Extensions, Trends and Applications",
+      "hours": null,
+      "topics": [
+        "ERP integration with e-commerce",
+        "Supply Chain Management (SCM)",
+        "Customer Relationship Management (CRM)",
+        "Business Intelligence (BI)",
+        "ERP security and ethical issues",
+        "emerging trends including cloud ERP",
+        "mobile ERP",
+        "artificial intelligence in ERP",
+        "blockchain in ERP",
+        "industry applications and case studies in manufacturing",
+        "banking and healthcare"
+      ],
+      "raw_text": "ERP integration with e-commerce, Supply Chain Management (SCM), Customer Relationship Management (CRM), Business Intelligence (BI), ERP security and ethical issues, emerging trends including cloud ERP, mobile ERP, artificial intelligence in ERP, blockchain in ERP, industry applications and case studies in manufacturing, banking and healthcare"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

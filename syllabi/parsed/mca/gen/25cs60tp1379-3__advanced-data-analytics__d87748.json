@@ -1,0 +1,87 @@
+{
+  "course_slug": "advanced-data-analytics",
+  "course_code": "25CS60TP1379-3",
+  "course_name": "Advanced Data Analytics",
+  "source_file": "MCAAIML-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Non-Traditional Data Formats",
+      "hours": null,
+      "topics": [
+        "\ue12c Difference between structured",
+        "semi-structured",
+        "and unstructured data \ue12c Importance of non-traditional data in modern analytics \ue12c Data sources: web data",
+        "logs",
+        "social media",
+        "IoT",
+        "documents",
+        "images",
+        "text \ue12c Data storage formats: JSON",
+        "XML",
+        "YAML",
+        "HTML"
+      ],
+      "raw_text": "\ue12c Difference between structured, semi-structured, and unstructured data \ue12c Importance of non-traditional data in modern analytics \ue12c Data sources: web data, logs, social media, IoT, documents, images, text \ue12c Data storage formats: JSON, XML, YAML, HTML, logs, documents"
+    },
+    {
+      "unit_number": 2,
+      "title": "Semi-Structured Data Processing & Analysis",
+      "hours": null,
+      "topics": [
+        "\ue12c Characteristics of semi-structured data \ue12c Working with JSON",
+        "XML",
+        "and YAML files \ue12c Data extraction from REST APIs \ue12c Transforming semi-structured data into tabular formats \ue12c Tools: Python (json, xml.etree, pandas)",
+        "MongoDB basics \ue12c Hands-on: API data",
+        "server logs",
+        "metadata files"
+      ],
+      "raw_text": "\ue12c Characteristics of semi-structured data \ue12c Working with JSON, XML, and YAML files \ue12c Data extraction from REST APIs \ue12c Transforming semi-structured data into tabular formats \ue12c Tools: Python (json, xml.etree, pandas), MongoDB basics \ue12c Hands-on: API data, server logs, metadata files"
+    },
+    {
+      "unit_number": 3,
+      "title": "Unstructured Text Data Analysis (NLP Basics)",
+      "hours": null,
+      "topics": [
+        "\ue12c Text acquisition: scraping",
+        "documents",
+        "social media",
+        "chat logs \ue12c Text preprocessing: tokenization",
+        "stop words",
+        "stemming",
+        "lemmatization \ue12c Bag-of-Words",
+        "TF-IDF",
+        "word embeddings (intro) \ue12c Sentiment analysis basics \ue12c Hands-on: Text classification",
+        "sentiment scoring"
+      ],
+      "raw_text": "\ue12c Text acquisition: scraping, documents, social media, chat logs \ue12c Text preprocessing: tokenization, stop words, stemming, lemmatization \ue12c Bag-of-Words, TF-IDF, word embeddings (intro) \ue12c Sentiment analysis basics \ue12c Hands-on: Text classification, sentiment scoring"
+    },
+    {
+      "unit_number": 4,
+      "title": "Unstructured Image & Multimedia Data",
+      "hours": null,
+      "topics": [
+        "\ue12c Introduction to image data characteristics \ue12c Image preprocessing (resize, grayscale, noise removal) \ue12c Feature extraction basics (edges, color histograms) \ue12c Intro to deep learning for images (CNN basics, no math) \ue12c Multimedia data: audio/video structure overview \ue12c Hands-on: Simple image analysis tasks"
+      ],
+      "raw_text": "\ue12c Introduction to image data characteristics \ue12c Image preprocessing (resize, grayscale, noise removal) \ue12c Feature extraction basics (edges, color histograms) \ue12c Intro to deep learning for images (CNN basics, no math) \ue12c Multimedia data: audio/video structure overview \ue12c Hands-on: Simple image analysis tasks"
+    },
+    {
+      "unit_number": 5,
+      "title": "Tools, Applications, and Real-World Analytics Project",
+      "hours": null,
+      "topics": [
+        "\ue12c Hadoop & Spark for semi/unstructured data (conceptual) \ue12c NoSQL ecosystems (MongoDB, ElasticSearch, HBase) \ue12c Use cases: recommender systems",
+        "social media analysis",
+        "IoT analytics \ue12c Mini Capstone Project: o Acquire semi-structured/unstructured data o Clean + parse o Analyze + model o Visualize + report findings"
+      ],
+      "raw_text": "\ue12c Hadoop & Spark for semi/unstructured data (conceptual) \ue12c NoSQL ecosystems (MongoDB, ElasticSearch, HBase) \ue12c Use cases: recommender systems, social media analysis, IoT analytics \ue12c Mini Capstone Project: o Acquire semi-structured/unstructured data o Clean + parse o Analyze + model o Visualize + report findings"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

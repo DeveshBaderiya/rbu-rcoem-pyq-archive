@@ -1,0 +1,62 @@
+{
+  "course_slug": "decision-support-system-with-spreadsheet",
+  "course_code": "24SM01TH0602-13",
+  "course_name": "Decision Support System with Spreadsheet",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Decision Support Systems: Fundamentals of DSS, Components and types",
+      "hours": null,
+      "topics": [
+        "of DSS, Spreadsheet as a DSS tool, Basic to advanced spreadsheet functions"
+      ],
+      "raw_text": "of DSS, Spreadsheet as a DSS tool, Basic to advanced spreadsheet functions"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Analysis and Modelling: Data organization and preparation, Summarizing the data",
+      "hours": null,
+      "topics": [
+        "Pivot Tables and Data Analysis",
+        "Statistical analysis using spreadsheets",
+        "Scenario and sensitivity analysis"
+      ],
+      "raw_text": "Pivot Tables and Data Analysis, Statistical analysis using spreadsheets, Scenario and sensitivity analysis"
+    },
+    {
+      "unit_number": 3,
+      "title": "Optimization and Decision Models: Linear programming using Solver, Transportation and",
+      "hours": null,
+      "topics": [
+        "assignment problems, Resource allocation models, Goal programming"
+      ],
+      "raw_text": "assignment problems, Resource allocation models, Goal programming"
+    },
+    {
+      "unit_number": 4,
+      "title": "Risk Analysis and Simulation: Probability distributions, Monte Carlo simulation, Risk",
+      "hours": null,
+      "topics": [
+        "analysis tools"
+      ],
+      "raw_text": "analysis tools"
+    },
+    {
+      "unit_number": 5,
+      "title": "Business Intelligence and Reporting: Data visualization techniques, Interactive",
+      "hours": null,
+      "topics": [
+        "dashboards, Report automation"
+      ],
+      "raw_text": "dashboards, Report automation"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

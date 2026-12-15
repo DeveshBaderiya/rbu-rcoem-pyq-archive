@@ -1,0 +1,31 @@
+{
+  "course_slug": "fundamentals-of-programming-lab",
+  "course_code": "24CS18PR0101",
+  "course_name": "Fundamentals of Programming Lab",
+  "source_file": "BCA-2024-2028.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical",
+      "hours": null,
+      "topics": [
+        "Program to demonstrate the use of different data types 2",
+        "Program to demonstrate the use of decision control statement 3",
+        "Program to demonstrate the use of Loops 4",
+        "Program to demonstrate the use of functions and Recursion 5",
+        "Program to demonstrate the use of Arrays 6",
+        "Program to demonstrate the use of pointers 7",
+        "Program to demonstrate the use of Structures 8",
+        "Program to demonstrate the use of File Handling"
+      ],
+      "raw_text": "1. Program to demonstrate the use of different data types 2. Program to demonstrate the use of decision control statement 3. Program to demonstrate the use of Loops 4. Program to demonstrate the use of functions and Recursion 5. Program to demonstrate the use of Arrays 6. Program to demonstrate the use of pointers 7. Program to demonstrate the use of Structures 8. Program to demonstrate the use of File Handling"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

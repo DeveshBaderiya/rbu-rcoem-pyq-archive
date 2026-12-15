@@ -1,0 +1,77 @@
+{
+  "course_slug": "machine-drawing-and-cad",
+  "course_code": "26ES04TP0202",
+  "course_name": "Machine Drawing and CAD",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Drawing Standards & Conventional Representation",
+      "hours": 4,
+      "topics": [
+        "Indian Drawing Standards (SP-46)",
+        "Conventional representation of standard elements: Bolts",
+        "Nuts",
+        "Washers",
+        "Rivets",
+        "Gears",
+        "and Springs",
+        "Representation of Welding and Piping symbols"
+      ],
+      "raw_text": "\u25cf Indian Drawing Standards (SP-46). \u25cf Conventional representation of standard elements: Bolts, Nuts, Washers, Rivets, Gears, and Springs. \u25cf Representation of Welding and Piping symbols."
+    },
+    {
+      "unit_number": 2,
+      "title": "Limits, Fits, and Tolerances (GATE Focus)",
+      "hours": 5,
+      "topics": [
+        "Terminology, Types, and Applications of fits (Clearance, Transition, Interference)",
+        "Dimensional and Geometrical Tolerances",
+        "Calculations of basic fundamental deviations and tolerance zones for simple case"
+      ],
+      "raw_text": "\u25cf Terminology, Types, and Applications of fits (Clearance, Transition, Interference). \u25cf Dimensional and Geometrical Tolerances. \u25cf Calculations of basic fundamental deviations and tolerance zones for simple case."
+    },
+    {
+      "unit_number": 3,
+      "title": "Assembly and Production Drawing Principles",
+      "hours": 5,
+      "topics": [
+        "Principles of dismantling and assembly",
+        "study of standard subassemblies of 2 parts",
+        "Preparation of Full Assembly drawings and Production drawings for 2-3 parts",
+        "Preparation of Bill of Materials (BOM) and part list nomenclature"
+      ],
+      "raw_text": "\u25cf Principles of dismantling and assembly; study of standard subassemblies of 2 parts. \u25cf Preparation of Full Assembly drawings and Production drawings for 2-3 parts. \u25cf Preparation of Bill of Materials (BOM) and part list nomenclature."
+    },
+    {
+      "unit_number": 4,
+      "title": "Goemetric modeling of a simple machine component (5 Hours Theory + 12 Hours",
+      "hours": null,
+      "topics": [
+        "Lab",
+        "Sketcher: Sketch entities and constraints (geometric and dimensional)",
+        "Part Modeling: Extrude, Revolve, Sweep,Fillet and Chamfer",
+        "Mass properties and material assignment"
+      ],
+      "raw_text": "Lab) \u25cf Sketcher: Sketch entities and constraints (geometric and dimensional). \u25cf Part Modeling: Extrude, Revolve, Sweep,Fillet and Chamfer. \u25cf Mass properties and material assignment."
+    },
+    {
+      "unit_number": 5,
+      "title": "Parts Assembly & Detailing (5 Hours Theory + 12 Hours Lab)",
+      "hours": null,
+      "topics": [
+        "Assembly Modeling: Mates (Standard, Advanced, and Mechanical)",
+        "Generating 2D views from 3D models: Sectional views, Auxiliary views, and Detailing",
+        "Preparation for Industry linked certification: Practice on part modeling and assembly clusters"
+      ],
+      "raw_text": "\u25cf Assembly Modeling: Mates (Standard, Advanced, and Mechanical). \u25cf Generating 2D views from 3D models: Sectional views, Auxiliary views, and Detailing. \u25cf Preparation for Industry linked certification: Practice on part modeling and assembly clusters."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

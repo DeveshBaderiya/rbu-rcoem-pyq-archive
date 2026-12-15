@@ -1,0 +1,98 @@
+{
+  "course_slug": "deep-learning-i",
+  "course_code": "24CS04TH0602",
+  "course_name": "Deep Learning-I",
+  "source_file": "RBU-CSE-DSA-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic of Deep Learning",
+      "hours": null,
+      "topics": [
+        "History of Deep Learning",
+        "McCulloch Pitts Neuron",
+        "Thresholding Logic",
+        "Perceptron",
+        "Perceptron Learning Algorithm and Convergence",
+        "Multilayer Perceptrons (MLPs)",
+        "Representation Power of MLPs",
+        "Sigmoid Neurons",
+        "Feed forward Neural Networks"
+      ],
+      "raw_text": "History of Deep Learning, McCulloch Pitts Neuron, Thresholding Logic, Perceptron, Perceptron Learning Algorithm and Convergence, Multilayer Perceptrons (MLPs), Representation Power of MLPs, Sigmoid Neurons, Feed forward Neural Networks"
+    },
+    {
+      "unit_number": 2,
+      "title": "Feedforward Neural Network : Representation, Training, and Global",
+      "hours": null,
+      "topics": [
+        "Optimization Representation Power of Feed forward Neural Networks",
+        "Training of feed forward neural network",
+        "Gradient Descent",
+        "Gradient Descent (GD)",
+        "Momentum Based GD",
+        "Nesterov Accelerated GD",
+        "Stochastic GD",
+        "AdaGrad",
+        "RMSProp",
+        "Adam"
+      ],
+      "raw_text": "Optimization Representation Power of Feed forward Neural Networks, Training of feed forward neural network, Gradient Descent, Gradient Descent (GD), Momentum Based GD, Nesterov Accelerated GD, Stochastic GD, AdaGrad, RMSProp, Adam"
+    },
+    {
+      "unit_number": 3,
+      "title": "Foundations of Neural Network Stability and Generalization",
+      "hours": null,
+      "topics": [
+        "Activation Function and Initialization Methods: Sigmoid",
+        "Tanh",
+        "Relu",
+        "Xavier and He initialization",
+        "Regularization: Bias and variance",
+        "Overfitting",
+        "Hyperparameters tuning",
+        "L1 and L2 regularization",
+        "Data Augmentation and early stopping",
+        "Parameter sharing and tying"
+      ],
+      "raw_text": "Activation Function and Initialization Methods: Sigmoid, Tanh, Relu, Xavier and He initialization, Regularization: Bias and variance, Overfitting, Hyperparameters tuning, L1 and L2 regularization, Data Augmentation and early stopping, Parameter sharing and tying"
+    },
+    {
+      "unit_number": 4,
+      "title": "Convolution Neural Network (CNN)",
+      "hours": null,
+      "topics": [
+        "Convolutional Neural Networks",
+        "1D convolution network",
+        "2D convolution network Visualizing Convolutional Neural Networks",
+        "Guided Backpropagation",
+        "Region Based CNN and Variants of CNN : LeNet, AlexNet, VGGNet, GoogLeNet, ResNet"
+      ],
+      "raw_text": "Convolutional Neural Networks, 1D convolution network, 2D convolution network Visualizing Convolutional Neural Networks, Guided Backpropagation. Region Based CNN and Variants of CNN : LeNet, AlexNet, VGGNet, GoogLeNet, ResNet."
+    },
+    {
+      "unit_number": 5,
+      "title": "Recurrent Neural Network (RNN)",
+      "hours": null,
+      "topics": [
+        "Recurrent Neural Networks",
+        "Backpropagation through Time (BPTT)",
+        "Vanishing and Exploding Gradients",
+        "Gated Recurrent Units (GRUs)",
+        "Long Short-Term Memory (LSTM) Cells",
+        "Encoder Decoder Models",
+        "Introduction to transformers",
+        "Attention Mechanism",
+        "ConvRNNs"
+      ],
+      "raw_text": "Recurrent Neural Networks, Backpropagation through Time (BPTT), Vanishing and Exploding Gradients, Gated Recurrent Units (GRUs), Long Short-Term Memory (LSTM) Cells, Encoder Decoder Models, Introduction to transformers, Attention Mechanism, ConvRNNs."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

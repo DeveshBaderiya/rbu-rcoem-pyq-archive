@@ -1,0 +1,42 @@
+{
+  "course_slug": "instrumentation",
+  "course_code": "CETM81-1",
+  "course_name": "Instrumentation",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Measurement",
+      "hours": null,
+      "topics": [
+        "Fundamentals of Measurement",
+        "Sensing and Instrumentation covering definition of measurement and instrumentation",
+        "physical variables",
+        "common types of sensors",
+        "Sensor Installation and Operation",
+        "Differentiate between types of sensors and their modes of operation and measurement",
+        "Study of various transducers & Principle of their working",
+        "displacement velocity acceleration",
+        "Stress-strain measurement",
+        "strain gauges static and dynamics strain measurement",
+        "Calculation of stresses from measurement of strain",
+        "deflections etc",
+        "Non-destructive testing of concrete / steel / ultrasonic techniques",
+        "use of UPV",
+        "rebound hammer",
+        "rebar locator",
+        "cover meter",
+        "etc Introduction and use of digital hydraulic measurement devices Introduction to instruments used in traffic Engineering",
+        "Introduction to instruments used in Geotechnical Engineering Introduction to instruments used in Environmental Engineering"
+      ],
+      "raw_text": "Fundamentals of Measurement, Sensing and Instrumentation covering definition of measurement and instrumentation, physical variables, common types of sensors. Sensor Installation and Operation, Differentiate between types of sensors and their modes of operation and measurement. Study of various transducers & Principle of their working, displacement velocity acceleration. Stress-strain measurement, strain gauges static and dynamics strain measurement, Calculation of stresses from measurement of strain, deflections etc. Non-destructive testing of concrete / steel / ultrasonic techniques, use of UPV, rebound hammer, rebar locator, cover meter, etc Introduction and use of digital hydraulic measurement devices Introduction to instruments used in traffic Engineering. Introduction to instruments used in Geotechnical Engineering Introduction to instruments used in Environmental Engineering"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

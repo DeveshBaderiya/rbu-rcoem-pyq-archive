@@ -1,0 +1,90 @@
+{
+  "course_slug": "optimization-for-data-science",
+  "course_code": "CDT8002-2",
+  "course_name": "Optimization for Data Science",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Optimization",
+      "hours": null,
+      "topics": [
+        "Introduction to Optimization in Data Science",
+        "Types of Optimization Problems (Linear, Non-linear, Convex, Non-convex)",
+        "Mathematical Preliminaries: Vectors",
+        "Matrices",
+        "Norms",
+        "Convex Sets and Convex Functions",
+        "Local vs Global Optima",
+        "Applications in Data Science"
+      ],
+      "raw_text": "Introduction to Optimization in Data Science, Types of Optimization Problems (Linear, Non-linear, Convex, Non-convex), Mathematical Preliminaries: Vectors, Matrices, Norms, Convex Sets and Convex Functions, Local vs Global Optima, Applications in Data Science"
+    },
+    {
+      "unit_number": 2,
+      "title": "Linear and Constrained Optimization",
+      "hours": null,
+      "topics": [
+        "Linear Programming (LP) formulation",
+        "Graphical Method and Simplex Method",
+        "Duality Theory",
+        "Constrained Optimization Problems",
+        "Lagrange Multipliers",
+        "Karush-Kuhn-Tucker (KKT) Conditions"
+      ],
+      "raw_text": "Linear Programming (LP) formulation, Graphical Method and Simplex Method, Duality Theory, Constrained Optimization Problems, Lagrange Multipliers, Karush-Kuhn-Tucker (KKT) Conditions"
+    },
+    {
+      "unit_number": 3,
+      "title": "Gradient-Based Optimization Methods",
+      "hours": null,
+      "topics": [
+        "Gradient Descent (Batch, Stochastic, Mini-batch)",
+        "Convergence Analysis",
+        "Learning Rate and Step Size Selection",
+        "Advanced Gradient Methods: Momentum ,Nesterov Accelerated Gradient",
+        "AdaGrad",
+        "RMSProp",
+        "Adam",
+        "Applications in Machine Learning (Regression, Neural Networks)"
+      ],
+      "raw_text": "Gradient Descent (Batch, Stochastic, Mini-batch), Convergence Analysis, Learning Rate and Step Size Selection, Advanced Gradient Methods: Momentum ,Nesterov Accelerated Gradient, AdaGrad, RMSProp, Adam, Applications in Machine Learning (Regression, Neural Networks)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Advanced Optimization Techniques",
+      "hours": null,
+      "topics": [
+        "Second Order Methods (Newton\u2019s Method, Quasi-Newton)",
+        "Hessian Matrix and its role",
+        "Coordinate Descent",
+        "Proximal Gradient Methods",
+        "Regularization Techniques (L1, L2, Elastic Net)",
+        "Optimization for Sparse Models"
+      ],
+      "raw_text": "Second Order Methods (Newton\u2019s Method, Quasi-Newton), Hessian Matrix and its role, Coordinate Descent, Proximal Gradient Methods, Regularization Techniques (L1, L2, Elastic Net), Optimization for Sparse Models."
+    },
+    {
+      "unit_number": 5,
+      "title": "Optimization in Modern Data Science",
+      "hours": null,
+      "topics": [
+        "Optimization in Deep Learning",
+        "Hyperparameter Optimization (Grid Search, Random Search, Bayesian Optimization)",
+        "Distributed Optimization (Parallel and Large-scale systems)",
+        "Convex Optimization Libraries (CVXOPT, SciPy)",
+        "Case Studies: Logistic Regression Optimization",
+        "SVM Optimization",
+        "Neural Network Training"
+      ],
+      "raw_text": "Optimization in Deep Learning, Hyperparameter Optimization (Grid Search, Random Search, Bayesian Optimization), Distributed Optimization (Parallel and Large-scale systems), Convex Optimization Libraries (CVXOPT, SciPy), Case Studies: Logistic Regression Optimization, SVM Optimization, Neural Network Training."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

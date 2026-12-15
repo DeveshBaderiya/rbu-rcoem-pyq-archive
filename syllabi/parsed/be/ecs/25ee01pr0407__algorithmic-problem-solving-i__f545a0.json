@@ -1,0 +1,102 @@
+{
+  "course_slug": "algorithmic-problem-solving-i",
+  "course_code": "25EE01PR0407",
+  "course_name": "Algorithmic Problem Solving -I",
+  "source_file": "RBU_ECS_2025_26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "to Problem Solving & Complexity Basics of algorithms",
+        "flowcharts",
+        "pseudocode",
+        "introduction to online judges",
+        "time & space complexity (Big O, \u03a9, \u0398)",
+        "basic I/O optimization HackerRank \u2013 \u201cSolve Me First\u201d",
+        "\u201cTime Conversion\u201d LeetCode \u2013 \u201cTwo Sum\u201d"
+      ],
+      "raw_text": "to Problem Solving & Complexity Basics of algorithms, flowcharts, pseudocode, introduction to online judges, time & space complexity (Big O, \u03a9, \u0398), basic I/O optimization HackerRank \u2013 \u201cSolve Me First\u201d, \u201cTime Conversion\u201d LeetCode \u2013 \u201cTwo Sum\u201d"
+    },
+    {
+      "unit_number": 2,
+      "title": "Arrays &",
+      "hours": null,
+      "topics": [
+        "Strings (Foundation) 1D & 2D arrays",
+        "basic string manipulation",
+        "prefix sum",
+        "basic sliding window HackerEarth \u2013 Basic Array Problems LeetCode \u2013 \u201cValid Palindrome\u201d",
+        "\u201cBest Time to Buy and Sell Stock\u201d"
+      ],
+      "raw_text": "Strings (Foundation) 1D & 2D arrays, basic string manipulation, prefix sum, basic sliding window HackerEarth \u2013 Basic Array Problems LeetCode \u2013 \u201cValid Palindrome\u201d, \u201cBest Time to Buy and Sell Stock\u201d"
+    },
+    {
+      "unit_number": 3,
+      "title": "Recursion",
+      "hours": null,
+      "topics": [
+        "Basics Recursion fundamentals",
+        "factorial",
+        "Fibonacci",
+        "recursion tree",
+        "simple problems HackerRank \u2013 Recursion Challenges LeetCode \u2013 \u201cClimbing Stairs\u201d"
+      ],
+      "raw_text": "Basics Recursion fundamentals, factorial, Fibonacci, recursion tree, simple problems HackerRank \u2013 Recursion Challenges LeetCode \u2013 \u201cClimbing Stairs\u201d"
+    },
+    {
+      "unit_number": 4,
+      "title": "Searching &",
+      "hours": null,
+      "topics": [
+        "Sorting (Basic) Linear search",
+        "binary search",
+        "bubble sort",
+        "selection sort",
+        "insertion sort HackerRank \u2013 \u201cBinary Search\u201d LeetCode \u2013 \u201cSearch Insert Position\u201d"
+      ],
+      "raw_text": "Sorting (Basic) Linear search, binary search, bubble sort, selection sort, insertion sort HackerRank \u2013 \u201cBinary Search\u201d LeetCode \u2013 \u201cSearch Insert Position\u201d"
+    },
+    {
+      "unit_number": 5,
+      "title": "Basic Data",
+      "hours": null,
+      "topics": [
+        "Structures Stack (basic operations)",
+        "Queue",
+        "simple Linked List (insertion, deletion) HackerRank \u2013 Stack & Queue Problems LeetCode \u2013 \u201cImplement Stack using Queues\u201d"
+      ],
+      "raw_text": "Structures Stack (basic operations), Queue, simple Linked List (insertion, deletion) HackerRank \u2013 Stack & Queue Problems LeetCode \u2013 \u201cImplement Stack using Queues\u201d"
+    },
+    {
+      "unit_number": 6,
+      "title": "Problem",
+      "hours": null,
+      "topics": [
+        "Solving Techniques Brute force approach",
+        "basic optimization",
+        "pattern-based problems HackerRank \u2013 Easy Problem Solving"
+      ],
+      "raw_text": "Solving Techniques Brute force approach, basic optimization, pattern-based problems HackerRank \u2013 Easy Problem Solving"
+    },
+    {
+      "unit_number": 7,
+      "title": "Practice for",
+      "hours": null,
+      "topics": [
+        "Placements (Level 1) Easy-level coding problems",
+        "debugging techniques",
+        "code efficiency basics LeetCode \u2013 Easy Problems Set Module-wise Coding Practice Framework for Problem Solving Module Topics Problems to Solve (Outcome) Platform Choice (Level-wise) Platform + Problem Count + Difficulty"
+      ],
+      "raw_text": "Placements (Level 1) Easy-level coding problems, debugging techniques, code efficiency basics LeetCode \u2013 Easy Problems Set Module-wise Coding Practice Framework for Problem Solving Module Topics Problems to Solve (Outcome) Platform Choice (Level-wise) Platform + Problem Count + Difficulty"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

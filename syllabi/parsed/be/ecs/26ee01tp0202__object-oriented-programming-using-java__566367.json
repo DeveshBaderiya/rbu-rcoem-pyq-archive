@@ -1,0 +1,102 @@
+{
+  "course_slug": "object-oriented-programming-using-java",
+  "course_code": "26EE01TP0202",
+  "course_name": "Object Oriented Programming using JAVA",
+  "source_file": "ECS-Scheme-and-Syllabus_RBU_2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Features of Object-Oriented Programming languages",
+      "hours": 8,
+      "topics": [
+        "Features of Object-Oriented Programming languages",
+        "Abstraction",
+        "Encapsulation",
+        "Inheritance",
+        "Polymorphism and Late Binding",
+        "Concept of Class and Object",
+        "Access Control of Members of a Class",
+        "instantiating a Class",
+        "Constructors",
+        "Method Overloading and Method Overriding"
+      ],
+      "raw_text": "Features of Object-Oriented Programming languages, Abstraction, Encapsulation, Inheritance, Polymorphism and Late Binding. Concept of Class and Object, Access Control of Members of a Class, instantiating a Class, Constructors, Method Overloading and Method Overriding."
+    },
+    {
+      "unit_number": 2,
+      "title": "Concept of Inheritance",
+      "hours": 8,
+      "topics": [
+        "Concept of Inheritance",
+        "Methods of Derivation",
+        "Use of super Keyword and final Keyword in Inheritance",
+        "Run Time Polymorphism",
+        "Abstract Classes and Methods",
+        "Interface and Implementation of Interface",
+        "Creating Packages",
+        "Importing Packages",
+        "Static and Non-static Members"
+      ],
+      "raw_text": "Concept of Inheritance, Methods of Derivation, Use of super Keyword and final Keyword in Inheritance, Run Time Polymorphism, Abstract Classes and Methods, Interface and Implementation of Interface, Creating Packages, Importing Packages, Static and Non-static Members."
+    },
+    {
+      "unit_number": 3,
+      "title": "Exceptions and Types of Exceptions",
+      "hours": 7,
+      "topics": [
+        "Exceptions and Types of Exceptions",
+        "Use of try-catch Block",
+        "Handling Multiple Exceptions",
+        "Using finally",
+        "throw and throws Clauses",
+        "User Defined Exceptions",
+        "File Handling in Java",
+        "Serialization",
+        "Introduction to Lambda Expressions",
+        "Lambda Expression Block",
+        "Passing Lambda Expressions as Arguments"
+      ],
+      "raw_text": "Exceptions and Types of Exceptions, Use of try-catch Block, Handling Multiple Exceptions, Using finally, throw and throws Clauses, User Defined Exceptions, File Handling in Java, Serialization, Introduction to Lambda Expressions, Lambda Expression Block, Passing Lambda Expressions as Arguments."
+    },
+    {
+      "unit_number": 4,
+      "title": "Generics",
+      "hours": 5,
+      "topics": [
+        "Generics",
+        "Generic Class with Two Type Parameters",
+        "Bounded Generics",
+        "Collection Framework",
+        "ArrayList",
+        "LinkedList",
+        "HashSet",
+        "TreeSet",
+        "HashMap"
+      ],
+      "raw_text": "Generics, Generic Class with Two Type Parameters, Bounded Generics, Collection Framework, ArrayList, LinkedList, HashSet, TreeSet, HashMap."
+    },
+    {
+      "unit_number": 5,
+      "title": "Multithreading: Java Thread Models",
+      "hours": 7,
+      "topics": [
+        "Multithreading: Java Thread Models",
+        "Creating Thread using Runnable Interface and Extending Thread Class",
+        "Thread Priorities",
+        "Thread Synchronization",
+        "Inter Thread Communication",
+        "Introduction to Design Patterns",
+        "Need of Design Patterns",
+        "Classification of Design Patterns"
+      ],
+      "raw_text": "Multithreading: Java Thread Models, Creating Thread using Runnable Interface and Extending Thread Class, Thread Priorities, Thread Synchronization, Inter Thread Communication. Introduction to Design Patterns, Need of Design Patterns, Classification of Design Patterns."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

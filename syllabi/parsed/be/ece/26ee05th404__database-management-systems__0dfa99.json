@@ -1,0 +1,72 @@
+{
+  "course_slug": "database-management-systems",
+  "course_code": "26EE05TH404",
+  "course_name": "Database Management Systems",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview, File systems Vs DBMS, Database architectures, Data models, Levels of",
+      "hours": null,
+      "topics": [
+        "abstraction",
+        "Structures of DBMS",
+        "Relational model",
+        "Relations and Integrity constraints",
+        "Relational algebra"
+      ],
+      "raw_text": "abstraction, Structures of DBMS, Relational model, Relations and Integrity constraints, Relational algebra."
+    },
+    {
+      "unit_number": 2,
+      "title": "Overview of database design, ER model, Features of ER model, Conceptual design using ER",
+      "hours": null,
+      "topics": [
+        "model",
+        "Scheme refinement",
+        "Use of decompositions",
+        "Functional dependencies",
+        "Normalization"
+      ],
+      "raw_text": "model, Scheme refinement, Use of decompositions, Functional dependencies, Normalization,"
+    },
+    {
+      "unit_number": 3,
+      "title": "SQL query, Aggregate operators, Nested queries, Joins, Views, introduction to NoSQL",
+      "hours": null,
+      "topics": [
+        "databases such as MongoDB"
+      ],
+      "raw_text": "databases such as MongoDB."
+    },
+    {
+      "unit_number": 4,
+      "title": "Storage media, Buffer management, File organizations, Indexing, Hashing and external",
+      "hours": null,
+      "topics": [
+        "sorting"
+      ],
+      "raw_text": "sorting."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to query processing, estimating the cost, Concepts of transaction, Transactions",
+      "hours": null,
+      "topics": [
+        "and schedules",
+        "concurrency control protocols",
+        "Introduction to crash recovery",
+        "Log recovery",
+        "Check pointing. 108"
+      ],
+      "raw_text": "and schedules, concurrency control protocols, Introduction to crash recovery, Log recovery, Check pointing. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 108"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

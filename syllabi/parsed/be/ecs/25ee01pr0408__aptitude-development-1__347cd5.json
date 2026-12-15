@@ -1,0 +1,83 @@
+{
+  "course_slug": "aptitude-development-1",
+  "course_code": "25EE01PR0408",
+  "course_name": "Aptitude Development -1",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-.docx.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Section I",
+      "hours": null,
+      "topics": [
+        "Coding Decoding",
+        "Direction Sense",
+        "Blood Relations",
+        "Analogy (word, letter, number, mixed)",
+        "Ranking and Ordering",
+        "Eligibility Testing",
+        "Syllogism",
+        "Inequalities",
+        "Sitting Arrangements",
+        "Clock and Calendar",
+        "Statements & Arguments, Statements & Course of Action, Cause and Effect, Cubes and Dice",
+        "Image Analysis (mirror & water images)",
+        "Cubes and Cuboid",
+        "Error Detection",
+        "Grammar",
+        "Cloze Test",
+        "Comprehension",
+        "Double Fillers",
+        "Para jumbled sentences",
+        "One-word substitution"
+      ],
+      "raw_text": "Coding Decoding, Direction Sense, Blood Relations, Analogy (word, letter, number, mixed), Ranking and Ordering, Eligibility Testing, Syllogism, Inequalities, Sitting Arrangements, Clock and Calendar. Statements & Arguments, Statements & Course of Action, Cause and Effect, Cubes and Dice. Image Analysis (mirror & water images), Cubes and Cuboid, Error Detection, Grammar, Cloze Test, Comprehension, Double Fillers, Para jumbled sentences, One-word substitution."
+    },
+    {
+      "unit_number": 2,
+      "title": "Section II",
+      "hours": null,
+      "topics": [
+        "Divisibility Rules, Numbers, Factors and multiples, Applications of HCF and LCM",
+        "Number Systems",
+        "Linear Equations",
+        "Variation",
+        "Ages",
+        "Averages",
+        "Percentage",
+        "Ratio and Proportion",
+        "Simple Interest"
+      ],
+      "raw_text": "Divisibility Rules, Numbers, Factors and multiples, Applications of HCF and LCM. Number Systems, Linear Equations, Variation, Ages, Averages, Percentage, Ratio and Proportion. Simple Interest,"
+    },
+    {
+      "unit_number": 3,
+      "title": "Compound",
+      "hours": null,
+      "topics": [
+        "Interest, Mensuration",
+        "Time & Work",
+        "Pipes and Cisterns",
+        "Boats and Streams",
+        "Partnerships",
+        "Problems on Trains",
+        "working with different efficiencies",
+        "Work equivalence",
+        "Division of wages",
+        "Relative Speed",
+        "Problems based on Races",
+        "Percentages as Fractions and Decimals",
+        "Fundamental Counting principle",
+        "Basics of Permutation and Combination",
+        "Probability"
+      ],
+      "raw_text": "Interest, Mensuration. Time & Work, Pipes and Cisterns, Boats and Streams, Partnerships, Problems on Trains, working with different efficiencies, Work equivalence, Division of wages, Relative Speed, Problems based on Races. Percentages as Fractions and Decimals, Fundamental Counting principle, Basics of Permutation and Combination, Probability."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20261203,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

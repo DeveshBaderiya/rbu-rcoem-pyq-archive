@@ -1,0 +1,71 @@
+{
+  "course_slug": "iot-privacy-and-security-03-00-00",
+  "course_code": "26EE01TH0505-1",
+  "course_name": "IoT Privacy and Security 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO IOT PRIVACY AND SECURITY",
+      "hours": null,
+      "topics": [
+        "0 Need for security and privacy in IoT",
+        "basic concept of IoT security architecture",
+        "overview of security requirements: confidentiality",
+        "integrity and availability"
+      ],
+      "raw_text": "0 Need for security and privacy in IoT, basic concept of IoT security architecture, overview of security requirements: confidentiality, integrity and availability."
+    },
+    {
+      "unit_number": 2,
+      "title": "SECURITY THREATS AND VULNERABILITIES",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of classification of IoT security threats",
+        "overview of common vulnerabilities in IoT devices and networks",
+        "case studies of IoT security breaches"
+      ],
+      "raw_text": "0 Basic concept of classification of IoT security threats, overview of common vulnerabilities in IoT devices and networks, case studies of IoT security breaches."
+    },
+    {
+      "unit_number": 3,
+      "title": "CRYPTOGRAPHIC TECHNIQUES FOR IOT",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of symmetric and asymmetric cryptography",
+        "overview of lightweight cryptography for IoT devices",
+        "basic concept of hashing and digital signatures"
+      ],
+      "raw_text": "0 Basic concept of symmetric and asymmetric cryptography, overview of lightweight cryptography for IoT devices, basic concept of hashing and digital signatures."
+    },
+    {
+      "unit_number": 4,
+      "title": "AUTHENTICATION AND ACCESS CONTROL",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of authentication mechanisms for IoT devices",
+        "overview of access control models",
+        "basic concept of secure device provisioning"
+      ],
+      "raw_text": "0 Basic concept of authentication mechanisms for IoT devices, overview of access control models, basic concept of secure device provisioning."
+    },
+    {
+      "unit_number": 5,
+      "title": "PRIVACY-PRESERVING TECHNIQUES AND STANDARDS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of privacy-preserving techniques for IoT data",
+        "overview of IoT security standards and regulatory frameworks",
+        "data protection considerations for environmental IoT applications"
+      ],
+      "raw_text": "0 Basic concept of privacy-preserving techniques for IoT data, overview of IoT security standards and regulatory frameworks, data protection considerations for environmental IoT applications."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,118 @@
+{
+  "course_slug": "chip-verification-using-system-verilog",
+  "course_code": "24EE01TH0505-1",
+  "course_name": "Chip Verification Using System Verilog",
+  "source_file": "RBU_ECS_2025_26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Verification Planning and SV Essentials",
+      "hours": null,
+      "topics": [
+        "Verification vs",
+        "Validation, The Verification Lifecycle, Verification Planning, Defining Features vs",
+        "Test Cases, SystemVerilog Data Types, Logic vs",
+        "Bit, Interfaces, Modports, Program Blocks vs",
+        "Modules, Avoiding Race Conditions, Tasks and Functions for Verification"
+      ],
+      "raw_text": "Verification vs. Validation, The Verification Lifecycle, Verification Planning, Defining Features vs. Test Cases, SystemVerilog Data Types, Logic vs. Bit, Interfaces, Modports, Program Blocks vs. Modules, Avoiding Race Conditions, Tasks and Functions for Verification."
+    },
+    {
+      "unit_number": 2,
+      "title": "Verifying Combinational Logic & Data Integrity",
+      "hours": null,
+      "topics": [
+        "Directed vs",
+        "Random Testing",
+        "Reference (Golden) Models",
+        "Self-checking Testbench Architecture",
+        "Scoreboard Logic",
+        "Verifying 32-bit ALUs",
+        "Priority Encoders",
+        "Barrel Shifters",
+        "Data Comparison logic",
+        "Predictor Functions",
+        "Error Injection techniques"
+      ],
+      "raw_text": "Directed vs. Random Testing, Reference (Golden) Models, Self-checking Testbench Architecture, Scoreboard Logic, Verifying 32-bit ALUs, Priority Encoders, Barrel Shifters, Data Comparison logic, Predictor Functions, Error Injection techniques."
+    },
+    {
+      "unit_number": 3,
+      "title": "Verifying Sequential Logic & Assertions",
+      "hours": null,
+      "topics": [
+        "Timing-accurate Stimulus",
+        "Clocking Blocks",
+        "Input/Output Skews",
+        "Synchronous and Asynchronous Reset Verification",
+        "FIFO Depth/Overflow/Underflow Testing",
+        "FSM State Transition Verification",
+        "Introduction to SystemVerilog Assertions (SVA)",
+        "Immediate vs",
+        "Concurrent Assertions, Temporal Logic for Timing Checks"
+      ],
+      "raw_text": "Timing-accurate Stimulus, Clocking Blocks, Input/Output Skews, Synchronous and Asynchronous Reset Verification, FIFO Depth/Overflow/Underflow Testing, FSM State Transition Verification, Introduction to SystemVerilog Assertions (SVA), Immediate vs. Concurrent Assertions, Temporal Logic for Timing Checks."
+    },
+    {
+      "unit_number": 4,
+      "title": "Transaction-Level Modeling & Randomization",
+      "hours": null,
+      "topics": [
+        "Object-Oriented Programming (OOP) for Verification",
+        "Transactions and Data Packets",
+        "Class- based Testbench Components",
+        "Dynamic Arrays and Queues",
+        "Constrained Randomization",
+        "rand vs. randc",
+        "Weighted Constraints",
+        "Conditional Constraints (if-else, implication)",
+        "Handling Corner Cases"
+      ],
+      "raw_text": "Object-Oriented Programming (OOP) for Verification, Transactions and Data Packets, Class- based Testbench Components, Dynamic Arrays and Queues, Constrained Randomization, rand vs. randc, Weighted Constraints, Conditional Constraints (if-else, implication), Handling Corner Cases."
+    },
+    {
+      "unit_number": 5,
+      "title": "Protocol Verification & Coverage Sign-off",
+      "hours": null,
+      "topics": [
+        "Verification of Bus Protocols (UART, SPI, AMBA-APB)",
+        "Master and Slave Bus Functional Models (BFMs)",
+        "Transaction-level checking",
+        "Functional Coverage",
+        "Covergroups",
+        "Coverpoints",
+        "Cross-coverage",
+        "Binning",
+        "Code Coverage (Statement, Branch, Toggle)",
+        "Coverage-driven Verification (CDV)",
+        "Defining Verification Sign-off Criteria",
+        "Determining \"When is Verification Done?\""
+      ],
+      "raw_text": "Verification of Bus Protocols (UART, SPI, AMBA-APB), Master and Slave Bus Functional Models (BFMs), Transaction-level checking, Functional Coverage, Covergroups, Coverpoints, Cross-coverage, Binning, Code Coverage (Statement, Branch, Toggle), Coverage-driven Verification (CDV), Defining Verification Sign-off Criteria, Determining \"When is Verification Done?\""
+    },
+    {
+      "unit_number": 6,
+      "title": "AI-Augmented System Verification (MIPS Case Study)",
+      "hours": null,
+      "topics": [
+        "Layered Testbench Architecture for MIPS",
+        "Verifying Pipeline Hazards and Memory Coherency",
+        "AI-driven Stimulus Generation",
+        "Using LLMs for Assertion (SVA) Synthesis",
+        "Machine Learning for Coverage Closure (Intelligent steering)",
+        "AI-based Bug Localization and Failure Triage",
+        "Pattern Recognition in Regression results",
+        "Introduction to Autonomous Verification Agents",
+        "The Future of AI in Chip Validation"
+      ],
+      "raw_text": "Layered Testbench Architecture for MIPS, Verifying Pipeline Hazards and Memory Coherency, AI-driven Stimulus Generation, Using LLMs for Assertion (SVA) Synthesis, Machine Learning for Coverage Closure (Intelligent steering), AI-based Bug Localization and Failure Triage, Pattern Recognition in Regression results, Introduction to Autonomous Verification Agents, The Future of AI in Chip Validation."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

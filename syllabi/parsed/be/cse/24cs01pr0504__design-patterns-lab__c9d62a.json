@@ -1,0 +1,87 @@
+{
+  "course_slug": "design-patterns-lab",
+  "course_code": "24CS01PR0504",
+  "course_name": "Design Patterns Lab",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Design Principles and UML Modeling",
+      "hours": null,
+      "topics": [
+        "Identification of code smells"
+      ],
+      "raw_text": "\u2022 Identification of code smells \u2022"
+    },
+    {
+      "unit_number": 2,
+      "title": "Refactoring tightly coupled code",
+      "hours": null,
+      "topics": [
+        "Application of SOLID principles"
+      ],
+      "raw_text": "\u2022 Application of SOLID principles \u2022"
+    },
+    {
+      "unit_number": 3,
+      "title": "UML class diagrams for design patterns",
+      "hours": null,
+      "topics": [
+        "Reverse engineering code to UML"
+      ],
+      "raw_text": "\u2022 Reverse engineering code to UML"
+    },
+    {
+      "unit_number": 4,
+      "title": "Implementation of Creational Patterns",
+      "hours": null,
+      "topics": [
+        "Factory Method"
+      ],
+      "raw_text": "\u2022 Factory Method \u2022"
+    },
+    {
+      "unit_number": 5,
+      "title": "Abstract Factory",
+      "hours": null,
+      "topics": [
+        "Builder"
+      ],
+      "raw_text": "\u2022 Builder \u2022"
+    },
+    {
+      "unit_number": 6,
+      "title": "Prototype",
+      "hours": null,
+      "topics": [
+        "Singleton"
+      ],
+      "raw_text": "\u2022 Singleton \u2022"
+    },
+    {
+      "unit_number": 7,
+      "title": "Implementation of Structural Patterns",
+      "hours": null,
+      "topics": [
+        "Adapter"
+      ],
+      "raw_text": "\u2022 Adapter \u2022"
+    },
+    {
+      "unit_number": 8,
+      "title": "Bridge",
+      "hours": null,
+      "topics": [
+        "Composite"
+      ],
+      "raw_text": "\u2022 Composite \u2022"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

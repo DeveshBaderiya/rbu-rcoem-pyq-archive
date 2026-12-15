@@ -1,0 +1,98 @@
+{
+  "course_slug": "human-computer-interaction-pe-v",
+  "course_code": "CAT8001-1",
+  "course_name": "Human Computer Interaction (PE-V)",
+  "source_file": "RBU-CSE-AIML-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Importance of user Interface - definition, importance of good design",
+      "hours": null,
+      "topics": [
+        "Benefits of good design",
+        "A brief history of Screen design",
+        "The graphical user interface - popularity of graphics",
+        "the concept of direct manipulation",
+        "graphical system",
+        "Characteristics",
+        "Web user - Interface popularity",
+        "characteristics- Principles of user interface"
+      ],
+      "raw_text": "Benefits of good design. A brief history of Screen design, The graphical user interface - popularity of graphics, the concept of direct manipulation, graphical system, Characteristics, Web user - Interface popularity, characteristics- Principles of user interface."
+    },
+    {
+      "unit_number": 2,
+      "title": "Foundations - Human reasoning and psychology for design of interactive systems",
+      "hours": null,
+      "topics": [
+        "Human interaction speeds",
+        "and understanding business junctions",
+        "experience and engagement",
+        "Computers - Controls",
+        "sensors",
+        "display devices",
+        "virtual reality devices",
+        "printing",
+        "scanning",
+        "etc",
+        "Models of interaction with computers",
+        "Interaction styles - 2D and 3D",
+        "Paradigms for interaction"
+      ],
+      "raw_text": "Human interaction speeds, and understanding business junctions, experience and engagement. Computers - Controls, sensors, display devices, virtual reality devices, printing, scanning, etc. Models of interaction with computers, Interaction styles - 2D and 3D, Paradigms for interaction."
+    },
+    {
+      "unit_number": 3,
+      "title": "Screen Designing- Design goals, Screen planning and purpose, organizing screen",
+      "hours": null,
+      "topics": [
+        "elements",
+        "ordering of screen data and content",
+        "screen navigation and flow",
+        "visually pleasing composition",
+        "amount of information",
+        "focus and emphasis",
+        "HCI - Software Lifecycle, Iterative design and prototyping, Heuristics, HCI patterns"
+      ],
+      "raw_text": "elements, ordering of screen data and content, screen navigation and flow, visually pleasing composition, amount of information, focus and emphasis. HCI - Software Lifecycle, Iterative design and prototyping, Heuristics, HCI patterns."
+    },
+    {
+      "unit_number": 4,
+      "title": "Implementation: Windows - Navigation schemes, selection of window, selection of",
+      "hours": null,
+      "topics": [
+        "devices based and screen-based controls",
+        "Components - text and messages, Icons, Multimedia, Colors",
+        "Multi-modal interactive system, Universal designs- design to fit diversity"
+      ],
+      "raw_text": "devices based and screen-based controls. Components - text and messages, Icons, Multimedia, Colors. Multi-modal interactive system, Universal designs- design to fit diversity."
+    },
+    {
+      "unit_number": 5,
+      "title": "Evaluation: Goals- Usability, functionality, acceptability, Types Expert Analysis",
+      "hours": null,
+      "topics": [
+        "analytic, review based and model-based methods",
+        "User Participation, Experimental, Observational and Query methods",
+        "User Support: Issues to handle Presentation",
+        "Implementation",
+        "Requirements",
+        "Features and Styles",
+        "Command based",
+        "Context sensitive",
+        "help",
+        "documentation",
+        "wizards and assistants",
+        "Ubiquitous computing: virtual reality, augmented reality, Tools and techniques"
+      ],
+      "raw_text": "analytic, review based and model-based methods. User Participation, Experimental, Observational and Query methods. User Support: Issues to handle Presentation, Implementation, Requirements, Features and Styles, Command based, Context sensitive, help, documentation, wizards and assistants. Ubiquitous computing: virtual reality, augmented reality, Tools and techniques."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260729,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

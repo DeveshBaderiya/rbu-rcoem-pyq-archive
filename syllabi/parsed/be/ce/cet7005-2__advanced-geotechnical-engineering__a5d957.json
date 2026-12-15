@@ -1,0 +1,85 @@
+{
+  "course_slug": "advanced-geotechnical-engineering",
+  "course_code": "CET7005-2",
+  "course_name": "Advanced Geotechnical Engineering",
+  "source_file": "RCOEM-B.Tech-NEP-4-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "\u00b7         General Concepts",
+      "hours": null,
+      "topics": [
+        "\u00b7 General Concepts: Soil Structure",
+        "Consistency of Cohesive Soils",
+        "plasticity",
+        "Clay Activity",
+        "Atterberg Limits",
+        "USCS and AASHTO Soil Classification. \u00b7 Stresses in Soils: Geostatic and External Stresses in Soils",
+        "Pore Water Pressure Concept",
+        "Boussinesq and Westergaard Relationships for External Stress",
+        "Calculations",
+        "Effect of Ground Water Table. \u00b7 Shear Strength of Soils: Stress Path",
+        "Mohr Circle",
+        "Mohr-Coulomb Failure Criteria",
+        "Shear Strength in the Laboratory (Direct Shear Test, Triaxial Compression Test, CU, UU and CD tests)",
+        "Skempton's Pore Water Pressure Parameters",
+        "Shear Strength in the Field (Vane Shear, CPT, SPT, PMT, CBR) \u00b7 Settlement Analysis of Soils: Consolidation Theory",
+        "Immediate Settlement in Granular Soils",
+        "Primary consolidation",
+        "Secondary Compression",
+        "Time Rate of Settlement"
+      ],
+      "raw_text": "\u00b7 General Concepts: Soil Structure, Consistency of Cohesive Soils, plasticity, Clay Activity, Atterberg Limits, USCS and AASHTO Soil Classification. \u00b7 Stresses in Soils: Geostatic and External Stresses in Soils, Pore Water Pressure Concept, Boussinesq and Westergaard Relationships for External Stress. Calculations, Effect of Ground Water Table. \u00b7 Shear Strength of Soils: Stress Path, Mohr Circle, Mohr-Coulomb Failure Criteria, Shear Strength in the Laboratory (Direct Shear Test, Triaxial Compression Test, CU, UU and CD tests), Skempton's Pore Water Pressure Parameters, Shear Strength in the Field (Vane Shear, CPT, SPT, PMT, CBR) \u00b7 Settlement Analysis of Soils: Consolidation Theory, Immediate Settlement in Granular Soils, Primary consolidation, Secondary Compression, Time Rate of Settlement,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Methods",
+      "hours": null,
+      "topics": [
+        "for Accelerating"
+      ],
+      "raw_text": "for Accelerating"
+    },
+    {
+      "unit_number": 3,
+      "title": "Consolidation",
+      "hours": null,
+      "topics": [
+        "Settlements",
+        "Pre- compression. \u00b7 Design of Foundations: Introduction",
+        "general principles",
+        "strip and pad foundations",
+        "building on shrinkable soil",
+        "building on fill",
+        "raft foundation \u2013 variable soil and make up gound",
+        "pile foundation \u2013 choice",
+        "types",
+        "construction problems. \u00b7 Introduction to Unsaturated Soil Mechanics: Types of problems",
+        "typical profiles of unsaturated",
+        "tropical and residual soil",
+        "expansive and collapsing type of soils",
+        "Origin and formation",
+        "identification and classification of expansive and collapsing soils",
+        "Contractile skin. \u00b7 Collapse and Heave: Collapse potential and swell potential",
+        "importance and their determination by different laboratory methods",
+        "Heave prediction based on Oedometer tests",
+        "suction tests and empirical procedures",
+        "heave and collapse settlement. \u00b7 Technical Forensic Investigation: Collection of data",
+        "proble characterization",
+        "development of failure hypotheses",
+        "a realistic backanalysis",
+        "field observations and performance monitoring",
+        "modelling of failure hypothesis and quality control of formal and technical aspects of the work",
+        "Numerical Problems"
+      ],
+      "raw_text": "Settlements, Pre- compression. \u00b7 Design of Foundations: Introduction, general principles, strip and pad foundations, building on shrinkable soil, building on fill, raft foundation \u2013 variable soil and make up gound, pile foundation \u2013 choice, types; construction problems. \u00b7 Introduction to Unsaturated Soil Mechanics: Types of problems, typical profiles of unsaturated, tropical and residual soil, expansive and collapsing type of soils. Origin and formation, identification and classification of expansive and collapsing soils, Contractile skin. \u00b7 Collapse and Heave: Collapse potential and swell potential, importance and their determination by different laboratory methods, Heave prediction based on Oedometer tests, suction tests and empirical procedures, heave and collapse settlement. \u00b7 Technical Forensic Investigation: Collection of data, proble characterization, development of failure hypotheses, a realistic backanalysis, field observations and performance monitoring, modelling of failure hypothesis and quality control of formal and technical aspects of the work. Numerical Problems."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

@@ -1,0 +1,24 @@
+{
+  "course_slug": "fundamentals-of-digital-image-and-video-processing-lab",
+  "course_code": "CAP309",
+  "course_name": "Fundamentals of Digital Image and Video Processing Lab",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Experiments based on syllabus of Fundamentals of Digital Image and Vid",
+      "hours": null,
+      "topics": [
+        "Experiments based on syllabus of Fundamentals of Digital Image and Video Processing Lab (CAP309)"
+      ],
+      "raw_text": "Experiments based on syllabus of Fundamentals of Digital Image and Video Processing Lab (CAP309)."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250107,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

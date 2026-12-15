@@ -1,0 +1,74 @@
+{
+  "course_slug": "advanced-solid-modelling-and-assembly",
+  "course_code": "24ES04HT0401",
+  "course_name": "Advanced Solid Modelling & Assembly",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Advanced 3D Modeling Techniques",
+      "hours": null,
+      "topics": [
+        "Parametric vs",
+        "Direct Modeling",
+        "Sketching constraints and best practices",
+        "Complex features: Lofts, Sweeps, Ribs, Shells"
+      ],
+      "raw_text": "09 Hrs. \u2022 Parametric vs. Direct Modeling \u2022 Sketching constraints and best practices \u2022 Complex features: Lofts, Sweeps, Ribs, Shells"
+    },
+    {
+      "unit_number": 2,
+      "title": "Surface Modeling",
+      "hours": null,
+      "topics": [
+        "Introduction to surface modeling",
+        "Creating complex surfaces (Blends, Patches)",
+        "Conversion between solid and surface models"
+      ],
+      "raw_text": "09 Hrs. \u2022 Introduction to surface modeling \u2022 Creating complex surfaces (Blends, Patches) \u2022 Conversion between solid and surface models"
+    },
+    {
+      "unit_number": 3,
+      "title": "Assembly Design",
+      "hours": null,
+      "topics": [
+        "Bottom-up vs",
+        "Top-down assembly approaches",
+        "Mating conditions (Coincident, Concentric, Gear, Cam)",
+        "Exploded views and Bill of Materials (BOM)"
+      ],
+      "raw_text": "09 Hrs. \u2022 Bottom-up vs. Top-down assembly approaches \u2022 Mating conditions (Coincident, Concentric, Gear, Cam) \u2022 Exploded views and Bill of Materials (BOM)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Motion Simulation & Analysis",
+      "hours": null,
+      "topics": [
+        "Kinematic and dynamic simulations",
+        "Interference detection and collision analysis",
+        "Force",
+        "torque",
+        "and friction applications Teaching and Evaluation Scheme Session: 2024-25 134 of 151"
+      ],
+      "raw_text": "09 Hrs. \u2022 Kinematic and dynamic simulations \u2022 Interference detection and collision analysis \u2022 Force, torque, and friction applications Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 134 of 151"
+    },
+    {
+      "unit_number": 5,
+      "title": "Integration with FEA & Prototyping",
+      "hours": null,
+      "topics": [
+        "Exporting models for Finite Element Analysis (FEA)",
+        "3D printing considerations (Supports, Overhangs)",
+        "Case studies in automotive/aerospace components"
+      ],
+      "raw_text": "09 Hrs. \u2022 Exporting models for Finite Element Analysis (FEA) \u2022 3D printing considerations (Supports, Overhangs) \u2022 Case studies in automotive/aerospace components"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

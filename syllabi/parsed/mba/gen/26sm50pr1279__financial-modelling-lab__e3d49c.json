@@ -1,0 +1,75 @@
+{
+  "course_slug": "financial-modelling-lab",
+  "course_code": "26SM50PR1279",
+  "course_name": "Financial Modelling Lab",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Finance",
+      "hours": null,
+      "topics": [
+        "Financial Statement Analysis Tools, Trend Analysis, Financial Forecasting"
+      ],
+      "raw_text": "Financial Statement Analysis Tools, Trend Analysis, Financial Forecasting"
+    },
+    {
+      "unit_number": 2,
+      "title": "Time Value of Money",
+      "hours": null,
+      "topics": [
+        "Future Value",
+        "Present Value",
+        "Annuities",
+        "PMY",
+        "NPER",
+        "RATE",
+        "Build EMI calculator and SIP planner"
+      ],
+      "raw_text": "Future Value, Present Value, Annuities, PMY, NPER, RATE, Build EMI calculator and SIP planner"
+    },
+    {
+      "unit_number": 3,
+      "title": "Cost of Capital",
+      "hours": null,
+      "topics": [
+        "Cost of equity and debt",
+        "WACC calculation",
+        "Estimating the cost of equity using CAPM",
+        "calculate the WACC of a listed company"
+      ],
+      "raw_text": "Cost of equity and debt, WACC calculation, Estimating the cost of equity using CAPM, calculate the WACC of a listed company."
+    },
+    {
+      "unit_number": 4,
+      "title": "Leverage and EBIT-EPS analysis",
+      "hours": null,
+      "topics": [
+        "Break-Even Point",
+        "Goal Seek to calculate the break-even point",
+        "Leverage analysis",
+        "EBIT-EPS under different leverage scenarios"
+      ],
+      "raw_text": "Break-Even Point, Goal Seek to calculate the break-even point, Leverage analysis, EBIT-EPS under different leverage scenarios"
+    },
+    {
+      "unit_number": 5,
+      "title": "Capital Budgeting",
+      "hours": null,
+      "topics": [
+        "Making the decision",
+        "Sensitivity and scenario analysis",
+        "Optimal Capital Budget",
+        "Monte Carlo Simulation"
+      ],
+      "raw_text": "Making the decision, Sensitivity and scenario analysis, Optimal Capital Budget, Monte Carlo Simulation"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

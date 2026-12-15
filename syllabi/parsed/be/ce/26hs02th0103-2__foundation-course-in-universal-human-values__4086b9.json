@@ -1,0 +1,49 @@
+{
+  "course_slug": "foundation-course-in-universal-human-values",
+  "course_code": "26HS02TH0103-2",
+  "course_name": "Foundation Course in Universal Human Values",
+  "source_file": "RBU-B.Tech-1-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Aspirationsandconcerns",
+      "hours": null,
+      "topics": [
+        "NeedforValueEducation:Guidelinesandcontentofvalueeducation",
+        "Exploring our aspirations and concerns: Knowing yourself",
+        "Basic human aspirationsNeed for a holistic perspective",
+        "Role of UHV",
+        "Self-Management: harmony in humanbeing"
+      ],
+      "raw_text": "NeedforValueEducation:Guidelinesandcontentofvalueeducation. Exploring our aspirations and concerns: Knowing yourself, Basic human aspirationsNeed for a holistic perspective, Role of UHV; Self-Management: harmony in humanbeing"
+    },
+    {
+      "unit_number": 2,
+      "title": "Health",
+      "hours": null,
+      "topics": [
+        "Harmony of the Self and Body, Mental and physical health",
+        "Health for family, friendsandsociety"
+      ],
+      "raw_text": "Harmony of the Self and Body, Mental and physical health; Health for family, friendsandsociety."
+    },
+    {
+      "unit_number": 3,
+      "title": "RelationshipsandSociety",
+      "hours": null,
+      "topics": [
+        "Harmonyinrelationships,Foundationalvalues:Trust,Respect,Reverenceforexcelle nce,Gratitudeandlove",
+        "harmonyinsociety",
+        "harmonywithnature"
+      ],
+      "raw_text": "Harmonyinrelationships,Foundationalvalues:Trust,Respect,Reverenceforexcelle nce,Gratitudeandlove;harmonyinsociety;harmonywithnature."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

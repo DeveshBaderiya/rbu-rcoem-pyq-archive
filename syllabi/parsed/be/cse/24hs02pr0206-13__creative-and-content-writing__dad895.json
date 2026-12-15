@@ -1,0 +1,42 @@
+{
+  "course_slug": "creative-and-content-writing",
+  "course_code": "24HS02PR0206-13",
+  "course_name": "Creative and content writing",
+  "source_file": "RBU-CSE-AIML-2024-25_2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Creative Writing",
+      "hours": null,
+      "topics": [
+        "Practical 1: Introduction to Creative and Content Writing Practical 2: Character and Story Development Practical 3: Crafting Compelling Narratives"
+      ],
+      "raw_text": "Practical 1: Introduction to Creative and Content Writing Practical 2: Character and Story Development Practical 3: Crafting Compelling Narratives"
+    },
+    {
+      "unit_number": 2,
+      "title": "Content Writing",
+      "hours": null,
+      "topics": [
+        "Practical 4: SEO and Digital Content Strategies Practical 5: Writing for Media Practical 6: Tools"
+      ],
+      "raw_text": "Practical 4: SEO and Digital Content Strategies Practical 5: Writing for Media Practical 6: Tools"
+    },
+    {
+      "unit_number": 3,
+      "title": "Content Creation",
+      "hours": null,
+      "topics": [
+        "Practical 7: Digital Storytelling Practical 8: Creative Portfolio Launch"
+      ],
+      "raw_text": "Practical 7: Digital Storytelling Practical 8: Creative Portfolio Launch"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

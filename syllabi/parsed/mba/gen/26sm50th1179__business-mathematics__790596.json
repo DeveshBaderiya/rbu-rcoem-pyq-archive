@@ -1,0 +1,68 @@
+{
+  "course_slug": "business-mathematics",
+  "course_code": "26SM50TH1179",
+  "course_name": "Business Mathematics",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Ratio Proportion and Percentage",
+      "hours": null,
+      "topics": [
+        "Ratio- Definition",
+        "Continued Ratio",
+        "Inverse Ratio",
+        "Proportion",
+        "Continued Proportion",
+        "Direct Proportion",
+        "Inverse Proportion",
+        "Percentage- Meaning and Computations of Percentages"
+      ],
+      "raw_text": "Ratio- Definition, Continued Ratio, Inverse Ratio, Proportion, Continued Proportion, Direct Proportion, Inverse Proportion, Percentage- Meaning and Computations of Percentages."
+    },
+    {
+      "unit_number": 2,
+      "title": "Profit and Loss",
+      "hours": null,
+      "topics": [
+        "Terms and Formulae",
+        "Trade discount",
+        "Cash discount",
+        "Problems involving cost price",
+        "Selling Price",
+        "Trade discount and Cash Discount"
+      ],
+      "raw_text": "Terms and Formulae, Trade discount, Cash discount, Problems involving cost price, Selling Price, Trade discount and Cash Discount."
+    },
+    {
+      "unit_number": 3,
+      "title": "Simple Interest, Compound Interest, and Depreciation",
+      "hours": null,
+      "topics": [
+        "Simple Interest",
+        "Compound interest (reducing balance & Flat Interest rate of interest)",
+        "nominal and effective rate of interest",
+        "Depreciation"
+      ],
+      "raw_text": "Simple Interest, Compound interest (reducing balance & Flat Interest rate of interest), nominal and effective rate of interest, Depreciation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Basic Probability Concepts",
+      "hours": null,
+      "topics": [
+        "Definition, types of probability, addition and multiplication rules",
+        "Conditional probability (basic)",
+        "Applications in business decision-making"
+      ],
+      "raw_text": "Definition, types of probability, addition and multiplication rules; Conditional probability (basic); Applications in business decision-making."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

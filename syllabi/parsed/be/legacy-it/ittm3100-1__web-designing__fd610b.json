@@ -1,0 +1,86 @@
+{
+  "course_slug": "web-designing",
+  "course_code": "ITTM3100-1",
+  "course_name": "Web Designing",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction, Network hardware, LAN, MAN, WAN, Network topologies: Bus, Star and Ring",
+      "hours": null,
+      "topics": [
+        "Basictools of Internet accesses: Email",
+        "FTP",
+        "WWW etc",
+        "Internet Protocol- HTTP",
+        "SNMP",
+        "Emailprotocols\u2013SMTP",
+        "POP3",
+        "IMAP",
+        "MIME HTML Programming: Tags",
+        "Special Characters",
+        "Heading",
+        "Paragraph",
+        "creation of List"
+      ],
+      "raw_text": "Basictools of Internet accesses: Email, FTP, WWW etc, Internet Protocol- HTTP, FTP, SNMP, Emailprotocols\u2013SMTP, POP3, IMAP, MIME HTML Programming: Tags, Special Characters, Heading, Paragraph, creation of List."
+    },
+    {
+      "unit_number": 2,
+      "title": "Tables in HTML: Creation of tables, Including Images in Web Pages: Image Tag, Image",
+      "hours": null,
+      "topics": [
+        "mapping,Frames in HTML, creation of Forms, Introduction to Cascading style sheet (CSS)"
+      ],
+      "raw_text": "mapping,Frames in HTML, creation of Forms, Introduction to Cascading style sheet (CSS)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introducing PHP and MySQL: History, Features, and Architecture. Learning PHP: Using",
+      "hours": null,
+      "topics": [
+        "variables,Statements, and Operators",
+        "Usingconditionalstatements"
+      ],
+      "raw_text": "variables,Statements, and Operators. Usingconditionalstatements."
+    },
+    {
+      "unit_number": 4,
+      "title": "Understanding and using different loops- for, while, do while. Understanding and using Arrays",
+      "hours": null,
+      "topics": [
+        "UsingArraysto Group Related Values"
+      ],
+      "raw_text": "UsingArraysto Group Related Values."
+    },
+    {
+      "unit_number": 5,
+      "title": "User- defined function: Defining and Invoking Functions, Using arguments and return values",
+      "hours": null,
+      "topics": [
+        "Defining global and local variables, andImporting function definitions",
+        "String and regular expression: Determining length",
+        "Comparing strings Manipulating string case",
+        "Paddingandstripingastring",
+        "Countingcharactersandwords"
+      ],
+      "raw_text": "Defining global and local variables, andImporting function definitions. String and regular expression: Determining length, Comparing strings Manipulating string case, Paddingandstripingastring. Countingcharactersandwords."
+    },
+    {
+      "unit_number": 6,
+      "title": "Using Files, Sessions, and cookies: Reading and Writing Files, Managing sessions and Using",
+      "hours": null,
+      "topics": [
+        "sessionvariables,StoringdatainCookies"
+      ],
+      "raw_text": "sessionvariables,StoringdatainCookies."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

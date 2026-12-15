@@ -1,0 +1,69 @@
+{
+  "course_slug": "control-systems",
+  "course_code": "24EE05TH0505",
+  "course_name": "Control Systems",
+  "source_file": "EC_RBU_2024-25_SchemeSyllabus_20-July-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to need for automation and automatic control, use of feedback, Board spectrum",
+      "hours": null,
+      "topics": [
+        "of system application",
+        "Transfer Functions",
+        "block diagram",
+        "signal flow graphs",
+        "analysis of parameter variation",
+        "Control system components"
+      ],
+      "raw_text": "of system application, Transfer Functions, block diagram, signal flow graphs, analysis of parameter variation, Control system components."
+    },
+    {
+      "unit_number": 2,
+      "title": "Time response of system, Types and order of system, Standard input, concept of gain and",
+      "hours": null,
+      "topics": [
+        "time constants",
+        "Steady State error",
+        "Time response specifications",
+        "approximate methods for higher order system",
+        "Introduction to controllers"
+      ],
+      "raw_text": "time constants, Steady State error, Time response specifications, approximate methods for higher order system, Introduction to controllers."
+    },
+    {
+      "unit_number": 3,
+      "title": "Stability of control systems, conditions of stability, characteristic equation, Routh's \u2013 Hurwitz",
+      "hours": null,
+      "topics": [
+        "criterion, special cases for determining relative stability"
+      ],
+      "raw_text": "criterion, special cases for determining relative stability."
+    },
+    {
+      "unit_number": 4,
+      "title": "Elementary idea of Root Locus, Stability analysis using root locus, effect of adding pole and",
+      "hours": null,
+      "topics": [
+        "zero and proximity of imaginary axis"
+      ],
+      "raw_text": "zero and proximity of imaginary axis."
+    },
+    {
+      "unit_number": 5,
+      "title": "Frequency response method of analyzing linear system, Bode plot, Polar Plot, Nyquist",
+      "hours": null,
+      "topics": [
+        "criterion, Stability and accuracy analysis from frequency response. 119"
+      ],
+      "raw_text": "criterion, Stability and accuracy analysis from frequency response. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 119"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260720,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

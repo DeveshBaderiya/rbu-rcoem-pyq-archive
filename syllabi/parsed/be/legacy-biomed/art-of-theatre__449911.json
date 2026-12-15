@@ -1,0 +1,34 @@
+{
+  "course_slug": "art-of-theatre",
+  "course_code": null,
+  "course_name": "Art of Theatre",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical 1",
+      "hours": null,
+      "topics": [
+        "Practical 1: Orientation in theatre Practical 2: Voice and Speech training Practical 3: Voice and Speech training: practice sessions Practical 4: Art of acting Practical 5: Art of acting: practice sessions Practical 6: Art of script writing Practical 7: Art of script writing: practice sessions Practical 8: Final performances References: 1",
+        "Boleslavsky, R. (2022)",
+        "Acting: The First Six Lessons (1st ed., pp. 1-92)",
+        "Delhi Open Books. 2",
+        "Shakthi, C. (2017)",
+        "No Drama Just Theatre (1st ed., pp. 1-171)",
+        "Partridge. 3",
+        "Bruder, M., Cohn, L",
+        "M., Olnek, M., Pollack, N., Previto, R., &Zigler, S. (1986)",
+        "A Practical Handbook for the Actor (1st ed.)",
+        "Vinatge Books New York"
+      ],
+      "raw_text": "Practical 1: Orientation in theatre Practical 2: Voice and Speech training Practical 3: Voice and Speech training: practice sessions Practical 4: Art of acting Practical 5: Art of acting: practice sessions Practical 6: Art of script writing Practical 7: Art of script writing: practice sessions Practical 8: Final performances References: 1. Boleslavsky, R. (2022). Acting: The First Six Lessons (1st ed., pp. 1-92). Delhi Open Books. 2. Shakthi, C. (2017). No Drama Just Theatre (1st ed., pp. 1-171). Partridge. 3. Bruder, M., Cohn, L. M., Olnek, M., Pollack, N., Previto, R., &Zigler, S. (1986). A Practical Handbook for the Actor (1st ed.). Vinatge Books New York."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

@@ -1,0 +1,38 @@
+{
+  "course_slug": "software-lab",
+  "course_code": "24CS08PR0404",
+  "course_name": "Software Lab",
+  "source_file": "RBU-CSE-CS-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Lab 1",
+      "hours": null,
+      "topics": [
+        "Lab 1: Introduction to Python & Python Basics: Overview of Python",
+        "Installation and setup",
+        "Variables",
+        "data types",
+        "and operators",
+        "Control flow: loops and conditional statements",
+        "Functions and modules Lab 2: Working with Files Lab 3: Python Libraries for Cyber Security: Introduction to key libraries (e.g., socket, requests, scapy)",
+        "Using libraries for network programming and analysis Lab 4: Web Scraping and Data Analysis Lab 5: Network Security with Python Lab 6: Web Application Security Lab 7: Cryptographic Operations Lab 8: Penetration Testing with Python Additional Contents: Network Scanning and Enumeration (Wireshark, Nmap, Zenmap, Netcat etc.)",
+        "Vulnerability Assessment (OpenVAS, Nikto, etc.)",
+        "Lynis",
+        "Threat Detection using snort",
+        "Firewalls (pfSense: Exploring pfSense for configuring network security and firewalls) and UFW (Uncomplicated Firewall)",
+        "Creating virtual environments for secure testing and practice",
+        "Web application security tools",
+        "Case Studies and Real-World"
+      ],
+      "raw_text": "Lab 1: Introduction to Python & Python Basics: Overview of Python, Installation and setup, Variables, data types, and operators, Control flow: loops and conditional statements, Functions and modules Lab 2: Working with Files Lab 3: Python Libraries for Cyber Security: Introduction to key libraries (e.g., socket, requests, scapy), Using libraries for network programming and analysis Lab 4: Web Scraping and Data Analysis Lab 5: Network Security with Python Lab 6: Web Application Security Lab 7: Cryptographic Operations Lab 8: Penetration Testing with Python Additional Contents: Network Scanning and Enumeration (Wireshark, Nmap, Zenmap, Netcat etc.), Vulnerability Assessment (OpenVAS, Nikto, etc.), Lynis, Threat Detection using snort, Firewalls (pfSense: Exploring pfSense for configuring network security and firewalls) and UFW (Uncomplicated Firewall), Creating virtual environments for secure testing and practice. Web application security tools. Case Studies and Real-World"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

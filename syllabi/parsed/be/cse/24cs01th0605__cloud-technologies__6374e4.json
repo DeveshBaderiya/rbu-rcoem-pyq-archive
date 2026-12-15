@@ -1,0 +1,94 @@
+{
+  "course_slug": "cloud-technologies",
+  "course_code": "24CS01TH0605",
+  "course_name": "Cloud Technologies",
+  "source_file": "CSE_Track_-Web-development.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cloud Computing: Definition and Characteristics of Cloud Computing",
+      "hours": null,
+      "topics": [
+        "Cloud Service Models: IaaS",
+        "PaaS",
+        "SaaS",
+        "Cloud Deployment Models: Public",
+        "Private",
+        "Hybrid",
+        "Community",
+        "Advantages and Challenges of Cloud Computing",
+        "Cloud Computing vs",
+        "Traditional Computing"
+      ],
+      "raw_text": "Cloud Service Models: IaaS, PaaS, SaaS, Cloud Deployment Models: Public, Private, Hybrid, Community, Advantages and Challenges of Cloud Computing, Cloud Computing vs. Traditional Computing"
+    },
+    {
+      "unit_number": 2,
+      "title": "Virtualization and Containerization: Introduction to Virtualization, Types of",
+      "hours": null,
+      "topics": [
+        "Virtualization: Hardware",
+        "Storage",
+        "Network",
+        "Hypervisors: Type 1 and Type 2",
+        "Introduction to Containers and Docker",
+        "Comparing VMs and Containers"
+      ],
+      "raw_text": "Virtualization: Hardware, OS, Storage, Network, Hypervisors: Type 1 and Type 2, Introduction to Containers and Docker, Comparing VMs and Containers"
+    },
+    {
+      "unit_number": 3,
+      "title": "Cloud Infrastructure and Platforms: Cloud Infrastructure Components: Compute",
+      "hours": null,
+      "topics": [
+        "Storage",
+        "Network",
+        "Overview of AWS",
+        "Microsoft Azure",
+        "Google Cloud Platform",
+        "Storage Services: S3",
+        "Blob",
+        "Google Cloud Storage",
+        "Compute Services: EC2",
+        "Azure VM",
+        "GCP Compute Engine",
+        "Deployment and Configuration Management Tools"
+      ],
+      "raw_text": "Storage, Network, Overview of AWS, Microsoft Azure, Google Cloud Platform, Storage Services: S3, Blob, Google Cloud Storage, Compute Services: EC2, Azure VM, GCP Compute Engine, Deployment and Configuration Management Tools"
+    },
+    {
+      "unit_number": 4,
+      "title": "Cloud Security and Compliance: Security Challenges in the Cloud, Cloud Security",
+      "hours": null,
+      "topics": [
+        "Principles and Controls",
+        "Identity and Access Management (IAM)",
+        "Compliance Standards: ISO",
+        "GDPR",
+        "HIPAA",
+        "Security Tools and Best Practices"
+      ],
+      "raw_text": "Principles and Controls, Identity and Access Management (IAM), Compliance Standards: ISO, GDPR, HIPAA, Security Tools and Best Practices"
+    },
+    {
+      "unit_number": 5,
+      "title": "Cloud Application Development and Management: Developing Applications for the",
+      "hours": null,
+      "topics": [
+        "Cloud, Cloud Native vs",
+        "Cloud Enabled Applications",
+        "DevOps in the Cloud: CI/CD Pipelines",
+        "Monitoring and Performance Management",
+        "Cost Management and Auto-scaling"
+      ],
+      "raw_text": "Cloud, Cloud Native vs. Cloud Enabled Applications, DevOps in the Cloud: CI/CD Pipelines, Monitoring and Performance Management, Cost Management and Auto-scaling"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

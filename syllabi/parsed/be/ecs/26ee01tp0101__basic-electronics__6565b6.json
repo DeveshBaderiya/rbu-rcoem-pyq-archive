@@ -1,0 +1,86 @@
+{
+  "course_slug": "basic-electronics",
+  "course_code": "26EE01TP0101",
+  "course_name": "Basic Electronics",
+  "source_file": "ECS-Scheme-and-Syllabus_RBU_2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic circuit elements and RLC Circuit: circuit elements resistor",
+      "hours": 7,
+      "topics": [
+        "Basic circuit elements and RLC Circuit: circuit elements resistor",
+        "inductor and capacitor",
+        "Ohm's Law and Kirchhoff\u2019s Laws",
+        "Analysis of series, parallel circuits excited by independent voltage sources",
+        "energy sources, dependent sources, star- delta transformation"
+      ],
+      "raw_text": "Basic circuit elements and RLC Circuit: circuit elements resistor, inductor and capacitor, Ohm's Law and Kirchhoff\u2019s Laws; Analysis of series, parallel circuits excited by independent voltage sources; energy sources, dependent sources, star- delta transformation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Semiconductors and p-n junction diode: Intrinsic and extrinsic semicon",
+      "hours": 7,
+      "topics": [
+        "Semiconductors and p-n junction diode: Intrinsic and extrinsic semiconductors",
+        "Dependence of Fermi level on carrier- concentration and temperature",
+        "Current flow in semiconductors",
+        "diffusion and drift",
+        "p-n junction diode",
+        "forward bias",
+        "reverse bias",
+        "Applications of diode"
+      ],
+      "raw_text": "Semiconductors and p-n junction diode: Intrinsic and extrinsic semiconductors, Dependence of Fermi level on carrier- concentration and temperature, Current flow in semiconductors, diffusion and drift, p-n junction diode, forward bias, reverse bias, Applications of diode"
+    },
+    {
+      "unit_number": 3,
+      "title": "Bipolar Junction Transistor: Introduction",
+      "hours": 7,
+      "topics": [
+        "Bipolar Junction Transistor: Introduction",
+        "Input / Output Characteristics",
+        "BJT as an Amplifier and Switch"
+      ],
+      "raw_text": "Bipolar Junction Transistor: Introduction, Input / Output Characteristics, BJT as an Amplifier and Switch"
+    },
+    {
+      "unit_number": 4,
+      "title": "MOSFET: Introduction",
+      "hours": 7,
+      "topics": [
+        "MOSFET: Introduction",
+        "Input / Output Characteristics",
+        "AC/DC load line concept",
+        "Operating Point Analysis",
+        "biasing techniques",
+        "bias stabilization",
+        "Application of MOSFET",
+        "compensation techniques"
+      ],
+      "raw_text": "MOSFET: Introduction, Input / Output Characteristics, AC/DC load line concept, Operating Point Analysis, biasing techniques, bias stabilization, Application of MOSFET, compensation techniques"
+    },
+    {
+      "unit_number": 5,
+      "title": "Operational Amplifiers (Op-Amps): Introduction",
+      "hours": 7,
+      "topics": [
+        "Operational Amplifiers (Op-Amps): Introduction",
+        "Characteristics",
+        "Inverting and Non-Inverting Amplifiers",
+        "Summing and Difference Amplifiers",
+        "Cascaded Op-Amp Stages",
+        "Comparator and Instrumentation Amplifier",
+        "Non-Ideal Op-Amp"
+      ],
+      "raw_text": "Operational Amplifiers (Op-Amps): Introduction, Characteristics, Inverting and Non-Inverting Amplifiers, Summing and Difference Amplifiers, Cascaded Op-Amp Stages, Comparator and Instrumentation Amplifier, Non-Ideal Op-Amp"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

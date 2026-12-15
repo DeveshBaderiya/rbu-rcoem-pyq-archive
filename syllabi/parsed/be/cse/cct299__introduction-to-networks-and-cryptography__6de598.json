@@ -1,0 +1,45 @@
+{
+  "course_slug": "introduction-to-networks-and-cryptography",
+  "course_code": "CCT299",
+  "course_name": "Introduction to Networks & Cryptography",
+  "source_file": "B.-Tech-Cyber-Security_Syllabus_2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Networks",
+      "hours": null,
+      "topics": [
+        "Introduction to Networks: Data communication Components",
+        "Various Connection Topology",
+        "Protocols and Standards",
+        "OSI Model",
+        "TCP/IP Model Fundamentals of Data Link Layer",
+        "Fundamentals of Network Layer: Internet Protocol (IP) Fundamentals & elements of Transport Layers",
+        "Fundamentals & elements of Application Layer",
+        "Firewalls Introduction to Cryptography: Introduction to security attacks - services and mechanism",
+        "Conventional encryption model - classical encryption techniques - substitution ciphers and transposition ciphers Stream and block ciphers",
+        "Principles of public key crypto systems - RSA algorithm",
+        "Diffie"
+      ],
+      "raw_text": "Introduction to Networks: Data communication Components:, Various Connection Topology, Protocols and Standards, OSI Model, TCP/IP Model Fundamentals of Data Link Layer, Fundamentals of Network Layer: Internet Protocol (IP) Fundamentals & elements of Transport Layers, Fundamentals & elements of Application Layer, Firewalls Introduction to Cryptography: Introduction to security attacks - services and mechanism, Conventional encryption model - classical encryption techniques - substitution ciphers and transposition ciphers Stream and block ciphers, Principles of public key crypto systems - RSA algorithm, Diffie-"
+    },
+    {
+      "unit_number": 2,
+      "title": "Hellman Key Exchange algorithm",
+      "hours": null,
+      "topics": [
+        "Introduction to Integrity checks and Authentication algorithms: Hashing",
+        "Message Digests",
+        "Digital Signatures"
+      ],
+      "raw_text": "Introduction to Integrity checks and Authentication algorithms: Hashing, Message Digests, Digital Signatures"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221102,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

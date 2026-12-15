@@ -1,0 +1,70 @@
+{
+  "course_slug": "use-cases-of-iot-03-00-00",
+  "course_code": "26EE05TH0608-1",
+  "course_name": "Use Cases of IoT 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "IOT IN SMART HOMES AND SMART CITIES",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of smart home applications: home automation and energy management",
+        "overview of smart city components",
+        "case studies of smart home and smart city IoT deployments"
+      ],
+      "raw_text": "0 Basic concept of smart home applications: home automation and energy management, overview of smart city components, case studies of smart home and smart city IoT deployments."
+    },
+    {
+      "unit_number": 2,
+      "title": "IOT IN HEALTHCARE AND AGRICULTURE",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of IoT applications in healthcare: remote patient monitoring and wearable devices",
+        "overview of IoT Teaching and Evaluation Scheme Session: 2026-27 211 of 257 applications in precision agriculture: soil monitoring and smart irrigation"
+      ],
+      "raw_text": "0 Basic concept of IoT applications in healthcare: remote patient monitoring and wearable devices, overview of IoT Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 211 of 257 applications in precision agriculture: soil monitoring and smart irrigation."
+    },
+    {
+      "unit_number": 3,
+      "title": "IOT IN INDUSTRY (IIOT)",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of industrial IoT applications: predictive maintenance and asset tracking",
+        "overview of IoT in manufacturing: process monitoring and control",
+        "case studies of industrial IoT deployments"
+      ],
+      "raw_text": "0 Basic concept of industrial IoT applications: predictive maintenance and asset tracking, overview of IoT in manufacturing: process monitoring and control, case studies of industrial IoT deployments."
+    },
+    {
+      "unit_number": 4,
+      "title": "IOT IN TRANSPORTATION AND LOGISTICS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of IoT applications in transportation: vehicle tracking and fleet management",
+        "overview of smart mobility and connected vehicles",
+        "basic concept of IoT in logistics and supply chain management"
+      ],
+      "raw_text": "0 Basic concept of IoT applications in transportation: vehicle tracking and fleet management, overview of smart mobility and connected vehicles, basic concept of IoT in logistics and supply chain management."
+    },
+    {
+      "unit_number": 5,
+      "title": "EMERGING IOT USE CASES AND CASE STUDIES",
+      "hours": null,
+      "topics": [
+        "0 Overview of emerging IoT applications: environmental monitoring",
+        "smart retail and smart energy grids",
+        "comparative analysis of IoT use cases",
+        "presentation and discussion of real-world IoT case studies"
+      ],
+      "raw_text": "0 Overview of emerging IoT applications: environmental monitoring, smart retail and smart energy grids, comparative analysis of IoT use cases, presentation and discussion of real-world IoT case studies."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

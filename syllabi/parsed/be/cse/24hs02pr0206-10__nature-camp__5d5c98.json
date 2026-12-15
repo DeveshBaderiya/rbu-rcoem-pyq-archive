@@ -1,0 +1,41 @@
+{
+  "course_slug": "nature-camp",
+  "course_code": "24HS02PR0206-10",
+  "course_name": "Nature Camp",
+  "source_file": "RBU-CSE-DSA-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "course coordinator",
+      "hours": null,
+      "topics": [
+        "In collaboration with the Forest Department and/or a local NGO working in the field of environment conservation",
+        "this course would be conducted in 24 hours",
+        "Students will be taken to a tiger reserve in Central Indian region or Forest fringe villages or work with an NGO from Central Indian region working on natural resource management",
+        "The camps (for 2 days) will cover any one of the following topics as decided by the course coordinator: 1",
+        "Awareness about each element of biodiversity (camps on moths, butterflies, birds, other wildlife etc) 2",
+        "Environment management (water, forest, wildlife) \u2013 practices of Forest Department in managing a tiger reserve",
+        "and other aspects of water and forest conservation. 3",
+        "Sustainable natural resource management - initiatives by rural communities and local NGOs 4",
+        "Man-animal conflict and solutions (socio-economic and technical) \u2013 role of local communities and"
+      ],
+      "raw_text": "In collaboration with the Forest Department and/or a local NGO working in the field of environment conservation, this course would be conducted in 24 hours. Students will be taken to a tiger reserve in Central Indian region or Forest fringe villages or work with an NGO from Central Indian region working on natural resource management. The camps (for 2 days) will cover any one of the following topics as decided by the course coordinator: 1. Awareness about each element of biodiversity (camps on moths, butterflies, birds, other wildlife etc) 2. Environment management (water, forest, wildlife) \u2013 practices of Forest Department in managing a tiger reserve, and other aspects of water and forest conservation. 3. Sustainable natural resource management - initiatives by rural communities and local NGOs 4. Man-animal conflict and solutions (socio-economic and technical) \u2013 role of local communities and"
+    },
+    {
+      "unit_number": 2,
+      "title": "Forest Department",
+      "hours": null,
+      "topics": [
+        "Traditional practices in environment conservation \u2013 role of local communities and local NGOs [Data Science & Analytics]"
+      ],
+      "raw_text": "5. Traditional practices in environment conservation \u2013 role of local communities and local NGOs [Data Science & Analytics]"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

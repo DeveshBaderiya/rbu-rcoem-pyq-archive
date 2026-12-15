@@ -1,0 +1,106 @@
+{
+  "course_slug": "pcb-designing",
+  "course_code": "24EE03TH0504-3",
+  "course_name": "PCB designing",
+  "source_file": "RBU_Biomedical_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Printed Circuit Boards in Biomedical Systems: Fundamen",
+      "hours": 7,
+      "topics": [
+        "Introduction to Printed Circuit Boards in Biomedical Systems: Fundamentals of electronic components used in biomedical devices",
+        "basic biomedical circuits (signal acquisition and amplification)",
+        "basics of PCB design including layout planning",
+        "grounding",
+        "noise considerations",
+        "thermal issues",
+        "and inspection of designs"
+      ],
+      "raw_text": "Introduction to Printed Circuit Boards in Biomedical Systems: Fundamentals of electronic components used in biomedical devices, basic biomedical circuits (signal acquisition and amplification), basics of PCB design including layout planning, grounding, noise considerations, thermal issues, and inspection of designs."
+    },
+    {
+      "unit_number": 2,
+      "title": "Design Rules for Biomedical PCB: Analog and digital PCB design rules",
+      "hours": 5,
+      "topics": [
+        "Design Rules for Biomedical PCB: Analog and digital PCB design rules",
+        "low-noise design for biosignal circuits (ECG/EEG)",
+        "high-frequency considerations",
+        "power management in portable medical devices",
+        "patient"
+      ],
+      "raw_text": "Design Rules for Biomedical PCB: Analog and digital PCB design rules, low-noise design for biosignal circuits (ECG/EEG), high-frequency considerations, power management in portable medical devices, patient"
+    },
+    {
+      "unit_number": 3,
+      "title": "EDA Tools for Biomedical PCB Design: Introduction to EDA tools",
+      "hours": 5,
+      "topics": [
+        "EDA Tools for Biomedical PCB Design: Introduction to EDA tools",
+        "SPICE/PSPICE simulation",
+        "footprint selection and creation",
+        "PCB layout design",
+        "routing techniques",
+        "noise reduction",
+        "silkscreen design",
+        "design verification",
+        "generation of manufacturing data (GERBER files)"
+      ],
+      "raw_text": "EDA Tools for Biomedical PCB Design: Introduction to EDA tools, SPICE/PSPICE simulation, footprint selection and creation, PCB layout design, routing techniques, noise reduction, silkscreen design, design verification, generation of manufacturing data (GERBER files)."
+    },
+    {
+      "unit_number": 4,
+      "title": "PCB Fabrication Techniques for Medical Devices: PCB manufacturing proc",
+      "hours": 6,
+      "topics": [
+        "PCB Fabrication Techniques for Medical Devices: PCB manufacturing processes including photo printing",
+        "etching",
+        "plating",
+        "soldering",
+        "quality control",
+        "Introduction to biocompatible materials",
+        "sterilization requirements",
+        "and reliability in medical electronics"
+      ],
+      "raw_text": "PCB Fabrication Techniques for Medical Devices: PCB manufacturing processes including photo printing, etching, plating, soldering, quality control. Introduction to biocompatible materials, sterilization requirements, and reliability in medical electronics."
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced PCB Technologies in Healthcare: Multilayer PCBs",
+      "hours": 6,
+      "topics": [
+        "Advanced PCB Technologies in Healthcare: Multilayer PCBs",
+        "flexible PCBs",
+        "surface mount technology (SMT)",
+        "reflow soldering",
+        "HDI technology",
+        "miniaturization in wearable and implantable devices"
+      ],
+      "raw_text": "Advanced PCB Technologies in Healthcare: Multilayer PCBs, flexible PCBs, surface mount technology (SMT), reflow soldering, HDI technology, miniaturization in wearable and implantable devices."
+    },
+    {
+      "unit_number": 6,
+      "title": "PCB Design for EMI/EMC and Medical Standards: EMI/EMC considerations",
+      "hours": 6,
+      "topics": [
+        "PCB Design for EMI/EMC and Medical Standards: EMI/EMC considerations",
+        "grounding",
+        "shielding",
+        "patient safety",
+        "ESD protection",
+        "introduction to IEC and IPC standards",
+        "electronic waste and recycling",
+        "packaging and system integration"
+      ],
+      "raw_text": "PCB Design for EMI/EMC and Medical Standards: EMI/EMC considerations, grounding, shielding, patient safety, ESD protection, introduction to IEC and IPC standards, electronic waste and recycling, packaging and system integration."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

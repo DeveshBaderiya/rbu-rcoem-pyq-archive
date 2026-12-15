@@ -1,0 +1,31 @@
+{
+  "course_slug": "earth-and-rock-fill-dams",
+  "course_code": "CET7003-2",
+  "course_name": "Earth and Rock Fill Dams",
+  "source_file": "RCOEM-B.Tech-NEP-4-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Effective stress analysis",
+      "hours": null,
+      "topics": [
+        "Effective stress analysis",
+        "Stability of earth and rock fill dams",
+        "Steady state seepage and rapid draw down cases",
+        "Design of earth dams",
+        "Pore pressure during construction stage",
+        "Methods of seepage control in earth dams",
+        "Seismic analysis of embankment",
+        "Analysis of reinforced slope"
+      ],
+      "raw_text": "Effective stress analysis; Stability of earth and rock fill dams; Steady state seepage and rapid draw down cases. Design of earth dams; Pore pressure during construction stage; Methods of seepage control in earth dams. Seismic analysis of embankment. Analysis of reinforced slope."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

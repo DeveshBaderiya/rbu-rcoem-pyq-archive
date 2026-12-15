@@ -1,0 +1,35 @@
+{
+  "course_slug": "introduction-to-spanish-language",
+  "course_code": "24HS02PR0105-07",
+  "course_name": "Introduction to Spanish Language",
+  "source_file": "RBUCivilInfraschemesyallbusuptoIVsem.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "ListofPracticals",
+      "hours": null,
+      "topics": [
+        "Practical-1:OrientationaboutSpain,thelanguage,andculture Practical-2:CommunicationSkills1:Vocabularybuildingforeverydayconversations Practical-3:Practicesessions Practical-4:ReadingandwritingSkills:ReadingandwritingsimpletextinSpanish Practical-5: Practicesessions Practical-6:CommunicationSkills2:listeningcomprehension Practical-7: Practicesessions Practical-8:WritingSkills:WritebasicSpanishandpractice"
+      ],
+      "raw_text": "Practical-1:OrientationaboutSpain,thelanguage,andculture Practical-2:CommunicationSkills1:Vocabularybuildingforeverydayconversations Practical-3:Practicesessions Practical-4:ReadingandwritingSkills:ReadingandwritingsimpletextinSpanish Practical-5: Practicesessions Practical-6:CommunicationSkills2:listeningcomprehension Practical-7: Practicesessions Practical-8:WritingSkills:WritebasicSpanishandpractice"
+    },
+    {
+      "unit_number": 2,
+      "title": "Recommendedreading",
+      "hours": null,
+      "topics": [
+        "1. 15-MinuteSpanishbyAnaBremon 2",
+        "AulaInternacional1byJaimeCorpas,EvaGarcia,AgustinGarmendia. 3",
+        "ChicosChicasLibrodelAlumnobyMar\u00eda\u00c1ngelesPalomino"
+      ],
+      "raw_text": "1. 15-MinuteSpanishbyAnaBremon 2. AulaInternacional1byJaimeCorpas,EvaGarcia,AgustinGarmendia. 3. ChicosChicasLibrodelAlumnobyMar\u00eda\u00c1ngelesPalomino"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

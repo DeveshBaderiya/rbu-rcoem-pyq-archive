@@ -1,0 +1,75 @@
+{
+  "course_slug": "back-end-database-applications-and-javascript-full-stack-capstone",
+  "course_code": "24EE01HT0601",
+  "course_name": "Back-end Database Applications and JavaScript Full Stack Capstone",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Project Foundation & Setup",
+      "hours": null,
+      "topics": [
+        "Architecture Design: Planning the application's structure and user stories",
+        "Environment Setup: Initialising GitHub repositories and development environments",
+        "Database Initialisation: Setting up NoSQL databases (e.g., MongoDB) and populating them with initial data"
+      ],
+      "raw_text": "\uf0b7 Architecture Design: Planning the application's structure and user stories. \uf0b7 Environment Setup: Initialising GitHub repositories and development environments. \uf0b7 Database Initialisation: Setting up NoSQL databases (e.g., MongoDB) and populating them with initial data."
+    },
+    {
+      "unit_number": 2,
+      "title": "Back-end APIs & Services Development",
+      "hours": null,
+      "topics": [
+        "RESTful APIs: Creating endpoints using Node.js and Express for CRUD (Create, Read, Update, Delete) operations",
+        "Microservices: Developing independent services",
+        "such as search functionality or third-party integrations like sentiment analysis",
+        "Security: Implementing authentication and authorisation using JSON Web Tokens (JWT)"
+      ],
+      "raw_text": "\uf0b7 RESTful APIs: Creating endpoints using Node.js and Express for CRUD (Create, Read, Update, Delete) operations. \uf0b7 Microservices: Developing independent services, such as search functionality or third-party integrations like sentiment analysis. \uf0b7 Security: Implementing authentication and authorisation using JSON Web Tokens (JWT)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Front-end Integration",
+      "hours": null,
+      "topics": [
+        "Dynamic UI: Building user interfaces with React",
+        "including landing pages",
+        "navigation bars",
+        "and search results",
+        "State Management: Handling data flow between the front-end components and back- end services",
+        "Form Handling: Developing registration",
+        "login",
+        "and user profile pages that interact with back-end APIs"
+      ],
+      "raw_text": "\uf0b7 Dynamic UI: Building user interfaces with React, including landing pages, navigation bars, and search results. \uf0b7 State Management: Handling data flow between the front-end components and back- end services. \uf0b7 Form Handling: Developing registration, login, and user profile pages that interact with back-end APIs."
+    },
+    {
+      "unit_number": 4,
+      "title": "DevOps & Deployment",
+      "hours": null,
+      "topics": [
+        "CI/CD Pipelines: Automating testing and deployment using tools like GitHub Actions",
+        "Containerisation: Packaging applications using Docker",
+        "Cloud Hosting: Deploying the full solution on platforms like Kubernetes or IBM Code Engine"
+      ],
+      "raw_text": "\uf0b7 CI/CD Pipelines: Automating testing and deployment using tools like GitHub Actions. \uf0b7 Containerisation: Packaging applications using Docker. \uf0b7 Cloud Hosting: Deploying the full solution on platforms like Kubernetes or IBM Code Engine."
+    },
+    {
+      "unit_number": 5,
+      "title": "Submission & Evaluation",
+      "hours": null,
+      "topics": [
+        "Peer Review: Submitting the project for assessment based on a standard rubric",
+        "Portfolio Building: Polishing the project for demonstration to potential employers"
+      ],
+      "raw_text": "\uf0b7 Peer Review: Submitting the project for assessment based on a standard rubric. \uf0b7 Portfolio Building: Polishing the project for demonstration to potential employers."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

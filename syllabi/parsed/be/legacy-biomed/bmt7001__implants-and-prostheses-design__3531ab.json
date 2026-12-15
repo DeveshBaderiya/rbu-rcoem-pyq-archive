@@ -1,0 +1,101 @@
+{
+  "course_slug": "implants-and-prostheses-design",
+  "course_code": "BMT7001",
+  "course_name": "Implants and Prostheses Design",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Material Selection and Sterilization of Implants: Biocompatibility",
+      "hours": 6,
+      "topics": [
+        "Material Selection and Sterilization of Implants: Biocompatibility",
+        "Classification of Biomaterials",
+        "Regulatory considerations",
+        "Sterilization techniques (Autoclaving, Gamma radiation, Ethylene oxide)",
+        "Effect of sterilization on mechanical and surface properties of polymers",
+        "Material selection for special conditions such as metal hypersensitivity",
+        "Overview of polymers",
+        "ceramics and composites for implants"
+      ],
+      "raw_text": "Material Selection and Sterilization of Implants: Biocompatibility, Classification of Biomaterials, Regulatory considerations, Sterilization techniques (Autoclaving, Gamma radiation, Ethylene oxide), Effect of sterilization on mechanical and surface properties of polymers, Material selection for special conditions such as metal hypersensitivity, Overview of polymers, ceramics and composites for implants"
+    },
+    {
+      "unit_number": 2,
+      "title": "Biomechanics of Tissues and Prosthetic Design: Muscle mechanics and fo",
+      "hours": 6,
+      "topics": [
+        "Biomechanics of Tissues and Prosthetic Design: Muscle mechanics and force generation",
+        "Load bearing tissues",
+        "Design considerations in powered prosthetic limbs",
+        "Structure and function of enamel and dentin",
+        "Biomechanics of hard tissues",
+        "Functional adaptation of biological tissues"
+      ],
+      "raw_text": "Biomechanics of Tissues and Prosthetic Design: Muscle mechanics and force generation, Load bearing tissues, Design considerations in powered prosthetic limbs, Structure and function of enamel and dentin, Biomechanics of hard tissues, Functional adaptation of biological tissues"
+    },
+    {
+      "unit_number": 3,
+      "title": "Viscoelasticity and Failure Theories: Introduction to viscoelasticity",
+      "hours": 7,
+      "topics": [
+        "Viscoelasticity and Failure Theories: Introduction to viscoelasticity",
+        "Generalized linear viscoelastic models",
+        "Time dependent behavior of biological tissues",
+        "Failure theories (Maximum stress, Tresca, Von Mises)",
+        "Stress concentration",
+        "Notch sensitivity and its effect on implant design"
+      ],
+      "raw_text": "Viscoelasticity and Failure Theories: Introduction to viscoelasticity, Generalized linear viscoelastic models, Time dependent behavior of biological tissues, Failure theories (Maximum stress, Tresca, Von Mises), Stress concentration, Notch sensitivity and its effect on implant design"
+    },
+    {
+      "unit_number": 4,
+      "title": "Wear",
+      "hours": 7,
+      "topics": [
+        "Wear",
+        "Lubrication and Implant Failure: Wear mechanisms (Abrasive and Adhesive wear)",
+        "Surface interactions in joint prostheses",
+        "Lubrication in synovial joints",
+        "Contact mechanics",
+        "Implant failure due to wear and fatigue"
+      ],
+      "raw_text": "Wear, Lubrication and Implant Failure: Wear mechanisms (Abrasive and Adhesive wear), Surface interactions in joint prostheses, Lubrication in synovial joints, Contact mechanics, Implant failure due to wear and fatigue"
+    },
+    {
+      "unit_number": 5,
+      "title": "Additive Manufacturing and Digital Implant Design: Introduction to CAD",
+      "hours": 7,
+      "topics": [
+        "Additive Manufacturing and Digital Implant Design: Introduction to CAD/CAM in biomedical engineering",
+        "CT scan to STL conversion",
+        "Digital workflow for implant design",
+        "Additive manufacturing techniques (FDM, SLA, SLS)",
+        "Patient- specific implant design",
+        "Applications in digital dentistry and ear prosthesis",
+        "Advantages and limitations of additive manufacturing"
+      ],
+      "raw_text": "Additive Manufacturing and Digital Implant Design: Introduction to CAD/CAM in biomedical engineering, CT scan to STL conversion, Digital workflow for implant design, Additive manufacturing techniques (FDM, SLA, SLS), Patient- specific implant design, Applications in digital dentistry and ear prosthesis, Advantages and limitations of additive manufacturing"
+    },
+    {
+      "unit_number": 6,
+      "title": "Clinical Implants and Soft Tissue Interaction: Cardiovascular implants",
+      "hours": 7,
+      "topics": [
+        "Clinical Implants and Soft Tissue Interaction: Cardiovascular implants (stents, grafts)",
+        "Hemodynamics and thrombosis",
+        "Overview of surgical procedures (angioplasty, stenting)",
+        "Soft tissue implants",
+        "Mechanical mismatch and implant failure"
+      ],
+      "raw_text": "Clinical Implants and Soft Tissue Interaction: Cardiovascular implants (stents, grafts), Hemodynamics and thrombosis, Overview of surgical procedures (angioplasty, stenting), Soft tissue implants, Mechanical mismatch and implant failure"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

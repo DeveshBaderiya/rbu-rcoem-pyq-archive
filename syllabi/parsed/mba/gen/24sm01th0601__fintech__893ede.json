@@ -1,0 +1,66 @@
+{
+  "course_slug": "fintech",
+  "course_code": "24SM01TH0601",
+  "course_name": "Fintech",
+  "source_file": "8-MBA_-track1_Banking-Financial-Services-and-Insurance-BFSI.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Fintech sector, Bank and emerging trends in a bank, Fintech start-ups and",
+      "hours": null,
+      "topics": [
+        "unicorns, Global Finscape",
+        "Role of RBI and regulatory bodies (RBI sandbox, NPCI, SEBI)"
+      ],
+      "raw_text": "unicorns, Global Finscape. Role of RBI and regulatory bodies (RBI sandbox, NPCI, SEBI)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Payments and Remittance: Creation of money, payment instruments, contemporary",
+      "hours": null,
+      "topics": [
+        "payment methods",
+        "Digital currencies",
+        "crypto currencies",
+        "next-generation commerce",
+        "case study"
+      ],
+      "raw_text": "payment methods, Digital currencies, crypto currencies, next-generation commerce, case study"
+    },
+    {
+      "unit_number": 3,
+      "title": "Digital Finance and Alternative Finance : Introduction \u2013 Brief History of Financial",
+      "hours": null,
+      "topics": [
+        "Innovation \u2013 Digitization of Financial Services - FinTech & Funds- Crowd funding\u2013 Regards",
+        "Charity and Equity - P2P and Marketplace Lending \u2013 New Models and New Products \u2013 ICO"
+      ],
+      "raw_text": "Innovation \u2013 Digitization of Financial Services - FinTech & Funds- Crowd funding\u2013 Regards, Charity and Equity - P2P and Marketplace Lending \u2013 New Models and New Products \u2013 ICO."
+    },
+    {
+      "unit_number": 3,
+      "title": "Fintech Technologies and Solutions: AI and ML, Big Data, IoT, Blockchain and",
+      "hours": null,
+      "topics": [
+        "Distributed Ledger, Cloud computing, Fintech solutions, case study"
+      ],
+      "raw_text": "Distributed Ledger, Cloud computing, Fintech solutions, case study"
+    },
+    {
+      "unit_number": 4,
+      "title": "Cybersecurity and Regtech: Unique Identification System in India, Cybersecurity",
+      "hours": null,
+      "topics": [
+        "Regulation Technologies, case study"
+      ],
+      "raw_text": "Regulation Technologies, case study"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250707,
+  "is_latest": false,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

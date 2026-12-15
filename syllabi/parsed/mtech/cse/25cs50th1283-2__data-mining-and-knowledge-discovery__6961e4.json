@@ -1,0 +1,83 @@
+{
+  "course_slug": "data-mining-and-knowledge-discovery",
+  "course_code": "25CS50TH1283-2",
+  "course_name": "Data Mining and Knowledge Discovery",
+  "source_file": "RBU-M-tech-2025-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Data Mining: Introduction, Importance of Data Mining, Kinds of Data and Patterns to be Mined",
+      "hours": null,
+      "topics": [
+        "Technologies used in Data Mining, Data Mining Applications, Major issues in Data Mining",
+        "Data Preprocessing: Data Preprocessing: An overview",
+        "Data Cleaning",
+        "Data Integration",
+        "Data Reduction",
+        "Data Transformation and Data Discretization"
+      ],
+      "raw_text": "Technologies used in Data Mining, Data Mining Applications, Major issues in Data Mining. Data Preprocessing: Data Preprocessing: An overview, Data Cleaning, Data Integration, Data Reduction, Data Transformation and Data Discretization."
+    },
+    {
+      "unit_number": 2,
+      "title": "Mining Frequent Patterns, associations and Correlations: Basic Concepts, Frequent Itemset Mining",
+      "hours": null,
+      "topics": [
+        "Methods, Pattern Evaluation Methods",
+        "Advanced Pattern Mining: Pattern Mining in Multilevel and Multidimensional Space",
+        "Constraint-Based Frequent Pattern Mining",
+        "Introduction: Mining High-Dimensional Data and Colossal Patterns",
+        "Mining Compressed Patterns",
+        "Pattern Exploration and Application"
+      ],
+      "raw_text": "Methods, Pattern Evaluation Methods. Advanced Pattern Mining: Pattern Mining in Multilevel and Multidimensional Space, Constraint-Based Frequent Pattern Mining. Introduction: Mining High-Dimensional Data and Colossal Patterns, Mining Compressed Patterns, Pattern Exploration and Application"
+    },
+    {
+      "unit_number": 3,
+      "title": "Classification: Basic Concepts, Decision Tree Induction, Rule Based Classification, Model Evaluation",
+      "hours": null,
+      "topics": [
+        "& Selection, Techniques to Improve Classification Accuracy",
+        "Introduction: Bayesian Belief Networks",
+        "Support Vector Machines",
+        "Classification using Frequent Patterns",
+        "Lazy Learners",
+        "Other Classification Methods"
+      ],
+      "raw_text": "& Selection, Techniques to Improve Classification Accuracy. Introduction: Bayesian Belief Networks, Support Vector Machines, Classification using Frequent Patterns, Lazy Learners, Other Classification Methods."
+    },
+    {
+      "unit_number": 4,
+      "title": "Cluster Analysis: Cluster Analysis basic concepts, Partitioning Methods: k-Means and k-Medoids",
+      "hours": null,
+      "topics": [
+        "Hierarchical Methods: BIRCH",
+        "CHAMELEON",
+        "Probabilistic Hierarchical Clustering",
+        "Density-Based Methods: DBSCAN",
+        "OPTICS",
+        "DENCLUE",
+        "Grid-Based Methods: STING",
+        "CLIQUE",
+        "Evaluation of Clustering"
+      ],
+      "raw_text": "Hierarchical Methods: BIRCH, CHAMELEON, Probabilistic Hierarchical Clustering, Density-Based Methods: DBSCAN, OPTICS, DENCLUE, Grid-Based Methods: STING, CLIQUE, Evaluation of Clustering."
+    },
+    {
+      "unit_number": 5,
+      "title": "Data Mining Trends and Research Frontiers: Mining Complex Data Types, Other Methodologies of",
+      "hours": null,
+      "topics": [
+        "Data Mining, Data Mining Applications, Data Mining and Society, Data Mining Trends"
+      ],
+      "raw_text": "Data Mining, Data Mining Applications, Data Mining and Society, Data Mining Trends."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

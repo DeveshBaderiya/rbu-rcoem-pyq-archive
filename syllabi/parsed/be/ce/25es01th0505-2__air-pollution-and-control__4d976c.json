@@ -1,0 +1,99 @@
+{
+  "course_slug": "air-pollution-and-control",
+  "course_code": "25ES01TH0505-2",
+  "course_name": "Air pollution & control",
+  "source_file": "RBU-B.Tech-CIVIL-INFRA-3-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to air pollution, Air pollutants, Sources, classification, Effects on Health",
+      "hours": null,
+      "topics": [
+        "vegetation",
+        "materials and atmosphere",
+        "Reactions of pollutants in the atmosphere and their effects- Smoke",
+        "smog and ozone layer disturbance",
+        "Greenhouse effect"
+      ],
+      "raw_text": "vegetation, materials and atmosphere, Reactions of pollutants in the atmosphere and their effects- Smoke, smog and ozone layer disturbance, Greenhouse effect."
+    },
+    {
+      "unit_number": 2,
+      "title": "Meteorological parameters affecting air pollution, Micrometeorological processes lapse rate",
+      "hours": null,
+      "topics": [
+        "and atmospheric stability",
+        "plume behavior",
+        "wind rose",
+        "pollution rose",
+        "Stack height computation",
+        "Regional air quality models",
+        "Source inventories and significance",
+        "Gaussian and other dispersion model"
+      ],
+      "raw_text": "and atmospheric stability, plume behavior, wind rose, pollution rose, Stack height computation, Regional air quality models, Source inventories and significance, Gaussian and other dispersion model."
+    },
+    {
+      "unit_number": 3,
+      "title": "Air sampling and pollution measurement methods, principles and instruments, Ambient air",
+      "hours": null,
+      "topics": [
+        "quality and emission standards",
+        "Air pollution indices",
+        "Air Act",
+        "legislation and regulations",
+        "control principles",
+        "Removal of gaseous pollutants by adsorption",
+        "absorption",
+        "reaction and other methods"
+      ],
+      "raw_text": "quality and emission standards, Air pollution indices, Air Act, legislation and regulations, control principles, Removal of gaseous pollutants by adsorption, absorption, reaction and other methods."
+    },
+    {
+      "unit_number": 4,
+      "title": "Particulate emission control, settling chambers, cyclone separation, Wet collectors, fabric",
+      "hours": null,
+      "topics": [
+        "filters",
+        "electrostatic precipitators",
+        "scrubbers and other removal methods like absorption",
+        "adsorption",
+        "precipitation etc",
+        "Biological air pollution control technologies, Indoor air quality"
+      ],
+      "raw_text": "filters, electrostatic precipitators, scrubbers and other removal methods like absorption, adsorption, precipitation etc. Biological air pollution control technologies, Indoor air quality."
+    },
+    {
+      "unit_number": 5,
+      "title": "Noise pollution : Sources, Basics of acoustics and specification of sound; sound power, sound",
+      "hours": null,
+      "topics": [
+        "intensity and sound pressure levels, calculation of weighted noise level index",
+        "plane, point and line sources, multiple sources",
+        "outdoor and indoor noise propagation",
+        "effects of noise on health",
+        "annoyance rating schemes"
+      ],
+      "raw_text": "intensity and sound pressure levels, calculation of weighted noise level index; plane, point and line sources, multiple sources; outdoor and indoor noise propagation, effects of noise on health, annoyance rating schemes;"
+    },
+    {
+      "unit_number": 6,
+      "title": "Introduction to vehicular pollution, special noise environments; noise standards and limit",
+      "hours": null,
+      "topics": [
+        "values",
+        "noise instrumentation and monitoring procedure",
+        "Noise indices",
+        "Noise management and control methods"
+      ],
+      "raw_text": "values; noise instrumentation and monitoring procedure, Noise indices, Noise management and control methods."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

@@ -1,0 +1,64 @@
+{
+  "course_slug": "introduction-to-mems",
+  "course_code": "25EE05TH0505",
+  "course_name": "Introduction to MEMS",
+  "source_file": "EC_RBU_2025-26_SchemeSyllabus_16-July-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Micro Electromechanical Systems (MEMS): Historical background, Micro",
+      "hours": null,
+      "topics": [
+        "and Nano scale systems introduction to design",
+        "Scaling effects",
+        "Benefits of Miniaturization",
+        "Devices ands tructures definitions",
+        "Materials used in MEMS Systems"
+      ],
+      "raw_text": "and Nano scale systems introduction to design, Scaling effects, Benefits of Miniaturization, Devices ands tructures definitions. Materials used in MEMS Systems"
+    },
+    {
+      "unit_number": 2,
+      "title": "Types of MEMS: Optical MEMS, Bio- MEMS, RF- MEMS (Capacitor, Inductor, Resonator)",
+      "hours": null,
+      "topics": [
+        "Micro fluidics"
+      ],
+      "raw_text": "Micro fluidics"
+    },
+    {
+      "unit_number": 3,
+      "title": "Fabrication modules: Oxidation, Deposition, Lithography, Etching. Micromachining",
+      "hours": null,
+      "topics": [
+        "Wafer Bonding, Packaging"
+      ],
+      "raw_text": "Wafer Bonding, Packaging"
+    },
+    {
+      "unit_number": 4,
+      "title": "Micro/Nano Sensors and Actuators overview: Pressure sensor, capacitive accelerometer",
+      "hours": null,
+      "topics": [
+        "Chemical sensor, Gas sensor and Biosensor"
+      ],
+      "raw_text": "Chemical sensor, Gas sensor and Biosensor."
+    },
+    {
+      "unit_number": 5,
+      "title": "Mechanics of solids: Stresses, Strain, Hookes\u2018s law, Poisson effect, Overview of Finite",
+      "hours": null,
+      "topics": [
+        "Element Method. 123"
+      ],
+      "raw_text": "Element Method. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 123"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260716,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

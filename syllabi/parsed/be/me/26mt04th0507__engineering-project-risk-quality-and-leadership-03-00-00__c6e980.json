@@ -1,0 +1,85 @@
+{
+  "course_slug": "engineering-project-risk-quality-and-leadership-03-00-00",
+  "course_code": "26MT04TH0507",
+  "course_name": "Engineering Project Risk, Quality, and Leadership 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "PROJECT RISK MANAGEMENT - INTRODUCTION",
+      "hours": null,
+      "topics": [
+        "Concept of risk in projects",
+        "risk management process: planning",
+        "identification",
+        "analysis",
+        "response and monitoring",
+        "categories of project risk",
+        "basic concept of the risk management plan"
+      ],
+      "raw_text": "Concept of risk in projects, risk management process: planning, identification, analysis, response and monitoring, categories of project risk, basic concept of the risk management plan."
+    },
+    {
+      "unit_number": 2,
+      "title": "RISK IDENTIFICATION, ANALYSIS AND RESPONSE",
+      "hours": null,
+      "topics": [
+        "Risk identification techniques: brainstorming",
+        "checklist and SWOT analysis",
+        "qualitative and quantitative risk analysis",
+        "probability-impact matrix",
+        "risk response strategies: avoid",
+        "transfer",
+        "mitigate and accept"
+      ],
+      "raw_text": "Risk identification techniques: brainstorming, checklist and SWOT analysis, qualitative and quantitative risk analysis, probability-impact matrix, risk response strategies: avoid, transfer, mitigate and accept."
+    },
+    {
+      "unit_number": 3,
+      "title": "PROJECT QUALITY MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "Quality management concepts: quality planning",
+        "quality assurance and quality control",
+        "overview of quality tools: cause-effect diagram",
+        "Pareto chart and control charts",
+        "cost of quality",
+        "continuous improvement in projects"
+      ],
+      "raw_text": "Quality management concepts: quality planning, quality assurance and quality control, overview of quality tools: cause-effect diagram, Pareto chart and control charts, cost of quality, continuous improvement in projects."
+    },
+    {
+      "unit_number": 4,
+      "title": "LEADERSHIP AND TEAM MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "Leadership styles and theories",
+        "role of a project leader",
+        "team building and team development stages",
+        "basic concept of motivation theories",
+        "effective communication in project teams"
+      ],
+      "raw_text": "Leadership styles and theories, role of a project leader, team building and team development stages, basic concept of motivation theories, effective communication in project teams."
+    },
+    {
+      "unit_number": 5,
+      "title": "CONFLICT MANAGEMENT AND NEGOTIATION",
+      "hours": null,
+      "topics": [
+        "Sources and types of conflict in projects",
+        "conflict resolution techniques",
+        "negotiation strategies and skills",
+        "stakeholder conflict management",
+        "case studies in project leadership and conflict resolution"
+      ],
+      "raw_text": "Sources and types of conflict in projects, conflict resolution techniques, negotiation strategies and skills, stakeholder conflict management, case studies in project leadership and conflict resolution."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

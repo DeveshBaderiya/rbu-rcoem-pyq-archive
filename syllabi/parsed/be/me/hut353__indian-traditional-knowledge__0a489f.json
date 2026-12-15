@@ -1,0 +1,47 @@
+{
+  "course_slug": "indian-traditional-knowledge",
+  "course_code": "HUT353",
+  "course_name": "Indian Traditional Knowledge",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic Structure of Indian Traditional Knowledge",
+      "hours": null,
+      "topics": [
+        "Basic Structure of Indian Traditional Knowledge: Vedas",
+        "Upavedas",
+        "Vedang",
+        "Upadang",
+        "scientific approach 2",
+        "Ecology and Indian Traditional Knowledge: Meaning, role, case studies 3",
+        "Intellectual Property Rights and Indian traditional Knowledge: Meaning",
+        "role in protection of Indian traditional knowledge",
+        "cases studies 4",
+        "Indian Philosophical traditions: Nyay",
+        "Sankaya",
+        "Yog",
+        "Mimansa",
+        "Jainism",
+        "Buddhism",
+        "Sikhism",
+        "and other approaches 5",
+        "Indian Artistic Traditions: Chitrakala",
+        "Murtikala",
+        "Vastukala",
+        "Sangeet",
+        "Sthpatya",
+        "Nritya evam Sahitya",
+        "case studies 6"
+      ],
+      "raw_text": "1. Basic Structure of Indian Traditional Knowledge: Vedas, Upavedas, Vedang, Upadang, scientific approach 2. Ecology and Indian Traditional Knowledge: Meaning, role, case studies 3. Intellectual Property Rights and Indian traditional Knowledge: Meaning, role in protection of Indian traditional knowledge, cases studies 4. Indian Philosophical traditions: Nyay, Sankaya, Yog, Mimansa, Jainism, Buddhism, Sikhism, and other approaches 5. Indian Artistic Traditions: Chitrakala, Murtikala, Vastukala, Sangeet, Sthpatya, Nritya evam Sahitya, case studies 6."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

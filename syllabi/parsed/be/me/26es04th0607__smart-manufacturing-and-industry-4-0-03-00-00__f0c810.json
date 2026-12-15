@@ -1,0 +1,78 @@
+{
+  "course_slug": "smart-manufacturing-and-industry-4-0-03-00-00",
+  "course_code": "26ES04TH0607",
+  "course_name": "Smart Manufacturing and Industry 4.0 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO INDUSTRY 4.0",
+      "hours": null,
+      "topics": [
+        "Evolution of industrial revolutions",
+        "concept and pillars of Industry 4.0",
+        "smart factory concept",
+        "benefits and challenges of Industry 4.0 implementation",
+        "overview of Industry 4.0 readiness and maturity models"
+      ],
+      "raw_text": "Evolution of industrial revolutions, concept and pillars of Industry 4.0, smart factory concept, benefits and challenges of Industry 4.0 implementation, overview of Industry 4.0 readiness and maturity models."
+    },
+    {
+      "unit_number": 2,
+      "title": "INTERNET OF THINGS AND CYBER-PHYSICAL SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Introduction to Internet of Things (IoT) and Industrial Internet of Things (IIoT)",
+        "sensors and actuators for smart manufacturing",
+        "cyber-physical systems: concept and architecture",
+        "overview of communication protocols for IoT"
+      ],
+      "raw_text": "Introduction to Internet of Things (IoT) and Industrial Internet of Things (IIoT), sensors and actuators for smart manufacturing, cyber-physical systems: concept and architecture, overview of communication protocols for IoT."
+    },
+    {
+      "unit_number": 3,
+      "title": "AUTOMATION AND ROBOTICS IN MANUFACTURING",
+      "hours": null,
+      "topics": [
+        "Basics of industrial automation",
+        "overview of PLC and SCADA systems",
+        "industrial robots: classification and applications",
+        "flexible manufacturing systems (FMS): concept and components",
+        "basic concept of automated guided vehicles (AGVs)"
+      ],
+      "raw_text": "Basics of industrial automation, overview of PLC and SCADA systems, industrial robots: classification and applications, flexible manufacturing systems (FMS): concept and components, basic concept of automated guided vehicles (AGVs)."
+    },
+    {
+      "unit_number": 4,
+      "title": "BIG DATA ANALYTICS AND ARTIFICIAL INTELLIGENCE IN MANUFACTURING",
+      "hours": null,
+      "topics": [
+        "Introduction to big data in manufacturing",
+        "data acquisition and analytics for predictive maintenance",
+        "basic concepts of machine learning and artificial intelligence in manufacturing",
+        "overview of condition monitoring and fault diagnosis"
+      ],
+      "raw_text": "Introduction to big data in manufacturing, data acquisition and analytics for predictive maintenance, basic concepts of machine learning and artificial intelligence in manufacturing, overview of condition monitoring and fault diagnosis."
+    },
+    {
+      "unit_number": 5,
+      "title": "DIGITAL TWIN, CLOUD AND ADDITIVE MANUFACTURING",
+      "hours": null,
+      "topics": [
+        "Digital twin: concept and applications in manufacturing",
+        "cloud manufacturing: concept and benefits",
+        "introduction to additive manufacturing and its role in Industry 4.0",
+        "cyber security basics for smart manufacturing systems",
+        "case studies of smart factories"
+      ],
+      "raw_text": "Digital twin: concept and applications in manufacturing, cloud manufacturing: concept and benefits, introduction to additive manufacturing and its role in Industry 4.0, cyber security basics for smart manufacturing systems, case studies of smart factories."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,128 @@
+{
+  "course_slug": "industrial-robotics",
+  "course_code": "24ESPSE04TP0704-4",
+  "course_name": "Industrial Robotics",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO ROBOTICS",
+      "hours": null,
+      "topics": [
+        "Definition of Robot & Robotics",
+        "History of Robots",
+        "Law of Robotics",
+        "Classification of Robots",
+        "Present status",
+        "and future trends",
+        "Subsystems & components of the robotic system",
+        "Basic terminology- Accuracy, Repeatability, Resolution, Degree of freedom",
+        "Specifications of Robot",
+        "Mechanisms and transmission",
+        "Links & Joints",
+        "End effectors",
+        "Grippers-different methods of gripping",
+        "Types of grippers",
+        "and Selection of Robots"
+      ],
+      "raw_text": "09 Hrs. Definition of Robot & Robotics, History of Robots, Law of Robotics, Classification of Robots, Present status, and future trends. Subsystems & components of the robotic system. Basic terminology- Accuracy, Repeatability, Resolution, Degree of freedom. Specifications of Robot, Mechanisms and transmission, Links & Joints, End effectors, Grippers-different methods of gripping, Types of grippers, and Selection of Robots."
+    },
+    {
+      "unit_number": 2,
+      "title": "KINEMATICS AND DYNAMICS OF ROBOTS",
+      "hours": null,
+      "topics": [
+        "09 Hrs. 2D",
+        "3D Transformation",
+        "Scaling",
+        "Rotation",
+        "Translation",
+        "Homogeneous coordinates",
+        "multiple transformations",
+        "and Simple problems",
+        "Matrix representation",
+        "Forward and Reverse Kinematics of Three Degrees of Freedom",
+        "Homogeneous Transformations",
+        "Inverse kinematics of Robots",
+        "Robot Arm dynamics",
+        "and D-H representation of robots"
+      ],
+      "raw_text": "09 Hrs. 2D, 3D Transformation, Scaling, Rotation, Translation, Homogeneous coordinates, multiple transformations, and Simple problems. Matrix representation, Forward and Reverse Kinematics of Three Degrees of Freedom, Homogeneous Transformations, Inverse kinematics of Robots, Robot Arm dynamics, and D-H representation of robots."
+    },
+    {
+      "unit_number": 3,
+      "title": "TRAJECTORY PLANNING",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Joint space technique",
+        "Use of p-degree polynomial",
+        "Cubic polynomial",
+        "Cartesian space technique",
+        "Parametric descriptions",
+        "Straight line and circular paths",
+        "Position",
+        "and orientation planning"
+      ],
+      "raw_text": "9 Hrs. Introduction, Joint space technique, Use of p-degree polynomial, Cubic polynomial, Cartesian space technique, Parametric descriptions, Straight line and circular paths, Position, and orientation planning."
+    },
+    {
+      "unit_number": 4,
+      "title": "ROBOT CONTROL, PROGRAMMING AND APPLICATIONS",
+      "hours": null,
+      "topics": [
+        "Robot Controls- Point-to-point control",
+        "Continuous path control",
+        "Intelligent robot",
+        "Control system for robot joint",
+        "Control actions",
+        "Feedback devices",
+        "Encoder",
+        "Resolver",
+        "LVDT",
+        "Motion Interpolations",
+        "Adaptive control",
+        "Introduction to Robotic Programming",
+        "online and off-line programming",
+        "programming examples",
+        "Robot Applications- Material handling",
+        "Machine loading and unloading",
+        "assembly",
+        "Inspection",
+        "Welding",
+        "Spray painting"
+      ],
+      "raw_text": "9 Hrs. Robot Controls- Point-to-point control, Continuous path control, Intelligent robot, Control system for robot joint, Control actions, Feedback devices, Encoder, Resolver, LVDT, Motion Interpolations, Adaptive control. Introduction to Robotic Programming, online and off-line programming, programming examples. Robot Applications- Material handling, Machine loading and unloading, assembly, Inspection, Welding, Spray painting."
+    },
+    {
+      "unit_number": 5,
+      "title": "DRIVE SYSTEMS, SENSORS, AND ROBOTIC VISION SYSTEM",
+      "hours": null,
+      "topics": [
+        "Drive system- hydraulic, pneumatic and electric systems",
+        "Sensors in robot \u2013 Touch sensors",
+        "Tactile sensors",
+        "Proximity and range sensors",
+        "Force sensors",
+        "Light sensors",
+        "Pressure sensors",
+        "Robotic vision system - Low level & High-level vision Sensing & Digitizing",
+        "Image processing & analysis",
+        "Segmentation",
+        "Edge detection",
+        "Object description & recognition",
+        "Interpretation",
+        "Applications",
+        "Deep Stream"
+      ],
+      "raw_text": "9 Hrs. Drive system- hydraulic, pneumatic and electric systems; Sensors in robot \u2013 Touch sensors, Tactile sensors, Proximity and range sensors, Force sensors, Light sensors, Pressure sensors; Robotic vision system - Low level & High-level vision Sensing & Digitizing, Image processing & analysis, Segmentation, Edge detection, Object description & recognition, Interpretation, Applications, Deep Stream."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,40 @@
+{
+  "course_slug": "project-phase-ii-one-semester",
+  "course_code": "CEP459",
+  "course_name": "Project Phase-II / One Semester",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "\uf06c Every student has to undertake a project of professional interest",
+      "hours": null,
+      "topics": [
+        "\uf06c Every student has to undertake a project of professional interest",
+        "The project may be related to a theoretical analysis",
+        "an experimental investigation",
+        "a proto-type design",
+        "a new correlation and analysis of data",
+        "fabrication and setup of new equipment",
+        "The students will carry out the Project work in a group which is finalized in VIIth semester and submit a project report at the end of the semester. \uf06c Each group shall deliver seminar/seminars on the project work done during the semester. \uf06c Students can undertake six months industry project during the internship",
+        "This scheme will provide students to undergo internship with stream majors at industry / well known academic institutions /R&D Laboratory premises and earn real world exposure"
+      ],
+      "raw_text": "\uf06c Every student has to undertake a project of professional interest. The project may be related to a theoretical analysis, an experimental investigation, a proto-type design, a new correlation and analysis of data, fabrication and setup of new equipment. The students will carry out the Project work in a group which is finalized in VIIth semester and submit a project report at the end of the semester. \uf06c Each group shall deliver seminar/seminars on the project work done during the semester. \uf06c Students can undertake six months industry project during the internship. This scheme will provide students to undergo internship with stream majors at industry / well known academic institutions /R&D Laboratory premises and earn real world exposure."
+    },
+    {
+      "unit_number": 2,
+      "title": "198",
+      "hours": null,
+      "topics": [
+        "Shri Ramdeobaba College of Engineering and Management, Nagpur"
+      ],
+      "raw_text": "Shri Ramdeobaba College of Engineering and Management, Nagpur"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

@@ -173,3 +173,23 @@ def test_cleans_exam_packet_names_and_bad_syllabus_overrides(tmp_path: Path):
     )
     assert hit_iot is not None and hit_iot.course_name == "Sensors for IoT"
     assert hit_comm is None
+
+    # Additional OCR edge-case fixes: leading clipped Time typos, empty parens, wrapped All questions carry
+    assert clean_subject_fragment("Ime Design 3 Hours") == "Design"
+    assert clean_subject_fragment("Advanced Thermodynamics Tine : 3 Hours") == "Advanced Thermodynamics"
+    assert clean_subject_fragment("Conduction And Radiation Heat Transfer ()") == "Conduction And Radiation Heat Transfer"
+    assert clean_subject_fragment("Information ‘Technology Management Time 2 3 Hours") == "Information Technology Management"
+    assert is_placeholder_subject("PROGRAM")
+    assert is_placeholder_subject("PCC")
+    assert not is_placeholder_subject("3-D Printing Technology", "26ES03TH0606-3")
+    assert (
+        extract_subject_title_from_header(
+            [
+                (
+                    "Course Code : CET 601\nThird Semester M.\nTime : 3 Hours ]\nInstructions to Candidates :\n1. Some ref\n"
+                    "DIPV/MS-16/4093\n(Geotechnical Engineering) Examination\nRESEARCH\nMETHODOLOGY\nAll\nquestions\ncarry|\nmarks"
+                )
+            ]
+        )
+        == "RESEARCH METHODOLOGY"
+    )

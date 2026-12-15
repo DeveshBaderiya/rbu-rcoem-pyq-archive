@@ -12,7 +12,7 @@ class PipelineConfig:
     """Immutable configuration resolved from environment and repo layout."""
 
     repo_root: Path
-    ftp_host: str = "103.220.82.76"
+    ftp_host: str = field(default_factory=lambda: os.environ.get("FTP_HOST", ""))
     ftp_fallback_host: str = field(default_factory=lambda: os.environ.get("FTP_FALLBACK_HOST", ""))
     ftp_port: int = 21
     ftp_user: str = "anonymous"
@@ -60,7 +60,7 @@ class PipelineConfig:
         root = repo_root or Path(__file__).resolve().parents[3]
         return cls(
             repo_root=root,
-            ftp_host=os.getenv("FTP_HOST", "103.220.82.76"),
+            ftp_host=os.environ.get("FTP_HOST", ""),
             ftp_fallback_host=os.environ.get("FTP_FALLBACK_HOST", ""),
             ftp_port=int(os.getenv("FTP_PORT", "21")),
             ftp_user=os.getenv("FTP_USER", "anonymous"),

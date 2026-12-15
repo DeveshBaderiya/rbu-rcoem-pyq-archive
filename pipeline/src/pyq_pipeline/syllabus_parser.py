@@ -27,8 +27,8 @@ _ZERO_WIDTH_RE = re.compile(r"[\u200b\u200c\u200d\ufeff]")
 _PAGE_HEADER_NOISE_RE = re.compile(
     r"(?:\b\d+\s*\|\s*P\s*a\s*g\s*e\b|\bP\s*a\s*g\s*e\b|\bPage\s+\d+(?:\s+of\s+\d+)?\b|"
     r"Ramdeobaba\s+University,?\s*Nagpur|Shri\s+Ramdeobaba\s+College\s+of\s+Engineering\s+and\s+Management|"
-    r"Scheme\s+and\s+Syllabus\b[^\n]*|"
-    r"Syllabus\s+for\s+Semester\s+[IVX\d]+[^\n]*|"
+    r"(?:PROGRAMME?\s+)?Scheme\s*(?:&|and)\s*Syllabus\b[^\n]*|"
+    r"Syllabus\s+for\s+Semester\s+[IVX\d]+[^\n]*|\bAcad\.?\s*Year\b|"
     r"School\s+of\s+[A-Za-z &]+|Department\s+of\s+[A-Za-z &]+|"
     r"B\.?\s*Tech\.?\s+(?:in\s+)?[A-Za-z &(),]+(?:\(RBU\))?)(?=\s|$)",
     re.IGNORECASE,
@@ -41,12 +41,12 @@ _PAGE_HEADER_NOISE_RE = re.compile(
 #   "25HS04PR0202 - 5 Stress Management Through Yoga & Meditation II 0 1 50"
 _COURSE_HEADER_RE = re.compile(
     r"(?:^|\n)[ \t]*(?:"
-    r"Course\s*Code(?:\s*[:\-]\s*|\s+)([A-Z]{2,5}[ ]?\d{3,4}[A-Z]?(?:-\d{1,2})?|(?=[A-Z0-9\-]*\d)[A-Z0-9][A-Z0-9\-]{3,16})"
-    r"(?:[ \t]*/[ \t]*[A-Z0-9][A-Z0-9\-]{2,16}|[ \t]*[–\-][ \t]*\d{1,2})*"
-    r"(?:(?:[ \t]*\n[ \t]*(?:Category|Course\s*Category|Credits?|Semester|Type)\b[^\n]*(?:\n[ \t]*(?!Course\b)[^\n]+)?)*"
-    r"[ \t]*(?:\n[ \t]*)?Course(?!\s*(?:Outcomes?|Objectives?|Code|Category)\b)(?:\s*(?:Title|Name))?(?:\s*[:\-]\s*|\s+)([^\n]+))?"
-    r"|([A-Z]{2,5}\d{3,4}[A-Z]?(?:-\d{1,2})?)\s*[:\-][ \t]*([A-Z][A-Za-z0-9 &,/()\-]{4,90})"
-    r"|(\d{2}[A-Z]{2}\d{2}[A-Z]{2,4}\d{3,4}(?:-\d{1,2})?)(?:[ \t]*[–\-:][ \t]*\d{1,2})?[ \t]+([A-Za-z(][^\n]{3,100})"
+    r"Course\s*Code(?:\s*[:\-]\s*|\s+)([A-Z]{2,5}[ ]?\d{3,4}[A-Z]?(?:-\d{1,2})?|(?=[A-Z0-9\-]*\d)[A-Z0-9][A-Z0-9\-]{3,20})"
+    r"(?:[ \t]*/[ \t]*[A-Z0-9][A-Z0-9\-]{2,20}|[ \t]*[–\-][ \t]*\d{1,2})*"
+    r"(?:(?:[ \t]*\n[ \t]*(?:Category|Course\s*Category|Credits?|Semester|Type|Program(?:me)?)\b[^\n]*(?:\n[ \t]*(?!Course\b)[^\n]+)?)*"
+    r"[ \t]*(?:\n[ \t]*)?Course(?!\s*(?:Outcomes?|Objectives?|Code|Category|Coordinator)\b)(?:\s*(?:Title|Name))?(?:\s*[:\-]\s*|\s+)([^\n]+))?"
+    r"|([A-Z]{2,6}\d{3,4}[A-Z]?(?:-\d{1,2})?)\s*[:\-][ \t]*([A-Z][A-Za-z0-9 &,/()\-]{4,90})"
+    r"|(\d{2}[A-Z]{2,6}\d{2}[A-Z]{2,4}\d{3,5}(?:-\d{1,2})?)(?:[ \t]*[–\-:][ \t]*\d{1,2})?[ \t]+([A-Za-z(][^\n]{3,100})"
     r")",
     re.MULTILINE | re.IGNORECASE,
 )
@@ -158,11 +158,11 @@ def resolve_syllabus_origin(
 
     if "BIOMEDICAL" in name:
         return "B. E", "be", "Legacy", "legacy-biomed"
-    if "IT-TEACHING" in name or name.startswith("IT_"):
+    if "IT-TEACHING" in name or "IT-NEP" in name or name.startswith("IT_"):
         return "B. E", "be", "Legacy", "legacy-it"
     if "FIRST YEAR" in name or "FIRST-YEAR" in name:
         return "B. E", "be", "First Year", "fy"
-    if "RAI-" in name or "ROBOTICS-AI" in name:
+    if "RAI-" in name or "RAI_" in name or "ROBOTICS" in name:
         return "B. E", "be", "RAI", "rai"
     if "ECS" in name:
         return "B. E", "be", "ECS", "ecs"
@@ -172,7 +172,7 @@ def resolve_syllabus_origin(
         return "B. E", "be", "EE", "ee"
     if any(k in name for k in ("CIVIL", "NEP-III-YEAR", "RCOEM-VII-VIII")):
         return "B. E", "be", "CE", "ce"
-    if any(k in name for k in ("MECHANICAL", "MECH-", "AICTE-SCHEME", "NEP-SCHEME")):
+    if any(k in name for k in ("MECHANICAL", "MECH-", "MECH_", "AICTE-SCHEME", "NEP-SCHEME")):
         return "B. E", "be", "ME", "me"
     if any(k in name for k in ("CSE", "AIML", "AIDS", "CYBER", "ARTIFICIAL-INTELLIGENCE", "NON-NEP")):
         return "B. E", "be", "CSE", "cse"
@@ -287,11 +287,27 @@ def _clean_course_name(raw_name: str, code: str | None) -> str:
     name = _ZERO_WIDTH_RE.sub("", raw_name)
     name = _PAGE_HEADER_NOISE_RE.sub(" ", name)
     if code:
-        name = re.sub(rf"\bCourse\s*Code\s*[:\-]?\s*{re.escape(code)}\b", "", name, flags=re.IGNORECASE)
+        name = re.sub(rf"\b(?:Course\s*)?Code\s*[:\-]?\s*{re.escape(code)}\b", "", name, flags=re.IGNORECASE)
+    # Strip interleaved parallel course codes (e.g. "Universal Human 25HS02TH0203 Values")
+    name = re.sub(r"\b\d{2}[A-Z]{2,6}\d{2}[A-Z]{2,4}\d{3,5}(?:-\d{1,2})?\b", " ", name)
+    name = re.sub(r"^\s*(?:Course\s*)?(?:Title|Name)(?=[A-Z])", "", name)
     name = re.sub(r"^\s*Course(?:\s*(?:Title|Name))?(?:\s*[:\-]\s*|\s+|$)", "", name, flags=re.IGNORECASE)
     name = re.sub(r"\bCourse(?:\s*(?:Title|Name))?\s*[:\-]\s*", "", name, flags=re.IGNORECASE)
     name = re.sub(r"^\s*[-–—]\s*\d{1,2}\s+", "", name)
     name = re.sub(r"\s+(?:I|II|III|IV|V|VI|VII|VIII|\d)(?:\s+\d+){2,4}\s*$", "", name, flags=re.IGNORECASE)
+    # Strip split table headers ("Schem e& Credits", "Sem-II", "VEC/ HSSM", "PCCr", "Semester IV Honors")
+    name = re.sub(r"\s+\bSchem\s*e?(?:\s*&.*)?$", "", name, flags=re.IGNORECASE)
+    name = re.sub(r"\s+\bScheme\s*(?:&|and)\b.*$", "", name, flags=re.IGNORECASE)
+    name = re.sub(
+        r"(?:\s*[-–]?\s*\(?(?:Sem(?:ester)?\s*[-–]?\s*(?:[IVX]{1,4}|\d+)|(?:I{1,3}|IV|V|VI)(?:st|nd|rd|th)?\s+Semester)(?:\s+(?:Honors?|Minors?))?\)?"
+        r"|\s+\b(?:VEC|HSSM|BCC|BSC|ESC|PCCr?|PEC|PSE|OEC|HSMC|MDM|VSEC|AEC|IKS|VAC)\b(?:\s*[/]\s*(?:[A-Z]+)?)?)+$",
+        "",
+        name,
+        flags=re.IGNORECASE,
+    )
+    name = re.sub(r"\s*\(\s*(?:PSE|PEC|PCC|ESC|BSC|HSMC|OEC)\s*\)\s*$", "", name, flags=re.IGNORECASE)
+    # Strip trailing lecture-column label "L" left over from tabular headers
+    name = re.sub(r"\s+L\s*$", "", name)
     name = clean_subject_fragment(name)
     return name
 
@@ -311,7 +327,7 @@ def slugs_compatible(slug_a: str, slug_b: str) -> bool:
 
 
 _UNIT_BODY_CUTOFF_RE = re.compile(
-    r"\n\s*(?:Text\s*(?:/\s*Reference)?\s*(?:Books?|Materials?)|Text\s*/\s*References?|"
+    r"\n\s*(?:Textbooks?\b|Text\s*(?:/\s*Reference)?\s*(?:Books?|Materials?)|Text\s*/\s*References?|"
     r"Reference\s*(?:Books?|Material)|Referencebooks?|Suggested\s*(?:Text\s*)?(?:Books?|Readings?)|"
     r"Books?\s*(?:Recommended)?\s*[:\d]|Course\s*(?:Outcomes?|Objectives?)|"
     r"Assessment\s+Pattern|Lab\s+Syllabus|List\s+of\s+Experiments|Name\s+of\s+Experiments|CO\s*1\b)\b",
@@ -370,6 +386,221 @@ def _parse_units_from_block(block: str) -> list[SyllabusUnit]:
     return units
 
 
+_TITLE_CONT_STOP_RE = re.compile(
+    r"^(?:L\s*[:\-]|T\s*[:\-]|P\s*[:\-]|Total\s*Credits?\b|Cred(?:its?)?\b|Contact\s+Hours\b|"
+    r"Schem(?:e)?(?:\s*&|\b)|&\s*$|Pre-?requisites?\b|Co-?requisites?\b|"
+    r"Course\s*(?:Code|Type|Category|Outcomes?|Objectives?|Pre-?requisite|Coordinator)\b|"
+    r"Compulsory\b|Elective\s*[-:]|SYLLABUS\b|(?:UNIT|MODULE)\s*(?:[IVX\d]+|\d+|[:\-])|"
+    r"(?:Sem(?:ester)?|Program(?:me)?|Regular)\s*$|\d{1,2}\s*$|Acad\.?\s*Year\b|"
+    r"\(?Sem(?:ester)?\s*[-–]?\s*(?:[IVX]{1,4}|\d+)\b|\(?(?:I{1,3}|IV|V|VI)(?:st|nd|rd|th)?\s+Sem(?:ester)?\b|"
+    r"(?:Honors?|Minors?|Professional\s+Core)\s*$|Category\b|"
+    r"(?:VEC|HSSM|BCC|BSC|ESC|PCCr?|PEC|PSE|OEC|HSMC|MDM|VSEC|AEC|IKS|VAC|OE|SEC|CA|FE|L|T|P)(?:\s*/\s*[A-Z]+|\s*$)|"
+    r"[•●▪\uf0b7\uf0a7➢❖]|\d+\.\s+)",
+    re.IGNORECASE,
+)
+
+_SECONDARY_SYLLABUS_CODE_RE = re.compile(
+    r"^(?:(?:\d{2}[A-Z]{2,6}\d{2}[A-Z]{2,4}\d{3,5}(?:-\d{1,2})?)|(?:[A-Z]{2,6}\d{3,4}[A-Z]?(?:-\d{1,2})?))(?:\s*[/\-]\s*(?:\d{2}[A-Z]{2,6}\d{2}[A-Z]{2,4}\d{3,5}(?:-\d{1,2})?|[A-Z]{2,6}\d{3,4}(?:-\d{1,2})?))?$"
+)
+
+_TABULAR_CATEGORY_STOP_RE = re.compile(
+    r"^(?:Category\b|Course\s*(?:Title|Name|Type|Code|Coordinator)\b|Program(?:me)?\s*$|Acad\.?\s*Year\b|Regular\s*$|"
+    r"(?:VEC|HSSM|BCC|BSC|ESC|PCCr?|PEC|PSE|OEC|HSMC|MDM|VSEC|AEC|IKS|VAC|OE|SEC)(?:\s*/\s*[A-Z]+|\s*$)|"
+    r"\(?Sem(?:ester)?\s*[-–]?\s*(?:[IVX]{1,4}|\d+)\b|Sem(?:ester)?\s*$|"
+    r"Contact\s+Hours\b|Hours\s*/\s*Week\b|Credits\b|L\s*$)",
+    re.IGNORECASE,
+)
+
+_STANDALONE_CATEGORY_MARKER_RE = re.compile(
+    r"^(?:(?:VEC|HSSM|BCC|BSC|ESC|PCCr?|PEC|PSE|OEC|HSMC|MDM|VSEC|AEC|IKS|VAC)(?:\s*/\s*[A-Z]+)?|"
+    r"Contact\s+Hours(?:\s+per\s+Week)?|Regular)\s*$",
+    re.IGNORECASE,
+)
+
+_FALSE_POSITIVE_SKIP_TITLE_RE = re.compile(
+    r"^(?:Text\s+(?!books?\b|/)|Credit\s+(?!hours?\b|:|\d)|Unit\s+(?![IVX\d]+\b|:|-)|Module\s+(?![IVX\d]+\b|:|-))",
+    re.IGNORECASE,
+)
+
+_STRICT_SYLLABUS_REJECT_RE = re.compile(
+    r"(?:^(?:Type|Category|Week|Teaching\s+and\s+Evaluation\s+Scheme|Objectives?|Outcomes?|Course\s*(?:Type|Category|Outcomes?|Objectives?|Code|Coordinator)|"
+    r"PROGRAMME?|PCC|PSE|PEC|ESC|BSC|HSMC|OEC|Regular|"
+    r"Contact\s+Hours(?:\s+per\s+Week)?|Textbooks?|Text\s*(?:/\s*Reference)?\s*Books?|Schem(?:e)?\b|\bCred\b|"
+    r"Credits?(?:\s*[:\-]|\s*\d|$)|\d+/[A-Z0-9]|Code\s*[:\-]|Brief\s+(?:introduction|overview)\b)$|"
+    r"^(?:Type|Category|Week|Teaching\s+and\s+Evaluation\s+Scheme|Objectives?|Outcomes?|Course\s*(?:Type|Category|Outcomes?|Objectives?|Code|Coordinator)|"
+    r"Contact\s+Hours(?:\s+per\s+Week)?|Textbooks?|Text\s*(?:/\s*Reference)?\s*Books?|Schem(?:e)?\b|Credits?\s*(?:[:\-]|\d|$)|\d+/[A-Z0-9]|Code\s*[:\-])|"
+    r"\b(?:students?\s+will|learners?\s+will|will\s+be\s+able(?:\s+to)?|(?:upon|on)\s+successful\s+completion|(?:at|by)\s+the\s+end\s+of\s+(?:this\s+)?course|Springer|Wiley|Pearson|McGraw|Elsevier|Edition|Publications?)\b|"
+    r"https?://|\bwww\.\S+|[\"“”\u201c\u201d]|\b(?:19|20)\d{2}\b)",
+    re.IGNORECASE,
+)
+
+
+def _normalize_syllabus_layout(text: str) -> str:
+    """Normalize line-wrapped and tabular RBU/RCOEM syllabus course headers before chunk splitting."""
+    # Rejoin 12-char / hyphen-wrapped NEP codes split across lines ("24HS03TH021\n4" -> "24HS03TH0214", "26ESPSE04TH0703-\n3" -> "26ESPSE04TH0703-3")
+    text = re.sub(r"(?m)^[ \t]*(\d{2}[A-Z]{2,6}\d{2}[A-Z]{2,4}\d{3})[ \t]*\n[ \t]*(\d)\b", r"\1\2", text)
+    text = re.sub(r"(?m)^[ \t]*(\d{2}[A-Z]{2,6}\d{2}[A-Z]{2,4}\d{3,5}-)[ \t]*\n[ \t]*(\d{1,2})\b", r"\1\2", text)
+    text = re.sub(r"\bCourse\s*\n\s*(Code|Title|Name)\s*([:\-])", r"Course \1\2", text, flags=re.IGNORECASE)
+    text = re.sub(r"(?m)^[ \t]*Code\s*[:\-]\s*([A-Z]{2,5}\s*\d{3,4}[A-Z]?(?:-\d{1,2})?)\b", r"Course Code: \1", text, flags=re.IGNORECASE)
+    text = re.sub(r"\b([A-Z]{2,5})\s*/\s*[A-Z]{2,5}\s+(\d{3,4}(?:-\d{1,2})?)\b", r"\1\2", text)
+    text = re.sub(
+        r"(?m)^(Course\s*Code\s*[:\-]\s*[A-Z0-9\-]+)\s*/[ \t]*(?:\n[ \t]*[A-Z0-9\-]+)?([ \t]+Course\b)",
+        r"\1\2",
+        text,
+        flags=re.IGNORECASE,
+    )
+    text = re.sub(
+        r"(?m)^(Course\s*Code\s*[:\-]\s*[^\n]+)\n(?:[ \t]*\n)+(Course(?:\s*(?:Title|Name))?\s*[:\-])",
+        r"\1\n\2",
+        text,
+        flags=re.IGNORECASE,
+    )
+    lines = text.splitlines()
+    out: list[str] = []
+    i = 0
+    while i < len(lines):
+        cur = lines[i].strip()
+        if re.fullmatch(r"Course\s*Code", cur, re.IGNORECASE):
+            j = i + 1
+            while j < len(lines) and not lines[j].strip():
+                j += 1
+            saw_title_col = False
+            if j < len(lines) and re.fullmatch(r"Course\s*(?:Title|Name)", lines[j].strip(), re.IGNORECASE):
+                saw_title_col = True
+                j += 1
+                while j < len(lines) and not lines[j].strip():
+                    j += 1
+            if j < len(lines) and re.fullmatch(r"Category", lines[j].strip(), re.IGNORECASE):
+                j += 1
+                while j < len(lines) and not lines[j].strip():
+                    j += 1
+            if saw_title_col and j < len(lines):
+                cand_code = lines[j].strip().split("/")[0].strip().rstrip("-")
+                if _validate_syllabus_code(cand_code):
+                    title_parts: list[str] = []
+                    k = j + 1
+                    while k < len(lines) and len(title_parts) < 4:
+                        tline = lines[k].strip()
+                        if not tline:
+                            k += 1
+                            continue
+                        if _TABULAR_CATEGORY_STOP_RE.match(tline) or _TITLE_CONT_STOP_RE.match(tline):
+                            break
+                        title_parts.append(tline)
+                        k += 1
+                    if title_parts:
+                        out.append(f"Course Code: {cand_code}")
+                        out.append(f"Course: {' '.join(title_parts)}")
+                        i = k
+                        continue
+            # Stacked vertical card: "Course Code\n<code>\nProgram\n<prog>\nCourse Name\n<title>"
+            if not saw_title_col and j < len(lines) and "/" not in lines[j]:
+                cand_code = lines[j].strip().rstrip("-")
+                if _validate_syllabus_code(cand_code):
+                    found_name_idx = None
+                    for scan in range(j + 1, min(len(lines), j + 8)):
+                        if re.match(r"^Course\s*(?:Title|Name)\s*[:\-]?$", lines[scan].strip(), re.IGNORECASE):
+                            found_name_idx = scan
+                            break
+                    if found_name_idx is not None:
+                        title_parts = []
+                        k = found_name_idx + 1
+                        while k < len(lines) and len(title_parts) < 3:
+                            tline = lines[k].strip()
+                            if not tline:
+                                k += 1
+                                continue
+                            if _TABULAR_CATEGORY_STOP_RE.match(tline) or _TITLE_CONT_STOP_RE.match(tline):
+                                break
+                            title_parts.append(_clean_course_name(tline, cand_code))
+                            k += 1
+                        if any(title_parts):
+                            out.append(f"Course Code: {cand_code}")
+                            out.append(f"Course: {' '.join(p for p in title_parts if p)}")
+                            i = k
+                            continue
+
+        # Standalone code + title + explicit category/Contact Hours marker (e.g. Mech 2026-27 cards)
+        if _SECONDARY_SYLLABUS_CODE_RE.match(cur) and "/" not in cur and out[-1:] != [f"Course Code: {cur}"]:
+            cand_code = _validate_syllabus_code(cur.rstrip("-"))
+            if cand_code:
+                title_parts = []
+                k = i + 1
+                saw_marker = False
+                while k < len(lines) and k <= i + 6:
+                    tline = lines[k].strip()
+                    if not tline:
+                        k += 1
+                        continue
+                    if _STANDALONE_CATEGORY_MARKER_RE.match(tline):
+                        saw_marker = bool(title_parts)
+                        k += 1
+                        break
+                    if _TABULAR_CATEGORY_STOP_RE.match(tline) or _TITLE_CONT_STOP_RE.match(tline) or _validate_syllabus_code(tline):
+                        break
+                    if len(title_parts) >= 3:
+                        break
+                    title_parts.append(tline)
+                    k += 1
+                if saw_marker and title_parts:
+                    out.append(f"Course Code: {cand_code}")
+                    out.append(f"Course: {' '.join(title_parts)}")
+                    i = k
+                    continue
+
+        # Title (PSE|PEC|...) followed by standalone code and Contact Hours per Week
+        if (
+            cur
+            and len(cur) <= 95
+            and re.search(r"\(\s*(?:PSE|PEC|PCC|OEC|ESC|BSC)\s*\)\s*$", cur, re.IGNORECASE)
+            and i + 2 < len(lines)
+        ):
+            nxt1 = lines[i + 1].strip()
+            nxt2 = lines[i + 2].strip()
+            cand_code = _validate_syllabus_code(nxt1.rstrip("-"))
+            if cand_code and _STANDALONE_CATEGORY_MARKER_RE.match(nxt2):
+                out.append(f"Course Code: {cand_code}")
+                out.append(f"Course: {_clean_course_name(cur, cand_code)}")
+                i += 2
+                continue
+
+        out.append(lines[i])
+        i += 1
+    return "\n".join(out)
+
+
+def _is_clean_syllabus_title(cand: str, code: str | None) -> bool:
+    if not cand or len(cand) > 90 or cand.endswith("."):
+        return False
+    if _STRICT_SYLLABUS_REJECT_RE.search(cand):
+        return False
+    if cand[0].islower() and len(cand.split()) > 3:
+        return False
+    if _FALSE_POSITIVE_SKIP_TITLE_RE.match(cand):
+        return not is_placeholder_subject(cand, code)
+    return _is_usable_syllabus_title(cand, code)
+
+
+def _collect_wrapped_title_lines(lines: list[str], start_idx: int, initial_part: str = "") -> str:
+    parts = [initial_part.strip()] if initial_part.strip() else []
+    for raw in lines[start_idx : start_idx + 5]:
+        s = raw.strip()
+        if not s:
+            if parts:
+                break
+            continue
+        if _SECONDARY_SYLLABUS_CODE_RE.match(s):
+            continue
+        if (
+            _TITLE_CONT_STOP_RE.match(s)
+            or re.match(r"^\(?[A-Z]{2,5}\)?$", s)
+            or re.search(r"\b(?:Professional\s+Core|Honors?|Minors?|Multidis[ci]+plinary)\b$", s, re.IGNORECASE)
+        ):
+            break
+        parts.append(s)
+    return re.sub(r"\s+", " ", " ".join(parts)).strip()
+
+
 def _extend_wrapped_title(name: str, chunk: str) -> str:
     if not name or not re.search(r"(?:&|,|\b(?:and|of|for|to|in|with))\s*$", name, re.IGNORECASE):
         return name
@@ -415,27 +646,103 @@ def _is_usable_syllabus_title(cand: str, code: str | None) -> bool:
 
 
 def _scan_chunk_course_title(lines: list[str], code: str | None) -> str:
-    """Scan initial lines of a course block for an explicit `Course Title/Name` label."""
+    """Scan initial lines of a course block for an explicit `Course/Course Title/Name` label."""
     for l_idx, raw_line in enumerate(lines):
-        if re.match(r"^Course\s*(?:Title|Name)\s*[:\-]?\s*$", raw_line, re.IGNORECASE) and l_idx + 1 < len(lines):
-            line_c = _clean_course_name(lines[l_idx + 1], code)
-            if _is_usable_syllabus_title(line_c, code):
+        if re.match(r"^Course(?:\s*(?:Title|Name))?\s*[:\-]?\s*$", raw_line, re.IGNORECASE) and l_idx + 1 < len(lines):
+            joined = _collect_wrapped_title_lines(lines, l_idx + 1)
+            line_c = _clean_course_name(joined, code)
+            if _is_clean_syllabus_title(line_c, code):
                 return line_c
-        m_title_line = re.match(
-            r"^Course(?!\s*(?:Outcomes?|Objectives?|Code|Category)\b)(?:\s*(?:Title|Name))?\s*(?:[:\-]\s*|\s+)(.+)$",
+        m_title_line = re.search(
+            r"(?:^|\s)Course(?!\s*(?:Outcomes?|Objectives?|Code|Category|Type|Credits?|Hours|Coordinator)\b)(?:\s*(?:Title|Name))?\s*[:\-]\s*(.+)$",
+            raw_line,
+            re.IGNORECASE,
+        ) or re.match(
+            r"^Course(?!\s*(?:Outcomes?|Objectives?|Code|Category|Type|Credits?|Hours|Coordinator)\b)(?:\s*(?:Title|Name))?\s+(.+)$",
             raw_line,
             re.IGNORECASE,
         )
         if m_title_line:
-            line_c = _clean_course_name(m_title_line.group(1), code)
-            if _is_usable_syllabus_title(line_c, code):
+            joined = _collect_wrapped_title_lines(lines, l_idx + 1, m_title_line.group(1))
+            line_c = _clean_course_name(joined, code)
+            if _is_clean_syllabus_title(line_c, code):
                 return line_c
     return ""
 
 
+def _resolve_header_title(raw_title: str, chunk: str, code: str | None) -> str:
+    chunk_lines = [ln.strip() for ln in chunk.splitlines()[:14] if ln.strip()]
+    scanned = _scan_chunk_course_title(chunk_lines, code)
+    name = _extend_wrapped_title(raw_title, chunk[:400])
+    cleaned_hdr = _clean_course_name(name, code)
+    if scanned and (
+        not _is_clean_syllabus_title(cleaned_hdr, code)
+        or (len(scanned) > len(cleaned_hdr) + 2 and scanned.lower().startswith(cleaned_hdr.lower()))
+    ):
+        return scanned
+    return cleaned_hdr if _is_clean_syllabus_title(cleaned_hdr, code) else scanned
+
+
+def _parse_fallback_syllabus_units(chunk: str) -> list[SyllabusUnit]:
+    """Extract coarse topic units when a syllabus block uses `Syllabus:` without explicit Unit headers."""
+    m_start = re.search(r"(?im)^\s*(?:Syllabus|Course\s+Contents?)\s*[:\-]?\s*$", chunk)
+    if not m_start:
+        return []
+    raw_body = chunk[m_start.end() :]
+    raw_body = _UNIT_BODY_CUTOFF_RE.split(raw_body, maxsplit=1)[0]
+    cleaned_body = _PAGE_HEADER_NOISE_RE.sub(" ", raw_body)
+    lines = [ln.strip() for ln in cleaned_body.splitlines()]
+    sections: list[tuple[str, list[str]]] = []
+    cur_title = ""
+    cur_lines: list[str] = []
+    for ln in lines:
+        if not ln:
+            continue
+        is_heading = (
+            3 <= len(ln) <= 75
+            and ":" not in ln
+            and "." not in ln
+            and "," not in ln
+            and not ln[0].islower()
+            and len(ln.split()) <= 8
+        )
+        if is_heading and (not cur_lines or len(cur_lines) >= 2 or cur_lines[-1].endswith(".")):
+            if cur_lines:
+                sections.append((cur_title, cur_lines))
+            cur_title = ln
+            cur_lines = []
+        else:
+            if not cur_title and ":" in ln:
+                head_part = ln.split(":", 1)[0].strip()
+                if 3 <= len(head_part) <= 65:
+                    cur_title = head_part
+            cur_lines.append(ln)
+    if cur_lines:
+        sections.append((cur_title, cur_lines))
+    if not sections:
+        return []
+    units: list[SyllabusUnit] = []
+    for idx, (sec_title, sec_lines) in enumerate(sections[:8], start=1):
+        sec_text = "\n".join(sec_lines)
+        topics = _split_topics(sec_text)
+        if not topics and not sec_title:
+            continue
+        title = sec_title or (topics[0][:70] if topics else f"Topic {idx}")
+        units.append(
+            SyllabusUnit(
+                unit_number=idx,
+                title=title,
+                hours=None,
+                topics=topics or [title],
+                raw_text=re.sub(r"\s+", " ", sec_text).strip(),
+            )
+        )
+    return units if sum(len(u.raw_text) for u in units) >= 80 else []
+
+
 def parse_syllabus_text(text: str, source_name: str) -> list[ParsedSyllabus]:
     """Parse one raw text blob into one or multiple ParsedSyllabus objects."""
-    text = _clean_extracted_text(text)
+    text = _normalize_syllabus_layout(_clean_extracted_text(text))
     scheme_year = extract_syllabus_scheme_year(source_name, text[:2500])
     source_date, _ = extract_syllabus_source_date(source_name=source_name, scheme_year=scheme_year)
     header_matches = list(_COURSE_HEADER_RE.finditer(text))
@@ -446,35 +753,39 @@ def parse_syllabus_text(text: str, source_name: str) -> list[ParsedSyllabus]:
             raw_code = m.group(1) or m.group(3) or m.group(5) or ""
             code = _validate_syllabus_code(raw_code)
             raw_title = (m.group(2) or m.group(4) or m.group(6) or "").strip()
-            name = _extend_wrapped_title(raw_title, text[m.start() : m.start() + 400])
             start = m.start()
             end = header_matches[idx + 1].start() if idx + 1 < len(header_matches) else len(text)
             chunk = text[start:end]
-            if _UNIT_HEADER_RE.search(chunk):
-                cleaned_hdr = _clean_course_name(name, code)
-                if not _is_usable_syllabus_title(cleaned_hdr, code):
-                    chunk_lines = [ln.strip() for ln in chunk.splitlines()[:12] if ln.strip()]
-                    found_alt = _scan_chunk_course_title(chunk_lines, code)
-                    if not found_alt:
-                        for raw_line in chunk_lines[1:8]:
-                            if _UNIT_HEADER_RE.match("\n" + raw_line) or _SKIP_SYLLABUS_TITLE_LINE_RE.search(raw_line):
-                                continue
-                            line_c = _clean_course_name(raw_line, code)
-                            if _is_usable_syllabus_title(line_c, code):
-                                found_alt = line_c
-                                break
-                    if not found_alt and m.start() > 0:
+            has_unit_or_syllabus = bool(
+                _UNIT_HEADER_RE.search(chunk) or re.search(r"(?im)^\s*(?:Syllabus|Course\s+Contents?)\s*[:\-]?\s*$", chunk)
+            )
+            if has_unit_or_syllabus:
+                chunk_lines = [ln.strip() for ln in chunk.splitlines()[:14] if ln.strip()]
+                name = _resolve_header_title(raw_title, chunk, code)
+                is_code_matrix = bool(chunk_lines and sum(1 for ln in chunk_lines[1:6] if "/" in ln and _validate_syllabus_code(ln.split("/")[0])) >= 2)
+                if not name:
+                    if is_code_matrix:
+                        continue
+                    for raw_line in chunk_lines[1:8]:
+                        if _UNIT_HEADER_RE.match("\n" + raw_line) or _STRICT_SYLLABUS_REJECT_RE.search(raw_line):
+                            continue
+                        line_c = _clean_course_name(raw_line, code)
+                        if _is_clean_syllabus_title(line_c, code):
+                            name = line_c
+                            break
+                    if not name and m.start() > 0:
                         pre_lines = [ln.strip() for ln in text[max(0, m.start() - 250) : m.start()].splitlines() if ln.strip()]
                         for raw_line in reversed(pre_lines[-3:]):
-                            if _UNIT_HEADER_RE.match("\n" + raw_line) or _SKIP_SYLLABUS_TITLE_LINE_RE.search(raw_line):
+                            if _UNIT_HEADER_RE.match("\n" + raw_line) or _STRICT_SYLLABUS_REJECT_RE.search(raw_line):
                                 continue
                             line_c = _clean_course_name(raw_line, code)
-                            if _is_usable_syllabus_title(line_c, code):
-                                found_alt = line_c
+                            if _is_clean_syllabus_title(line_c, code):
+                                name = line_c
                                 break
-                    name = found_alt
                 clean_name = _clean_course_name(name, code)
-                if not _is_usable_syllabus_title(clean_name, code):
+                if not _is_clean_syllabus_title(clean_name, code):
+                    if is_code_matrix:
+                        continue
                     clean_name = code or Path(source_name).stem.replace("_", " ").replace("-", " ").strip()
                 slices.append((code, clean_name, chunk))
 
@@ -487,20 +798,18 @@ def parse_syllabus_text(text: str, source_name: str) -> list[ParsedSyllabus]:
             raw_code = m0.group(1) or m0.group(3) or m0.group(5) or ""
             code = _validate_syllabus_code(raw_code)
             raw_title = (m0.group(2) or m0.group(4) or m0.group(6) or "").strip()
-            raw_hdr = _extend_wrapped_title(raw_title, text[m0.start() : m0.start() + 400])
-            candidate_name = _clean_course_name(raw_hdr, code)
-            if _is_usable_syllabus_title(candidate_name, code):
-                name = candidate_name
-            else:
-                single_lines = [ln.strip() for ln in text[m0.start() : m0.start() + 800].splitlines()[:12] if ln.strip()]
-                alt = _scan_chunk_course_title(single_lines, code)
-                if alt:
-                    name = alt
+            resolved = _resolve_header_title(raw_title, text[m0.start() : m0.start() + 900], code)
+            if resolved:
+                name = resolved
+            elif code:
+                name = code
         slices.append((code, name, text))
 
     results: list[ParsedSyllabus] = []
     for code, name, chunk in slices:
         units = _parse_units_from_block(chunk)
+        if not units:
+            units = _parse_fallback_syllabus_units(chunk)
         if not units:
             continue
         cleaned = _clean_course_name(name, code)
@@ -612,6 +921,21 @@ def _extract_pdf_metadata_date(path: Path) -> int:
         _LOG.debug("pypdf metadata date read failed for %s: %s", path.name, exc)
     if not candidates:
         try:
+            import pymupdf
+
+            with pymupdf.open(path) as doc:
+                meta = doc.metadata or {}
+                for key in ("modDate", "creationDate"):
+                    val = str(meta.get(key) or "")
+                    m = re.search(r"D:(\d{4})(\d{2})(\d{2})", val)
+                    if m:
+                        d_val = _valid_yyyymmdd(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+                        if d_val:
+                            candidates.append(d_val)
+        except Exception as exc:  # noqa: BLE001 - optional pymupdf fallback
+            _LOG.debug("pymupdf metadata date read failed for %s: %s", path.name, exc)
+    if not candidates:
+        try:
             raw = path.read_bytes()
             chunk = raw[:8192] + raw[-8192:]
             for m in re.finditer(rb"/(?:ModDate|CreationDate)\s*\(D:(\d{4})(\d{2})(\d{2})", chunk):
@@ -633,9 +957,9 @@ def extract_syllabus_source_date(
     name = source_name or (path.name if path else "")
     stem = Path(name).stem if name else ""
 
-    # 1. Named month dates: 05-August-2025, 01-July-2025, 8th-Aug, 4-July
+    # 1. Named month dates: 05-August-2025, 01-July-2025, 17-September-2026_FINAL, 8th-Aug, 4-July
     m_mon = re.search(
-        r"(?<!\d)(\d{1,2})(?:st|nd|rd|th)?[.\s_-]+(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)(?:[.\s_-]+(20\d{2}))?(?!\w)",
+        r"(?<!\d)(\d{1,2})(?:st|nd|rd|th)?[.\s_-]+(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)(?:[.\s_-]+(20\d{2}))?(?!\d)",
         stem,
         re.IGNORECASE,
     )

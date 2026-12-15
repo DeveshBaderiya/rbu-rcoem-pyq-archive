@@ -1,0 +1,77 @@
+{
+  "course_slug": "financial-analysis-pe-vi",
+  "course_code": "CAT8002-1",
+  "course_name": "Financial Analysis (PE-VI)",
+  "source_file": "RBU-CSE-AIML-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Financial Analytics: Overview of Financial Analytics and its Applications",
+      "hours": null,
+      "topics": [
+        "Importance of Data Analytics in Finance",
+        "Financial Data Sources and Types",
+        "Financial Metrics and Key Performance Indicators",
+        "Financial Data Management and Visualization: Data Acquisition and Cleaning (Excel, SQL, Python/R)",
+        "Exploratory Data Analysis in Finance",
+        "Financial Data Visualization Techniques (Matplotlib, Seaborn)"
+      ],
+      "raw_text": "Importance of Data Analytics in Finance, Financial Data Sources and Types, Financial Metrics and Key Performance Indicators. Financial Data Management and Visualization: Data Acquisition and Cleaning (Excel, SQL, Python/R), Exploratory Data Analysis in Finance, Financial Data Visualization Techniques (Matplotlib, Seaborn)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Financial Statement Analysis: Understanding Balance Sheets, Income Statements, and",
+      "hours": null,
+      "topics": [
+        "Cash Flow Statements",
+        "Ratio Analysis and Performance Evaluation",
+        "Time Series Analysis for Financial Data",
+        "Investment Analytics and Portfolio Management: Modern Portfolio Theory (MPT)",
+        "Risk and Return Analysis",
+        "Portfolio Optimization Techniques",
+        "Asset Pricing Models (CAPM, APT)"
+      ],
+      "raw_text": "Cash Flow Statements, Ratio Analysis and Performance Evaluation, Time Series Analysis for Financial Data. Investment Analytics and Portfolio Management: Modern Portfolio Theory (MPT), Risk and Return Analysis, Portfolio Optimization Techniques, Asset Pricing Models (CAPM, APT)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Risk Management and Fraud Detection: Financial Risk Types (Market, Credit",
+      "hours": null,
+      "topics": [
+        "Operational",
+        "Value at Risk (VaR) Models",
+        "Credit Risk Modeling",
+        "Fraud Detection using Machine Learning"
+      ],
+      "raw_text": "Operational), Value at Risk (VaR) Models, Credit Risk Modeling, Fraud Detection using Machine Learning"
+    },
+    {
+      "unit_number": 4,
+      "title": "Predictive Analytics in Finance: Regression Analysis for Financial Forecasting, Time",
+      "hours": null,
+      "topics": [
+        "Series Forecasting (ARIMA, GARCH), Sentiment Analysis for Financial Markets"
+      ],
+      "raw_text": "Series Forecasting (ARIMA, GARCH), Sentiment Analysis for Financial Markets"
+    },
+    {
+      "unit_number": 5,
+      "title": "Machine Learning in Financial Analytics: Introduction to Machine Learning for Finance",
+      "hours": null,
+      "topics": [
+        "Supervised vs",
+        "Unsupervised Learning in Finance",
+        "Algorithmic Trading Strategies using ML",
+        "Deep Learning Applications in Finance"
+      ],
+      "raw_text": "Supervised vs. Unsupervised Learning in Finance, Algorithmic Trading Strategies using ML, Deep Learning Applications in Finance"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260729,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

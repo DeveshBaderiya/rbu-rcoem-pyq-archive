@@ -1,0 +1,28 @@
+{
+  "course_slug": "art-of-painting",
+  "course_code": "24HS02PR0105-08",
+  "course_name": "Art of Painting",
+  "source_file": "2024-2028-BCA-Course-Book_07.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical 1",
+      "hours": null,
+      "topics": [
+        "Practical 1: Orientation in Painting tools & basics of lines",
+        "shapes",
+        "light",
+        "shadows and textures Practical 2: The art of observation how to see shapes in drawing Practical 3: Introduction Water color how to handle water paints Practical 4: Introduction to acrylic colors how to handle acrylic paints Practical 5: Explore layering paint and capturing the quality of light with paint",
+        "Practical 6: Create landscape painting Practical 7: Create Abstract painting Practical 8: Paint on Canvas (try to recreate any famous painting)"
+      ],
+      "raw_text": "Practical 1: Orientation in Painting tools & basics of lines, shapes, light, shadows and textures Practical 2: The art of observation how to see shapes in drawing Practical 3: Introduction Water color how to handle water paints Practical 4: Introduction to acrylic colors how to handle acrylic paints Practical 5: Explore layering paint and capturing the quality of light with paint. Practical 6: Create landscape painting Practical 7: Create Abstract painting Practical 8: Paint on Canvas (try to recreate any famous painting)"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20250707,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

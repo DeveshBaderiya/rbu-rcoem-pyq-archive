@@ -1,0 +1,76 @@
+{
+  "course_slug": "chip-verification-using-system-verilog",
+  "course_code": "26EE01TH0505-2",
+  "course_name": "Chip Verification using System Verilog",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO FUNCTIONAL VERIFICATION",
+      "hours": null,
+      "topics": [
+        "0 Role of verification in the chip design flow",
+        "basic concept of verification challenges",
+        "overview of verification methodologies",
+        "introduction to SystemVerilog for verification"
+      ],
+      "raw_text": "0 Role of verification in the chip design flow, basic concept of verification challenges, overview of verification methodologies, introduction to SystemVerilog for verification."
+    },
+    {
+      "unit_number": 2,
+      "title": "SYSTEMVERILOG LANGUAGE CONSTRUCTS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of SystemVerilog data types",
+        "overview of classes and object-oriented programming concepts in SystemVerilog",
+        "basic concept of interfaces"
+      ],
+      "raw_text": "0 Basic concept of SystemVerilog data types, overview of classes and object-oriented programming concepts in SystemVerilog, basic concept of interfaces."
+    },
+    {
+      "unit_number": 3,
+      "title": "TESTBENCH ARCHITECTURE",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of testbench components: generator",
+        "driver",
+        "monitor and scoreboard",
+        "overview of layered testbench architecture",
+        "introduction to the basic concept of Universal Verification Methodology (UVM)"
+      ],
+      "raw_text": "0 Basic concept of testbench components: generator, driver, monitor and scoreboard, overview of layered testbench architecture, introduction to the basic concept of Universal Verification Methodology (UVM)."
+    },
+    {
+      "unit_number": 4,
+      "title": "ASSERTION-BASED VERIFICATION AND COVERAGE",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of SystemVerilog Assertions (SVA)",
+        "overview of immediate and concurrent assertions",
+        "basic concept of functional coverage",
+        "overview of coverage-driven verification"
+      ],
+      "raw_text": "0 Basic concept of SystemVerilog Assertions (SVA), overview of immediate and concurrent assertions, basic concept of functional coverage, overview of coverage-driven verification."
+    },
+    {
+      "unit_number": 5,
+      "title": "CONSTRAINED RANDOM VERIFICATION",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of constrained random test generation",
+        "overview of randomization in SystemVerilog",
+        "basic concept of verification planning",
+        "case studies of chip verification projects",
+        "Teaching and Evaluation Scheme Session: 2026-27 225 of 257"
+      ],
+      "raw_text": "0 Basic concept of constrained random test generation, overview of randomization in SystemVerilog, basic concept of verification planning, case studies of chip verification projects. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 225 of 257"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

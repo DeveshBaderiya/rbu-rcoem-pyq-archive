@@ -1,0 +1,104 @@
+{
+  "course_slug": "business-intelligence",
+  "course_code": "CST422-4",
+  "course_name": "Business Intelligence",
+  "source_file": "RCOEM-Non-NEP-2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "UNIT \u2013 I",
+      "hours": null,
+      "topics": [
+        "Business intelligence: Effective and timely decisions",
+        "Data",
+        "information and knowledge",
+        "The role of mathematical models",
+        "Business intelligence architectures",
+        "Ethics and business intelligence Decision support systems: Definition of system",
+        "Representation of the decision-making process",
+        "Evolution of information systems",
+        "Definition of decision support system",
+        "Development of a decision support system"
+      ],
+      "raw_text": "Business intelligence: Effective and timely decisions, Data, information and knowledge, The role of mathematical models, Business intelligence architectures, Ethics and business intelligence Decision support systems: Definition of system, Representation of the decision-making process, Evolution of information systems, Definition of decision support system, Development of a decision support system"
+    },
+    {
+      "unit_number": 2,
+      "title": "UNIT \u2013II",
+      "hours": null,
+      "topics": [
+        "Mathematical models for decision making: Structure of mathematical models",
+        "Development of a model",
+        "Classes of models Data mining: Definition of data mining",
+        "Representation of input data",
+        "Data mining process",
+        "Analysis methodologies Data preparation: Data validation",
+        "Data transformation",
+        "Data reduction"
+      ],
+      "raw_text": "Mathematical models for decision making: Structure of mathematical models, Development of a model, Classes of models Data mining: Definition of data mining, Representation of input data , Data mining process, Analysis methodologies Data preparation: Data validation, Data transformation, Data reduction"
+    },
+    {
+      "unit_number": 3,
+      "title": "UNIT \u2013III",
+      "hours": null,
+      "topics": [
+        "Business intelligence applications: Marketing models: Relational marketing",
+        "Sales force management",
+        "Logistic and production models: Supply chain optimization",
+        "Optimization models for logistics planning",
+        "Revenue management systems",
+        "Data envelopment analysis: Efficiency measures",
+        "Efficient frontier",
+        "The CCR model",
+        "Identification of good operating practices"
+      ],
+      "raw_text": "Business intelligence applications: Marketing models: Relational marketing, Sales force management, Logistic and production models: Supply chain optimization, Optimization models for logistics planning, Revenue management systems. Data envelopment analysis: Efficiency measures, Efficient frontier, The CCR model, Identification of good operating practices"
+    },
+    {
+      "unit_number": 4,
+      "title": "UNIT \u2013IV",
+      "hours": null,
+      "topics": [
+        "Decision Support Systems modeling",
+        "Structure of mathematical models for decision support",
+        "Certainty",
+        "Uncertainty",
+        "and Risk",
+        "Decision modeling with spreadsheets",
+        "Mathematical programming optimization",
+        "Decision Analysis with Decision Tables and Decision Trees",
+        "Multi-Criteria Decision Making With Pairwise Comparisons"
+      ],
+      "raw_text": "Decision Support Systems modeling, Structure of mathematical models for decision support, Certainty, Uncertainty, and Risk, Decision modeling with spreadsheets, Mathematical programming optimization, Decision Analysis with Decision Tables and Decision Trees, Multi-Criteria Decision Making With Pairwise Comparisons."
+    },
+    {
+      "unit_number": 5,
+      "title": "UNIT \u2013V",
+      "hours": null,
+      "topics": [
+        "Knowledge Management: Introduction to Knowledge Management",
+        "Organizational Learning and Transformation",
+        "Knowledge Management Activities",
+        "Approaches to Knowledge Management",
+        "Information Technology (IT) In Knowledge Management",
+        "Knowledge Management Systems Implementation",
+        "Roles of People in Knowledge Management Artificial Intelligence and Expert Systems: Concepts and Definitions of Artificial Intelligence",
+        "Artificial Intelligence Versus Natural Intelligence",
+        "Basic Concepts of Expert Systems",
+        "Applications of Expert Systems",
+        "Structure of Expert Systems",
+        "Knowledge Engineering",
+        "Development of"
+      ],
+      "raw_text": "Knowledge Management: Introduction to Knowledge Management, Organizational Learning and Transformation, Knowledge Management Activities, Approaches to Knowledge Management, Information Technology (IT) In Knowledge Management, Knowledge Management Systems Implementation, Roles of People in Knowledge Management Artificial Intelligence and Expert Systems: Concepts and Definitions of Artificial Intelligence, Artificial Intelligence Versus Natural Intelligence, Basic Concepts of Expert Systems, Applications of Expert Systems, Structure of Expert Systems, Knowledge Engineering, Development of"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,27 @@
+{
+  "course_slug": "advanced-competitive-coding",
+  "course_code": "24CS04PR0607",
+  "course_name": "Advanced Competitive Coding",
+  "source_file": "RBU-CSE-DSA-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Hash tables, collision handling, and hashing in STL/Java collections",
+      "hours": null,
+      "topics": [
+        "Hash tables, collision handling, and hashing in STL/Java collections",
+        "Binary trees, binary search trees, tree traversals, basic tree problems",
+        "Graph representation, BFS, DFS, basic graph problems",
+        "Basics of heaps, priority queues, disjoint sets, greedy algorithms, and Dynamic"
+      ],
+      "raw_text": "Hash tables, collision handling, and hashing in STL/Java collections. Binary trees, binary search trees, tree traversals, basic tree problems. Graph representation, BFS, DFS, basic graph problems. Basics of heaps, priority queues, disjoint sets, greedy algorithms, and Dynamic"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

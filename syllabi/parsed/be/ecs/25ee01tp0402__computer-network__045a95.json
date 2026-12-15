@@ -1,0 +1,99 @@
+{
+  "course_slug": "computer-network",
+  "course_code": "25EE01TP0402",
+  "course_name": "Computer Network",
+  "source_file": "RBU_ECS_2025_26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Unit 1",
+      "hours": 6,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 1,
+      "title": "TCP/IP Protocol Suite, OSI Reference Model, LAN/WAN/MAN architectures",
+      "hours": null,
+      "topics": [
+        "Physical Media (Fiber, Wi-Fi 6/7, 5G Slicing), Packet vs Circuit Switching"
+      ],
+      "raw_text": "Physical Media (Fiber, Wi-Fi 6/7, 5G Slicing), Packet vs Circuit Switching"
+    },
+    {
+      "unit_number": 2,
+      "title": "Unit 2",
+      "hours": 6,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Framing, Error Control (CRC), Flow Control, CSMA/CD vs CSMA/CA, VLAN",
+      "hours": null,
+      "topics": [
+        "Segmentation, EtherChannel (LACP), Spanning Tree (RSTP)"
+      ],
+      "raw_text": "Segmentation, EtherChannel (LACP), Spanning Tree (RSTP)"
+    },
+    {
+      "unit_number": 3,
+      "title": "IPv4/IPv6 Addressing",
+      "hours": 6,
+      "topics": [
+        "IPv4/IPv6 Addressing",
+        "Subnetting/VLSM",
+        "ICMP",
+        "Routing Logic",
+        "OSPF (Single/Multi-area)",
+        "BGP for Enterprise",
+        "SD-WAN concepts"
+      ],
+      "raw_text": "IPv4/IPv6 Addressing, Subnetting/VLSM, ICMP, Routing Logic, OSPF (Single/Multi-area), BGP for Enterprise, SD-WAN concepts"
+    },
+    {
+      "unit_number": 4,
+      "title": "TCP 3-way Handshake",
+      "hours": 11,
+      "topics": [
+        "TCP 3-way Handshake",
+        "UDP",
+        "Port Multiplexing",
+        "Congestion Control Algorithms (BBR/Cubic)",
+        "QUIC Protocol (HTTP/3)",
+        "Load Balancing (L4 vs L7)",
+        "DNS",
+        "DHCP",
+        "HTTP/HTTPS",
+        "FTP",
+        "SMTP",
+        "API Gateways",
+        "RESTful Web Services",
+        "Zero Trust Network Access (ZTNA) Basics",
+        "SSH Security"
+      ],
+      "raw_text": "TCP 3-way Handshake, UDP, Port Multiplexing, Congestion Control Algorithms (BBR/Cubic), QUIC Protocol (HTTP/3), Load Balancing (L4 vs L7), DNS, DHCP, HTTP/HTTPS, FTP, SMTP, API Gateways, RESTful Web Services, Zero Trust Network Access (ZTNA) Basics, SSH Security."
+    },
+    {
+      "unit_number": 5,
+      "title": "SDN Architecture (Control/Data plane)",
+      "hours": 6,
+      "topics": [
+        "SDN Architecture (Control/Data plane)",
+        "OpenFlow vs API-centric networking",
+        "Network Function Virtualization (NFV)",
+        "AI in Networking: AOLs",
+        "ML for Traffic Classification",
+        "Predictive Troubleshooting"
+      ],
+      "raw_text": "SDN Architecture (Control/Data plane), OpenFlow vs API-centric networking, Network Function Virtualization (NFV), AI in Networking: AOLs, ML for Traffic Classification, Predictive Troubleshooting"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

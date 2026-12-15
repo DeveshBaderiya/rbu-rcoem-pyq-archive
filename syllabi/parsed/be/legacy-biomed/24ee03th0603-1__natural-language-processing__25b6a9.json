@@ -1,0 +1,111 @@
+{
+  "course_slug": "natural-language-processing",
+  "course_code": "24EE03TH0603-1",
+  "course_name": "Natural Language Processing",
+  "source_file": "RBU_Biomedical_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Biomedical NLP Introduction to NLP",
+      "hours": 6,
+      "topics": [
+        "Introduction to Biomedical NLP Introduction to NLP",
+        "Definition and Scope",
+        "Evolution of NLP in Healthcare",
+        "Importance in Biomedical Engineering",
+        "Challenges in Clinical Text (ambiguity, abbreviations, noise)",
+        "NLP Tasks in Healthcare",
+        "NLP Pipeline",
+        "Applications in Electronic Health Records (EHRs)",
+        "Clinical Decision Support Systems",
+        "Morphological Analysis in biomedical terms",
+        "Introduction to Hidden Markov Model (HMM) with applications in medical text tagging"
+      ],
+      "raw_text": "Introduction to Biomedical NLP Introduction to NLP, Definition and Scope, Evolution of NLP in Healthcare, Importance in Biomedical Engineering, Challenges in Clinical Text (ambiguity, abbreviations, noise), NLP Tasks in Healthcare, NLP Pipeline, Applications in Electronic Health Records (EHRs), Clinical Decision Support Systems. Morphological Analysis in biomedical terms, Introduction to Hidden Markov Model (HMM) with applications in medical text tagging."
+    },
+    {
+      "unit_number": 2,
+      "title": "Lexical and Syntactic Analysis of Biomedical Text Lexical Analysis of ",
+      "hours": 7,
+      "topics": [
+        "Lexical and Syntactic Analysis of Biomedical Text Lexical Analysis of clinical text",
+        "Part-of-Speech (POS) Tagging in biomedical corpora",
+        "Approaches: Rule-Based",
+        "Stochastic",
+        "Hybrid",
+        "Tagger Evaluation using biomedical datasets",
+        "Tokenization challenges in clinical notes using NLTK",
+        "Syntax and Parsing of medical sentences",
+        "Constituents in biomedical text",
+        "Context-Free Grammar (CFG)",
+        "Top-Down and Bottom-Up Parsing",
+        "Probabilistic Parsing",
+        "Probabilistic Context-Free Grammars (PCFG) in biomedical text",
+        "CKY Parsing",
+        "Probability of medical sentence structures"
+      ],
+      "raw_text": "Lexical and Syntactic Analysis of Biomedical Text Lexical Analysis of clinical text, Part-of-Speech (POS) Tagging in biomedical corpora, Approaches: Rule-Based, Stochastic, Hybrid, Tagger Evaluation using biomedical datasets, Tokenization challenges in clinical notes using NLTK. Syntax and Parsing of medical sentences, Constituents in biomedical text, Context-Free Grammar (CFG), Top-Down and Bottom-Up Parsing, Probabilistic Parsing, Probabilistic Context-Free Grammars (PCFG) in biomedical text, CKY Parsing, Probability of medical sentence structures."
+    },
+    {
+      "unit_number": 3,
+      "title": "Semantic and Pragmatic Analysis in Healthcare Semantic Analysis of cli",
+      "hours": 7,
+      "topics": [
+        "Semantic and Pragmatic Analysis in Healthcare Semantic Analysis of clinical narratives",
+        "Lexical vs Compositional Semantics in medical context",
+        "Word Senses in biomedical domain",
+        "Medical ontologies and relations",
+        "Word Sense Disambiguation (WSD) in clinical text",
+        "Semantic Role Labeling (SRL) for patient- event relationships",
+        "Use of WordNet and biomedical ontologies (e.g., UMLS)",
+        "Word similarity in medical terminology",
+        "Text Representation: Bag of Words",
+        "TF-IDF",
+        "Word Embeddings for biomedical text (BioWordVec, ClinicalBERT - conceptual)"
+      ],
+      "raw_text": "Semantic and Pragmatic Analysis in Healthcare Semantic Analysis of clinical narratives, Lexical vs Compositional Semantics in medical context, Word Senses in biomedical domain, Medical ontologies and relations. Word Sense Disambiguation (WSD) in clinical text, Semantic Role Labeling (SRL) for patient- event relationships, Use of WordNet and biomedical ontologies (e.g., UMLS), Word similarity in medical terminology. Text Representation: Bag of Words, TF-IDF, Word Embeddings for biomedical text (BioWordVec, ClinicalBERT - conceptual)."
+    },
+    {
+      "unit_number": 4,
+      "title": "N-Gram Language Models applied to medical text",
+      "hours": 6,
+      "topics": [
+        "N-Gram Language Models applied to medical text",
+        "Language Modeling and Chain Rule",
+        "Markov Chains in clinical sequence modeling",
+        "Evaluation of language models in healthcare applications",
+        "Zero Count Problems in rare medical terms",
+        "Smoothing Techniques: Laplace (Add-One)",
+        "Add-k Smoothing in biomedical datasets"
+      ],
+      "raw_text": "N-Gram Language Models applied to medical text, Language Modeling and Chain Rule, Markov Chains in clinical sequence modeling. Evaluation of language models in healthcare applications, Zero Count Problems in rare medical terms, Smoothing Techniques: Laplace (Add-One), Add-k Smoothing in biomedical datasets."
+    },
+    {
+      "unit_number": 5,
+      "title": "Major NLP Applications",
+      "hours": 6,
+      "topics": [
+        "Major NLP Applications",
+        "Information Retrieval Systems",
+        "Social Network Analysis",
+        "Sentiment Analysis",
+        "Information Extraction",
+        "Named Entity Recognition",
+        "Text Classification",
+        "Text Summarization Systems",
+        "Machine Translation",
+        "Word Alignment",
+        "Content Recommendation System",
+        "Answering Questions"
+      ],
+      "raw_text": "Major NLP Applications, Information Retrieval Systems, Social Network Analysis, Sentiment Analysis. Information Extraction, Named Entity Recognition, Text Classification, Text Summarization Systems, Machine Translation, Word Alignment, Content Recommendation System, Answering Questions"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

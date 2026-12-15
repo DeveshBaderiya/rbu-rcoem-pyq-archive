@@ -1,0 +1,45 @@
+{
+  "course_slug": "power-quality",
+  "course_code": "24EE52TH1278-3",
+  "course_name": "Power Quality",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_M.Tech-Electrical-Vehicle-Technology-2024-25-onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "UPQC",
+      "hours": null,
+      "topics": [
+        "Origin of power quality variation & events",
+        "power quality indices",
+        "causes and effects of power quality disturbances",
+        "Characterization of power quality events & event classification",
+        "Power quality measuring instruments",
+        "Analysis of Power outages",
+        "unbalance",
+        "distortions",
+        "voltage sag",
+        "flickers & load balancing",
+        "Reactive Power Compensation under non sinusoidal conditions",
+        "Effect of Harmonics on Transformers",
+        "Power quality problems created by drives and its impact on drives",
+        "Power factor improvement techniques",
+        "Passive Compensation",
+        "Harmonic Filters",
+        "DSTATCOM",
+        "DVR and UPQC: Structure & control of power converters",
+        "load compensation using DSTATCOM",
+        "Generation of reference currents",
+        "DVR/UPQC structures & control",
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025"
+      ],
+      "raw_text": "Origin of power quality variation & events, power quality indices, causes and effects of power quality disturbances, Characterization of power quality events & event classification. Power quality measuring instruments, Analysis of Power outages, unbalance, distortions, voltage sag, flickers & load balancing. Reactive Power Compensation under non sinusoidal conditions, Effect of Harmonics on Transformers, Power quality problems created by drives and its impact on drives, Power factor improvement techniques, Passive Compensation, Harmonic Filters, DSTATCOM, DVR and UPQC: Structure & control of power converters, load compensation using DSTATCOM, Generation of reference currents, DVR/UPQC structures & control. M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250711,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "Electric Vehicle Tech",
+  "dept_slug": "evt"
+}

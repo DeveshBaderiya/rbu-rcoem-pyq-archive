@@ -1,0 +1,44 @@
+{
+  "course_slug": "comprehensive-viva",
+  "course_code": "26ES03PR0704",
+  "course_name": "Comprehensive Viva",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "The Comprehensive Viva will cover the contents from the courses",
+      "hours": null,
+      "topics": [
+        "The Comprehensive Viva will cover the contents from the courses",
+        "both the theory and the lab practice which the student learnt during third to sixth semester of the undergraduate programme",
+        "Engineering"
+      ],
+      "raw_text": "The Comprehensive Viva will cover the contents from the courses, both the theory and the lab practice which the student learnt during third to sixth semester of the undergraduate programme. Engineering,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Teaching and Evaluation Scheme",
+      "hours": null,
+      "topics": [
+        "Session: 2026-27 Programme Syllabus"
+      ],
+      "raw_text": "Session: 2026-27 Programme Syllabus"
+    },
+    {
+      "unit_number": 3,
+      "title": "Semester-VIII",
+      "hours": null,
+      "topics": [
+        "Engineering, Teaching and Evaluation Scheme Session: 2026-27"
+      ],
+      "raw_text": "Engineering, Teaching and Evaluation Scheme Session: 2026-27"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

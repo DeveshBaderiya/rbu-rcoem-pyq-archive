@@ -1,0 +1,101 @@
+{
+  "course_slug": "industrial-robotics",
+  "course_code": "24ES55TR1290-1",
+  "course_name": "Industrial Robotics",
+  "source_file": "M.-Tech.Ind-Automation-Robotics-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Introduction to robots and their evolution",
+        "Anatomy and classification of robot",
+        "what is and what is not a robot",
+        "progressive advancements in robots"
+      ],
+      "raw_text": "Introduction to robots and their evolution, Anatomy and classification of robot, what is and what is not a robot, progressive advancements in robots."
+    },
+    {
+      "unit_number": 2,
+      "title": "Kinematics of serial robots",
+      "hours": null,
+      "topics": [
+        "Coordinate frame",
+        "mapping and transformation",
+        "Forward & inverse kinematics",
+        "Representation of joints",
+        "link representation using D-H parameters",
+        "Examples of D-H parameters and link transforms"
+      ],
+      "raw_text": "Coordinate frame, mapping and transformation, Forward & inverse kinematics, Representation of joints, link representation using D-H parameters, Examples of D-H parameters and link transforms"
+    },
+    {
+      "unit_number": 3,
+      "title": "Dynamics and trajectory planning of serial robot",
+      "hours": null,
+      "topics": [
+        "Linear and angular velocity of links",
+        "Manipulator Jacobians",
+        "singularity",
+        "dexterity for serial manipulators",
+        "Euler-Lagrangian formulation for equations of motion for serial manipulators",
+        "Joint and Cartesian space trajectory planning and generation"
+      ],
+      "raw_text": "Linear and angular velocity of links, Manipulator Jacobians, singularity, dexterity for serial manipulators, Euler-Lagrangian formulation for equations of motion for serial manipulators, Joint and Cartesian space trajectory planning and generation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sensing, Actuation and control",
+      "hours": null,
+      "topics": [
+        "Kinds of actuators \u2013 stepper",
+        "DC servo and brushless motors",
+        "model of a DC servo motor",
+        "Types of transmissions",
+        "Purpose of sensors",
+        "internal and external sensors",
+        "common sensors \u2013 encoders",
+        "tachometers",
+        "strain gauge based force-torque sensors",
+        "proximity and distance measuring sensors",
+        "vision",
+        "Classical control concepts using the example of control of a single link",
+        "Independent joint PID control",
+        "Control of a multi-link manipulator"
+      ],
+      "raw_text": "Kinds of actuators \u2013 stepper, DC servo and brushless motors, model of a DC servo motor, Types of transmissions, Purpose of sensors, internal and external sensors, common sensors \u2013 encoders, tachometers, strain gauge based force-torque sensors, proximity and distance measuring sensors, vision. Classical control concepts using the example of control of a single link, Independent joint PID control, Control of a multi-link manipulator."
+    },
+    {
+      "unit_number": 5,
+      "title": "Mobile Robotics and Robot Applications",
+      "hours": null,
+      "topics": [
+        "Mobile robotics",
+        "sensing",
+        "control",
+        "navigation",
+        "path planning algorithms (holonomic, non-holonomic) Industrial application of robots: material handling",
+        "processing",
+        "assembly",
+        "inspection",
+        "welding",
+        "and painting",
+        "Non industrial applications: domestic",
+        "medical",
+        "military operations",
+        "children toys",
+        "humanoids",
+        "Robot safety"
+      ],
+      "raw_text": "Mobile robotics, sensing, control, navigation, path planning algorithms (holonomic, non-holonomic) Industrial application of robots: material handling, processing, assembly, inspection, welding, and painting. Non industrial applications: domestic, medical, military operations, children toys, humanoids. Robot safety."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

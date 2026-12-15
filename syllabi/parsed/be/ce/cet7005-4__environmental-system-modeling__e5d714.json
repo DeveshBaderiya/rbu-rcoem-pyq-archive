@@ -1,0 +1,49 @@
+{
+  "course_slug": "environmental-system-modeling",
+  "course_code": "CET7005-4",
+  "course_name": "Environmental System Modeling",
+  "source_file": "RCOEM-B.Tech-NEP-4-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "1 Introduction",
+      "hours": null,
+      "topics": [
+        "1 Introduction: Scope of Environmental Modeling",
+        "Mass balances",
+        "Basic concepts of transport phenomena",
+        "Chemical reaction kinetics",
+        "equilibrium",
+        "chemical modeling. 2 Environmental Modeling: Eutrophication of lakes",
+        "stoichiometry",
+        "phosphorus as a limiting nutrient",
+        "mass balance on total phosphorus in lakes ,dynamic ecosystem",
+        "Models for Eutrophication Assessments 3 Conventional pollutants in rivers: Introduction",
+        "mass balance equation",
+        "plugs flow systems",
+        "Streeter- Phelps equation",
+        "modifications to Streeter Phelps equation",
+        "Dissolved oxygen in rivers & estuaries. 4 Ground water contamination: Introduction",
+        "Darcy\u2019s law",
+        "flow equations",
+        "Contaminant solute transport equation",
+        "Bio transformations. 5 Air Quality Modeling: Types of modeling techniques",
+        "Modeling for nonreactive pollutants",
+        "single source",
+        "multi source and area source models",
+        "fixed box models",
+        "diffusion models",
+        "dispersion models",
+        "receptor and source oriented models 6 Applications: Software based applications- Air quality and water quality modeling"
+      ],
+      "raw_text": "1 Introduction: Scope of Environmental Modeling, Mass balances, Basic concepts of transport phenomena, Chemical reaction kinetics, equilibrium, chemical modeling. 2 Environmental Modeling: Eutrophication of lakes, stoichiometry, phosphorus as a limiting nutrient, mass balance on total phosphorus in lakes ,dynamic ecosystem, Models for Eutrophication Assessments 3 Conventional pollutants in rivers: Introduction, mass balance equation, plugs flow systems, Streeter- Phelps equation, modifications to Streeter Phelps equation, Dissolved oxygen in rivers & estuaries. 4 Ground water contamination: Introduction, Darcy\u2019s law, flow equations, Contaminant solute transport equation, Bio transformations. 5 Air Quality Modeling: Types of modeling techniques, Modeling for nonreactive pollutants, single source, multi source and area source models, fixed box models, diffusion models, dispersion models, receptor and source oriented models 6 Applications: Software based applications- Air quality and water quality modeling"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

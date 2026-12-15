@@ -1,0 +1,52 @@
+{
+  "course_slug": "introduction-to-digital-photography",
+  "course_code": "HUP0001-3",
+  "course_name": "Introduction to Digital Photography",
+  "source_file": "NEP_ECS_2023_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Orientation in digital photography",
+      "hours": null,
+      "topics": [
+        "Orientation in digital photography: Genres, camera handling and settings 2"
+      ],
+      "raw_text": "1. Orientation in digital photography: Genres, camera handling and settings 2."
+    },
+    {
+      "unit_number": 2,
+      "title": "Rules of Composition",
+      "hours": null,
+      "topics": [
+        "Rules of Composition: practice sessions 4"
+      ],
+      "raw_text": "3. Rules of Composition: practice sessions 4."
+    },
+    {
+      "unit_number": 3,
+      "title": "Understanding Exposure and Art of Pre-Visualization",
+      "hours": null,
+      "topics": [
+        "Rules of Composition and Art of Pre-Visualization: practice sessions 6"
+      ],
+      "raw_text": "5. Rules of Composition and Art of Pre-Visualization: practice sessions 6."
+    },
+    {
+      "unit_number": 4,
+      "title": "Post Processing Photographs and Portfolio creation",
+      "hours": null,
+      "topics": [
+        "Post Processing Photographs: practice sessions 8",
+        "Portfolio finalization and presentation in selected genre"
+      ],
+      "raw_text": "7. Post Processing Photographs: practice sessions 8. Portfolio finalization and presentation in selected genre."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

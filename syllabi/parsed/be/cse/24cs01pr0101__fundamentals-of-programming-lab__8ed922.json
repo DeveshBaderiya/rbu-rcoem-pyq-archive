@@ -1,0 +1,24 @@
+{
+  "course_slug": "fundamentals-of-programming-lab",
+  "course_code": "24CS01PR0101",
+  "course_name": "Fundamentals of Programming Lab",
+  "source_file": "RBU-CSE-AIML-2024-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical\u2019s will be conducted based on Syllabus of Fundamentals of Pro",
+      "hours": null,
+      "topics": [
+        "Practical\u2019s will be conducted based on Syllabus of Fundamentals of Programming [24CS01TH0101]"
+      ],
+      "raw_text": "\u25cf Practical\u2019s will be conducted based on Syllabus of Fundamentals of Programming [24CS01TH0101]"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260507,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

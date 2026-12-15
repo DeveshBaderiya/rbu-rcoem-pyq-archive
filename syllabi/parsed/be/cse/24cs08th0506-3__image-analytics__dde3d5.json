@@ -1,0 +1,61 @@
+{
+  "course_slug": "image-analytics",
+  "course_code": "24CS08TH0506-3",
+  "course_name": "Image Analytics",
+  "source_file": "RBU-CSE-CS-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Digital Image Fundamentals: Image sampling, quantization, basic relationships",
+      "hours": null,
+      "topics": [
+        "between pixels, Color models (RGB, HSV, CMYK)"
+      ],
+      "raw_text": "between pixels, Color models (RGB, HSV, CMYK). \u2022"
+    },
+    {
+      "unit_number": 2,
+      "title": "Image Enhancement & Filtering: Histogram equalization, Spatial filtering",
+      "hours": null,
+      "topics": [
+        "(Smoothing/Sharpening), Frequency domain filtering (DFT)"
+      ],
+      "raw_text": "(Smoothing/Sharpening), Frequency domain filtering (DFT). \u2022"
+    },
+    {
+      "unit_number": 3,
+      "title": "Image Segmentation: Edge detection, Thresholding, Region-based segmentation",
+      "hours": null,
+      "topics": [
+        "Watershed transform"
+      ],
+      "raw_text": "Watershed transform. \u2022"
+    },
+    {
+      "unit_number": 4,
+      "title": "Feature Extraction: Shape descriptors, Texture analysis, Principal Component",
+      "hours": null,
+      "topics": [
+        "Analysis (PCA) for images, SIFT and SURF"
+      ],
+      "raw_text": "Analysis (PCA) for images, SIFT and SURF. \u2022"
+    },
+    {
+      "unit_number": 5,
+      "title": "Deep Learning for Image Analytics: Convolutional Neural Networks (CNNs)",
+      "hours": null,
+      "topics": [
+        "Object detection (YOLO, R-CNN)",
+        "Image Forensics: detecting manipulated images/deepfakes"
+      ],
+      "raw_text": "Object detection (YOLO, R-CNN), Image Forensics: detecting manipulated images/deepfakes."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

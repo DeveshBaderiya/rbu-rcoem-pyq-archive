@@ -1,0 +1,25 @@
+{
+  "course_slug": "developing-self-awareness",
+  "course_code": "24HS02PR0105-11",
+  "course_name": "Developing Self-awareness",
+  "source_file": "RBU-Civil-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical1",
+      "hours": null,
+      "topics": [
+        "Practical1: ThePowerofHandwriting(HandwritingisBrainwriting) Practical2:Knowyourselfthroughhandwriting Practical3: TheRoleofSignatureinyourlife Practical4: Graphotherapytoenhanceyourselfinallways Practical5:NeurolinguisticProgramming,S.M.A.R.TGoal Practical 6: Effective Communication Model",
+        "Rapport Building and Anchor Practical7:BrainDirectives&LinguisticPresuppositions Practical8:Neurobics"
+      ],
+      "raw_text": "Practical1: ThePowerofHandwriting(HandwritingisBrainwriting) Practical2:Knowyourselfthroughhandwriting Practical3: TheRoleofSignatureinyourlife Practical4: Graphotherapytoenhanceyourselfinallways Practical5:NeurolinguisticProgramming,S.M.A.R.TGoal Practical 6: Effective Communication Model, Rapport Building and Anchor Practical7:BrainDirectives&LinguisticPresuppositions Practical8:Neurobics"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

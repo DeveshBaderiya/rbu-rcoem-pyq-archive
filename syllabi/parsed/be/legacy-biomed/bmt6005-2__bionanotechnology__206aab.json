@@ -1,0 +1,84 @@
+{
+  "course_slug": "bionanotechnology",
+  "course_code": "BMT6005-2",
+  "course_name": "Bionanotechnology",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamental of Nanoscience: The nanoscale dimension and paradigm",
+      "hours": 8,
+      "topics": [
+        "Fundamental of Nanoscience: The nanoscale dimension and paradigm",
+        "Definitions and historical evolution (colloids etc.) and current practices",
+        "Types of nanomaterials and their classifications (1D",
+        "2D and 3D etc",
+        "Nanocrystal, Nanoparticle, Quantum dot, Quantum Wire and Quantum Well etc"
+      ],
+      "raw_text": "Fundamental of Nanoscience: The nanoscale dimension and paradigm, Definitions and historical evolution (colloids etc.) and current practices, Types of nanomaterials and their classifications (1D, 2D and 3D etc. Nanocrystal, Nanoparticle, Quantum dot, Quantum Wire and Quantum Well etc)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Fundamental of Nanomaterial: Polymer",
+      "hours": 10,
+      "topics": [
+        "Fundamental of Nanomaterial: Polymer",
+        "Carbon",
+        "Inorganic",
+        "Organic and Biomaterials \u2013Structures and characteristics",
+        "Physical and Chemical Fundamentals of Nanomaterials Overview of synthetic methods",
+        "Surfactants",
+        "polymers",
+        "emulsions",
+        "Micelles/reverse micelles and colloids Top-down and bottom up approaches",
+        "Biological Methods",
+        "Growth and stabilization",
+        "Self-assembly",
+        "Introduction to nano material synthesis methods"
+      ],
+      "raw_text": "Fundamental of Nanomaterial: Polymer, Carbon, Inorganic, Organic and Biomaterials \u2013Structures and characteristics, Physical and Chemical Fundamentals of Nanomaterials Overview of synthetic methods, Surfactants, polymers, emulsions. Micelles/reverse micelles and colloids Top-down and bottom up approaches, Biological Methods, Growth and stabilization, Self-assembly, Introduction to nano material synthesis methods."
+    },
+    {
+      "unit_number": 3,
+      "title": "Properties and characterization: Optical (UV-Vis/Fluorescence) \u2013X-ray ",
+      "hours": 8,
+      "topics": [
+        "Properties and characterization: Optical (UV-Vis/Fluorescence) \u2013X-ray diffraction \u2013 Imaging and size (Electron microscopy, light scattering, Zetapotential)- Surface and composition (ECSA, EDAX, AFM/STM etc) \u2013Vibrational (FT-IR and RAMAN)",
+        "SERS - Magnetic",
+        "Electrical and Electrochemical"
+      ],
+      "raw_text": "Properties and characterization: Optical (UV-Vis/Fluorescence) \u2013X-ray diffraction \u2013 Imaging and size (Electron microscopy, light scattering, Zetapotential)- Surface and composition (ECSA, EDAX, AFM/STM etc) \u2013Vibrational (FT-IR and RAMAN), SERS - Magnetic, Electrical and Electrochemical."
+    },
+    {
+      "unit_number": 4,
+      "title": "Applications of Nano-Materials in Biosystems: Proteins - Lipids - RNA ",
+      "hours": 5,
+      "topics": [
+        "Applications of Nano-Materials in Biosystems: Proteins - Lipids - RNA and DNA Protein Targeting - Small Molecule/Nanomaterial - Protein Interaction"
+      ],
+      "raw_text": "Applications of Nano-Materials in Biosystems: Proteins - Lipids - RNA and DNA Protein Targeting - Small Molecule/Nanomaterial - Protein Interaction."
+    },
+    {
+      "unit_number": 5,
+      "title": "Nanomaterials and Diagnostics/Drug Delivery and Therapeutics: MRI",
+      "hours": 5,
+      "topics": [
+        "Nanomaterials and Diagnostics/Drug Delivery and Therapeutics: MRI",
+        "Imaging Surface Modified Nanoparticles",
+        "MEMS/NEMS based on Nanomaterials,: Peptide/DNA Coupled Nanoparticles Lipid Nanoparticles Inorganic Nanoparticles",
+        "Drug Delivery",
+        "Cyto-toxicity",
+        "Geno-toxicity",
+        "nanomaterials and toxicity Evaluation etc"
+      ],
+      "raw_text": "Nanomaterials and Diagnostics/Drug Delivery and Therapeutics: MRI, Imaging Surface Modified Nanoparticles, MEMS/NEMS based on Nanomaterials,: Peptide/DNA Coupled Nanoparticles Lipid Nanoparticles Inorganic Nanoparticles, Drug Delivery, Cyto-toxicity, Geno-toxicity, nanomaterials and toxicity Evaluation etc."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

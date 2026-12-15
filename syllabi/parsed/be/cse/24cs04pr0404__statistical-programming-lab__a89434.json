@@ -1,0 +1,35 @@
+{
+  "course_slug": "statistical-programming-lab",
+  "course_code": "24CS04PR0404",
+  "course_name": "Statistical Programming Lab",
+  "source_file": "RBU-CSE-DSA-2024-25_2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Experiments may include, but are not limited to the following",
+      "hours": null,
+      "topics": [
+        "Experiments may include, but are not limited to the following",
+        "Introduction to different statistical tools and packages"
+      ],
+      "raw_text": "Experiments may include, but are not limited to the following: \u25cf Introduction to different statistical tools and packages"
+    },
+    {
+      "unit_number": 2,
+      "title": "\u25cf Reading and writing different types of datasets",
+      "hours": null,
+      "topics": [
+        "Descriptive statistics: Measures of central tendency and Measures of Variability",
+        "Inferential statistics"
+      ],
+      "raw_text": "\u25cf Descriptive statistics: Measures of central tendency and Measures of Variability \u25cf Inferential statistics"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

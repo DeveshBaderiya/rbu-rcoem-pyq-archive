@@ -1,0 +1,53 @@
+{
+  "course_slug": "english",
+  "course_code": "HUT151",
+  "course_name": "English",
+  "source_file": "RCOEM-Non-NEP-2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Vocabulary Building 1.1",
+      "hours": null,
+      "topics": [
+        "Vocabulary Building 1.1",
+        "The concept of Word Formation 1.2",
+        "Root words from foreign languages and their use in English 1.3",
+        "Acquaintance with prefixes and suffixes from foreign languages in English to form derivatives 1.4",
+        "Synonyms, Antonyms and standard abbreviations 2",
+        "Basic Writing Skills 2.1 Sentence Structures 2.2 Use of phrases and clauses in sentences 2.3 Importance of proper punctuation 2.4 Creating coherence 2.5 Organizing principles of paragraphs in documents 2.6 Techniques for writing precisely 3",
+        "Identifying Common Errors in Writing 3.1 Subject-verb agreement 3.2 Noun-pronoun agreement 3.3 Misplaced modifiers 3.4 Articles 3.5 Redundancies 3.6 Cliches 4",
+        "Nature and Style of sensible Writing 4.1 Describing 4.2 Defining 4.3 Classifying 4.4 Providing examples or evidence 5",
+        "Writing Practices 5.1 Comprehension 5.2 Precise Writing 5.3 Essay Writing 5.4 Letter Writing 5.5 Email Writing 6",
+        "Oral Communication (This unit involves interactive practice sessions in Language Lab) \u26ab"
+      ],
+      "raw_text": "1. Vocabulary Building 1.1. The concept of Word Formation 1.2. Root words from foreign languages and their use in English 1.3. Acquaintance with prefixes and suffixes from foreign languages in English to form derivatives 1.4. Synonyms, Antonyms and standard abbreviations 2. Basic Writing Skills 2.1 Sentence Structures 2.2 Use of phrases and clauses in sentences 2.3 Importance of proper punctuation 2.4 Creating coherence 2.5 Organizing principles of paragraphs in documents 2.6 Techniques for writing precisely 3. Identifying Common Errors in Writing 3.1 Subject-verb agreement 3.2 Noun-pronoun agreement 3.3 Misplaced modifiers 3.4 Articles 3.5 Redundancies 3.6 Cliches 4. Nature and Style of sensible Writing 4.1 Describing 4.2 Defining 4.3 Classifying 4.4 Providing examples or evidence 5. Writing Practices 5.1 Comprehension 5.2 Precise Writing 5.3 Essay Writing 5.4 Letter Writing 5.5 Email Writing 6. Oral Communication (This unit involves interactive practice sessions in Language Lab) \u26ab"
+    },
+    {
+      "unit_number": 2,
+      "title": "Listening Comprehension",
+      "hours": null,
+      "topics": [
+        "\u26ab Pronunciation",
+        "Intonation",
+        "Stress and Rhythm \u26ab Common Everyday Situations: Conversations and Dialogues \u26ab"
+      ],
+      "raw_text": "\u26ab Pronunciation, Intonation, Stress and Rhythm \u26ab Common Everyday Situations: Conversations and Dialogues \u26ab"
+    },
+    {
+      "unit_number": 3,
+      "title": "Communication at Workplace",
+      "hours": null,
+      "topics": [
+        "\u26ab Interviews \u26ab"
+      ],
+      "raw_text": "\u26ab Interviews \u26ab"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

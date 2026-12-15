@@ -1,0 +1,25 @@
+{
+  "course_slug": "comprehensive-viva",
+  "course_code": "26ES03PR0704",
+  "course_name": "Comprehensive Viva",
+  "source_file": "RAI_-2025-26_Schemes-and-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "The Comprehensive Viva will cover the contents from the courses",
+      "hours": null,
+      "topics": [
+        "The Comprehensive Viva will cover the contents from the courses",
+        "both the theory and the lab practice which the student learnt during third to sixth semester of the undergraduate programme"
+      ],
+      "raw_text": "The Comprehensive Viva will cover the contents from the courses, both the theory and the lab practice which the student learnt during third to sixth semester of the undergraduate programme."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

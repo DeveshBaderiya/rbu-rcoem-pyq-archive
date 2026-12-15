@@ -1,0 +1,83 @@
+{
+  "course_slug": "advanced-project-management-and-capstone-for-engineers-03-00-00",
+  "course_code": "26MT04TH0607",
+  "course_name": "Advanced Project Management & Capstone for Engineers 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "AGILE AND HYBRID PROJECT MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "Introduction to agile project management",
+        "agile principles and values",
+        "Scrum framework: roles",
+        "events and artifacts",
+        "basic concept of Kanban",
+        "hybrid project management approaches"
+      ],
+      "raw_text": "Introduction to agile project management, agile principles and values, Scrum framework: roles, events and artifacts, basic concept of Kanban, hybrid project management approaches."
+    },
+    {
+      "unit_number": 2,
+      "title": "PROGRAM AND PORTFOLIO MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "Difference between project",
+        "program and portfolio management",
+        "program management concepts",
+        "portfolio selection and prioritization",
+        "alignment of projects with organizational strategy"
+      ],
+      "raw_text": "Difference between project, program and portfolio management, program management concepts, portfolio selection and prioritization, alignment of projects with organizational strategy."
+    },
+    {
+      "unit_number": 3,
+      "title": "PROJECT PROCUREMENT AND CONTRACT MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "Procurement management process",
+        "types of contracts",
+        "vendor selection and evaluation",
+        "basic concept of contract administration",
+        "claims and dispute resolution in engineering projects"
+      ],
+      "raw_text": "Procurement management process, types of contracts, vendor selection and evaluation, basic concept of contract administration, claims and dispute resolution in engineering projects."
+    },
+    {
+      "unit_number": 4,
+      "title": "PROJECT MANAGEMENT MATURITY AND GOVERNANCE",
+      "hours": null,
+      "topics": [
+        "Overview of project management maturity models",
+        "organizational project management",
+        "project governance structures",
+        "project management office (PMO): roles and functions"
+      ],
+      "raw_text": "Overview of project management maturity models, organizational project management, project governance structures, project management office (PMO): roles and functions."
+    },
+    {
+      "unit_number": 5,
+      "title": "CAPSTONE PROJECT APPLICATION",
+      "hours": null,
+      "topics": [
+        "Integration of project management knowledge areas",
+        "development of a comprehensive project management plan for an engineering scenario",
+        "application of planning",
+        "scheduling",
+        "cost",
+        "risk",
+        "quality and leadership concepts",
+        "presentation and evaluation of capstone project work"
+      ],
+      "raw_text": "Integration of project management knowledge areas, development of a comprehensive project management plan for an engineering scenario, application of planning, scheduling, cost, risk, quality and leadership concepts, presentation and evaluation of capstone project work."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

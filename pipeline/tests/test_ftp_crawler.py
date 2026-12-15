@@ -226,7 +226,7 @@ def test_compute_diff_detects_added_modified_removed():
         RemoteEntry("/B. E/CSE/REGULAR/SUMMER-2024/OS.pdf", 1500, "05-02-24 11:00AM", "OS.pdf"),
         RemoteEntry("/B. E/CSE/REGULAR/SUMMER-2025/AI.pdf", 3000, "05-02-25 11:00AM", "AI.pdf"),
     ]
-    diff = compute_diff(remote, manifest, host="103.220.82.76")
+    diff = compute_diff(remote, manifest, host="ftp.example.invalid")
     assert diff.changed is True
     assert len(diff.added) == 1
     assert diff.added[0]["ftp_path"].endswith("AI.pdf")

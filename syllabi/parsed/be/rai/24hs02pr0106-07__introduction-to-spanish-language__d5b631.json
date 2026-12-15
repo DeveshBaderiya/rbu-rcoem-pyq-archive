@@ -1,0 +1,37 @@
+{
+  "course_slug": "introduction-to-spanish-language",
+  "course_code": "24HS02PR0106-07",
+  "course_name": "Introduction to Spanish Language",
+  "source_file": "0.-Latest.RAI-Scheme-Syllabus-2024-25.4-July.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "List of Practicals",
+      "hours": null,
+      "topics": [
+        "Practical-1: Orientation about Spain",
+        "the language",
+        "and culture Practical-2: Communication Skills 1: Vocabulary building for everyday conversations Practical -3: Practice sessions Practical-4: Reading and writing Skills: Reading and writing simple text in Spanish Practical-5: Practice sessions Practical-6: Communication Skills 2: listening comprehension Practical-7: Practice sessions Practical-8: Writing Skills: Write basic Spanish and practice"
+      ],
+      "raw_text": "Practical-1: Orientation about Spain, the language, and culture Practical-2: Communication Skills 1: Vocabulary building for everyday conversations Practical -3: Practice sessions Practical-4: Reading and writing Skills: Reading and writing simple text in Spanish Practical-5: Practice sessions Practical-6: Communication Skills 2: listening comprehension Practical-7: Practice sessions Practical-8: Writing Skills: Write basic Spanish and practice"
+    },
+    {
+      "unit_number": 2,
+      "title": "Recommended reading",
+      "hours": null,
+      "topics": [
+        "1. 15-Minute Spanish by Ana Bremon 2",
+        "Aula Internacional 1 by Jaime Corpas ,Eva Garcia, Agustin Garmendia. 3",
+        "Chicos Chicas Libro del Alumno by Mar\u00eda \u00c1ngeles Palomino"
+      ],
+      "raw_text": "1. 15-Minute Spanish by Ana Bremon 2. Aula Internacional 1 by Jaime Corpas ,Eva Garcia, Agustin Garmendia. 3. Chicos Chicas Libro del Alumno by Mar\u00eda \u00c1ngeles Palomino"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20240704,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

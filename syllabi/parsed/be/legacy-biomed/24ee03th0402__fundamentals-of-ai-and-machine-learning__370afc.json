@@ -1,0 +1,90 @@
+{
+  "course_slug": "fundamentals-of-ai-and-machine-learning",
+  "course_code": "24EE03TH0402",
+  "course_name": "Fundamentals of AI and Machine Learning",
+  "source_file": "RBU_Biomedical_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction To Artificial Intelligence : Definition \u2013 Future of Artif",
+      "hours": 5,
+      "topics": [
+        "Introduction To Artificial Intelligence : Definition \u2013 Future of Artificial Intelligence \u2013Characteristic of Intelligent Agents \u2013 Typical Intelligent Agents \u2013Problem Solving Approach to Typical AI problems",
+        "Problem solving by Searching: Uninformed and informed strategies and implementation",
+        "Path planning",
+        "Constraint Satisfaction Problems (CSP)"
+      ],
+      "raw_text": "Introduction To Artificial Intelligence : Definition \u2013 Future of Artificial Intelligence \u2013Characteristic of Intelligent Agents \u2013 Typical Intelligent Agents \u2013Problem Solving Approach to Typical AI problems. Problem solving by Searching: Uninformed and informed strategies and implementation, Path planning, Constraint Satisfaction Problems (CSP)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Knowledge Representation: Logical Agents\u2013 Propositional and first orde",
+      "hours": 7,
+      "topics": [
+        "Knowledge Representation: Logical Agents\u2013 Propositional and first order Predicate logic-\u2013inference\u2013 Knowledge representation and Automated Planning\u2013 Uncertain Knowledge and Reasoning: Quantifying uncertainty\u2013 probabilistic reasoning"
+      ],
+      "raw_text": "Knowledge Representation: Logical Agents\u2013 Propositional and first order Predicate logic-\u2013inference\u2013 Knowledge representation and Automated Planning\u2013 Uncertain Knowledge and Reasoning: Quantifying uncertainty\u2013 probabilistic reasoning;"
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to machine learning",
+      "hours": 6,
+      "topics": [
+        "Introduction to machine learning",
+        "the concept learning task",
+        "Inductive Learning Bias",
+        "FIND-S and Candidate- Elimination algorithm",
+        "Decision Trees",
+        "Basic decision trees learning algorithm",
+        "inductive bias in decision tree learning",
+        "overfitting"
+      ],
+      "raw_text": "Introduction to machine learning, the concept learning task, Inductive Learning Bias, FIND-S and Candidate- Elimination algorithm, Decision Trees, Basic decision trees learning algorithm, inductive bias in decision tree learning, overfitting."
+    },
+    {
+      "unit_number": 4,
+      "title": "Supervised learning algorithms: Linear and Logistic Regression \u2013 Bias/",
+      "hours": 6,
+      "topics": [
+        "Supervised learning algorithms: Linear and Logistic Regression \u2013 Bias/Variance Trade-off",
+        "Regularization",
+        "Variants of Gradient Descent",
+        "Support Vector Machines",
+        "Kernel functions in SVM"
+      ],
+      "raw_text": "Supervised learning algorithms: Linear and Logistic Regression \u2013 Bias/Variance Trade-off, Regularization, Variants of Gradient Descent, Support Vector Machines, Kernel functions in SVM."
+    },
+    {
+      "unit_number": 5,
+      "title": "Artificial Neural Networks",
+      "hours": 5,
+      "topics": [
+        "Artificial Neural Networks",
+        "Perceptron",
+        "Multilayer networks and Backpropagation algorithm",
+        "Introduction to Deep Neural networks",
+        "Recurrent Neural Networks (RNNs) and Convolutional Neural Networks (CNNs)"
+      ],
+      "raw_text": "Artificial Neural Networks, Perceptron, Multilayer networks and Backpropagation algorithm, Introduction to Deep Neural networks, Recurrent Neural Networks (RNNs) and Convolutional Neural Networks (CNNs)."
+    },
+    {
+      "unit_number": 6,
+      "title": "Unsupervised learning algorithms: Instance based learning",
+      "hours": 6,
+      "topics": [
+        "Unsupervised learning algorithms: Instance based learning",
+        "K-Means clustering",
+        "and Gaussian Mixture Models",
+        "Dimensionality Reduction-PCA, PAC Learnability , Multi-class Classification"
+      ],
+      "raw_text": "Unsupervised learning algorithms: Instance based learning, K-Means clustering, and Gaussian Mixture Models. Dimensionality Reduction-PCA, PAC Learnability , Multi-class Classification"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

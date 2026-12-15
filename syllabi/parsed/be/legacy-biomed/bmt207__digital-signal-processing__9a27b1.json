@@ -1,0 +1,78 @@
+{
+  "course_slug": "digital-signal-processing",
+  "course_code": "BMT207",
+  "course_name": "Digital Signal Processing",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Module \u2013 1 Discrete Time Fourier Transform (DTFT)",
+      "hours": null,
+      "topics": [
+        "Analysis of LTI system using DTFT",
+        "block diagram and signal flow graph representation of linear constant coefficient difference equations"
+      ],
+      "raw_text": "Analysis of LTI system using DTFT, block diagram and signal flow graph representation of linear constant coefficient difference equations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Module \u2013 2 Z-transform",
+      "hours": null,
+      "topics": [
+        "Z-transform and its properties",
+        "analysis of LTI discrete time system using Z transform",
+        "Relation b etween Laplace and Z transform",
+        "Inverse Z-transform",
+        "Unilateral Z- transform"
+      ],
+      "raw_text": "Z-transform and its properties, analysis of LTI discrete time system using Z transform, Relation b etween Laplace and Z transform, Inverse Z-transform, Unilateral Z- transform."
+    },
+    {
+      "unit_number": 3,
+      "title": "Module \u2013 3 Discrete Fourier Transform (DFT)",
+      "hours": null,
+      "topics": [
+        "Frequency Domain sampling",
+        "DFT and its properties",
+        "filtering of long data sequences using overlap- save method and overlap-add method",
+        "Radix-2 Fast Fourier Transform (FFT) algorithms"
+      ],
+      "raw_text": "Frequency Domain sampling, DFT and its properties, filtering of long data sequences using overlap- save method and overlap-add method, Radix-2 Fast Fourier Transform (FFT) algorithms."
+    },
+    {
+      "unit_number": 4,
+      "title": "Module \u2013 4 Design of FIR filter",
+      "hours": null,
+      "topics": [
+        "Digital filter concepts",
+        "FIR filters Design techniques: Fourier series",
+        "Windows (Rectangular, Bartlett, Hanning, Hamming, Blackman, Kaiser) and Optimal frequency sampling",
+        "structures for FIR systems"
+      ],
+      "raw_text": "Digital filter concepts, FIR filters Design techniques: Fourier series, Windows (Rectangular, Bartlett, Hanning, Hamming, Blackman, Kaiser) and Optimal frequency sampling, structures for FIR systems."
+    },
+    {
+      "unit_number": 5,
+      "title": "Module \u2013 5 Design of IIR filter",
+      "hours": null,
+      "topics": [
+        "Impulse invariance transformation",
+        "Bilinear Transformation",
+        "Design of Butterworth and Chebyshev filters",
+        "structures for IIR systems",
+        "Module \u2013 6 DSP hardware and Finite word length effects Quantization by truncation and Rounding",
+        "Quantization of Input data and filter coefficients",
+        "Applications of",
+        "DSP in Bio medical Engineering"
+      ],
+      "raw_text": "Impulse invariance transformation, Bilinear Transformation, Design of Butterworth and Chebyshev filters, structures for IIR systems. Module \u2013 6 DSP hardware and Finite word length effects Quantization by truncation and Rounding, Quantization of Input data and filter coefficients, Applications of | DSP in Bio medical Engineering."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

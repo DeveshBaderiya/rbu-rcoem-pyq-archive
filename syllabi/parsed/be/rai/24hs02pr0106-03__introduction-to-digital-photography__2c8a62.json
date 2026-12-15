@@ -1,0 +1,25 @@
+{
+  "course_slug": "introduction-to-digital-photography",
+  "course_code": "24HS02PR0106-03",
+  "course_name": "Introduction to Digital Photography",
+  "source_file": "RAI-2024-25_scheme-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical1",
+      "hours": null,
+      "topics": [
+        "Practical1: Orientationindigitalphotography:Genres",
+        "camerahandlingandsettings Practical2:RulesofComposition Practical3: RulesofComposition:Practicesessions Practical4: UnderstandingExposureandArtofPre-Visualization Practical 5: Rules of Composition and Art of Pre-Visualization: Practice sessions Practical6:PostProcessingPhotographsandPortfoliocreation Practical7:PostProcessingPhotographs:Practicesessions Practical8:Portfoliofinalizationandpresentationinselectedgenre"
+      ],
+      "raw_text": "Practical1: Orientationindigitalphotography:Genres, camerahandlingandsettings Practical2:RulesofComposition Practical3: RulesofComposition:Practicesessions Practical4: UnderstandingExposureandArtofPre-Visualization Practical 5: Rules of Composition and Art of Pre-Visualization: Practice sessions Practical6:PostProcessingPhotographsandPortfoliocreation Practical7:PostProcessingPhotographs:Practicesessions Practical8:Portfoliofinalizationandpresentationinselectedgenre."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

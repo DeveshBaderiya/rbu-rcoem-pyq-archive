@@ -1,0 +1,98 @@
+{
+  "course_slug": "managerial-economics",
+  "course_code": "26SM50TH1178",
+  "course_name": "Managerial Economics",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Demand and Supply Analysis",
+      "hours": null,
+      "topics": [
+        "Theory of Demand: Demand function",
+        "determinants of demand",
+        "demand schedule and curve",
+        "Elasticity of Demand: Types and significance",
+        "Demand Estimation: Marketing research approaches",
+        "forecasting techniques",
+        "Supply Analysis: Supply function",
+        "Law of Supply",
+        "elasticity of supply"
+      ],
+      "raw_text": "Theory of Demand: Demand function, determinants of demand, demand schedule and curve, Elasticity of Demand: Types and significance, Demand Estimation: Marketing research approaches, forecasting techniques, Supply Analysis: Supply function, Law of Supply, elasticity of supply"
+    },
+    {
+      "unit_number": 2,
+      "title": "Production & Cost Analysis",
+      "hours": null,
+      "topics": [
+        "Production Function: Concept",
+        "short-run and long-run production functions",
+        "Law of Variable",
+        "Proportions and Returns to Scale",
+        "Cost Concepts: Fixed",
+        "variable",
+        "total",
+        "average",
+        "and marginal costs",
+        "Cost-output relationship",
+        "cost curves",
+        "Economies and diseconomies of scale"
+      ],
+      "raw_text": "Production Function: Concept, short-run and long-run production functions, Law of Variable, Proportions and Returns to Scale, Cost Concepts: Fixed, variable, total, average, and marginal costs, Cost-output relationship, cost curves, Economies and diseconomies of scale"
+    },
+    {
+      "unit_number": 3,
+      "title": "Market Structure and Pricing Practices",
+      "hours": null,
+      "topics": [
+        "Types of market structures: Perfect competition",
+        "Monopoly",
+        "Monopolistic competition",
+        "Oligopoly",
+        "Price- output determination (short run and long run)",
+        "Pricing philosophies and strategies",
+        "Price discrimination and practical pricing methods"
+      ],
+      "raw_text": "Types of market structures: Perfect competition, Monopoly, Monopolistic competition, Oligopoly, Price- output determination (short run and long run), Pricing philosophies and strategies, Price discrimination and practical pricing methods"
+    },
+    {
+      "unit_number": 4,
+      "title": "National Income Accounting",
+      "hours": null,
+      "topics": [
+        "Concepts: GDP",
+        "GNP",
+        "NNP",
+        "Personal Income",
+        "Disposable Income",
+        "Methods of measuring national income: Income",
+        "Expenditure",
+        "Output methods",
+        "Importance and limitations of national income accounting"
+      ],
+      "raw_text": "Concepts: GDP, GNP, NNP, Personal Income, Disposable Income, Methods of measuring national income: Income, Expenditure, Output methods, Importance and limitations of national income accounting"
+    },
+    {
+      "unit_number": 5,
+      "title": "Business Cycles and Macroeconomic Policies",
+      "hours": null,
+      "topics": [
+        "Phases of business cycle and cyclical fluctuations",
+        "Multiplier and Accelerator concepts",
+        "Inflation and Deflation: Types",
+        "causes",
+        "effects",
+        "Fiscal and Monetary Policy instruments and their impact"
+      ],
+      "raw_text": "Phases of business cycle and cyclical fluctuations, Multiplier and Accelerator concepts, Inflation and Deflation: Types, causes, effects, Fiscal and Monetary Policy instruments and their impact"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

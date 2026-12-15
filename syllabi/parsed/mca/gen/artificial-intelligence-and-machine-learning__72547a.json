@@ -1,0 +1,100 @@
+{
+  "course_slug": "artificial-intelligence-and-machine-learning",
+  "course_code": null,
+  "course_name": "(Artificial Intelligence and Machine Learning)",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cloud Data Analytics",
+      "hours": null,
+      "topics": [
+        "Introduction to cloud computing",
+        "Data analytics in cloud environments",
+        "Benefits of cloud computing in data analytics",
+        "Cloud data lifecycle: data acquisition",
+        "storage",
+        "processing",
+        "visualization",
+        "Roles and responsibilities of cloud data analysts",
+        "Overview of tools: BigQuery",
+        "Google Cloud Storage"
+      ],
+      "raw_text": "Introduction to cloud computing, Data analytics in cloud environments, Benefits of cloud computing in data analytics, Cloud data lifecycle: data acquisition, storage, processing, visualization, Roles and responsibilities of cloud data analysts, Overview of tools: BigQuery, Google Cloud Storage"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Management and Storage in the Cloud",
+      "hours": null,
+      "topics": [
+        "Data structuring and organization in cloud systems",
+        "Data lakehouse architecture",
+        "Cloud storage tools: BigQuery",
+        "Google Cloud Storage",
+        "Dataproc",
+        "Data discovery: Analytics Hub",
+        "Dataplex",
+        "Data lineage and governance concepts",
+        "Querying datasets and performance optimization (partitioning)"
+      ],
+      "raw_text": "Data structuring and organization in cloud systems, Data lakehouse architecture, Cloud storage tools: BigQuery, Google Cloud Storage, Dataproc, Data discovery: Analytics Hub, Dataplex, Data lineage and governance concepts, Querying datasets and performance optimization (partitioning)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Transformation in the Cloud",
+      "hours": null,
+      "topics": [
+        "Data journey: collection to activation",
+        "Role of data transformation in analytics",
+        "Data pipelines and workflow management",
+        "ETL vs ELT processes",
+        "Data mapping and transformation planning",
+        "Optimization strategies for cloud data processing"
+      ],
+      "raw_text": "Data journey: collection to activation, Role of data transformation in analytics , Data pipelines and workflow management, ETL vs ELT processes, Data mapping and transformation planning, Optimization strategies for cloud data processing"
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Visualization and Storytelling",
+      "hours": null,
+      "topics": [
+        "Importance of data visualization in analytics",
+        "Visualization workflow: storytelling",
+        "planning",
+        "exploration",
+        "presentation",
+        "UI/UX principles in dashboard design",
+        "Cloud-native visualization 34 tools",
+        "Data modeling: dimensions and measures",
+        "Dashboard and report development",
+        "Version control (Git) and semantic modeling (LookML basics)"
+      ],
+      "raw_text": "Importance of data visualization in analytics, Visualization workflow: storytelling, planning, exploration, presentation, UI/UX principles in dashboard design, Cloud-native visualization 34 tools, Data modeling: dimensions and measures, Dashboard and report development, Version control (Git) and semantic modeling (LookML basics)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Capstone Project and Professional Preparation",
+      "hours": null,
+      "topics": [
+        "End-to-end cloud data lifecycle project",
+        "Problem definition and feasibility analysis",
+        "Data collection",
+        "processing",
+        "and storage",
+        "Dashboard development and insight presentation",
+        "Troubleshooting data workflow issues",
+        "Resume building and interview preparation for data analyst roles References : MOOC Course Google Platform",
+        "NPTEL 35 SYLLABUS OF SEMESTER - III",
+        "MCA (MASTER OF COMPUTER APPLICATIONS) (Artificial Intelligence and Machine Learning)"
+      ],
+      "raw_text": "End-to-end cloud data lifecycle project, Problem definition and feasibility analysis, Data collection, processing, and storage, Dashboard development and insight presentation, Troubleshooting data workflow issues, Resume building and interview preparation for data analyst roles References : MOOC Course Google Platform, NPTEL 35 SYLLABUS OF SEMESTER - III, MCA (MASTER OF COMPUTER APPLICATIONS) (Artificial Intelligence and Machine Learning)"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,32 @@
+{
+  "course_slug": "mobile-applications-and-development-lab",
+  "course_code": "24CS18PR0601",
+  "course_name": "Mobile Applications and Development Lab",
+  "source_file": "BCA-2024-2028.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "1. Getting Started with Flutter",
+      "hours": null,
+      "topics": [
+        "Minimum 8 practicals and assignments based on but not limited to the following topics: 1",
+        "Getting Started with Flutter: Hello World App 2",
+        "Designing Interactive Forms with Input Validation 3",
+        "Screen Navigation and Route Management in Flutter 4",
+        "Developing a To-Do List App using Stateful Widgets 5",
+        "Fetching and Displaying Data from REST APIs 6",
+        "User Authentication with Firebase in Flutter Apps 7",
+        "Using Shared Preferences for Local Data Storage 8",
+        "Mini Project: Building a Feature-Rich Mobile Application with Flutter"
+      ],
+      "raw_text": "Minimum 8 practicals and assignments based on but not limited to the following topics: 1. Getting Started with Flutter: Hello World App 2. Designing Interactive Forms with Input Validation 3. Screen Navigation and Route Management in Flutter 4. Developing a To-Do List App using Stateful Widgets 5. Fetching and Displaying Data from REST APIs 6. User Authentication with Firebase in Flutter Apps 7. Using Shared Preferences for Local Data Storage 8. Mini Project: Building a Feature-Rich Mobile Application with Flutter"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,81 @@
+{
+  "course_slug": "iiot",
+  "course_code": "24ES55PR1289-3",
+  "course_name": "IIoT",
+  "source_file": "M.-Tech.Ind-Automation-Robotics-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "The Internet of Things",
+      "hours": null,
+      "topics": [
+        "An Overview Internet of Things",
+        "Conceptual framework and architecture",
+        "Internet of Things",
+        "Machine to Machine (M2M)"
+      ],
+      "raw_text": "An Overview Internet of Things, Conceptual framework and architecture, Internet of Things, Machine to Machine (M2M)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Internet Principles",
+      "hours": null,
+      "topics": [
+        "The IP Protocol Suite (TCP/IP)",
+        "IPv6",
+        "Application Layer Protocols: HTTP",
+        "Encrypted HTTP",
+        "Other Application Layer Protocols"
+      ],
+      "raw_text": "The IP Protocol Suite (TCP/IP), IPv6, Application Layer Protocols: HTTP, Encrypted HTTP, Other Application Layer Protocols."
+    },
+    {
+      "unit_number": 3,
+      "title": "Communication Protocols",
+      "hours": null,
+      "topics": [
+        "Networking and communication protocols",
+        "Application layers",
+        "standard libraries",
+        "Blutooth",
+        "Wifi",
+        "Zigbee",
+        "WSN"
+      ],
+      "raw_text": "Networking and communication protocols, Application layers, standard libraries, Blutooth, Wifi, Zigbee, WSN."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Arduino sketch Programming",
+      "hours": null,
+      "topics": [
+        "Microcontroller and microprocessor",
+        "Arduino and Raspberry pi hardware",
+        "Intel Adison",
+        "Gallilio",
+        "RFID",
+        "ARM Cortex boards"
+      ],
+      "raw_text": "Microcontroller and microprocessor, Arduino and Raspberry pi hardware, Intel Adison, Gallilio, RFID, ARM Cortex boards."
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications of IoT",
+      "hours": null,
+      "topics": [
+        "Case studies or mini projects in some of the areas like: Home Automation",
+        "Agriculture sector",
+        "health sector",
+        "Automotive etc"
+      ],
+      "raw_text": "Case studies or mini projects in some of the areas like: Home Automation, Agriculture sector, health sector, Automotive etc."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

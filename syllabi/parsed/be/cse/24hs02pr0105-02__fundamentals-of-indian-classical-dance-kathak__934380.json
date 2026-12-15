@@ -1,0 +1,48 @@
+{
+  "course_slug": "fundamentals-of-indian-classical-dance-kathak",
+  "course_code": "24HS02PR0105-02",
+  "course_name": "Fundamentals of Indian Classical Dance: Kathak",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical -1",
+      "hours": null,
+      "topics": [
+        "Practical -1: Orientation in Kathak",
+        "Correct posture of kathak",
+        "Basic Movements and exercise Stepping",
+        "Chakkar of 5 count (Bhramari)",
+        "Practical -2: practice sessions of practical 1 Practical -3: Hastaks",
+        "Hastaks and Steppings",
+        "Reciting asamyukta Mudra shloka",
+        "Hastak and steppings Practical -4: practice sessions of practical 3 Practical -5: Todas and Asamyukta hasta mudra shlok",
+        "Vandana of Shlok",
+        "2 Todas and Vandana",
+        "Ghante Ki Tihai",
+        "Practical -6: practice sessions of practical 5 Practical -7: 2 1 Chakkardar Toda and Ginnti Ki Tihai",
+        "2 Todas and 1 Chakkardar Toda",
+        "practice sessions Practical -8: Final performances"
+      ],
+      "raw_text": "Practical -1: Orientation in Kathak. Correct posture of kathak, Basic Movements and exercise Stepping, Chakkar of 5 count (Bhramari), Practical -2: practice sessions of practical 1 Practical -3: Hastaks, Hastaks and Steppings, Reciting asamyukta Mudra shloka, Hastak and steppings Practical -4: practice sessions of practical 3 Practical -5: Todas and Asamyukta hasta mudra shlok, Vandana of Shlok, 2 Todas and Vandana, Ghante Ki Tihai, Practical -6: practice sessions of practical 5 Practical -7: 2 1 Chakkardar Toda and Ginnti Ki Tihai, 2 Todas and 1 Chakkardar Toda, practice sessions Practical -8: Final performances."
+    },
+    {
+      "unit_number": 2,
+      "title": "Recommended reading",
+      "hours": null,
+      "topics": [
+        "Kathak Volume1 A \"Theoretical & Practical Guide\" (Kathak Dance Book)",
+        "Marami Medhi & Debasish Talukdar",
+        "Anshika Publication (13 September 2022)"
+      ],
+      "raw_text": "1. Kathak Volume1 A \"Theoretical & Practical Guide\" (Kathak Dance Book), Marami Medhi & Debasish Talukdar, 2022, Anshika Publication (13 September 2022)"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

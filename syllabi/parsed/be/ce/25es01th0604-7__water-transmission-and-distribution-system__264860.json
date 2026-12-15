@@ -1,0 +1,104 @@
+{
+  "course_slug": "water-transmission-and-distribution-system",
+  "course_code": "25ES01TH0604-7",
+  "course_name": "Water Transmission & Distribution System",
+  "source_file": "RBU-B.Tech-CIVIL-INFRA-3-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Water Transmission Systems",
+      "hours": 6,
+      "topics": [
+        "Overview of water supply schemes",
+        "Components: source, intake, treatment, transmission, distribution",
+        "Types of transmission systems: \u25cb Gravity system \u25cb Pumping system \u25cb Combined system",
+        "Design considerations and challenges"
+      ],
+      "raw_text": "\u25cf Overview of water supply schemes \u25cf Components: source, intake, treatment, transmission, distribution \u25cf Types of transmission systems: \u25cb Gravity system \u25cb Pumping system \u25cb Combined system \u25cf Design considerations and challenges"
+    },
+    {
+      "unit_number": 2,
+      "title": "Hydraulic Design of Transmission Pipelines",
+      "hours": 8,
+      "topics": [
+        "Flow through pipes: major and minor losses",
+        "Head loss equations: Darcy\u2013Weisbach, Hazen\u2013Williams",
+        "Selection of pipe diameter and material",
+        "Economic design of pipelines",
+        "Surge analysis (introductory) and water hammer",
+        "Pipe appurtenances: valves, air valves, surge tanks"
+      ],
+      "raw_text": "\u25cf Flow through pipes: major and minor losses \u25cf Head loss equations: Darcy\u2013Weisbach, Hazen\u2013Williams \u25cf Selection of pipe diameter and material \u25cf Economic design of pipelines \u25cf Surge analysis (introductory) and water hammer \u25cf Pipe appurtenances: valves, air valves, surge tanks"
+    },
+    {
+      "unit_number": 3,
+      "title": "Pumping Systems and Transmission Structures",
+      "hours": 8,
+      "topics": [
+        "Types of pumps (centrifugal, submersible)",
+        "Pump selection and characteristics",
+        "Pumping stations: layout and components",
+        "Rising mains and force mains design",
+        "Storage reservoirs: balancing and service reservoirs"
+      ],
+      "raw_text": "\u25cf Types of pumps (centrifugal, submersible) \u25cf Pump selection and characteristics \u25cf Pumping stations: layout and components \u25cf Rising mains and force mains design \u25cf Storage reservoirs: balancing and service reservoirs"
+    },
+    {
+      "unit_number": 4,
+      "title": "Water Distribution Systems",
+      "hours": 8,
+      "topics": [
+        "Objectives and requirements of distribution systems",
+        "Types of distribution networks: \u25cb Dead-end system \u25cb Grid iron system \u25cb Ring system \u25cb Radial system",
+        "Methods of distribution: continuous vs intermittent supply",
+        "Design period and population forecasting"
+      ],
+      "raw_text": "\u25cf Objectives and requirements of distribution systems \u25cf Types of distribution networks: \u25cb Dead-end system \u25cb Grid iron system \u25cb Ring system \u25cb Radial system \u25cf Methods of distribution: continuous vs intermittent supply \u25cf Design period and population forecasting"
+    },
+    {
+      "unit_number": 5,
+      "title": "Analysis of Pipe Networks",
+      "hours": 6,
+      "topics": [
+        "Hydraulic analysis methods: \u25cb Hardy Cross method \u25cb Equivalent pipe method",
+        "Introduction to looped network analysis",
+        "Pressure and flow distribution",
+        "Detection of deficiencies in networks"
+      ],
+      "raw_text": "\u25cf Hydraulic analysis methods: \u25cb Hardy Cross method \u25cb Equivalent pipe method \u25cf Introduction to looped network analysis \u25cf Pressure and flow distribution \u25cf Detection of deficiencies in networks"
+    },
+    {
+      "unit_number": 6,
+      "title": "Operation, Maintenance, and Smart Water Systems",
+      "hours": 6,
+      "topics": [
+        "Leakage detection and control",
+        "Pipe maintenance and rehabilitation",
+        "Non-revenue water (NRW) management",
+        "Introduction to SCADA systems",
+        "Smart water distribution and IoT applications",
+        "Sustainable practices in water supply"
+      ],
+      "raw_text": "\u25cf Leakage detection and control \u25cf Pipe maintenance and rehabilitation \u25cf Non-revenue water (NRW) management \u25cf Introduction to SCADA systems \u25cf Smart water distribution and IoT applications \u25cf Sustainable practices in water supply"
+    },
+    {
+      "unit_number": 7,
+      "title": "Standards, Codes, and Design Guidelines",
+      "hours": 4,
+      "topics": [
+        "Overview of Bureau of Indian Standards (BIS) codes",
+        "CPHEEO Manual on Water Supply",
+        "Design standards for urban and rural water supply",
+        "Fire demand and emergency provisions"
+      ],
+      "raw_text": "\u25cf Overview of Bureau of Indian Standards (BIS) codes \u25cf CPHEEO Manual on Water Supply \u25cf Design standards for urban and rural water supply \u25cf Fire demand and emergency provisions"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

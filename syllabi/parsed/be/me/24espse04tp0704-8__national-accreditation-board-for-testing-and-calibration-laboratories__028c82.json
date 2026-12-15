@@ -1,0 +1,80 @@
+{
+  "course_slug": "national-accreditation-board-for-testing-and-calibration-laboratories",
+  "course_code": "24ESPSE04TP0704-8",
+  "course_name": "National Accreditation Board for Testing and Calibration Laboratories",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to NABL and Laboratory Accreditation",
+      "hours": null,
+      "topics": [
+        "Overview of NABL",
+        "its purpose, structure, and operations",
+        "need for accreditation",
+        "international recognition",
+        "accreditation process and benefits",
+        "Teaching and Evaluation Scheme Session: 2024-25 119 of 151"
+      ],
+      "raw_text": "09 Hrs. Overview of NABL; its purpose, structure, and operations; need for accreditation; international recognition; accreditation process and benefits. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 119 of 151"
+    },
+    {
+      "unit_number": 2,
+      "title": "ISO/IEC 17024: General Requirements",
+      "hours": null,
+      "topics": [
+        "Overview of ISO/IEC 17024:2017",
+        "scope, normative references, terms and definitions",
+        "general, structural, and resource requirements for laboratories"
+      ],
+      "raw_text": "09 Hrs. Overview of ISO/IEC 17024:2017; scope, normative references, terms and definitions; general, structural, and resource requirements for laboratories."
+    },
+    {
+      "unit_number": 3,
+      "title": "Process and Management Requirements",
+      "hours": null,
+      "topics": [
+        "Requirements for test/calibration methods",
+        "equipment",
+        "sampling",
+        "handling of items",
+        "technical records",
+        "risk-based thinking",
+        "and corrective actions"
+      ],
+      "raw_text": "9 Hrs. Requirements for test/calibration methods, equipment, sampling, handling of items, technical records, risk-based thinking, and corrective actions."
+    },
+    {
+      "unit_number": 4,
+      "title": "Quality System Documentation and Auditing",
+      "hours": null,
+      "topics": [
+        "Quality manual, SOPs, records",
+        "internal audits and management reviews",
+        "audit planning, execution, and reporting",
+        "non- conformance and corrective actions"
+      ],
+      "raw_text": "9 Hrs. Quality manual, SOPs, records; internal audits and management reviews; audit planning, execution, and reporting; non- conformance and corrective actions."
+    },
+    {
+      "unit_number": 5,
+      "title": "Proficiency Testing and Laboratory Information Systems",
+      "hours": null,
+      "topics": [
+        "Inter-laboratory comparisons",
+        "proficiency testing programs",
+        "data integrity",
+        "laboratory information management systems (LIMS)",
+        "ethical and legal aspects"
+      ],
+      "raw_text": "9 Hrs. Inter-laboratory comparisons; proficiency testing programs; data integrity; laboratory information management systems (LIMS); ethical and legal aspects."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

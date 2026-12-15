@@ -1,0 +1,72 @@
+{
+  "course_slug": "backend-technologies-03-00-00",
+  "course_code": "26CS01TH0507",
+  "course_name": "Backend Technologies 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO BACKEND DEVELOPMENT",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of the client-server model",
+        "overview of backend technologies (Node.js/Python/PHP)",
+        "basic concept of setting up a backend development environment"
+      ],
+      "raw_text": "0 Basic concept of the client-server model, overview of backend technologies (Node.js/Python/PHP), basic concept of setting up a backend development environment."
+    },
+    {
+      "unit_number": 2,
+      "title": "BUILDING RESTFUL APIS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of REST architecture principles",
+        "overview of HTTP methods and status codes",
+        "basic concept of designing and implementing RESTful API endpoints"
+      ],
+      "raw_text": "0 Basic concept of REST architecture principles, overview of HTTP methods and status codes, basic concept of designing and implementing RESTful API endpoints."
+    },
+    {
+      "unit_number": 3,
+      "title": "DATABASE INTEGRATION",
+      "hours": null,
+      "topics": [
+        "0 Overview of relational (SQL) and non-relational (NoSQL) databases",
+        "basic concept of connecting backend applications to databases",
+        "overview of CRUD operations"
+      ],
+      "raw_text": "0 Overview of relational (SQL) and non-relational (NoSQL) databases, basic concept of connecting backend applications to databases, overview of CRUD operations."
+    },
+    {
+      "unit_number": 4,
+      "title": "AUTHENTICATION AND SESSION MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of authentication mechanisms",
+        "overview of session management",
+        "basic concept of token-based authentication (JWT)",
+        "basic security practices for backend applications"
+      ],
+      "raw_text": "0 Basic concept of authentication mechanisms, overview of session management, basic concept of token-based authentication (JWT), basic security practices for backend applications."
+    },
+    {
+      "unit_number": 5,
+      "title": "BACKEND APPLICATION DEVELOPMENT AND DEPLOYMENT",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of building a simple backend web application",
+        "overview of testing backend APIs",
+        "basic concept of deployment platforms and hosting",
+        "introduction to version control for backend projects"
+      ],
+      "raw_text": "0 Basic concept of building a simple backend web application, overview of testing backend APIs, basic concept of deployment platforms and hosting, introduction to version control for backend projects."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,51 @@
+{
+  "course_slug": "industrial-structures",
+  "course_code": "CET458-1",
+  "course_name": "Industrial Structures",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Introduction : Industrial building frames: Types of frames",
+        "bracing",
+        "gantry girders and columns",
+        "workshop sheds",
+        "trussed bents",
+        "Introduction to Pre Engineered Buildings",
+        "Chimneys : Loads and stresses in chimney shaft",
+        "earthquake and wind effect",
+        "stresses due to temperature difference",
+        "combined effect of loads and temperature",
+        "temperature",
+        "Design of chimney",
+        "Silos and Bunkers : Jassen's theory, Airy's theory, Shallow and deep bins",
+        "Rectangular bunkers with slopping bottom, Rectangular bunkers with high side walls",
+        "Steel stacks",
+        "introduction",
+        "force acting on a steel stack",
+        "design consideration",
+        "design example of stacks",
+        "Machine foundations : Introduction",
+        "machine vibration",
+        "structural design of foundation to rotary machines",
+        "impact machines",
+        "vibration characteristics",
+        "design consideration of foundation to impact machine",
+        "grillage",
+        "pile and raft foundation",
+        "Pre engineered structures"
+      ],
+      "raw_text": "Introduction : Industrial building frames: Types of frames, bracing, gantry girders and columns, workshop sheds, trussed bents. Introduction to Pre Engineered Buildings. Chimneys : Loads and stresses in chimney shaft, earthquake and wind effect, stresses due to temperature difference, combined effect of loads and temperature, temperature. Design of chimney; Silos and Bunkers : Jassen's theory, Airy's theory, Shallow and deep bins. Rectangular bunkers with slopping bottom, Rectangular bunkers with high side walls; Steel stacks; introduction, force acting on a steel stack, design consideration, design example of stacks; Machine foundations : Introduction, machine vibration, structural design of foundation to rotary machines, impact machines, vibration characteristics, design consideration of foundation to impact machine, grillage, pile and raft foundation. Pre engineered structures."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

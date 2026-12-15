@@ -1,0 +1,71 @@
+{
+  "course_slug": "cyber-laws-and-ethics",
+  "course_code": "ITT4006",
+  "course_name": "Cyber Laws and Ethics",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cyber laws: Cyber laws in India, International cyber laws",
+      "hours": null,
+      "topics": [
+        "Introduction to Cyber laws: Cyber laws in India, International cyber laws"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Cyber-crimes: classification, cyber-crimes against individuals, cyber-crimes against property",
+      "hours": null,
+      "topics": [
+        "cyber-crimes against nation"
+      ],
+      "raw_text": "cyber-crimes against nation"
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to cyber forensics: classification, digital evidence, Introduction to forensic tools",
+      "hours": null,
+      "topics": [
+        "Introduction to cyber forensics: classification",
+        "digital evidence",
+        "Introduction to forensic tools"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Intellectual property rights and related rights in Information Technology: Patent protection",
+      "hours": null,
+      "topics": [
+        "copyright, database protection"
+      ],
+      "raw_text": "copyright, database protection"
+    },
+    {
+      "unit_number": 5,
+      "title": "Electronic Privacy: Privacy and data protection, Access to electronic information",
+      "hours": null,
+      "topics": [
+        "Electronic Privacy: Privacy and data protection, Access to electronic information"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "Ethics in IT: Ethics for IT workers and users, Ethics of IT organizations",
+      "hours": null,
+      "topics": [
+        "Ethics in IT: Ethics for IT workers and users, Ethics of IT organizations"
+      ],
+      "raw_text": ""
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

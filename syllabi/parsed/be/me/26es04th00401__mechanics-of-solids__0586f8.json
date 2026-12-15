@@ -1,0 +1,109 @@
+{
+  "course_slug": "mechanics-of-solids",
+  "course_code": "26ES04TH00401",
+  "course_name": "Mechanics of Solids",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Shear force and Bending Moment Diagram",
+      "hours": null,
+      "topics": [
+        "Introduction to beams, including definition and classification",
+        "Concepts of shear force and bending moment with appropriate sign conventions",
+        "Relationship between load, shear force, and bending moment",
+        "Concept of point of contraflexure",
+        "Construction of shear force and bending moment diagrams for simply supported beams",
+        "cantilever beams",
+        "and overhanging beams subjected to point loads",
+        "uniformly distributed loads (UDL)",
+        "and uniformly varying loads (UVL)"
+      ],
+      "raw_text": "Introduction to beams, including definition and classification. Concepts of shear force and bending moment with appropriate sign conventions. Relationship between load, shear force, and bending moment. Concept of point of contraflexure. Construction of shear force and bending moment diagrams for simply supported beams, cantilever beams, and overhanging beams subjected to point loads, uniformly distributed loads (UDL), and uniformly varying loads (UVL)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Bending and Shear stresses in Beams",
+      "hours": null,
+      "topics": [
+        "Bending Stresses: Concept of bending in beams",
+        "types of bending such as pure bending and simple bending",
+        "Assumptions and theory of simple bending (Euler\u2013Bernoulli theory)",
+        "Derivation of bending equation",
+        "Distribution of bending stress across beam sections",
+        "Concept and significance of section modulus",
+        "Shear Stresses: Concept of shear force in beams and development of shear stress due to transverse loading",
+        "Assumptions in shear stress analysis",
+        "Variation of shear stress across different cross-sections",
+        "Shear stress in built-up sections and its practical applications"
+      ],
+      "raw_text": "Bending Stresses: Concept of bending in beams, types of bending such as pure bending and simple bending. Assumptions and theory of simple bending (Euler\u2013Bernoulli theory). Derivation of bending equation. Distribution of bending stress across beam sections. Concept and significance of section modulus. Shear Stresses: Concept of shear force in beams and development of shear stress due to transverse loading. Assumptions in shear stress analysis. Variation of shear stress across different cross-sections. Shear stress in built-up sections and its practical applications."
+    },
+    {
+      "unit_number": 3,
+      "title": "Torsion of Shafts and Column & Struts",
+      "hours": null,
+      "topics": [
+        "Torsion of Shafts: Concept of torsion and twisting moment with engineering applications such as shafts",
+        "axles",
+        "rotors",
+        "and robotic joints",
+        "Theory of pure torsion, including assumptions and derivation",
+        "Distribution of shear stress along the radius",
+        "Polar moment of inertia and its significance",
+        "Power transmission by shafts and relationship between power, torque, and angular velocity",
+        "Analysis of combined and composite shafts",
+        "Column & Struts: Definition and classification of columns and struts",
+        "Types of end conditions and their effect on buckling strength",
+        "Concept of effective length, radius of gyration, and slenderness ratio",
+        "Euler\u2018s theory of columns, including assumptions and derivation of buckling load",
+        "Rankine\u2018s formula and comparison with Euler\u2018s theory"
+      ],
+      "raw_text": "Torsion of Shafts: Concept of torsion and twisting moment with engineering applications such as shafts, axles, rotors, and robotic joints. Theory of pure torsion, including assumptions and derivation. Distribution of shear stress along the radius. Polar moment of inertia and its significance. Power transmission by shafts and relationship between power, torque, and angular velocity. Analysis of combined and composite shafts. Column & Struts: Definition and classification of columns and struts. Types of end conditions and their effect on buckling strength. Concept of effective length, radius of gyration, and slenderness ratio. Euler\u2018s theory of columns, including assumptions and derivation of buckling load. Rankine\u2018s formula and comparison with Euler\u2018s theory."
+    },
+    {
+      "unit_number": 4,
+      "title": "Deflection and slop of Beams",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2026-27 98 of 257 Concept of slope and deflection in beams",
+        "Elastic curve and its significance",
+        "Relationship between load, shear force, bending moment, slope, and deflection",
+        "Derivation of the governing differential equation of the elastic curve",
+        "Methods for determining slope and deflection",
+        "including double integration method",
+        "Macaulay\u2018s method",
+        "moment-area method",
+        "and an introduction to conjugate beam method and Castigliano\u2018s theorem"
+      ],
+      "raw_text": "Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 98 of 257 Concept of slope and deflection in beams. Elastic curve and its significance. Relationship between load, shear force, bending moment, slope, and deflection. Derivation of the governing differential equation of the elastic curve. Methods for determining slope and deflection, including double integration method, Macaulay\u2018s method, moment-area method, and an introduction to conjugate beam method and Castigliano\u2018s theorem."
+    },
+    {
+      "unit_number": 5,
+      "title": "Pressure Vessels and Rotating Discs",
+      "hours": null,
+      "topics": [
+        "Pressure Vessels: Definition and applications of pressure vessels",
+        "Classification into thin-walled and thick-walled vessels",
+        "Assumptions of thin cylinder theory",
+        "Stresses in thin cylindrical vessels",
+        "including circumferential (hoop) and longitudinal stresses",
+        "Stress analysis of thin spherical shells",
+        "Limitations of thin cylinder theory",
+        "Introduction to thick cylinders and variation of stresses across thickness",
+        "Rotating Discs: Introduction and applications of rotating disc i.e. flywheels",
+        "Stresses in rotating discs, including radial and circumferential stresses",
+        "Analysis of rotating discs with uniform thickness (solid discs) and stress distribution along the radius",
+        "Stress analysis of rotating discs with central holes and the effect of inner and outer radii"
+      ],
+      "raw_text": "Pressure Vessels: Definition and applications of pressure vessels. Classification into thin-walled and thick-walled vessels. Assumptions of thin cylinder theory. Stresses in thin cylindrical vessels, including circumferential (hoop) and longitudinal stresses. Stress analysis of thin spherical shells. Limitations of thin cylinder theory. Introduction to thick cylinders and variation of stresses across thickness. Rotating Discs: Introduction and applications of rotating disc i.e. flywheels. Stresses in rotating discs, including radial and circumferential stresses. Analysis of rotating discs with uniform thickness (solid discs) and stress distribution along the radius. Stress analysis of rotating discs with central holes and the effect of inner and outer radii."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

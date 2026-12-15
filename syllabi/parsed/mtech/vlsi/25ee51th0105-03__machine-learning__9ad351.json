@@ -1,0 +1,45 @@
+{
+  "course_slug": "machine-learning",
+  "course_code": "25EE51TH0105-03",
+  "course_name": "Machine Learning",
+  "source_file": "Scheme-M.-Tech.-VLSI-RBU-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations and paradigms of Machine Learning",
+      "hours": null,
+      "topics": [
+        "Supervised learning: K-Nearest Neighbors",
+        "Decision trees",
+        "Linear and Logistic Regression \u2013 Bias/Variance Trade-off",
+        "Overfitting",
+        "Regularization",
+        "Variants of Gradient Descent",
+        "Support Vector Machines",
+        "boosting and bagging",
+        "Ensemble methods such as Random Forest and Ada Boost",
+        "Artificial Neural Networks: Perceptron",
+        "Multilayer networks",
+        "Backpropagation algorithm",
+        "Optimization algorithms,Introduction to Deep Neural networks",
+        "Convolutional Neural Networks (CNNs) and Recurrent Neural Networks (RNNs)",
+        "Brief introduction to ML applications in computer vision",
+        "and natural language processing using Tensorflow/Pytorch",
+        "Probabilistic Machine Learning- Bayesian learning and Bayesian networks",
+        "Naive Bayes classifier",
+        "Bayes optimal classifiers, Maximum Likelihood Estimation, MAP",
+        "Gaussian Discriminant Analysis",
+        "Unsupervised learning: Clustering, Expectation Maximization, and Gaussian Mixture Models",
+        "Dimensionality Reduction-PCA, LDA, and Feature Selection, PAC Learnability"
+      ],
+      "raw_text": "Supervised learning: K-Nearest Neighbors, Decision trees, Linear and Logistic Regression \u2013 Bias/Variance Trade-off, Overfitting, Regularization, Variants of Gradient Descent, Support Vector Machines, boosting and bagging, Ensemble methods such as Random Forest and Ada Boost. Artificial Neural Networks: Perceptron, Multilayer networks, Backpropagation algorithm, Optimization algorithms,Introduction to Deep Neural networks, Convolutional Neural Networks (CNNs) and Recurrent Neural Networks (RNNs), Brief introduction to ML applications in computer vision, and natural language processing using Tensorflow/Pytorch. Probabilistic Machine Learning- Bayesian learning and Bayesian networks, Naive Bayes classifier; Bayes optimal classifiers, Maximum Likelihood Estimation, MAP; Gaussian Discriminant Analysis. Unsupervised learning: Clustering, Expectation Maximization, and Gaussian Mixture Models. Dimensionality Reduction-PCA, LDA, and Feature Selection, PAC Learnability."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "VLSI Design",
+  "dept_slug": "vlsi"
+}

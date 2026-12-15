@@ -1,0 +1,42 @@
+{
+  "course_slug": "innovation-and-entrepreneurship",
+  "course_code": "24SM05TH0401",
+  "course_name": "Innovation and Entrepreneurship",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Innovation and Entrepreneurship: Definition, importance, and scope of",
+      "hours": null,
+      "topics": [
+        "entrepreneurship",
+        "mindset and characteristics of entrepreneurs",
+        "Innovation: Types",
+        "sources",
+        "and the innovation process",
+        "Role of technology and digital transformation in entrepreneurship"
+      ],
+      "raw_text": "entrepreneurship, mindset and characteristics of entrepreneurs, Innovation: Types, sources, and the innovation process, Role of technology and digital transformation in entrepreneurship"
+    },
+    {
+      "unit_number": 2,
+      "title": "Business Idea, Financial Planning, and Growth Strategies: Identifying and evaluating",
+      "hours": null,
+      "topics": [
+        "business opportunities",
+        "Business model Canvas",
+        "Market research and customer validation",
+        "Funding sources (venture capital, angel investment, government schemes)",
+        "Business sustainability and growth strategies"
+      ],
+      "raw_text": "business opportunities, Business model Canvas, Market research and customer validation, Funding sources (venture capital, angel investment, government schemes), Business sustainability and growth strategies"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

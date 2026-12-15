@@ -1,0 +1,99 @@
+{
+  "course_slug": "software-engineering",
+  "course_code": "24EE05TH0704",
+  "course_name": "Software Engineering",
+  "source_file": "EC_RBU_2024-25_SchemeSyllabus_20-July-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Software Engineering, Software engineering principles, Software Myths",
+      "hours": null,
+      "topics": [
+        "Software Engineering- A Layered Technology",
+        "Software Process Framework",
+        "Requirements Engineering Tasks",
+        "Requirement Engineering Process",
+        "Eliciting Requirement"
+      ],
+      "raw_text": "Software Engineering- A Layered Technology, Software Process Framework, Requirements Engineering Tasks, Requirement Engineering Process, Eliciting Requirement."
+    },
+    {
+      "unit_number": 2,
+      "title": "Software Process Models, The Waterfall Model, Incremental Process Models, Evolutionary",
+      "hours": null,
+      "topics": [
+        "Process Models",
+        "The Unified Process Model",
+        "Agile Process Models: Extreme Programming (XP)",
+        "Scrum"
+      ],
+      "raw_text": "Process Models, The Unified Process Model, Agile Process Models: Extreme Programming (XP), Scrum."
+    },
+    {
+      "unit_number": 3,
+      "title": "An overview, Requirements Analysis, Analysis Modeling Approaches, Data Modeling",
+      "hours": null,
+      "topics": [
+        "Class-based Modeling, Scenario-Based Modeling, Flow-Oriented Modeling, Behavioral Model",
+        "Design Engineering Concepts, Design Model",
+        "Software reengineering, Reverse engineering"
+      ],
+      "raw_text": "Class-based Modeling, Scenario-Based Modeling, Flow-Oriented Modeling, Behavioral Model. Design Engineering Concepts, Design Model. Software reengineering, Reverse engineering."
+    },
+    {
+      "unit_number": 4,
+      "title": "Software Testing fundamentals, Testing Life Cycle, Structural Testing, Functional",
+      "hours": null,
+      "topics": [
+        "Technique",
+        "Static testing",
+        "Dynamic testing",
+        "Unit Testing",
+        "Integration Testing",
+        "Validation Testing",
+        "System Testing",
+        "Debugging",
+        "Black Box Testing, White Box Testing, Web Testing, 161 Automated Testing"
+      ],
+      "raw_text": "Technique, Static testing, Dynamic testing, Unit Testing, Integration Testing, Validation Testing, System Testing, Debugging. Black Box Testing, White Box Testing, Web Testing, Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 161 Automated Testing."
+    },
+    {
+      "unit_number": 5,
+      "title": "Software Project management- Plans and Methods. Project management concept, Project",
+      "hours": null,
+      "topics": [
+        "Evaluation",
+        "Cost-benefit evaluation technique",
+        "Software Effort Estimation-Albrecht Function Point Analysis",
+        "COSMIC Function Point",
+        "Cost Estimation",
+        "COCOMO Model",
+        "Software Quality",
+        "Achieving Software Quality",
+        "Software Measurement",
+        "Metrics for Software Quality",
+        "Quality Management - Concepts, Software Quality Assurance",
+        "Risk management - Risk strategies",
+        "Software risks",
+        "Risk identification",
+        "Risk refinement",
+        "RMMM",
+        "Software Reviews",
+        "Formal Technical Review",
+        "Software Configuration Management",
+        "SCM Repository",
+        "SCM Process",
+        "Software reengineering",
+        "Reverse engineering"
+      ],
+      "raw_text": "Evaluation, Cost-benefit evaluation technique, Software Effort Estimation-Albrecht Function Point Analysis, COSMIC Function Point, Cost Estimation, COCOMO Model. Software Quality, Achieving Software Quality, Software Measurement, Metrics for Software Quality; Quality Management - Concepts, Software Quality Assurance. Risk management - Risk strategies, Software risks, Risk identification, Risk refinement, RMMM, Software Reviews, Formal Technical Review; Software Configuration Management, SCM Repository, SCM Process, Software reengineering, Reverse engineering."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260720,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

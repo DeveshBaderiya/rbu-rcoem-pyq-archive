@@ -1,0 +1,85 @@
+{
+  "course_slug": "additive-manufacturing-open-elective-i",
+  "course_code": "BMT2980",
+  "course_name": "Additive Manufacturing (Open Elective I)",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Additive Manufacturing",
+      "hours": null,
+      "topics": [
+        "History of AM",
+        "Principle of AM",
+        "Procedure of AM",
+        "AM Classification and Feedstock Materials",
+        "Commercial Market of AM",
+        "Applications of AM"
+      ],
+      "raw_text": "History of AM, Principle of AM, Procedure of AM, AM Classification and Feedstock Materials, Commercial Market of AM, Applications of AM."
+    },
+    {
+      "unit_number": 2,
+      "title": "Additive Manufacturing Process Chain",
+      "hours": null,
+      "topics": [
+        "Fundamental Automated Processes",
+        "Process Chain",
+        "3D Modeling",
+        "Introduction to CAD",
+        "Boundary Representation of Objects",
+        "CAD Geometry Representations",
+        "Geometric Transformations",
+        "3D Modelling Software pre-requisites",
+        "Working architecture"
+      ],
+      "raw_text": "Fundamental Automated Processes, Process Chain, 3D Modeling, Introduction to CAD, Boundary Representation of Objects, CAD Geometry Representations, Geometric Transformations, 3D Modelling Software pre-requisites, Working architecture."
+    },
+    {
+      "unit_number": 3,
+      "title": "Liquid/Solid/Powder-Based Additive Manufacturing Systems",
+      "hours": null,
+      "topics": [
+        "3D Systems\u2019 Stereolithography Apparatus (SLA)",
+        "Laminated Object Manufacturing (LOM)",
+        "Selective Laser Sintering (SLS) and other fabrication methodologies",
+        "Screen-printing",
+        "laser writing and other methods",
+        "understanding different applications of fast prototyping fabrication methods through case studies"
+      ],
+      "raw_text": "3D Systems\u2019 Stereolithography Apparatus (SLA), Laminated Object Manufacturing (LOM), Selective Laser Sintering (SLS) and other fabrication methodologies. Screen-printing, laser writing and other methods, understanding different applications of fast prototyping fabrication methods through case studies."
+    },
+    {
+      "unit_number": 4,
+      "title": "Additive Manufacturing Data Formats",
+      "hours": null,
+      "topics": [
+        "File Formats like STL",
+        "Reengineering for Digital Representation",
+        "STL Format",
+        "STL File Problems",
+        "Features of various AM software\u2019s like Magics",
+        "Mimics",
+        "Solid View",
+        "View Expert",
+        "3 D View",
+        "Velocity 2",
+        "Rhino",
+        "STL View 3 Data Expert and 3 D doctor",
+        "Surgi Guide",
+        "3-matic",
+        "Simplant",
+        "Mesh Lab",
+        "Case studies to understand the applications of 3DP"
+      ],
+      "raw_text": "File Formats like STL, Reengineering for Digital Representation, STL Format, STL File Problems, Features of various AM software\u2019s like Magics, Mimics, Solid View, View Expert, 3 D View, Velocity 2, Rhino, STL View 3 Data Expert and 3 D doctor, Surgi Guide, 3-matic, Simplant, Mesh Lab. Case studies to understand the applications of 3DP."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

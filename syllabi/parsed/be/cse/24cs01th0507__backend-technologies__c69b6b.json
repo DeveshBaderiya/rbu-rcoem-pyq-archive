@@ -1,0 +1,76 @@
+{
+  "course_slug": "backend-technologies",
+  "course_code": "24CS01TH0507",
+  "course_name": "Backend Technologies",
+  "source_file": "CSE_Track_-Web-development.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Backend Development: Overview of Backend Technologies",
+      "hours": null,
+      "topics": [
+        "Client-Server Architecture, Frontend vs",
+        "Backend vs",
+        "Full Stack",
+        "HTTP/HTTPS Protocols",
+        "HTTP Methods (GET, POST, PUT, DELETE)",
+        "Web Servers & Deployment"
+      ],
+      "raw_text": "Client-Server Architecture, Frontend vs. Backend vs. Full Stack, HTTP/HTTPS Protocols, HTTP Methods (GET, POST, PUT, DELETE), Web Servers & Deployment"
+    },
+    {
+      "unit_number": 2,
+      "title": "Server-Side Programming: Server-Side Languages: Introduction to Node.js",
+      "hours": null,
+      "topics": [
+        "(JavaScript/TypeScript), Python (Django/Flask), Java (Spring Boot), PHP (Laravel)"
+      ],
+      "raw_text": "(JavaScript/TypeScript), Python (Django/Flask), Java (Spring Boot), PHP (Laravel)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Database Integration: Databases: Introduction to Databases, SQL vs NoSQL",
+      "hours": null,
+      "topics": [
+        "MySQL/PostgreSQL (Relational)",
+        "MongoDB (NoSQL)",
+        "Connecting databases with Node.js/Express or Python",
+        "CRUD operations with database"
+      ],
+      "raw_text": "MySQL/PostgreSQL (Relational), MongoDB (NoSQL), Connecting databases with Node.js/Express or Python, CRUD operations with database"
+    },
+    {
+      "unit_number": 4,
+      "title": "Authentication and Security: Authentication vs Authorization Session and",
+      "hours": null,
+      "topics": [
+        "Token-based Authentication (JWT)",
+        "User login/register system",
+        "Data validation and sanitization",
+        "Security best practices: Hashing (bcrypt)",
+        "HTTPS",
+        "CORS",
+        "Helmet.js Preventing SQL Injection",
+        "XSS",
+        "CSRF"
+      ],
+      "raw_text": "Token-based Authentication (JWT), User login/register system, Data validation and sanitization, Security best practices: Hashing (bcrypt), HTTPS, CORS, Helmet.js Preventing SQL Injection, XSS, CSRF"
+    },
+    {
+      "unit_number": 5,
+      "title": "Deployment: Deploying backend applications, Cloud platforms, Overview of",
+      "hours": null,
+      "topics": [
+        "microservices and serverless architecture"
+      ],
+      "raw_text": "microservices and serverless architecture"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

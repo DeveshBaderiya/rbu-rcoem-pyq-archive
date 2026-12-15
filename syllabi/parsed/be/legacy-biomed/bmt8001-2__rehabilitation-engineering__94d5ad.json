@@ -1,0 +1,99 @@
+{
+  "course_slug": "rehabilitation-engineering",
+  "course_code": "BMT8001-2",
+  "course_name": "Rehabilitation Engineering",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Rehabilitation Engineering: Concept and scope of rehab",
+      "hours": 5,
+      "topics": [
+        "Introduction to Rehabilitation Engineering: Concept and scope of rehabilitation engineering",
+        "Types of disabilities (physical, sensory, cognitive)",
+        "Role of biomedical engineers in rehabilitation",
+        "Overview of assistive technologies"
+      ],
+      "raw_text": "Introduction to Rehabilitation Engineering: Concept and scope of rehabilitation engineering, Types of disabilities (physical, sensory, cognitive), Role of biomedical engineers in rehabilitation, Overview of assistive technologies."
+    },
+    {
+      "unit_number": 2,
+      "title": "Biomechanics and Human Movement: Basics of biomechanics in rehabilitat",
+      "hours": 5,
+      "topics": [
+        "Biomechanics and Human Movement: Basics of biomechanics in rehabilitation",
+        "Gait analysis and motion assessment",
+        "Muscle physiology and motor control",
+        "Kinematics and kinetics of movement",
+        "Ergonomics and human factors engineering"
+      ],
+      "raw_text": "Biomechanics and Human Movement: Basics of biomechanics in rehabilitation, Gait analysis and motion assessment, Muscle physiology and motor control, Kinematics and kinetics of movement, Ergonomics and human factors engineering."
+    },
+    {
+      "unit_number": 3,
+      "title": "Prosthetics and Orthotics: Types of prosthetic devices (upper and lowe",
+      "hours": 7,
+      "topics": [
+        "Prosthetics and Orthotics: Types of prosthetic devices (upper and lower limb)",
+        "Orthotic devices and support systems",
+        "Materials used in prosthetics",
+        "Design considerations and fitting techniques",
+        "myoelectric prostheses",
+        "Smart prosthetics"
+      ],
+      "raw_text": "Prosthetics and Orthotics: Types of prosthetic devices (upper and lower limb), Orthotic devices and support systems, Materials used in prosthetics, Design considerations and fitting techniques, myoelectric prostheses, Smart prosthetics."
+    },
+    {
+      "unit_number": 4,
+      "title": "Assistive and Mobility Devices: Wheelchairs (manual, powered)",
+      "hours": 6,
+      "topics": [
+        "Assistive and Mobility Devices: Wheelchairs (manual, powered)",
+        "Walking aids (crutches, walkers)",
+        "Communication aids and hearing devices",
+        "Smart assistive devices (IoT-based rehabilitation tools)",
+        "Accessibility design (universal design principles)"
+      ],
+      "raw_text": "Assistive and Mobility Devices: Wheelchairs (manual, powered), Walking aids (crutches, walkers), Communication aids and hearing devices, Smart assistive devices (IoT-based rehabilitation tools), Accessibility design (universal design principles)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Rehabilitation Technologies and Therapeutic Systems: Electrotherapy an",
+      "hours": 7,
+      "topics": [
+        "Rehabilitation Technologies and Therapeutic Systems: Electrotherapy and physiotherapy devices",
+        "Functional Electrical Stimulation (FES)",
+        "Robotics in rehabilitation (exoskeletons, robotic therapy)",
+        "Virtual reality (VR) and AI in rehabilitation",
+        "Tele-rehabilitation systems"
+      ],
+      "raw_text": "Rehabilitation Technologies and Therapeutic Systems: Electrotherapy and physiotherapy devices, Functional Electrical Stimulation (FES), Robotics in rehabilitation (exoskeletons, robotic therapy), Virtual reality (VR) and AI in rehabilitation, Tele-rehabilitation systems."
+    },
+    {
+      "unit_number": 6,
+      "title": "Clinical",
+      "hours": 5,
+      "topics": [
+        "Clinical",
+        "Ethical",
+        "and Regulatory Aspects: Clinical evaluation of rehabilitation devices",
+        "Standards and regulations (ISO, FDA, CE marking)",
+        "Ethical issues in rehabilitation engineering",
+        "Patient safety",
+        "usability",
+        "and data privacy",
+        "Cost",
+        "accessibility",
+        "and societal impact"
+      ],
+      "raw_text": "Clinical, Ethical, and Regulatory Aspects: Clinical evaluation of rehabilitation devices, Standards and regulations (ISO, FDA, CE marking), Ethical issues in rehabilitation engineering, Patient safety, usability, and data privacy, Cost, accessibility, and societal impact."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

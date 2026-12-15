@@ -436,4 +436,24 @@ describe("filters", () => {
     expect(u4.question_count).toBe(0);
     expect(u4.marks_share_pct).toBe(0);
   });
+
+  it("filters residual OCR boilerplate instructions and bare stems", () => {
+    expect(isBoilerplateQuestionText("Write a short note on (any two) :—")).toBe(true);
+    expect(isBoilerplateQuestionText("Answer the following questions in short :––")).toBe(true);
+    expect(isBoilerplateQuestionText("Due credits shall be given to neatness and labeling.")).toBe(
+      true
+    );
+    expect(
+      isBoilerplateQuestionText("Give suitable illustrations and examples wherever necessary.")
+    ).toBe(true);
+    expect(isBoilerplateQuestionText("Use of design data book / booklet is permitted.")).toBe(true);
+    expect(isBoilerplateQuestionText("Solve any two : -z -z")).toBe(true);
+    expect(isBoilerplateQuestionText("Explain with a diagram if required.")).toBe(true);
+    expect(isBoilerplateQuestionText("Use of programmable calculator is not permitted.")).toBe(
+      true
+    );
+    expect(isBoilerplateQuestionText("All question compulsory")).toBe(true);
+    expect(isBoilerplateQuestionText("All of the mentioned")).toBe(true);
+    expect(isBoilerplateQuestionText("Explain virtual memory paging and TLB lookups.")).toBe(false);
+  });
 });

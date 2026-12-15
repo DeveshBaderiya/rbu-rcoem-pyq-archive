@@ -1,0 +1,64 @@
+{
+  "course_slug": "digital-logic-design",
+  "course_code": "25ES04TH0203",
+  "course_name": "Digital Logic Design",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Number Systems and Boolean Algebra 7 Hours",
+      "hours": null,
+      "topics": [
+        "Number systems and conversions",
+        "binary arithmetic",
+        "Boolean algebra",
+        "logic gates",
+        "K-map simplification"
+      ],
+      "raw_text": "Number systems and conversions, binary arithmetic, Boolean algebra, logic gates, K-map simplification."
+    },
+    {
+      "unit_number": 2,
+      "title": "Combinational Circuits 7 Hours",
+      "hours": null,
+      "topics": [
+        "Adders, subtractors, multiplexers, demultiplexers, encoders, decoders, comparators"
+      ],
+      "raw_text": "Adders, subtractors, multiplexers, demultiplexers, encoders, decoders, comparators."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sequential Circuits - I 7 Hours",
+      "hours": null,
+      "topics": [
+        "Latches and flip-flops (SR, JK, D, T), excitation tables, flip-flop conversions"
+      ],
+      "raw_text": "Latches and flip-flops (SR, JK, D, T), excitation tables, flip-flop conversions."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sequential Circuits - II 7 Hours",
+      "hours": null,
+      "topics": [
+        "Registers, shift registers, synchronous and asynchronous counters, design of counters"
+      ],
+      "raw_text": "Registers, shift registers, synchronous and asynchronous counters, design of counters."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to Programmable Logic 4 Hours",
+      "hours": null,
+      "topics": [
+        "Overview of PLDs, basics of memory devices, introduction to HDL-based design"
+      ],
+      "raw_text": "Overview of PLDs, basics of memory devices, introduction to HDL-based design."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

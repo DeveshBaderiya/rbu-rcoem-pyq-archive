@@ -1,0 +1,62 @@
+{
+  "course_slug": "mergers-and-acquisitions-and-corporate-restructuring",
+  "course_code": "24SM01TH0604-3",
+  "course_name": "Mergers & Acquisitions and Corporate Restructuring",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Mergers & Acquisitions: Forms of Corporate Restructuring, Different forms of M&A",
+      "hours": null,
+      "topics": [
+        "M&A Process",
+        "Participants in the M&A Process",
+        "Due Diligence",
+        "and Reasons for failure of M&A"
+      ],
+      "raw_text": "M&A Process, Participants in the M&A Process, Due Diligence, and Reasons for failure of M&A."
+    },
+    {
+      "unit_number": 2,
+      "title": "Methods of Valuation of Firms: Various approaches to Valuation, Role of Valuation, DCF",
+      "hours": null,
+      "topics": [
+        "Model, Equity Valuation Model, Firm Valuation Model"
+      ],
+      "raw_text": "Model, Equity Valuation Model, Firm Valuation Model."
+    },
+    {
+      "unit_number": 3,
+      "title": "M&A Synergies: Meaning, Types, Sources of Synergy, Valuation of Synergy, Factors",
+      "hours": null,
+      "topics": [
+        "destroying Synergy"
+      ],
+      "raw_text": "destroying Synergy"
+    },
+    {
+      "unit_number": 4,
+      "title": "Post-Merger Performance Appraisal: Post Merger Appraisal using various ratios",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Post Closing Integration: Post merger integration related to IT, HR and Physical aspects",
+      "hours": null,
+      "topics": [
+        "of corporate",
+        "Takeover code and Defense"
+      ],
+      "raw_text": "of corporate. Takeover code and Defense."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,104 @@
+{
+  "course_slug": "soft-computing-techniques-in-mechanical-engineering",
+  "course_code": "MET365-5",
+  "course_name": "Soft Computing Techniques in Mechanical Engineering",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Introduction to Soft Computing",
+      "hours": null,
+      "topics": [
+        "Soft Computing: Introduction to soft computing",
+        "soft computing vs. hard computing",
+        "various types of soft computing techniques",
+        "applications of soft computing Introduction",
+        "Fuzzy Computing",
+        "Neural Computing",
+        "Genetic Algorithms",
+        "Associative Memory",
+        "Adaptive Resonance Theory",
+        "Applications 2"
+      ],
+      "raw_text": "Soft Computing: Introduction to soft computing, soft computing vs. hard computing, various types of soft computing techniques, applications of soft computing Introduction, Fuzzy Computing, Neural Computing, Genetic Algorithms, Associative Memory, Adaptive Resonance Theory, Applications 2."
+    },
+    {
+      "unit_number": 3,
+      "title": "Fuzzy Logic",
+      "hours": null,
+      "topics": [
+        "Fuzzy Logic: Fuzzy set theory",
+        "Fuzzy set versus crisp set",
+        "Crisp relation & fuzzy relations",
+        "Fuzzy systems: crisp logic",
+        "fuzzy logic",
+        "introduction & features of membership functions.Fuzzy rule base system : Fuzzy propositions",
+        "formation",
+        "decomposition & aggregation of fuzzy Rules",
+        "fuzzy reasoning",
+        "fuzzy inference systems",
+        "fuzzy decision making & Applications of fuzzy logic 3"
+      ],
+      "raw_text": "Fuzzy Logic: Fuzzy set theory, Fuzzy set versus crisp set, Crisp relation & fuzzy relations, Fuzzy systems: crisp logic, fuzzy logic, introduction & features of membership functions.Fuzzy rule base system : Fuzzy propositions, formation, decomposition & aggregation of fuzzy Rules, fuzzy reasoning, fuzzy inference systems, fuzzy decision making & Applications of fuzzy logic 3."
+    },
+    {
+      "unit_number": 4,
+      "title": "Fundamentals of Neural Network",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Model of Artificial Neuron",
+        "Architectures",
+        "Learning methods",
+        "Taxonomy of NN Systems",
+        "Single layer NN System",
+        "Applications"
+      ],
+      "raw_text": "Introduction, Model of Artificial Neuron, Architectures, Learning methods, Taxonomy of NN Systems, Single layer NN System, Applications"
+    },
+    {
+      "unit_number": 5,
+      "title": "Programme Scheme & Syllabi",
+      "hours": null,
+      "topics": [
+        "Structure and Function of a single neuron: Biological neuron",
+        "artificial neuron",
+        "definition of ANN",
+        "Taxonomy of neural net",
+        "Difference b/w ANN and human brain",
+        "characteristic and applications of ANN",
+        "single layer network. 4"
+      ],
+      "raw_text": "Structure and Function of a single neuron: Biological neuron, artificial neuron, definition of ANN, Taxonomy of neural net. Difference b/w ANN and human brain, characteristic and applications of ANN, single layer network. 4."
+    },
+    {
+      "unit_number": 6,
+      "title": "Fundamental of Genetic Algorithms",
+      "hours": null,
+      "topics": [
+        "Genetic algorithm: Fundamental",
+        "basic concepts",
+        "working principle",
+        "encoding",
+        "fitness function",
+        "reproduction",
+        "Genetic modeling: Inheritance operator",
+        "cross over",
+        "inversion & deletion",
+        "mutation operator",
+        "Bitwise operator ,Generational Cycle",
+        "Convergence of GA",
+        "Applications & advances in GA",
+        "Differences & similarities between GA & other traditional methods"
+      ],
+      "raw_text": "Genetic algorithm: Fundamental, basic concepts, working principle, encoding, fitness function, reproduction, Genetic modeling: Inheritance operator, cross over, inversion & deletion, mutation operator, Bitwise operator ,Generational Cycle, Convergence of GA, Applications & advances in GA, Differences & similarities between GA & other traditional methods"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

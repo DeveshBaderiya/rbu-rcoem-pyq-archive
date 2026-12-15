@@ -1,0 +1,96 @@
+{
+  "course_slug": "estimation-and-costing",
+  "course_code": "25ES01TH0503",
+  "course_name": "Estimation & Costing",
+  "source_file": "RBU-B.Tech-CIVIL-INFRA-3-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Definition and Purpose of estimate, Mode and Unit of measurement of various items as per",
+      "hours": null,
+      "topics": [
+        "IS1200",
+        "Work charge establishment",
+        "Contingencies",
+        "PWD as construction agency",
+        "Technical sanction",
+        "Administrative approval",
+        "Price escalation",
+        "Current schedule of rates",
+        "Types of estimate",
+        "Objective",
+        "use and methods of approximate estimate",
+        "Estimate of earthwork of road & canal",
+        "Detailed estimate of RCC members with detailed calculation of reinforcement and bar bending Schedule"
+      ],
+      "raw_text": "IS1200 , Work charge establishment, Contingencies, PWD as construction agency, Technical sanction, Administrative approval, Price escalation, Current schedule of rates . Types of estimate, Objective, use and methods of approximate estimate, Estimate of earthwork of road & canal. Detailed estimate of RCC members with detailed calculation of reinforcement and bar bending Schedule."
+    },
+    {
+      "unit_number": 2,
+      "title": "Methods of detailed estimate Detailed estimate of building for RCC framed structure",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Contract, Contract documents, essentials of contract, major conditions of contract &",
+      "hours": null,
+      "topics": [
+        "clauses",
+        "Types of contract with advantage & disadvantage and its suitability",
+        "Earnest money and Security deposit",
+        "Tender notice",
+        "Tender documents",
+        "Types of tender",
+        "Acceptance and rejection of tender",
+        "unbalanced tender",
+        "Pre-qualification & Post qualification of contractor",
+        "Drafting of short tender notice",
+        "Liquidated damage",
+        "arbitration"
+      ],
+      "raw_text": "clauses, Types of contract with advantage & disadvantage and its suitability, Earnest money and Security deposit. Tender notice, Tender documents, Types of tender, Acceptance and rejection of tender, unbalanced tender, Pre-qualification & Post qualification of contractor, Drafting of short tender notice, Liquidated damage, arbitration."
+    },
+    {
+      "unit_number": 4,
+      "title": "Specification definition, Objectives, Principles of writing specification, Sources of",
+      "hours": null,
+      "topics": [
+        "information",
+        "Types of specifications",
+        "developing and drafting of detailed specifications of important items of building and road works",
+        "Rate Analysis: Definition",
+        "Purpose",
+        "factors affecting",
+        "Task works per day",
+        "Rate analysis of important items of work"
+      ],
+      "raw_text": "information, Types of specifications, developing and drafting of detailed specifications of important items of building and road works. Rate Analysis: Definition, Purpose, factors affecting, Task works per day, Rate analysis of important items of work."
+    },
+    {
+      "unit_number": 5,
+      "title": "Valuation: Purpose, Factor affecting, Cost, price & value, Definition of various values used",
+      "hours": null,
+      "topics": [
+        "Freehold & lease hold property",
+        "Methods of valuation of property",
+        "valuation of residential building Outgoing",
+        "gross income",
+        "net income",
+        "sinking fund",
+        "rent fixation",
+        "obsolescence,capitalized value",
+        "year purchase"
+      ],
+      "raw_text": "Freehold & lease hold property, Methods of valuation of property, valuation of residential building Outgoing, gross income, net income, sinking fund, rent fixation, obsolescence,capitalized value , year purchase."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

@@ -1,0 +1,115 @@
+{
+  "course_slug": "programming-for-environment-iot",
+  "course_code": "25EE01TH0405-2",
+  "course_name": "Programming for Environment IOT",
+  "source_file": "RBU_ECS_2025_26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Environmental IoT: Concept of IoT",
+      "hours": 6,
+      "topics": [
+        "Introduction to Environmental IoT: Concept of IoT",
+        "Environmental monitoring systems",
+        "Smart cities and sustainability",
+        "IoT architecture",
+        "Sensors\u2013Gateway\u2013Cloud model",
+        "Applications in air",
+        "water",
+        "agriculture and waste management"
+      ],
+      "raw_text": "Introduction to Environmental IoT: Concept of IoT, Environmental monitoring systems, Smart cities and sustainability, IoT architecture, Sensors\u2013Gateway\u2013Cloud model, Applications in air, water, agriculture and waste management."
+    },
+    {
+      "unit_number": 2,
+      "title": "Programming Fundamentals for IoT Devices: Embedded C / Python basics",
+      "hours": 6,
+      "topics": [
+        "Programming Fundamentals for IoT Devices: Embedded C / Python basics",
+        "Variables",
+        "loops",
+        "functions",
+        "Conditional statements",
+        "Interrupts",
+        "Real-time programming concepts",
+        "IDE setup",
+        "Introduction to Arduino",
+        "ESP32 and Raspberry Pi programming"
+      ],
+      "raw_text": "Programming Fundamentals for IoT Devices: Embedded C / Python basics, Variables, loops, functions, Conditional statements, Interrupts, Real-time programming concepts, IDE setup, Introduction to Arduino, ESP32 and Raspberry Pi programming."
+    },
+    {
+      "unit_number": 3,
+      "title": "Environmental Sensors and Interfacing: Temperature and humidity sensor",
+      "hours": 6,
+      "topics": [
+        "Environmental Sensors and Interfacing: Temperature and humidity sensors",
+        "Gas sensors (CO\u2082, CO, NH\u2083)",
+        "pH sensor",
+        "Turbidity sensor",
+        "Soil moisture sensor",
+        "Light and UV sensors",
+        "ADC/DAC interfacing",
+        "I2C",
+        "SPI",
+        "UART communication"
+      ],
+      "raw_text": "Environmental Sensors and Interfacing: Temperature and humidity sensors, Gas sensors (CO\u2082, CO, NH\u2083), pH sensor, Turbidity sensor, Soil moisture sensor, Light and UV sensors, ADC/DAC interfacing, I2C, SPI, UART communication."
+    },
+    {
+      "unit_number": 4,
+      "title": "Wireless Communication and Networking: Wi-Fi",
+      "hours": 6,
+      "topics": [
+        "Wireless Communication and Networking: Wi-Fi",
+        "Bluetooth Low Energy",
+        "Zigbee",
+        "LoRaWAN",
+        "NB-IoT basics",
+        "MQTT protocol",
+        "HTTP/REST APIs",
+        "Edge gateways",
+        "Power management for remote nodes"
+      ],
+      "raw_text": "Wireless Communication and Networking: Wi-Fi, Bluetooth Low Energy, Zigbee, LoRaWAN, NB-IoT basics, MQTT protocol, HTTP/REST APIs, Edge gateways, Power management for remote nodes."
+    },
+    {
+      "unit_number": 5,
+      "title": "Cloud Programming and Data Analytics: IoT cloud platforms",
+      "hours": 6,
+      "topics": [
+        "Cloud Programming and Data Analytics: IoT cloud platforms",
+        "Data logging",
+        "Dashboards",
+        "Real-time alerts",
+        "Mobile notifications",
+        "Data visualization",
+        "Predictive environmental analytics"
+      ],
+      "raw_text": "Cloud Programming and Data Analytics: IoT cloud platforms, Data logging, Dashboards, Real-time alerts, Mobile notifications, Data visualization, Predictive environmental analytics."
+    },
+    {
+      "unit_number": 6,
+      "title": "Applications of Environmental IoT: Air quality monitoring station",
+      "hours": 6,
+      "topics": [
+        "Applications of Environmental IoT: Air quality monitoring station",
+        "Smart irrigation system",
+        "Water quality monitoring",
+        "Smart waste management",
+        "Flood warning system",
+        "Forest fire detection",
+        "Energy monitoring",
+        "Green campus solutions"
+      ],
+      "raw_text": "Applications of Environmental IoT: Air quality monitoring station, Smart irrigation system, Water quality monitoring, Smart waste management, Flood warning system, Forest fire detection, Energy monitoring, Green campus solutions."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

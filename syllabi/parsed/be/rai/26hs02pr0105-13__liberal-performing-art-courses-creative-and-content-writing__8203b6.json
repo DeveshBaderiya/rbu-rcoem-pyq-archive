@@ -1,0 +1,51 @@
+{
+  "course_slug": "liberal-performing-art-courses-creative-and-content-writing",
+  "course_code": "26HS02PR0105-13",
+  "course_name": "Liberal/Performing Art Courses Creative and content writing",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Creative Writing",
+      "hours": null,
+      "topics": [
+        "Practical 1: Introduction to Creative and Content Writing Practical 2: Character and Story Development Practical 3: Crafting Compelling Narratives"
+      ],
+      "raw_text": "Practical 1: Introduction to Creative and Content Writing Practical 2: Character and Story Development Practical 3: Crafting Compelling Narratives"
+    },
+    {
+      "unit_number": 2,
+      "title": "Content Writing",
+      "hours": null,
+      "topics": [
+        "Practical 4: SEO and Digital Content Strategies Practical 5: Writing for Media Engineering"
+      ],
+      "raw_text": "Practical 4: SEO and Digital Content Strategies Practical 5: Writing for Media Engineering,"
+    },
+    {
+      "unit_number": 3,
+      "title": "Teaching and Evaluation Scheme",
+      "hours": null,
+      "topics": [
+        "Session: 2026-27 Practical 6: Tools"
+      ],
+      "raw_text": "Session: 2026-27 Practical 6: Tools"
+    },
+    {
+      "unit_number": 4,
+      "title": "Content Creation",
+      "hours": null,
+      "topics": [
+        "Practical 7: Digital Storytelling Practical 8: Creative Portfolio Launch"
+      ],
+      "raw_text": "Practical 7: Digital Storytelling Practical 8: Creative Portfolio Launch"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

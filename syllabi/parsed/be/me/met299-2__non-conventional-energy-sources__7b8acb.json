@@ -1,0 +1,94 @@
+{
+  "course_slug": "non-conventional-energy-sources",
+  "course_code": "MET299-2",
+  "course_name": "Non conventional Energy sources",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Unit \u2013 I",
+      "hours": null,
+      "topics": [
+        "World energy resources: Global energy scenario",
+        "Indian energy scenario",
+        "Environmental aspects of energy utilization",
+        "conventional and non conventional sources of energy",
+        "merits and challenges",
+        "Introduction to various renewable energy sources"
+      ],
+      "raw_text": "World energy resources: Global energy scenario, Indian energy scenario, Environmental aspects of energy utilization, conventional and non conventional sources of energy, merits and challenges, Introduction to various renewable energy sources."
+    },
+    {
+      "unit_number": 2,
+      "title": "Unit \u2013 II",
+      "hours": null,
+      "topics": [
+        "Solar thermal energy conversion: Solar radiation on the earth surface",
+        "Measurement of solar radiations",
+        "concentrating and non concentrating types of solar collectors",
+        "various solar thermal applications"
+      ],
+      "raw_text": "Solar thermal energy conversion: Solar radiation on the earth surface, Measurement of solar radiations, concentrating and non concentrating types of solar collectors, various solar thermal applications."
+    },
+    {
+      "unit_number": 3,
+      "title": "Unit \u2013 III",
+      "hours": null,
+      "topics": [
+        "Solar electrical energy conversion: Construction and working of solar cells and PV modules",
+        "different PV technologies",
+        "Photovoltaic system components and different applications"
+      ],
+      "raw_text": "Solar electrical energy conversion: Construction and working of solar cells and PV modules, different PV technologies, Photovoltaic system components and different applications."
+    },
+    {
+      "unit_number": 4,
+      "title": "Unit \u2013 IV",
+      "hours": null,
+      "topics": [
+        "Wind energy: Basic principle of wind energy conversion system",
+        "site selection consideration",
+        "basic components of WECS",
+        "classification of WEC systems",
+        "applications of wind energy. 71 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "Wind energy: Basic principle of wind energy conversion system, site selection consideration, basic components of WECS, classification of WEC systems, applications of wind energy. 71 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 5,
+      "title": "Unit \u2013V",
+      "hours": null,
+      "topics": [
+        "Biogas: - Principle of bio gas generation",
+        "constructional details of various biogas plants",
+        "factors affecting generation of biogas and methods of maintaining biogas",
+        "Bio Mass: Introduction",
+        "methods of obtaining energy from biomass",
+        "thermal gasification"
+      ],
+      "raw_text": "Biogas: - Principle of bio gas generation, constructional details of various biogas plants, factors affecting generation of biogas and methods of maintaining biogas, Bio Mass: Introduction, methods of obtaining energy from biomass, thermal gasification."
+    },
+    {
+      "unit_number": 6,
+      "title": "Unit \u2013 VI",
+      "hours": null,
+      "topics": [
+        "Ocean energy: ocean thermal electric conversion",
+        "open and closed cycle of OTEC",
+        "basic principles of tidal power & components of tidal power plants",
+        "single & double basin arrangements",
+        "Energy from ocean waves",
+        "wave energy conversion devices"
+      ],
+      "raw_text": "Ocean energy: ocean thermal electric conversion, open and closed cycle of OTEC, basic principles of tidal power & components of tidal power plants, single & double basin arrangements, Energy from ocean waves, wave energy conversion devices."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,39 @@
+{
+  "course_slug": "customer-relationship-management-lab",
+  "course_code": "CAP6004",
+  "course_name": "Customer Relationship Management Lab",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24_2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "The syllabus will be based on Salesforce environment management and us",
+      "hours": null,
+      "topics": [
+        "The syllabus will be based on Salesforce environment management and use of Apex and Visualforce for implementing CRM using Salesforce 1",
+        "Creating and navigating a Salesforce Developer account and exploring Salesforce"
+      ],
+      "raw_text": "The syllabus will be based on Salesforce environment management and use of Apex and Visualforce for implementing CRM using Salesforce 1. Creating and navigating a Salesforce Developer account and exploring Salesforce"
+    },
+    {
+      "unit_number": 2,
+      "title": "Classic and Lightning Experience interfaces",
+      "hours": null,
+      "topics": [
+        "Basic Salesforce configurations and customizations 3",
+        "Creating custom objects and fields and setting up user roles and profiles 4",
+        "Implementing workflow rules and process automation 5",
+        "Writing basic Apex classes and triggers and Developing Visualforce pages to customize user interface 6",
+        "Building triggers for automation 7",
+        "Building basic LWC components and creating interactive user interfaces using LWC"
+      ],
+      "raw_text": "2. Basic Salesforce configurations and customizations 3. Creating custom objects and fields and setting up user roles and profiles 4. Implementing workflow rules and process automation 5. Writing basic Apex classes and triggers and Developing Visualforce pages to customize user interface 6. Building triggers for automation 7. Building basic LWC components and creating interactive user interfaces using LWC"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

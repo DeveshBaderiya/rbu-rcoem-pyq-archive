@@ -1,0 +1,42 @@
+{
+  "course_slug": "analysis-of-algorithms-lab",
+  "course_code": "24CS60PR1178",
+  "course_name": "Analysis of Algorithms Lab",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical Examples based on but not limited to following",
+      "hours": null,
+      "topics": [
+        "Practical Examples based on but not limited to following: 1",
+        "Sorting problems and time complexity. 2",
+        "Multiplication of Large Integers and its time complexity. 3",
+        "Calculating the Greatest Common Divisor and calculating time complexity. 4",
+        "Calculating the Fibonacci Sequence and calculating time complexity. 5",
+        "Depth-First Search, Breadth-First Search on directed and undirected graphs, 6",
+        "Binary Searching",
+        "Sorting by Merging",
+        "Quicksort",
+        "Selection sort using Divide and conquer and calculating time complexity. 7",
+        "Greedy Algorithms for Minimal Spanning Trees",
+        "Shortest Path problems",
+        "Scheduling problems",
+        "Knapsack Problem. 8",
+        "Dynamic programming algorithms for Colouring a Graph",
+        "The Travelling Salesperson Problem",
+        "Knapsack Problem. 9",
+        "Simulating 4 Queen\u2019s problem or any other variant. 10",
+        "Simulating Tic-Tac-Toe"
+      ],
+      "raw_text": "Practical Examples based on but not limited to following: 1. Sorting problems and time complexity. 2. Multiplication of Large Integers and its time complexity. 3. Calculating the Greatest Common Divisor and calculating time complexity. 4. Calculating the Fibonacci Sequence and calculating time complexity. 5. Depth-First Search, Breadth-First Search on directed and undirected graphs, 6. Binary Searching, Sorting by Merging, Quicksort, Selection sort using Divide and conquer and calculating time complexity. 7. Greedy Algorithms for Minimal Spanning Trees, Shortest Path problems, Scheduling problems, Knapsack Problem. 8. Dynamic programming algorithms for Colouring a Graph, The Travelling Salesperson Problem, Knapsack Problem. 9. Simulating 4 Queen\u2019s problem or any other variant. 10. Simulating Tic-Tac-Toe."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

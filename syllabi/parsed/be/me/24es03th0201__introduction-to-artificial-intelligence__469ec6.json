@@ -1,0 +1,88 @@
+{
+  "course_slug": "introduction-to-artificial-intelligence",
+  "course_code": "24ES03TH0201",
+  "course_name": "Introduction to Artificial Intelligence",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Artificial Intelligence",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2024-25 36 of 151 History and Foundations of AI",
+        "Rational Intelligent Agents",
+        "Agents and Environments",
+        "Nature of Environments",
+        "Structure of Agents"
+      ],
+      "raw_text": "9 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 36 of 151 History and Foundations of AI, Rational Intelligent Agents, Agents and Environments, Nature of Environments, Structure of Agents."
+    },
+    {
+      "unit_number": 2,
+      "title": "Constraint Artificial Intelligence",
+      "hours": null,
+      "topics": [
+        "Constraint Satisfaction Problems, Inference in CSPs, Backtracking Search",
+        "Knowledge-Based Agents",
+        "Propositional and First-Order Logic",
+        "Resolution Theorem Proving",
+        "Unification Forward and Backward Chaining"
+      ],
+      "raw_text": "9 Hrs. Constraint Satisfaction Problems, Inference in CSPs, Backtracking Search; Knowledge-Based Agents, Propositional and First-Order Logic, Resolution Theorem Proving, Unification Forward and Backward Chaining"
+    },
+    {
+      "unit_number": 3,
+      "title": "Multiple Integrals",
+      "hours": null,
+      "topics": [
+        "Constraint Satisfaction Problems, Inference in CSPs, Backtracking Search",
+        "Knowledge-Based Agents",
+        "Propositional and First-Order Logic",
+        "Resolution Theorem Proving",
+        "Unification Forward and Backward Chaining"
+      ],
+      "raw_text": "9 Hrs. Constraint Satisfaction Problems, Inference in CSPs, Backtracking Search; Knowledge-Based Agents, Propositional and First-Order Logic, Resolution Theorem Proving, Unification Forward and Backward Chaining"
+    },
+    {
+      "unit_number": 4,
+      "title": "Vector Calculus (Differentiation)",
+      "hours": null,
+      "topics": [
+        "Classical Planning: Algorithms for Planning",
+        "Planning Graphs",
+        "Hierarchical Planning",
+        "Planning and Acting in Nondeterministic Domain",
+        "Multi-Agent Planning",
+        "Knowledge Representation: Ontological Engineering",
+        "Categories and Objects",
+        "Events",
+        "Reasoning with Default Information"
+      ],
+      "raw_text": "9 Hrs. Classical Planning: Algorithms for Planning, Planning Graphs, Hierarchical Planning, Planning and Acting in Nondeterministic Domain, Multi-Agent Planning; Knowledge Representation: Ontological Engineering, Categories and Objects, Events, Reasoning with Default Information."
+    },
+    {
+      "unit_number": 5,
+      "title": "Vector Calculus (Integration)",
+      "hours": null,
+      "topics": [
+        "Classical Planning: Algorithms for Planning",
+        "Planning Graphs",
+        "Hierarchical Planning",
+        "Planning and Acting in Nondeterministic Domain",
+        "Multi-Agent Planning",
+        "Knowledge Representation: Ontological Engineering",
+        "Categories and Objects",
+        "Events",
+        "Reasoning with Default Information"
+      ],
+      "raw_text": "9 Hrs. Classical Planning: Algorithms for Planning, Planning Graphs, Hierarchical Planning, Planning and Acting in Nondeterministic Domain, Multi-Agent Planning; Knowledge Representation: Ontological Engineering, Categories and Objects, Events, Reasoning with Default Information."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

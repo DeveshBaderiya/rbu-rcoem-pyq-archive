@@ -1,0 +1,72 @@
+{
+  "course_slug": "augmented-and-virtual-reality",
+  "course_code": "26MC60TP1477-2",
+  "course_name": "Augmented and Virtual Reality",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to XR Concepts and Hardware",
+      "hours": null,
+      "topics": [
+        "Definition of VR",
+        "and MR \u2013 History and evolution of immersive technology \u2013 VR hardware landscapes (Tethered vs",
+        "Standalone) \u2013 Understanding Degrees of Freedom (3DoF vs. 6DoF) \u2013 Field of View (FOV) and Interpupillary Distance (IPD) \u2013 Sensor tracking types (Inside-out vs",
+        "Outside-in) \u2013 Human factors: VR sickness",
+        "latency",
+        "and comfort settings \u2013 The VR development lifecycle"
+      ],
+      "raw_text": "Definition of VR, AR, and MR \u2013 History and evolution of immersive technology \u2013 VR hardware landscapes (Tethered vs. Standalone) \u2013 Understanding Degrees of Freedom (3DoF vs. 6DoF) \u2013 Field of View (FOV) and Interpupillary Distance (IPD) \u2013 Sensor tracking types (Inside-out vs. Outside-in) \u2013 Human factors: VR sickness, latency, and comfort settings \u2013 The VR development lifecycle."
+    },
+    {
+      "unit_number": 2,
+      "title": "VR Scene Setup and XR Plugin Management",
+      "hours": null,
+      "topics": [
+        "Introduction to Unity XR Plugin Management \u2013 Configuring OpenXR and specific SDKs (Oculus, Windows Mixed Reality) \u2013 The XR Origin (Action-based) architecture \u2013 Camera Offset and tracking origins \u2013 Stereo Rendering modes (Multi-pass vs",
+        "Single-pass instanced) \u2013 Setting up the VR environment: Lighting",
+        "Skyboxes",
+        "and 360-degree media \u2013 Controller mapping and Input Actions. 58"
+      ],
+      "raw_text": "Introduction to Unity XR Plugin Management \u2013 Configuring OpenXR and specific SDKs (Oculus, Windows Mixed Reality) \u2013 The XR Origin (Action-based) architecture \u2013 Camera Offset and tracking origins \u2013 Stereo Rendering modes (Multi-pass vs. Single-pass instanced) \u2013 Setting up the VR environment: Lighting, Skyboxes, and 360-degree media \u2013 Controller mapping and Input Actions. 58"
+    },
+    {
+      "unit_number": 3,
+      "title": "Interaction Design with XR Interaction Toolkit",
+      "hours": null,
+      "topics": [
+        "Fundamentals of the XR Interaction Toolkit (XRI) \u2013 XR Direct Interactor vs",
+        "XR Ray Interactor \u2013 XR Grab Interactable components \u2013 Configuring physics-based interactions \u2013 Implementation of Haptic feedback \u2013 Working with Socket Interactors for inventory systems \u2013 UI interaction in 3D space: World Space Canvases and Tracked Device Graphic Raycasters"
+      ],
+      "raw_text": "Fundamentals of the XR Interaction Toolkit (XRI) \u2013 XR Direct Interactor vs. XR Ray Interactor \u2013 XR Grab Interactable components \u2013 Configuring physics-based interactions \u2013 Implementation of Haptic feedback \u2013 Working with Socket Interactors for inventory systems \u2013 UI interaction in 3D space: World Space Canvases and Tracked Device Graphic Raycasters."
+    },
+    {
+      "unit_number": 4,
+      "title": "Locomotion and User Navigation",
+      "hours": null,
+      "topics": [
+        "Spatial navigation challenges in VR \u2013 Teleportation mechanics (Teleportation Area vs",
+        "Teleportation Anchor) \u2013 Snap Turn and Continuous Turn providers \u2013 Continuous Movement (Thumbstick-driven) \u2013 Implementing Vignettes to reduce motion sickness \u2013 Building boundaries and safety systems (Guardian/Chaperone) \u2013 Scripting custom movement behaviors"
+      ],
+      "raw_text": "Spatial navigation challenges in VR \u2013 Teleportation mechanics (Teleportation Area vs. Teleportation Anchor) \u2013 Snap Turn and Continuous Turn providers \u2013 Continuous Movement (Thumbstick-driven) \u2013 Implementing Vignettes to reduce motion sickness \u2013 Building boundaries and safety systems (Guardian/Chaperone) \u2013 Scripting custom movement behaviors."
+    },
+    {
+      "unit_number": 5,
+      "title": "Optimisation and Deployment for VR",
+      "hours": null,
+      "topics": [
+        "Performance bottlenecks in VR: Draw calls",
+        "Vertices",
+        "and Frame timing \u2013 Using the Unity Profiler and Frame Debugger \u2013 Mobile VR optimization (Oculus Quest/Android) \u2013 Occlusion Culling and Level of Detail (LOD) \u2013 Building and deploying VR applications to headsets \u2013 Overview of AR Foundation for basic AR integration \u2013 Practice for the Unity Certified User: VR Developer examination"
+      ],
+      "raw_text": "Performance bottlenecks in VR: Draw calls, Vertices, and Frame timing \u2013 Using the Unity Profiler and Frame Debugger \u2013 Mobile VR optimization (Oculus Quest/Android) \u2013 Occlusion Culling and Level of Detail (LOD) \u2013 Building and deploying VR applications to headsets \u2013 Overview of AR Foundation for basic AR integration \u2013 Practice for the Unity Certified User: VR Developer examination."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

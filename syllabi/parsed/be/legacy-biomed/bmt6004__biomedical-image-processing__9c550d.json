@@ -1,0 +1,109 @@
+{
+  "course_slug": "biomedical-image-processing",
+  "course_code": "BMT6004",
+  "course_name": "Biomedical Image Processing",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Digital Image Fundamentals",
+      "hours": null,
+      "topics": [
+        "Digital Image Fundamentals: Elements of digital image processing systems",
+        "Elements of visual perception",
+        "image formation models",
+        "sampling and quantization",
+        "basic relationships Between pixels",
+        "digital image representation",
+        "bio medical imaging modalities",
+        "mathematical tools used in Digital Image Processing"
+      ],
+      "raw_text": "Digital Image Fundamentals: Elements of digital image processing systems; Elements of visual perception, image formation models, sampling and quantization, basic relationships Between pixels, digital image representation, bio medical imaging modalities, mathematical tools used in Digital Image Processing."
+    },
+    {
+      "unit_number": 2,
+      "title": "Biomedical Image Enhancement",
+      "hours": null,
+      "topics": [
+        "Image Enhancement in spatial domain: Basic gray level transformations",
+        "Histogram Processing",
+        "Fundamentals of spatial filtering",
+        "Smoothing Spatial Filters",
+        "Order Statistic Filters",
+        "Sharpening Spatial Filters",
+        "Image Enhancement in Frequency domain: Basics of filtering in the frequency domain",
+        "Image smoothing",
+        "sharpening using frequency domain filters"
+      ],
+      "raw_text": "Image Enhancement in spatial domain: Basic gray level transformations, Histogram Processing, Fundamentals of spatial filtering, Smoothing Spatial Filters, Order Statistic Filters, Sharpening Spatial Filters. Image Enhancement in Frequency domain: Basics of filtering in the frequency domain, Image smoothing, sharpening using frequency domain filters."
+    },
+    {
+      "unit_number": 3,
+      "title": "Image Transforms for Biomedical Images",
+      "hours": null,
+      "topics": [
+        "Two dimensional Orthogonal and Unitary Transforms, Properties of Unitary Transform",
+        "2D Discrete Fourier Transform",
+        "Discrete Cosine Transform",
+        "Walsh Transform",
+        "Hadamard Transform",
+        "Haar Transform",
+        "KL Transform",
+        "Wavelet Transform: CWT",
+        "DWT"
+      ],
+      "raw_text": "Two dimensional Orthogonal and Unitary Transforms, Properties of Unitary Transform; 2D Discrete Fourier Transform, Discrete Cosine Transform, Walsh Transform, Hadamard Transform, Haar Transform, KL Transform, Wavelet Transform: CWT, DWT."
+    },
+    {
+      "unit_number": 4,
+      "title": "Medical Image Restoration",
+      "hours": null,
+      "topics": [
+        "Basic model of image degradation/restoration processes",
+        "Types of image blur",
+        "linear position-invariant degradation",
+        "estimating degradation function",
+        "linear and nonlinear image restoration techniques",
+        "Inverse filtering",
+        "Wiener filtering and restoration in the presence of noise"
+      ],
+      "raw_text": "Basic model of image degradation/restoration processes; Types of image blur, linear position-invariant degradation, estimating degradation function, linear and nonlinear image restoration techniques, Inverse filtering, Wiener filtering and restoration in the presence of noise"
+    },
+    {
+      "unit_number": 5,
+      "title": "Biomedical Image Segmentation and Feature Extraction",
+      "hours": null,
+      "topics": [
+        "Detection of discontinuities",
+        "edge and boundary detection",
+        "Localized feature extraction",
+        "Hough transform",
+        "Image segmentation: Segmentation using thresholding",
+        "Region based segmentation: region growing split and merge techniques",
+        "Graph cut algorithm"
+      ],
+      "raw_text": "Detection of discontinuities, edge and boundary detection, Localized feature extraction, Hough transform. Image segmentation: Segmentation using thresholding, Region based segmentation: region growing split and merge techniques. Graph cut algorithm."
+    },
+    {
+      "unit_number": 6,
+      "title": "Color & Texture Based Image Analysis",
+      "hours": null,
+      "topics": [
+        "Color image processing: Color spaces",
+        "Color image demosaicing problem definition",
+        "concept of Color Filter Array (CFA)-Bayer pattern",
+        "white balancing",
+        "Texture features: structural and statistical",
+        "Applications of image processing in medical industries"
+      ],
+      "raw_text": "Color image processing: Color spaces; Color image demosaicing problem definition, concept of Color Filter Array (CFA)-Bayer pattern, white balancing. Texture features: structural and statistical, Applications of image processing in medical industries"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

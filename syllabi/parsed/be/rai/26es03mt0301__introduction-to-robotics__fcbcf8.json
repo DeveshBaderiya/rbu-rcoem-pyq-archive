@@ -1,0 +1,98 @@
+{
+  "course_slug": "introduction-to-robotics",
+  "course_code": "26ES03MT0301",
+  "course_name": "Introduction to Robotics",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION",
+      "hours": null,
+      "topics": [
+        "Definition",
+        "history and scope of robotics",
+        "classification of robots",
+        "serial vs parallel robots",
+        "service vs industrial robots",
+        "role of AI in robotics",
+        "Evolution of robotics from mechanical automata to intelligent systems",
+        "interdisciplinary nature of robotics",
+        "applications in manufacturing",
+        "healthcare",
+        "exploration"
+      ],
+      "raw_text": "8 Hrs. Definition, history and scope of robotics, classification of robots, serial vs parallel robots, service vs industrial robots, role of AI in robotics. Evolution of robotics from mechanical automata to intelligent systems, interdisciplinary nature of robotics, applications in manufacturing, healthcare, exploration."
+    },
+    {
+      "unit_number": 2,
+      "title": "COMPONENTS OF ROBOTIC SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Links",
+        "joints",
+        "actuators",
+        "end-effectors",
+        "sensors",
+        "drive systems (electric, pneumatic, hydraulic)",
+        "power supplies and controllers",
+        "Joint mechanisms (revolute, prismatic)",
+        "torque vs speed tradeoffs in actuators",
+        "roles of sensors in closed-loop control"
+      ],
+      "raw_text": "8 Hrs. Links, joints, actuators, end-effectors, sensors, drive systems (electric, pneumatic, hydraulic), power supplies and controllers. Joint mechanisms (revolute, prismatic), torque vs speed tradeoffs in actuators, roles of sensors in closed-loop control."
+    },
+    {
+      "unit_number": 3,
+      "title": "ROBOT CONFIGURATIONS AND WORKSPACE",
+      "hours": null,
+      "topics": [
+        "Common robot architectures: Cartesian",
+        "cylindrical",
+        "spherical",
+        "SCARA",
+        "and articulated arms",
+        "degrees of freedom",
+        "workspace analysis",
+        "Forward reach, dexterity, manipulability, real-world examples of various robot arms"
+      ],
+      "raw_text": "8 Hrs. Common robot architectures: Cartesian, cylindrical, spherical, SCARA, and articulated arms; degrees of freedom; workspace analysis. Forward reach, dexterity, manipulability, real-world examples of various robot arms."
+    },
+    {
+      "unit_number": 4,
+      "title": "KINEMATICS BASICS",
+      "hours": null,
+      "topics": [
+        "Coordinate frames",
+        "transformation matrices",
+        "D-H convention basics",
+        "forward kinematics of simple manipulators",
+        "Derivation of transformation matrices",
+        "effect of joint movements on end-effector position"
+      ],
+      "raw_text": "8 Hrs. Coordinate frames, transformation matrices, D-H convention basics, forward kinematics of simple manipulators. Derivation of transformation matrices, effect of joint movements on end-effector position."
+    },
+    {
+      "unit_number": 5,
+      "title": "INTRODUCTORY PROGRAMMING AND APPLICATIONS",
+      "hours": null,
+      "topics": [
+        "Lead-through programming",
+        "path control",
+        "pick and place logic",
+        "simulation environments",
+        "industrial and domestic robot applications",
+        "Programming syntax for industrial robots",
+        "offline simulation tools",
+        "real vs virtual environments"
+      ],
+      "raw_text": "8 Hrs. Lead-through programming, path control, pick and place logic, simulation environments, industrial and domestic robot applications. Programming syntax for industrial robots, offline simulation tools, real vs virtual environments."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

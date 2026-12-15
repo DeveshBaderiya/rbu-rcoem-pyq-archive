@@ -1,0 +1,49 @@
+{
+  "course_slug": "software-lab-ii",
+  "course_code": "26MC60PR1280",
+  "course_name": "Software Lab-II",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "1. ASP.Net",
+      "hours": null,
+      "topics": [
+        "Minimum 20 Practical\u2019s based on following technologies, but not limited to: 1",
+        "ASP.Net : Introduction to Asp.Net MVC",
+        "Creating controllers",
+        "invoking actions",
+        "Models",
+        "Razor views",
+        "HTML helper functions",
+        "MVC State management",
+        "Routing. 2",
+        "MERN Stack : Introduction to MERN",
+        "Getting started with Node.js",
+        "Node modules",
+        "Synchronous & Asynchronous programming",
+        "Callbacks",
+        "Using Express",
+        "Routing",
+        "EJS Template engine",
+        "React : JSX",
+        "React components",
+        "Properties",
+        "state management",
+        "Introduction to MongoDB",
+        "keyfeatures",
+        "databases",
+        "collections",
+        "MongoDB CRUD operations"
+      ],
+      "raw_text": "Minimum 20 Practical\u2019s based on following technologies, but not limited to: 1. ASP.Net : Introduction to Asp.Net MVC, Creating controllers, invoking actions, Models, Razor views, HTML helper functions, MVC State management, Routing. 2. MERN Stack : Introduction to MERN, Getting started with Node.js, Node modules, Synchronous & Asynchronous programming, Callbacks, Using Express, Routing, EJS Template engine, React : JSX, React components, Properties, state management, Introduction to MongoDB, keyfeatures, databases, collections, MongoDB CRUD operations."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

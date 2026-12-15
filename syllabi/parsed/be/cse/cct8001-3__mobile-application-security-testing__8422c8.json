@@ -1,0 +1,100 @@
+{
+  "course_slug": "mobile-application-security-testing",
+  "course_code": "CCT8001-3",
+  "course_name": "Mobile Application Security Testing",
+  "source_file": "RBU-CSE-CS-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Evolution of mobile apps, Mobile app security, OWASP mobile security project, Mobile security tools",
+      "hours": null,
+      "topics": [
+        "Analyzing iOS Applications",
+        "Understanding the Security Model",
+        "Understanding iOS Applications",
+        "Jailbreaking Explained",
+        "Understanding the Data Protection API",
+        "Understanding the iOS Keychain",
+        "Understanding Touch ID",
+        "Reverse Engineering iOS Binaries"
+      ],
+      "raw_text": "Analyzing iOS Applications, Understanding the Security Model, Understanding iOS Applications, Jailbreaking Explained, Understanding the Data Protection API, Understanding the iOS Keychain, Understanding Touch ID, Reverse Engineering iOS Binaries"
+    },
+    {
+      "unit_number": 2,
+      "title": "Analyzing Android applications, Understanding security model, Reverse engineering applications",
+      "hours": null,
+      "topics": [
+        "Attacking Android applications",
+        "Accessing storage and login",
+        "misusing insecure communications",
+        "Tools: Xposed framework",
+        "Cydia substrate"
+      ],
+      "raw_text": "Attacking Android applications, Accessing storage and login, misusing insecure communications, Tools: Xposed framework, Cydia substrate"
+    },
+    {
+      "unit_number": 3,
+      "title": "Identifying and exploiting android implementation issues, reviewing pre- installed apps, Exploiting",
+      "hours": null,
+      "topics": [
+        "devices",
+        "Infiltrating user data",
+        "Writing secure android applications",
+        "Principle of least exposure",
+        "Storing files securely",
+        "Securing WebViews",
+        "Logging"
+      ],
+      "raw_text": "devices, Infiltrating user data, Writing secure android applications, Principle of least exposure, Storing files securely, Securing WebViews, Logging"
+    },
+    {
+      "unit_number": 4,
+      "title": "Analyzing Windows Phone Applications, Understanding the Security Model, Understanding Windows",
+      "hours": null,
+      "topics": [
+        "Phone 8.x Applications",
+        "Building a test environment",
+        "Analyzing application binaries",
+        "Attacking Windows Phone Applications",
+        "Attacking Transport Security",
+        "Identifying Interprocess Communication Vulnerabilities",
+        "Patching .NET Assemblies"
+      ],
+      "raw_text": "Phone 8.x Applications, Building a test environment, Analyzing application binaries, Attacking Windows Phone Applications, Attacking Transport Security, Identifying Interprocess Communication Vulnerabilities, Patching .NET Assemblies"
+    },
+    {
+      "unit_number": 5,
+      "title": "Identifying windows phone implementation issues, Identifying Insecure Application Settings Storage",
+      "hours": null,
+      "topics": [
+        "Identifying Data Leaks",
+        "Identifying Insecure Data Storage",
+        "Insecure Random Number Generation",
+        "Insecure Cryptography and Password Use",
+        "Writing Secure Windows Phone Applications",
+        "Storing and Encrypting Data Securely",
+        "Securing Data in Memory and Wiping Memory",
+        "Secure XML Parsing",
+        "Avoiding Native Code Bugs Analyzing BlackBerry Applications",
+        "Understanding BlackBerry Legacy",
+        "Understanding the BlackBerry 10 Security Model",
+        "BlackBerry 10 Jailbreaking",
+        "Using Developer Mode",
+        "The BlackBerry 10 Device Simulator",
+        "Accessing App Data from a Device",
+        "Accessing BAR Files",
+        "Attacking BlackBerry Applications",
+        "Traversing Trust Boundaries"
+      ],
+      "raw_text": "Identifying Data Leaks, Identifying Insecure Data Storage, Insecure Random Number Generation, Insecure Cryptography and Password Use, Writing Secure Windows Phone Applications, Storing and Encrypting Data Securely, Securing Data in Memory and Wiping Memory, Secure XML Parsing, Avoiding Native Code Bugs Analyzing BlackBerry Applications, Understanding BlackBerry Legacy, Understanding the BlackBerry 10 Security Model, BlackBerry 10 Jailbreaking, Using Developer Mode, The BlackBerry 10 Device Simulator, Accessing App Data from a Device, Accessing BAR Files, Attacking BlackBerry Applications, Traversing Trust Boundaries"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

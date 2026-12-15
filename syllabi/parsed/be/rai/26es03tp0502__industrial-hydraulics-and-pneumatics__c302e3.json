@@ -1,0 +1,94 @@
+{
+  "course_slug": "industrial-hydraulics-and-pneumatics",
+  "course_code": "26ES03TP0502",
+  "course_name": "Industrial Hydraulics and Pneumatics",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Fluid Power Systems",
+      "hours": null,
+      "topics": [
+        "Introduction to fluid power systems",
+        "Advantages",
+        "limitations",
+        "and industrial applications",
+        "Comparison of hydraulic and pneumatic systems,Types of fluids: hydraulic fluids and compressed air",
+        "Properties of fluids: viscosity",
+        "density",
+        "compressibility",
+        "lubrication",
+        "contamination",
+        "Selection criteria for hydraulic fluids ,Basic principles of hydraulics",
+        "Pascal\u2018s Law and its applications,Sources of hydraulic power: pumps and compressors (overview)",
+        "Classification of hydraulic pumps"
+      ],
+      "raw_text": "8Hrs. Introduction to fluid power systems , Advantages, limitations, and industrial applications, Comparison of hydraulic and pneumatic systems,Types of fluids: hydraulic fluids and compressed air, Properties of fluids: viscosity, density, compressibility, lubrication, contamination, Selection criteria for hydraulic fluids ,Basic principles of hydraulics, Pascal\u2018s Law and its applications,Sources of hydraulic power: pumps and compressors (overview), Classification of hydraulic pumps"
+    },
+    {
+      "unit_number": 2,
+      "title": "Hydraulic Pumps and Actuators",
+      "hours": null,
+      "topics": [
+        "Hydraulic Pumps:Types: Gear",
+        "Vane",
+        "Piston pumps,Construction",
+        "working principle",
+        "and performance characteristics,Advantages",
+        "disadvantages",
+        "and industrial applications Hydraulic Actuators :Hydraulic cylinders: Types (single acting, double acting, telescopic, etc.) ,Construction and working,Mounting methods and applications ,Hydraulic motors: Types",
+        "construction",
+        "and working",
+        "Introduction to hydraulic cushioning Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27"
+      ],
+      "raw_text": "8Hrs. Hydraulic Pumps:Types: Gear, Vane, Piston pumps,Construction, working principle, and performance characteristics,Advantages, disadvantages, and industrial applications Hydraulic Actuators :Hydraulic cylinders: Types (single acting, double acting, telescopic, etc.) ,Construction and working,Mounting methods and applications ,Hydraulic motors: Types, construction, and working , Introduction to hydraulic cushioning Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27"
+    },
+    {
+      "unit_number": 3,
+      "title": "Hydraulic Control Components and Circuits",
+      "hours": null,
+      "topics": [
+        "Control Valves:Direction control valves (DCV): types and operation ,Flow control valves: throttle",
+        "pressure compensated ,Pressure control valves: relief",
+        "reducing",
+        "sequence",
+        "unloading,Hydraulic Circuits:Basic and industrial circuits,Regenerative circuit ,Pump unloading circuit ,Double-pump system,Pressure intensifier circuit ,Sequence and interlocking circuits ,Speed control circuits ,Fail-safe circuits,Hydraulic accumulators and their applications ,&amp",
+        "Pipes: Types, Materials, pressure drop in hoses/pipes",
+        "Hydraulic piping connections"
+      ],
+      "raw_text": "8Hrs. Control Valves:Direction control valves (DCV): types and operation ,Flow control valves: throttle, pressure compensated ,Pressure control valves: relief, reducing, sequence, unloading,Hydraulic Circuits:Basic and industrial circuits,Regenerative circuit ,Pump unloading circuit ,Double-pump system,Pressure intensifier circuit ,Sequence and interlocking circuits ,Speed control circuits ,Fail-safe circuits,Hydraulic accumulators and their applications ,&amp; Pipes: Types, Materials, pressure drop in hoses/pipes. Hydraulic piping connections."
+    },
+    {
+      "unit_number": 4,
+      "title": "Pneumatic Systems and Electro-Pneumatics",
+      "hours": null,
+      "topics": [
+        "Properties of compressed air,Perfect Gas Laws and their applications in pneumatics,Air generation and distribution: compressors and air receivers ,Air preparation units: Filter",
+        "Regulator",
+        "Lubricator (FRL),Pneumatic control valves: DCV",
+        "flow and pressure control valves ,Special valves: quick exhaust valve",
+        "shuttle valve ,Pneumatic actuators: cylinders and air motors,Electro-pneumatic systems:Solenoid valves ,Sensors and limit switches ,Basic electro-pneumatic circuits"
+      ],
+      "raw_text": "8Hrs. Properties of compressed air,Perfect Gas Laws and their applications in pneumatics,Air generation and distribution: compressors and air receivers ,Air preparation units: Filter, Regulator, Lubricator (FRL),Pneumatic control valves: DCV, flow and pressure control valves ,Special valves: quick exhaust valve, shuttle valve ,Pneumatic actuators: cylinders and air motors,Electro-pneumatic systems:Solenoid valves ,Sensors and limit switches ,Basic electro-pneumatic circuits."
+    },
+    {
+      "unit_number": 5,
+      "title": "Industrial Applications, Design and Troubleshooting",
+      "hours": null,
+      "topics": [
+        "Design of hydraulic circuits for industrial applications:Hydraulic press,Drilling machine,Surface grinding machine ,Forklift system Design of pneumatic circuits:Pick-and-place operations ,Tool handling in CNC machines,Installation and maintenance practices",
+        "Common faults in hydraulic and pneumatic systems ,Troubleshooting techniques and remedies",
+        "Safety considerations in industrial fluid power systems"
+      ],
+      "raw_text": "8Hrs. Design of hydraulic circuits for industrial applications:Hydraulic press,Drilling machine,Surface grinding machine ,Forklift system Design of pneumatic circuits:Pick-and-place operations ,Tool handling in CNC machines,Installation and maintenance practices, Common faults in hydraulic and pneumatic systems ,Troubleshooting techniques and remedies , Safety considerations in industrial fluid power systems"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

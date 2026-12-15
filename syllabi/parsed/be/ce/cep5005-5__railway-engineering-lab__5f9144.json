@@ -1,0 +1,78 @@
+{
+  "course_slug": "railway-engineering-lab",
+  "course_code": "CEP5005-5",
+  "course_name": "Railway Engineering Lab",
+  "source_file": "NEP-III-year.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Study of Permanent Way Components",
+      "hours": null,
+      "topics": [
+        "o Rails, sleepers, ballast, and subgrade materials o"
+      ],
+      "raw_text": "o Rails, sleepers, ballast, and subgrade materials o"
+    },
+    {
+      "unit_number": 3,
+      "title": "Types and functions",
+      "hours": null,
+      "topics": [
+        "Types and functions"
+      ],
+      "raw_text": "2."
+    },
+    {
+      "unit_number": 4,
+      "title": "Track Geometry Measurements",
+      "hours": null,
+      "topics": [
+        "o Measurement of gauge, cross levels, superelevation, and curvature 3"
+      ],
+      "raw_text": "o Measurement of gauge, cross levels, superelevation, and curvature 3."
+    },
+    {
+      "unit_number": 5,
+      "title": "Material Testing",
+      "hours": null,
+      "topics": [
+        "o Hardness test on rail samples o"
+      ],
+      "raw_text": "o Hardness test on rail samples o"
+    },
+    {
+      "unit_number": 6,
+      "title": "Sieve analysis and crushing/impact/abrasion tests on ballast",
+      "hours": null,
+      "topics": [
+        "Sieve analysis and crushing/impact/abrasion tests on ballast"
+      ],
+      "raw_text": "4."
+    },
+    {
+      "unit_number": 7,
+      "title": "Design and Layout of Turnouts",
+      "hours": null,
+      "topics": [
+        "o Study of switches, crossings, and turnout geometry 5"
+      ],
+      "raw_text": "o Study of switches, crossings, and turnout geometry 5."
+    },
+    {
+      "unit_number": 8,
+      "title": "Signaling and Interlocking",
+      "hours": null,
+      "topics": [
+        "o Types of railway signals o"
+      ],
+      "raw_text": "o Types of railway signals o"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

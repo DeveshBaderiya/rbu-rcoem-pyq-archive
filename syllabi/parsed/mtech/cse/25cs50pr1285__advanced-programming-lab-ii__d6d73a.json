@@ -1,0 +1,28 @@
+{
+  "course_slug": "advanced-programming-lab-ii",
+  "course_code": "25CS50PR1285",
+  "course_name": "Advanced Programming Lab \u2013 II",
+  "source_file": "RBU-M-tech-2025-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "\u2022 Layout Manager",
+      "hours": null,
+      "topics": [
+        "Layout Manager: Linear, Relative, Table, Frame, Constraint Layout",
+        "UI Widgets: Basic Views, Picker Views, List Views",
+        "Activity, Intent: Implicit and Explicit",
+        "Android Notification and Dialog, SMS and Broadcast Receiver",
+        "Data Storage: Shared Preference, Internal Storage and External Storage"
+      ],
+      "raw_text": "\u2022 Layout Manager: Linear, Relative, Table, Frame, Constraint Layout \u2022 UI Widgets: Basic Views, Picker Views, List Views \u2022 Activity, Intent: Implicit and Explicit \u2022 Android Notification and Dialog, SMS and Broadcast Receiver \u2022 Data Storage: Shared Preference, Internal Storage and External Storage"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

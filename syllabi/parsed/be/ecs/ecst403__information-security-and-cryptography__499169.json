@@ -1,0 +1,113 @@
+{
+  "course_slug": "information-security-and-cryptography",
+  "course_code": "ECST403",
+  "course_name": "Information Security and Cryptography",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "5 Hrs",
+      "hours": null,
+      "topics": [
+        "Introduction to Information Security : CIA Triad: Confidentiality",
+        "Integrity",
+        "Availability",
+        "Security Threats: Attacks",
+        "Vulnerabilities",
+        "and Risk Management",
+        "Security Models and Policies Case Studies of Real-World Security Breaches"
+      ],
+      "raw_text": "Introduction to Information Security : CIA Triad: Confidentiality, Integrity, Availability, Security Threats: Attacks, Vulnerabilities, and Risk Management, Security Models and Policies Case Studies of Real-World Security Breaches"
+    },
+    {
+      "unit_number": 2,
+      "title": "7 Hrs",
+      "hours": null,
+      "topics": [
+        "Fundamentals of Cryptography: Classical Cryptosystems: Substitution and Transposition Ciphers",
+        "Symmetric Key Cryptography: DES",
+        "AES",
+        "Block and Stream Ciphers",
+        "Asymmetric Key Cryptography: RSA",
+        "Diffie-Hellman",
+        "Elliptic Curve Cryptography (ECC)",
+        "Cryptanalysis Techniques"
+      ],
+      "raw_text": "Fundamentals of Cryptography: Classical Cryptosystems: Substitution and Transposition Ciphers, Symmetric Key Cryptography: DES, AES, Block and Stream Ciphers, Asymmetric Key Cryptography: RSA, Diffie-Hellman, Elliptic Curve Cryptography (ECC), Cryptanalysis Techniques"
+    },
+    {
+      "unit_number": 3,
+      "title": "5 Hrs",
+      "hours": null,
+      "topics": [
+        "Hash Functions and Authentication: Properties of Cryptographic Hash Functions: MD5",
+        "SHA-1",
+        "SHA-2",
+        "SHA-3",
+        "Message Authentication Codes (MAC) and HMAC",
+        "Digital Signatures: RSA",
+        "DSA",
+        "ECDSA",
+        "Authentication Protocols: Kerberos",
+        "OAuth",
+        "OpenID"
+      ],
+      "raw_text": "Hash Functions and Authentication: Properties of Cryptographic Hash Functions: MD5, SHA-1, SHA-2, SHA-3, Message Authentication Codes (MAC) and HMAC, Digital Signatures: RSA, DSA, ECDSA, Authentication Protocols: Kerberos, OAuth, OpenID"
+    },
+    {
+      "unit_number": 4,
+      "title": "6 Hrs",
+      "hours": null,
+      "topics": [
+        "Network and Web Security: Network Attacks: ARP Spoofing",
+        "IP Spoofing",
+        "TCP/IP Vulnerabilities",
+        "Secure Communication: SSL/TLS",
+        "VPNs",
+        "IPSec",
+        "Web Security Threats: SQL Injection",
+        "XSS",
+        "SRF",
+        "Web Security Mechanisms: HTTPS",
+        "CSP",
+        "Secure Cookies"
+      ],
+      "raw_text": "Network and Web Security: Network Attacks: ARP Spoofing, IP Spoofing, TCP/IP Vulnerabilities, Secure Communication: SSL/TLS, VPNs, IPSec, Web Security Threats: SQL Injection, XSS, SRF, Web Security Mechanisms: HTTPS, CSP, Secure Cookies"
+    },
+    {
+      "unit_number": 5,
+      "title": "6 Hrs",
+      "hours": null,
+      "topics": [
+        "Advanced Cryptography and Emerging Security Trends: Zero-Knowledge Proofs and Homomorphic Encryption",
+        "Blockchain and Cryptocurrencies",
+        "Post-Quantum Cryptography",
+        "Security in IoT and Cloud Computing"
+      ],
+      "raw_text": "Advanced Cryptography and Emerging Security Trends: Zero-Knowledge Proofs and Homomorphic Encryption, Blockchain and Cryptocurrencies, Post-Quantum Cryptography, Security in IoT and Cloud Computing"
+    },
+    {
+      "unit_number": 6,
+      "title": "6 Hrs",
+      "hours": null,
+      "topics": [
+        "Security in Practice and Defensive Measures: Malware and Threat Analysis (Viruses, Worms, Trojans)",
+        "Security Tools: Firewalls",
+        "IDS/IPS",
+        "SIEM",
+        "Secure Software Development and Secure Coding Practices",
+        "Cybersecurity Laws",
+        "Ethics",
+        "and Compliance"
+      ],
+      "raw_text": "Security in Practice and Defensive Measures: Malware and Threat Analysis (Viruses, Worms, Trojans), Security Tools: Firewalls, IDS/IPS, SIEM, Secure Software Development and Secure Coding Practices, Cybersecurity Laws, Ethics, and Compliance"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

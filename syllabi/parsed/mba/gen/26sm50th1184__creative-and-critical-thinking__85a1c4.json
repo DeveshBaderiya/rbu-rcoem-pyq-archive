@@ -1,0 +1,36 @@
+{
+  "course_slug": "creative-and-critical-thinking",
+  "course_code": "26SM50TH1184",
+  "course_name": "Creative and Critical Thinking",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Creative & Critical Thinking focuses on developing students\u2019 ability t",
+      "hours": null,
+      "topics": [
+        "Creative & Critical Thinking focuses on developing students\u2019 ability to think innovatively",
+        "analytically",
+        "and logically in professional and business contexts",
+        "The course emphasises creativity techniques",
+        "problem- solving",
+        "logical reasoning",
+        "decision-making",
+        "bias identification",
+        "innovation",
+        "ethical thinking",
+        "and application of structured thinking approaches through case studies",
+        "discussions",
+        "and experiential learning activities to enhance managerial effectiveness and strategic decision-making"
+      ],
+      "raw_text": "Creative & Critical Thinking focuses on developing students\u2019 ability to think innovatively, analytically, and logically in professional and business contexts. The course emphasises creativity techniques, problem- solving, logical reasoning, decision-making, bias identification, innovation, ethical thinking, and application of structured thinking approaches through case studies, discussions, and experiential learning activities to enhance managerial effectiveness and strategic decision-making."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

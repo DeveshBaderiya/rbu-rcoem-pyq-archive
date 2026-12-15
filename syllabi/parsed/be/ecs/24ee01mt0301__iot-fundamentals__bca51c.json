@@ -1,0 +1,92 @@
+{
+  "course_slug": "iot-fundamentals",
+  "course_code": "24EE01MT0301",
+  "course_name": "IoT fundamentals",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Networks",
+      "hours": 7,
+      "topics": [
+        "Basics of Networks",
+        "TCP/IP model,IP Addresses",
+        "application layer protocols",
+        "HTTP",
+        "MQTT",
+        "WWW",
+        "constraint application protocol,stacks"
+      ],
+      "raw_text": "Basics of Networks, TCP/IP model,IP Addresses, application layer protocols, HTTP, MQTT, WWW, constraint application protocol,stacks."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to IoT",
+      "hours": 7,
+      "topics": [
+        "Introduction to IoT",
+        "evolution of IoT",
+        "IoT and SCADA",
+        "Big Data",
+        "IoT Standards",
+        "requirement",
+        "Platforms",
+        "relevance of IoT",
+        "security"
+      ],
+      "raw_text": "Introduction to IoT, evolution of IoT, IoT and SCADA, Big Data, IoT Standards, requirement, Platforms, relevance of IoT, security"
+    },
+    {
+      "unit_number": 3,
+      "title": "Interoperability in IoT",
+      "hours": 7,
+      "topics": [
+        "Interoperability in IoT",
+        "Machine-to-Machine Communications",
+        "Introduction to Arduino Programming",
+        "Integration of Sensors and Actuators with Arduino",
+        "Sensing",
+        "Actuation",
+        "Sensor Networks"
+      ],
+      "raw_text": "Interoperability in IoT, Machine-to-Machine Communications, Introduction to Arduino Programming, Integration of Sensors and Actuators with Arduino, Sensing, Actuation, Sensor Networks"
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Python programming",
+      "hours": 7,
+      "topics": [
+        "Introduction to Python programming",
+        "Introduction to Raspberry Pi",
+        "Implementation of IoT with Raspberry Pi"
+      ],
+      "raw_text": "Introduction to Python programming, Introduction to Raspberry Pi, Implementation of IoT with Raspberry Pi."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to SDN",
+      "hours": 7,
+      "topics": [
+        "Introduction to SDN",
+        "Fog Computing",
+        "IoT application case studies: Smart Cities and Smart Homes",
+        "Connected Vehicles",
+        "Smart Grid",
+        "Industrial IoT",
+        "Agriculture",
+        "Healthcare",
+        "Activity Monitoring",
+        "IoT in India: Smart India projects",
+        "Challenges in IoT"
+      ],
+      "raw_text": "Introduction to SDN, Fog Computing, IoT application case studies: Smart Cities and Smart Homes, Connected Vehicles, Smart Grid, Industrial IoT, Agriculture, Healthcare, Activity Monitoring, IoT in India: Smart India projects, Challenges in IoT"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

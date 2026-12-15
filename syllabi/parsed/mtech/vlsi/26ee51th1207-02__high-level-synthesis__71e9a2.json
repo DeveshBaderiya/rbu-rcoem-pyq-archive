@@ -1,0 +1,132 @@
+{
+  "course_slug": "high-level-synthesis",
+  "course_code": "26EE51TH1207-02",
+  "course_name": "High Level Synthesis",
+  "source_file": "M.-Tech.-Scheme-and-Syllabus_VLSI-RBU-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to High-Level Synthesis (HLS)",
+      "hours": 5,
+      "topics": [
+        "Introduction to High-Level Synthesis (HLS)",
+        "fundamentals of HLS design flow",
+        "scheduling",
+        "resource allocation",
+        "binding",
+        "and controller synthesis",
+        "introduction to scheduling techniques",
+        "ILP formulation for MLRC and MRLC scheduling",
+        "introduction to multiprocessor scheduling and its algorithms",
+        "list-based scheduling for MLRC and MRLC",
+        "Forced Directed Scheduling",
+        "Forced Directed MLRC and MRLC Scheduling Algorithm",
+        "Path-Based Scheduling techniques",
+        "role of constraints in HLS",
+        "and performance trade-offs in scheduling"
+      ],
+      "raw_text": "Introduction to High-Level Synthesis (HLS), fundamentals of HLS design flow, scheduling, resource allocation, binding, and controller synthesis, introduction to scheduling techniques, ILP formulation for MLRC and MRLC scheduling, introduction to multiprocessor scheduling and its algorithms, list-based scheduling for MLRC and MRLC, Forced Directed Scheduling, Forced Directed MLRC and MRLC Scheduling Algorithm, Path-Based Scheduling techniques, role of constraints in HLS, and performance trade-offs in scheduling."
+    },
+    {
+      "unit_number": 2,
+      "title": "Allocation and Binding Techniques in HLS",
+      "hours": 5,
+      "topics": [
+        "Understanding the allocation and binding problem formulation",
+        "Left Edge Algorithm for binding",
+        "ILP formulation of allocation and binding",
+        "register allocation and binding for efficient design",
+        "hierarchical graph- based allocation and binding",
+        "multi-port binding problem and its impact on resource sharing",
+        "impact of clock constraints on binding",
+        "datapath and controller synthesis techniques",
+        "interconnect synthesis and trade-offs in datapath architecture"
+      ],
+      "raw_text": "Understanding the allocation and binding problem formulation, Left Edge Algorithm for binding, ILP formulation of allocation and binding, register allocation and binding for efficient design, hierarchical graph- based allocation and binding, multi-port binding problem and its impact on resource sharing, impact of clock constraints on binding, datapath and controller synthesis techniques, interconnect synthesis and trade-offs in datapath architecture."
+    },
+    {
+      "unit_number": 3,
+      "title": "HLS for Arrays and Loops",
+      "hours": 5,
+      "topics": [
+        "High-Level Synthesis for array-based designs",
+        "handling memory in HLS",
+        "HLS for loops",
+        "impact of loop transformations on hardware",
+        "HLS for loop pipelining",
+        "loop unrolling",
+        "loop fusion",
+        "software pipelining",
+        "initiation interval minimization",
+        "design trade-offs in loop optimizations",
+        "scheduling loops for minimum latency and area",
+        "impact of memory hierarchy on loop optimizations",
+        "loop tiling and array partitioning",
+        "and array dependency analysis in HLS"
+      ],
+      "raw_text": "High-Level Synthesis for array-based designs, handling memory in HLS, HLS for loops, impact of loop transformations on hardware, HLS for loop pipelining, loop unrolling, loop fusion, software pipelining, initiation interval minimization, design trade-offs in loop optimizations, scheduling loops for minimum latency and area, impact of memory hierarchy on loop optimizations, loop tiling and array partitioning, and array dependency analysis in HLS."
+    },
+    {
+      "unit_number": 4,
+      "title": "Optimizing C-Code for Hardware Efficiency",
+      "hours": 5,
+      "topics": [
+        "Hardware-efficient C coding principles",
+        "writing C-code with HLS-aware optimizations",
+        "dataflow optimization in HLS",
+        "control and data dependency analysis",
+        "frontend optimizations in C",
+        "handling function calls and recursion in HLS",
+        "effects of compiler optimizations on circuit performance",
+        "hardware/software partitioning",
+        "area-power- performance trade-offs in C-based HLS",
+        "resource sharing and function inlining",
+        "impact of precision tuning and bit-width reduction in C-based hardware design"
+      ],
+      "raw_text": "Hardware-efficient C coding principles, writing C-code with HLS-aware optimizations, dataflow optimization in HLS, control and data dependency analysis, frontend optimizations in C, handling function calls and recursion in HLS, effects of compiler optimizations on circuit performance, hardware/software partitioning, area-power- performance trade-offs in C-based HLS, resource sharing and function inlining, impact of precision tuning and bit-width reduction in C-based hardware design."
+    },
+    {
+      "unit_number": 5,
+      "title": "Verification and Reverse Engineering in HLS",
+      "hours": 5,
+      "topics": [
+        "Simulation-based verification strategies for HLS-generated designs",
+        "phase-wise verification of HLS flow",
+        "verification of synthesized RTL",
+        "testbench creation for HLS-based designs",
+        "equivalence between C and RTL",
+        "debugging and refining synthesized designs",
+        "validation challenges in C-to-RTL transformation",
+        "RTL to C reverse engineering",
+        "synthesis validation methodologies",
+        "formal verification for HLS",
+        "and integrating HLS verification into existing ASIC/FPGA flows"
+      ],
+      "raw_text": "Simulation-based verification strategies for HLS-generated designs, phase-wise verification of HLS flow, verification of synthesized RTL, testbench creation for HLS-based designs, equivalence between C and RTL, debugging and refining synthesized designs, validation challenges in C-to-RTL transformation, RTL to C reverse engineering, synthesis validation methodologies, formal verification for HLS, and integrating HLS verification into existing ASIC/FPGA flows."
+    },
+    {
+      "unit_number": 6,
+      "title": "Advanced Topics in C-Based VLSI Design",
+      "hours": 5,
+      "topics": [
+        "Introduction to hardware security",
+        "attacks on RTL logic locking and countermeasures",
+        "introduction to logic synthesis",
+        "FPGA technology mapping and optimizations",
+        "introduction to physical synthesis",
+        "circuit-level optimizations for power and performance",
+        "recent advances in C-based VLSI design",
+        "emerging trends in HLS- based ASIC and FPGA design",
+        "case studies on commercial HLS tools and research directions in high-level synthesis"
+      ],
+      "raw_text": "Introduction to hardware security, attacks on RTL logic locking and countermeasures, introduction to logic synthesis, FPGA technology mapping and optimizations, introduction to physical synthesis, circuit-level optimizations for power and performance, recent advances in C-based VLSI design, emerging trends in HLS- based ASIC and FPGA design, case studies on commercial HLS tools and research directions in high-level synthesis."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "VLSI Design",
+  "dept_slug": "vlsi"
+}

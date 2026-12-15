@@ -1,0 +1,86 @@
+{
+  "course_slug": "information-security-and-data-privacy",
+  "course_code": "CDT8001-3",
+  "course_name": "Information Security and Data Privacy",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Information Security",
+      "hours": null,
+      "topics": [
+        "Security Goals",
+        "Types of Network Attacks",
+        "Threats",
+        "Vulnerabilities",
+        "Attacks",
+        "Data Integrity",
+        "Confidentiality",
+        "Anonymity",
+        "Message and Entity Authentication",
+        "Authorization",
+        "Non-repudiation",
+        "Network Security Model",
+        "Classical Encryption Techniques"
+      ],
+      "raw_text": "Security Goals, Types of Network Attacks, Threats, Vulnerabilities, Attacks, Data Integrity, Confidentiality, Anonymity, Message and Entity Authentication, Authorization, Non-repudiation, Network Security Model, Classical Encryption Techniques."
+    },
+    {
+      "unit_number": 2,
+      "title": "Symmetric Key Cryptography",
+      "hours": null,
+      "topics": [
+        "Introduction to Stream Cipher and Block Cipher",
+        "Symmetric Key Block Cipher Algorithms (DES)",
+        "Strength of DES",
+        "Block Cipher Modes of Operation"
+      ],
+      "raw_text": "Introduction to Stream Cipher and Block Cipher, Symmetric Key Block Cipher Algorithms (DES), Strength of DES, Block Cipher Modes of Operation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Asymmetric Cryptography",
+      "hours": null,
+      "topics": [
+        "Basic Mathematics for Asymmetric Key Algorithms",
+        "Asymmetric Key Algorithms",
+        "Related Attacks",
+        "Applications of Public Key Cryptography Unit \u2013 IV: Authentication and Security Mechanisms Hash Functions and their Security",
+        "Message Authentication Codes (MAC)",
+        "Authentication Protocols",
+        "Passwords",
+        "Biometrics",
+        "Message Digest Algorithms",
+        "Digital Signatures",
+        "Kerberos"
+      ],
+      "raw_text": "Basic Mathematics for Asymmetric Key Algorithms, Asymmetric Key Algorithms, Related Attacks, Applications of Public Key Cryptography Unit \u2013 IV: Authentication and Security Mechanisms Hash Functions and their Security, Message Authentication Codes (MAC), Authentication Protocols, Passwords, Biometrics, Message Digest Algorithms, Digital Signatures, Kerberos."
+    },
+    {
+      "unit_number": 5,
+      "title": "Data Privacy and Protection Techniques",
+      "hours": null,
+      "topics": [
+        "Introduction to Data Privacy",
+        "Definitions",
+        "Statistics",
+        "Privacy Policies",
+        "Privacy in Domains (Medical, Financial, etc.)",
+        "Problems in Anonymous Data Publishing",
+        "Disclosure Risk",
+        "Suppression and Generalization",
+        "Anonymization Techniques",
+        "k-Anonymity",
+        "Overview of Differential Privacy and Protection Techniques"
+      ],
+      "raw_text": "Introduction to Data Privacy, Definitions, Statistics, Privacy Policies, Privacy in Domains (Medical, Financial, etc.), Problems in Anonymous Data Publishing, Disclosure Risk, Suppression and Generalization, Anonymization Techniques, k-Anonymity, Overview of Differential Privacy and Protection Techniques."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

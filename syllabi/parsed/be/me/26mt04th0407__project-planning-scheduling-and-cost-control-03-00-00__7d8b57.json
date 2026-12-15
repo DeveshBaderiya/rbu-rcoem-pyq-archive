@@ -1,0 +1,80 @@
+{
+  "course_slug": "project-planning-scheduling-and-cost-control-03-00-00",
+  "course_code": "26MT04TH0407",
+  "course_name": "Project Planning, Scheduling, and Cost Control 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "PROJECT PLANNING",
+      "hours": null,
+      "topics": [
+        "Project planning process",
+        "work breakdown structure (WBS): development and levels",
+        "project scope management",
+        "Teaching and Evaluation Scheme Session: 2026-27 254 of 257 project planning documents",
+        "linking WBS with organizational structure"
+      ],
+      "raw_text": "Project planning process, work breakdown structure (WBS): development and levels, project scope management, Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 254 of 257 project planning documents, linking WBS with organizational structure."
+    },
+    {
+      "unit_number": 2,
+      "title": "PROJECT SCHEDULING - CPM AND PERT",
+      "hours": null,
+      "topics": [
+        "Network construction techniques",
+        "Critical Path Method (CPM): activity duration estimation",
+        "forward and backward pass and float calculation",
+        "Program Evaluation and Review Technique (PERT): probabilistic time estimates",
+        "basic concept of project crashing"
+      ],
+      "raw_text": "Network construction techniques, Critical Path Method (CPM): activity duration estimation, forward and backward pass and float calculation, Program Evaluation and Review Technique (PERT): probabilistic time estimates, basic concept of project crashing."
+    },
+    {
+      "unit_number": 3,
+      "title": "RESOURCE MANAGEMENT AND SCHEDULING",
+      "hours": null,
+      "topics": [
+        "Resource allocation and resource leveling",
+        "resource-constrained scheduling",
+        "Gantt charts",
+        "resource histograms",
+        "overview of multi-project resource scheduling"
+      ],
+      "raw_text": "Resource allocation and resource leveling, resource-constrained scheduling, Gantt charts, resource histograms, overview of multi-project resource scheduling."
+    },
+    {
+      "unit_number": 4,
+      "title": "PROJECT COST ESTIMATION AND BUDGETING",
+      "hours": null,
+      "topics": [
+        "Types of cost estimates",
+        "cost estimation techniques",
+        "project budgeting process",
+        "cost baseline development",
+        "basic concept of contingency and management reserves"
+      ],
+      "raw_text": "Types of cost estimates, cost estimation techniques, project budgeting process, cost baseline development, basic concept of contingency and management reserves."
+    },
+    {
+      "unit_number": 5,
+      "title": "PROJECT COST CONTROL - EARNED VALUE MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "Earned value management (EVM) concepts: planned value",
+        "earned value and actual cost",
+        "schedule variance and cost variance",
+        "schedule performance index and cost performance index",
+        "forecasting project completion using EVM"
+      ],
+      "raw_text": "Earned value management (EVM) concepts: planned value, earned value and actual cost, schedule variance and cost variance, schedule performance index and cost performance index, forecasting project completion using EVM."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

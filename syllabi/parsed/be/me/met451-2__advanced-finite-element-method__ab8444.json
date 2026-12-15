@@ -1,0 +1,141 @@
+{
+  "course_slug": "advanced-finite-element-method",
+  "course_code": "MET451-2",
+  "course_name": "Advanced Finite Element Method",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Coordinate system",
+      "hours": null,
+      "topics": [
+        "General FEM procedure",
+        "Approximate solutions of differential equations: FDM method",
+        "W-R technique",
+        "collocation least square sub-domain and Galerkin method",
+        "Rayleigh-Ritz method Structure of FEA program",
+        "Pre and Post processor",
+        "commercially available standard packages",
+        "and desirable features of FEA packages",
+        "Formulation of elemental matrix equation",
+        "and assembly concepts. 2",
+        "Coordinate system: Global",
+        "local",
+        "natural coordinate system",
+        "Shape functions: Polynomial shape functions",
+        "Derivation of shape functions",
+        "Natural co-ordinate and coordinate transformation"
+      ],
+      "raw_text": "1. General FEM procedure, Approximate solutions of differential equations: FDM method, W-R technique, collocation least square sub-domain and Galerkin method, Rayleigh-Ritz method Structure of FEA program, Pre and Post processor, commercially available standard packages, and desirable features of FEA packages, Formulation of elemental matrix equation, and assembly concepts. 2. Coordinate system: Global, local, natural coordinate system, Shape functions: Polynomial shape functions, Derivation of shape functions, Natural co-ordinate and coordinate transformation,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Linear",
+      "hours": null,
+      "topics": [
+        "quadratic and cubic elements"
+      ],
+      "raw_text": "quadratic and cubic elements,"
+    },
+    {
+      "unit_number": 3,
+      "title": "Shape",
+      "hours": null,
+      "topics": [
+        "functions using"
+      ],
+      "raw_text": "functions using"
+    },
+    {
+      "unit_number": 4,
+      "title": "Lagrange",
+      "hours": null,
+      "topics": [
+        "polynomials"
+      ],
+      "raw_text": "polynomials."
+    },
+    {
+      "unit_number": 5,
+      "title": "Convergence",
+      "hours": null,
+      "topics": [
+        "and compatibility"
+      ],
+      "raw_text": "and compatibility,"
+    },
+    {
+      "unit_number": 6,
+      "title": "Field",
+      "hours": null,
+      "topics": [
+        "problem: structural analysis (step-bar, taper-bar)",
+        "Structural analysis with temperature effect",
+        "Thermal analysis",
+        "heat transfer from composite bar",
+        "fins",
+        "Fluid network, analysis of electrical network problems by FEA 3",
+        "Trusses",
+        "Beams",
+        "Two dimensional finite elements formulations",
+        "Three-noded triangular element",
+        "Four-noded rectangular element",
+        "Four-noded quadrilateral element",
+        "derivation of shape functions: natural coordinates",
+        "triangular elements",
+        "and quadrilateral elements",
+        "Six-noded triangular elements",
+        "Strain displacement matrix for CST element 4",
+        "Penalty Method",
+        "Lagrange methods",
+        "Multipoint Constraints",
+        "Concept of Master/Slave entities",
+        "Examples of Contact problems",
+        "Iso-parametric concepts",
+        "basic theorem",
+        "Iso-parametric",
+        "super- parametric",
+        "sub-parametric elements",
+        "Concept of Jacobian"
+      ],
+      "raw_text": "problem: structural analysis (step-bar, taper-bar), Structural analysis with temperature effect, Thermal analysis, heat transfer from composite bar, fins. Fluid network, analysis of electrical network problems by FEA 3. Trusses, Beams, Two dimensional finite elements formulations, Three-noded triangular element, Four-noded rectangular element, Four-noded quadrilateral element, derivation of shape functions: natural coordinates, triangular elements, and quadrilateral elements, Six-noded triangular elements, Strain displacement matrix for CST element 4. Penalty Method, Lagrange methods, Multipoint Constraints, Concept of Master/Slave entities, Examples of Contact problems, Iso-parametric concepts, basic theorem, Iso-parametric, super- parametric, sub-parametric elements, Concept of Jacobian"
+    },
+    {
+      "unit_number": 7,
+      "title": "145",
+      "hours": null,
+      "topics": [
+        "Shri Ramdeobaba College Of Engineering and Management, Nagpur 5",
+        "Finite element formulation of Dynamics",
+        "application to free-vibration problems",
+        "Lump and consistent mass matrices",
+        "Eigenvalue problems",
+        "Transient dynamic problems in heat transfer and solid mechanics",
+        "Introduction to time-integration methods: Implicit and Explicit methods",
+        "Convergence",
+        "Impact of Mesh quality on convergence 6",
+        "Three dimensional elements: Tetrahedron",
+        "Rectangular prism (brick)",
+        "Arbitrary hexahedron",
+        "Three-Dimensional polynomial shape functions",
+        "Natural co-ordinates in 3D",
+        "Three-dimensional Truss (space trusses)",
+        "Introduction to material models: Introduction to plasticity (Von-Mises Plasticity)",
+        "Hyper \u2013elasticity",
+        "Generating and using experimental data to model material behavior",
+        "Errors in FEA",
+        "sources of errors",
+        "method of elimination",
+        "Patch test"
+      ],
+      "raw_text": "Shri Ramdeobaba College Of Engineering and Management, Nagpur 5. Finite element formulation of Dynamics, application to free-vibration problems, Lump and consistent mass matrices, Eigenvalue problems, Transient dynamic problems in heat transfer and solid mechanics, Introduction to time-integration methods: Implicit and Explicit methods, Convergence, Impact of Mesh quality on convergence 6. Three dimensional elements: Tetrahedron, Rectangular prism (brick), Arbitrary hexahedron, Three-Dimensional polynomial shape functions, Natural co-ordinates in 3D, Three-dimensional Truss (space trusses), Introduction to material models: Introduction to plasticity (Von-Mises Plasticity), Hyper \u2013elasticity. Generating and using experimental data to model material behavior, Errors in FEA, sources of errors, method of elimination, Patch test."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,6 +1,6 @@
 import { tokenizeSearchQuery } from "./filters";
 
-export interface HighlightSegment {
+interface HighlightSegment {
   text: string;
   match: boolean;
 }

@@ -1,0 +1,34 @@
+{
+  "course_slug": "capstone-project-phase-ii",
+  "course_code": "26MC60PR1479",
+  "course_name": "Capstone Project Phase-II",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Project work to be carried out under the supervision of one internal g",
+      "hours": null,
+      "topics": [
+        "Project work to be carried out under the supervision of one internal guide. 64"
+      ],
+      "raw_text": "Project work to be carried out under the supervision of one internal guide. 64"
+    },
+    {
+      "unit_number": 2,
+      "title": "One Year Internship (Semester-III and IV)",
+      "hours": null,
+      "topics": [
+        "SYLLABUS OF SEMESTER - IV",
+        "MCA (MASTER OF COMPUTER APPLICATIONS) (Artificial Intelligence and Machine Learning)"
+      ],
+      "raw_text": "SYLLABUS OF SEMESTER - IV, MCA (MASTER OF COMPUTER APPLICATIONS) (Artificial Intelligence and Machine Learning)"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,108 @@
+{
+  "course_slug": "computer-architecture-and-organisation",
+  "course_code": "26BC18TH0204",
+  "course_name": "Computer Architecture and Organisation",
+  "source_file": "BCA-2026-2030.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic Structure of Computers",
+      "hours": null,
+      "topics": [
+        "Functional units of a computer",
+        "Instructions set the architecture of a CPU- Instruction sequencing",
+        "addressing modes",
+        "and instruction set classification",
+        "subroutine & parameter passing",
+        "expanding opcode",
+        "RISC and CISC",
+        "Performance metrics: CPU time",
+        "clock cycles",
+        "CPI (Cycles Per Instruction)",
+        "basic performance equation"
+      ],
+      "raw_text": "Functional units of a computer. Instructions set the architecture of a CPU- Instruction sequencing, addressing modes, and instruction set classification, subroutine & parameter passing, expanding opcode, RISC and CISC, Performance metrics: CPU time, clock cycles, CPI (Cycles Per Instruction), basic performance equation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Representation & Arithmetic",
+      "hours": null,
+      "topics": [
+        "Signed number representations and their operations",
+        "Overflow and underflow detection",
+        "design of Fast Adders",
+        "Multiplication- shift and add",
+        "booth's Algorithm",
+        "bit-pair recoding",
+        "Integer Division- restoring and non-restoring division",
+        "Floating point numbers: representation, guard bits and rounding, arithmetic"
+      ],
+      "raw_text": "Signed number representations and their operations, Overflow and underflow detection, design of Fast Adders, Multiplication- shift and add, booth's Algorithm, bit-pair recoding, Integer Division- restoring and non-restoring division. Floating point numbers: representation, guard bits and rounding, arithmetic."
+    },
+    {
+      "unit_number": 3,
+      "title": "Basic Processing & Performance Enhancement",
+      "hours": null,
+      "topics": [
+        "Bus architecture",
+        "Instruction execution cycle",
+        "Sequencing of control signals",
+        "Hardwired control unit",
+        "Microprogrammed control unit",
+        "Pipelining: Concept",
+        "throughput",
+        "speedup",
+        "Pipeline hazards: Data hazard",
+        "Control hazard",
+        "Structural hazard",
+        "Introduction to Parallel Computing: SISD",
+        "SIMD",
+        "MISD",
+        "MIMD",
+        "Introduction to higher-order and multicore processors"
+      ],
+      "raw_text": "Bus architecture, Instruction execution cycle, Sequencing of control signals, Hardwired control unit, Microprogrammed control unit, Pipelining: Concept, throughput, speedup, Pipeline hazards: Data hazard, Control hazard, Structural hazard, Introduction to Parallel Computing: SISD, SIMD, MISD, MIMD, Introduction to higher-order and multicore processors"
+    },
+    {
+      "unit_number": 4,
+      "title": "Memory System Design",
+      "hours": null,
+      "topics": [
+        "Semiconductor memories: RAM",
+        "SRAM",
+        "DRAM",
+        "ROM and its types",
+        "Memory hierarchy",
+        "Cache memory",
+        "Mapping techniques (Direct, Associative, Set-associative)",
+        "Cache performance: Hit ratio",
+        "miss penalty",
+        "Memory interleaving",
+        "Multi-module memory",
+        "Introduction to Virtual Memory (basic idea of paging)"
+      ],
+      "raw_text": "Semiconductor memories: RAM, SRAM, DRAM, ROM and its types, Memory hierarchy, Cache memory, Mapping techniques (Direct, Associative, Set-associative), Cache performance: Hit ratio, miss penalty, Memory interleaving, Multi-module memory, Introduction to Virtual Memory (basic idea of paging)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Input/output Organization",
+      "hours": null,
+      "topics": [
+        "I/O mapped I/O and memories mapped I/O",
+        "interrupt and interrupt handling mechanisms",
+        "vectored interrupts and Priority Interrupts",
+        "synchronous and asynchronous data transfer",
+        "Bus Arbitration",
+        "Direct Memory Access (DMA)"
+      ],
+      "raw_text": "I/O mapped I/O and memories mapped I/O, interrupt and interrupt handling mechanisms, vectored interrupts and Priority Interrupts, synchronous and asynchronous data transfer, Bus Arbitration, Direct Memory Access (DMA)."
+    }
+  ],
+  "scheme_year": 2030,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

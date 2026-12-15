@@ -1,0 +1,85 @@
+{
+  "course_slug": "physical-design",
+  "course_code": "ECST402-1",
+  "course_name": "Physical Design",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to VLSI CAD : VLSI design methodologies",
+      "hours": 6,
+      "topics": [
+        "Introduction to VLSI CAD : VLSI design methodologies",
+        "use of VLSI CAD tools",
+        "Algorithmic Graph Theory and computational Complexity"
+      ],
+      "raw_text": "Introduction to VLSI CAD : VLSI design methodologies, use of VLSI CAD tools, Algorithmic Graph Theory and computational Complexity."
+    },
+    {
+      "unit_number": 2,
+      "title": "High-level Synthesis : Hardware Models for High-level Synthesis",
+      "hours": 8,
+      "topics": [
+        "High-level Synthesis : Hardware Models for High-level Synthesis",
+        "Internal Representation of the Input Algorithm",
+        "and Understanding RTL to Gate Level design mapping",
+        "Basic concept of Static Timing Analysis (STA)"
+      ],
+      "raw_text": "High-level Synthesis : Hardware Models for High-level Synthesis, Internal Representation of the Input Algorithm, and Understanding RTL to Gate Level design mapping. Basic concept of Static Timing Analysis (STA)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Partitioning: Introduction",
+      "hours": 8,
+      "topics": [
+        "Partitioning: Introduction",
+        "Types of Partitioning",
+        "Classification of partitioning Algorithm",
+        "KL algorithm",
+        "Floor - planning: Introduction",
+        "Sliced and non-sliced planning",
+        "Polish expression",
+        "Power planning",
+        "IO Planning",
+        "Placement: Introduction",
+        "classification of placement algorithms",
+        "partition based placement",
+        "timing / congestion aware Placement"
+      ],
+      "raw_text": "Partitioning: Introduction, Types of Partitioning, Classification of partitioning Algorithm, KL algorithm. Floor - planning: Introduction, Sliced and non-sliced planning, Polish expression, Power planning, IO Planning. Placement: Introduction, classification of placement algorithms, partition based placement, timing / congestion aware Placement."
+    },
+    {
+      "unit_number": 4,
+      "title": "Clock Tree Synthesis: Different topologies of Clock Tree Structure",
+      "hours": 8,
+      "topics": [
+        "Clock Tree Synthesis: Different topologies of Clock Tree Structure",
+        "Overview on Clock Mesh implementation for High Performance designs",
+        "Routing : Fundamental Concepts of Steiner trees",
+        "Two phases of Routing: Global routing & detailed routing",
+        "Routing Algorithms"
+      ],
+      "raw_text": "Clock Tree Synthesis: Different topologies of Clock Tree Structure. Overview on Clock Mesh implementation for High Performance designs. Routing : Fundamental Concepts of Steiner trees, Two phases of Routing: Global routing & detailed routing, Routing Algorithms."
+    },
+    {
+      "unit_number": 5,
+      "title": "Low Power Physical Design : Understanding Various Power Optimization a",
+      "hours": 8,
+      "topics": [
+        "Low Power Physical Design : Understanding Various Power Optimization algorithms (dynamic and Leakage)",
+        "Overview on implementation and complexities involved in low power PD",
+        "SOC Physical Design : Re-convergent model of VLSI SOC Design",
+        "SOC Physical design",
+        "advanced physical design of SOCs"
+      ],
+      "raw_text": "Low Power Physical Design : Understanding Various Power Optimization algorithms (dynamic and Leakage). Overview on implementation and complexities involved in low power PD. SOC Physical Design : Re-convergent model of VLSI SOC Design, SOC Physical design, advanced physical design of SOCs"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

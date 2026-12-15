@@ -1,0 +1,72 @@
+{
+  "course_slug": "front-end-development-03-00-00",
+  "course_code": "26CS01TH0407",
+  "course_name": "Front End Development 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "ADVANCED JAVASCRIPT CONCEPTS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of ES6+ features: arrow functions",
+        "let/const and template literals",
+        "overview of promises and async/await",
+        "basic concept of modules in JavaScript"
+      ],
+      "raw_text": "0 Basic concept of ES6+ features: arrow functions, let/const and template literals, overview of promises and async/await, basic concept of modules in JavaScript."
+    },
+    {
+      "unit_number": 2,
+      "title": "INTRODUCTION TO FRONT-END FRAMEWORKS",
+      "hours": null,
+      "topics": [
+        "0 Overview of popular front-end frameworks/libraries (React, Angular, Vue)",
+        "basic concept of component-based architecture",
+        "overview of setting up a front-end development environment"
+      ],
+      "raw_text": "0 Overview of popular front-end frameworks/libraries (React, Angular, Vue), basic concept of component-based architecture, overview of setting up a front-end development environment."
+    },
+    {
+      "unit_number": 3,
+      "title": "COMPONENT-BASED APPLICATION DEVELOPMENT",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of creating and using components",
+        "overview of props and component communication",
+        "basic concept of lifecycle methods/hooks"
+      ],
+      "raw_text": "0 Basic concept of creating and using components, overview of props and component communication, basic concept of lifecycle methods/hooks."
+    },
+    {
+      "unit_number": 4,
+      "title": "STATE MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of application state",
+        "overview of local component state management",
+        "introduction to the basic concept of state management libraries (Redux/Context API)"
+      ],
+      "raw_text": "0 Basic concept of application state, overview of local component state management, introduction to the basic concept of state management libraries (Redux/Context API)."
+    },
+    {
+      "unit_number": 5,
+      "title": "SINGLE- APPLICATION DEVELOPMENT",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of client-side routing",
+        "overview of API integration in front-end applications",
+        "building and deploying a simple SPA",
+        "basic concept of testing and debugging front-end applications"
+      ],
+      "raw_text": "0 Basic concept of client-side routing, overview of API integration in front-end applications, building and deploying a simple SPA, basic concept of testing and debugging front-end applications."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

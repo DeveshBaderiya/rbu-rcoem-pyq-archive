@@ -1,0 +1,99 @@
+{
+  "course_slug": "business-and-web-analytics",
+  "course_code": "26CS50TH1284-4",
+  "course_name": "Business and Web Analytics",
+  "source_file": "RBU-M.-Tech.-26-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Business Analytics- Overview of Business Analytics: Types (Descriptive, Predictive",
+      "hours": null,
+      "topics": [
+        "Prescriptive",
+        "quantitative analysis in business",
+        "Benefits of Data Analytics",
+        "Descriptive statistics - graphical approaches",
+        "measures of central tendency",
+        "measures of dispersion (Range, Quartiles, Outliers, and Boxplots, Variance and Standard Deviation)",
+        "Practice with python"
+      ],
+      "raw_text": "Prescriptive), quantitative analysis in business, Benefits of Data Analytics, Descriptive statistics - graphical approaches, measures of central tendency, measures of dispersion (Range, Quartiles, Outliers, and Boxplots, Variance and Standard Deviation), Practice with python."
+    },
+    {
+      "unit_number": 2,
+      "title": "Statistical and Predictive Analytics- Probability Distributions: Bernoulli Distribution, Gaussian",
+      "hours": null,
+      "topics": [
+        "Distribution, Poisson Distribution",
+        "Predictive Modeling Techniques: Decision Trees, Random Forest, Gradient Boosting",
+        "Correlation -Coefficient of correlation",
+        "Rank correlation",
+        "Coefficient of multiple Correlation",
+        "multiple regression"
+      ],
+      "raw_text": "Distribution, Poisson Distribution. Predictive Modeling Techniques: Decision Trees, Random Forest, Gradient Boosting. Correlation -Coefficient of correlation, Rank correlation, Coefficient of multiple Correlation, multiple regression."
+    },
+    {
+      "unit_number": 3,
+      "title": "Web Analytics and Digital Marketing Analytics- Introduction to Web Analytics- Clickstream Analysis",
+      "hours": null,
+      "topics": [
+        "User Behavior Analysis",
+        "Link Analysis - Rank",
+        "Modified rank",
+        "Search Engine Optimization using rank",
+        "Search Analytics\u2014Internal Search",
+        "SEO",
+        "and PPC Performing Internal Site Search Analytics",
+        "Beginning Search Engine Optimization",
+        "Measuring SEO Efforts",
+        "Analyzing Pay per Click Effectiveness"
+      ],
+      "raw_text": "User Behavior Analysis, Link Analysis - Rank, Modified rank, Search Engine Optimization using rank. Search Analytics\u2014Internal Search, SEO, and PPC Performing Internal Site Search Analytics, Beginning Search Engine Optimization, Measuring SEO Efforts, Analyzing Pay per Click Effectiveness."
+    },
+    {
+      "unit_number": 4,
+      "title": "Analytics strategies and Testing- Segmentation, measuring macro and micro conversions",
+      "hours": null,
+      "topics": [
+        "measuring success on non-economic website",
+        "User Behaviour Analysis - Analyzing user behaviour through pageviews",
+        "sessions",
+        "and bounce rates",
+        "Heatmaps and session recordings for user interaction analysis",
+        "Identifying user engagement patterns",
+        "Advanced Web Analytics",
+        "Multichannel attribution and marketing ROI",
+        "Testing- A/B testing, Multivariate testing, Search and keyword analysis"
+      ],
+      "raw_text": "measuring success on non-economic website, User Behaviour Analysis - Analyzing user behaviour through pageviews, sessions, and bounce rates, Heatmaps and session recordings for user interaction analysis, Identifying user engagement patterns, Advanced Web Analytics, Multichannel attribution and marketing ROI. Testing- A/B testing, Multivariate testing, Search and keyword analysis"
+    },
+    {
+      "unit_number": 5,
+      "title": "Web Metrics and web analytics tools- Setting up and configuring web analytics accounts",
+      "hours": null,
+      "topics": [
+        "implementing tracking codes and goals",
+        "Web Traffic Analytics",
+        "Analysing website traffic sources (organic, direct, referral, paid)",
+        "Web Metrics- Visits and visitors",
+        "Time on",
+        "time on site,Bounce Rate",
+        "exit rate",
+        "conversion rate",
+        "Stratergic elements related to web metric \u2013 diagnosing root cause",
+        "leveraging customer reports",
+        "macro view of site\u2019s performance",
+        "Sample Tools: Google Analytics, Adobe Analytics, MyMetrix, PlanMetrix, AdMetrix"
+      ],
+      "raw_text": "implementing tracking codes and goals, Web Traffic Analytics, Analysing website traffic sources (organic, direct, referral, paid), Web Metrics- Visits and visitors, Time on , time on site,Bounce Rate, exit rate, conversion rate, Stratergic elements related to web metric \u2013 diagnosing root cause, leveraging customer reports, leveraging customer reports, macro view of site\u2019s performance. Sample Tools: Google Analytics, Adobe Analytics, MyMetrix, PlanMetrix, AdMetrix"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260806,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

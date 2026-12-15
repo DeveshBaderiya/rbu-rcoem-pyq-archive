@@ -1,0 +1,97 @@
+{
+  "course_slug": "statistics-and-decision-sciences",
+  "course_code": "26SM50TH1175",
+  "course_name": "Statistics & Decision Sciences",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of Data Analysis",
+      "hours": null,
+      "topics": [
+        "Nature of business data",
+        "Types of data (primary vs. secondary, qualitative vs. quantitative)",
+        "Measures of Central Tendency (Mean, Median, Mode) and their managerial applications",
+        "Measures of Dispersion (Range, Variance, Standard Deviation, Coefficient of Variation)",
+        "Skewness & Kurtosis (interpretation for business datasets)",
+        "Data visualization principles for management reporting (histograms, ogives, box plots, Pareto charts)"
+      ],
+      "raw_text": "Nature of business data; Types of data (primary vs. secondary, qualitative vs. quantitative); Measures of Central Tendency (Mean, Median, Mode) and their managerial applications; Measures of Dispersion (Range, Variance, Standard Deviation, Coefficient of Variation); Skewness & Kurtosis (interpretation for business datasets); Data visualization principles for management reporting (histograms, ogives, box plots, Pareto charts)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Probability & Uncertainty",
+      "hours": null,
+      "topics": [
+        "Concepts of Probability (Classical, Relative Frequency, Subjective)",
+        "Addition and Multiplication theorems",
+        "Conditional Probability",
+        "Probability Distributions \u2014 Binomial (quality control, defect rates)",
+        "Poisson (arrival processes, insurance)",
+        "Normal distribution (standardization, Z-scores)"
+      ],
+      "raw_text": "Concepts of Probability (Classical, Relative Frequency, Subjective); Addition and Multiplication theorems; Conditional Probability; Probability Distributions \u2014 Binomial (quality control, defect rates), Poisson (arrival processes, insurance), Normal distribution (standardization, Z-scores)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Inferential Statistics",
+      "hours": null,
+      "topics": [
+        "Sampling Theory (methods and sampling error)",
+        "Central Limit Theorem and its significance",
+        "Logic of Hypothesis Testing (Null vs",
+        "Alternative hypothesis",
+        "Level of Significance, p-value, and Critical Regions",
+        "Type I & Type II Errors",
+        "Parametric Tests: z-test (large samples)",
+        "t-test (one-sample, two-sample, paired)",
+        "One-Way ANOVA",
+        "Non-parametric Tests: Chi-Square test (goodness of fit, test of independence)"
+      ],
+      "raw_text": "Sampling Theory (methods and sampling error); Central Limit Theorem and its significance; Logic of Hypothesis Testing (Null vs. Alternative hypothesis); Level of Significance, p-value, and Critical Regions; Type I & Type II Errors; Parametric Tests: z-test (large samples), t-test (one-sample, two-sample, paired), One-Way ANOVA; Non-parametric Tests: Chi-Square test (goodness of fit, test of independence)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Predictive Analytics",
+      "hours": null,
+      "topics": [
+        "Correlation Analysis (Pearson, Spearman)",
+        "Simple Linear Regression (interpretation of slope, intercept)",
+        "Multiple Regression Analysis (model building, multicollinearity)",
+        "Coefficient of Determination (R\u00b2) and Adjusted R\u00b2",
+        "Regression diagnostics (residual analysis)",
+        "Time Series decomposition: Trend, Seasonality, Cyclicality, and Irregular components",
+        "Forecasting methods (Moving Average, Exponential Smoothing)"
+      ],
+      "raw_text": "Correlation Analysis (Pearson, Spearman); Simple Linear Regression (interpretation of slope, intercept); Multiple Regression Analysis (model building, multicollinearity); Coefficient of Determination (R\u00b2) and Adjusted R\u00b2; Regression diagnostics (residual analysis); Time Series decomposition: Trend, Seasonality, Cyclicality, and Irregular components; Forecasting methods (Moving Average, Exponential Smoothing)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Strategic Decision Science",
+      "hours": null,
+      "topics": [
+        "Decision Analysis: Payoff matrices",
+        "decision-making under certainty",
+        "risk",
+        "and uncertainty (Maximax, Maximin, Minimax Regret, Laplace)",
+        "Decision Trees (sequential decisions, EMV approach)",
+        "Expected Monetary Value (EMV) and Expected Opportunity Loss (EOL)",
+        "Introduction to Linear Programming (LPP): formulation of objective function and constraints",
+        "graphical method",
+        "managerial interpretation",
+        "Introduction to Game Theory: zero-sum games",
+        "strategies",
+        "Nash Equilibrium",
+        "and its managerial relevance. 10"
+      ],
+      "raw_text": "Decision Analysis: Payoff matrices, decision-making under certainty, risk, and uncertainty (Maximax, Maximin, Minimax Regret, Laplace); Decision Trees (sequential decisions, EMV approach); Expected Monetary Value (EMV) and Expected Opportunity Loss (EOL); Introduction to Linear Programming (LPP): formulation of objective function and constraints, graphical method, managerial interpretation; Introduction to Game Theory: zero-sum games, strategies, Nash Equilibrium, and its managerial relevance. 10"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

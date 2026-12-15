@@ -1,0 +1,79 @@
+{
+  "course_slug": "capstone-project",
+  "course_code": "ECST8002-3",
+  "course_name": "Capstone Project",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Problem Identification and Literature Survey",
+      "hours": 6,
+      "topics": [
+        "Identification of problem statement ,Industry problem selection / societal problem selection ,Need analysis and feasibility study ,Literature survey using journals",
+        "IEEE papers",
+        "patents",
+        "and technical reports ,Problem formulation and objective setting ,Scope definition and expected outcomes"
+      ],
+      "raw_text": "Identification of problem statement ,Industry problem selection / societal problem selection ,Need analysis and feasibility study ,Literature survey using journals, IEEE papers, patents, and technical reports ,Problem formulation and objective setting ,Scope definition and expected outcomes."
+    },
+    {
+      "unit_number": 2,
+      "title": "Project Planning and Design Methodology",
+      "hours": 6,
+      "topics": [
+        "Requirement analysis",
+        "Selection of hardware/software tools and platforms",
+        "System architecture design",
+        "Block diagram preparation",
+        "Algorithm design / circuit design / flowchart preparation",
+        "Timeline planning using Gantt chart",
+        "Risk assessment and resource planning"
+      ],
+      "raw_text": "Requirement analysis, Selection of hardware/software tools and platforms, System architecture design, Block diagram preparation, Algorithm design / circuit design / flowchart preparation, Timeline planning using Gantt chart, Risk assessment and resource planning."
+    },
+    {
+      "unit_number": 3,
+      "title": "Implementation and Development",
+      "hours": 6,
+      "topics": [
+        "Hardware development / software coding",
+        "Embedded systems design",
+        "IoT / AI / ML / VLSI / Communication system applications (as applicable)",
+        "Integration of system components",
+        "Simulation and modeling",
+        "Prototype development"
+      ],
+      "raw_text": "Hardware development / software coding, Embedded systems design, IoT / AI / ML / VLSI / Communication system applications (as applicable), Integration of system components, Simulation and modeling, Prototype development."
+    },
+    {
+      "unit_number": 4,
+      "title": "Testing, Validation, and Performance Analysis",
+      "hours": 6,
+      "topics": [
+        "Functional testing",
+        "Performance evaluation",
+        "Error analysis and debugging",
+        "Validation using standard datasets/tools",
+        "Comparative performance analysis",
+        "Result interpretation and optimization"
+      ],
+      "raw_text": "Functional testing, Performance evaluation, Error analysis and debugging, Validation using standard datasets/tools, Comparative performance analysis, Result interpretation and optimization"
+    },
+    {
+      "unit_number": 5,
+      "title": "Documentation and Project Presentation",
+      "hours": 6,
+      "topics": [
+        "Report writing in standard technical format ,Preparation of research paper / patent draft ,PPT preparation and project demonstration ,Viva-voce preparation ,Final presentation and defense"
+      ],
+      "raw_text": "Report writing in standard technical format ,Preparation of research paper / patent draft ,PPT preparation and project demonstration ,Viva-voce preparation ,Final presentation and defense"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -1,0 +1,164 @@
+{
+  "course_slug": "research-methodology-and-ipr",
+  "course_code": "26EE52TH1181",
+  "course_name": "Research Methodology and IPR",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-M.Tech-Electrical-Vehicle-Technology-2026-27-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "General Aspects of Research",
+      "hours": null,
+      "topics": [
+        "Meaning",
+        "motivation",
+        "characteristics",
+        "general objectives and types of research",
+        "difference between research technique",
+        "research method and research methodology",
+        "criteria for good research"
+      ],
+      "raw_text": "Meaning, motivation, characteristics, general objectives and types of research, difference between research technique, research method and research methodology, criteria for good research."
+    },
+    {
+      "unit_number": 2,
+      "title": "Research Problem",
+      "hours": null,
+      "topics": [
+        "Meaning of research problem",
+        "selection of research problem",
+        "research process",
+        "setting objectives of research",
+        "developing a research proposal",
+        "format of research synopsis"
+      ],
+      "raw_text": "Meaning of research problem, selection of research problem, research process, setting objectives of research, developing a research proposal, format of research synopsis."
+    },
+    {
+      "unit_number": 3,
+      "title": "Literature review",
+      "hours": null,
+      "topics": [
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2026-2027 Significance and procedure of literature review",
+        "types of literature",
+        "current areas of research in electrical engineering",
+        "standard national and international journals on electrical engineering",
+        "environmental and societal aspects in engineering research"
+      ],
+      "raw_text": "M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2026-2027 Significance and procedure of literature review, types of literature, current areas of research in electrical engineering, standard national and international journals on electrical engineering, environmental and societal aspects in engineering research."
+    },
+    {
+      "unit_number": 4,
+      "title": "Hypothesis",
+      "hours": null,
+      "topics": [
+        "Construction, functions, types of hypothesis, errors in testing of hypothesis",
+        "Technical Paper Writing",
+        "Report Writing and Power Point Presentation Necessities of good technical paper",
+        "paper format",
+        "approach towards writing different components of technical paper",
+        "do's and don'ts in paper writing",
+        "writing references",
+        "technical report writing",
+        "and effective power point presentation skills",
+        "Data Presentation Skills: Histogram",
+        "bar charts",
+        "pie charts",
+        "2D & 3D plots",
+        "interpolation",
+        "extrapolation",
+        "curve fitting",
+        "FFT"
+      ],
+      "raw_text": "Construction, functions, types of hypothesis, errors in testing of hypothesis. Technical Paper Writing, Report Writing and Power Point Presentation Necessities of good technical paper, paper format, approach towards writing different components of technical paper, do's and don'ts in paper writing, writing references, technical report writing, and effective power point presentation skills. Data Presentation Skills: Histogram, bar charts, pie charts, 2D & 3D plots, interpolation, extrapolation, curve fitting, FFT."
+    },
+    {
+      "unit_number": 5,
+      "title": "Basics of AI Methods",
+      "hours": null,
+      "topics": [
+        "Basics of expert system",
+        "basics of fuzzy logic",
+        "basics of ANN",
+        "sample examples using MATLAB software"
+      ],
+      "raw_text": "Basics of expert system, basics of fuzzy logic, basics of ANN, sample examples using MATLAB software."
+    },
+    {
+      "unit_number": 6,
+      "title": "Research Ethics & Journal Ranking",
+      "hours": null,
+      "topics": [
+        "Plagiarism",
+        "IEEE levels of plagiarism",
+        "methods to avoid plagiarism",
+        "journal impact factor",
+        "eigen factor score",
+        "h- index",
+        "citation",
+        "indexing"
+      ],
+      "raw_text": "Plagiarism, IEEE levels of plagiarism, methods to avoid plagiarism, journal impact factor, eigen factor score, h- index, citation, indexing."
+    },
+    {
+      "unit_number": 7,
+      "title": "Intellectual Property Rights",
+      "hours": null,
+      "topics": [
+        "Patents",
+        "design",
+        "trade mark and copyright",
+        "benefits of IPR",
+        "inventions which cannot be patented in India",
+        "procedure for application and grant of patents",
+        "Patent Cooperation Treaty (PCT)",
+        "Books/References: 1 Ranjit Kumar",
+        "\"Research Methodology: A step by step guide for beginners,\" Pearson",
+        "2nd Ed. 2005",
+        "New Delhi. 2 C",
+        "Kothari",
+        "\"Research Methodology: Methods & Techniques,\" Wishwa Prakashan",
+        "2nd Ed. 2001",
+        "New Delhi. 3 B",
+        "Bose, \"Modern Power Electronics & AC Drives,\" Pearson Ed",
+        "Asia, 2003, Delhi. 4 B",
+        "Bose",
+        "\"Global Warming: Energy",
+        "Environmental Pollution and the Impact of Power Electronics,\" IEEE Magazine",
+        "Ind",
+        "Electronics, Vol. 4, No. 1, 2010, pp. 6-17. 5 B",
+        "Bose, \"How to get paper accepted in transactions,\" IEEE Newsletter, Ind",
+        "Electronics",
+        "Vol. 53",
+        "No. 4",
+        "2006. 6 Standard Format for Preparing the Synopsis of PhD/MS Thesis",
+        "Dept. of Electrical Engg"
+      ],
+      "raw_text": "Patents, design, trade mark and copyright, benefits of IPR, inventions which cannot be patented in India, procedure for application and grant of patents, Patent Cooperation Treaty (PCT). Books/References: 1 Ranjit Kumar, \"Research Methodology: A step by step guide for beginners,\" Pearson, 2nd Ed. 2005, New Delhi. 2 C. R. Kothari, \"Research Methodology: Methods & Techniques,\" Wishwa Prakashan, 2nd Ed. 2001, New Delhi. 3 B. K. Bose, \"Modern Power Electronics & AC Drives,\" Pearson Ed. Asia, 2003, Delhi. 4 B. K. Bose, \"Global Warming: Energy, Environmental Pollution and the Impact of Power Electronics,\" IEEE Magazine, Ind. Electronics, Vol. 4, No. 1, 2010, pp. 6-17. 5 B. K. Bose, \"How to get paper accepted in transactions,\" IEEE Newsletter, Ind. Electronics, Vol. 53, No. 4, 2006. 6 Standard Format for Preparing the Synopsis of PhD/MS Thesis, Dept. of Electrical Engg.,"
+    },
+    {
+      "unit_number": 8,
+      "title": "(Available",
+      "hours": null,
+      "topics": [
+        "at: www.ee.iitm.ac.in/sites/default/files/eedownload/synopsis_Format.pdf) 7 IEEE Publication Services and Products Board Operations Manual",
+        "Section 8.2",
+        "2013. 8 Intellectual Property India: The Patent Act 1970. 9 Intellectual Property India",
+        "Indian Patent Office",
+        "Comprehensive e-filing services for M",
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2026-2027 Patents",
+        "User Manual 2012. 10 Manual of Patent Office Practice & Procedure",
+        "Office of Controller General of Patents",
+        "Designs & Trademarks",
+        "Mumbai. 11"
+      ],
+      "raw_text": "at: www.ee.iitm.ac.in/sites/default/files/eedownload/synopsis_Format.pdf) 7 IEEE Publication Services and Products Board Operations Manual, Section 8.2, 2013. 8 Intellectual Property India: The Patent Act 1970. 9 Intellectual Property India, Indian Patent Office, Comprehensive e-filing services for M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2026-2027 Patents, User Manual 2012. 10 Manual of Patent Office Practice & Procedure, Office of Controller General of Patents, Designs & Trademarks, Mumbai. 11"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260726,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "Electric Vehicle Tech",
+  "dept_slug": "evt"
+}

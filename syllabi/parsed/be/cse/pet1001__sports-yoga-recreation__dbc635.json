@@ -1,0 +1,79 @@
+{
+  "course_slug": "sports-yoga-recreation",
+  "course_code": "PET1001",
+  "course_name": "Sports-Yoga-Recreation",
+  "source_file": "B.-Tech-CSE-NEP-2023-24-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Theory: Introduction",
+      "hours": null,
+      "topics": [
+        "Meaning, Definition and Importance of Health & Wellness",
+        "Dimensions of Health and Wellness",
+        "Factors influencing Health and Wellness",
+        "Physical Fitness, Nutrition, Habits, Age, Gender, Lifestyle, Body Types",
+        "Health & Wellness through Physical Activities",
+        "Sports",
+        "Games",
+        "Yoga and Recreation activities",
+        "Causes of Stress & Stress relief through Exercise and Yoga",
+        "Safety in Sports"
+      ],
+      "raw_text": "\u25cf Meaning, Definition and Importance of Health & Wellness \u25cf Dimensions of Health and Wellness \u25cf Factors influencing Health and Wellness \u25cf Physical Fitness, Nutrition, Habits, Age, Gender, Lifestyle, Body Types \u25cf Health & Wellness through Physical Activities, Sports, Games, Yoga and Recreation activities \u25cf Causes of Stress & Stress relief through Exercise and Yoga \u25cf Safety in Sports"
+    },
+    {
+      "unit_number": 2,
+      "title": "Practical- Exercises for Health and Wellness",
+      "hours": null,
+      "topics": [
+        "Warm-Up and Cool Down - General & Specific Exercises",
+        "Physical Fitness Activities",
+        "Stretching Exercises",
+        "General & Specific Exercises for Strength",
+        "Speed",
+        "Agility",
+        "Flexibility",
+        "coordinative abilities",
+        "Cardiovascular Exercises",
+        "Assessment of BMI",
+        "Relaxation techniques",
+        "Physical Efficiency Tests"
+      ],
+      "raw_text": "\u25cf Warm-Up and Cool Down - General & Specific Exercises \u25cf Physical Fitness Activities \u25cf Stretching Exercises \u25cf General & Specific Exercises for Strength, Speed, Agility, Flexibility, coordinative abilities \u25cf Cardiovascular Exercises \u25cf Assessment of BMI \u25cf Relaxation techniques \u25cf Physical Efficiency Tests"
+    },
+    {
+      "unit_number": 3,
+      "title": "Yoga",
+      "hours": null,
+      "topics": [
+        "Shukshma Vyayam",
+        "Suryanamaskar",
+        "Basic Set of Yogasanas \u2013 Sitting, standing, supine and prone position",
+        "Basic Set of Pranayama & Meditation References: 1",
+        "Russell, R.P. (1994)",
+        "Health and Fitness Through Physical Education",
+        "USA: Human Kinetics. 2",
+        "Uppal, A.K. (1992)",
+        "Physical Fitness",
+        "New Delhi: Friends Publication. 3",
+        "AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 4",
+        "Kumar, Ajith. (1984) Yoga Pravesha",
+        "Bengaluru: Rashtrothanna Prakashana. 5",
+        "Devinder K",
+        "Kansal",
+        "A Textbook of Test Evaluation",
+        "Accreditation",
+        "Measurements and Standards (TEAMS \u2018Science)"
+      ],
+      "raw_text": "\u25cf Shukshma Vyayam \u25cf Suryanamaskar \u25cf Basic Set of Yogasanas \u2013 Sitting, standing, supine and prone position \u25cf Basic Set of Pranayama & Meditation References: 1. Russell, R.P. (1994). Health and Fitness Through Physical Education. USA: Human Kinetics. 2. Uppal, A.K. (1992). Physical Fitness. New Delhi: Friends Publication. 3. AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 4. Kumar, Ajith. (1984) Yoga Pravesha. Bengaluru: Rashtrothanna Prakashana. 5. Dr. Devinder K. Kansal, A Textbook of Test Evaluation, Accreditation, Measurements and Standards (TEAMS \u2018Science) Syllabus for Semester II, B. Tech. Computer Science & Engineering"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

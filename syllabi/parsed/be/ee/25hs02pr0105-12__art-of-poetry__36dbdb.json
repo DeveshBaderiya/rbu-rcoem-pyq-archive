@@ -1,0 +1,24 @@
+{
+  "course_slug": "art-of-poetry",
+  "course_code": "25HS02PR0105-12",
+  "course_name": "Art of Poetry",
+  "source_file": "B.Tech-Electrical_Specilization-AI-and-Applications-Teaching-and-Evaluation-Scheme-and-Syllabi_2025_26_onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical 1",
+      "hours": null,
+      "topics": [
+        "Practical 1: Art of poetry \u2013 orientation Practical 2: Forms of poetry \u2013 orientation Practical 3: Forms of poetry \u2013 recitation Practical 4: Application of poetry \u2013 orientation Practical 5: Application of poetry \u2013 practical session Practical 6: Poetry and aesthetics Practical 7: Writing poetry \u2013 orientation Practical 8: Writing poetry \u2013 writing sessions"
+      ],
+      "raw_text": "Practical 1: Art of poetry \u2013 orientation Practical 2: Forms of poetry \u2013 orientation Practical 3: Forms of poetry \u2013 recitation Practical 4: Application of poetry \u2013 orientation Practical 5: Application of poetry \u2013 practical session Practical 6: Poetry and aesthetics Practical 7: Writing poetry \u2013 orientation Practical 8: Writing poetry \u2013 writing sessions"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250806,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

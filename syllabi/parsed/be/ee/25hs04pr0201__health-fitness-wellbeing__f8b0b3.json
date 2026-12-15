@@ -1,0 +1,151 @@
+{
+  "course_slug": "health-fitness-wellbeing",
+  "course_code": "25HS04PR0201",
+  "course_name": "Health-Fitness-Wellbeing",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-B.Tech-Electrical-Engineering-Specialization-AI-and-Applications-2025-26-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Warm up and Cool Down and Stretching Exercises",
+      "hours": null,
+      "topics": [
+        "Warm up and Cool Down and Stretching Exercises",
+        "General and Specific Exercises",
+        "Calculation of BMI & Resting Pulse Rate",
+        "General and Specific exercises for strength",
+        "Speed",
+        "Agility",
+        "Cardiovascular Endurance",
+        "Flexibility",
+        "Coordinative abilities",
+        "Practice of Fundamental Skills of Volleyball, Table Tennis and Chess, etc",
+        "Knowledge and practice of the Equipment used in a Gymnasium and its application"
+      ],
+      "raw_text": "Warm up and Cool Down and Stretching Exercises. \uf0b7 General and Specific Exercises. \uf0b7 Calculation of BMI & Resting Pulse Rate. \uf0b7 General and Specific exercises for strength, Speed, Agility, Cardiovascular Endurance, Flexibility, Coordinative abilities. \uf0b7 Practice of Fundamental Skills of Volleyball, Table Tennis and Chess, etc. \uf0b7 Knowledge and practice of the Equipment used in a Gymnasium and its application."
+    },
+    {
+      "unit_number": 2,
+      "title": "Yoga: Standing, Sitting, Prone & Supine positions",
+      "hours": null,
+      "topics": [
+        "Yoga: Standing, Sitting, Prone & Supine positions",
+        "Suryanamaskar",
+        "Pranayama, Meditation and Relaxation Techniques",
+        "Recreational Games",
+        "Practice of Fundamental Skills of Basketball, Football, Carrom, etc",
+        "Health related Physical Fitness Test",
+        "Assessment Type Weightage in Marks Total Marks Practical Physical Efficiency Test \u2013 30 Marks Sports/Games skill Activity/Project \u2013 10 Marks Yoga Activities \u2013 10 Marks 50 Total = 50 Marks References: 1 Russell",
+        "R.P. (1994)",
+        "Health and Fitness Through Physical Education",
+        "USA: Human Kinetics. 2 Uppal, A.K. (1992)",
+        "Physical Fitness",
+        "New Delhi: Friends Publication. 3 AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 4 Kumar",
+        "Ajith. (1984) Yoga Pravesha",
+        "Bengaluru: Rashtrothanna Prakashana. 5 Dr",
+        "Devinder K",
+        "Kansal",
+        "A Textbook of Test Evaluation",
+        "Accreditation",
+        "Measurements and Standards (TEAMS \u2018Science) Semester II Course Code: Course: Electrical Maintenance L: 3Hrs",
+        "T:0Hrs",
+        "P:0Hrs per Week Total Credits: 03 Compulsory/Elective: Exit course Course Type: I Year Exit Course"
+      ],
+      "raw_text": "Yoga: Standing, Sitting, Prone & Supine positions. \uf0b7 Suryanamaskar. \uf0b7 Pranayama, Meditation and Relaxation Techniques. \uf0b7 Recreational Games. \uf0b7 Practice of Fundamental Skills of Basketball, Football, Carrom, etc. \uf0b7 Health related Physical Fitness Test. Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech Electrical Engineering Specialization Artificial Intelligence and Applications Assessment Type Weightage in Marks Total Marks Practical Physical Efficiency Test \u2013 30 Marks Sports/Games skill Activity/Project \u2013 10 Marks Yoga Activities \u2013 10 Marks 50 Total = 50 Marks References: 1 Russell, R.P. (1994). Health and Fitness Through Physical Education. USA: Human Kinetics. 2 Uppal, A.K. (1992). Physical Fitness. New Delhi: Friends Publication. 3 AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 4 Kumar, Ajith. (1984) Yoga Pravesha. Bengaluru: Rashtrothanna Prakashana. 5 Dr. Devinder K. Kansal, A Textbook of Test Evaluation, Accreditation, Measurements and Standards (TEAMS \u2018Science) Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech Electrical Engineering Specialization Artificial Intelligence and Applications Semester II Course Code: Course: Electrical Maintenance L: 3Hrs, T:0Hrs, P:0Hrs per Week Total Credits: 03 Compulsory/Elective: Exit course Course Type: I Year Exit Course"
+    },
+    {
+      "unit_number": 1,
+      "title": "General Introduction",
+      "hours": null,
+      "topics": [
+        "Objectives of particular testing",
+        "Significance of ISS",
+        "concept of tolerance",
+        "routine test",
+        "type test",
+        "special tests Method of testing",
+        "direct",
+        "indirect",
+        "distractive and non-distractive testing methods",
+        "Concept of routine",
+        "preventive and breakdown maintenance",
+        "advantages of preventive Maintenance",
+        "introduction to Total productive maintenance [TPM]",
+        "Testing Methods: Conceptual understanding to detect the fault by test results of Megger Testing",
+        "Resistance Testing",
+        "Turns ratio testing",
+        "Three phase sequence",
+        "Testing"
+      ],
+      "raw_text": "Objectives of particular testing, Significance of ISS, concept of tolerance, routine test, type test, special tests Method of testing, direct, indirect, distractive and non-distractive testing methods. Concept of routine, preventive and breakdown maintenance, advantages of preventive Maintenance, introduction to Total productive maintenance [TPM]. Testing Methods: Conceptual understanding to detect the fault by test results of Megger Testing, Resistance Testing, Turns ratio testing, Three phase sequence, Testing."
+    },
+    {
+      "unit_number": 2,
+      "title": "Transformer routine maintenance",
+      "hours": null,
+      "topics": [
+        "Testing: Type",
+        "Routine and Special Tests as per IS for Distribution and Power Transformer",
+        "Radiator choking",
+        "Breather silica jell bad condition",
+        "leakages from tank joints",
+        "Loose connections at terminals",
+        "Conservator top-up need",
+        "contamination of transformer oil properties",
+        "transformer de-hydration need etc",
+        "Effect of each reason on transformer"
+      ],
+      "raw_text": "Testing: Type, Routine and Special Tests as per IS for Distribution and Power Transformer, Radiator choking, Breather silica jell bad condition, leakages from tank joints, Loose connections at terminals. Conservator top-up need, contamination of transformer oil properties, transformer de-hydration need etc. Effect of each reason on transformer."
+    },
+    {
+      "unit_number": 3,
+      "title": "Rotating Machine/ Motors maintenance",
+      "hours": null,
+      "topics": [
+        "Testing: Needs and Standards",
+        "Tolerance",
+        "Types: Routine",
+        "Special and Supplementary tests",
+        "Methods of Testing: Direct",
+        "Indirect and regenerative with advantages and applications",
+        "Induction Motor Testing: Routine Type and Special Test of Single and Three Phase Induction motor as per IS",
+        "Alternator and Synchronous motor Testing: Routine Type and Special Test of Three Phase alternator and Synchronous motor as per IS"
+      ],
+      "raw_text": "Testing: Needs and Standards, Tolerance, Types: Routine, Special and Supplementary tests, Methods of Testing: Direct, Indirect and regenerative with advantages and applications, Induction Motor Testing: Routine Type and Special Test of Single and Three Phase Induction motor as per IS. Alternator and Synchronous motor Testing: Routine Type and Special Test of Three Phase alternator and Synchronous motor as per IS."
+    },
+    {
+      "unit_number": 4,
+      "title": "Maintenance of Electrical Machine Insulation",
+      "hours": null,
+      "topics": [
+        "Factors affecting life of Insulation material",
+        "Measurement of Insulation Resistance and Interpretation of condition of Insulation",
+        "Transformer Oil: Properties",
+        "contamination agents",
+        "tests",
+        "Strengthening Insulations: Weakening agents",
+        "cleaning",
+        "Drying",
+        "Re-varnishing",
+        "baking impregnation",
+        "Filtration"
+      ],
+      "raw_text": "Factors affecting life of Insulation material, Measurement of Insulation Resistance and Interpretation of condition of Insulation, Transformer Oil: Properties, contamination agents, tests, Strengthening Insulations: Weakening agents, cleaning, Drying, Re-varnishing, baking impregnation, Filtration."
+    },
+    {
+      "unit_number": 5,
+      "title": "Miscellaneous equipment maintenance",
+      "hours": null,
+      "topics": [
+        "Maintenance Solar panel, Battery"
+      ],
+      "raw_text": "Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech Electrical Engineering Specialization Artificial Intelligence and Applications Maintenance Solar panel, Battery."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260724,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

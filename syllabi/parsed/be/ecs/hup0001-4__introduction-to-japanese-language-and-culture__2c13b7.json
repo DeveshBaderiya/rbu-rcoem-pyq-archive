@@ -1,0 +1,67 @@
+{
+  "course_slug": "introduction-to-japanese-language-and-culture",
+  "course_code": "HUP0001-4",
+  "course_name": "Introduction to Japanese Language and Culture",
+  "source_file": "NEP_ECS_2023_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Communication Skills 1",
+      "hours": null,
+      "topics": [
+        "Orientation about Japan, its language, and its culture 2",
+        "Communication Skills 1: Vocabulary for basic Japanese language 3"
+      ],
+      "raw_text": "1. Orientation about Japan, its language, and its culture 2. Communication Skills 1: Vocabulary for basic Japanese language 3."
+    },
+    {
+      "unit_number": 2,
+      "title": "Practice sessions",
+      "hours": null,
+      "topics": [
+        "Writing Skills 1: Reading and writing first script in Japanese 5"
+      ],
+      "raw_text": "4. Writing Skills 1: Reading and writing first script in Japanese 5."
+    },
+    {
+      "unit_number": 3,
+      "title": "Practice sessions",
+      "hours": null,
+      "topics": [
+        "Communication Skills 2: framing sentences 7"
+      ],
+      "raw_text": "6. Communication Skills 2: framing sentences 7."
+    },
+    {
+      "unit_number": 4,
+      "title": "Practice sessions",
+      "hours": null,
+      "topics": [
+        "Writing Skills 2: Write basic Japanese and practice"
+      ],
+      "raw_text": "8. Writing Skills 2: Write basic Japanese and practice"
+    },
+    {
+      "unit_number": 5,
+      "title": "Recommended reading",
+      "hours": null,
+      "topics": [
+        "Marugoto Starter (A1) Rikai - Course Book for Communicative Language Competences",
+        "by The Japan Foundation",
+        "Goyal Publishers & Distributors Pvt",
+        "Ltd (ISBN: 9788183078047) 2",
+        "Japanese Kana Script Practice Book \u2013 Vol.1 Hiragana",
+        "by Ameya Patki",
+        "Daiichi Japanese Language Solutions (ISBN: 9788194562900)"
+      ],
+      "raw_text": "1. Marugoto Starter (A1) Rikai - Course Book for Communicative Language Competences, by The Japan Foundation, Goyal Publishers & Distributors Pvt. Ltd (ISBN: 9788183078047) 2. Japanese Kana Script Practice Book \u2013 Vol.1 Hiragana, by Ameya Patki, Daiichi Japanese Language Solutions (ISBN: 9788194562900)"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -1,0 +1,69 @@
+{
+  "course_slug": "fabrication-practices",
+  "course_code": "24ES03TP0202",
+  "course_name": "Fabrication Practices",
+  "source_file": "RAI-2024-25_scheme-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to foundries, metal casting, types of sand, introduction to moulding tools &",
+      "hours": null,
+      "topics": [
+        "different casting process"
+      ],
+      "raw_text": "different casting process."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introductiontopatternmakingformetalcasting,differenttypesofcarpentrytools,holdingdevice",
+      "hours": null,
+      "topics": [
+        "s,differenttypesofcarpentry joints"
+      ],
+      "raw_text": "s,differenttypesofcarpentry joints."
+    },
+    {
+      "unit_number": 3,
+      "title": "Fundamentalsofmetalcutting,Lathemachinespecificationandoperations,metalcuttingparam",
+      "hours": null,
+      "topics": [
+        "eters,singlepointcuttingtool"
+      ],
+      "raw_text": "eters,singlepointcuttingtool."
+    },
+    {
+      "unit_number": 4,
+      "title": "Smithyandforging,hotworkingandcoldworkingofmetals,forgingtoolslikechisels,hammers,t",
+      "hours": null,
+      "topics": [
+        "ypesoffurnaces"
+      ],
+      "raw_text": "ypesoffurnaces."
+    },
+    {
+      "unit_number": 5,
+      "title": "Fittingoperationsandassociatedmeasuringandmarkingtools,sheetmetaloperations",
+      "hours": null,
+      "topics": [
+        "Fittingoperationsandassociatedmeasuringandmarkingtools,sheetmetaloperations"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "MetaljoiningProcess,typesofwelding,mechanicsofwelding,solderingandbrazing",
+      "hours": null,
+      "topics": [
+        "43 RBU, Nagpur ("
+      ],
+      "raw_text": "43 RBU, Nagpur (B. Tech. Robotics &AI)"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

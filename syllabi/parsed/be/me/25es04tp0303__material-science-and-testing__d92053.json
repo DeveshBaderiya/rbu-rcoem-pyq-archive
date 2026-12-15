@@ -1,0 +1,90 @@
+{
+  "course_slug": "material-science-and-testing",
+  "course_code": "25ES04TP0303",
+  "course_name": "Material Science and Testing",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Classification and properties of engineering materials",
+      "hours": null,
+      "topics": [
+        "Structure of materials: crystal structure",
+        "space lattice and unit cell",
+        "indexing of lattice planes and directions",
+        "atomic packing factor",
+        "Imperfection in crystals: Point, line, interfacial and volume defects",
+        "Plastic deformation: slip,strain hardening, yield point phenomenon"
+      ],
+      "raw_text": "09 Hrs. Structure of materials: crystal structure, space lattice and unit cell, indexing of lattice planes and directions, atomic packing factor. Imperfection in crystals: Point, line, interfacial and volume defects. Plastic deformation: slip,strain hardening, yield point phenomenon"
+    },
+    {
+      "unit_number": 2,
+      "title": "Alloys, Solid Solutions",
+      "hours": null,
+      "topics": [
+        "Alloys, solid solutions, and compounds",
+        "Hume\u2013Rothery rules, Gibbs phase rule, and polymorphism",
+        "solidification of pure metals including critical nucleus size",
+        "crystal shapes",
+        "and dendritic growth",
+        "cooling curves, non- equilibrium solidification, and coring",
+        "equilibrium phase diagrams, lever rule, and microstructure. 9 Hrs"
+      ],
+      "raw_text": "Alloys, solid solutions, and compounds; Hume\u2013Rothery rules, Gibbs phase rule, and polymorphism; solidification of pure metals including critical nucleus size, crystal shapes, and dendritic growth; cooling curves, non- equilibrium solidification, and coring; equilibrium phase diagrams, lever rule, and microstructure. 9 Hrs."
+    },
+    {
+      "unit_number": 3,
+      "title": "Iron Carbon Phase Diagram",
+      "hours": null,
+      "topics": [
+        "Solidification of pure iron, Iron Iron-carbide phase diagram and microstrctural aspects",
+        "Critical temperatures",
+        "Solidification and 9 Hrs",
+        "Teaching and Evaluation Scheme Session: 2025-26 72 of 148 transformation of slowly cooled steel and cast-iron",
+        "Classification and specification of steel",
+        "Heat treatment of Steel, Transformation products of austenite",
+        "Isothermal transformation (TTT) diagrams for Fe-C alloys and microstructure development"
+      ],
+      "raw_text": "Solidification of pure iron, Iron Iron-carbide phase diagram and microstrctural aspects. Critical temperatures. Solidification and 9 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 72 of 148 transformation of slowly cooled steel and cast-iron. Classification and specification of steel. Heat treatment of Steel, Transformation products of austenite. Isothermal transformation (TTT) diagrams for Fe-C alloys and microstructure development."
+    },
+    {
+      "unit_number": 4,
+      "title": "Alloying of Metals",
+      "hours": null,
+      "topics": [
+        "Alloying of steel and effects of alloying elements",
+        "classification and applications of alloy steels, stainless steels, and tool steels",
+        "cast irons and their types",
+        "copper alloys",
+        "bearing materials",
+        "aluminium, nickel, and titanium alloys",
+        "and nanoengineered composites. 9 Hrs"
+      ],
+      "raw_text": "Alloying of steel and effects of alloying elements; classification and applications of alloy steels, stainless steels, and tool steels; cast irons and their types; copper alloys; bearing materials; aluminium, nickel, and titanium alloys; and nanoengineered composites. 9 Hrs."
+    },
+    {
+      "unit_number": 5,
+      "title": "Mechanical Properties Measurements",
+      "hours": null,
+      "topics": [
+        "Mechanical Properties measurement: Tensile test -various stress-strain curve",
+        "true stress-strain curve",
+        "necking",
+        "evaluation of properties",
+        "Compression test and Torsion test",
+        "Hardness test: Brinell and Vickers tests and their relation to strength",
+        "Impact tests: Izod, Fatigue test: S-N curve, Creep test",
+        "Introduction to nondestructive testing (NDT) & case studies. 7 Hrs"
+      ],
+      "raw_text": "Mechanical Properties measurement: Tensile test -various stress-strain curve, true stress-strain curve, necking, evaluation of properties. Compression test and Torsion test. Hardness test: Brinell and Vickers tests and their relation to strength. Impact tests: Izod, Fatigue test: S-N curve, Creep test. Introduction to nondestructive testing (NDT) & case studies. 7 Hrs."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

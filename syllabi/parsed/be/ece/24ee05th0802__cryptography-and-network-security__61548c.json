@@ -1,0 +1,83 @@
+{
+  "course_slug": "cryptography-and-network-security",
+  "course_code": "24EE05TH0802",
+  "course_name": "Cryptography and Network Security",
+  "source_file": "EC_RBU_2024-25_SchemeSyllabus_20-July-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cryptography, Symmetric key Cryptography, Asymmetric key Cryptography",
+      "hours": null,
+      "topics": [
+        "Message Authentication",
+        "Hashing and Digital Signatures",
+        "Symmetric ciphers and systems: Block and Stream",
+        "DES",
+        "AES"
+      ],
+      "raw_text": "Message Authentication, Hashing and Digital Signatures, Symmetric ciphers and systems: Block and Stream, DES, AES."
+    },
+    {
+      "unit_number": 2,
+      "title": "Security at different OSI layers: Physical Layer: Separated Networks, Data Diode",
+      "hours": null,
+      "topics": [
+        "Application layer: PGP or S/MIME",
+        "Network layer: IPSec",
+        "Transport layer: SSL & TLS"
+      ],
+      "raw_text": "Application layer: PGP or S/MIME; Network layer: IPSec; Transport layer: SSL & TLS"
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to Software and System Security: Buffer overflow and malicious software",
+      "hours": null,
+      "topics": [
+        "Intrusion detection system, Firewall, DMZ",
+        "Common security problems including memory corruption",
+        "integer overflows",
+        "various injection attacks (command injection, SQL injection, XSS)",
+        "Techniques to prevent and detect problems concerning software security",
+        "Organizational Security: Information Technology and Security Management",
+        "Standards: ISO27001/ ISO27002/ISO27005",
+        "Risk Management"
+      ],
+      "raw_text": "Intrusion detection system, Firewall, DMZ. Common security problems including memory corruption, integer overflows, various injection attacks (command injection, SQL injection, XSS), Techniques to prevent and detect problems concerning software security. Organizational Security: Information Technology and Security Management, Standards: ISO27001/ ISO27002/ISO27005, Risk Management"
+    },
+    {
+      "unit_number": 4,
+      "title": "Economics of Information Security: Rationality in behavior, Incentives and Externalities",
+      "hours": null,
+      "topics": [
+        "Tragedy of commons",
+        "Market of lemons",
+        "Human factor in Information Security: Social Engineering/Phishing Campaigns"
+      ],
+      "raw_text": "Tragedy of commons, Market of lemons, Human factor in Information Security: Social Engineering/Phishing Campaigns"
+    },
+    {
+      "unit_number": 5,
+      "title": "Future Verticals of Information Security",
+      "hours": null,
+      "topics": [
+        "Operational Security: Introduction to Critical Infrastructure Security",
+        "ICS/SCADA",
+        "IT VS OT",
+        "Automotive Security: Overview of In-Vehicle Architecture",
+        "Threat Landscape",
+        "Security Mechanisms",
+        "Mobile Security: Radio Access Network Security, Introduction to 2G/3G/4G security",
+        "Wi-Fi Security: Open Access vs Private Network, IEEE802.11i WLAN, WEP/WPA Security",
+        "Introduction to -Ethical Hacking/ Blockchain /Machine Learning in Cybersecurity 182"
+      ],
+      "raw_text": "Operational Security: Introduction to Critical Infrastructure Security, ICS/SCADA, IT VS OT. Automotive Security: Overview of In-Vehicle Architecture, Threat Landscape, Security Mechanisms. Mobile Security: Radio Access Network Security, Introduction to 2G/3G/4G security. Wi-Fi Security: Open Access vs Private Network, IEEE802.11i WLAN, WEP/WPA Security. Introduction to -Ethical Hacking/ Blockchain /Machine Learning in Cybersecurity Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 182"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260720,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

@@ -1,0 +1,93 @@
+{
+  "course_slug": "system-design",
+  "course_code": "ECST401-4",
+  "course_name": "System Design",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Storage System",
+      "hours": 7,
+      "topics": [
+        "Introduction to information storage",
+        "Virtualization and cloud computing",
+        "Key data center elements",
+        "Compute",
+        "application",
+        "and storage virtualization",
+        "Disk dive & flash drive components and performance",
+        "RAID",
+        "Intelligent storage system and storage provisioning (including virtual provisioning)"
+      ],
+      "raw_text": "Introduction to information storage, Virtualization and cloud computing, Key data center elements, Compute, application, and storage virtualization, Disk dive & flash drive components and performance, RAID, Intelligent storage system and storage provisioning (including virtual provisioning)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Storage Networking Technologies and Virtualization Fibre Channel SAN",
+      "hours": 7,
+      "topics": [
+        "components",
+        "FC protocol and operations",
+        "Block level storage virtualization",
+        "iSCL and FCIP as an IP- SAN solutions",
+        "Converged networking option \u2013 FcoE",
+        "Network Attached Storage (NAS) \u2013 components",
+        "protocol and operations",
+        "File level storage virtualization",
+        "Object based storage and unified storage platform"
+      ],
+      "raw_text": "components, FC protocol and operations, Block level storage virtualization, iSCL and FCIP as an IP- SAN solutions, Converged networking option \u2013 FcoE, Network Attached Storage (NAS) \u2013 components, protocol and operations, File level storage virtualization, Object based storage and unified storage platform"
+    },
+    {
+      "unit_number": 3,
+      "title": "Backup, Archive and Replication",
+      "hours": 7,
+      "topics": [
+        "Business continuity terminologies",
+        "planning and solutions",
+        "Clustering and multipathing to avoid single points of failure",
+        "Backup and recovery \u2013 methods",
+        "targets and topologies",
+        "data deduplication and backup in virtualized environment",
+        "fixed content and data archive",
+        "Local replication in classic and virtual environments",
+        "Remote replication in classic and virtual environments",
+        "Three-site remote replication and continuous data protection"
+      ],
+      "raw_text": "Business continuity terminologies, planning and solutions, Clustering and multipathing to avoid single points of failure, Backup and recovery \u2013 methods, targets and topologies, data deduplication and backup in virtualized environment, fixed content and data archive, Local replication in classic and virtual environments, Remote replication in classic and virtual environments, Three-site remote replication and continuous data protection"
+    },
+    {
+      "unit_number": 4,
+      "title": "Securing and Managing",
+      "hours": 7,
+      "topics": [
+        "Storage Infrastructure Security threats",
+        "and countermeasures in various domains",
+        "Security solutions for FC-SAN",
+        "IP-SAN and NAS environments",
+        "Security in virtualized and cloud environments",
+        "Monitoring and managing various information infrastructure components in classic and virtual environments",
+        "Information lifecycle Management (ILM) and storage tiering"
+      ],
+      "raw_text": "Storage Infrastructure Security threats, and countermeasures in various domains, Security solutions for FC-SAN, IP-SAN and NAS environments, Security in virtualized and cloud environments, Monitoring and managing various information infrastructure components in classic and virtual environments, Information lifecycle Management (ILM) and storage tiering."
+    },
+    {
+      "unit_number": 6,
+      "title": "Cloud Computing",
+      "hours": 7,
+      "topics": [
+        "Case studies of Services and deployment models",
+        "Cloud infrastructure components",
+        "Cloud migration considerations"
+      ],
+      "raw_text": "Case studies of Services and deployment models, Cloud infrastructure components, Cloud migration considerations"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

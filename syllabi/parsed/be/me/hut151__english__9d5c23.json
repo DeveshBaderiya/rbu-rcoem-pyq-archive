@@ -1,0 +1,80 @@
+{
+  "course_slug": "english",
+  "course_code": "HUT151",
+  "course_name": "English",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "The concept of Word Formation",
+      "hours": null,
+      "topics": [
+        "Root words from foreign languages and their use in English Acquaintance with prefixes and suffixes from foreign languages in English to form derivatives Synonyms",
+        "Antonyms and standard abbreviations 2"
+      ],
+      "raw_text": "Root words from foreign languages and their use in English Acquaintance with prefixes and suffixes from foreign languages in English to form derivatives Synonyms, Antonyms and standard abbreviations 2."
+    },
+    {
+      "unit_number": 3,
+      "title": "Use of phrases",
+      "hours": null,
+      "topics": [
+        "and clauses in sentences Importance of proper punctuation Creating coherence Organizing principles of paragraphs in documents"
+      ],
+      "raw_text": "and clauses in sentences Importance of proper punctuation Creating coherence Organizing principles of paragraphs in documents"
+    },
+    {
+      "unit_number": 4,
+      "title": "Techniques for writing precisely",
+      "hours": null,
+      "topics": [
+        "37 Shri Ramdeobaba College Of Engineering and Management, Nagpur 3",
+        "Identifying Common Errors in Writing 3.1 Subject-verb agreement"
+      ],
+      "raw_text": "37 Shri Ramdeobaba College Of Engineering and Management, Nagpur 3. Identifying Common Errors in Writing 3.1 Subject-verb agreement"
+    },
+    {
+      "unit_number": 5,
+      "title": "Cliches",
+      "hours": null,
+      "topics": [
+        "Nature and Style of sensible Writing 4.1 Describing"
+      ],
+      "raw_text": "4. Nature and Style of sensible Writing 4.1 Describing"
+    },
+    {
+      "unit_number": 6,
+      "title": "Defining",
+      "hours": null,
+      "topics": [
+        "Classifying4.4Providing examples or evidence 5"
+      ],
+      "raw_text": "Classifying4.4Providing examples or evidence 5."
+    },
+    {
+      "unit_number": 7,
+      "title": "Essay Writing Letter Writing Email Writing",
+      "hours": null,
+      "topics": [
+        "Essay Writing Letter Writing Email Writing"
+      ],
+      "raw_text": "6."
+    },
+    {
+      "unit_number": 8,
+      "title": "Oral Communication",
+      "hours": null,
+      "topics": [
+        "(This unit involves interactive practice sessions in Language Lab)"
+      ],
+      "raw_text": "(This unit involves interactive practice sessions in Language Lab) \u2022"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

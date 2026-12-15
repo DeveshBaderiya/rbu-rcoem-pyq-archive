@@ -1,0 +1,51 @@
+{
+  "course_slug": "introduction-to-defense-forces-and-obstacle-training",
+  "course_code": "24HS04PR0202-02",
+  "course_name": "Introduction to Defense Forces & Obstacle Training",
+  "source_file": "RBU-CSE-AIML-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Knot and Hitch practice session",
+      "hours": null,
+      "topics": [
+        "Knot and Hitch practice session"
+      ],
+      "raw_text": "\uf0b7 Knot and Hitch practice session \uf0b7"
+    },
+    {
+      "unit_number": 2,
+      "title": "Activities like Rappelling & Wall Climbing",
+      "hours": null,
+      "topics": [
+        "Burma bridge & ladder bridge"
+      ],
+      "raw_text": "\uf0b7 Burma bridge & ladder bridge \uf0b7"
+    },
+    {
+      "unit_number": 3,
+      "title": "First Aid",
+      "hours": null,
+      "topics": [
+        "Rifle Shooting"
+      ],
+      "raw_text": "\uf0b7 Rifle Shooting \uf0b7"
+    },
+    {
+      "unit_number": 4,
+      "title": "Horse riding",
+      "hours": null,
+      "topics": [
+        "Group Task and Team building activities Pattern of Classes: 2 Days and 1 Night Camp"
+      ],
+      "raw_text": "\uf0b7 Group Task and Team building activities Pattern of Classes: 2 Days and 1 Night Camp"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

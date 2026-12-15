@@ -1,0 +1,64 @@
+{
+  "course_slug": "liberal-performing-art-courses-introduction-to-french-language-cca",
+  "course_code": "24HS02PR0106-1-1",
+  "course_name": "Liberal/Performing Art Courses Introduction to French Language CCA",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical-1",
+      "hours": null,
+      "topics": [
+        "Practical-1: Orientation about Spain",
+        "the language",
+        "and culture Practical-2: Communication Skills 1: Vocabulary building for everyday conversations Practical -3: Practice sessions Practical-4: Reading and writing Skills: Reading and writing simple text in Spanish Practical-5: Practice sessions Practical-6: Communication Skills 2: listening comprehension Practical-7: Practice sessions Practical-8: Writing Skills: Write basic Spanish and practice Practical-8: WritingSkills:WritebasicFrenchandpractice"
+      ],
+      "raw_text": "Practical-1: Orientation about Spain, the language, and culture Practical-2: Communication Skills 1: Vocabulary building for everyday conversations Practical -3: Practice sessions Practical-4: Reading and writing Skills: Reading and writing simple text in Spanish Practical-5: Practice sessions Practical-6: Communication Skills 2: listening comprehension Practical-7: Practice sessions Practical-8: Writing Skills: Write basic Spanish and practice Practical-8: WritingSkills:WritebasicFrenchandpractice"
+    },
+    {
+      "unit_number": 2,
+      "title": "Recommended reading",
+      "hours": null,
+      "topics": [
+        "1. 15-Minute Spanish by Ana Bremon 2",
+        "Aula Internacional 1 by Jaime Corpas ,Eva Garcia, Agustin Garmendia. 3",
+        "ChicosChicasLibro del Alumno by Mar\u00eda\u00c1ngeles Palomino"
+      ],
+      "raw_text": "1. 15-Minute Spanish by Ana Bremon 2. Aula Internacional 1 by Jaime Corpas ,Eva Garcia, Agustin Garmendia. 3. ChicosChicasLibro del Alumno by Mar\u00eda\u00c1ngeles Palomino"
+    },
+    {
+      "unit_number": 3,
+      "title": "24HS02PR0106-1-",
+      "hours": null,
+      "topics": [
+        "1 Liberal/Performing Art Courses Course: Introduction to Basic Japanese Language"
+      ],
+      "raw_text": "1 Liberal/Performing Art Courses Course: Introduction to Basic Japanese Language"
+    },
+    {
+      "unit_number": 4,
+      "title": "Contact Hours per Week",
+      "hours": null,
+      "topics": [
+        "CA FE"
+      ],
+      "raw_text": "CA FE"
+    },
+    {
+      "unit_number": 5,
+      "title": "Credits",
+      "hours": null,
+      "topics": [
+        "L P S 0 2 0 24 24 1 Prerequisite: None"
+      ],
+      "raw_text": "L P S 0 2 0 24 24 1 Prerequisite: None."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

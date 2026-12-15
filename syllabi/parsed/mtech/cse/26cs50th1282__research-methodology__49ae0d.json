@@ -1,0 +1,88 @@
+{
+  "course_slug": "research-methodology",
+  "course_code": "26CS50TH1282",
+  "course_name": "Research Methodology",
+  "source_file": "RBU-M.-Tech.-26-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Research",
+      "hours": null,
+      "topics": [
+        "Definition and objectives of research",
+        "Types of research (basic, applied, exploratory, descriptive, etc.)",
+        "Research process and steps in research",
+        "Criteria for good research",
+        "Research Problem Formulation: Problem identification and formulation",
+        "Review of literature and gap analysis",
+        "Research questions",
+        "hypotheses",
+        "and objectives",
+        "Feasibility and ethical considerations"
+      ],
+      "raw_text": "Definition and objectives of research, Types of research (basic, applied, exploratory, descriptive, etc.), Research process and steps in research, Criteria for good research. Research Problem Formulation: Problem identification and formulation, Review of literature and gap analysis, Research questions, hypotheses, and objectives, Feasibility and ethical considerations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Research Design and Methodology",
+      "hours": null,
+      "topics": [
+        "Types of research design (qualitative, quantitative, mixed-methods)",
+        "Sampling methods and techniques",
+        "Data collection methods (survey, interview, experiment, observation)",
+        "Reliability and validity"
+      ],
+      "raw_text": "Types of research design (qualitative, quantitative, mixed-methods), Sampling methods and techniques, Data collection methods (survey, interview, experiment, observation), Reliability and validity."
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Analysis and Interpretation",
+      "hours": null,
+      "topics": [
+        "Descriptive and inferential statistics",
+        "Use of software tools (e.g., SPSS, MATLAB, R)",
+        "Hypothesis testing",
+        "correlation",
+        "regression",
+        "Interpretation of results"
+      ],
+      "raw_text": "Descriptive and inferential statistics, Use of software tools (e.g., SPSS, MATLAB, R), Hypothesis testing, correlation, regression, Interpretation of results."
+    },
+    {
+      "unit_number": 4,
+      "title": "Research Ethics and IPR",
+      "hours": null,
+      "topics": [
+        "Ethical issues in research",
+        "Plagiarism",
+        "citation styles",
+        "Copyrights",
+        "patents",
+        "trademarks",
+        "Filing patents and publication ethics"
+      ],
+      "raw_text": "Ethical issues in research, Plagiarism, citation styles, Copyrights, patents, trademarks, Filing patents and publication ethics."
+    },
+    {
+      "unit_number": 5,
+      "title": "Technical Writing and Presentation",
+      "hours": null,
+      "topics": [
+        "Structure of thesis/dissertation",
+        "writing research papers and reports",
+        "Presenting research findings",
+        "Conferences",
+        "journals",
+        "and indexing (SCI, Scopus)"
+      ],
+      "raw_text": "Structure of thesis/dissertation, writing research papers and reports, Presenting research findings, Conferences, journals, and indexing (SCI, Scopus)."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260806,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

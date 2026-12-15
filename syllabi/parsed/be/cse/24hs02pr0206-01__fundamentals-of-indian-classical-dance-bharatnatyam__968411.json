@@ -1,0 +1,35 @@
+{
+  "course_slug": "fundamentals-of-indian-classical-dance-bharatnatyam",
+  "course_code": "24HS02PR0206-01",
+  "course_name": "Fundamentals of Indian Classical Dance: Bharatnatyam",
+  "source_file": "RBU-CSE-AIML-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical -1",
+      "hours": null,
+      "topics": [
+        "Practical -1: Orientation in Bharatnatyam Practical-2: Tattu Adavu till 8",
+        "Naatta Adavu 4 Steps",
+        "Pakka Adavu 1 step",
+        "Metta Adavu 1 Step",
+        "Kuditta Metta Adavu 4 Steps",
+        "Practical -3: Practice sessions Practical-4: Tatta Kuditta Adavu (Metta)",
+        "Tatta Kuditta Adavu (Metta) 2 Steps",
+        "Tirmanam Adavu 3 Steps",
+        "Kattu Adav - 3 Steps",
+        "Kattu Adav - 3 Steps Practical-5: Practice sessions Practical-6: Tiramanam (front) 3 Steps",
+        "Repeat of Tiramanam (Overhead) 3 Steps",
+        "Practical-7: practice sessions Practical \u2013 8: final practice sessions and performances"
+      ],
+      "raw_text": "Practical -1: Orientation in Bharatnatyam Practical-2: Tattu Adavu till 8, Naatta Adavu 4 Steps, Pakka Adavu 1 step, Metta Adavu 1 Step, Kuditta Metta Adavu 4 Steps, Practical -3: Practice sessions Practical-4: Tatta Kuditta Adavu (Metta), Tatta Kuditta Adavu (Metta) 2 Steps, Tirmanam Adavu 3 Steps, Kattu Adav - 3 Steps, Kattu Adav - 3 Steps Practical-5: Practice sessions Practical-6: Tiramanam (front) 3 Steps, Repeat of Tiramanam (Overhead) 3 Steps, Practical-7: practice sessions Practical \u2013 8: final practice sessions and performances."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

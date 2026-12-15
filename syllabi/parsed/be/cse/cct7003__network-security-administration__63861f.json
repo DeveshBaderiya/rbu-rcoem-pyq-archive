@@ -1,0 +1,107 @@
+{
+  "course_slug": "network-security-administration",
+  "course_code": "CCT7003",
+  "course_name": "Network Security Administration",
+  "source_file": "RBU-CSE-CS-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Network security overview, benefits of good security practices, 3 Ds of security, business processes vs",
+      "hours": null,
+      "topics": [
+        "technical controls",
+        "risk analysis and defensemodels",
+        "threat vectors",
+        "Lollipop model",
+        "Onion model",
+        "security policy development - developers",
+        "audience",
+        "organization",
+        "topics",
+        "policy implementation"
+      ],
+      "raw_text": "technical controls, risk analysis and defensemodels, threat vectors, Lollipop model, Onion model, security policy development - developers, audience, organization, topics, policy implementation"
+    },
+    {
+      "unit_number": 2,
+      "title": "Security organization, separation of duties, security operations management, lifecycle management",
+      "hours": null,
+      "topics": [
+        "enforcement",
+        "data classification",
+        "documentation",
+        "authentication",
+        "EAP",
+        "authorization",
+        "ACLs",
+        "data security architecture",
+        "securingdata in flight",
+        "file encryption",
+        "digital rights management"
+      ],
+      "raw_text": "enforcement, data classification, documentation, authentication, EAP, authorization, ACLs, data security architecture, securingdata in flight, file encryption, digital rights management"
+    },
+    {
+      "unit_number": 3,
+      "title": "Security management architecture, AUP, administrative security, accountability controls, activity",
+      "hours": null,
+      "topics": [
+        "monitoring and audit",
+        "secure network design,wireless impact",
+        "remote access considerations",
+        "network hardening",
+        "anti- spoofing and source routing",
+        "logging"
+      ],
+      "raw_text": "monitoring and audit, secure network design,wireless impact, remote access considerations, network hardening, anti- spoofing and source routing, logging"
+    },
+    {
+      "unit_number": 4,
+      "title": "Types of firewalls, NAT, VPN protocols, SSL VPNs, client/server remote access threats, remote client",
+      "hours": null,
+      "topics": [
+        "security",
+        "radio frequency security",
+        "data-link layer wireless security flaws",
+        "wireless network hardening practices"
+      ],
+      "raw_text": "security, radio frequency security, data-link layer wireless security flaws, wireless network hardening practices"
+    },
+    {
+      "unit_number": 5,
+      "title": "IDS types and detection models, Wireless IDS, IPS, IDS logging and alerting, IDS deployment",
+      "hours": null,
+      "topics": [
+        "considerations",
+        "integrity and availability architecture",
+        "patching",
+        "backups",
+        "system and network redundancy",
+        "network role-based security",
+        "proxy servers",
+        "credit card security"
+      ],
+      "raw_text": "considerations, integrity and availability architecture, patching, backups, system and network redundancy, network role-based security, proxy servers, credit card security"
+    },
+    {
+      "unit_number": 6,
+      "title": "Disaster recovery, business continuity, malicious mobile code, countermeasures, creating a computer",
+      "hours": null,
+      "topics": [
+        "security defense plan",
+        "network regulations",
+        "Computer Fraud and Abuse Act",
+        "unauthorized access to electronic communications",
+        "compliance with laws in conducting incident response"
+      ],
+      "raw_text": "security defense plan, network regulations, Computer Fraud and Abuse Act, unauthorized access to electronic communications, compliance with laws in conducting incident response"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

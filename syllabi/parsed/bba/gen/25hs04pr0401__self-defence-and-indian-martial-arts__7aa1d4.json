@@ -1,0 +1,73 @@
+{
+  "course_slug": "self-defence-and-indian-martial-arts",
+  "course_code": "25HS04PR0401",
+  "course_name": "Self Defence & Indian Martial Arts",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Overview of self-defence, importance, mindset training, and",
+      "hours": null,
+      "topics": [
+        "history of Indian martial arts",
+        "basics of situational awareness and psychological preparedness"
+      ],
+      "raw_text": "history of Indian martial arts; basics of situational awareness and psychological preparedness."
+    },
+    {
+      "unit_number": 2,
+      "title": "Targeting Weak Points: Anatomical knowledge for self-defence: eyes, nose",
+      "hours": null,
+      "topics": [
+        "throat, groin, knees",
+        "Practice and roleplay scenarios"
+      ],
+      "raw_text": "throat, groin, knees. Practice and roleplay scenarios."
+    },
+    {
+      "unit_number": 3,
+      "title": "Ground Defence: Techniques to defend and escape when on the ground",
+      "hours": null,
+      "topics": [
+        "Partner practice and resistance drills"
+      ],
+      "raw_text": "Partner practice and resistance drills."
+    },
+    {
+      "unit_number": 4,
+      "title": "20 Escape Techniques through Indian Culture: Practical escape methods",
+      "hours": null,
+      "topics": [
+        "inspired by traditional Indian martial forms",
+        "Application in staged confrontation settings"
+      ],
+      "raw_text": "inspired by traditional Indian martial forms. Application in staged confrontation settings."
+    },
+    {
+      "unit_number": 5,
+      "title": "Weapon of Opportunity: Training with improvised weapons: pen, keys",
+      "hours": null,
+      "topics": [
+        "dupatta, bags, etc",
+        "Timing, precision, and legal considerations"
+      ],
+      "raw_text": "dupatta, bags, etc; Timing, precision, and legal considerations."
+    },
+    {
+      "unit_number": 6,
+      "title": "Stick Rotation: Basics of stick (lathi/ danda) handling and defence. Practice",
+      "hours": null,
+      "topics": [
+        "with focus on flow, blocking, and disarming"
+      ],
+      "raw_text": "with focus on flow, blocking, and disarming. Syllabus for Semester V, BBA"
+    }
+  ],
+  "scheme_year": 2029,
+  "source_date": 20260723,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

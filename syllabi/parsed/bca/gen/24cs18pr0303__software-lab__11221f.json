@@ -1,0 +1,30 @@
+{
+  "course_slug": "software-lab",
+  "course_code": "24CS18PR0303",
+  "course_name": "Software Lab",
+  "source_file": "2024-2028-BCA-Course-Book_07.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Installing Bootstrap framework and understanding Grid system by creati",
+      "hours": null,
+      "topics": [
+        "Installing Bootstrap framework and understanding Grid system by creating webpages",
+        "Understanding media queries and implementing it for all sized devices",
+        "Knowing different features of Bootstrap and implementing them",
+        "Integrating jQuery and understanding its usage of Events",
+        "Effective implementation of jQuery for different needs of webpage development",
+        "Integration of React.js for its use on front end programming",
+        "Understanding the advantages provided by React.js for the current web practices"
+      ],
+      "raw_text": "\u2022 Installing Bootstrap framework and understanding Grid system by creating webpages. \u2022 Understanding media queries and implementing it for all sized devices. \u2022 Knowing different features of Bootstrap and implementing them. \u2022 Integrating jQuery and understanding its usage of Events. \u2022 Effective implementation of jQuery for different needs of webpage development \u2022 Integration of React.js for its use on front end programming. \u2022 Understanding the advantages provided by React.js for the current web practices."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20250707,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,96 @@
+{
+  "course_slug": "aiml",
+  "course_code": "25CS01PR0404-04",
+  "course_name": "AIML",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Machine Learning Tools",
+      "hours": null,
+      "topics": [
+        "Introduction to Machine Learning Tools",
+        "Overview of Scikit-learn library"
+      ],
+      "raw_text": "1. Introduction to Machine Learning Tools \u2022 Overview of Scikit-learn library"
+    },
+    {
+      "unit_number": 2,
+      "title": "\u2022 Data preprocessing and feature engineering techniques",
+      "hours": null,
+      "topics": [
+        "Deep Learning Frameworks",
+        "Introduction to Keras, TensorFlow, and PyTorch"
+      ],
+      "raw_text": "2. Deep Learning Frameworks \u2022 Introduction to Keras, TensorFlow, and PyTorch"
+    },
+    {
+      "unit_number": 3,
+      "title": "\u2022 Transfer learning and fine-tuning pre-trained models",
+      "hours": null,
+      "topics": [
+        "Natural Language Processing (NLP) Libraries",
+        "Introduction to NLTK (Natural Language Toolkit)"
+      ],
+      "raw_text": "3. Natural Language Processing (NLP) Libraries \u2022 Introduction to NLTK (Natural Language Toolkit)"
+    },
+    {
+      "unit_number": 4,
+      "title": "\u2022 Text classification and sentiment analysis using NLTK",
+      "hours": null,
+      "topics": [
+        "Advanced NLP with Spacy",
+        "Overview of Spacy library for NLP tasks"
+      ],
+      "raw_text": "4. Advanced NLP with Spacy \u2022 Overview of Spacy library for NLP tasks"
+    },
+    {
+      "unit_number": 5,
+      "title": "\u2022 Dependency parsing and text processing",
+      "hours": null,
+      "topics": [
+        "Web Scraping Techniques",
+        "Introduction to web scraping"
+      ],
+      "raw_text": "5. Web Scraping Techniques \u2022 Introduction to web scraping"
+    },
+    {
+      "unit_number": 6,
+      "title": "\u2022 Building web spiders with Scrapy",
+      "hours": null,
+      "topics": [
+        "Data Visualization and Monitoring",
+        "Introduction to data visualization with Grafana"
+      ],
+      "raw_text": "6. Data Visualization and Monitoring \u2022 Introduction to data visualization with Grafana"
+    },
+    {
+      "unit_number": 7,
+      "title": "\u2022 Integrating data sources with Minikube",
+      "hours": null,
+      "topics": [
+        "Internet of Things (IoT) Development",
+        "Introduction to Arduino and Raspberry Pi platforms"
+      ],
+      "raw_text": "7. Internet of Things (IoT) Development \u2022 Introduction to Arduino and Raspberry Pi platforms"
+    },
+    {
+      "unit_number": 8,
+      "title": "\u2022 Sensor integration and data acquisition",
+      "hours": null,
+      "topics": [
+        "Project Work",
+        "Hands-on project to apply the learned concepts and tools",
+        "Students will work on a real-world problem using the acquired skills"
+      ],
+      "raw_text": "8. Project Work \u2022 Hands-on project to apply the learned concepts and tools \u2022 Students will work on a real-world problem using the acquired skills"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

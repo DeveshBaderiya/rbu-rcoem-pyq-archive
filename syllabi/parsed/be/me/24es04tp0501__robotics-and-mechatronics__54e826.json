@@ -1,0 +1,94 @@
+{
+  "course_slug": "robotics-and-mechatronics",
+  "course_code": "24ES04TP0501",
+  "course_name": "Robotics and Mechatronics",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Robotics",
+      "hours": null,
+      "topics": [
+        "Definition and evolution of robot",
+        "Need for Robots & its applications",
+        "Anatomy and classification of robots",
+        "what is and what is not a robot",
+        "progressive advancements in robots",
+        "Co-ordinate Systems",
+        "SEMESTER - V Teaching and Evaluation Scheme Session: 2024-25 77 of 151 Specifications of robot",
+        "Pitch",
+        "Yaw",
+        "Roll",
+        "Laws of robot",
+        "End Effectors \u2013 Grippers \u2013 Mechanical Grippers",
+        "Pneumatic and Hydraulic Grippers",
+        "Magnetic Grippers",
+        "Vacuum Grippers"
+      ],
+      "raw_text": "10 Hrs. Definition and evolution of robot, Need for Robots & its applications, Anatomy and classification of robots, what is and what is not a robot, progressive advancements in robots. Co-ordinate Systems, SEMESTER - V Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 77 of 151 Specifications of robot, Pitch, Yaw, Roll, Laws of robot. End Effectors \u2013 Grippers \u2013 Mechanical Grippers, Pneumatic and Hydraulic Grippers, Magnetic Grippers, Vacuum Grippers."
+    },
+    {
+      "unit_number": 2,
+      "title": "Kinematics and Dynamics of Robot",
+      "hours": null,
+      "topics": [
+        "Kinematics of serial robots Coordinate frame",
+        "mapping and transformation",
+        "Forward & inverse kinematics",
+        "Representation of joints",
+        "link representation using D-H parameters",
+        "Examples of D-H parameters and link transforms",
+        "Introduction to trajectory planning and dynamics of robots"
+      ],
+      "raw_text": "10 Hrs. Kinematics of serial robots Coordinate frame, mapping and transformation, Forward & inverse kinematics, Representation of joints, link representation using D-H parameters, Examples of D-H parameters and link transforms. Introduction to trajectory planning and dynamics of robots."
+    },
+    {
+      "unit_number": 3,
+      "title": "Actuators in Robots",
+      "hours": null,
+      "topics": [
+        "Elements of electromechanical energy conversion",
+        "DC & AC motors",
+        "Different types of stepper motors",
+        "hold on torques and position control of stepper motors",
+        "Starting",
+        "inversion and control of electrical drives",
+        "coupling of mechanical loads to DC and AC electrical drives",
+        "Pneumatic and Hydraulic systems",
+        "Process control valves",
+        "Rotary actuators",
+        "Mechanical Actuation systems",
+        "Piezoelectric actuators"
+      ],
+      "raw_text": "10 Hrs. Elements of electromechanical energy conversion, DC & AC motors, Different types of stepper motors, hold on torques and position control of stepper motors. Starting, inversion and control of electrical drives, coupling of mechanical loads to DC and AC electrical drives. Pneumatic and Hydraulic systems, Process control valves, Rotary actuators, Mechanical Actuation systems. Piezoelectric actuators."
+    },
+    {
+      "unit_number": 4,
+      "title": "Signals and Control in Robots",
+      "hours": null,
+      "topics": [
+        "Signal Conditioning",
+        "Amplification",
+        "Protection",
+        "Filtering",
+        "Bridge Circuits",
+        "Comparator",
+        "Digital signals",
+        "Introduction to digital system Processing",
+        "Pulse Modulation",
+        "Data Acquisition and Controlling",
+        "Microcontrollers and PLCs programming (Ladder)",
+        "direction and speed control of electric motors",
+        "PID controls"
+      ],
+      "raw_text": "10 Hrs. Signal Conditioning, Amplification, Protection, Filtering, Bridge Circuits, Comparator, Digital signals, Introduction to digital system Processing, Pulse Modulation. Data Acquisition and Controlling, Microcontrollers and PLCs programming (Ladder), direction and speed control of electric motors, PID controls."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

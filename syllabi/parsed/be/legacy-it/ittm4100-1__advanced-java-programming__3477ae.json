@@ -1,0 +1,97 @@
+{
+  "course_slug": "advanced-java-programming",
+  "course_code": "ITTM4100-1",
+  "course_name": "Advanced Java Programming",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "J2EE: J2EE architecture, Enterprise application concepts, n-tier application concepts, J2EE platform",
+      "hours": null,
+      "topics": [
+        "HTTP protocol",
+        "web application",
+        "Web containers and Application servers",
+        "Set up Tomcat Container on a machine",
+        "Web application project structure"
+      ],
+      "raw_text": "HTTP protocol, web application, Web containers and Application servers, Set up Tomcat Container on a machine, Web application project structure"
+    },
+    {
+      "unit_number": 2,
+      "title": "JDBC: Creating a Database and Tables, Getting Information from Database, Obtaining Result Set",
+      "hours": null,
+      "topics": [
+        "Information",
+        "Connecting a Java program to a Database",
+        "Prepared Statements and Statement Classes in Java",
+        "Inserting",
+        "Updating & Deleting Table data"
+      ],
+      "raw_text": "Information, Connecting a Java program to a Database, Prepared Statements and Statement Classes in Java, Inserting, Updating & Deleting Table data"
+    },
+    {
+      "unit_number": 3,
+      "title": "Servlet: What is a Web Application, Java Servlets, What is a Servlet, Servlet Lifecycle, Servlet",
+      "hours": null,
+      "topics": [
+        "Context",
+        "Session management",
+        "Building the first servlet",
+        "Deploying the servlet",
+        "JSP: What is a JSP",
+        "Basic HTML Tags",
+        "JSP Tag Library",
+        "JSP Life cycle",
+        "Creating the first dynamic using JSP MVC architecture",
+        "3-tier architecture PROGRAM"
+      ],
+      "raw_text": "Context, Session management, Building the first servlet, Deploying the servlet, JSP: What is a JSP , Basic HTML Tags, JSP Tag Library, JSP Life cycle, Creating the first dynamic using JSP MVC architecture, 3-tier architecture PROGRAM SCHEME & SYLLABUS B. TECH. (INFORMATION TECHNOLOGY) 2023-27 (NEP)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Struts: Introduction to MVC1, MVC2 Architecture, Overview of Struts Framework, Components of",
+      "hours": null,
+      "topics": [
+        "Model",
+        "View and Controller",
+        "Action Classes",
+        "Handling Application Requests",
+        "Generating Dynamic Views",
+        "Validating User Input",
+        "Validator Plug-in",
+        "Working with Tiles",
+        "Deployment Descriptors"
+      ],
+      "raw_text": "Model, View and Controller, Action Classes, Handling Application Requests, Generating Dynamic Views, Validating User Input, Validator Plug-in, Working with Tiles, Deployment Descriptors"
+    },
+    {
+      "unit_number": 5,
+      "title": "Hibernate: Introduction to Hibernate, Object Related Mapping, Persistent Classes, Mapping",
+      "hours": null,
+      "topics": [
+        "Collections",
+        "Hibernate Query language",
+        "Caching and Transactions",
+        "Hibernate with web applications"
+      ],
+      "raw_text": "Collections, Hibernate Query language, Caching and Transactions, Hibernate with web applications"
+    },
+    {
+      "unit_number": 6,
+      "title": "Spring: Introduction to Spring Framework, Spring Framework Architecture, Spring bean wiring",
+      "hours": null,
+      "topics": [
+        "AOP with Spring, Transactions management, Spring with database"
+      ],
+      "raw_text": "AOP with Spring, Transactions management, Spring with database"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

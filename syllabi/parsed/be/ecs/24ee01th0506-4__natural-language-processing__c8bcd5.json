@@ -1,0 +1,114 @@
+{
+  "course_slug": "natural-language-processing",
+  "course_code": "24EE01TH0506-4",
+  "course_name": "Natural Language Processing",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to NLP",
+      "hours": 7,
+      "topics": [
+        "Introduction to NLP",
+        "Definition and Scope",
+        "A Brief History",
+        "Importance",
+        "Challenges",
+        "Tasks",
+        "Significance",
+        "NLP Pipeline and Applications",
+        "Morphological Analysis",
+        "Hidden Markov model"
+      ],
+      "raw_text": "Introduction to NLP, Definition and Scope, A Brief History, Importance, Challenges, Tasks, Significance, NLP Pipeline and Applications, Morphological Analysis, Hidden Markov model"
+    },
+    {
+      "unit_number": 2,
+      "title": "Lexical Analysis",
+      "hours": 7,
+      "topics": [
+        "Lexical Analysis",
+        "Part-of-Speech (POS) Tagging",
+        "Approaches for POS Tagging",
+        "Rule-Based",
+        "Stochastic",
+        "Hybrid Approach",
+        "Taggers Evaluations",
+        "Tokenization with NLTK",
+        "Syntax and Parsing",
+        "Types of Constituents in Sentences",
+        "Context-Free Grammar (CFG)",
+        "CFG Parsing",
+        "Top-Down Parser",
+        "Bottom-Up Parser",
+        "Lexical and Probabilistic Parsing",
+        "Probabilistic Context Free Grammars",
+        "The Probability of a String",
+        "CKY Parsing"
+      ],
+      "raw_text": "Lexical Analysis, Part-of-Speech (POS) Tagging, Approaches for POS Tagging, Rule-Based, Stochastic, Hybrid Approach, Taggers Evaluations, Tokenization with NLTK. Syntax and Parsing, Types of Constituents in Sentences, Context-Free Grammar (CFG), CFG Parsing, Top-Down Parser, Bottom-Up Parser, Lexical and Probabilistic Parsing, Probabilistic Context Free Grammars, The Probability of a String, CKY Parsing"
+    },
+    {
+      "unit_number": 3,
+      "title": "Semantic Analysis",
+      "hours": 7,
+      "topics": [
+        "Semantic Analysis",
+        "Lexical Vs Compositional Semantic Analysis",
+        "Word Senses and Relations",
+        "Types of Lexical Semantics",
+        "Word Sense Disambiguation",
+        "Semantic Role Labeling (SRL)",
+        "WordNet and Online Thesauri",
+        "Word Similarity and Thesaurus Methods",
+        "Text Representation",
+        "Word Embedding",
+        "TF-IDF",
+        "Bag of Words",
+        "Pragmatic Analysis and Discourse"
+      ],
+      "raw_text": "Semantic Analysis, Lexical Vs Compositional Semantic Analysis, Word Senses and Relations, Types of Lexical Semantics, Word Sense Disambiguation, Semantic Role Labeling (SRL), WordNet and Online Thesauri, Word Similarity and Thesaurus Methods, Text Representation, Word Embedding, TF-IDF, Bag of Words, Pragmatic Analysis and Discourse"
+    },
+    {
+      "unit_number": 4,
+      "title": "N-Gram Language Model",
+      "hours": 7,
+      "topics": [
+        "N-Gram Language Model",
+        "Language Modeling and Chain Rule",
+        "Markov Chain in N-Gram Model",
+        "Extrinsic Evaluation Scheme",
+        "Zero Counts Problems",
+        "Smoothing Techniques",
+        "Laplace (Add-One) Smoothing",
+        "Add-k Smoothing"
+      ],
+      "raw_text": "N-Gram Language Model, Language Modeling and Chain Rule, Markov Chain in N-Gram Model, Extrinsic Evaluation Scheme, Zero Counts Problems, Smoothing Techniques, Laplace (Add-One) Smoothing, Add-k Smoothing"
+    },
+    {
+      "unit_number": 5,
+      "title": "Major NLP Applications, Information Retrieval Systems, Social Network ",
+      "hours": 7,
+      "topics": [
+        "Major NLP Applications, Information Retrieval Systems, Social Network Analysis, 126",
+        "Pag Sentiment Analysis",
+        "Information Extraction",
+        "Named Entity Recognition",
+        "Text Classification",
+        "Text Summarization Systems",
+        "Machine Translation",
+        "Word Alignment",
+        "Content Recommendation System",
+        "Answering Questions"
+      ],
+      "raw_text": "Major NLP Applications, Information Retrieval Systems, Social Network Analysis, 126|Pag Sentiment Analysis. Information Extraction, Named Entity Recognition, Text Classification, Text Summarization Systems, Machine Translation, Word Alignment, Content Recommendation System, Answering Questions"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

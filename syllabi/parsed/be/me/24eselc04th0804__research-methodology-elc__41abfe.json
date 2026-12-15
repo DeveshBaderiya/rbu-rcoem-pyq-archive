@@ -1,0 +1,92 @@
+{
+  "course_slug": "research-methodology-elc",
+  "course_code": "24ESELC04TH0804",
+  "course_name": "Research Methodology ELC",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO RESEARCH",
+      "hours": null,
+      "topics": [
+        "Definition, objectives, and significance of research",
+        "Types of research: Basic, Applied, Descriptive, Analytical, Quantitative, Qualitative",
+        "Research process and characteristics",
+        "Criteria of good research"
+      ],
+      "raw_text": "09 Hrs. Definition, objectives, and significance of research. Types of research: Basic, Applied, Descriptive, Analytical, Quantitative, Qualitative. Research process and characteristics. Criteria of good research."
+    },
+    {
+      "unit_number": 2,
+      "title": "RESEARCH PROBLEM AND DESIGN",
+      "hours": null,
+      "topics": [
+        "Defining and formulating a research problem",
+        "Research questions and hypotheses Review of literature: sources and strategies",
+        "Research design: exploratory",
+        "descriptive",
+        "experimental Sampling methods and sample size determination"
+      ],
+      "raw_text": "09 Hrs. Defining and formulating a research problem. Research questions and hypotheses Review of literature: sources and strategies. Research design: exploratory, descriptive, experimental Sampling methods and sample size determination"
+    },
+    {
+      "unit_number": 3,
+      "title": "DATA COLLECTION AND ANALYSIS",
+      "hours": null,
+      "topics": [
+        "Types of data: primary vs secondary.Data collection techniques: surveys",
+        "questionnaires",
+        "interviews",
+        "observations",
+        "case studies",
+        "Measurement scales, reliability, and validity",
+        "Statistical tools for data analysis: mean",
+        "median",
+        "mode",
+        "standard deviation.Introduction to inferential statistics: t-test",
+        "chi-square",
+        "ANOVA (basic concepts)",
+        "Software tools: Excel, SPSS, R (overview)"
+      ],
+      "raw_text": "09 Hrs. Types of data: primary vs secondary.Data collection techniques: surveys, questionnaires, interviews, observations, case studies. Measurement scales, reliability, and validity. Statistical tools for data analysis: mean, median, mode, standard deviation.Introduction to inferential statistics: t-test, chi-square, ANOVA (basic concepts). Software tools: Excel, SPSS, R (overview)"
+    },
+    {
+      "unit_number": 4,
+      "title": "RESEARCH REPORT AND ACADEMIC WRITING",
+      "hours": null,
+      "topics": [
+        "Structure of research paper",
+        "thesis",
+        "and technical reports.Citation styles: APA",
+        "MLA",
+        "IEEE",
+        "Chicago Use of reference management tools (Zotero, Mendeley, EndNote)",
+        "Plagiarism: detection tools and prevention",
+        "Writing abstracts, summaries, and conclusions",
+        "Peer-reviewed journals and publication process"
+      ],
+      "raw_text": "09 Hrs. Structure of research paper, thesis, and technical reports.Citation styles: APA, MLA, IEEE, Chicago Use of reference management tools (Zotero, Mendeley, EndNote). Plagiarism: detection tools and prevention. Writing abstracts, summaries, and conclusions. Peer-reviewed journals and publication process"
+    },
+    {
+      "unit_number": 5,
+      "title": "RESEARCH ETHICS AND INTELLECTUAL",
+      "hours": null,
+      "topics": [
+        "PROPERTY 09 Hrs",
+        "Ethics in research: plagiarism, fabrication, falsification",
+        "Ethical clearance, informed consent, and confidentiality",
+        "Patents and copyrights",
+        "Introduction to IPR (Intellectual Property Rights)",
+        "UGC and institutional research guidelines"
+      ],
+      "raw_text": "PROPERTY 09 Hrs. Ethics in research: plagiarism, fabrication, falsification. Ethical clearance, informed consent, and confidentiality. Patents and copyrights. Introduction to IPR (Intellectual Property Rights). UGC and institutional research guidelines"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

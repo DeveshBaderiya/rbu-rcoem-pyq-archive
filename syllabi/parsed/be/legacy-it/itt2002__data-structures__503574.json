@@ -1,0 +1,77 @@
+{
+  "course_slug": "data-structures",
+  "course_code": "ITT2002",
+  "course_name": "Data Structures",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Algorithms: Algorithm and its features. Analysis of Algorithms, Asymptotic notations",
+      "hours": null,
+      "topics": [
+        "Recursion, Introduction to different programming paradigms"
+      ],
+      "raw_text": "Recursion, Introduction to different programming paradigms"
+    },
+    {
+      "unit_number": 2,
+      "title": "Arrays: Memory Representation, Introduction to Stacks and queues and its implementation using arrays, De",
+      "hours": null,
+      "topics": [
+        "queue and Priority queue",
+        "Concept and representation of Sparse matrices and basic operations on them"
+      ],
+      "raw_text": "queue and Priority queue. Concept and representation of Sparse matrices and basic operations on them."
+    },
+    {
+      "unit_number": 3,
+      "title": "Linked List: Single and Doubly linked list and basic operations on them. Implementation of stacks and queues",
+      "hours": null,
+      "topics": [
+        "using linked lists",
+        "Classical Applications of linked list"
+      ],
+      "raw_text": "using linked lists. Classical Applications of linked list"
+    },
+    {
+      "unit_number": 4,
+      "title": "Sorting Methods: Internal and External sorting, Bubble sort, Exchange sort, Insertion sort, Selection sort",
+      "hours": null,
+      "topics": [
+        "Quick sort,Heap sort,, Merge sort and Radixsort",
+        "Searching Methods: Sequential",
+        "Binary",
+        "Indexed search",
+        "Hashing techniques and Collision-handling mechanisms"
+      ],
+      "raw_text": "Quick sort,Heap sort,, Merge sort and Radixsort. Searching Methods: Sequential, Binary, Indexed search, Hashing techniques and Collision-handling mechanisms"
+    },
+    {
+      "unit_number": 5,
+      "title": "Trees: Purpose, types, definition and terminologies, Memory representation of a binary tree. Tree traversal",
+      "hours": null,
+      "topics": [
+        "techniques, Binary search tree, Heap tree and Threaded binary trees",
+        "Multi-way trees: B-Trees and B+ Trees"
+      ],
+      "raw_text": "techniques, Binary search tree, Heap tree and Threaded binary trees. Multi-way trees: B-Trees and B+ Trees."
+    },
+    {
+      "unit_number": 6,
+      "title": "Graphs and their applications: Purpose, types, definition and terminologies. Implementation in memory",
+      "hours": null,
+      "topics": [
+        "Traversal using Depth-first and Breadth-first search techniques",
+        "Minimum CostSpanning Trees: Concept and implementation using Prim\u2019s and Kruskal\u2019s algorithms and computation of Shortest Pathusing Dijkstra'salgorithm"
+      ],
+      "raw_text": "Traversal using Depth-first and Breadth-first search techniques, Minimum CostSpanning Trees: Concept and implementation using Prim\u2019s and Kruskal\u2019s algorithms and computation of Shortest Pathusing Dijkstra'salgorithm."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

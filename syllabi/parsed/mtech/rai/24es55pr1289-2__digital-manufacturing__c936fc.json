@@ -1,0 +1,66 @@
+{
+  "course_slug": "digital-manufacturing",
+  "course_code": "24ES55PR1289-2",
+  "course_name": "Digital Manufacturing",
+  "source_file": "M.-Tech.Ind-Automation-Robotics-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Digital Manufacturing",
+      "hours": null,
+      "topics": [
+        "\ue12c Definition and evolution of digital manufacturing \ue12c Components: digital design",
+        "digital production",
+        "and digital operations \ue12c Industry 4.0 and Smart Manufacturing frameworks \ue12c Cyber-physical systems (CPS) and digital thread \ue12c Overview of manufacturing execution systems (MES)"
+      ],
+      "raw_text": "\ue12c Definition and evolution of digital manufacturing \ue12c Components: digital design, digital production, and digital operations \ue12c Industry 4.0 and Smart Manufacturing frameworks \ue12c Cyber-physical systems (CPS) and digital thread \ue12c Overview of manufacturing execution systems (MES)"
+    },
+    {
+      "unit_number": 2,
+      "title": "CAD/CAM and Virtual Manufacturing",
+      "hours": null,
+      "topics": [
+        "\ue12c Advanced CAD tools and parametric modeling \ue12c CAM programming and toolpath simulation \ue12c Digital process planning and validation \ue12c CNC machining and post-processing \ue12c Virtual manufacturing and virtual commissioning"
+      ],
+      "raw_text": "\ue12c Advanced CAD tools and parametric modeling \ue12c CAM programming and toolpath simulation \ue12c Digital process planning and validation \ue12c CNC machining and post-processing \ue12c Virtual manufacturing and virtual commissioning"
+    },
+    {
+      "unit_number": 3,
+      "title": "Automation and Robotics in Digital Manufacturing",
+      "hours": null,
+      "topics": [
+        "\ue12c Industrial automation architecture \ue12c Robotics and robotic cells \ue12c Programmable Logic Controllers (PLCs) and SCADA \ue12c Digital control systems and Human-Machine Interface (HMI) \ue12c Safety systems and standards in automated environments"
+      ],
+      "raw_text": "\ue12c Industrial automation architecture \ue12c Robotics and robotic cells \ue12c Programmable Logic Controllers (PLCs) and SCADA \ue12c Digital control systems and Human-Machine Interface (HMI) \ue12c Safety systems and standards in automated environments"
+    },
+    {
+      "unit_number": 4,
+      "title": "Data-Driven Manufacturing",
+      "hours": null,
+      "topics": [
+        "\ue12c Role of data analytics and AI in manufacturing \ue12c IoT and sensor integration in production lines \ue12c Cloud platforms and edge computing \ue12c Digital twins and predictive maintenance \ue12c Quality monitoring and statistical process control (SPC)"
+      ],
+      "raw_text": "\ue12c Role of data analytics and AI in manufacturing \ue12c IoT and sensor integration in production lines \ue12c Cloud platforms and edge computing \ue12c Digital twins and predictive maintenance \ue12c Quality monitoring and statistical process control (SPC)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Emerging Technologies and Applications",
+      "hours": null,
+      "topics": [
+        "\ue12c Additive manufacturing (3D printing) and hybrid manufacturing \ue12c Augmented Reality (AR)/Virtual Reality (VR) in training and operations \ue12c Sustainability and energy efficiency in digital factories \ue12c Case studies from automotive",
+        "aerospace",
+        "and electronics sectors \ue12c Future trends: 5G",
+        "blockchain in manufacturing",
+        "cognitive factories"
+      ],
+      "raw_text": "\ue12c Additive manufacturing (3D printing) and hybrid manufacturing \ue12c Augmented Reality (AR)/Virtual Reality (VR) in training and operations \ue12c Sustainability and energy efficiency in digital factories \ue12c Case studies from automotive, aerospace, and electronics sectors \ue12c Future trends: 5G, blockchain in manufacturing, cognitive factories"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

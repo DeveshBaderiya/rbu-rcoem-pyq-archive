@@ -1,0 +1,97 @@
+{
+  "course_slug": "data-management-and-analytics-for-iot",
+  "course_code": "24EE01MT0601",
+  "course_name": "Data Management and Analytics for IoT",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Data storage: Overview of Relational DBMS concepts",
+      "hours": 5,
+      "topics": [
+        "Data storage: Overview of Relational DBMS concepts",
+        "Basic File Structures",
+        "File Organization & Record formats",
+        "Heap sorted & Hashed Files",
+        "Buffer management",
+        "Disk Storage",
+        "Parallel Disk access with RAID",
+        "Modern Storage Architectures"
+      ],
+      "raw_text": "Data storage: Overview of Relational DBMS concepts, Basic File Structures, File Organization & Record formats, Heap sorted & Hashed Files, Buffer management, Disk Storage, Parallel Disk access with RAID, Modern Storage Architectures"
+    },
+    {
+      "unit_number": 2,
+      "title": "Indexing Structures: Single level and Multilevel Indexes",
+      "hours": 7,
+      "topics": [
+        "Indexing Structures: Single level and Multilevel Indexes",
+        "B Tree and B+ Tree Indexes",
+        "Hash and bitmap-based indexing",
+        "Index Structures for Single Dimensional and Multidimensional Databases"
+      ],
+      "raw_text": "Indexing Structures: Single level and Multilevel Indexes, B Tree and B+ Tree Indexes, Hash and bitmap-based indexing, Index Structures for Single Dimensional and Multidimensional Databases"
+    },
+    {
+      "unit_number": 3,
+      "title": "Query Processing: Query Execution",
+      "hours": 8,
+      "topics": [
+        "Query Processing: Query Execution",
+        "Algebra for Queries",
+        "Physical-Query-Plan-Operators",
+        "Algorithms for Database Operations",
+        "Algorithms for Joins and Sorting",
+        "hash and index-based algorithms",
+        "Buffer Management",
+        "Parallel Algorithms for Relational Operators"
+      ],
+      "raw_text": "Query Processing: Query Execution, Algebra for Queries, Physical-Query-Plan-Operators, Algorithms for Database Operations, Algorithms for Joins and Sorting, hash and index-based algorithms, Buffer Management, Parallel Algorithms for Relational Operators"
+    },
+    {
+      "unit_number": 4,
+      "title": "Query Optimization: Algebraic Foundation for Improving Query Plans",
+      "hours": 7,
+      "topics": [
+        "Query Optimization: Algebraic Foundation for Improving Query Plans",
+        "Estimating Cost of Operations",
+        "Cost Based Plan Selection",
+        "Choosing Order of Joins",
+        "Optimization of Queries for Parallel",
+        "Distributed",
+        "Multidimensional and Text Database"
+      ],
+      "raw_text": "Query Optimization: Algebraic Foundation for Improving Query Plans, Estimating Cost of Operations, Cost Based Plan Selection, Choosing Order of Joins, Optimization of Queries for Parallel, Distributed, Multidimensional and Text Database"
+    },
+    {
+      "unit_number": 5,
+      "title": "Sustainability Data and Analytics in Cloud-Based M2M Systems - potenti",
+      "hours": 6,
+      "topics": [
+        "Sustainability Data and Analytics in Cloud-Based M2M Systems - potential stakeholders and their complex relationships to data and analytics applications \u2013 Social Networking Analysis - Building a useful understanding of a social network \u2013 Leveraging Social Media and IoT to Bootstrap Smart Environments: lightweight Cyber Physical Social Systems \u2013 citizen actuation"
+      ],
+      "raw_text": "Sustainability Data and Analytics in Cloud-Based M2M Systems - potential stakeholders and their complex relationships to data and analytics applications \u2013 Social Networking Analysis - Building a useful understanding of a social network \u2013 Leveraging Social Media and IoT to Bootstrap Smart Environments: lightweight Cyber Physical Social Systems \u2013 citizen actuation"
+    },
+    {
+      "unit_number": 6,
+      "title": "Apache Hadoop",
+      "hours": 7,
+      "topics": [
+        "Apache Hadoop",
+        "Using Hadoop Map Reduce for Batch Data Analysis",
+        "Apache Oozie",
+        "Apache Spark",
+        "Apache Storm",
+        "Using Apache Storm for Real-time Data Analysis"
+      ],
+      "raw_text": "Apache Hadoop, Using Hadoop Map Reduce for Batch Data Analysis, Apache Oozie, Apache Spark, Apache Storm, Using Apache Storm for Real-time Data Analysis"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

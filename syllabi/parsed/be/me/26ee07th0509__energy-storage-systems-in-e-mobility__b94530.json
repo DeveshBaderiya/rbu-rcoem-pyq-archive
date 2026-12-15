@@ -1,0 +1,70 @@
+{
+  "course_slug": "energy-storage-systems-in-e-mobility",
+  "course_code": "26EE07TH0509",
+  "course_name": "Energy Storage Systems in E-Mobility",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO ENERGY STORAGE FOR E-MOBILITY",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2026-27 250 of 257 Need for energy storage in EVs",
+        "basic concept of classification of energy storage systems",
+        "overview of key performance parameters of energy storage"
+      ],
+      "raw_text": "Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 250 of 257 Need for energy storage in EVs, basic concept of classification of energy storage systems, overview of key performance parameters of energy storage."
+    },
+    {
+      "unit_number": 2,
+      "title": "BATTERY CHEMISTRY AND CHARACTERISTICS",
+      "hours": null,
+      "topics": [
+        "Overview of battery chemistries used in EVs: lithium-ion (LFP, NMC, NCA)",
+        "basic concept of battery characteristics: capacity",
+        "energy density and C-rate"
+      ],
+      "raw_text": "Overview of battery chemistries used in EVs: lithium-ion (LFP, NMC, NCA), basic concept of battery characteristics: capacity, energy density and C-rate."
+    },
+    {
+      "unit_number": 3,
+      "title": "BATTERY PACK DESIGN AND THERMAL MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "Basic concept of cell to pack design",
+        "overview of series-parallel configuration",
+        "basic concept of thermal runaway and thermal management systems"
+      ],
+      "raw_text": "Basic concept of cell to pack design, overview of series-parallel configuration, basic concept of thermal runaway and thermal management systems."
+    },
+    {
+      "unit_number": 4,
+      "title": "BATTERY MANAGEMENT SYSTEMS AND STATE ESTIMATION",
+      "hours": null,
+      "topics": [
+        "Basic concept of BMS functions",
+        "overview of cell balancing techniques",
+        "basic concept of state of charge (SOC) and state of health (SOH) estimation"
+      ],
+      "raw_text": "Basic concept of BMS functions, overview of cell balancing techniques, basic concept of state of charge (SOC) and state of health (SOH) estimation."
+    },
+    {
+      "unit_number": 5,
+      "title": "ALTERNATIVE STORAGE AND SECOND-LIFE APPLICATIONS",
+      "hours": null,
+      "topics": [
+        "Overview of alternative energy storage technologies: supercapacitors and fuel cells",
+        "basic concept of battery recycling and second-life applications",
+        "case studies of energy storage in e-mobility"
+      ],
+      "raw_text": "Overview of alternative energy storage technologies: supercapacitors and fuel cells, basic concept of battery recycling and second-life applications, case studies of energy storage in e-mobility."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

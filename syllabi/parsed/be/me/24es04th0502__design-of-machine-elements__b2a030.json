@@ -1,0 +1,82 @@
+{
+  "course_slug": "design-of-machine-elements",
+  "course_code": "24ES04TH0502",
+  "course_name": "Design of Machine Elements",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Design against static and dynamic load",
+      "hours": null,
+      "topics": [
+        "Theories of static failure, Stress concentration etc",
+        "Overview of fatigue phenomena and its significance in engineering design",
+        "stress concentration factors",
+        "and notch sensitivity",
+        "S-N curves",
+        "Fluctuating stresses",
+        "Fatigue failure",
+        "Soderberg and Goodman criterion",
+        "Design of mechanical components subjected to dynamic loading for finite and infinite life"
+      ],
+      "raw_text": "9 Hrs. Theories of static failure, Stress concentration etc. Overview of fatigue phenomena and its significance in engineering design, stress concentration factors, and notch sensitivity, S-N curves, Fluctuating stresses, Fatigue failure, Soderberg and Goodman criterion, Design of mechanical components subjected to dynamic loading for finite and infinite life."
+    },
+    {
+      "unit_number": 2,
+      "title": "Design of transmission Shaft and Keys",
+      "hours": null,
+      "topics": [
+        "Design of shaft on the Basis of Strength, rigidity and critical speed",
+        "ASME Code for shaft Design, Design of splines and keys"
+      ],
+      "raw_text": "9 Hrs. Design of shaft on the Basis of Strength, rigidity and critical speed. ASME Code for shaft Design, Design of splines and keys."
+    },
+    {
+      "unit_number": 3,
+      "title": "Design of Rigid and Flexible Couplings",
+      "hours": null,
+      "topics": [
+        "Types of couplings and their applications",
+        "Design considerations for rigid and flexible couplings",
+        "Analysis of torque transmission, misalignment compensation, and vibration damping"
+      ],
+      "raw_text": "9 Hrs. Types of couplings and their applications. Design considerations for rigid and flexible couplings. Analysis of torque transmission, misalignment compensation, and vibration damping."
+    },
+    {
+      "unit_number": 4,
+      "title": "Design of Rolling Contact and Sliding Contact Bearings",
+      "hours": null,
+      "topics": [
+        "Principles of operation and classification of rolling contact bearings",
+        "Bearing life calculations, load ratings, and selection criteria",
+        "Principles of lubrication and friction in sliding contact bearings",
+        "Types of sliding contact bearings and their design considerations",
+        "Bearing materials, surface finish, and lubrication regimes"
+      ],
+      "raw_text": "9 Hrs. Principles of operation and classification of rolling contact bearings. Bearing life calculations, load ratings, and selection criteria. Principles of lubrication and friction in sliding contact bearings. Types of sliding contact bearings and their design considerations. Bearing materials, surface finish, and lubrication regimes."
+    },
+    {
+      "unit_number": 5,
+      "title": "Design of power transmission drives",
+      "hours": null,
+      "topics": [
+        "Gear types, terminology, and classifications",
+        "Gear tooth geometry, strength analysis, and design calculations",
+        "Gear materials, lubrication, and efficiency considerations",
+        "Design of Gears (Beam strength and wear criterion, AGMA method) Chain drives: types",
+        "selection criteria",
+        "and design considerations",
+        "Belt drives: types, pulley design, and tensioning systems",
+        "Power transmission efficiency, wear analysis, and maintenance practices"
+      ],
+      "raw_text": "9 Hrs. Gear types, terminology, and classifications. Gear tooth geometry, strength analysis, and design calculations. Gear materials, lubrication, and efficiency considerations. Design of Gears (Beam strength and wear criterion, AGMA method) Chain drives: types, selection criteria, and design considerations. Belt drives: types, pulley design, and tensioning systems. Power transmission efficiency, wear analysis, and maintenance practices."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

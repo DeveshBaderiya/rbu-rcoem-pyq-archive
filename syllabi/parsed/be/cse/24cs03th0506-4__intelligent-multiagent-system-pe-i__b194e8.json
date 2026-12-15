@@ -1,0 +1,96 @@
+{
+  "course_slug": "intelligent-multiagent-system-pe-i",
+  "course_code": "24CS03TH0506-4",
+  "course_name": "Intelligent Multiagent System (PE-I)",
+  "source_file": "RBU-CSE-AIML-2024-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Intelligent Agents: Definition and characteristics of agents, Agents vs",
+      "hours": null,
+      "topics": [
+        "objects vs expert systems",
+        "Types of agents: reactive",
+        "deliberative",
+        "hybrid",
+        "Environment types and agent design",
+        "Problem solving by agents: search",
+        "heuristics",
+        "game playing",
+        "Knowledge representation: propositional logic and first-order logic"
+      ],
+      "raw_text": "objects vs expert systems, Types of agents: reactive, deliberative, hybrid, Environment types and agent design, Problem solving by agents: search, heuristics, game playing, Knowledge representation: propositional logic and first-order logic"
+    },
+    {
+      "unit_number": 2,
+      "title": "Agent Architectures and Reasoning: Logical agents and inference mechanisms",
+      "hours": null,
+      "topics": [
+        "Agent architectures: Reactive architectures (Subsumption)",
+        "Deliberative agents",
+        "Hybrid and layered architectures (PRS, InterRAP)",
+        "Planning in intelligent agents: Classical planning and state-space search",
+        "Partial-order planning",
+        "Planning under uncertainty",
+        "Decision making: utility theory and decision networks"
+      ],
+      "raw_text": "Agent architectures: Reactive architectures (Subsumption), Deliberative agents, Hybrid and layered architectures (PRS, InterRAP), Planning in intelligent agents: Classical planning and state-space search, Partial-order planning, Planning under uncertainty, Decision making: utility theory and decision networks"
+    },
+    {
+      "unit_number": 3,
+      "title": "Multiagent Systems and Interaction: Introduction to multiagent systems (MAS)",
+      "hours": null,
+      "topics": [
+        "Types of agent interactions: cooperative vs competitive",
+        "Game theory basics: Prisoner\u2019s dilemma",
+        "Nash equilibrium",
+        "Coordination and cooperation mechanisms",
+        "Negotiation and auction mechanisms",
+        "Communication in MAS: speech acts",
+        "agent communication languages (KQML, FIPA)"
+      ],
+      "raw_text": "Types of agent interactions: cooperative vs competitive, Game theory basics: Prisoner\u2019s dilemma, Nash equilibrium, Coordination and cooperation mechanisms, Negotiation and auction mechanisms, Communication in MAS: speech acts, agent communication languages (KQML, FIPA)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Learning in Multiagent Systems: Basics of reinforcement learning (RL), Value",
+      "hours": null,
+      "topics": [
+        "iteration",
+        "policy iteration",
+        "Q-learning",
+        "Multiagent reinforcement learning (MARL)",
+        "Stochastic games and learning dynamics",
+        "Advanced methods: Nash-Q learning",
+        "policy gradient",
+        "mean- field learning",
+        "Exploration vs exploitation in MAS"
+      ],
+      "raw_text": "iteration, policy iteration, Q-learning, Multiagent reinforcement learning (MARL), Stochastic games and learning dynamics, Advanced methods: Nash-Q learning, policy gradient, mean- field learning, Exploration vs exploitation in MAS"
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications of Multiagent Systems: Multiagent systems in online platforms",
+      "hours": null,
+      "topics": [
+        "(advertising, auctions)",
+        "AI agents in games and simulations",
+        "Multi-robot systems and swarm intelligence",
+        "Distributed problem solving and smart systems",
+        "Applications in IoT",
+        "smart cities",
+        "and autonomous systems",
+        "Emerging trends: decentralized AI",
+        "collaborative AI systems"
+      ],
+      "raw_text": "(advertising, auctions), AI agents in games and simulations, Multi-robot systems and swarm intelligence, Distributed problem solving and smart systems, Applications in IoT, smart cities, and autonomous systems, Emerging trends: decentralized AI, collaborative AI systems"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260507,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

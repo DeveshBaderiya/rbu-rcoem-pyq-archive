@@ -1,0 +1,78 @@
+{
+  "course_slug": "sensor-interfacing-with-arduino-and-esp8266",
+  "course_code": "ECSTM401",
+  "course_name": "Sensor Interfacing with Arduino and ESP8266",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Arduino Prototyping Platform: Arduino IDE, Arduino C, setting up the Arduino",
+      "hours": null,
+      "topics": [
+        "board",
+        "creating sketches",
+        "using libraries",
+        "using example codes",
+        "debugging using the Serial Monitor"
+      ],
+      "raw_text": "board, creating sketches, using libraries, using example codes, debugging using the Serial Monitor."
+    },
+    {
+      "unit_number": 2,
+      "title": "Sensor interfacing with Arduino: analog and digital sensors, temperature sensors, humidity sensors",
+      "hours": null,
+      "topics": [
+        "proximity sensors, ultrasonic sensor, accelerometer and gyro, etc"
+      ],
+      "raw_text": "proximity sensors, ultrasonic sensor, accelerometer and gyro, etc."
+    },
+    {
+      "unit_number": 3,
+      "title": "Serial Communication in Arduino: serial and parallel communication, serial communication",
+      "hours": null,
+      "topics": [
+        "protocols",
+        "UART",
+        "I2C",
+        "SPI",
+        "wired and wireless communication",
+        "interfacing communication modules with Arduino"
+      ],
+      "raw_text": "protocols, UART, I2C, SPI, wired and wireless communication, interfacing communication modules with Arduino."
+    },
+    {
+      "unit_number": 4,
+      "title": "Interfacing Displays and Actuators: 16x2 LCD, graphical LCD, graphical OLED, relay, speed and",
+      "hours": null,
+      "topics": [
+        "direction control of DC, servo and stepper motor"
+      ],
+      "raw_text": "direction control of DC, servo and stepper motor."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to ESP8266: ESP8266 development board, programming ESP8266 through Arduino",
+      "hours": null,
+      "topics": [
+        "IDE, connecting to the internet, sending and receiving data on internet"
+      ],
+      "raw_text": "IDE, connecting to the internet, sending and receiving data on internet."
+    },
+    {
+      "unit_number": 6,
+      "title": "Interfacing sensors and actuators with ESP8266: LDR, temperature sensor, humidity sensor, RGB",
+      "hours": null,
+      "topics": [
+        "LED, relay, etc"
+      ],
+      "raw_text": "LED, relay, etc."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

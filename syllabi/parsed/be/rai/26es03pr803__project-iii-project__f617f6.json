@@ -1,0 +1,34 @@
+{
+  "course_slug": "project-iii-project",
+  "course_code": "26ES03PR803",
+  "course_name": "Project III Project",
+  "source_file": "RAI_-2025-26_Schemes-and-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "40 Hrs",
+      "hours": null,
+      "topics": [
+        "Detailed implementation of project work",
+        "Design and development of prototype/model/software",
+        "Experimental investigation and testing",
+        "Simulation and validation",
+        "Data acquisition and analysis",
+        "Optimization and performance evaluation",
+        "Integration of hardware/software tools",
+        "Result interpretation",
+        "Technical documentation",
+        "Research paper/report preparation",
+        "Project presentation and demonstration"
+      ],
+      "raw_text": "Detailed implementation of project work, Design and development of prototype/model/software, Experimental investigation and testing, Simulation and validation, Data acquisition and analysis, Optimization and performance evaluation, Integration of hardware/software tools, Result interpretation, Technical documentation, Research paper/report preparation, Project presentation and demonstration."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

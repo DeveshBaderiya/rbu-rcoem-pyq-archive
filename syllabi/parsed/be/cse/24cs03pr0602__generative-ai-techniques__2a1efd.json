@@ -1,0 +1,101 @@
+{
+  "course_slug": "generative-ai-techniques",
+  "course_code": "24CS03PR0602",
+  "course_name": "Generative AI Techniques",
+  "source_file": "RBU-CSE-AIML-2024-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Generative AI: Generative AI, Overview, history, applications",
+      "hours": null,
+      "topics": [
+        "Generative vs",
+        "Discriminative models",
+        "Latent variables and representation learning",
+        "Types of generative models",
+        "challenges in Generative AI",
+        "Generative Model Lifecycle"
+      ],
+      "raw_text": "Generative vs. Discriminative models, Latent variables and representation learning, Types of generative models, challenges in Generative AI, Generative Model Lifecycle."
+    },
+    {
+      "unit_number": 2,
+      "title": "Autoencoders and GANs: Autoencoders (AE): basic, denoising, and variational",
+      "hours": null,
+      "topics": [
+        "(VAE)",
+        "Latent space interpretation and reconstruction loss",
+        "GANs: Generator-Discriminator framework",
+        "adversarial training",
+        "Variants: DCGAN",
+        "WGAN",
+        "Conditional GAN",
+        "CycleGAN",
+        "StyleGAN",
+        "Training challenges and stabilization techniques"
+      ],
+      "raw_text": "(VAE), Latent space interpretation and reconstruction loss, GANs: Generator-Discriminator framework, adversarial training, Variants: DCGAN, WGAN, Conditional GAN, CycleGAN, StyleGAN, Training challenges and stabilization techniques."
+    },
+    {
+      "unit_number": 3,
+      "title": "Large Language Models and Transformer Architectures: Introduction to LLMs",
+      "hours": null,
+      "topics": [
+        "Evolution",
+        "Transformer architecture: self-attention",
+        "encoder-decoder structure",
+        "GPT",
+        "BERT",
+        "LLaMA",
+        "DALL-E",
+        "fine-tuning paradigms",
+        "Applications: summarization",
+        "translation",
+        "code generation",
+        "chatbots",
+        "challenges and limitations",
+        "Evaluation metrics"
+      ],
+      "raw_text": "Evolution, Transformer architecture: self-attention, encoder-decoder structure, GPT, BERT, T5, LLaMA, DALL-E, fine-tuning paradigms, Applications: summarization, translation, code generation, chatbots, challenges and limitations, Evaluation metrics."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Prompt Engineering: Prompt Engineering basics, prompting",
+      "hours": null,
+      "topics": [
+        "strategies: zero-shot",
+        "few-shot",
+        "chain-of-thought",
+        "Self-consistency Meta-prompting",
+        "Key Elements of Effective Prompts",
+        "Prompting in multimodal models: CLIP",
+        "DALL-E",
+        "Stable Diffusion",
+        "Evaluation of prompts and prompt optimization"
+      ],
+      "raw_text": "strategies: zero-shot, few-shot, chain-of-thought, Self-consistency Meta-prompting, Key Elements of Effective Prompts, Prompting in multimodal models: CLIP, DALL-E, Stable Diffusion, Evaluation of prompts and prompt optimization."
+    },
+    {
+      "unit_number": 5,
+      "title": "Explainable and Responsible Generative AI: Explainable AI basics, Interpretability",
+      "hours": null,
+      "topics": [
+        "XAI techniques: SHAP",
+        "LIME",
+        "Evaluation of Interpretability Methods",
+        "applications and limitations",
+        "Responsible AI: principles",
+        "bias and fairness in generative models",
+        "Regulatory frameworks and ethical guidelines"
+      ],
+      "raw_text": "XAI techniques: SHAP, LIME, Evaluation of Interpretability Methods, applications and limitations. Responsible AI: principles, bias and fairness in generative models, Regulatory frameworks and ethical guidelines."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260507,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

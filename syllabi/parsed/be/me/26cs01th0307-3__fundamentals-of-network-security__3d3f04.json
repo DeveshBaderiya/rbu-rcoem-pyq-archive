@@ -1,0 +1,74 @@
+{
+  "course_slug": "fundamentals-of-network-security",
+  "course_code": "26CS01TH0307-3",
+  "course_name": "Fundamentals of Network Security",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO NETWORK SECURITY",
+      "hours": null,
+      "topics": [
+        "Need for network security",
+        "basic concept of security goals: confidentiality",
+        "integrity and availability",
+        "overview of security services and mechanisms",
+        "basic concept of the OSI security architecture"
+      ],
+      "raw_text": "Need for network security, basic concept of security goals: confidentiality, integrity and availability, overview of security services and mechanisms, basic concept of the OSI security architecture."
+    },
+    {
+      "unit_number": 2,
+      "title": "NETWORK SECURITY THREATS AND ATTACKS",
+      "hours": null,
+      "topics": [
+        "Basic concept of classification of security threats and attacks",
+        "conceptual overview of common attack categories: malware",
+        "phishing",
+        "denial of service and man-in-the-middle",
+        "basic concept of threat modeling"
+      ],
+      "raw_text": "Basic concept of classification of security threats and attacks, conceptual overview of common attack categories: malware, phishing, denial of service and man-in-the-middle, basic concept of threat modeling."
+    },
+    {
+      "unit_number": 3,
+      "title": "CRYPTOGRAPHY FOR NETWORK SECURITY",
+      "hours": null,
+      "topics": [
+        "Basic concept of symmetric and asymmetric cryptography",
+        "overview of hashing and digital signatures",
+        "basic concept of public key infrastructure (PKI)"
+      ],
+      "raw_text": "Basic concept of symmetric and asymmetric cryptography, overview of hashing and digital signatures, basic concept of public key infrastructure (PKI)."
+    },
+    {
+      "unit_number": 4,
+      "title": "NETWORK SECURITY PROTOCOLS",
+      "hours": null,
+      "topics": [
+        "Overview of network security protocols: SSL/TLS and IPSec",
+        "overview of secure email and web protocols",
+        "basic concept of wireless network security"
+      ],
+      "raw_text": "Overview of network security protocols: SSL/TLS and IPSec, overview of secure email and web protocols, basic concept of wireless network security."
+    },
+    {
+      "unit_number": 5,
+      "title": "FIREWALLS, VPNS AND INTRUSION DETECTION",
+      "hours": null,
+      "topics": [
+        "Basic concept of firewalls: types and architecture",
+        "overview of virtual private networks (VPN)",
+        "basic concept of intrusion detection and prevention systems"
+      ],
+      "raw_text": "Basic concept of firewalls: types and architecture, overview of virtual private networks (VPN), basic concept of intrusion detection and prevention systems."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

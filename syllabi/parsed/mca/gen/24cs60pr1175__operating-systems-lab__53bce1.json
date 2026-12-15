@@ -1,0 +1,32 @@
+{
+  "course_slug": "operating-systems-lab",
+  "course_code": "24CS60PR1175",
+  "course_name": "Operating Systems Lab",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Minimum 4 practicals and assignments based on but not limited to the f",
+      "hours": null,
+      "topics": [
+        "Minimum 4 practicals and assignments based on but not limited to the following topics",
+        "Introduction to virtualization",
+        "Preparing Multiboot systems",
+        "Creating Linux Virtual machines (or any variant eg Fedora / ubuntu / Kalilinux)",
+        "Introduction to Linux/Unix/ Windows Operating Systems",
+        "Studying file system of Linux",
+        "Compiling and executing C programs in Linux environment",
+        "Implementing OS concepts in Linux",
+        "SYLLABUS OF SEMESTER - I, MCA (MASTER OF COMPUTER APPLICATIONS)"
+      ],
+      "raw_text": "Minimum 4 practicals and assignments based on but not limited to the following topics: \u2022 Introduction to virtualization. Preparing Multiboot systems. \u2022 Creating Linux Virtual machines (or any variant eg Fedora / ubuntu / Kalilinux). \u2022 Introduction to Linux/Unix/ Windows Operating Systems. . \u2022 Studying file system of Linux. \u2022 Compiling and executing C programs in Linux environment. \u2022 Implementing OS concepts in Linux. SYLLABUS OF SEMESTER - I, MCA (MASTER OF COMPUTER APPLICATIONS)"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

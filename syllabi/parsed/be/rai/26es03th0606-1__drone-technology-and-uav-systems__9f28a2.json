@@ -1,0 +1,82 @@
+{
+  "course_slug": "drone-technology-and-uav-systems",
+  "course_code": "26ES03TH0606-1",
+  "course_name": "Drone Technology and UAV Systems",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO UAV SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Definition and history of UAVs, classification (fixed-wing, rotary-wing, hybrid UAVs)",
+        "Basic aerodynamics: lift, drag, thrust, and stability",
+        "UAV architecture and subsystems overview",
+        "Applications in defense, agriculture, logistics, surveillance, and disaster management"
+      ],
+      "raw_text": "08 Hrs. Definition and history of UAVs, classification (fixed-wing, rotary-wing, hybrid UAVs). Basic aerodynamics: lift, drag, thrust, and stability. UAV architecture and subsystems overview. Applications in defense, agriculture, logistics, surveillance, and disaster management."
+    },
+    {
+      "unit_number": 2,
+      "title": "UAV COMPONENTS AND PROPULSION",
+      "hours": null,
+      "topics": [
+        "UAV hardware: frame, motors (BLDC), ESC, propellers, batteries",
+        "Sensors: IMU, GPS, barometer, magnetometer",
+        "Flight controllers and communication modules",
+        "Propulsion systems and power requirements",
+        "Payload integration and weight considerations"
+      ],
+      "raw_text": "08 Hrs. UAV hardware: frame, motors (BLDC), ESC, propellers, batteries. Sensors: IMU, GPS, barometer, magnetometer. Flight controllers and communication modules. Propulsion systems and power requirements. Payload integration and weight considerations."
+    },
+    {
+      "unit_number": 3,
+      "title": "FLIGHT DYNAMICS AND CONTROL",
+      "hours": null,
+      "topics": [
+        "Equations of motion for UAVs (basic)",
+        "Stability concepts: roll, pitch, yaw control",
+        "PID control for UAV stabilization",
+        "Attitude estimation using IMU",
+        "Introduction to advanced control (LQR, adaptive control)",
+        "Flight modes and autopilot systems"
+      ],
+      "raw_text": "08 Hrs. Equations of motion for UAVs (basic). Stability concepts: roll, pitch, yaw control. PID control for UAV stabilization. Attitude estimation using IMU. Introduction to advanced control (LQR, adaptive control). Flight modes and autopilot systems."
+    },
+    {
+      "unit_number": 4,
+      "title": "NAVIGATION AND AUTONOMOUS FLIGHT",
+      "hours": null,
+      "topics": [
+        "Waypoint navigation, trajectory generation",
+        "Path planning algorithms (A*, RRT)",
+        "Sensor fusion for localization (GPS + IMU)",
+        "Obstacle detection and avoidance",
+        "Introduction to SLAM for UAVs",
+        "Autonomous mission planning",
+        "Engineering, Teaching and Evaluation Scheme Session: 2026-27"
+      ],
+      "raw_text": "08 Hrs. Waypoint navigation, trajectory generation. Path planning algorithms (A*, RRT). Sensor fusion for localization (GPS + IMU). Obstacle detection and avoidance. Introduction to SLAM for UAVs. Autonomous mission planning. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27"
+    },
+    {
+      "unit_number": 5,
+      "title": "UAV APPLICATIONS, REGULATIONS AND FUTURE",
+      "hours": null,
+      "topics": [
+        "TRENDS 08 Hrs",
+        "Applications: precision agriculture, mapping, delivery drones, surveillance",
+        "UAV regulations (DGCA guidelines in India), safety and ethical issues",
+        "Swarm drones and AI integration",
+        "Emerging trends: drone taxis, autonomous fleets, BVLOS operations"
+      ],
+      "raw_text": "TRENDS 08 Hrs. Applications: precision agriculture, mapping, delivery drones, surveillance. UAV regulations (DGCA guidelines in India), safety and ethical issues. Swarm drones and AI integration. Emerging trends: drone taxis, autonomous fleets, BVLOS operations."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

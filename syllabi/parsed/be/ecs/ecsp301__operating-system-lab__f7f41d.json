@@ -1,0 +1,38 @@
+{
+  "course_slug": "operating-system-lab",
+  "course_code": "ECSP301",
+  "course_name": "Operating System Lab",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 4,
+      "title": "Create a cyclic executive with three tasks where each task creates a continuous waveform",
+      "hours": null,
+      "topics": [
+        "task 1 creates a sine wave",
+        "task 2 a block wave",
+        "and task 3 a triangle wave",
+        "each with different periods",
+        "Print either the values of the waveforms or a text-based graph on the terminal",
+        "Make your cyclic executive preemptive",
+        "Share a resource between the three tasks",
+        "such as a simple shared variable with read and write access. 5",
+        "Create a round-robin scheduler and a FIFO scheduler. 6",
+        "Calculate the size of your Raspberry Pi system\u2019s virtual address space in megabytes by writing a short C program. 7",
+        "Implement a solution to the dining philosophers problem in C using the POSIX threads API. 8",
+        "Create a system of N threads that communicate via static arrays of size N defined in each thread",
+        "using condition variables and mutexes. 9",
+        "Write a data-parallel program that produces the sum of the squares of all values in an array",
+        "using p threads and OpenMP"
+      ],
+      "raw_text": "task 1 creates a sine wave, task 2 a block wave, and task 3 a triangle wave, each with different periods. Print either the values of the waveforms or a text-based graph on the terminal. Make your cyclic executive preemptive. Share a resource between the three tasks, such as a simple shared variable with read and write access. 5. Create a round-robin scheduler and a FIFO scheduler. 6. Calculate the size of your Raspberry Pi system\u2019s virtual address space in megabytes by writing a short C program. 7. Implement a solution to the dining philosophers problem in C using the POSIX threads API. 8. Create a system of N threads that communicate via static arrays of size N defined in each thread, using condition variables and mutexes. 9. Write a data-parallel program that produces the sum of the squares of all values in an array, using p threads and OpenMP."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

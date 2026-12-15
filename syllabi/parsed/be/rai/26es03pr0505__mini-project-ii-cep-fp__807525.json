@@ -1,0 +1,33 @@
+{
+  "course_slug": "mini-project-ii-cep-fp",
+  "course_code": "26ES03PR0505",
+  "course_name": "Mini Project II CEP/FP",
+  "source_file": "RAI_-2025-26_Schemes-and-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Implementation",
+      "hours": null,
+      "topics": [
+        "of the proposed methodology or system design",
+        "development of prototype/model/software solution for robotics and AI domain",
+        "Which may involves experimentation and data collection",
+        "performance evaluation and validation of results",
+        "analysis and interpretation of outcomes",
+        "optimization and refinement of the system",
+        "comparison with existing methods",
+        "preparation of detailed project report",
+        "documentation of results",
+        "and final presentation with demonstration of the working model or system"
+      ],
+      "raw_text": "of the proposed methodology or system design, development of prototype/model/software solution for robotics and AI domain. Which may involves experimentation and data collection, performance evaluation and validation of results, analysis and interpretation of outcomes, optimization and refinement of the system, comparison with existing methods, preparation of detailed project report, documentation of results, and final presentation with demonstration of the working model or system."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

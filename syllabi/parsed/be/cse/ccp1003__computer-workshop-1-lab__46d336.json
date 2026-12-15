@@ -1,0 +1,62 @@
+{
+  "course_slug": "computer-workshop-1-lab",
+  "course_code": "CCP1003",
+  "course_name": "Computer Workshop-1 Lab",
+  "source_file": "RBU-CSE-CS-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Practical- Exercises for Health and Wellness",
+      "hours": null,
+      "topics": [
+        "Warm-Up and Cool Down - General & Specific Exercises",
+        "Physical Fitness Activities",
+        "Stretching Exercises",
+        "General & Specific Exercises for Strength",
+        "Speed",
+        "Agility",
+        "Flexibility",
+        "coordinative abilities",
+        "Cardiovascular Exercises",
+        "Assessment of BMI",
+        "Relaxation techniques",
+        "Physical Efficiency Tests"
+      ],
+      "raw_text": "\uf0b7 Warm-Up and Cool Down - General & Specific Exercises \uf0b7 Physical Fitness Activities \uf0b7 Stretching Exercises \uf0b7 General & Specific Exercises for Strength, Speed, Agility, Flexibility, coordinative abilities \uf0b7 Cardiovascular Exercises \uf0b7 Assessment of BMI \uf0b7 Relaxation techniques \uf0b7 Physical Efficiency Tests"
+    },
+    {
+      "unit_number": 3,
+      "title": "Yoga",
+      "hours": null,
+      "topics": [
+        "Shukshma Vyayam",
+        "Suryanamaskar",
+        "Basic Set of Yogasanas \u2013 Sitting, standing, supine and prone position",
+        "Basic Set of Pranayama & Meditation References: 1",
+        "Russell, R.P. (1994)",
+        "Health and Fitness Through Physical Education",
+        "USA: Human Kinetics. 2",
+        "Uppal, A.K. (1992)",
+        "Physical Fitness",
+        "New Delhi: Friends Publication. 3",
+        "AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 4",
+        "Kumar, Ajith. (1984) Yoga Pravesha",
+        "Bengaluru: Rashtrothanna Prakashana. 5",
+        "Devinder K",
+        "Kansal",
+        "A Textbook of Test Evaluation",
+        "Accreditation",
+        "Measurements and Standards (TEAMS \u2018Science) Shri Ramdeobaba College of Engineering & Management",
+        "Nagpur Syllabus for Semester / II (Cyber Security, Artificial Intelligence and Machine learning, Data Science, Computer Science and Engineering and Information Technology)"
+      ],
+      "raw_text": "\uf0b7 Shukshma Vyayam \uf0b7 Suryanamaskar \uf0b7 Basic Set of Yogasanas \u2013 Sitting, standing, supine and prone position \uf0b7 Basic Set of Pranayama & Meditation References: 1. Russell, R.P. (1994). Health and Fitness Through Physical Education. USA: Human Kinetics. 2. Uppal, A.K. (1992). Physical Fitness. New Delhi: Friends Publication. 3. AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 4. Kumar, Ajith. (1984) Yoga Pravesha. Bengaluru: Rashtrothanna Prakashana. 5. Dr. Devinder K. Kansal, A Textbook of Test Evaluation, Accreditation, Measurements and Standards (TEAMS \u2018Science) Shri Ramdeobaba College of Engineering & Management, Nagpur Syllabus for Semester B.Tech. I / II (Cyber Security, Artificial Intelligence and Machine learning, Data Science, Computer Science and Engineering and Information Technology)"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

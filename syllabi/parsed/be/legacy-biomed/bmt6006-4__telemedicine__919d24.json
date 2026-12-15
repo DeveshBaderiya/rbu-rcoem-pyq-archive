@@ -1,0 +1,99 @@
+{
+  "course_slug": "telemedicine",
+  "course_code": "BMT6006-4",
+  "course_name": "Telemedicine",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "TELEMEDICINE AND HEALTH: History and Evolution of telemedicine",
+      "hours": 6,
+      "topics": [
+        "TELEMEDICINE AND HEALTH: History and Evolution of telemedicine",
+        "block diagram of telemedicine",
+        "Global and Indian scenario",
+        "Ethical and legal aspects of Telemedicine - Confidentiality",
+        "Social and legal issues",
+        "Safety and regulatory issues",
+        "Advances in Telemedicine"
+      ],
+      "raw_text": "TELEMEDICINE AND HEALTH: History and Evolution of telemedicine, block diagram of telemedicine, Global and Indian scenario, Ethical and legal aspects of Telemedicine - Confidentiality, Social and legal issues, Safety and regulatory issues, Advances in Telemedicine."
+    },
+    {
+      "unit_number": 2,
+      "title": "TELEMEDICAL TECHNOLOGY: Principles of Multimedia - Text",
+      "hours": 6,
+      "topics": [
+        "TELEMEDICAL TECHNOLOGY: Principles of Multimedia - Text",
+        "Audio",
+        "Video",
+        "data",
+        "Data communications and networks",
+        "PSTN",
+        "POTS",
+        "ANT",
+        "ISDN",
+        "Internet",
+        "wireless communications Communication infrastructure for telemedicine \u2013 LAN and WAN technology",
+        "Satellite communication, Mobile communication"
+      ],
+      "raw_text": "TELEMEDICAL TECHNOLOGY: Principles of Multimedia - Text, Audio, Video, data, Data communications and networks, PSTN, POTS, ANT, ISDN, Internet, wireless communications Communication infrastructure for telemedicine \u2013 LAN and WAN technology. Satellite communication, Mobile communication."
+    },
+    {
+      "unit_number": 3,
+      "title": "TELEMEDICAL STANDARDS: Data Security and Standards: Encryption",
+      "hours": 6,
+      "topics": [
+        "TELEMEDICAL STANDARDS: Data Security and Standards: Encryption",
+        "Cryptography",
+        "Mechanisms of encryption",
+        "phases of Encryption",
+        "Protocols: TCP/IP",
+        "ISO-OSI",
+        "Standards to followed DICOM",
+        "HL7",
+        "H. 320 series Video Conferencing",
+        "Security and confidentiality of medical records",
+        "Cyber laws related to telemedicine"
+      ],
+      "raw_text": "TELEMEDICAL STANDARDS: Data Security and Standards: Encryption, Cryptography, Mechanisms of encryption, phases of Encryption. Protocols: TCP/IP, ISO-OSI, Standards to followed DICOM, HL7, H. 320 series Video Conferencing, Security and confidentiality of medical records, Cyber laws related to telemedicine."
+    },
+    {
+      "unit_number": 4,
+      "title": "MOBILE TELEMEDICINE: Tele radiology: Image Acquisition system Display ",
+      "hours": 6,
+      "topics": [
+        "MOBILE TELEMEDICINE: Tele radiology: Image Acquisition system Display system",
+        "Tele pathology",
+        "Medical information storage and management for telemedicine- patient information",
+        "medical history",
+        "test reports",
+        "medical images",
+        "Hospital information system"
+      ],
+      "raw_text": "MOBILE TELEMEDICINE: Tele radiology: Image Acquisition system Display system, Tele pathology, Medical information storage and management for telemedicine- patient information, medical history, test reports, medical images, Hospital information system."
+    },
+    {
+      "unit_number": 5,
+      "title": "TELEMEDICAL APPLICATIONS: Telemedicine \u2013 health education and selfcare",
+      "hours": 6,
+      "topics": [
+        "TELEMEDICAL APPLICATIONS: Telemedicine \u2013 health education and selfcare. \u00b7 Introduction to robotics surgery",
+        "Telesurgery",
+        "Telecardiology",
+        "Teleoncology",
+        "Telemedicine in neurosciences",
+        "Business aspects - Project planning and costing",
+        "Usage of telemedicine"
+      ],
+      "raw_text": "TELEMEDICAL APPLICATIONS: Telemedicine \u2013 health education and selfcare. \u00b7 Introduction to robotics surgery, Telesurgery. Telecardiology, Teleoncology, Telemedicine in neurosciences, Business aspects - Project planning and costing, Usage of telemedicine."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

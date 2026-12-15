@@ -1,0 +1,78 @@
+{
+  "course_slug": "geotechnical-exploration",
+  "course_code": "CET452-4",
+  "course_name": "Geotechnical Exploration",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Importance and objects of Geotechnical exploration",
+      "hours": null,
+      "topics": [
+        "Principle, methods of subsurface exploration, opens pits and shafts",
+        "Types of borings, selection of suitable boring type",
+        "stabilization of boreholes",
+        "number",
+        "location and depth of boring for different structures",
+        "and for different nature of ground profile",
+        "Planning of sub-surface exploration program for major civil engineering projects"
+      ],
+      "raw_text": "Principle, methods of subsurface exploration, opens pits and shafts. Types of borings, selection of suitable boring type; stabilization of boreholes; number, location and depth of boring for different structures, and for different nature of ground profile. Planning of sub-surface exploration program for major civil engineering projects"
+    },
+    {
+      "unit_number": 2,
+      "title": "Indirect methods of exploration",
+      "hours": null,
+      "topics": [
+        "Seismic refraction method",
+        "electrical resistivity method",
+        "qualitative and quantitative interpretation of test results",
+        "limitations Types of soil samples & the its suitability",
+        "precautions in sampling",
+        "parameter for sampler design",
+        "boring and sampling records handling",
+        "preservation & shipment of samples",
+        "underwater sampling"
+      ],
+      "raw_text": "Seismic refraction method, electrical resistivity method, qualitative and quantitative interpretation of test results, limitations Types of soil samples & the its suitability, precautions in sampling, parameter for sampler design, boring and sampling records handling, preservation & shipment of samples; underwater sampling."
+    },
+    {
+      "unit_number": 3,
+      "title": "Field investigation",
+      "hours": null,
+      "topics": [
+        "Standard Penetration test",
+        "Static Cone and dynamic cone penetration tests",
+        "interpretation of test results and correlations for obtaining design soil parameters of cohesive and cohesion less soil",
+        "Field vane shear test",
+        "Design value of undrained strength of clays",
+        "correction factor",
+        "ground water table location",
+        "Plate load test\u2013 purposes",
+        "procedure",
+        "interpretation for bearing capacity and settlement of foundation",
+        "Pressure meter test\u2013 Principle",
+        "equipment",
+        "use & interpretation of results Sub-surface Investigation Report: Salient features and boring logs",
+        "Soil survey and Mapping: methods of soil survey introduction of remote sensing"
+      ],
+      "raw_text": "Standard Penetration test, Static Cone and dynamic cone penetration tests, interpretation of test results and correlations for obtaining design soil parameters of cohesive and cohesion less soil, Field vane shear test, Design value of undrained strength of clays, correction factor; ground water table location. Plate load test\u2013 purposes, procedure, interpretation for bearing capacity and settlement of foundation. Pressure meter test\u2013 Principle, equipment, use & interpretation of results Sub-surface Investigation Report: Salient features and boring logs; Soil survey and Mapping: methods of soil survey introduction of remote sensing."
+    },
+    {
+      "unit_number": 4,
+      "title": "150",
+      "hours": null,
+      "topics": [
+        "Shri Ramdeobaba College of Engineering and Management, Nagpur"
+      ],
+      "raw_text": "Shri Ramdeobaba College of Engineering and Management, Nagpur"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

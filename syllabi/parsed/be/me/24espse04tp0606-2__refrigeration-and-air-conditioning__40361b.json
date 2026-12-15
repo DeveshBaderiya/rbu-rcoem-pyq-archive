@@ -1,0 +1,77 @@
+{
+  "course_slug": "refrigeration-and-air-conditioning",
+  "course_code": "24ESPSE04TP0606-2",
+  "course_name": "Refrigeration & Air Conditioning",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Refrigeration",
+      "hours": null,
+      "topics": [
+        "Basics of refrigeration, units, applications",
+        "Carnot refrigeration cycle",
+        "methods of refrigeration",
+        "refrigerants \u2013 types, properties, environmental issues"
+      ],
+      "raw_text": "09 Hrs. Basics of refrigeration, units, applications; Carnot refrigeration cycle; methods of refrigeration; refrigerants \u2013 types, properties, environmental issues."
+    },
+    {
+      "unit_number": 2,
+      "title": "Vapor Compression Refrigeration System",
+      "hours": null,
+      "topics": [
+        "Simple vapor compression cycle \u2013 representation on P-H and T-S diagrams",
+        "multistage systems",
+        "subcooling and superheating",
+        "components \u2013 compressor, condenser, evaporator, expansion devices"
+      ],
+      "raw_text": "09 Hrs. Simple vapor compression cycle \u2013 representation on P-H and T-S diagrams; multistage systems; subcooling and superheating; components \u2013 compressor, condenser, evaporator, expansion devices."
+    },
+    {
+      "unit_number": 3,
+      "title": "Absorption and Other Refrigeration Systems",
+      "hours": null,
+      "topics": [
+        "Vapor absorption system \u2013 ammonia-water and Li-Br systems",
+        "comparison with VCR system",
+        "steam jet refrigeration",
+        "thermoelectric and vortex tube refrigeration"
+      ],
+      "raw_text": "9 Hrs. Vapor absorption system \u2013 ammonia-water and Li-Br systems; comparison with VCR system; steam jet refrigeration; thermoelectric and vortex tube refrigeration."
+    },
+    {
+      "unit_number": 4,
+      "title": "Psychrometry and Air Conditioning Processes",
+      "hours": null,
+      "topics": [
+        "Properties of moist air",
+        "psychrometric chart",
+        "sensible and latent heat processes",
+        "cooling and heating load calculations",
+        "effective temperature and comfort air conditioning"
+      ],
+      "raw_text": "9 Hrs. Properties of moist air; psychrometric chart; sensible and latent heat processes; cooling and heating load calculations; effective temperature and comfort air conditioning."
+    },
+    {
+      "unit_number": 5,
+      "title": "Air Conditioning Systems and Applications",
+      "hours": null,
+      "topics": [
+        "Classification of air conditioning systems",
+        "duct design",
+        "cooling towers",
+        "air distribution systems",
+        "applications \u2013 industrial, automotive, and residential air conditioning"
+      ],
+      "raw_text": "9 Hrs. Classification of air conditioning systems; duct design; cooling towers; air distribution systems; applications \u2013 industrial, automotive, and residential air conditioning."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

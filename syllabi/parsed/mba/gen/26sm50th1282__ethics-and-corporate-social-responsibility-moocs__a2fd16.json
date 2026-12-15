@@ -1,0 +1,66 @@
+{
+  "course_slug": "ethics-and-corporate-social-responsibility-moocs",
+  "course_code": "26SM50TH1282",
+  "course_name": "Ethics and Corporate Social Responsibility (MOOCs)",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Project Performance Domains overview, Stakeholder performance domain (mapping, engagement What is",
+      "hours": null,
+      "topics": [
+        "Business Ethics",
+        "Why Business ethics is important",
+        "Business Ethics in different Organizational contexts",
+        "Globalization: key context for business ethics",
+        "Sustainability: A goal for business ethics"
+      ],
+      "raw_text": "Business Ethics, Why Business ethics is important, Business Ethics in different Organizational contexts, Globalization: key context for business ethics, Sustainability: A goal for business ethics"
+    },
+    {
+      "unit_number": 2,
+      "title": "Framing Business Ethics- CSR, stakeholders and Citizenship Module1: What is Corporation, Corporate",
+      "hours": null,
+      "topics": [
+        "Social Responsibility",
+        "Stakeholder theory of firm",
+        "Corporate accountability- the firm as a political actor",
+        "Corporate citizenship"
+      ],
+      "raw_text": "Social Responsibility, Stakeholder theory of firm, Corporate accountability- the firm as a political actor, Corporate citizenship"
+    },
+    {
+      "unit_number": 3,
+      "title": "Ethical theories, Normative ethical theories and descriptive ethical theories, Western Modernist ethical",
+      "hours": null,
+      "topics": [
+        "theories",
+        "Alternative perspectives on ethical theories",
+        "Models of ethical decision-making",
+        "Individual and situational influences on decision making"
+      ],
+      "raw_text": "theories, Alternative perspectives on ethical theories, Models of ethical decision-making, Individual and situational influences on decision making"
+    },
+    {
+      "unit_number": 4,
+      "title": "Tools and Techniques of Business Ethics Management, Role of various agencies in ensuring ethics in",
+      "hours": null,
+      "topics": [
+        "corporation, what is business ethics management",
+        "role of various agencies in ensuring ethics in corporation",
+        "setting standards of ethical behaviour",
+        "managing stakeholder relations",
+        "assessing ethical performance",
+        "Organizing for Business Ethics management"
+      ],
+      "raw_text": "corporation, what is business ethics management; role of various agencies in ensuring ethics in corporation, setting standards of ethical behaviour, managing stakeholder relations, assessing ethical performance, Organizing for Business Ethics management"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

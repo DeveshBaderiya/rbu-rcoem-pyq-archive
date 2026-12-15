@@ -1,0 +1,46 @@
+{
+  "course_slug": "environmental-science",
+  "course_code": "25HS01TP0301",
+  "course_name": "Environmental Science",
+  "source_file": "RBU_ECS_2025_26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Sustainability & Digital Transformation",
+      "hours": null,
+      "topics": [
+        "Sustainability Engineering: Introduction to the five pillars of sustainability and the 17 UN Sustainable Development Goals (SDGs)",
+        "Climate Change & Big Data: The role of data analytics in predicting climate patterns and tracking carbon footprints",
+        "Ozone layer depletion",
+        "Global warming and Air pollution",
+        "Environment-Related Legislation: Digital compliance",
+        "Carbon Credits",
+        "Carbon sink",
+        "carbon taxes",
+        "and international agreements like the Paris Accord in the context of IT industries"
+      ],
+      "raw_text": "Sustainability Engineering: Introduction to the five pillars of sustainability and the 17 UN Sustainable Development Goals (SDGs). Climate Change & Big Data: The role of data analytics in predicting climate patterns and tracking carbon footprints, Ozone layer depletion, Global warming and Air pollution. Environment-Related Legislation: Digital compliance, Carbon Credits, Carbon sink, carbon taxes, and international agreements like the Paris Accord in the context of IT industries."
+    },
+    {
+      "unit_number": 2,
+      "title": "Green Computing & Circular Economy",
+      "hours": null,
+      "topics": [
+        "Green IT Infrastructure: Energy-efficient data centers",
+        "green networking",
+        "and \"Sustainable AI\" (reducing the carbon cost of training large models)",
+        "E-Waste & Circularity: Life cycle assessment (LCA) of hardware",
+        "\"Right to Repair\" movement, waste management, recycling and circular economy",
+        "Emerging Threats: Environmental impact of mining materials for high-tech devices (Nano- materials & Micro-plastics)"
+      ],
+      "raw_text": "Green IT Infrastructure: Energy-efficient data centers, green networking, and \"Sustainable AI\" (reducing the carbon cost of training large models). E-Waste & Circularity: Life cycle assessment (LCA) of hardware; \"Right to Repair\" movement, waste management, recycling and circular economy. Emerging Threats: Environmental impact of mining materials for high-tech devices (Nano- materials & Micro-plastics)."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

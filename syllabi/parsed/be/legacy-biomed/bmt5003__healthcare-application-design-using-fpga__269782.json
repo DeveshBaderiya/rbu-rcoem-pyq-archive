@@ -1,0 +1,75 @@
+{
+  "course_slug": "healthcare-application-design-using-fpga",
+  "course_code": "BMT5003",
+  "course_name": "Healthcare application design using FPGA",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Verilog HDL Language Fundamentals and FPGA design flow: Overview of Ve",
+      "hours": 10,
+      "topics": [
+        "Verilog HDL Language Fundamentals and FPGA design flow: Overview of Verilog HDL",
+        "FPGA architecture and resources",
+        "FPGA Design flow",
+        "Design methodologies",
+        "Case studies: Case studies on Modelling",
+        "Simulation and Synthesis of Combinational and Sequential circuits",
+        "Building blocks in FPGA"
+      ],
+      "raw_text": "Verilog HDL Language Fundamentals and FPGA design flow: Overview of Verilog HDL, FPGA architecture and resources, FPGA Design flow, Design methodologies. Case studies: Case studies on Modelling, Simulation and Synthesis of Combinational and Sequential circuits, Building blocks in FPGA"
+    },
+    {
+      "unit_number": 2,
+      "title": "Overview of Back end Processes: Logic partitioning",
+      "hours": 8,
+      "topics": [
+        "Overview of Back end Processes: Logic partitioning",
+        "floor planning",
+        "and placement",
+        "routing",
+        "high level synthesis",
+        "Role of FPGAs in Healthcare applications",
+        "Diagnostic techniques using FPGA, Real time data analysis using FPGAs"
+      ],
+      "raw_text": "Overview of Back end Processes: Logic partitioning, floor planning, and placement, routing, high level synthesis. Role of FPGAs in Healthcare applications. Diagnostic techniques using FPGA, Real time data analysis using FPGAs."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to soft-core processor and its implementation on FPGA",
+      "hours": 7,
+      "topics": [
+        "Introduction to soft-core processor and its implementation on FPGA",
+        "Introduction to IP Cores and its implementation in FPGA",
+        "Introduction to SOC design",
+        "Introduction to soft core based SOC design with FPGA",
+        "Need for accelerators",
+        "Hardware acceleration techniques",
+        "Hardware software co-design techniques"
+      ],
+      "raw_text": "Introduction to soft-core processor and its implementation on FPGA. Introduction to IP Cores and its implementation in FPGA. Introduction to SOC design. Introduction to soft core based SOC design with FPGA. Need for accelerators, Hardware acceleration techniques, Hardware software co-design techniques."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Healthcare Solutions from Diagnostics to Clinical in f",
+      "hours": 10,
+      "topics": [
+        "Introduction to Healthcare Solutions from Diagnostics to Clinical in following healthcare application areas with FPGA: Medical Imaging with Ultrasound",
+        "Medical Imaging with CT Scanners and MRI Machines",
+        "Multi- parameter Patient Monitors & ECGs",
+        "Robot-assisted surgery",
+        "and Other Medical Equipment",
+        "Introduction to build healthcare systems with the highest level of safety",
+        "security and reliability with FPGA"
+      ],
+      "raw_text": "Introduction to Healthcare Solutions from Diagnostics to Clinical in following healthcare application areas with FPGA: Medical Imaging with Ultrasound, Medical Imaging with CT Scanners and MRI Machines, Multi- parameter Patient Monitors & ECGs, Robot-assisted surgery, and Other Medical Equipment. Introduction to build healthcare systems with the highest level of safety, security and reliability with FPGA."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

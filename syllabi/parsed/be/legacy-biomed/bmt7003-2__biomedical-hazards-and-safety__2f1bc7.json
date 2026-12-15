@@ -1,0 +1,110 @@
+{
+  "course_slug": "biomedical-hazards-and-safety",
+  "course_code": "BMT7003-2",
+  "course_name": "Biomedical Hazards and Safety",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Biomedical Hazards & Risk Concepts Definition of hazar",
+      "hours": 5,
+      "topics": [
+        "Introduction to Biomedical Hazards & Risk Concepts Definition of hazard",
+        "risk",
+        "safety",
+        "Types of hazards",
+        "Risk assessment and hazard identification",
+        "Exposure limits",
+        "Material Safety Data Sheets",
+        "Personal Protective Equipment (PPE)",
+        "Safety policies and hospital safety culture"
+      ],
+      "raw_text": "Introduction to Biomedical Hazards & Risk Concepts Definition of hazard, risk, safety, Types of hazards, Risk assessment and hazard identification, Exposure limits, Material Safety Data Sheets, Personal Protective Equipment (PPE), Safety policies and hospital safety culture"
+    },
+    {
+      "unit_number": 2,
+      "title": "Hazardous Materials in Healthcare Hazardous substances and classificat",
+      "hours": 6,
+      "topics": [
+        "Hazardous Materials in Healthcare Hazardous substances and classification",
+        "OSHA Hazard Communication Standards",
+        "DOT hazardous material regulations",
+        "Medical gas systems (oxygen, nitrous oxide safety)",
+        "Handling of chemicals and pharmaceuticals",
+        "Hazardous waste operations and emergency response",
+        "Respiratory protection systems"
+      ],
+      "raw_text": "Hazardous Materials in Healthcare Hazardous substances and classification, OSHA Hazard Communication Standards, DOT hazardous material regulations, Medical gas systems (oxygen, nitrous oxide safety), Handling of chemicals and pharmaceuticals, Hazardous waste operations and emergency response, Respiratory protection systems"
+    },
+    {
+      "unit_number": 3,
+      "title": "Biomedical Waste Management Types and sources of biomedical waste",
+      "hours": 6,
+      "topics": [
+        "Biomedical Waste Management Types and sources of biomedical waste",
+        "Classification (infectious, sharps, radioactive, chemical) ,Hazards of biomedical waste ,Waste minimization techniques",
+        "Segregation",
+        "labeling",
+        "and color coding",
+        "Collection",
+        "storage",
+        "and transportation ,Treatment methods",
+        "Disposal regulations (Biomedical Waste Rules)"
+      ],
+      "raw_text": "Biomedical Waste Management Types and sources of biomedical waste , Classification (infectious, sharps, radioactive, chemical) ,Hazards of biomedical waste ,Waste minimization techniques , Segregation, labeling, and color coding , Collection, storage, and transportation ,Treatment methods:, Disposal regulations (Biomedical Waste Rules)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Infection Control and Patient Safety Chain of infection and transmissi",
+      "hours": 6,
+      "topics": [
+        "Infection Control and Patient Safety Chain of infection and transmission modes",
+        "Hospital-acquired infections (HAIs)",
+        "Sterilization",
+        "disinfection",
+        "antiseptics",
+        "Bloodborne pathogens (HIV, HBV)",
+        "Tuberculosis and airborne infections",
+        "Immunization protocols for healthcare workers",
+        "Patient safety"
+      ],
+      "raw_text": "Infection Control and Patient Safety Chain of infection and transmission modes, Hospital-acquired infections (HAIs), Sterilization, disinfection, antiseptics, Bloodborne pathogens (HIV, HBV), Tuberculosis and airborne infections, Immunization protocols for healthcare workers, Patient safety"
+    },
+    {
+      "unit_number": 5,
+      "title": "Healthcare Hazard Control & Safety Management Hazard control hierarchy",
+      "hours": 6,
+      "topics": [
+        "Healthcare Hazard Control & Safety Management Hazard control hierarchy (elimination \u2192 PPE)",
+        "Safety management systems",
+        "Accident causation theories",
+        "Human factors engineering",
+        "Accident investigation and reporting",
+        "Safety training and awareness programs",
+        "Workers\u2019 compensation and legal aspects"
+      ],
+      "raw_text": "Healthcare Hazard Control & Safety Management Hazard control hierarchy (elimination \u2192 PPE), Safety management systems, Accident causation theories, Human factors engineering, Accident investigation and reporting, Safety training and awareness programs, Workers\u2019 compensation and legal aspects"
+    },
+    {
+      "unit_number": 6,
+      "title": "Facility and Electrical Safety in Hospitals Hospital facility safety p",
+      "hours": 6,
+      "topics": [
+        "Facility and Electrical Safety in Hospitals Hospital facility safety planning",
+        "Fire safety and emergency evacuation",
+        "Electrical safety: Medical equipment safety standards (IEC 60601)",
+        "Ventilation and air quality control",
+        "Radiation safety (X-ray, CT, nuclear medicine)",
+        "Mechanical safety and equipment handling"
+      ],
+      "raw_text": "Facility and Electrical Safety in Hospitals Hospital facility safety planning, Fire safety and emergency evacuation, Electrical safety: Medical equipment safety standards (IEC 60601), Ventilation and air quality control, Radiation safety (X-ray, CT, nuclear medicine), Mechanical safety and equipment handling."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

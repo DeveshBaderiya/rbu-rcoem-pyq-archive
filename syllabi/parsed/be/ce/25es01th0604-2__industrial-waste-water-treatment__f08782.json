@@ -1,0 +1,72 @@
+{
+  "course_slug": "industrial-waste-water-treatment",
+  "course_code": "25ES01TH0604-2",
+  "course_name": "Industrial Waste Water Treatment",
+  "source_file": "RBU-B.Tech-CIVIL-INFRA-3-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Necessity and importance of industrial waste water treatment, Generation of Industrial",
+      "hours": null,
+      "topics": [
+        "wastewater,characteristics of industrial waste water and its variation",
+        "sampling and analysis of wastewater,statistical analysis of data",
+        "standards for wastewater disposal",
+        "Environmental impacts due to discharge ofwastewateronstreams,landandseweragesystem"
+      ],
+      "raw_text": "wastewater,characteristics of industrial waste water and its variation, sampling and analysis of wastewater,statistical analysis of data, standards for wastewater disposal, Environmental impacts due to discharge ofwastewateronstreams,landandseweragesystem."
+    },
+    {
+      "unit_number": 2,
+      "title": "Basic concept of Reuse, Recycling and Resource recovery; Volume and strength reduction",
+      "hours": null,
+      "topics": [
+        "Construction",
+        "working",
+        "design parameters and design of Equalization",
+        "and Neutralization and floatation"
+      ],
+      "raw_text": "Construction, working, design parameters and design of Equalization, and Neutralization and floatation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Treatment flow sheet of wastewater from various industries viz. Pulp and paper, tanning",
+      "hours": null,
+      "topics": [
+        "Sugar",
+        "Dairy,Cement,Fertilizers,MetalFinishing,textile,Etc.Jointtreatment ofindustrialwaste"
+      ],
+      "raw_text": "Sugar, Dairy,Cement,Fertilizers,MetalFinishing,textile,Etc.Jointtreatment ofindustrialwaste."
+    },
+    {
+      "unit_number": 4,
+      "title": "Types of biological processes used in treatment of wastewater. Construction, working and",
+      "hours": null,
+      "topics": [
+        "design parameters of Stabilization pond",
+        "aerated lagoon",
+        "oxidation ditch",
+        "biological de- nitrification processes",
+        "membrane biological reactors",
+        "Anaerobic treatment of industrialwastewater"
+      ],
+      "raw_text": "design parameters of Stabilization pond, aerated lagoon, oxidation ditch, biological de- nitrification processes, membrane biological reactors. Anaerobic treatment of industrialwastewater."
+    },
+    {
+      "unit_number": 5,
+      "title": "Industrial waste survey; Stream sanitation, stream sampling, Stream survey; Principles and",
+      "hours": null,
+      "topics": [
+        "techniquesfor Industrialpollutionpreventionandcontrol"
+      ],
+      "raw_text": "techniquesfor Industrialpollutionpreventionandcontrol."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

@@ -1,0 +1,77 @@
+{
+  "course_slug": "stress-analysis",
+  "course_code": "24ESPSE04TP0606-3",
+  "course_name": "Stress Analysis",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Stress and Strain Analysis",
+      "hours": null,
+      "topics": [
+        "Concepts of stress and strain",
+        "stress-strain relations",
+        "transformation of stress and strain",
+        "principal stresses and maximum shear stresses",
+        "Mohr\u2019s circle for stress and strain"
+      ],
+      "raw_text": "09 Hrs. Concepts of stress and strain; stress-strain relations; transformation of stress and strain; principal stresses and maximum shear stresses; Mohr\u2019s circle for stress and strain."
+    },
+    {
+      "unit_number": 2,
+      "title": "Analysis of Stress and Strain in 2D",
+      "hours": null,
+      "topics": [
+        "Plane stress and plane strain problems",
+        "compatibility conditions",
+        "Airy\u2019s stress function",
+        "use of stress function in Cartesian coordinates for beams and plates"
+      ],
+      "raw_text": "09 Hrs. Plane stress and plane strain problems; compatibility conditions; Airy\u2019s stress function; use of stress function in Cartesian coordinates for beams and plates."
+    },
+    {
+      "unit_number": 3,
+      "title": "3D Stress and Strain and Torsion",
+      "hours": null,
+      "topics": [
+        "Stress tensor and strain tensor in three dimensions",
+        "equilibrium equations",
+        "general torsion theory for prismatic members of non-circular sections"
+      ],
+      "raw_text": "9 Hrs. Stress tensor and strain tensor in three dimensions; equilibrium equations; general torsion theory for prismatic members of non-circular sections."
+    },
+    {
+      "unit_number": 4,
+      "title": "Energy Methods",
+      "hours": null,
+      "topics": [
+        "Strain energy",
+        "Castigliano\u2019s theorems",
+        "virtual work principles",
+        "application to deflection and redundancy problems"
+      ],
+      "raw_text": "9 Hrs. Strain energy; Castigliano\u2019s theorems; virtual work principles; application to deflection and redundancy problems."
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced Topics in Stress Analysis",
+      "hours": null,
+      "topics": [
+        "Thick cylinders",
+        "rotating disks",
+        "curved beams",
+        "contact stresses",
+        "introduction to photoelasticity and experimental stress analysis techniques",
+        "Teaching and Evaluation Scheme Session: 2024-25 124 of 151"
+      ],
+      "raw_text": "9 Hrs. Thick cylinders; rotating disks; curved beams; contact stresses; introduction to photoelasticity and experimental stress analysis techniques. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 124 of 151"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

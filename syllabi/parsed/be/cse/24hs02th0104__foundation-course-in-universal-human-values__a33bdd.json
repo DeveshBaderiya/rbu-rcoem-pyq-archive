@@ -1,0 +1,53 @@
+{
+  "course_slug": "foundation-course-in-universal-human-values",
+  "course_code": "24HS02TH0104",
+  "course_name": "Foundation course in Universal Human Values",
+  "source_file": "RBU-CSE-AIDS-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Aspirations and concerns Need for Value Education: Guidelines and cont",
+      "hours": null,
+      "topics": [
+        "Aspirations and concerns Need for Value Education: Guidelines and content of value education",
+        "Exploring our aspirations and concerns: Knowing yourself",
+        "Basic human aspirations Need for a holistic perspective",
+        "Role of UHV",
+        "Self-Management: harmony in human being"
+      ],
+      "raw_text": "Aspirations and concerns Need for Value Education: Guidelines and content of value education. Exploring our aspirations and concerns: Knowing yourself, Basic human aspirations Need for a holistic perspective, Role of UHV; Self-Management: harmony in human being"
+    },
+    {
+      "unit_number": 2,
+      "title": "Health Harmony of the Self and Body, Mental and physical health",
+      "hours": null,
+      "topics": [
+        "Health Harmony of the Self and Body, Mental and physical health",
+        "Health for family, friends and society"
+      ],
+      "raw_text": "Health Harmony of the Self and Body, Mental and physical health; Health for family, friends and society."
+    },
+    {
+      "unit_number": 3,
+      "title": "Relationships and Society Harmony in relationships",
+      "hours": null,
+      "topics": [
+        "Relationships and Society Harmony in relationships",
+        "Foundational values: Trust",
+        "Respect",
+        "Reverence for excellence",
+        "Gratitude and love",
+        "harmony in society",
+        "harmony with nature"
+      ],
+      "raw_text": "Relationships and Society Harmony in relationships, Foundational values: Trust, Respect, Reverence for excellence, Gratitude and love; harmony in society; harmony with nature."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

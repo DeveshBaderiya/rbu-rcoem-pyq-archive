@@ -1,0 +1,90 @@
+{
+  "course_slug": "data-privacy",
+  "course_code": "26ES03TH0706-2",
+  "course_name": "Data Privacy",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Privacy Fundamentals",
+      "hours": null,
+      "topics": [
+        "Introduction to data privacy and its significance in digital, AI, and robotics ecosystems",
+        "Core concepts of privacy, confidentiality, and data ownership",
+        "Personal data vs sensitive data classification",
+        "Fundamental privacy principles including consent",
+        "transparency",
+        "purpose limitation",
+        "and data minimization",
+        "Understanding privacy risks in data collection and processing"
+      ],
+      "raw_text": "08 Hrs. Introduction to data privacy and its significance in digital, AI, and robotics ecosystems. Core concepts of privacy, confidentiality, and data ownership. Personal data vs sensitive data classification. Fundamental privacy principles including consent, transparency, purpose limitation, and data minimization. Understanding privacy risks in data collection and processing."
+    },
+    {
+      "unit_number": 2,
+      "title": "Security Mechanisms",
+      "hours": null,
+      "topics": [
+        "Foundations of cybersecurity and information security principles",
+        "Cryptography basics including symmetric and asymmetric encryption",
+        "Encryption models for data at rest and data in transit",
+        "Authentication methods such as passwords, biometrics, and multi-factor authentication",
+        "Access control models including role-based and permission-based systems"
+      ],
+      "raw_text": "08 Hrs. Foundations of cybersecurity and information security principles. Cryptography basics including symmetric and asymmetric encryption. Encryption models for data at rest and data in transit. Authentication methods such as passwords, biometrics, and multi-factor authentication. Access control models including role-based and permission-based systems."
+    },
+    {
+      "unit_number": 3,
+      "title": "Privacy-Preserving Technologies",
+      "hours": null,
+      "topics": [
+        "Techniques for protecting user identity and sensitive information",
+        "Anonymization and de-identification methods",
+        "Pseudonymization for privacy enhancement",
+        "Differential privacy concepts for secure analytics",
+        "Secure data sharing mechanisms and controlled access frameworks",
+        "Introduction to privacy-preserving Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27 machine learning",
+        "Federated learning basics for decentralized AI training",
+        "Applications of privacy technologies in AI systems",
+        "IoT networks",
+        "and robotics data environments"
+      ],
+      "raw_text": "08 Hrs. Techniques for protecting user identity and sensitive information. Anonymization and de-identification methods. Pseudonymization for privacy enhancement. Differential privacy concepts for secure analytics. Secure data sharing mechanisms and controlled access frameworks. Introduction to privacy-preserving Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 machine learning. Federated learning basics for decentralized AI training. Applications of privacy technologies in AI systems, IoT networks, and robotics data environments."
+    },
+    {
+      "unit_number": 4,
+      "title": "Legal and Governance Frameworks",
+      "hours": null,
+      "topics": [
+        "Introduction to global and national privacy regulations",
+        "GDPR concepts including rights, obligations, and compliance principles",
+        "Overview of Indian data protection regulations and digital governance",
+        "Compliance requirements for organizations handling personal data",
+        "Governance models for privacy and cybersecurity management"
+      ],
+      "raw_text": "08 Hrs. Introduction to global and national privacy regulations. GDPR concepts including rights, obligations, and compliance principles. Overview of Indian data protection regulations and digital governance. Compliance requirements for organizations handling personal data. Governance models for privacy and cybersecurity management."
+    },
+    {
+      "unit_number": 5,
+      "title": "Secure AI and Robotics Systems",
+      "hours": null,
+      "topics": [
+        "Cybersecurity challenges in robotics and autonomous systems",
+        "Privacy issues in IoT-enabled devices and sensor networks",
+        "Adversarial threats to AI models and intelligent machines",
+        "Secure deployment strategies for AI and robotic systems",
+        "Safety, resilience, and trustworthiness in real-world deployments",
+        "Case studies on privacy breaches and security incidents"
+      ],
+      "raw_text": "08 Hrs. Cybersecurity challenges in robotics and autonomous systems. Privacy issues in IoT-enabled devices and sensor networks. Adversarial threats to AI models and intelligent machines. Secure deployment strategies for AI and robotic systems. Safety, resilience, and trustworthiness in real-world deployments. Case studies on privacy breaches and security incidents."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

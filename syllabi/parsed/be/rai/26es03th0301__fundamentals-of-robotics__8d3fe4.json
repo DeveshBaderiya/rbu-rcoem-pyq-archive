@@ -1,0 +1,132 @@
+{
+  "course_slug": "fundamentals-of-robotics",
+  "course_code": "26ES03TH0301",
+  "course_name": "Fundamentals of Robotics",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION",
+      "hours": null,
+      "topics": [
+        "Definitions",
+        "history of robotics",
+        "benefit of robot",
+        "need of robot",
+        "laws of robotics",
+        "robot anatomy",
+        "types of robot",
+        "coordinate system",
+        "work envelope",
+        "robot specifications",
+        "robot parts and their functions",
+        "wrist and orientation"
+      ],
+      "raw_text": "07 Hrs. Definitions, history of robotics, benefit of robot, need of robot, laws of robotics, robot anatomy, types of robot, coordinate system, work envelope, robot specifications, robot parts and their functions, wrist and orientation."
+    },
+    {
+      "unit_number": 2,
+      "title": "SENSORS IN ROBOTICS",
+      "hours": null,
+      "topics": [
+        "Definition of sensors",
+        "requirement of sensors",
+        "characteristics of sensors",
+        "classifications of sensors",
+        "Internal Sensors: Position sensors (Potentiometers, Encoders, LVDT)",
+        "Velocity sensors (Tachometer, Hall effect sensor)",
+        "acceleration sensors",
+        "External Sensors: Tactile (Touch sensors and force sensors)",
+        "Proximity (Inductive, capacitive, ultrasonic)",
+        "Range Sensors (LiDAR and IR sensors)"
+      ],
+      "raw_text": "08 Hrs. Definition of sensors, requirement of sensors, characteristics of sensors, classifications of sensors, Internal Sensors: Position sensors (Potentiometers, Encoders, LVDT), Velocity sensors (Tachometer, Hall effect sensor), acceleration sensors, External Sensors: Tactile (Touch sensors and force sensors), Proximity (Inductive, capacitive, ultrasonic), Range Sensors (LiDAR and IR sensors)."
+    },
+    {
+      "unit_number": 3,
+      "title": "ROBOT ACTUATION AND DRIVE SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Definition",
+        "factors considered for selecting drive system",
+        "actuators",
+        "types of actuators: Electric Drives: Stepper motors",
+        "DC Servo motors",
+        "and BLDC motors",
+        "selection criteria for torque and speed",
+        "Fluid Power: Principles of Pneumatic and Hydraulic actuators",
+        "applications in industries",
+        "Comparison of pneumatic, hydraulic electrical drives",
+        "Transmission Systems: Gear transmission",
+        "Belt drives",
+        "Rollers",
+        "chains",
+        "Links",
+        "Linearto-Rotary motion conversion",
+        "Rotary-to-Linear motion conversion",
+        "Rack and Pinion drives",
+        "Lead screws",
+        "Ball Bearings"
+      ],
+      "raw_text": "08 Hrs. Definition, factors considered for selecting drive system, actuators, types of actuators: Electric Drives: Stepper motors, DC Servo motors, and BLDC motors; selection criteria for torque and speed. Fluid Power: Principles of Pneumatic and Hydraulic actuators; applications in industries. Comparison of pneumatic, hydraulic electrical drives. Transmission Systems: Gear transmission, Belt drives, Rollers, chains, Links, Linearto-Rotary motion conversion, Rotary-to-Linear motion conversion, Rack and Pinion drives, Lead screws, Ball Bearings."
+    },
+    {
+      "unit_number": 4,
+      "title": "ROBOT CONTROL AND PROGRAMMING",
+      "hours": null,
+      "topics": [
+        "Open-loop vs",
+        "Closed-loop systems",
+        "basic concepts of PID control for joint stability, Point-to-Point (PTP) vs",
+        "Continuous Path (CP) motion",
+        "methods for robot programming: Lead-through",
+        "textual",
+        "and Off-line programming defining a program",
+        "Method of defining position in space",
+        "Motion interpolation",
+        "Basic programming commands in workcell control (wait, signal and delay commands)",
+        "Branching",
+        "Robot Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27 programming languages",
+        "Structure of robot language",
+        "VAL programming"
+      ],
+      "raw_text": "07 Hrs. Open-loop vs. Closed-loop systems; basic concepts of PID control for joint stability, Point-to-Point (PTP) vs. Continuous Path (CP) motion, methods for robot programming: Lead-through, textual, and Off-line programming defining a program, Method of defining position in space, Motion interpolation, Basic programming commands in workcell control (wait, signal and delay commands), Branching, Robot Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 programming languages, Structure of robot language, VAL programming."
+    },
+    {
+      "unit_number": 5,
+      "title": "APPLICATIONS OF INDUSTRIAL ROBOT",
+      "hours": null,
+      "topics": [
+        "Manufacturing applications of robot: Material handling",
+        "Machine loading / unloading",
+        "Spray painting",
+        "Welding",
+        "Machining",
+        "Assembly",
+        "pick and place",
+        "Inspection",
+        "Non-manufacturing robotic applications: Hazardous environment",
+        "Medical",
+        "Mining",
+        "Space",
+        "Defence",
+        "Security",
+        "Domestic",
+        "Entertainment",
+        "Agriculture",
+        "Distribution and others",
+        "Future of robotics",
+        "Case Study for Robotic Applications including Robot Selection considerations for a typical industrial application"
+      ],
+      "raw_text": "06 Hrs. Manufacturing applications of robot: Material handling, Machine loading / unloading, Spray painting, Welding, Machining, Assembly, pick and place, Inspection. Non-manufacturing robotic applications: Hazardous environment, Medical, Mining, Space, Defence, Security, Domestic, Entertainment, Agriculture, Distribution and others; Future of robotics. Case Study for Robotic Applications including Robot Selection considerations for a typical industrial application."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

@@ -1,0 +1,63 @@
+{
+  "course_slug": "computer-workshop-i",
+  "course_code": "24EE01PR0104",
+  "course_name": "Computer workshop-I",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Prompt Engineering",
+      "hours": null,
+      "topics": [
+        "Lab 1: What is Prompt Engineering, and why do we care?",
+        "Lab 2: English as a new programming language"
+      ],
+      "raw_text": "\uf0b7 Lab 1: What is Prompt Engineering, and why do we care? \uf0b7 Lab 2: English as a new programming language"
+    },
+    {
+      "unit_number": 2,
+      "title": "Getting Started with Prompt Engineering",
+      "hours": null,
+      "topics": [
+        "Lab 3: Getting to know our GPT-based AI tool",
+        "Lab 4: The Naive Prompting Approach and the Persona Pattern",
+        "Lab 5: The Interview Pattern"
+      ],
+      "raw_text": "\uf0b7 Lab 3: Getting to know our GPT-based AI tool \uf0b7 Lab 4: The Naive Prompting Approach and the Persona Pattern \uf0b7 Lab 5: The Interview Pattern"
+    },
+    {
+      "unit_number": 3,
+      "title": "The Chain-of-Thought Approach",
+      "hours": null,
+      "topics": [
+        "Lab 6: The Chain-of-Thought Approach in Prompt Engineering"
+      ],
+      "raw_text": "\uf0b7 Lab 6: The Chain-of-Thought Approach in Prompt Engineering"
+    },
+    {
+      "unit_number": 4,
+      "title": "Advanced Techniques",
+      "hours": null,
+      "topics": [
+        "Lab 7: The Tree-of-Thought Approach in Prompt Engineering",
+        "Lab 8: Controlling Verbosity and the Nova System",
+        "Lab 9: Getting to Know watsonx Prompt Lab"
+      ],
+      "raw_text": "\uf0b7 Lab 7: The Tree-of-Thought Approach in Prompt Engineering \uf0b7 Lab 8: Controlling Verbosity and the Nova System \uf0b7 Lab 9: Getting to Know watsonx Prompt Lab"
+    },
+    {
+      "unit_number": 5,
+      "title": "Capstone Project",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

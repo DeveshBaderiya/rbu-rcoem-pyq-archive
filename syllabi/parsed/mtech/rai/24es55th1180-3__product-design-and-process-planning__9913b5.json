@@ -1,0 +1,107 @@
+{
+  "course_slug": "product-design-and-process-planning",
+  "course_code": "24ES55TH1180-3",
+  "course_name": "Product Design and Process Planning",
+  "source_file": "M.-Tech.Ind-Automation-Robotics-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Product Design",
+      "hours": null,
+      "topics": [
+        "Characteristics of successful product development",
+        "Design and development of products",
+        "duration and cost of product development",
+        "the challenges of product development",
+        "Development Processes and Organizations",
+        "the front-end process",
+        "adopting the generic product development process",
+        "the AMF development process",
+        "product development organizations",
+        "the AMF organization"
+      ],
+      "raw_text": "Characteristics of successful product development, Design and development of products, duration and cost of product development, the challenges of product development. Development Processes and Organizations, the front-end process, adopting the generic product development process, the AMF development process, product development organizations, the AMF organization."
+    },
+    {
+      "unit_number": 2,
+      "title": "Product Planning",
+      "hours": null,
+      "topics": [
+        "The product planning process, identifying opportunities",
+        "Evaluate and prioritize projects",
+        "allocate resources and plan timing",
+        "complete pre-project planning",
+        "reflect all the results and the process",
+        "Identifying Customer Needs: Gather raw data from customers",
+        "interpret raw data in terms of customer needs",
+        "organize the needs into a hierarchy",
+        "establish the relative importance of the needs and reflect on the results and the process"
+      ],
+      "raw_text": "The product planning process, identifying opportunities. Evaluate and prioritize projects, allocate resources and plan timing, complete pre-project planning, reflect all the results and the process. Identifying Customer Needs: Gather raw data from customers, interpret raw data in terms of customer needs, organize the needs into a hierarchy, establish the relative importance of the needs and reflect on the results and the process."
+    },
+    {
+      "unit_number": 3,
+      "title": "Concept Generation",
+      "hours": null,
+      "topics": [
+        "Product Specifications: What are specifications",
+        "when are specifications established",
+        "establishing target specifications",
+        "setting the final specifications",
+        "Concept Generation: The activity of concept generation",
+        "clarify the problem",
+        "search externally",
+        "search internally",
+        "explore systematically",
+        "reflect on the results and the process",
+        "Concept Selection, Overview of methodology, concept screening, and concept scoring"
+      ],
+      "raw_text": "Product Specifications: What are specifications, when are specifications established, establishing target specifications, setting the final specifications. Concept Generation: The activity of concept generation, clarify the problem, search externally, search internally, explore systematically, reflect on the results and the process. Concept Selection, Overview of methodology, concept screening, and concept scoring."
+    },
+    {
+      "unit_number": 4,
+      "title": "Concept Testing",
+      "hours": null,
+      "topics": [
+        "Concept Testing: Define the purpose of concept test",
+        "choose a survey population",
+        "choose a survey format",
+        "communicate the concept",
+        "measure customer response",
+        "interpret the result",
+        "reflect on the results and the process",
+        "Industrial Design: Assessing the need for industrial design",
+        "the impact of industrial design",
+        "industrial design process",
+        "managing the industrial design process and assessing the quality of industrial design"
+      ],
+      "raw_text": "Concept Testing: Define the purpose of concept test, choose a survey population, choose a survey format, communicate the concept, measure customer response, interpret the result, reflect on the results and the process. Industrial Design: Assessing the need for industrial design, the impact of industrial design, industrial design process, managing the industrial design process and assessing the quality of industrial design."
+    },
+    {
+      "unit_number": 5,
+      "title": "Design for Manufacturing and Assembly",
+      "hours": null,
+      "topics": [
+        "Design for Manufacturing: Definition",
+        "estimation of manufacturing cost",
+        "reducing the cost of components",
+        "assembly",
+        "supporting production",
+        "impact of DFM on other factors",
+        "Prototyping",
+        "Prototyping basics",
+        "principles of prototyping",
+        "technologies",
+        "planning for prototypes"
+      ],
+      "raw_text": "Design for Manufacturing: Definition, estimation of manufacturing cost, reducing the cost of components, assembly, supporting production, impact of DFM on other factors. Prototyping, Prototyping basics, principles of prototyping, technologies, planning for prototypes."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

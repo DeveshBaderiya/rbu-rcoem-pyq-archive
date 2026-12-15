@@ -1,0 +1,67 @@
+{
+  "course_slug": "advanced-concrete-structures",
+  "course_code": "25ES01TH0504",
+  "course_name": "Advanced Concrete Structures",
+  "source_file": "RBU-B.Tech-2-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Limit state of collapse in flexure: Analysis and design of doubly reinforced",
+      "hours": null,
+      "topics": [
+        "rectangular",
+        "T and L section Limit state collapse in Torsion: Concept of interaction of torsion",
+        "shear and flexure",
+        "analysis and design of rectangular sections for torsion",
+        "Limit state of serviceability: Deflection calculations for beams and one way slabs"
+      ],
+      "raw_text": "rectangular, T and L section Limit state collapse in Torsion: Concept of interaction of torsion, shear and flexure, analysis and design of rectangular sections for torsion, shear and flexure. Limit state of serviceability: Deflection calculations for beams and one way slabs."
+    },
+    {
+      "unit_number": 2,
+      "title": "Moment redistribution, analysis and design of fixed beams, propped cantilever, two",
+      "hours": null,
+      "topics": [
+        "span symmetric continuous beam"
+      ],
+      "raw_text": "span symmetric continuous beam."
+    },
+    {
+      "unit_number": 3,
+      "title": "Analysis and design of columns subjected to biaxial moments, design of long",
+      "hours": null,
+      "topics": [
+        "columns Analysis and design of portal frames (single bay single storey)",
+        "hinged or fixed at base",
+        "design of hinge and design of foundation"
+      ],
+      "raw_text": "columns Analysis and design of portal frames (single bay single storey), hinged or fixed at base, design of hinge and design of foundation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Design of isolated footings for uniaxial and biaxial bending for square, rectangular",
+      "hours": null,
+      "topics": [
+        "and circular section Design of combined footing \uf06c Rectangular footing \uf06c Strap beam footing \uf06c Trapezoidal footing \uf06c Raft footing"
+      ],
+      "raw_text": "and circular section Design of combined footing \uf06c Rectangular footing \uf06c Strap beam footing \uf06c Trapezoidal footing \uf06c Raft footing"
+    },
+    {
+      "unit_number": 5,
+      "title": "Design of RCC two way slab with various end conditions using with IS code",
+      "hours": null,
+      "topics": [
+        "coefficient",
+        "Design of RCC cantilever and counter fort retaining wall"
+      ],
+      "raw_text": "coefficient. Design of RCC cantilever and counter fort retaining wall."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

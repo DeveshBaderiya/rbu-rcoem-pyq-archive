@@ -1,0 +1,104 @@
+{
+  "course_slug": "ai-security-essentials-pe-i",
+  "course_code": "24CS03TH0506-1",
+  "course_name": "AI Security Essentials (PE-I)",
+  "source_file": "RBU-CSE-AIML-2024-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of AI and Security: Introduction to AI Systems, ML Pipelines, Data",
+      "hours": null,
+      "topics": [
+        "Preprocessing",
+        "Model Training and Deployment",
+        "The CIA Triad in AI",
+        "Confidentiality and Integrity",
+        "Taxonomy of AI Threats",
+        "Evasion Attacks",
+        "Poisoning Attacks",
+        "Inference and Extraction Attacks",
+        "Adversarial Machine Learning",
+        "Vulnerability Analysis"
+      ],
+      "raw_text": "Preprocessing, Model Training and Deployment, The CIA Triad in AI, Confidentiality and Integrity, Taxonomy of AI Threats, Evasion Attacks, Poisoning Attacks, Inference and Extraction Attacks, Adversarial Machine Learning, Vulnerability Analysis."
+    },
+    {
+      "unit_number": 2,
+      "title": "Attacks on Machine Learning Models: Evasion Attacks, Fast Gradient Sign Method",
+      "hours": null,
+      "topics": [
+        "(FGSM)",
+        "Projected Gradient Descent (PGD)",
+        "Poisoning Attacks",
+        "Training Data Manipulation",
+        "Model Inversion",
+        "Membership Inference",
+        "Reverse-Engineering Architectures",
+        "Face Recognition Flaws",
+        "Autonomous Driving Vulnerabilities",
+        "Spam Filter Bypass"
+      ],
+      "raw_text": "(FGSM), Projected Gradient Descent (PGD), Poisoning Attacks, Training Data Manipulation, Model Inversion, Membership Inference, Reverse-Engineering Architectures, Face Recognition Flaws, Autonomous Driving Vulnerabilities, Spam Filter Bypass."
+    },
+    {
+      "unit_number": 3,
+      "title": "Defensive AI and Robustness: Defensive Distillation, Robustness Optimization",
+      "hours": null,
+      "topics": [
+        "Adversarial Training",
+        "Data Augmentation",
+        "Input Sanitization",
+        "Outlier Detection",
+        "Malicious Input Filtering",
+        "Model Watermarking",
+        "IP Protection",
+        "Ownership Verification",
+        "Defensive Benchmarking"
+      ],
+      "raw_text": "Adversarial Training, Data Augmentation, Input Sanitization, Outlier Detection, Malicious Input Filtering, Model Watermarking, IP Protection, Ownership Verification, Defensive Benchmarking."
+    },
+    {
+      "unit_number": 4,
+      "title": "AI for Cybersecurity (The \"AI-Defender\"): Anomaly Detection, Network Intrusion",
+      "hours": null,
+      "topics": [
+        "Detection (IDS)",
+        "User and Entity Behavior Analytics (UEBA)",
+        "Automated Malware Analysis",
+        "Deep Learning for Malware Classification",
+        "Phishing Detection",
+        "NLP for Social Engineering",
+        "Malicious URL Identification",
+        "Security Orchestration (SOAR)",
+        "Automated Incident Response"
+      ],
+      "raw_text": "Detection (IDS), User and Entity Behavior Analytics (UEBA), Automated Malware Analysis, Deep Learning for Malware Classification, Phishing Detection, NLP for Social Engineering, Malicious URL Identification, Security Orchestration (SOAR), Automated Incident Response."
+    },
+    {
+      "unit_number": 5,
+      "title": "Ethics, Privacy, and Emerging Governance: Privacy-Preserving AI, Federated",
+      "hours": null,
+      "topics": [
+        "Learning",
+        "Differential Privacy",
+        "Explainable AI (XAI)",
+        "LIME and SHAP Methods",
+        "Verification of Security Decisions",
+        "NIST AI Risk Management Framework",
+        "EU AI Act",
+        "Generative AI Security",
+        "Prompt Injection",
+        "Data Leakage",
+        "LLM Hallucinations"
+      ],
+      "raw_text": "Learning, Differential Privacy, Explainable AI (XAI), LIME and SHAP Methods, Verification of Security Decisions, NIST AI Risk Management Framework, EU AI Act, Generative AI Security, Prompt Injection, Data Leakage, LLM Hallucinations."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260507,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

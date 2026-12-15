@@ -1,0 +1,68 @@
+{
+  "course_slug": "system-verilog-for-verification",
+  "course_code": "25EE51TP0202",
+  "course_name": "System Verilog for Verification",
+  "source_file": "Scheme-M.-Tech.-VLSI-RBU-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Verification Guidelines",
+      "hours": null,
+      "topics": [
+        "Verification Guidelines: Introduction",
+        "Verification Process",
+        "Verification Plan",
+        "Verification Methodology Manual",
+        "Basic Testbench Functionality",
+        "Directed Testing",
+        "Methodology Basics",
+        "Constrained-Random Stimulus",
+        "Functional Coverage",
+        "Testbench Components",
+        "Layered Testbench",
+        "Data Types: Built-in Data Types",
+        "Fixed-Size Arrays",
+        "Dynamic Arrays",
+        "Queues",
+        "Creating New Types with typedef",
+        "Creating User-Defined Structures",
+        "Enumerated Types",
+        "Constants"
+      ],
+      "raw_text": "Verification Guidelines: Introduction, Verification Process, Verification Plan, Verification Methodology Manual, Basic Testbench Functionality, Directed Testing, Methodology Basics, Constrained-Random Stimulus, Functional Coverage, Testbench Components, Layered Testbench, Data Types: Built-in Data Types, Fixed-Size Arrays, Dynamic Arrays, Queues, Creating New Types with typedef, Creating User-Defined Structures, Enumerated Types, Constants,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Strings",
+      "hours": null,
+      "topics": [
+        "Procedural Statements and Routines: Procedural Statements",
+        "Tasks",
+        "Functions",
+        "and Void Functions Basic Oop: Where to Define a Class",
+        "OOP Terminology",
+        "Understanding Dynamic Objects SystemVerilog Assertions: Types of Assertions and examples Threads and Inter-process Communication: Working with Threads",
+        "Inter-process Communication",
+        "Events",
+        "Semaphores",
+        "Mailboxes",
+        "Building a Testbench with Threads and IPC Functional Coverage: Coverage Types",
+        "Functional Coverage Strategies",
+        "Simple Functional Coverage Example",
+        "Coverage Options",
+        "Parameterized Cover Groups",
+        "Analyzing Coverage Data",
+        "Measuring Coverage Statistics during Simulation Introduction to Perl \u2013 Learning perl",
+        "how can it be used for automation"
+      ],
+      "raw_text": "Procedural Statements and Routines: Procedural Statements, Tasks, Functions, and Void Functions Basic Oop: Where to Define a Class, OOP Terminology, Understanding Dynamic Objects SystemVerilog Assertions: Types of Assertions and examples Threads and Inter-process Communication: Working with Threads, Inter-process Communication, Events, Semaphores, Mailboxes, Building a Testbench with Threads and IPC Functional Coverage: Coverage Types, Functional Coverage Strategies, Simple Functional Coverage Example, Coverage Options, Parameterized Cover Groups, Analyzing Coverage Data, Measuring Coverage Statistics during Simulation Introduction to Perl \u2013 Learning perl, how can it be used for automation"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "VLSI Design",
+  "dept_slug": "vlsi"
+}

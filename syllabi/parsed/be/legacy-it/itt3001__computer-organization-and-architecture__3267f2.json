@@ -1,0 +1,112 @@
+{
+  "course_slug": "computer-organization-and-architecture",
+  "course_code": "ITT3001",
+  "course_name": "Computer Organization and Architecture",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Data Representation and Arithmetic",
+      "hours": null,
+      "topics": [
+        "Number representation",
+        "Addition of positive numbers",
+        "Logic design of fast adders",
+        "Addition & subtraction",
+        "Arithmetic & branching conditions",
+        "Multiplication of positive numbers",
+        "Signed operand multiplication",
+        "Fast multiplication",
+        "Integer division",
+        "Floating point numbers & operations",
+        "IEEE standard"
+      ],
+      "raw_text": "Number representation, Addition of positive numbers, Logic design of fast adders, Addition & subtraction, Arithmetic & branching conditions, Multiplication of positive numbers, Signed operand multiplication, Fast multiplication, Integer division, Floating point numbers & operations, IEEE standard"
+    },
+    {
+      "unit_number": 2,
+      "title": "Basic Structure of Computer Hardware & Software",
+      "hours": null,
+      "topics": [
+        "CPU, Memory, Input-Output Subsystems, Control unit",
+        "Instruction set architecture of a CPU",
+        "Registers",
+        "Instruction execution cycle",
+        "addressing modes",
+        "instruction set"
+      ],
+      "raw_text": "CPU, Memory, Input-Output Subsystems, Control unit. Instruction set architecture of a CPU, Registers, Instruction execution cycle, addressing modes, instruction set"
+    },
+    {
+      "unit_number": 2,
+      "title": "Memory System Design",
+      "hours": null,
+      "topics": [
+        "Semiconductor RAM memories",
+        "Memory system considerations",
+        "Semiconductor ROM memories",
+        "Multiple-module memories and interleaving",
+        "Cache memories",
+        "mapping functions",
+        "replacement algorithms"
+      ],
+      "raw_text": "Semiconductor RAM memories, Memory system considerations, Semiconductor ROM memories, Multiple-module memories and interleaving, Cache memories, mapping functions, replacement algorithms"
+    },
+    {
+      "unit_number": 4,
+      "title": "Processing Unit",
+      "hours": null,
+      "topics": [
+        "Fundamental concepts",
+        "bus architecture",
+        "execution of complete instruction",
+        "hardwired control",
+        "micro programmed control",
+        "microinstruction format",
+        "microinstruction sequencing"
+      ],
+      "raw_text": "Fundamental concepts, bus architecture, execution of complete instruction, hardwired control, micro programmed control, microinstruction format, microinstruction sequencing"
+    },
+    {
+      "unit_number": 5,
+      "title": "I/O Interfacing",
+      "hours": null,
+      "topics": [
+        "Input-output organization",
+        "I/O mapped I/O and memory mapped I/O",
+        "Direct Memory Access",
+        "interrupts and interrupts handling mechanisms",
+        "device identification",
+        "vectored interrupts",
+        "interrupt nesting",
+        "I/O interfaces",
+        "synchronous vs. asynchronous data transfer",
+        "I/O channels",
+        "USB"
+      ],
+      "raw_text": "Input-output organization, I/O mapped I/O and memory mapped I/O, Direct Memory Access, interrupts and interrupts handling mechanisms, device identification, vectored interrupts, interrupt nesting, I/O interfaces, synchronous vs. asynchronous data transfer, I/O channels, USB"
+    },
+    {
+      "unit_number": 6,
+      "title": "Pipelining",
+      "hours": null,
+      "topics": [
+        "Basic concepts",
+        "delayed branch",
+        "branch prediction",
+        "data dependency",
+        "multiple execution units",
+        "performance considerations",
+        "basic concepts in parallel processing and classification of parallel architectures"
+      ],
+      "raw_text": "Basic concepts, delayed branch, branch prediction, data dependency, multiple execution units, performance considerations, basic concepts in parallel processing and classification of parallel architectures"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

@@ -1,0 +1,102 @@
+{
+  "course_slug": "spreadsheet",
+  "course_code": "24SM01PR0302",
+  "course_name": "Spreadsheet",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Spreadsheets",
+      "hours": null,
+      "topics": [
+        "Interface overview: Ribbon, sheets, rows, columns, cells",
+        "Data entry and formatting basics",
+        "Basic arithmetic operations"
+      ],
+      "raw_text": "\u2022 Interface overview: Ribbon, sheets, rows, columns, cells \u2022 Data entry and formatting basics \u2022 Basic arithmetic operations"
+    },
+    {
+      "unit_number": 2,
+      "title": "Cell Referencing and Basic Functions",
+      "hours": null,
+      "topics": [
+        "Types of cell referencing: Relative, Absolute, Mixed",
+        "Basic formulas: SUM, AVERAGE, MIN, MAX, COUNT"
+      ],
+      "raw_text": "\u2022 Types of cell referencing: Relative, Absolute, Mixed \u2022 Basic formulas: SUM, AVERAGE, MIN, MAX, COUNT"
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Formatting and Presentation",
+      "hours": null,
+      "topics": [
+        "Cell formatting: Number, text, date, currency, custom formats",
+        "Conditional formatting",
+        "Merging cells, text alignment, wrap text"
+      ],
+      "raw_text": "\u2022 Cell formatting: Number, text, date, currency, custom formats \u2022 Conditional formatting \u2022 Merging cells, text alignment, wrap text"
+    },
+    {
+      "unit_number": 4,
+      "title": "Working with Charts and Graphs",
+      "hours": null,
+      "topics": [
+        "Types of charts: Column, Bar, Pie, Line",
+        "Inserting and customizing charts"
+      ],
+      "raw_text": "\u2022 Types of charts: Column, Bar, Pie, Line \u2022 Inserting and customizing charts"
+    },
+    {
+      "unit_number": 5,
+      "title": "Sorting, Filtering, and Data Validation",
+      "hours": null,
+      "topics": [
+        "Sorting data (single and multi-level)",
+        "AutoFilter and advanced filters",
+        "Data validation: Drop-down lists"
+      ],
+      "raw_text": "\u2022 Sorting data (single and multi-level) \u2022 AutoFilter and advanced filters \u2022 Data validation: Drop-down lists"
+    },
+    {
+      "unit_number": 6,
+      "title": "Intermediate Functions and Logical Operations",
+      "hours": null,
+      "topics": [
+        "Logical functions: IF, AND, OR, NOT",
+        "Lookup functions: VLOOKUP, HLOOKUP",
+        "Text functions: LEFT, RIGHT, MID, CONCATENATE, TEXTJOIN"
+      ],
+      "raw_text": "\u2022 Logical functions: IF, AND, OR, NOT \u2022 Lookup functions: VLOOKUP, HLOOKUP \u2022 Text functions: LEFT, RIGHT, MID, CONCATENATE, TEXTJOIN"
+    },
+    {
+      "unit_number": 7,
+      "title": "PivotTables and Pivot Charts",
+      "hours": null,
+      "topics": [
+        "Introduction to PivotTables",
+        "Creating PivotTables and analysing data",
+        "Using filters, slicers, and grouping",
+        "Creating Pivot Charts"
+      ],
+      "raw_text": "\u2022 Introduction to PivotTables \u2022 Creating PivotTables and analysing data \u2022 Using filters, slicers, and grouping \u2022 Creating Pivot Charts"
+    },
+    {
+      "unit_number": 8,
+      "title": "Data Analysis and What-If Tools",
+      "hours": null,
+      "topics": [
+        "Goal Seek and Scenario Manager",
+        "Data Tables (One-Variable and Two-Variable)",
+        "Basic use of Solver (optional/advanced)"
+      ],
+      "raw_text": "\u2022 Goal Seek and Scenario Manager \u2022 Data Tables (One-Variable and Two-Variable) \u2022 Basic use of Solver (optional/advanced)"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,51 @@
+{
+  "course_slug": "digital-image-processing-lab",
+  "course_code": "CSP423-3",
+  "course_name": "Digital Image Processing Lab",
+  "source_file": "RCOEM-Non-NEP-2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Experiments designed to simulate the following tasks",
+      "hours": null,
+      "topics": [
+        "Experiments designed to simulate the following tasks"
+      ],
+      "raw_text": "Experiments designed to simulate the following tasks: \u2022"
+    },
+    {
+      "unit_number": 2,
+      "title": "Mathematical Operations on Images",
+      "hours": null,
+      "topics": [
+        "Image Enhancement with Spatial Filters"
+      ],
+      "raw_text": "\u2022 Image Enhancement with Spatial Filters \u2022"
+    },
+    {
+      "unit_number": 3,
+      "title": "Image Enhancement with Frequency Filters",
+      "hours": null,
+      "topics": [
+        "Morphological Operations on Image"
+      ],
+      "raw_text": "\u2022 Morphological Operations on Image \u2022"
+    },
+    {
+      "unit_number": 4,
+      "title": "Edge Detection and Linking",
+      "hours": null,
+      "topics": [
+        "Image Segmentation"
+      ],
+      "raw_text": "\u2022 Image Segmentation \u2022"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

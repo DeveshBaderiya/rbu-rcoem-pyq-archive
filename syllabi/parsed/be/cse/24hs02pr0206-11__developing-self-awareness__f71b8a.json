@@ -1,0 +1,26 @@
+{
+  "course_slug": "developing-self-awareness",
+  "course_code": "24HS02PR0206-11",
+  "course_name": "Developing Self-awareness",
+  "source_file": "RBU-CSE-AIML-2024-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical 1",
+      "hours": null,
+      "topics": [
+        "Practical 1: The Power of Handwriting (Handwriting is Brainwriting) Practical 2: Know yourself through handwriting Practical 3: The Role of Signature in your life Practical 4: Graphotherapy to enhance yourself in all ways Practical 5: Neurolinguistic Programming",
+        "S.M.A.R.T Goal Practical 6: Effective Communication Model",
+        "Rapport Building and Anchor Practical 7: Brain Directives & Linguistic Presuppositions Practical 8: Neurobics"
+      ],
+      "raw_text": "Practical 1: The Power of Handwriting (Handwriting is Brainwriting) Practical 2: Know yourself through handwriting Practical 3: The Role of Signature in your life Practical 4: Graphotherapy to enhance yourself in all ways Practical 5: Neurolinguistic Programming , S.M.A.R.T Goal Practical 6: Effective Communication Model, Rapport Building and Anchor Practical 7: Brain Directives & Linguistic Presuppositions Practical 8: Neurobics"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260507,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,74 @@
+{
+  "course_slug": "fundamentals-of-blockchain-lab",
+  "course_code": "24CS08PR0403",
+  "course_name": "Fundamentals of Blockchain Lab",
+  "source_file": "RBU-CSE-CS-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Cryptocurrency Wallet Setup and Usage",
+      "hours": null,
+      "topics": [
+        "Setting up Metamask",
+        "Creating and Managing Accounts",
+        "Funding Wallets using Faucets",
+        "Performing Cryptocurrency Transactions",
+        "Exploring Different Wallet Types (Desktop, Mobile, Browser)"
+      ],
+      "raw_text": "Setting up Metamask, Creating and Managing Accounts, Funding Wallets using Faucets, Performing Cryptocurrency Transactions, Exploring Different Wallet Types (Desktop, Mobile, Browser)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Smart Contract Development with Solidity",
+      "hours": null,
+      "topics": [
+        "Introduction to Remix IDE",
+        "Writing Basic Smart Contracts",
+        "Compiling and Deploying Contracts on Test Networks (Ropsten, Rinkeby, Goerli)",
+        "Interacting with Deployed Contracts"
+      ],
+      "raw_text": "Introduction to Remix IDE, Writing Basic Smart Contracts, Compiling and Deploying Contracts on Test Networks (Ropsten, Rinkeby, Goerli), Interacting with Deployed Contracts."
+    },
+    {
+      "unit_number": 3,
+      "title": "Blockchain Network Interaction",
+      "hours": null,
+      "topics": [
+        "Interacting with Ethereum Network using Command-Line Tools (geth, web3.js)",
+        "Analyzing Blockchain Data using Block Explorers (Etherscan)",
+        "Using APIs to Retrieve Blockchain Information"
+      ],
+      "raw_text": "Interacting with Ethereum Network using Command-Line Tools (geth, web3.js), Analyzing Blockchain Data using Block Explorers (Etherscan), Using APIs to Retrieve Blockchain Information."
+    },
+    {
+      "unit_number": 4,
+      "title": "Blockchain Data Analysis and Exploration",
+      "hours": null,
+      "topics": [
+        "Analyzing Transaction Data",
+        "Exploring Block Structure and Content",
+        "Understanding Merkle Trees",
+        "Investigating Transaction Histories and Block Timestamps"
+      ],
+      "raw_text": "Analyzing Transaction Data, Exploring Block Structure and Content, Understanding Merkle Trees, Investigating Transaction Histories and Block Timestamps."
+    },
+    {
+      "unit_number": 5,
+      "title": "Exploring Alternative Blockchain Platforms",
+      "hours": null,
+      "topics": [
+        "Introduction to Hyperledger Fabric/Sawtooth (Basic Setup/Exploration)",
+        "Exploring other blockchain platforms (if time permits)",
+        "Comparing different Blockchain platforms and features"
+      ],
+      "raw_text": "Introduction to Hyperledger Fabric/Sawtooth (Basic Setup/Exploration), Exploring other blockchain platforms (if time permits), Comparing different Blockchain platforms and features."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

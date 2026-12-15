@@ -1,0 +1,69 @@
+{
+  "course_slug": "open-source-software-lab-ii",
+  "course_code": "25CS50PR1286",
+  "course_name": "Open Source Software Lab \u2013 II",
+  "source_file": "RBU-M-tech-2025-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Open Source Ecosystem",
+      "hours": null,
+      "topics": [
+        "Open source vs proprietary software",
+        "Licenses: GPL, MIT, Apache, Creative Commons",
+        "Finding and contributing to open-source projects"
+      ],
+      "raw_text": "\u2022 Open source vs proprietary software \u2022 Licenses: GPL, MIT, Apache, Creative Commons \u2022 Finding and contributing to open-source projects"
+    },
+    {
+      "unit_number": 2,
+      "title": "Scientific Computing Tools",
+      "hours": null,
+      "topics": [
+        "Python for research computing (NumPy, SciPy, Pandas)",
+        "R for statistical computing and visualization",
+        "Jupyter Notebooks for research documentation"
+      ],
+      "raw_text": "\u2022 Python for research computing (NumPy, SciPy, Pandas) \u2022 R for statistical computing and visualization \u2022 Jupyter Notebooks for research documentation"
+    },
+    {
+      "unit_number": 3,
+      "title": "Document Preparation and Publishing",
+      "hours": null,
+      "topics": [
+        "LaTeX for writing technical papers and theses",
+        "Bibliography management with BibTeX/Zotero",
+        "Open-source reference managers (JabRef, Mendeley)"
+      ],
+      "raw_text": "\u2022 LaTeX for writing technical papers and theses \u2022 Bibliography management with BibTeX/Zotero \u2022 Open-source reference managers (JabRef, Mendeley)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Version Control and Collaboration",
+      "hours": null,
+      "topics": [
+        "Git and GitHub for version control and collaboration",
+        "Markdown and README files for research projects"
+      ],
+      "raw_text": "\u2022 Git and GitHub for version control and collaboration \u2022 Markdown and README files for research projects"
+    },
+    {
+      "unit_number": 5,
+      "title": "Data Visualization and Analysis",
+      "hours": null,
+      "topics": [
+        "Matplotlib, Seaborn, Plotly (Python)",
+        "ggplot2, Shiny (R)",
+        "OpenRefine for data cleaning"
+      ],
+      "raw_text": "\u2022 Matplotlib, Seaborn, Plotly (Python) \u2022 ggplot2, Shiny (R) \u2022 OpenRefine for data cleaning"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

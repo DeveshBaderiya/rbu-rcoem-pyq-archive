@@ -1,0 +1,86 @@
+{
+  "course_slug": "rapid-prototyping",
+  "course_code": "24ES55PR1394-2",
+  "course_name": "Rapid Prototyping",
+  "source_file": "M.-Tech.Ind-Automation-Robotics-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Rapid Prototyping",
+      "hours": null,
+      "topics": [
+        "\ue12c Evolution of RP and need for prototyping \ue12c Classification: Additive",
+        "Subtractive",
+        "and Formative manufacturing \ue12c Advantages and limitations of RP \ue12c RP in the context of product development and Industry 4.0 \ue12c Overview of digital manufacturing and mass customization"
+      ],
+      "raw_text": "\ue12c Evolution of RP and need for prototyping \ue12c Classification: Additive, Subtractive, and Formative manufacturing \ue12c Advantages and limitations of RP \ue12c RP in the context of product development and Industry 4.0 \ue12c Overview of digital manufacturing and mass customization"
+    },
+    {
+      "unit_number": 2,
+      "title": "CAD and Data Preparation",
+      "hours": null,
+      "topics": [
+        "\ue12c Role of CAD in RP \ue12c File formats: STL",
+        "AMF",
+        "3MF \ue12c STL file generation",
+        "verification",
+        "and repair \ue12c Slicing techniques and support generation \ue12c Software tools: Cura",
+        "PrusaSlicer",
+        "Autodesk Netfabb"
+      ],
+      "raw_text": "\ue12c Role of CAD in RP \ue12c File formats: STL, AMF, 3MF \ue12c STL file generation, verification, and repair \ue12c Slicing techniques and support generation \ue12c Software tools: Cura, PrusaSlicer, Autodesk Netfabb"
+    },
+    {
+      "unit_number": 3,
+      "title": "Rapid Prototyping Processes",
+      "hours": null,
+      "topics": [
+        "\ue12c Vat photopolymerization: SLA",
+        "DLP \ue12c Material extrusion: FDM",
+        "FFF \ue12c Powder bed fusion: SLS",
+        "DMLS",
+        "EBM \ue12c Material jetting and binder jetting \ue12c Sheet lamination and hybrid systems \ue12c Process parameters and machine components"
+      ],
+      "raw_text": "\ue12c Vat photopolymerization: SLA, DLP \ue12c Material extrusion: FDM, FFF \ue12c Powder bed fusion: SLS, DMLS, EBM \ue12c Material jetting and binder jetting \ue12c Sheet lamination and hybrid systems \ue12c Process parameters and machine components"
+    },
+    {
+      "unit_number": 4,
+      "title": "Materials for Additive Manufacturing",
+      "hours": null,
+      "topics": [
+        "\ue12c Thermoplastics: PLA",
+        "ABS",
+        "PETG",
+        "Nylon \ue12c Photopolymers: Resins for SLA/DLP \ue12c Metals: Titanium",
+        "Stainless Steel",
+        "Aluminum \ue12c Ceramics",
+        "composites",
+        "and bio-materials \ue12c Material selection criteria and testing"
+      ],
+      "raw_text": "\ue12c Thermoplastics: PLA, ABS, PETG, Nylon \ue12c Photopolymers: Resins for SLA/DLP \ue12c Metals: Titanium, Stainless Steel, Aluminum \ue12c Ceramics, composites, and bio-materials \ue12c Material selection criteria and testing"
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications, Challenges, and Future Trends",
+      "hours": null,
+      "topics": [
+        "\ue12c RP in automotive",
+        "aerospace",
+        "biomedical",
+        "and consumer products \ue12c Tooling and mold making (Rapid Tooling) \ue12c Reverse engineering and 3D scanning \ue12c Surface finish",
+        "accuracy",
+        "and post-processing methods \ue12c Environmental and economic considerations \ue12c Future of RP: 4D printing",
+        "AI-integrated printing",
+        "micro-AM"
+      ],
+      "raw_text": "\ue12c RP in automotive, aerospace, biomedical, and consumer products \ue12c Tooling and mold making (Rapid Tooling) \ue12c Reverse engineering and 3D scanning \ue12c Surface finish, accuracy, and post-processing methods \ue12c Environmental and economic considerations \ue12c Future of RP: 4D printing, AI-integrated printing, micro-AM"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

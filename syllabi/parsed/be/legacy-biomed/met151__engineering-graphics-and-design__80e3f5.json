@@ -1,0 +1,76 @@
+{
+  "course_slug": "engineering-graphics-and-design",
+  "course_code": "MET151",
+  "course_name": "Engineering Graphics and Design",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Engineering Drawing",
+      "hours": null,
+      "topics": [
+        "Principles of Engineering Graphics and their significance",
+        "usage of drawing instruments",
+        "Lettering and dimensioning"
+      ],
+      "raw_text": "Principles of Engineering Graphics and their significance, usage of drawing instruments, Lettering and dimensioning."
+    },
+    {
+      "unit_number": 2,
+      "title": "Orthographic Projections",
+      "hours": null,
+      "topics": [
+        "Principles of Orthographic Projections-Conventions: Projections of Points and lines (line inclined to both planes) Projections of planes (inclined to both the planes)",
+        "Introduction to Auxiliary Planes"
+      ],
+      "raw_text": "Principles of Orthographic Projections-Conventions: Projections of Points and lines (line inclined to both planes) Projections of planes (inclined to both the planes), Introduction to Auxiliary Planes;"
+    },
+    {
+      "unit_number": 3,
+      "title": "Projections of Solids",
+      "hours": null,
+      "topics": [
+        "Inclined to both the Planes-Auxiliary Views",
+        "Draw simple annotation, dimensioning and scale",
+        "Floor plans that include: windows",
+        "doors",
+        "and fixtures such as WC",
+        "bath",
+        "sink",
+        "shower",
+        "etc"
+      ],
+      "raw_text": "Inclined to both the Planes-Auxiliary Views; Draw simple annotation, dimensioning and scale. Floor plans that include: windows, doors, and fixtures such as WC, bath, sink, shower, etc."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sections and Sectional Views of Right Angular Solids",
+      "hours": null,
+      "topics": [
+        "Prism, Cylinder, Pyramid Cone-Auxiliary Views",
+        "Development of surface of Right Regular solids- Prism, Pyramid, Cylinder and Cone",
+        "Draw the sectional orthographic views of geometrical solids",
+        "objects from industry and dwellings(foundation to slab only)"
+      ],
+      "raw_text": "Prism, Cylinder, Pyramid Cone-Auxiliary Views; Development of surface of Right Regular solids- Prism, Pyramid, Cylinder and Cone; Draw the sectional orthographic views of geometrical solids, objects from industry and dwellings(foundation to slab only)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Isometric Projections",
+      "hours": null,
+      "topics": [
+        "Principles of Isometric projection-Isometric Scale, Isometric Views, Conventions",
+        "Isometric Views of Simple Solids",
+        "Conversion of Orthographic views to Isometric Views/Projection"
+      ],
+      "raw_text": "Principles of Isometric projection-Isometric Scale, Isometric Views, Conventions; Isometric Views of Simple Solids; Conversion of Orthographic views to Isometric Views/Projection."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

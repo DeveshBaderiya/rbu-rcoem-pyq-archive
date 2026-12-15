@@ -1,0 +1,88 @@
+{
+  "course_slug": "deep-learning-ii",
+  "course_code": "ECST7005-1",
+  "course_name": "Deep Learning-II",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Advanced concepts in CNN Architectures: Batch Normalization",
+      "hours": 7,
+      "topics": [
+        "Advanced concepts in CNN Architectures: Batch Normalization",
+        "Layer Normalization",
+        "Better weight initialization methods",
+        "Transfer Learning (Fine-tuning strategies)",
+        "Training challenges (imbalance, overfitting)",
+        "3D CNNs",
+        "Deep Learning pipeline, Deployment basics"
+      ],
+      "raw_text": "Advanced concepts in CNN Architectures: Batch Normalization, Layer Normalization, Better weight initialization methods, Transfer Learning (Fine-tuning strategies), Training challenges (imbalance, overfitting), 3D CNNs. Deep Learning pipeline, Deployment basics."
+    },
+    {
+      "unit_number": 2,
+      "title": "Efficient Convolutional Neural Networks for Edge Computing- MobileNet",
+      "hours": 6,
+      "topics": [
+        "Efficient Convolutional Neural Networks for Edge Computing- MobileNet",
+        "ShuffleNet",
+        "SqueezeNet",
+        "Model compression: Pruning",
+        "Quantization",
+        "Knowledge Distillation"
+      ],
+      "raw_text": "Efficient Convolutional Neural Networks for Edge Computing- MobileNet, ShuffleNet, SqueezeNet, Model compression: Pruning, Quantization, Knowledge Distillation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Application of CNN: Object Detection: YOLO (focus on modern versions)",
+      "hours": 8,
+      "topics": [
+        "Application of CNN: Object Detection: YOLO (focus on modern versions)",
+        "RCNN family (quick evolution overview)",
+        "SSD",
+        "DETR",
+        "Face Recognition",
+        "and Image Segmentation: Semantic",
+        "Instance",
+        "Panoptic",
+        "One architecture example (Mask R-CNN or U-Net)"
+      ],
+      "raw_text": "Application of CNN: Object Detection: YOLO (focus on modern versions), RCNN family (quick evolution overview), SSD, DETR, Face Recognition, and Image Segmentation: Semantic, Instance, Panoptic, One architecture example (Mask R-CNN or U-Net)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Sequence Models \u2192 Transformers: RNN, LSTM, GRU (quick recap)",
+      "hours": 8,
+      "topics": [
+        "Sequence Models \u2192 Transformers: RNN, LSTM, GRU (quick recap)",
+        "Limitations (vanishing gradient intuition), Application of RNNs",
+        "Attention Mechanism",
+        "Transformers (core focus)",
+        "Vision Transformers (ViT)",
+        "Introduction to LLMs (conceptual)"
+      ],
+      "raw_text": "Sequence Models \u2192 Transformers: RNN, LSTM, GRU (quick recap). Limitations (vanishing gradient intuition), Application of RNNs. Attention Mechanism, Transformers (core focus), Vision Transformers (ViT), Introduction to LLMs (conceptual)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Generative & Multimodal AI: VAEs (basic idea)",
+      "hours": 7,
+      "topics": [
+        "Generative & Multimodal AI: VAEs (basic idea)",
+        "Diffusion Models (very high-level)",
+        "Image captioning",
+        "CLIP (image-text models)",
+        "Multimodal learning"
+      ],
+      "raw_text": "Generative & Multimodal AI: VAEs (basic idea), Diffusion Models (very high-level), Image captioning, CLIP (image-text models), Multimodal learning."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

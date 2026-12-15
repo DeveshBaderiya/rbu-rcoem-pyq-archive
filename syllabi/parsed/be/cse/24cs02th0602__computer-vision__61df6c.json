@@ -1,0 +1,87 @@
+{
+  "course_slug": "computer-vision",
+  "course_code": "24CS02TH0602",
+  "course_name": "Computer Vision",
+  "source_file": "RBU-CSE-AIDS-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamental Steps in Image Processing, Image representation, Components of digital",
+      "hours": null,
+      "topics": [
+        "image processing systems",
+        "Sampling and Quantization",
+        "Relationship between pixels \u2013 neighborhoods",
+        "adjacency connectivity",
+        "regions",
+        "boundaries",
+        "and distance measures",
+        "Concept of pinhole camera",
+        "camera calibration"
+      ],
+      "raw_text": "image processing systems, Sampling and Quantization, Relationship between pixels \u2013 neighborhoods, adjacency connectivity, regions, boundaries, and distance measures, Concept of pinhole camera, camera calibration"
+    },
+    {
+      "unit_number": 2,
+      "title": "Image Enhancement in the Spatial Domain: Basic Gray Level Transformations",
+      "hours": null,
+      "topics": [
+        "Transformations in 2D: translation, rotation, scaling, shearing",
+        "Histogram Equalization",
+        "Histogram Processing",
+        "Local Enhancement",
+        "Image Subtraction",
+        "Image Averaging",
+        "smoothing Spatial Filters",
+        "Sharpening Spatial Filters"
+      ],
+      "raw_text": "Transformations in 2D: translation, rotation, scaling, shearing; Histogram Equalization, Histogram Processing, Local Enhancement, Image Subtraction, Image Averaging, smoothing Spatial Filters, Sharpening Spatial Filters."
+    },
+    {
+      "unit_number": 3,
+      "title": "Color models: RGB, HSV, Grayscale, Image Segmentation: segmentation fundamentals",
+      "hours": null,
+      "topics": [
+        "edge detection (Sobel, Canny)",
+        "thresholding techniques (global, adaptive)",
+        "region-based segmentation",
+        "Feature descriptors: Feature detection and description: Line detectors (Hough Transform)",
+        "Feature matching and model fitting",
+        "RANSAC"
+      ],
+      "raw_text": "edge detection (Sobel, Canny), thresholding techniques (global, adaptive), region-based segmentation. Feature descriptors: Feature detection and description: Line detectors (Hough Transform), Feature matching and model fitting, RANSAC."
+    },
+    {
+      "unit_number": 4,
+      "title": "Motion analysis: Optical Flow, Lucas-Kanade algorithm, feature point tracking, motion",
+      "hours": null,
+      "topics": [
+        "based object detection",
+        "background subtraction",
+        "tracking using Kalman filter",
+        "classification using Adaboost algorithm",
+        "face detection"
+      ],
+      "raw_text": "based object detection, background subtraction, tracking using Kalman filter, classification using Adaboost algorithm, face detection"
+    },
+    {
+      "unit_number": 5,
+      "title": "Pattern Analysis: Image pattern analysis by K-Means/K-Medoids, Dimensionality",
+      "hours": null,
+      "topics": [
+        "Reduction: PCA, LDA, ICA",
+        "Non-parametric methods, Light at Surfaces",
+        "Phong Model",
+        "Reflectance Map"
+      ],
+      "raw_text": "Reduction: PCA, LDA, ICA; Non-parametric methods, Light at Surfaces; Phong Model; Reflectance Map"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

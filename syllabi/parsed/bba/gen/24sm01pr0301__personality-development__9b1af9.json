@@ -1,0 +1,77 @@
+{
+  "course_slug": "personality-development",
+  "course_code": "24SM01PR0301",
+  "course_name": "Personality Development",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Big 5 Personality Test, Rosenburg Self Esteem Test",
+      "hours": null,
+      "topics": [
+        "Big 5 Personality Test, Rosenburg Self Esteem Test"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Understanding your Emotional Quotient, Improving Emotional Quotient",
+      "hours": null,
+      "topics": [
+        "Understanding your Emotional Quotient, Improving Emotional Quotient"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Locus of Control and Johari Window",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "SWOT Analysis",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "SMART Goal Setting",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "Creating a Vision Board",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 7,
+      "title": "Team Building Activities",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 8,
+      "title": "Extempore",
+      "hours": null,
+      "topics": [
+        "Module 9 \u2013 Public Speaking Module 10 \u2013 Sensitivity Training & Self Introspection"
+      ],
+      "raw_text": "Module 9 \u2013 Public Speaking Module 10 \u2013 Sensitivity Training & Self Introspection Syllabus for Semester III, BBA"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

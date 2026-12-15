@@ -1,0 +1,90 @@
+{
+  "course_slug": "blockchain-and-web3-programming",
+  "course_code": "ITTH3100-1",
+  "course_name": "Blockchain and Web3 Programming",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Web3 and Blockchain Basics",
+      "hours": null,
+      "topics": [
+        "Overview of Web 3.0: Evolution from Web 2.0 to Web 3.0",
+        "Understanding the concept of Blockchain",
+        "Key differences between centralized and decentralized networks",
+        "Introduction to Ethereum: History and significance",
+        "Understanding Smart Contracts: Use cases and importance",
+        "Cryptography in Blockchain: Public-private key pairs",
+        "signing transactions"
+      ],
+      "raw_text": "Overview of Web 3.0: Evolution from Web 2.0 to Web 3.0, Understanding the concept of Blockchain, Key differences between centralized and decentralized networks, Introduction to Ethereum: History and significance, Understanding Smart Contracts: Use cases and importance, Cryptography in Blockchain: Public-private key pairs, signing transactions"
+    },
+    {
+      "unit_number": 2,
+      "title": "Ethereum Ecosystem and Solidity Programming",
+      "hours": null,
+      "topics": [
+        "Deep dive into Ethereum: Ethereum accounts",
+        "Gas",
+        "Transactions and Blocks",
+        "Introduction to Solidity: Understanding its syntax and semantics",
+        "Smart Contract Development: Writing",
+        "compiling",
+        "and deploying Solidity smart contracts",
+        "Tools for Solidity development: Remix IDE",
+        "Truffle Suite"
+      ],
+      "raw_text": "Deep dive into Ethereum: Ethereum accounts, Gas, Transactions and Blocks, Introduction to Solidity: Understanding its syntax and semantics, Smart Contract Development: Writing, compiling, and deploying Solidity smart contracts, Tools for Solidity development: Remix IDE, Truffle Suite"
+    },
+    {
+      "unit_number": 3,
+      "title": "Web3 Development and Interaction with Smart Contracts",
+      "hours": null,
+      "topics": [
+        "Setting up Web3.js: Introduction and setting up the environment",
+        "Web3.js APIs: Understanding the different functionalities and their usage",
+        "Interacting with Ethereum Blockchain using Web3.js: Creating",
+        "compiling",
+        "and deploying smart contracts",
+        "Event",
+        "and Error Handling in Web3.js"
+      ],
+      "raw_text": "Setting up Web3.js: Introduction and setting up the environment, Web3.js APIs: Understanding the different functionalities and their usage, Interacting with Ethereum Blockchain using Web3.js: Creating, compiling, and deploying smart contracts, Event, and Error Handling in Web3.js"
+    },
+    {
+      "unit_number": 4,
+      "title": "Building Decentralized Applications (DApps)",
+      "hours": null,
+      "topics": [
+        "Introduction to DApps: Understanding their structure and design principles",
+        "Creating a DApp: Frontend development to interact with smart contracts",
+        "Connecting DApps with Ethereum Wallets: Usage of MetaMask and WalletConnect",
+        "DApp testing and debugging: Tools and techniques"
+      ],
+      "raw_text": "Introduction to DApps: Understanding their structure and design principles, Creating a DApp: Frontend development to interact with smart contracts, Connecting DApps with Ethereum Wallets: Usage of MetaMask and WalletConnect, DApp testing and debugging: Tools and techniques"
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced Topics and Emerging Trends",
+      "hours": null,
+      "topics": [
+        "Introduction to IPFS: Understanding decentralized storage",
+        "Decentralized Finance (DeFi): Overview and its impact on traditional finance",
+        "Exploring other blockchain platforms: Binance Smart Chain",
+        "Polkadot",
+        "etc",
+        "Security in Web3: Best practices and common pitfalls",
+        "Future Trends in Web3: Layer 2 solutions",
+        "Web3 in IoT and AI"
+      ],
+      "raw_text": "Introduction to IPFS: Understanding decentralized storage, Decentralized Finance (DeFi): Overview and its impact on traditional finance, Exploring other blockchain platforms: Binance Smart Chain, Polkadot, etc., Security in Web3: Best practices and common pitfalls, Future Trends in Web3: Layer 2 solutions, Web3 in IoT and AI."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

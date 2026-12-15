@@ -60,17 +60,25 @@ def test_placeholder_detection_and_misfiled_mca_override():
 
 
 def test_config_removes_campus_lan_fallback_ip(tmp_path, monkeypatch):
+    import re
+
     from pyq_pipeline.config import PipelineConfig
 
+    monkeypatch.delenv("FTP_HOST", raising=False)
     monkeypatch.delenv("FTP_FALLBACK_HOST", raising=False)
     cfg_default = PipelineConfig(repo_root=tmp_path)
     cfg_env_empty = PipelineConfig.from_env(tmp_path)
+    assert cfg_default.ftp_host == ""
     assert cfg_default.ftp_fallback_host == ""
+    assert cfg_env_empty.ftp_host == ""
     assert cfg_env_empty.ftp_fallback_host == ""
-    assert "172.16.191.17" not in repr(cfg_default)
+    assert not re.search(r"\b(?:10\.|172\.(?:1[6-9]|2\d|3[01])\.|192\.168\.|103\.220\.)", repr(cfg_default))
 
+    monkeypatch.setenv("FTP_HOST", "ftp.example.edu")
     monkeypatch.setenv("FTP_FALLBACK_HOST", "mirror.example.edu")
     cfg_env_set = PipelineConfig(repo_root=tmp_path)
     cfg_from_env = PipelineConfig.from_env(tmp_path)
+    assert cfg_env_set.ftp_host == "ftp.example.edu"
     assert cfg_env_set.ftp_fallback_host == "mirror.example.edu"
+    assert cfg_from_env.ftp_host == "ftp.example.edu"
     assert cfg_from_env.ftp_fallback_host == "mirror.example.edu"

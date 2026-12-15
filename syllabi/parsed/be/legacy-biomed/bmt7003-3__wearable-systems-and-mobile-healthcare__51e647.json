@@ -1,0 +1,84 @@
+{
+  "course_slug": "wearable-systems-and-mobile-healthcare",
+  "course_code": "BMT7003-3",
+  "course_name": "Wearable Systems and Mobile Healthcare",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Wearable Systems and mHealth: Overview of wearable tec",
+      "hours": 8,
+      "topics": [
+        "Introduction to Wearable Systems and mHealth: Overview of wearable technology",
+        "Overview of wearable technology",
+        "Components of wearable systems",
+        "Architecture of wearable devices",
+        "Types of wearable devices (smartwatches, fitness bands, smart clothing)",
+        "Applications in healthcare",
+        "fitness",
+        "and rehabilitation"
+      ],
+      "raw_text": "Introduction to Wearable Systems and mHealth: Overview of wearable technology, Overview of wearable technology, Components of wearable systems, Architecture of wearable devices, Types of wearable devices (smartwatches, fitness bands, smart clothing), Applications in healthcare, fitness, and rehabilitation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Sensors and Data Acquisition: Types of sensors: physiological",
+      "hours": 10,
+      "topics": [
+        "Sensors and Data Acquisition: Types of sensors: physiological",
+        "biochemical",
+        "motion sensors",
+        "Biosensors: ECG",
+        "EEG",
+        "EMG",
+        "temperature",
+        "glucose monitoring",
+        "Signal acquisition and conditioning",
+        "Data sampling and preprocessing",
+        "Power management in wearable devices",
+        "Integration with smartphones and IoT platforms"
+      ],
+      "raw_text": "Sensors and Data Acquisition: Types of sensors: physiological, biochemical, motion sensors, Biosensors: ECG, EEG, EMG, temperature, glucose monitoring, Signal acquisition and conditioning, Data sampling and preprocessing, Power management in wearable devices, Integration with smartphones and IoT platforms."
+    },
+    {
+      "unit_number": 3,
+      "title": "Communication and Data Processing: Wireless communication technologies",
+      "hours": 8,
+      "topics": [
+        "Communication and Data Processing: Wireless communication technologies: Bluetooth",
+        "Zigbee",
+        "Wi-Fi",
+        "NFC",
+        "Data transmission protocols",
+        "Mobile applications for healthcare monitoring",
+        "Cloud and edge computing in mHealth",
+        "Machine learning basics for health data analysis",
+        "Real-time monitoring and alert systems"
+      ],
+      "raw_text": "Communication and Data Processing: Wireless communication technologies: Bluetooth, Zigbee, Wi-Fi, NFC, Data transmission protocols, Mobile applications for healthcare monitoring, Cloud and edge computing in mHealth, Machine learning basics for health data analysis, Real-time monitoring and alert systems."
+    },
+    {
+      "unit_number": 4,
+      "title": "Applications",
+      "hours": 9,
+      "topics": [
+        "Applications",
+        "Security",
+        "and Challenges: Remote patient monitoring systems",
+        "Chronic disease management (diabetes, cardiac care)",
+        "Telemedicine and telehealth systems",
+        "Data security and privacy issues",
+        "Regulatory standards",
+        "Ethical issues and future trends in wearable healthcare"
+      ],
+      "raw_text": "Applications, Security, and Challenges: Remote patient monitoring systems, Chronic disease management (diabetes, cardiac care), Telemedicine and telehealth systems, Data security and privacy issues, Regulatory standards, Ethical issues and future trends in wearable healthcare."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

@@ -1,0 +1,135 @@
+{
+  "course_slug": "data-visualization-using-spreadsheet",
+  "course_code": "26SM50PR1275",
+  "course_name": "Data Visualization Using Spreadsheet",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Spreadsheet Fundamentals for Data Visualization",
+      "hours": null,
+      "topics": [
+        "Understand the spreadsheet interface and workbook structure",
+        "perform data entry and worksheet organization",
+        "apply cell formatting and number formats",
+        "and create well-structured business datasets for visualization"
+      ],
+      "raw_text": "Understand the spreadsheet interface and workbook structure, perform data entry and worksheet organization, apply cell formatting and number formats, and create well-structured business datasets for visualization."
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Preparation and Management",
+      "hours": null,
+      "topics": [
+        "Prepare data for analysis by using sorting and filtering techniques",
+        "creating tables and named ranges",
+        "and applying basic formulas and functions to organize and manage business data effectively"
+      ],
+      "raw_text": "Prepare data for analysis by using sorting and filtering techniques, creating tables and named ranges, and applying basic formulas and functions to organize and manage business data effectively."
+    },
+    {
+      "unit_number": 3,
+      "title": "Creating Basic Business Charts",
+      "hours": null,
+      "topics": [
+        "Create and interpret commonly used business charts including Column",
+        "Bar",
+        "Line",
+        "Pie",
+        "Doughnut",
+        "and Area charts",
+        "and select appropriate chart types for different business scenarios"
+      ],
+      "raw_text": "Create and interpret commonly used business charts including Column, Bar, Line, Pie, Doughnut, and Area charts, and select appropriate chart types for different business scenarios."
+    },
+    {
+      "unit_number": 4,
+      "title": "Professional Chart Customization",
+      "hours": null,
+      "topics": [
+        "Customize charts by modifying titles",
+        "legends",
+        "axis labels",
+        "gridlines",
+        "data labels",
+        "chart styles",
+        "and themes",
+        "and create Combo Charts to produce professional-quality business reports and presentations"
+      ],
+      "raw_text": "Customize charts by modifying titles, legends, axis labels, gridlines, data labels, chart styles, and themes, and create Combo Charts to produce professional-quality business reports and presentations."
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced Data Visualization Techniques",
+      "hours": null,
+      "topics": [
+        "Develop advanced visualizations using Scatter",
+        "Bubble",
+        "Histogram",
+        "Waterfall",
+        "Funnel",
+        "Radar",
+        "Treemap",
+        "Map",
+        "and other advanced chart types to represent complex business data effectively"
+      ],
+      "raw_text": "Develop advanced visualizations using Scatter, Bubble, Histogram, Waterfall, Funnel, Radar, Treemap, Map, and other advanced chart types to represent complex business data effectively."
+    },
+    {
+      "unit_number": 6,
+      "title": "PivotTables and Interactive Reporting",
+      "hours": null,
+      "topics": [
+        "Generate business summaries using PivotTables and PivotCharts",
+        "and create interactive reports by incorporating Slicers and Timelines for efficient data exploration and analysis"
+      ],
+      "raw_text": "Generate business summaries using PivotTables and PivotCharts, and create interactive reports by incorporating Slicers and Timelines for efficient data exploration and analysis."
+    },
+    {
+      "unit_number": 7,
+      "title": "Dynamic Data Visualization",
+      "hours": null,
+      "topics": [
+        "Create dynamic charts using Form Controls and drop-down lists to develop interactive dashboards that enable users to visualize changing business scenarios and compare multiple data perspectives. 48"
+      ],
+      "raw_text": "Create dynamic charts using Form Controls and drop-down lists to develop interactive dashboards that enable users to visualize changing business scenarios and compare multiple data perspectives. 48"
+    },
+    {
+      "unit_number": 8,
+      "title": "Conditional Formatting and In-Cell Visualizations",
+      "hours": null,
+      "topics": [
+        "Apply Conditional Formatting techniques using Data Bars",
+        "Color Scales",
+        "Icon Sets",
+        "and formula-based rules",
+        "and create Sparklines to identify trends",
+        "patterns",
+        "and exceptions within business datasets",
+        "Module 9: Business Analysis and Forecasting Perform business analysis using Data Validation",
+        "Goal Seek",
+        "What-If Analysis",
+        "Scenario Manager",
+        "and basic forecasting tools to evaluate alternative business decisions and predict future outcomes",
+        "Module 10: Dashboard Design and Visual Storytelling Design interactive business dashboards by integrating charts",
+        "PivotCharts",
+        "Sparklines",
+        "KPIs",
+        "slicers",
+        "and conditional formatting",
+        "apply principles of visual storytelling and effective dashboard design",
+        "and implement report automation",
+        "sharing",
+        "and protection features for professional business reporting"
+      ],
+      "raw_text": "Apply Conditional Formatting techniques using Data Bars, Color Scales, Icon Sets, and formula-based rules, and create Sparklines to identify trends, patterns, and exceptions within business datasets. Module 9: Business Analysis and Forecasting Perform business analysis using Data Validation, Goal Seek, What-If Analysis, Scenario Manager, and basic forecasting tools to evaluate alternative business decisions and predict future outcomes. Module 10: Dashboard Design and Visual Storytelling Design interactive business dashboards by integrating charts, PivotCharts, Sparklines, KPIs, slicers, and conditional formatting, apply principles of visual storytelling and effective dashboard design, and implement report automation, sharing, and protection features for professional business reporting."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

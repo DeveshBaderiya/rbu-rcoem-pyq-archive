@@ -1,0 +1,90 @@
+{
+  "course_slug": "computer-networks",
+  "course_code": "26MC60TP1177",
+  "course_name": "Computer Networks",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Computer Network Basics: Introduction to Networks, LAN, MAN, WAN, PAN, Internet",
+      "hours": null,
+      "topics": [
+        "Intranet",
+        "Internetwork",
+        "Protocol Hierarchy",
+        "Design Issues for the Layers",
+        "OSI Model",
+        "TCP/IP Model",
+        "Network Devices: Hub, Switch, Router, and Access Point",
+        "Physical Layer: Transmission of Digital Media, Transmission Media, Multiplexing"
+      ],
+      "raw_text": "Intranet, Internetwork, Protocol Hierarchy, Design Issues for the Layers, OSI Model, TCP/IP Model. Network Devices: Hub, Switch, Router, and Access Point. Physical Layer: Transmission of Digital Media, Transmission Media, Multiplexing."
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Link Layer: Design Issues in Data Link Layer, Error Detection & Correction codes",
+      "hours": null,
+      "topics": [
+        "Hamming Code and CRC",
+        "Elementary data link protocols",
+        "Sliding window protocol",
+        "Multiple Access control: Channel Allocation problem",
+        "Multiple Access Protocols: Pure ALOHA, Slotted ALOHA, CSMA, CSMA/CD",
+        "Network Layer: Network Layer Design Issues",
+        "Switching Techniques: Circuit and Packet Switching",
+        "Routing Algorithms: Distance Vector routing, Link State routing",
+        "Congestion Control Algorithms: Congestion prevention policies, Load shading",
+        "Network layer Protocols: IP protocol, IPV6"
+      ],
+      "raw_text": "Hamming Code and CRC. Elementary data link protocols, Sliding window protocol, Multiple Access control: Channel Allocation problem. Multiple Access Protocols: Pure ALOHA, Slotted ALOHA, CSMA, CSMA/CD. Network Layer: Network Layer Design Issues, Switching Techniques: Circuit and Packet Switching. Routing Algorithms: Distance Vector routing, Link State routing. Congestion Control Algorithms: Congestion prevention policies, Load shading. Network layer Protocols: IP protocol, IPV6."
+    },
+    {
+      "unit_number": 3,
+      "title": "Transport Layer",
+      "hours": null,
+      "topics": [
+        "The transport service",
+        "Elements of transport protocols: Connection establishment and release",
+        "flow control and buffering",
+        "Multiplexing",
+        "The Internet Transport Protocol: TCP & UDP",
+        "Application Layer: Client Server Model, DNS, FTP, SMTP, HTTP, WWW, Multimedia"
+      ],
+      "raw_text": "The transport service, Elements of transport protocols: Connection establishment and release, flow control and buffering, Multiplexing. The Internet Transport Protocol: TCP & UDP. Application Layer: Client Server Model, DNS, FTP, SMTP, HTTP, WWW, Multimedia."
+    },
+    {
+      "unit_number": 4,
+      "title": "NETWORK ACCESS: Configure and verify VLANs (normal range) spanning multiple",
+      "hours": null,
+      "topics": [
+        "switches",
+        "Configure and verify Layer 2 discovery protocols (Cisco Discovery Protocol and LLDP)",
+        "IP CONNECTIVITY: Interpret the components of routing table",
+        "Determine how a router makes a forwarding decision by default",
+        "Configure and verify IPv4 and IPv6 static routing"
+      ],
+      "raw_text": "switches, Configure and verify Layer 2 discovery protocols (Cisco Discovery Protocol and LLDP). IP CONNECTIVITY: Interpret the components of routing table, Determine how a router makes a forwarding decision by default, Configure and verify IPv4 and IPv6 static routing."
+    },
+    {
+      "unit_number": 5,
+      "title": "IP SERVICES: Configure and verify inside source NAT using static and p",
+      "hours": null,
+      "topics": [
+        "IP SERVICES: Configure and verify inside source NAT using static and pools",
+        "Configure and verify NTP operating in a client and server mode",
+        "DHCP and DNS within the network",
+        "SNMP in network operations",
+        "Syslog features including facilities and levels",
+        "Configure and verify DHCP client and relay"
+      ],
+      "raw_text": "IP SERVICES: Configure and verify inside source NAT using static and pools, Configure and verify NTP operating in a client and server mode, DHCP and DNS within the network, SNMP in network operations, Syslog features including facilities and levels, Configure and verify DHCP client and relay."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

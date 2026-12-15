@@ -1,0 +1,76 @@
+{
+  "course_slug": "space-technology",
+  "course_code": "24ESPSE04TH0703-10",
+  "course_name": "Space Technology",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO SPACE TECHNOLOGY",
+      "hours": null,
+      "topics": [
+        "History and evolution of space exploration Applications: scientific",
+        "commercial",
+        "military Key agencies: ISRO",
+        "NASA",
+        "ESA",
+        "Roscosmos",
+        "CNSA Overview of major space missions and their outcomes"
+      ],
+      "raw_text": "09 Hrs. History and evolution of space exploration Applications: scientific, commercial, military Key agencies: ISRO, NASA, ESA, Roscosmos, CNSA Overview of major space missions and their outcomes"
+    },
+    {
+      "unit_number": 2,
+      "title": "ORBITAL MECHANICS AND LAUNCH VEHICLES",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2024-25 111 of 151 Kepler\u2019s laws of planetary motion Newton\u2019s law of gravitation and equations of motion Satellite orbits and classifications (LEO, MEO, GEO) Launch vehicles: stages",
+        "solid and liquid propulsion basics Launch trajectory and payload delivery"
+      ],
+      "raw_text": "09 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 111 of 151 Kepler\u2019s laws of planetary motion Newton\u2019s law of gravitation and equations of motion Satellite orbits and classifications (LEO, MEO, GEO) Launch vehicles: stages, solid and liquid propulsion basics Launch trajectory and payload delivery"
+    },
+    {
+      "unit_number": 3,
+      "title": "SATELLITES AND SUBSYSTEMS",
+      "hours": null,
+      "topics": [
+        "Spacecraft configuration and bus systems Power systems: solar panels",
+        "batteries Attitude control: sensors and actuators Thermal control and shielding Onboard computing and telemetry"
+      ],
+      "raw_text": "9 Hrs. Spacecraft configuration and bus systems Power systems: solar panels, batteries Attitude control: sensors and actuators Thermal control and shielding Onboard computing and telemetry"
+    },
+    {
+      "unit_number": 4,
+      "title": "SPACE PROPULSION AND COMMUNICATION",
+      "hours": null,
+      "topics": [
+        "Basics of rocket propulsion Chemical",
+        "ion",
+        "and electric propulsion systems Communication link: uplink/downlink",
+        "antennas Frequency allocation",
+        "bandwidth",
+        "modulation techniques Deep space communication challenges"
+      ],
+      "raw_text": "9 Hrs. Basics of rocket propulsion Chemical, ion, and electric propulsion systems Communication link: uplink/downlink, antennas Frequency allocation, bandwidth, modulation techniques Deep space communication challenges"
+    },
+    {
+      "unit_number": 5,
+      "title": "REMOTE SENSING, GPS, AND SPACE ENVIRONMENT",
+      "hours": null,
+      "topics": [
+        "Principles of remote sensing and sensors Imaging systems and applications (agriculture, weather, geology) Satellite navigation and GPS system Space debris",
+        "radiation belts",
+        "and shielding Emerging trends: lunar & Mars missions",
+        "private players"
+      ],
+      "raw_text": "9 Hrs. Principles of remote sensing and sensors Imaging systems and applications (agriculture, weather, geology) Satellite navigation and GPS system Space debris, radiation belts, and shielding Emerging trends: lunar & Mars missions, private players"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

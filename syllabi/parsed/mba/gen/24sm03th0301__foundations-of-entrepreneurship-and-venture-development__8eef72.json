@@ -1,0 +1,77 @@
+{
+  "course_slug": "foundations-of-entrepreneurship-and-venture-development",
+  "course_code": "24SM03TH0301",
+  "course_name": "Foundations of Entrepreneurship and Venture Development",
+  "source_file": "9-MBA_Track2__Entrepreneurship-and-Venture-Development.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Entrepreneurial Mindset: Understanding Entrepreneurship & Its",
+      "hours": null,
+      "topics": [
+        "Importance, Characteristics of Successful Entrepreneurs, Growth Mindset vs",
+        "Fixed Mindset",
+        "Risk-Taking",
+        "Resilience & Adaptability",
+        "Entrepreneurial Leadership & Decision-Making",
+        "Case Studies of Entrepreneurs Activity: Self-assessment: Do you have an entrepreneurial mindset?"
+      ],
+      "raw_text": "Importance, Characteristics of Successful Entrepreneurs, Growth Mindset vs. Fixed Mindset, Risk-Taking, Resilience & Adaptability, Entrepreneurial Leadership & Decision-Making, Case Studies of Entrepreneurs Activity: Self-assessment: Do you have an entrepreneurial mindset?"
+    },
+    {
+      "unit_number": 2,
+      "title": "Problem Identification and Customer Discovery: Identifying Market Gaps",
+      "hours": null,
+      "topics": [
+        "& Real-World Problems, Pain Points vs",
+        "Needs vs",
+        "Desires",
+        "Techniques for Validating Business Ideas",
+        "Empathy Mapping & Customer Personas Activity: Develop a Customer Persona for a chosen business idea"
+      ],
+      "raw_text": "& Real-World Problems, Pain Points vs. Needs vs. Desires, Techniques for Validating Business Ideas, Empathy Mapping & Customer Personas Activity: Develop a Customer Persona for a chosen business idea"
+    },
+    {
+      "unit_number": 3,
+      "title": "and 4: Business Model Canvas: Understanding the 9 Building Blocks of the",
+      "hours": null,
+      "topics": [
+        "Business Model Canvas",
+        "Key Partners",
+        "Key Activities",
+        "Key Resources",
+        "Revenue Streams & Cost Structure",
+        "Real-World Application of Business Model Canvas",
+        "Iterating & Validating Business Models Activity: Work in teams to create a Business Model Canvas for a startup idea"
+      ],
+      "raw_text": "Business Model Canvas, Key Partners, Key Activities, Key Resources, Revenue Streams & Cost Structure, Real-World Application of Business Model Canvas, Iterating & Validating Business Models Activity: Work in teams to create a Business Model Canvas for a startup idea"
+    },
+    {
+      "unit_number": 5,
+      "title": "Value Proposition Design: What Makes a Strong Value Proposition?",
+      "hours": null,
+      "topics": [
+        "Understanding Customer Jobs",
+        "Pains",
+        "and Gains",
+        "designing a Unique & Competitive Value Proposition",
+        "Aligning Value Proposition with Customer Needs",
+        "Testing & Refining Your Value Proposition Activity: Create a Value Proposition Canvas for a new business idea Recommended Books & Readings: 1",
+        "The Startup Owner\u2019s Manual by Steve Blank and Bob Dorf, Willey Publications 2",
+        "New Venture Creation: Kathleen R Allen, Cengage Publications 3",
+        "New Venture Creation: Jeffry A",
+        "Timmons, Stephen Spinelli, Mcgraw Hills Publications 4",
+        "Business Environment: Justin Paul, McGraw Hill Publications",
+        "Minor in Entrepreneurship and Venture Development SYLLABUS"
+      ],
+      "raw_text": "Understanding Customer Jobs, Pains, and Gains, designing a Unique & Competitive Value Proposition, Aligning Value Proposition with Customer Needs, Testing & Refining Your Value Proposition Activity: Create a Value Proposition Canvas for a new business idea Recommended Books & Readings: 1. The Startup Owner\u2019s Manual by Steve Blank and Bob Dorf, Willey Publications 2. New Venture Creation: Kathleen R Allen, Cengage Publications 3. New Venture Creation: Jeffry A. Timmons, Stephen Spinelli, Mcgraw Hills Publications 4. Business Environment: Justin Paul, McGraw Hill Publications BTech Semester IV | Minor in Entrepreneurship and Venture Development SYLLABUS"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250707,
+  "is_latest": false,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

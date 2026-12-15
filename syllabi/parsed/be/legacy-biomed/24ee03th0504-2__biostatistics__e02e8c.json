@@ -1,0 +1,79 @@
+{
+  "course_slug": "biostatistics",
+  "course_code": "24EE03TH0504-2",
+  "course_name": "Biostatistics",
+  "source_file": "RBU_Biomedical_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Descriptive Statistics and Sampling Methods",
+      "hours": null,
+      "topics": [
+        "Sources and presentation of data",
+        "methods of presentation",
+        "Sampling distribution and sampling methods",
+        "Simple random sampling",
+        "Systematic Sampling",
+        "Stratified Sampling",
+        "Cluster Sampling",
+        "Multistage Sampling"
+      ],
+      "raw_text": "Sources and presentation of data, methods of presentation, Sampling distribution and sampling methods, Simple random sampling, Systematic Sampling, Stratified Sampling, Cluster Sampling, Multistage Sampling."
+    },
+    {
+      "unit_number": 2,
+      "title": "Test of Significance",
+      "hours": null,
+      "topics": [
+        "Standard error of the mean and confidence intervals of the mean",
+        "Hypothesis Testing",
+        "Type I error",
+        "Type II error",
+        "Power of test",
+        "Z-Statistics",
+        "Student t Statistics for one sample",
+        "for two samples as well as for paired data",
+        "Chi squared test of independence",
+        "ANOVA method"
+      ],
+      "raw_text": "Standard error of the mean and confidence intervals of the mean, Hypothesis Testing, Type I error, Type II error, Power of test, Z-Statistics, Student t Statistics for one sample, for two samples as well as for paired data, Chi squared test of independence, ANOVA method."
+    },
+    {
+      "unit_number": 3,
+      "title": "Correlation and Regression Analysis",
+      "hours": null,
+      "topics": [
+        "Analysis of Bivariate data: Scatter diagram",
+        "correlation Analysis",
+        "Types of correlation",
+        "Correlation coefficient",
+        "Determination coefficient",
+        "Linear Regression",
+        "multivariate regression analyses"
+      ],
+      "raw_text": "Analysis of Bivariate data: Scatter diagram, correlation Analysis, Types of correlation, Correlation coefficient, Determination coefficient, Linear Regression, multivariate regression analyses"
+    },
+    {
+      "unit_number": 4,
+      "title": "Study of Designs",
+      "hours": null,
+      "topics": [
+        "Descriptive studies",
+        "Analytical Studies",
+        "Observational studies",
+        "Cross-sectional study",
+        "Cohort study",
+        "Case- Control Study",
+        "Experimental Studies with examples"
+      ],
+      "raw_text": "Descriptive studies, Analytical Studies, Observational studies, Cross-sectional study, Cohort study, Case- Control Study, Experimental Studies with examples."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

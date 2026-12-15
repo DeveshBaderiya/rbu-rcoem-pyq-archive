@@ -1,0 +1,103 @@
+{
+  "course_slug": "urban-infrastructure",
+  "course_code": "25ES01TH0605-1",
+  "course_name": "Urban Infrastructure",
+  "source_file": "RBU-B.Tech-CIVIL-INFRA-3-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Urban Infrastructure",
+      "hours": null,
+      "topics": [
+        "Definition and scope of urban infrastructure",
+        "Components: Transportation, water supply, sewerage, drainage, solid waste, energy",
+        "Urbanization trends in India",
+        "Institutional framework and governance (ULBs, development authorities)",
+        "Urban infrastructure challenges in developing countries"
+      ],
+      "raw_text": "\u25cf Definition and scope of urban infrastructure \u25cf Components: Transportation, water supply, sewerage, drainage, solid waste, energy \u25cf Urbanization trends in India \u25cf Institutional framework and governance (ULBs, development authorities) \u25cf Urban infrastructure challenges in developing countries"
+    },
+    {
+      "unit_number": 2,
+      "title": "Urban Planning and Infrastructure Integration",
+      "hours": null,
+      "topics": [
+        "Principles of urban planning",
+        "Land use planning and zoning",
+        "Master plans and development plans",
+        "Integration of transportation systems with urban infrastructure",
+        "Transit-Oriented Development (TOD)",
+        "Urban mobility and multimodal systems"
+      ],
+      "raw_text": "\u25cf Principles of urban planning \u25cf Land use planning and zoning \u25cf Master plans and development plans \u25cf Integration of transportation systems with urban infrastructure \u25cf Transit-Oriented Development (TOD) \u25cf Urban mobility and multimodal systems"
+    },
+    {
+      "unit_number": 3,
+      "title": "Urban Water Supply Systems",
+      "hours": null,
+      "topics": [
+        "Water demand forecasting",
+        "Sources of water supply",
+        "Urban water distribution systems",
+        "Design principles of pipelines and storage systems",
+        "Non-revenue water and leakage control",
+        "Introduction to SCADA systems in water supply"
+      ],
+      "raw_text": "\u25cf Water demand forecasting \u25cf Sources of water supply \u25cf Urban water distribution systems \u25cf Design principles of pipelines and storage systems \u25cf Non-revenue water and leakage control \u25cf Introduction to SCADA systems in water supply"
+    },
+    {
+      "unit_number": 4,
+      "title": "Urban Sewerage and Drainage",
+      "hours": null,
+      "topics": [
+        "Sewerage systems: Types and design principles",
+        "Stormwater drainage systems",
+        "Urban flooding and mitigation measures",
+        "Combined vs separate sewer systems",
+        "Wastewater treatment and reuse",
+        "Low Impact Development (LID) and Sustainable Urban Drainage Systems (SUDS)"
+      ],
+      "raw_text": "\u25cf Sewerage systems: Types and design principles \u25cf Stormwater drainage systems \u25cf Urban flooding and mitigation measures \u25cf Combined vs separate sewer systems \u25cf Wastewater treatment and reuse \u25cf Low Impact Development (LID) and Sustainable Urban Drainage Systems (SUDS)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Solid Waste Management",
+      "hours": null,
+      "topics": [
+        "Types and characteristics of municipal solid waste",
+        "Collection, segregation, transportation, and disposal",
+        "Recycling and resource recovery",
+        "Composting, biomethanation, and waste-to-energy",
+        "Rules and regulations (Solid Waste Management Rules, India)"
+      ],
+      "raw_text": "\u25cf Types and characteristics of municipal solid waste \u25cf Collection, segregation, transportation, and disposal \u25cf Recycling and resource recovery \u25cf Composting, biomethanation, and waste-to-energy \u25cf Rules and regulations (Solid Waste Management Rules, India)"
+    },
+    {
+      "unit_number": 6,
+      "title": "Smart and Sustainable Urban Infrastructure",
+      "hours": null,
+      "topics": [
+        "Smart city concepts and components",
+        "ICT applications in urban infrastructure",
+        "Green infrastructure and climate-resilient design",
+        "Energy-efficient infrastructure systems",
+        "Urban heat island effect and mitigation",
+        "Case studies of smart cities (India and global) Teaching Methods",
+        "Lectures with case studies",
+        "GIS-based demonstrations (basic exposure)",
+        "Field visits to municipal infrastructure facilities",
+        "Assignments on urban infrastructure planning Assessment Scheme (Typical NBA Pattern)",
+        "Continuous Internal Evaluation (CIE): 30 marks",
+        "End Semester Examination (ESE): 70 marks"
+      ],
+      "raw_text": "\u25cf Smart city concepts and components \u25cf ICT applications in urban infrastructure \u25cf Green infrastructure and climate-resilient design \u25cf Energy-efficient infrastructure systems \u25cf Urban heat island effect and mitigation \u25cf Case studies of smart cities (India and global) Teaching Methods \u25cf Lectures with case studies \u25cf GIS-based demonstrations (basic exposure) \u25cf Field visits to municipal infrastructure facilities \u25cf Assignments on urban infrastructure planning Assessment Scheme (Typical NBA Pattern) \u25cf Continuous Internal Evaluation (CIE): 30 marks \u25cf End Semester Examination (ESE): 70 marks"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

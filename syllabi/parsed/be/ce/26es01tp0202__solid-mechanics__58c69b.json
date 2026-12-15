@@ -1,0 +1,60 @@
+{
+  "course_slug": "solid-mechanics",
+  "course_code": "26ES01TP0202",
+  "course_name": "Solid Mechanics",
+  "source_file": "RBU-B.Tech-1-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Simple Stress & Strain",
+      "hours": 8,
+      "topics": [
+        "Stress & strain basics- Stress\u2013strain curves- Hooke\u2019s law- Elastic constants- Axial loading - Composite bars- Temperature stresses- Statically indeterminate members"
+      ],
+      "raw_text": "Stress & strain basics- Stress\u2013strain curves- Hooke\u2019s law- Elastic constants- Axial loading - Composite bars- Temperature stresses- Statically indeterminate members"
+    },
+    {
+      "unit_number": 2,
+      "title": "Principal Stress & Strain",
+      "hours": 6,
+      "topics": [
+        "Stress transformation- Principal stresses & strains- Maximum shear stress- Combined loading"
+      ],
+      "raw_text": "Stress transformation- Principal stresses & strains- Maximum shear stress- Combined loading"
+    },
+    {
+      "unit_number": 3,
+      "title": "Shear Force & Bending Moment",
+      "hours": 8,
+      "topics": [
+        "Types of loads & supports- Axial force, S.F., B.M.- SFD & BMD for point load, UDL, UVL"
+      ],
+      "raw_text": "Types of loads & supports- Axial force, S.F., B.M.- SFD & BMD for point load, UDL, UVL"
+    },
+    {
+      "unit_number": 4,
+      "title": "Bending, Shear & Torsion",
+      "hours": 8,
+      "topics": [
+        "Bending theory- Bending stress- Shear stress in beams- Torsion of circular shafts- Torsional rigidity"
+      ],
+      "raw_text": "Bending theory- Bending stress- Shear stress in beams- Torsion of circular shafts- Torsional rigidity-"
+    },
+    {
+      "unit_number": 5,
+      "title": "Slope, Deflection & Buckling",
+      "hours": 6,
+      "topics": [
+        "Slope & deflection- Double integration method- Euler\u2019s buckling theory- Effective length & end conditions"
+      ],
+      "raw_text": "Slope & deflection- Double integration method- Euler\u2019s buckling theory- Effective length & end conditions."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

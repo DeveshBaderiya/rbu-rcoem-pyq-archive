@@ -1,0 +1,51 @@
+{
+  "course_slug": "introduction-to-defense-forces-and-obstacle-training",
+  "course_code": "24HS04PR0102-2",
+  "course_name": "Introduction to Defense Forces & Obstacle Training",
+  "source_file": "RBU-Civil-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "KnotandHitchpracticesession",
+      "hours": null,
+      "topics": [
+        "KnotandHitchpracticesession"
+      ],
+      "raw_text": "\uf0b7 KnotandHitchpracticesession \uf0b7"
+    },
+    {
+      "unit_number": 2,
+      "title": "ActivitieslikeRappelling&WallClimbing",
+      "hours": null,
+      "topics": [
+        "Burmabridge&ladderbridge"
+      ],
+      "raw_text": "\uf0b7 Burmabridge&ladderbridge \uf0b7"
+    },
+    {
+      "unit_number": 3,
+      "title": "First Aid",
+      "hours": null,
+      "topics": [
+        "RifleShooting"
+      ],
+      "raw_text": "\uf0b7 RifleShooting \uf0b7"
+    },
+    {
+      "unit_number": 4,
+      "title": "Horseriding",
+      "hours": null,
+      "topics": [
+        "GroupTaskandTeambuildingactivities PatternofClasses: 2Daysand1NightCamp"
+      ],
+      "raw_text": "\uf0b7 GroupTaskandTeambuildingactivities PatternofClasses: 2Daysand1NightCamp"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

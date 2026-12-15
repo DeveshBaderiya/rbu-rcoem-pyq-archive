@@ -1,0 +1,58 @@
+{
+  "course_slug": "constitution-of-india",
+  "course_code": "HUT152",
+  "course_name": "Constitution of India",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "9. Union Executive",
+      "hours": null,
+      "topics": [
+        "Meaning of the constitution law and constitutionalism 2",
+        "Historical perspective of the Constitution of India 3",
+        "Salient features and characteristics of the Constitution of India 4",
+        "Scheme of the Fundamental Rights 5",
+        "The scheme of the Fundamental Duties and its legal status 6",
+        "The Directive Principles of State Policy\u2013 Its importance and implementation 7",
+        "Federal structure and distribution of legislative and financial powers between the Union and the States. 8",
+        "Parliamentary Form of Government in India \u2013 The constitution powers and status of the President of India. 9",
+        "Union Executive: structure",
+        "functions 10.Judiciary: Structure",
+        "role with special reference to PIL",
+        "writ petitions",
+        "strengthening of democracy"
+      ],
+      "raw_text": "1. Meaning of the constitution law and constitutionalism 2. Historical perspective of the Constitution of India 3. Salient features and characteristics of the Constitution of India 4. Scheme of the Fundamental Rights 5. The scheme of the Fundamental Duties and its legal status 6. The Directive Principles of State Policy\u2013 Its importance and implementation 7. Federal structure and distribution of legislative and financial powers between the Union and the States. 8. Parliamentary Form of Government in India \u2013 The constitution powers and status of the President of India. 9. Union Executive: structure, functions 10.Judiciary: Structure, role with special reference to PIL, writ petitions, strengthening of democracy"
+    },
+    {
+      "unit_number": 2,
+      "title": "& social justice",
+      "hours": null,
+      "topics": [
+        "11.Amendment of the Constitutional Powers and Procedure 12.Emergency Provisions: National Emergency",
+        "President Rule",
+        "Financial Emergency 13.Local Self Government \u2013 Constitutional Scheme in India 14.Provisions of civil services: Characteristics",
+        "functions",
+        "merits and demerits 15.Democratic principles in industry"
+      ],
+      "raw_text": "11.Amendment of the Constitutional Powers and Procedure 12.Emergency Provisions: National Emergency, President Rule, Financial Emergency 13.Local Self Government \u2013 Constitutional Scheme in India 14.Provisions of civil services: Characteristics, functions, merits and demerits 15.Democratic principles in industry"
+    },
+    {
+      "unit_number": 3,
+      "title": "Book",
+      "hours": null,
+      "topics": [
+        "Durga Das Basu \u201cAn Introduction to Constitution of India\u201d 22nd Edition, Lexis Nexis"
+      ],
+      "raw_text": "Durga Das Basu \u201cAn Introduction to Constitution of India\u201d 22nd Edition, Lexis Nexis | 27"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

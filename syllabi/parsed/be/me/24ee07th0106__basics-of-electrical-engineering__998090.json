@@ -1,0 +1,75 @@
+{
+  "course_slug": "basics-of-electrical-engineering",
+  "course_code": "24EE07TH0106",
+  "course_name": "Basics of Electrical Engineering",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Electrical System",
+      "hours": null,
+      "topics": [
+        "7 Hrs DC Circuits: Electrical circuit elements (R, L and C)",
+        "voltage and current sources",
+        "Kirchhoff's current and voltage laws",
+        "analysis of simple circuits with DC excitation",
+        "AC Circuits: Representation of sinusoidal wave forms, peak and RMS values",
+        "Concept of Impedance, Power, Energy",
+        "Introduction to 3-phase systems"
+      ],
+      "raw_text": "7 Hrs DC Circuits: Electrical circuit elements (R, L and C), voltage and current sources, Kirchhoff's current and voltage laws, analysis of simple circuits with DC excitation. AC Circuits: Representation of sinusoidal wave forms, peak and RMS values. Concept of Impedance, Power, Energy. Introduction to 3-phase systems"
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to power converters",
+      "hours": null,
+      "topics": [
+        "8 Hrs Basic schematic introduction to power converters",
+        "Types of Power converter",
+        "AC-DC",
+        "DC-DC",
+        "DC-AC converters",
+        "applications"
+      ],
+      "raw_text": "8 Hrs Basic schematic introduction to power converters, Types of Power converter, AC-DC, DC-DC, DC-AC converters, applications"
+    },
+    {
+      "unit_number": 3,
+      "title": "Electrical Machines",
+      "hours": null,
+      "topics": [
+        "7 Hrs Introduction to DC motors Single Phase Transformer: Construction",
+        "principle of operation",
+        "EMF Equation",
+        "Regulation and Efficiency of a Transformer",
+        "Three Phase Induction Motor: Construction and Principle of Operation",
+        "Slip and Torque",
+        "Speed Characteristics",
+        "Stepper motor: Construction, working principle and modes of operation"
+      ],
+      "raw_text": "7 Hrs Introduction to DC motors Single Phase Transformer: Construction, principle of operation, EMF Equation. Regulation and Efficiency of a Transformer. Three Phase Induction Motor: Construction and Principle of Operation, Slip and Torque, Speed Characteristics. Stepper motor: Construction, working principle and modes of operation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Electromechanical Systems",
+      "hours": null,
+      "topics": [
+        "8 Hrs Introduction to electromechanical systems: Basics of electric motors",
+        "actuators",
+        "and sensors",
+        "Design considerations for integrating electrical and mechanical components",
+        "Applications of power electronics in mechanical systems",
+        "Selection and sizing of motors for mechanical systems",
+        "Motor control techniques and applications"
+      ],
+      "raw_text": "8 Hrs Introduction to electromechanical systems: Basics of electric motors, actuators, and sensors, Design considerations for integrating electrical and mechanical components, Applications of power electronics in mechanical systems. Selection and sizing of motors for mechanical systems, Motor control techniques and applications."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

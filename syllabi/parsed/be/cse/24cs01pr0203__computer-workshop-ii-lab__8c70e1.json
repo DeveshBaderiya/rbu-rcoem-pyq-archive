@@ -1,0 +1,40 @@
+{
+  "course_slug": "computer-workshop-ii-lab",
+  "course_code": "24CS01PR0203",
+  "course_name": "Computer Workshop-II Lab",
+  "source_file": "RBU-CSE-CS-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "JavaScript",
+      "hours": null,
+      "topics": [
+        "JavaScript: Introduction to JavaScript",
+        "Syntax",
+        "Variables and Data Types",
+        "Statements",
+        "Operators",
+        "Literals",
+        "Functions",
+        "Objects-Arrays-Built-in Objects",
+        "Handling Events in JavaScript",
+        "Form creation & validation",
+        "PHP database connectivity",
+        "Introduction to ES6: Let and Const Declarations",
+        "Arrow Functions and Template Literals",
+        "Destructuring and Spread/Rest Operators",
+        "Classes and Modules",
+        "Exploring array methods",
+        "UX Programming: Figma Basics, Wireframe and Prototype, Digital Storytelling"
+      ],
+      "raw_text": "JavaScript: Introduction to JavaScript, Syntax, Variables and Data Types, Statements, Operators, Literals, Functions, Objects-Arrays-Built-in Objects, Handling Events in JavaScript, Form creation & validation, PHP database connectivity. Introduction to ES6: Let and Const Declarations, Arrow Functions and Template Literals, Destructuring and Spread/Rest Operators, Classes and Modules, Exploring array methods. UX Programming: Figma Basics, Wireframe and Prototype, Digital Storytelling"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,76 @@
+{
+  "course_slug": "big-data-web-intelligence",
+  "course_code": "ECST407-4",
+  "course_name": "Big Data Web Intelligence",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of Big Data & Distributed Systems",
+      "hours": 7,
+      "topics": [
+        "Introduction to Big Data",
+        "Distributed File Systems & Processing",
+        "Big Data Ecosystem",
+        "Apache Spark Ecosystem"
+      ],
+      "raw_text": "Introduction to Big Data, Distributed File Systems & Processing, Big Data Ecosystem, Apache Spark Ecosystem"
+    },
+    {
+      "unit_number": 2,
+      "title": "Big Data Storage, Cloud Systems & Data Engineering",
+      "hours": 7,
+      "topics": [
+        "Modern Big Data Architectures",
+        "Cloud Infrastructure for Big Data",
+        "Data Engineering & Pipelines",
+        "Big Data Analytics"
+      ],
+      "raw_text": "Modern Big Data Architectures, Cloud Infrastructure for Big Data, Data Engineering & Pipelines, Big Data Analytics"
+    },
+    {
+      "unit_number": 3,
+      "title": "Web Intelligence Foundations",
+      "hours": 7,
+      "topics": [
+        "Introduction to Web Intelligence",
+        "Web Mining",
+        "Web Data Extraction",
+        "Social Media Intelligence"
+      ],
+      "raw_text": "Introduction to Web Intelligence, Web Mining, Web Data Extraction, Social Media Intelligence"
+    },
+    {
+      "unit_number": 4,
+      "title": "Intelligent Systems for the Web",
+      "hours": 7,
+      "topics": [
+        "Recommender Systems",
+        "Search & Information Retrieval",
+        "Semantic Web & Knowledge Graphs",
+        "AI & Machine Learning for Web Data"
+      ],
+      "raw_text": "Recommender Systems, Search & Information Retrieval, Semantic Web & Knowledge Graphs, AI & Machine Learning for Web Data"
+    },
+    {
+      "unit_number": 5,
+      "title": "Visualization, Ethics & Case Studies",
+      "hours": 7,
+      "topics": [
+        "Data Visualization & Reporting",
+        "Privacy",
+        "Security & Governance",
+        "Industry Case Studies",
+        "Capstone Project (Oracle Platform)"
+      ],
+      "raw_text": "Data Visualization & Reporting, Privacy, Security & Governance, Industry Case Studies, Capstone Project (Oracle Platform)"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

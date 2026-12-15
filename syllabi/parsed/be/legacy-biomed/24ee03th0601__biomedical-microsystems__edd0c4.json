@@ -1,0 +1,104 @@
+{
+  "course_slug": "biomedical-microsystems",
+  "course_code": "24EE03TH0601",
+  "course_name": "Biomedical Microsystems",
+  "source_file": "RBU_Biomedical_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to MEMS & BioMEMS: Benefits of Miniaturization",
+      "hours": 6,
+      "topics": [
+        "Introduction to MEMS & BioMEMS: Benefits of Miniaturization",
+        "Types of MEMS: Optical MEMS",
+        "Bio- MEMS",
+        "RF- MEMS",
+        "Microfludics",
+        "Success Stories",
+        "Pressure sensor",
+        "Accelerometer",
+        "BioMEMS in healthcare"
+      ],
+      "raw_text": "Introduction to MEMS & BioMEMS: Benefits of Miniaturization, Types of MEMS: Optical MEMS, Bio- MEMS, RF- MEMS, Microfludics, Success Stories, Pressure sensor, Accelerometer, BioMEMS in healthcare"
+    },
+    {
+      "unit_number": 2,
+      "title": "Microfabrication and Micromachining: Integrated Circuit Processes",
+      "hours": 6,
+      "topics": [
+        "Microfabrication and Micromachining: Integrated Circuit Processes",
+        "Bulk Micromachining",
+        "Isotropic Etching and Anisotropic Etching",
+        "Wafer Bonding",
+        "High Aspect-Ratio Processes (LIGA)",
+        "MEMS Device fabrication using Bulk Micromachining and surface Micromachaning"
+      ],
+      "raw_text": "Microfabrication and Micromachining: Integrated Circuit Processes, Bulk Micromachining, Isotropic Etching and Anisotropic Etching, Wafer Bonding, High Aspect-Ratio Processes (LIGA), MEMS Device fabrication using Bulk Micromachining and surface Micromachaning."
+    },
+    {
+      "unit_number": 3,
+      "title": "Physical Micro sensors and actuators: Classification of physical senso",
+      "hours": 6,
+      "topics": [
+        "Physical Micro sensors and actuators: Classification of physical sensors",
+        "Integrated",
+        "Intelligent",
+        "or Smart sensors",
+        "Sensor Principles and Examples: Thermal sensors",
+        "Electrical Sensors",
+        "Mechanical Sensors Microactuators : Classification of microactuators",
+        "Electrostatic",
+        "Electromagnetic and Thermal microactuation"
+      ],
+      "raw_text": "Physical Micro sensors and actuators: Classification of physical sensors, Integrated, Intelligent, or Smart sensors, Sensor Principles and Examples: Thermal sensors, Electrical Sensors, Mechanical Sensors Microactuators : Classification of microactuators, Electrostatic, Electromagnetic and Thermal microactuation"
+    },
+    {
+      "unit_number": 4,
+      "title": "MEMS BIOSENSORS : Bio Sensing Principles and Sensing Methods",
+      "hours": 6,
+      "topics": [
+        "MEMS BIOSENSORS : Bio Sensing Principles and Sensing Methods",
+        "Biosensors Arrays and Implantable devices"
+      ],
+      "raw_text": "MEMS BIOSENSORS : Bio Sensing Principles and Sensing Methods, Biosensors Arrays and Implantable devices."
+    },
+    {
+      "unit_number": 5,
+      "title": "Microfluidics: Introduction to microfluidics Microscale Behavior of Fl",
+      "hours": 6,
+      "topics": [
+        "Microfluidics: Introduction to microfluidics Microscale Behavior of Fluids",
+        "Microfluidic Components \u2013 Microvalves",
+        "Micropumps",
+        "Micromixer",
+        "and Logic Droplet Microfluidics",
+        "Lab on chip",
+        "Soft Lithography for microfluidics device fabrication"
+      ],
+      "raw_text": "Microfluidics: Introduction to microfluidics Microscale Behavior of Fluids, Microfluidic Components \u2013 Microvalves, Micropumps, Micromixer, and Logic Droplet Microfluidics, Lab on chip, Soft Lithography for microfluidics device fabrication"
+    },
+    {
+      "unit_number": 6,
+      "title": "Applications of BioMEMS: Drug delivery",
+      "hours": 6,
+      "topics": [
+        "Applications of BioMEMS: Drug delivery",
+        "micro total analysis systems (MicroTAS) detection and measurement methods",
+        "microsystem approaches to polymerase chain reaction (PCR)",
+        "DNA sensor",
+        "MEMS based drug delivery",
+        "Biosensors- sensors for glucose",
+        "uric acid",
+        "urea and triglyceride sensor"
+      ],
+      "raw_text": "Applications of BioMEMS: Drug delivery, micro total analysis systems (MicroTAS) detection and measurement methods, microsystem approaches to polymerase chain reaction (PCR), DNA sensor, MEMS based drug delivery, Biosensors- sensors for glucose, uric acid, urea and triglyceride sensor."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

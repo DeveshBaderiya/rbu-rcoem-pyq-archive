@@ -1,0 +1,79 @@
+{
+  "course_slug": "unmanned-aerial-systems-uas",
+  "course_code": "24ESPSE04TP0704-6",
+  "course_name": "Unmanned Aerial Systems (UAS)",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Unmanned Aerial Systems",
+      "hours": null,
+      "topics": [
+        "Definition, history and evolution",
+        "classifications of UAS",
+        "fixed-wing, rotary-wing and hybrid UAVs",
+        "major components and configurations"
+      ],
+      "raw_text": "09 Hrs. Definition, history and evolution; classifications of UAS; fixed-wing, rotary-wing and hybrid UAVs; major components and configurations."
+    },
+    {
+      "unit_number": 2,
+      "title": "UAS Design and Subsystems",
+      "hours": null,
+      "topics": [
+        "Airframe design",
+        "powerplant types",
+        "onboard electronics",
+        "sensors",
+        "communication links",
+        "data links and telemetry"
+      ],
+      "raw_text": "09 Hrs. Airframe design; powerplant types; onboard electronics; sensors; communication links; data links and telemetry."
+    },
+    {
+      "unit_number": 3,
+      "title": "UAS Navigation, Guidance, and Control",
+      "hours": null,
+      "topics": [
+        "Fundamentals of navigation systems",
+        "inertial and GPS navigation",
+        "autopilot architecture",
+        "PID and adaptive control for UAVs"
+      ],
+      "raw_text": "9 Hrs. Fundamentals of navigation systems; inertial and GPS navigation; autopilot architecture; PID and adaptive control for UAVs."
+    },
+    {
+      "unit_number": 4,
+      "title": "Mission Planning and UAS Operations",
+      "hours": null,
+      "topics": [
+        "Flight planning and path optimization",
+        "mission control software",
+        "remote piloting vs. autonomous operations",
+        "integration into airspace",
+        "BVLOS"
+      ],
+      "raw_text": "9 Hrs. Flight planning and path optimization; mission control software; remote piloting vs. autonomous operations; integration into airspace; BVLOS."
+    },
+    {
+      "unit_number": 5,
+      "title": "UAS Applications, Regulations, and Safety",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2024-25 117 of 151 Civil",
+        "commercial",
+        "and defense applications",
+        "drone laws and policies (DGCA/FCC)",
+        "safety issues, cybersecurity, and future trends"
+      ],
+      "raw_text": "9 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 117 of 151 Civil, commercial, and defense applications; drone laws and policies (DGCA/FCC); safety issues, cybersecurity, and future trends."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,65 @@
+{
+  "course_slug": "managing-human-capital",
+  "course_code": "24SM01TH0603-1",
+  "course_name": "Managing Human Capital",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Leadership & Delegation Management: Types of Leadership, Values practiced by the",
+      "hours": null,
+      "topics": [
+        "great leaders",
+        "Delegation of Powers & Responsibilities",
+        "Dealing with Negative People and Use of Whip"
+      ],
+      "raw_text": "great leaders, Delegation of Powers & Responsibilities, Dealing with Negative People and Use of Whip"
+    },
+    {
+      "unit_number": 2,
+      "title": "Human Resource Practices: Selection, Compensation & Equity, Training &",
+      "hours": null,
+      "topics": [
+        "Development, Appraisal, and Problems associated in maintaining equity"
+      ],
+      "raw_text": "Development, Appraisal, and Problems associated in maintaining equity."
+    },
+    {
+      "unit_number": 3,
+      "title": "Role of HR in Family Business: Control & Collaborate; Role Confusion, Role Conflict",
+      "hours": null,
+      "topics": [
+        "Role Clarity, Handling Leadership Pipelines, Bringing Family Members on Board",
+        "Addressing Problems"
+      ],
+      "raw_text": "Role Clarity, Handling Leadership Pipelines, Bringing Family Members on Board; Addressing Problems"
+    },
+    {
+      "unit_number": 4,
+      "title": "Law of Wages: The Laws of Wages: Payment of Wages Act, Employee PF and Misc",
+      "hours": null,
+      "topics": [
+        "Provisions Act, Employee State Insurance Act"
+      ],
+      "raw_text": "Provisions Act, Employee State Insurance Act."
+    },
+    {
+      "unit_number": 5,
+      "title": "Law of Workers Social Security: The Laws of Workers Social Security: Employees",
+      "hours": null,
+      "topics": [
+        "Compensation Act",
+        "The Laws of Industrial Relations: Factories Act",
+        "Industrial Disputes Act"
+      ],
+      "raw_text": "Compensation Act, The Laws of Industrial Relations: Factories Act, Industrial Disputes Act, 1947."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

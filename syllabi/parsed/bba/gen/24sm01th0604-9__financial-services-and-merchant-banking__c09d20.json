@@ -1,0 +1,65 @@
+{
+  "course_slug": "financial-services-and-merchant-banking",
+  "course_code": "24SM01TH0604-9",
+  "course_name": "Financial Services and Merchant Banking",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Financial Services - Overview of financial services and their importance",
+      "hours": null,
+      "topics": [
+        "in the economy",
+        "Types of financial services: Banking",
+        "insurance",
+        "investment management",
+        "and more",
+        "Role of financial intermediaries and regulators in the financial services industry"
+      ],
+      "raw_text": "in the economy, Types of financial services: Banking, insurance, investment management, and more, Role of financial intermediaries and regulators in the financial services industry"
+    },
+    {
+      "unit_number": 2,
+      "title": "Marketing of Financial Services: Conceptual Framework, Distribution Pricing",
+      "hours": null,
+      "topics": [
+        "Promotion, Attracting & retaining customers"
+      ],
+      "raw_text": "Promotion, Attracting & retaining customers."
+    },
+    {
+      "unit_number": 3,
+      "title": "Financial Services Market: Concept, Constituents, Growth of financial services in India",
+      "hours": null,
+      "topics": [
+        "problems of finance services sector, Regulatory framework"
+      ],
+      "raw_text": "problems of finance services sector, Regulatory framework."
+    },
+    {
+      "unit_number": 4,
+      "title": "Merchant Banking: Introduction, nature, Role of Merchant Bankers in Economy",
+      "hours": null,
+      "topics": [
+        "Functions of merchant bankers, Code of conduct for merchant bankers"
+      ],
+      "raw_text": "Functions of merchant bankers, Code of conduct for merchant bankers."
+    },
+    {
+      "unit_number": 5,
+      "title": "Merchant Banking in India: Legal & Regulatory Framework and relevant Provisions",
+      "hours": null,
+      "topics": [
+        "SEBI guidelines for Merchant Bankers, present state of Merchant banking in India"
+      ],
+      "raw_text": "SEBI guidelines for Merchant Bankers, present state of Merchant banking in India."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

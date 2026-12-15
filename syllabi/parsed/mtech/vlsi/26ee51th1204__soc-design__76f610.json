@@ -1,0 +1,112 @@
+{
+  "course_slug": "soc-design",
+  "course_code": "26EE51TH1204",
+  "course_name": "SoC Design",
+  "source_file": "M.-Tech.-Scheme-and-Syllabus_VLSI-RBU-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "System-on-Chip Design Fundamentals",
+      "hours": 5,
+      "topics": [
+        "Introduction to System-on-Chip (SoC) design methodology",
+        "System architecture overview",
+        "Hardware/software co-design and partitioning",
+        "Programmability versus performance",
+        "Product economics and design trade-offs",
+        "Managing design complexity through IP reuse and platform-based design",
+        "Chip design considerations including area",
+        "power",
+        "performance",
+        "reliability",
+        "configurability",
+        "and design productivity"
+      ],
+      "raw_text": "Introduction to System-on-Chip (SoC) design methodology. System architecture overview. Hardware/software co-design and partitioning. Programmability versus performance. Product economics and design trade-offs. Managing design complexity through IP reuse and platform-based design. Chip design considerations including area, power, performance, reliability, configurability, and design productivity."
+    },
+    {
+      "unit_number": 2,
+      "title": "RISC-V Architecture and Processor Microarchitecture",
+      "hours": 7,
+      "topics": [
+        "Overview of the RISC-V ISA (RV32I)",
+        "Processor architecture and microarchitecture",
+        "Pipeline organization and hazard handling",
+        "Memory hierarchy in SoCs including cache memories",
+        "tightly coupled memories (TCM)",
+        "and memory management units (MMU)",
+        "Control and Status Registers (CSR)",
+        "privilege modes",
+        "exception handling",
+        "and interrupt mechanisms"
+      ],
+      "raw_text": "Overview of the RISC-V ISA (RV32I). Processor architecture and microarchitecture. Pipeline organization and hazard handling. Memory hierarchy in SoCs including cache memories, tightly coupled memories (TCM), and memory management units (MMU). Control and Status Registers (CSR), privilege modes, exception handling, and interrupt mechanisms."
+    },
+    {
+      "unit_number": 3,
+      "title": "On-Chip Communication Architectures",
+      "hours": 6,
+      "topics": [
+        "Need for standardized on-chip communication",
+        "Bus architectures, arbitration techniques, and memory-mapped communication",
+        "Advanced Microcontroller Bus Architecture (AMBA): AHB, APB, and AXI protocols",
+        "Introduction to TileLink protocol",
+        "Address decoding, bus bridging, and memory-mapped I/O"
+      ],
+      "raw_text": "Need for standardized on-chip communication. Bus architectures, arbitration techniques, and memory-mapped communication. Advanced Microcontroller Bus Architecture (AMBA): AHB, APB, and AXI protocols. Introduction to TileLink protocol. Address decoding, bus bridging, and memory-mapped I/O."
+    },
+    {
+      "unit_number": 4,
+      "title": "IP Integration and Embedded Software Development",
+      "hours": 6,
+      "topics": [
+        "Design and integration of reusable IP cores",
+        "Standard bus interfacing and peripheral integration including GPIO",
+        "Timers",
+        "UART",
+        "SPI",
+        "and I\u00b2C",
+        "Direct Memory Access (DMA) controllers and interrupt controllers",
+        "Bare-metal firmware development for FPGA-based RISC-V SoCs",
+        "Hardware-software integration and verification of embedded applications"
+      ],
+      "raw_text": "Design and integration of reusable IP cores. Standard bus interfacing and peripheral integration including GPIO, Timers, UART, SPI, and I\u00b2C. Direct Memory Access (DMA) controllers and interrupt controllers. Bare-metal firmware development for FPGA-based RISC-V SoCs. Hardware-software integration and verification of embedded applications."
+    },
+    {
+      "unit_number": 5,
+      "title": "Network-on-Chip (NoC) Architectures",
+      "hours": 6,
+      "topics": [
+        "Introduction to Network-on-Chip (NoC)",
+        "NoC architectures and topologies",
+        "Switching techniques",
+        "Routing algorithms",
+        "Flow control techniques",
+        "Router microarchitecture",
+        "Layered architecture and Network Interface Units (NIU)",
+        "Performance metrics including latency, throughput, bandwidth, and scalability"
+      ],
+      "raw_text": "Introduction to Network-on-Chip (NoC). NoC architectures and topologies. Switching techniques. Routing algorithms. Flow control techniques. Router microarchitecture. Layered architecture and Network Interface Units (NIU). Performance metrics including latency, throughput, bandwidth, and scalability."
+    },
+    {
+      "unit_number": 6,
+      "title": "Emerging SoC Architectures",
+      "hours": 5,
+      "topics": [
+        "Introduction to Multiprocessor Systems-on-Chip (MPSoCs)",
+        "Performance and flexibility considerations in MPSoC design",
+        "Heterogeneous computing architectures",
+        "Overview of AI and Machine Learning hardware accelerators in modern SoCs",
+        "Emerging trends in System-on-Chip architectures"
+      ],
+      "raw_text": "Introduction to Multiprocessor Systems-on-Chip (MPSoCs). Performance and flexibility considerations in MPSoC design. Heterogeneous computing architectures. Overview of AI and Machine Learning hardware accelerators in modern SoCs. Emerging trends in System-on-Chip architectures."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "VLSI Design",
+  "dept_slug": "vlsi"
+}

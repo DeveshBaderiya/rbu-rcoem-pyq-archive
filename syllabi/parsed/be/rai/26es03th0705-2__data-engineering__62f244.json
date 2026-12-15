@@ -1,0 +1,98 @@
+{
+  "course_slug": "data-engineering",
+  "course_code": "26ES03TH0705-2",
+  "course_name": "Data Engineering",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of Data Engineering",
+      "hours": null,
+      "topics": [
+        "Introduction to data engineering and its role in Robotics and AI systems",
+        "Data lifecycle engineering including data generation",
+        "ingestion",
+        "storage",
+        "processing",
+        "analysis",
+        "and archival",
+        "Fundamentals of pipeline architecture and components of modern data pipelines",
+        "Batch processing and streaming systems with comparative analysis",
+        "Data integration concepts for combining multiple data sources",
+        "Workflow concepts, automation basics, and reliability in engineering data movement"
+      ],
+      "raw_text": "08 Hrs. Introduction to data engineering and its role in Robotics and AI systems. Data lifecycle engineering including data generation, ingestion, storage, processing, analysis, and archival. Fundamentals of pipeline architecture and components of modern data pipelines. Batch processing and streaming systems with comparative analysis. Data integration concepts for combining multiple data sources. Workflow concepts, automation basics, and reliability in engineering data movement."
+    },
+    {
+      "unit_number": 2,
+      "title": "Modern Data Storage",
+      "hours": null,
+      "topics": [
+        "Introduction to modern data storage architectures",
+        "Data warehouses and their role in structured analytics",
+        "Data lakes for large-scale raw data storage",
+        "Lakehouse concepts integrating warehouse and lake capabilities",
+        "NoSQL systems including key-value, document, and columnar databases",
+        "Distributed file systems and scalable storage models for large data environments",
+        "Storage selection for AI and robotics applications"
+      ],
+      "raw_text": "08 Hrs. Introduction to modern data storage architectures. Data warehouses and their role in structured analytics. Data lakes for large-scale raw data storage. Lakehouse concepts integrating warehouse and lake capabilities. NoSQL systems including key-value, document, and columnar databases. Distributed file systems and scalable storage models for large data environments. Storage selection for AI and robotics applications."
+    },
+    {
+      "unit_number": 3,
+      "title": "ETL/ELT Systems",
+      "hours": null,
+      "topics": [
+        "Concepts of Extract, Transform, Load (ETL) and Extract, Load, Transform (ELT)",
+        "Data extraction methods from sensors, APIs, logs, and databases",
+        "Transformation pipelines for cleaning, enrichment, and aggregation",
+        "Workflow scheduling using automation tools",
+        "Data orchestration principles for pipeline coordination",
+        "Pipeline monitoring",
+        "validation",
+        "logging",
+        "and fault handling for reliable data engineering systems",
+        "Engineering, Teaching and Evaluation Scheme Session: 2026-27"
+      ],
+      "raw_text": "08 Hrs. Concepts of Extract, Transform, Load (ETL) and Extract, Load, Transform (ELT). Data extraction methods from sensors, APIs, logs, and databases. Transformation pipelines for cleaning, enrichment, and aggregation. Workflow scheduling using automation tools. Data orchestration principles for pipeline coordination. Pipeline monitoring, validation, logging, and fault handling for reliable data engineering systems. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27"
+    },
+    {
+      "unit_number": 4,
+      "title": "Big Data Processing",
+      "hours": null,
+      "topics": [
+        "Introduction to big data characteristics and processing requirements",
+        "Hadoop ecosystem fundamentals including HDFS and MapReduce concepts",
+        "Apache Spark basics for distributed data processing",
+        "Stream processing fundamentals for real-time applications",
+        "Kafka basics for distributed messaging and event streaming",
+        "Overview of cloud data platforms and scalable infrastructure for large-scale engineering"
+      ],
+      "raw_text": "08 Hrs. Introduction to big data characteristics and processing requirements. Hadoop ecosystem fundamentals including HDFS and MapReduce concepts. Apache Spark basics for distributed data processing. Stream processing fundamentals for real-time applications. Kafka basics for distributed messaging and event streaming. Overview of cloud data platforms and scalable infrastructure for large-scale engineering."
+    },
+    {
+      "unit_number": 5,
+      "title": "Robotics and AI Data Pipelines",
+      "hours": null,
+      "topics": [
+        "Engineering pipelines for robotics sensor streams and IoT data",
+        "Edge-to-cloud architecture for real-time intelligent systems",
+        "Autonomous system data flow and decision pipeline fundamentals",
+        "Introduction to MLOps and DataOps concepts for model and data lifecycle management",
+        "Design considerations for scalable AI pipelines",
+        "Capstone pipeline design integrating acquisition",
+        "storage",
+        "processing",
+        "and deployment for Robotics and AI applications"
+      ],
+      "raw_text": "08 Hrs. Engineering pipelines for robotics sensor streams and IoT data. Edge-to-cloud architecture for real-time intelligent systems. Autonomous system data flow and decision pipeline fundamentals. Introduction to MLOps and DataOps concepts for model and data lifecycle management. Design considerations for scalable AI pipelines. Capstone pipeline design integrating acquisition, storage, processing, and deployment for Robotics and AI applications."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

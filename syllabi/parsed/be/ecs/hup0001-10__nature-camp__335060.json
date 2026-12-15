@@ -1,0 +1,34 @@
+{
+  "course_slug": "nature-camp",
+  "course_code": "HUP0001-10",
+  "course_name": "Nature Camp",
+  "source_file": "NEP_ECS_2023_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "topics as decided by the course coordinator",
+      "hours": null,
+      "topics": [
+        "In collaboration with the Forest Department and/or a local NGO working in the field of environment conservation",
+        "this course will be conducted over 24 hours",
+        "Students will be taken to a tiger reserve in the Vidarbha region or forest fringe villages",
+        "or will work with an NGO from the Vidarbha region focused on natural resource management",
+        "The camps (for 2 days) will cover any one of the following topics as decided by the course coordinator: 1",
+        "Awareness about each element of biodiversity (camps on moths, butterflies, birds, other wildlife, etc.) 2",
+        "Environment management (water, forest, wildlife) \u2013 practices of the Forest Department in managing a tiger reserve",
+        "and other aspects of water and forest conservation. 3",
+        "Sustainable natural resource management \u2013 initiatives by rural communities and local NGOs. 4",
+        "Man-animal conflict and solutions (socio-economic and technical) \u2013 role of local communities and Forest Department. 5",
+        "Traditional practices in environment conservation \u2013 role of local communities and local NGOs"
+      ],
+      "raw_text": "In collaboration with the Forest Department and/or a local NGO working in the field of environment conservation, this course will be conducted over 24 hours. Students will be taken to a tiger reserve in the Vidarbha region or forest fringe villages, or will work with an NGO from the Vidarbha region focused on natural resource management. The camps (for 2 days) will cover any one of the following topics as decided by the course coordinator: 1. Awareness about each element of biodiversity (camps on moths, butterflies, birds, other wildlife, etc.) 2. Environment management (water, forest, wildlife) \u2013 practices of the Forest Department in managing a tiger reserve, and other aspects of water and forest conservation. 3. Sustainable natural resource management \u2013 initiatives by rural communities and local NGOs. 4. Man-animal conflict and solutions (socio-economic and technical) \u2013 role of local communities and Forest Department. 5. Traditional practices in environment conservation \u2013 role of local communities and local NGOs."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

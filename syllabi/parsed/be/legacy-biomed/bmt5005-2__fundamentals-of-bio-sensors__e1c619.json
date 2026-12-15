@@ -1,0 +1,81 @@
+{
+  "course_slug": "fundamentals-of-bio-sensors",
+  "course_code": "BMT5005-2",
+  "course_name": "Fundamentals of Bio-Sensors",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Biosensors: Definition and Historical Background Classification of Biosensors",
+      "hours": null,
+      "topics": [
+        "Electrochemical, Optical, Piezoelectric, Thermal, etc",
+        "Basic Components of Biosensors: Bioreceptor",
+        "Transducer",
+        "and Signal Processor Key Performance Parameters: Sensitivity",
+        "Selectivity",
+        "Linearity",
+        "Response Time",
+        "and Stability Applications of Biosensors in Healthcare",
+        "Environment",
+        "and Food Industry"
+      ],
+      "raw_text": "Electrochemical, Optical, Piezoelectric, Thermal, etc. Basic Components of Biosensors: Bioreceptor, Transducer, and Signal Processor Key Performance Parameters: Sensitivity, Selectivity, Linearity, Response Time, and Stability Applications of Biosensors in Healthcare, Environment, and Food Industry."
+    },
+    {
+      "unit_number": 2,
+      "title": "Bioreceptor Elements and Immobilization Techniques : Types of Bioreceptors: Enzymes, Antibodies",
+      "hours": null,
+      "topics": [
+        "Nucleic Acids",
+        "and Cells Bioreceptor-Analyte Interactions: Affinity-based and Catalytic-based Immobilization Techniques: Physical Adsorption",
+        "Covalent Bonding",
+        "Cross-linking",
+        "and Entrapment Impact of Immobilization on Biosensor Performance"
+      ],
+      "raw_text": "Nucleic Acids, and Cells Bioreceptor-Analyte Interactions: Affinity-based and Catalytic-based Immobilization Techniques: Physical Adsorption, Covalent Bonding, Cross-linking, and Entrapment Impact of Immobilization on Biosensor Performance."
+    },
+    {
+      "unit_number": 3,
+      "title": "Transduction Mechanisms in Biosensors Electrochemical Transducers: Amperometric, Potentiometric",
+      "hours": null,
+      "topics": [
+        "and Conductometric Sensors Optical Transducers: Fluorescence",
+        "Surface Plasmon Resonance (SPR)",
+        "and Fiber Optic Biosensors Piezoelectric Transducers: Quartz Crystal Microbalance (QCM) Thermal Transducers: Calorimetric Sensors Signal Processing and Output Display"
+      ],
+      "raw_text": "and Conductometric Sensors Optical Transducers: Fluorescence, Surface Plasmon Resonance (SPR), and Fiber Optic Biosensors Piezoelectric Transducers: Quartz Crystal Microbalance (QCM) Thermal Transducers: Calorimetric Sensors Signal Processing and Output Display."
+    },
+    {
+      "unit_number": 4,
+      "title": "Design and Fabrication of Biosensors: Microfabrication Techniques: Lithography, Etching, and Deposition",
+      "hours": null,
+      "topics": [
+        "MEMS/NEMS-Based Biosensors Integration of Biosensors with Microfluidics and Lab-on-a-Chip Systems Challenges in Miniaturization and Mass Production Case Studies: Real-world Biosensor Devices"
+      ],
+      "raw_text": "MEMS/NEMS-Based Biosensors Integration of Biosensors with Microfluidics and Lab-on-a-Chip Systems Challenges in Miniaturization and Mass Production Case Studies: Real-world Biosensor Devices."
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced Applications and Future Trends",
+      "hours": null,
+      "topics": [
+        "Wearable Biosensors for Continuous Monitoring",
+        "Biosensors for Heavy Metal Ion Detection",
+        "Smartphone- Integrated Biosensors and IoT Applications",
+        "Artificial Intelligence (AI) and Machine Learning in Biosensor Data Analysis",
+        "Emerging Trends: DNA Biosensors",
+        "Graphene-Based Biosensors",
+        "and Quantum Dot Sensors"
+      ],
+      "raw_text": "Wearable Biosensors for Continuous Monitoring, Biosensors for Heavy Metal Ion Detection, Smartphone- Integrated Biosensors and IoT Applications, Artificial Intelligence (AI) and Machine Learning in Biosensor Data Analysis, Emerging Trends: DNA Biosensors, Graphene-Based Biosensors, and Quantum Dot Sensors."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

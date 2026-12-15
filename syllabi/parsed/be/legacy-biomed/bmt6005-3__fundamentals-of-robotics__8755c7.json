@@ -1,0 +1,100 @@
+{
+  "course_slug": "fundamentals-of-robotics",
+  "course_code": "BMT6005-3",
+  "course_name": "Fundamentals of Robotics",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Robotics Definition and origin of robotics",
+      "hours": 5,
+      "topics": [
+        "Introduction to Robotics Definition and origin of robotics",
+        "Different types of robotics",
+        "various generations of robots",
+        "Asimov\u2019s law s of robotics",
+        "basic components of robot",
+        "robot specifications",
+        "classification of robots",
+        "human system and robotics",
+        "safety measures in robotics",
+        "Robotics market",
+        "Degrees of freedom"
+      ],
+      "raw_text": "Introduction to Robotics Definition and origin of robotics, Different types of robotics, various generations of robots, Asimov\u2019s law s of robotics, basic components of robot, robot specifications, classification of robots, human system and robotics, safety measures in robotics, Robotics market, Degrees of freedom."
+    },
+    {
+      "unit_number": 2,
+      "title": "Kinematics of Robots Coordinate Frames and Transformations",
+      "hours": 6,
+      "topics": [
+        "Kinematics of Robots Coordinate Frames and Transformations",
+        "Forward Kinematics (DH Parameters, Homogeneous Transformations) Inverse Kinematics (Analytical & Numerical Solutions) Jacobian Matrix and Differential Motion Singularities and Redundancy"
+      ],
+      "raw_text": "Kinematics of Robots Coordinate Frames and Transformations, Forward Kinematics (DH Parameters, Homogeneous Transformations) Inverse Kinematics (Analytical & Numerical Solutions) Jacobian Matrix and Differential Motion Singularities and Redundancy."
+    },
+    {
+      "unit_number": 3,
+      "title": "Robot Dynamics Newton-Euler and Lagrangian Formulation",
+      "hours": 6,
+      "topics": [
+        "Robot Dynamics Newton-Euler and Lagrangian Formulation",
+        "Equations of Motion for Robotic Systems Joint Space and Task Space Representation",
+        "Dynamic Simulation of Robot"
+      ],
+      "raw_text": "Robot Dynamics Newton-Euler and Lagrangian Formulation, Equations of Motion for Robotic Systems Joint Space and Task Space Representation, Dynamic Simulation of Robot."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sensors",
+      "hours": 6,
+      "topics": [
+        "Sensors",
+        "Actuators and Robot Control Systems Sensors - Proximity",
+        "Vision",
+        "Force/Torque",
+        "Actuators- Electric",
+        "Hydraulic",
+        "Pneumatic",
+        "Control of DC Motors and Servo Motors Signal Processing in Robotics Open-loop vs",
+        "Closed-loop Control PID Control for Robot Motion Trajectory Planning and Motion Control",
+        "Impedance and Admittance Control",
+        "Introduction to Model Predictive Control (MPC)"
+      ],
+      "raw_text": "Sensors, Actuators and Robot Control Systems Sensors - Proximity, Vision, Force/Torque , Actuators- Electric, Hydraulic, Pneumatic , Control of DC Motors and Servo Motors Signal Processing in Robotics Open-loop vs. Closed-loop Control PID Control for Robot Motion Trajectory Planning and Motion Control, Impedance and Admittance Control. Introduction to Model Predictive Control (MPC)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Robot Programming and Simulation Introduction to ROS (Robot Operating ",
+      "hours": 6,
+      "topics": [
+        "Robot Programming and Simulation Introduction to ROS (Robot Operating System) Programming Robots using Python/C++ ,Simulation Tools: Gazebo",
+        "Webot",
+        "V-REP Implementing Simple Robot Tasks in Simulation"
+      ],
+      "raw_text": "Robot Programming and Simulation Introduction to ROS (Robot Operating System) Programming Robots using Python/C++ ,Simulation Tools: Gazebo, Webot, V-REP Implementing Simple Robot Tasks in Simulation."
+    },
+    {
+      "unit_number": 6,
+      "title": "Introduction to Medical Robotics- Overview of Robotics in Healthcare C",
+      "hours": 4,
+      "topics": [
+        "Introduction to Medical Robotics- Overview of Robotics in Healthcare Classification of Medical Robots: Surgical",
+        "Rehabilitation",
+        "Assistive",
+        "Diagnostic",
+        "Prosthetic etc",
+        "Fundamentals of Robot-Assisted Surgery ,Surgical Robotics Systems such as Da Vinci",
+        "Specification analysis of Surgical Robotic System"
+      ],
+      "raw_text": "Introduction to Medical Robotics- Overview of Robotics in Healthcare Classification of Medical Robots: Surgical, Rehabilitation, Assistive, Diagnostic, Prosthetic etc , Fundamentals of Robot-Assisted Surgery ,Surgical Robotics Systems such as Da Vinci. Specification analysis of Surgical Robotic System."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

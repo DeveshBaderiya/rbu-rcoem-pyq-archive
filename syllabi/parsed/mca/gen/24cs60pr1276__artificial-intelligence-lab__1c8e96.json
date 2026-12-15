@@ -1,0 +1,25 @@
+{
+  "course_slug": "artificial-intelligence-lab",
+  "course_code": "24CS60PR1276",
+  "course_name": "Artificial Intelligence Lab",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Minimum 8 practical implemented using Tensor flow/Torch Tools/Python",
+      "hours": null,
+      "topics": [
+        "SYLLABUS OF SEMESTER - II",
+        "MCA (MASTER OF COMPUTER APPLICATIONS) (Artificial Intelligence and Machine Learning)"
+      ],
+      "raw_text": "SYLLABUS OF SEMESTER - II, MCA (MASTER OF COMPUTER APPLICATIONS) (Artificial Intelligence and Machine Learning)"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

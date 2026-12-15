@@ -206,6 +206,118 @@ def _bucket_rank_key(
     return (-has_valid_syl, -len(papers_by_course[cid]), len(cid), cid)
 
 
+def _pick_consensus_title_for_unresolved(
+    bucket_name: str,
+    code: str,
+    papers: list[dict],
+    candidates: Counter[tuple[str, str]],
+) -> tuple[str, str] | None:
+    """Resolve placeholder or clipped 1-word bucket names when peer papers/syllabi for `code` unambiguously match."""
+    if not candidates:
+        return None
+    slug_titles: dict[str, tuple[str, int]] = {}
+    for (cand_slug, cand_name), count in candidates.items():
+        prev = slug_titles.get(cand_slug)
+        if prev is None or count > prev[1]:
+            slug_titles[cand_slug] = (cand_name, count)
+
+    lower_cur = bucket_name.strip().lower()
+    is_single_word = len(bucket_name.split()) == 1
+    if is_single_word and not is_placeholder_subject(bucket_name, code):
+        prefixed = [
+            (slug, name, count)
+            for (cand_slug, cand_name), count in candidates.items()
+            for slug, name in [((cand_slug, slug_titles[cand_slug][0]))]
+            if name.lower().startswith(lower_cur + " ")
+        ]
+        # Deduplicate by slug summing counts
+        by_pref_slug: dict[str, tuple[str, int]] = {}
+        for slug, name, count in prefixed:
+            prev_n, prev_c = by_pref_slug.get(slug, (name, 0))
+            by_pref_slug[slug] = (prev_n, prev_c + count)
+        uniq_pref = [(s, n, c) for s, (n, c) in by_pref_slug.items()]
+        uniq_pref.sort(key=lambda item: (-item[2], item[0]))
+        if len(uniq_pref) == 1 or (
+            len(uniq_pref) > 1 and all(_are_similar_for_merge(uniq_pref[0][0], other[0]) for other in uniq_pref[1:])
+        ):
+            return uniq_pref[0][0], uniq_pref[0][1]
+        return None
+
+    # Clipped OCR header match against exam header before Instructions (e.g. "CED THERMODYNAMICS" -> "Advanced Thermodynamics")
+    if papers:
+        p0_raw = " ".join((papers[0].get("page_texts") or [""])[:1]).upper()
+        p0_head = re.split(r"\b(?:FA?STRUCTIONS\s+TO\s+CANDIDATES|INSTRUCTIONS\s+TO\s+CANDIDATES|TIME\s*[:\-])\b", p0_raw, maxsplit=1)[0][:350]
+        p0_alpha = re.sub(r"[^A-Z ]+", " ", p0_head)
+        matched_tails: list[tuple[str, str]] = []
+        for slug, (name, _c) in slug_titles.items():
+            words = [w for w in name.upper().split() if len(w) >= 4]
+            if len(words) >= 2 and re.search(rf"\b{re.escape(words[-1])}\b", p0_alpha) and (
+                re.search(rf"\b{re.escape(words[0][2:])}\b", p0_alpha)
+                or re.search(rf"\b{re.escape(words[0][-3:])}\b", p0_alpha)
+            ):
+                matched_tails.append((slug, name))
+        if len(matched_tails) == 1:
+            return matched_tails[0]
+
+    if len(slug_titles) == 1:
+        only_slug, (only_name, _c) = next(iter(slug_titles.items()))
+        return only_slug, only_name
+    return None
+
+
+def _reconcile_unresolved_code_buckets(
+    courses_grouped: dict[str, dict],
+    papers_by_course: dict[str, list[dict]],
+    syllabi_map: dict[str, ParsedSyllabus],
+) -> None:
+    """Upgrade unresolved placeholder or single-word clipped buckets using unanimous `(program, code)` titles."""
+    clean_by_code: dict[tuple[str, str], Counter[tuple[str, str]]] = defaultdict(Counter)
+    for info in courses_grouped.values():
+        prog_slug = info["program_slug"]
+        cname = info["course_name"]
+        cslug = info["subject_slug"]
+        for code in info["course_codes"]:
+            if not code or is_placeholder_subject(cname, code) or len(cname.split()) < 2:
+                continue
+            clean_by_code[(prog_slug, code.upper())][(cslug, cname)] += 1
+    for syl in syllabi_map.values():
+        if syl.course_code and syl.program_slug and not is_placeholder_subject(syl.course_name, syl.course_code):
+            clean_by_code[(syl.program_slug, syl.course_code.upper())][(syl.course_slug, syl.course_name)] += 2
+
+    for cid in sorted(courses_grouped.keys()):
+        if cid not in courses_grouped:
+            continue
+        info = courses_grouped[cid]
+        if info.get("syllabus") is not None or len(info["course_codes"]) != 1:
+            continue
+        code = next(iter(info["course_codes"]))
+        cname = info["course_name"]
+        if not (is_placeholder_subject(cname, code) or len(cname.split()) == 1):
+            continue
+        picked = _pick_consensus_title_for_unresolved(
+            cname,
+            code,
+            papers_by_course.get(cid, []),
+            clean_by_code.get((info["program_slug"], code.upper()), Counter()),
+        )
+        if not picked:
+            continue
+        new_slug, new_name = picked
+        dept_slug = next(iter(info["dept_slugs"]), "general")
+        target_id = _canonical_course_id(info["program_slug"], dept_slug, new_slug)
+        if target_id == cid:
+            continue
+        info["subject_slug"] = new_slug
+        info["course_name"] = new_name
+        info["title_counts"][new_name] += len(papers_by_course[cid])
+        if target_id in courses_grouped:
+            _merge_bucket_into(target_id, cid, courses_grouped, papers_by_course)
+        else:
+            courses_grouped[target_id] = courses_grouped.pop(cid)
+            courses_grouped[target_id]["course_id"] = target_id
+            papers_by_course[target_id] = papers_by_course.pop(cid)
+
+
 def _merge_similar_code_buckets(
     courses_grouped: dict[str, dict],
     papers_by_course: dict[str, list[dict]],
@@ -581,6 +693,7 @@ def build_web_bundle(
 
         papers_by_course[course_id].append(resolved)
 
+    _reconcile_unresolved_code_buckets(courses_grouped, papers_by_course, syllabi_map)
     _merge_similar_code_buckets(courses_grouped, papers_by_course, syllabi_map)
     _merge_cross_scheme_buckets(courses_grouped, papers_by_course, syllabi_map)
 

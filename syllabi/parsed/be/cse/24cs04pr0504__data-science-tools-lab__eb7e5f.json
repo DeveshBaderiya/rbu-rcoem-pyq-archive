@@ -1,0 +1,25 @@
+{
+  "course_slug": "data-science-tools-lab",
+  "course_code": "24CS04PR0504",
+  "course_name": "Data Science Tools Lab",
+  "source_file": "RBU-CSE-DSA-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "\u2022 Data visualization and dashboarding using Tableau",
+      "hours": null,
+      "topics": [
+        "Business intelligence and data modelling using Microsoft Power BI",
+        "Exposure to additional data science tools (not limited to the above)"
+      ],
+      "raw_text": "\u2022 Business intelligence and data modelling using Microsoft Power BI \u2022 Exposure to additional data science tools (not limited to the above)"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,63 @@
+{
+  "course_slug": "analog-ic-design",
+  "course_code": "25EE51TP0201",
+  "course_name": "Analog IC Design",
+  "source_file": "Scheme-M.-Tech.-VLSI-RBU-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic analog building blocks",
+      "hours": null,
+      "topics": [
+        "Introduction to analog VLSI and analog design issues in CMOS technologies Basic analog building blocks: Switches",
+        "Active resistors",
+        "current",
+        "voltage sources and sinks",
+        "current mirrors",
+        "current and voltage reference",
+        "Bandgap references",
+        "Amplifiers",
+        "Common Source",
+        "Source follower",
+        "Common Gate and Cascode amplifiers",
+        "Frequency Response",
+        "Frequency Response of Amplifiers: Miller Effect, Association of Poles with nodes"
+      ],
+      "raw_text": "Introduction to analog VLSI and analog design issues in CMOS technologies Basic analog building blocks: Switches, Active resistors, current, voltage sources and sinks, current mirrors, current and voltage reference, Bandgap references. Amplifiers, Common Source, Source follower, Common Gate and Cascode amplifiers, Frequency Response. Frequency Response of Amplifiers: Miller Effect, Association of Poles with nodes,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Frequency Response of all single stage amplifiers",
+      "hours": null,
+      "topics": [
+        "Differential Amplifier-Basic differential Pair",
+        "common mode response",
+        "CMRR",
+        "Differential Pair with MOS load",
+        "Gilbert Cell",
+        "OPAMP Design: Single stage and two Stage OP-Amps, Frequency compensation",
+        "Switch Capacitor circuits : General considerations",
+        "sampling switches",
+        "Switched capacitor integrator",
+        "Data Converter Fundamentals: DAC/ADC Specifications",
+        "Data Converter Architectures: DAC architectures",
+        "Resistor String",
+        "Charge-Scaling DACs",
+        "Cyclic DAC",
+        "Pipeline DAC.ADC Architectures- Flash",
+        "The Two-Step Flash ADC",
+        "The Pipeline ADC",
+        "Integrating ADCs",
+        "The Successive Approximation ADC"
+      ],
+      "raw_text": "Differential Amplifier-Basic differential Pair, common mode response, CMRR, Differential Pair with MOS load, Gilbert Cell. OPAMP Design: Single stage and two Stage OP-Amps, Frequency compensation. Switch Capacitor circuits : General considerations, sampling switches, Switched capacitor integrator. Data Converter Fundamentals: DAC/ADC Specifications, Data Converter Architectures: DAC architectures, Resistor String, Charge-Scaling DACs, Cyclic DAC, Pipeline DAC.ADC Architectures- Flash, The Two-Step Flash ADC, The Pipeline ADC, Integrating ADCs, The Successive Approximation ADC."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "VLSI Design",
+  "dept_slug": "vlsi"
+}

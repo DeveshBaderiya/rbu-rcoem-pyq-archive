@@ -1,0 +1,99 @@
+{
+  "course_slug": "mobile-robotics",
+  "course_code": "26ES03TH0604",
+  "course_name": "Mobile Robotics",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "FUNDAMENTALS OF MOBILE ROBOTICS",
+      "hours": null,
+      "topics": [
+        "Introduction to mobile robots, classification (wheeled, legged, aerial)",
+        "Applications in industrial and service domains",
+        "Locomotion principles,Types of locomotion",
+        "hopping robots",
+        "legged robots",
+        "wheeled robots",
+        "stability",
+        "maneuverability",
+        "controllability",
+        "degrees of freedom",
+        "holonomic and non-holonomic systems",
+        "Overview of robot components: sensors, actuators, controllers"
+      ],
+      "raw_text": "06 Hrs. Introduction to mobile robots, classification (wheeled, legged, aerial). Applications in industrial and service domains. Locomotion principles,Types of locomotion, hopping robots, legged robots, wheeled robots, stability, maneuverability, controllability, degrees of freedom, holonomic and non-holonomic systems. Overview of robot components: sensors, actuators, controllers."
+    },
+    {
+      "unit_number": 2,
+      "title": "KINEMATICS OF MOBILE ROBOTS",
+      "hours": null,
+      "topics": [
+        "Kinematic modeling of wheeled mobile robots: differential drive and car-like robots",
+        "Coordinate frames and transformations, robot pose representation",
+        "Forward kinematics and basic motion constraints",
+        "Odometry and dead reckoning"
+      ],
+      "raw_text": "06 Hrs. Kinematic modeling of wheeled mobile robots: differential drive and car-like robots. Coordinate frames and transformations, robot pose representation. Forward kinematics and basic motion constraints. Odometry and dead reckoning."
+    },
+    {
+      "unit_number": 3,
+      "title": "PERCEPTION",
+      "hours": null,
+      "topics": [
+        "Sensors Proprioceptive/Exteroceptive and passive/active sensors",
+        "performance measures of sensors",
+        "sensors for mobile robots like global positioning system (GPS)",
+        "Doppler effect-based sensors",
+        "vision-based sensors",
+        "uncertainty in sensing",
+        "filtering"
+      ],
+      "raw_text": "06 Hrs. Sensors Proprioceptive/Exteroceptive and passive/active sensors, performance measures of sensors, sensors for mobile robots like global positioning system (GPS), Doppler effect-based sensors, vision-based sensors, uncertainty in sensing, filtering."
+    },
+    {
+      "unit_number": 4,
+      "title": "LOCALIZATION",
+      "hours": null,
+      "topics": [
+        "Odometric position estimation",
+        "belief representation",
+        "probabilistic mapping",
+        "Markov localization",
+        "Bayesian localization",
+        "Kalman localization",
+        "positioning beacon systems"
+      ],
+      "raw_text": "06 Hrs. Odometric position estimation, belief representation, probabilistic mapping, Markov localization, Bayesian localization, Kalman localization, positioning beacon systems;"
+    },
+    {
+      "unit_number": 5,
+      "title": "PATH PLANNING AND NAVIGATION",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Path Planning",
+        "offline and online path planning",
+        "obstacle avoidance",
+        "path planning algorithms based on A-star",
+        "Dijkstra",
+        "Voronoi diagrams",
+        "probabilistic roadmaps (PRM)",
+        "Potential field etc",
+        "Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27 Advanced Topics: AI based techniques for navigation",
+        "Bio Inspired Algorithm",
+        "Multiple robot coordination",
+        "Design of intelligent robots"
+      ],
+      "raw_text": "07 Hrs. Introduction, Path Planning, offline and online path planning, obstacle avoidance, path planning algorithms based on A-star, Dijkstra, Voronoi diagrams, probabilistic roadmaps (PRM), Potential field etc. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 Advanced Topics: AI based techniques for navigation, Bio Inspired Algorithm, Multiple robot coordination. Design of intelligent robots"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

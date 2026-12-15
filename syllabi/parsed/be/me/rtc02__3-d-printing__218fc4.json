@@ -1,0 +1,45 @@
+{
+  "course_slug": "3-d-printing",
+  "course_code": "RTC02",
+  "course_name": "3-D Printing",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "\ue12c Intro to Product Design Development \ue12c",
+      "hours": null,
+      "topics": [
+        "\ue12c Intro to Product Design Development \ue12c"
+      ],
+      "raw_text": "\ue12c Intro to Product Design Development \ue12c"
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to 3D PrintingTechnology",
+      "hours": null,
+      "topics": [
+        "\ue12c Geometric/solid modeling \ue12c Facet generation and File types Obj",
+        "Stl",
+        "Prt etc \ue12c Slicing softwares",
+        "Cura \ue12c"
+      ],
+      "raw_text": "\ue12c Geometric/solid modeling \ue12c Facet generation and File types Obj, Stl, Prt etc \ue12c Slicing softwares, Cura \ue12c"
+    },
+    {
+      "unit_number": 3,
+      "title": "Part orientations and Slicing considerations",
+      "hours": null,
+      "topics": [
+        "\ue12c Slicing parameter settings \ue12c 3-D Printingmaterials PLA,ABS,TPU,Wood ============================================================================="
+      ],
+      "raw_text": "\ue12c Slicing parameter settings \ue12c 3-D Printingmaterials PLA,ABS,TPU,Wood ============================================================================="
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

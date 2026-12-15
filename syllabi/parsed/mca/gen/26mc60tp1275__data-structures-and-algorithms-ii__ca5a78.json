@@ -1,0 +1,103 @@
+{
+  "course_slug": "data-structures-and-algorithms-ii",
+  "course_code": "26MC60TP1275",
+  "course_name": "Data Structures and Algorithms-II",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Java Programming",
+      "hours": null,
+      "topics": [
+        "Introduction to class and Methods",
+        "Access control",
+        "instantiating a class",
+        "and constructors",
+        "Inheritance, run-time polymorphism, Abstract classes and methods, interfaces",
+        "Multithreading: Java Thread models",
+        "creating threads using the Runnable interface and extending Thread",
+        "thread priorities",
+        "Thread Synchronization",
+        "Inter-thread communications"
+      ],
+      "raw_text": "Introduction to class and Methods, Access control, instantiating a class, and constructors. Inheritance, run-time polymorphism, Abstract classes and methods, interfaces. Multithreading: Java Thread models, creating threads using the Runnable interface and extending Thread, thread priorities, Thread Synchronization, Inter-thread communications."
+    },
+    {
+      "unit_number": 2,
+      "title": "Advanced Data Structures -Trees and Binary Trees",
+      "hours": null,
+      "topics": [
+        "Definition and Representation of Trees",
+        "Binary Tree Terminology",
+        "Representation and Traversal",
+        "Threaded Binary Trees and their Traversal",
+        "Trees and their Applications",
+        "Tree Searching: Insertion and Deletion of a node from a Binary Search Tree"
+      ],
+      "raw_text": "Definition and Representation of Trees, Binary Tree Terminology, Representation and Traversal, Threaded Binary Trees and their Traversal, Trees and their Applications; Tree Searching: Insertion and Deletion of a node from a Binary Search Tree"
+    },
+    {
+      "unit_number": 3,
+      "title": "Advanced Data Structures (DS)-Graphs and Hashing",
+      "hours": null,
+      "topics": [
+        "Definition",
+        "Representation",
+        "Transitive closure",
+        "Linked Representation",
+        "Graph Traversal and Spanning Forests",
+        "Topological sorting of nodes",
+        "Undirected Graphs and their Traversals",
+        "Applications of Graphs & Heaps",
+        "Hashing: Hash Table structure",
+        "Hash Functions",
+        "Different Hashing techniques",
+        "Collision handling mechanisms"
+      ],
+      "raw_text": "Definition, Representation, Transitive closure, Linked Representation, Graph Traversal and Spanning Forests, Topological sorting of nodes, Undirected Graphs and their Traversals, Applications of Graphs & Heaps. Hashing: Hash Table structure, Hash Functions, Different Hashing techniques, Collision handling mechanisms."
+    },
+    {
+      "unit_number": 4,
+      "title": "Algorithm Analysis & Divide and Conquer Technique",
+      "hours": null,
+      "topics": [
+        "The Efficiency of Algorithms",
+        "Average and Worst-Case Analysis",
+        "Elementary Operations",
+        "Asymptotic Notations",
+        "Analysis of Algorithms",
+        "Binary Searching",
+        "Sorting by Merging",
+        "Quicksort",
+        "Selection and the Median",
+        "Arithmetic with Large Integers",
+        "Matrix Multiplication. 21"
+      ],
+      "raw_text": "The Efficiency of Algorithms, Average and Worst-Case Analysis, Elementary Operations, Asymptotic Notations, Analysis of Algorithms. Binary Searching, Sorting by Merging, Quicksort, Selection and the Median, Arithmetic with Large Integers, Matrix Multiplication. 21"
+    },
+    {
+      "unit_number": 5,
+      "title": "Greedy Technique and Dynamic Programming Technique",
+      "hours": null,
+      "topics": [
+        "Greedy Technique : Minimum Spanning Trees (Prim\u2019s, Kruskal\u2019s)",
+        "Shortest Path (Dijkstra\u2019s Algorithm)",
+        "Scheduling Problems: Job Scheduling with Deadlines",
+        "Knapsack Problem",
+        "Dynamic Programming 0/1 Knapsack Problem",
+        "Matrix Chain Multiplication",
+        "Shortest Paths",
+        "Introduction to complexity theory: The Classes P and NP",
+        "NP-Complete Problems"
+      ],
+      "raw_text": "Greedy Technique : Minimum Spanning Trees (Prim\u2019s, Kruskal\u2019s) , Shortest Path (Dijkstra\u2019s Algorithm) , Scheduling Problems: Job Scheduling with Deadlines, Knapsack Problem. Dynamic Programming 0/1 Knapsack Problem, Matrix Chain Multiplication, Shortest Paths, Introduction to complexity theory: The Classes P and NP, NP-Complete Problems."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

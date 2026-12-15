@@ -1,0 +1,62 @@
+{
+  "course_slug": "design-thinking",
+  "course_code": "24ES03TH0205",
+  "course_name": "Design Thinking",
+  "source_file": "RAI-2024-25_scheme-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Design process",
+      "hours": null,
+      "topics": [
+        "Traditional design",
+        "design thinking",
+        "existing sample design projects",
+        "study on designs around us",
+        "compositions /structure of a design"
+      ],
+      "raw_text": "Traditional design, design thinking, existing sample design projects, study on designs around us, compositions /structure of a design."
+    },
+    {
+      "unit_number": 2,
+      "title": "Innovative design",
+      "hours": null,
+      "topics": [
+        "Breaking of patterns, reframe existing design problems, principles of creativity"
+      ],
+      "raw_text": "Breaking of patterns, reframe existing design problems, principles of creativity."
+    },
+    {
+      "unit_number": 3,
+      "title": "Empathy",
+      "hours": null,
+      "topics": [
+        "Customer needs",
+        "insight-leaving from the lives of others/standing on the shoes of others",
+        "observation"
+      ],
+      "raw_text": "Customer needs, insight-leaving from the lives of others/standing on the shoes of others, observation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Conceptualization",
+      "hours": null,
+      "topics": [
+        "Visual thinking",
+        "concept generation methodologies",
+        "Concept Selection",
+        "Concept Testing",
+        "Prototyping",
+        "Design projects for teams"
+      ],
+      "raw_text": "Visual thinking, concept generation methodologies, Concept Selection, Concept Testing, Prototyping. Design projects for teams."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

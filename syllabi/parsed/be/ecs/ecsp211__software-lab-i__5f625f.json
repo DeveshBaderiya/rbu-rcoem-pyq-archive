@@ -1,0 +1,30 @@
+{
+  "course_slug": "software-lab-i",
+  "course_code": "ECSP211",
+  "course_name": "Software Lab-I",
+  "source_file": "ECS_2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Labs Based on following Course Contents",
+      "hours": null,
+      "topics": [
+        "Introduction to DevOps. 2",
+        "Version Control System (Git and GitHub). 3",
+        "Integration, Deployment and Building (Jenkins). 4",
+        "Resource Management and Configuration (Puppet and Chef). 5",
+        "Containerization (Docker). 6",
+        "Working with Nagios Monitoring Tool. 7",
+        "Cloud services and DevOps"
+      ],
+      "raw_text": "1. Introduction to DevOps. 2. Version Control System (Git and GitHub). 3. Integration, Deployment and Building (Jenkins). 4. Resource Management and Configuration (Puppet and Chef). 5. Containerization (Docker). 6. Working with Nagios Monitoring Tool. 7. Cloud services and DevOps."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -1,0 +1,34 @@
+{
+  "course_slug": "introduction-to-digital-photography",
+  "course_code": "HUP0001-3",
+  "course_name": "Introduction to Digital Photography",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical 1",
+      "hours": null,
+      "topics": [
+        "Practical 1: Orientation in digital photography: Genres",
+        "camera handling and settings Practical 2: Rules of Composition Practical 3: Rules of Composition: practice sessions Practical 4: Understanding Exposure and Art of Pre-Visualization Practical 5: Rules of Composition and Art of Pre-Visualization: practice sessions Practical 6: Post Processing Photographs and Portfolio creation Practical 7: Post Processing Photographs: practice sessions Practical 8: Portfolio finalization and presentation in selected genre"
+      ],
+      "raw_text": "Practical 1: Orientation in digital photography: Genres, camera handling and settings Practical 2: Rules of Composition Practical 3: Rules of Composition: practice sessions Practical 4: Understanding Exposure and Art of Pre-Visualization Practical 5: Rules of Composition and Art of Pre-Visualization: practice sessions Practical 6: Post Processing Photographs and Portfolio creation Practical 7: Post Processing Photographs: practice sessions Practical 8: Portfolio finalization and presentation in selected genre."
+    },
+    {
+      "unit_number": 2,
+      "title": "Programme Scheme & Syllabi",
+      "hours": null,
+      "topics": [
+        "37 Programme Scheme & Syllabi 38"
+      ],
+      "raw_text": "37 Programme Scheme & Syllabi 38"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,49 @@
+{
+  "course_slug": "advanced-structural-analysis",
+  "course_code": "25ES01TH0505-3",
+  "course_name": "Advanced Structural Analysis",
+  "source_file": "RBU-B.Tech-CIVIL-INFRA-3-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Approximate Method structural analysis for multistoried frames with la",
+      "hours": null,
+      "topics": [
+        "Approximate Method structural analysis for multistoried frames with lateral loads (portal and cantilever method)",
+        "Approximate methods for vertical loads i.e",
+        "Substitute method etc. (Max three bay three storeys) Analysis of non-prismatic fixed beams by Column analogy Method",
+        "Application to beams",
+        "Calculations of stiffness factors and carryover factors for non-prismatic member",
+        "Introduction to Flexibility Method of structural analysis",
+        "influence coefficients",
+        "Choice of base determinate structure and redundant forces",
+        "compatibility equations and solution of simple beam problems with sinking effect",
+        "up to 3 degree of indeterminacy",
+        "Basic concept, Degree of Freedom",
+        "Formulation of elemental/local stiffness matrix and global stiffness matrix for Plane Truss",
+        "Transformation Matrix, Assembly of Global/ Structural stiffness matrix up to (8x8)",
+        "Member load matrix including lack of fit",
+        "temperature",
+        "Assembly of Global/ Structure load matrix",
+        "Solution to problems with maximum degree of freedom three",
+        "Formulation of element/local Stiffness Matrix and global stiffness matrix for beam members (without axial deformations) for Continuous Beams",
+        "Assembly of global/ structural stiffness matrix",
+        "Member load matrix due to various type of loading",
+        "Assembly of global/ structure load matrix up to Three Elements",
+        "Formulation of element/ local Stiffness Matrix and global stiffness matrix for Plane frame members (without axial deformations)",
+        "Transformation matrix Assembly of global/ structural stiffness matrix",
+        "Assembly of global/ structural load matrix",
+        "Solution to Plane frame problems with maximum degree of freedom three",
+        "Introduction to FEM"
+      ],
+      "raw_text": "Approximate Method structural analysis for multistoried frames with lateral loads (portal and cantilever method), Approximate methods for vertical loads i.e. Substitute method etc. (Max three bay three storeys) Analysis of non-prismatic fixed beams by Column analogy Method, Application to beams, Calculations of stiffness factors and carryover factors for non-prismatic member. Introduction to Flexibility Method of structural analysis, influence coefficients, Choice of base determinate structure and redundant forces, compatibility equations and solution of simple beam problems with sinking effect, up to 3 degree of indeterminacy. Basic concept, Degree of Freedom. Formulation of elemental/local stiffness matrix and global stiffness matrix for Plane Truss. Transformation Matrix, Assembly of Global/ Structural stiffness matrix up to (8x8). Member load matrix including lack of fit, temperature, Assembly of Global/ Structure load matrix, Solution to problems with maximum degree of freedom three. Formulation of element/local Stiffness Matrix and global stiffness matrix for beam members (without axial deformations) for Continuous Beams, Assembly of global/ structural stiffness matrix, Member load matrix due to various type of loading, Assembly of global/ structure load matrix up to Three Elements. Solution to problems with maximum degree of freedom Three. Formulation of element/ local Stiffness Matrix and global stiffness matrix for Plane frame members (without axial deformations), Transformation matrix Assembly of global/ structural stiffness matrix, Member load matrix due to various type of loading, temperature, Assembly of global/ structural load matrix. Solution to Plane frame problems with maximum degree of freedom three. Introduction to FEM"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

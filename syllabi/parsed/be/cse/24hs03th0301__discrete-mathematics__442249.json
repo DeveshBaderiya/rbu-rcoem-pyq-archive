@@ -1,0 +1,97 @@
+{
+  "course_slug": "discrete-mathematics",
+  "course_code": "24HS03TH0301",
+  "course_name": "Discrete Mathematics",
+  "source_file": "RBU-CSE-AIDS-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Combinatorics",
+      "hours": 8,
+      "topics": [
+        "Combinatorics",
+        "Addition and multiplication rule in combinatorics",
+        "Linear and Circular permutation",
+        "Combination",
+        "Inclusion and Exclusion Principle",
+        "Recurrence relations",
+        "Ordinary generating function"
+      ],
+      "raw_text": "Combinatorics \u2022 Addition and multiplication rule in combinatorics \u2022 Linear and Circular permutation \u2022 Combination \u2022 Inclusion and Exclusion Principle \u2022 Recurrence relations \u2022 Ordinary generating function"
+    },
+    {
+      "unit_number": 2,
+      "title": "Modular Arithmetic",
+      "hours": 7,
+      "topics": [
+        "Modular Arithmetic",
+        "Euclid's Algorithm",
+        "Primes",
+        "Fermat\u2019s theorem",
+        "Euler\u2019s theorem",
+        "Diophantine equations",
+        "Linear congruences",
+        "Chinese Remainder theorem",
+        "Application to Cryptography"
+      ],
+      "raw_text": "Modular Arithmetic \u2022 Modular Arithmetic \u2022 Euclid's Algorithm \u2022 Primes \u2022 Fermat\u2019s theorem \u2022 Euler\u2019s theorem \u2022 Diophantine equations \u2022 Linear congruences \u2022 Chinese Remainder theorem \u2022 Application to Cryptography"
+    },
+    {
+      "unit_number": 3,
+      "title": "Mathematical Logic",
+      "hours": 7,
+      "topics": [
+        "Mathematical Logic",
+        "Statement and notations",
+        "Connectives",
+        "Negation",
+        "Conjunction",
+        "Disjunction",
+        "Conditional & bi-conditional statement",
+        "Tautologies",
+        "Equivalence of formulas",
+        "Tautological implications",
+        "Theory of inference for statement calculus"
+      ],
+      "raw_text": "Mathematical Logic \u2022 Statement and notations \u2022 Connectives \u2022 Negation \u2022 Conjunction \u2022 Disjunction \u2022 Conditional & bi-conditional statement \u2022 Tautologies \u2022 Equivalence of formulas \u2022 Tautological implications \u2022 Theory of inference for statement calculus"
+    },
+    {
+      "unit_number": 4,
+      "title": "Groups",
+      "hours": 8,
+      "topics": [
+        "Groups",
+        "Group definitions and examples",
+        "Cyclic group",
+        "Permutation groups",
+        "Subgroups and homomorphism",
+        "Co-sets",
+        "Lagrange's theorem"
+      ],
+      "raw_text": "Groups \u2022 Group definitions and examples \u2022 Cyclic group \u2022 Permutation groups \u2022 Subgroups and homomorphism \u2022 Co-sets \u2022 Lagrange's theorem"
+    },
+    {
+      "unit_number": 5,
+      "title": "Lattice Theory",
+      "hours": 7,
+      "topics": [
+        "Lattice Theory",
+        "Lattices as partially ordered set",
+        "Properties of Lattice",
+        "Lattices as algebraic system",
+        "Sub lattices",
+        "Direct product",
+        "Complimentary lattice",
+        "Distributive lattices"
+      ],
+      "raw_text": "Lattice Theory \u2022 Lattices as partially ordered set \u2022 Properties of Lattice \u2022 Lattices as algebraic system \u2022 Sub lattices \u2022 Direct product \u2022 Complimentary lattice \u2022 Distributive lattices"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

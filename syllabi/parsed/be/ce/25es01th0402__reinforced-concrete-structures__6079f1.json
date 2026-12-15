@@ -1,0 +1,43 @@
+{
+  "course_slug": "reinforced-concrete-structures",
+  "course_code": "25ES01TH0402",
+  "course_name": "Reinforced Concrete Structures",
+  "source_file": "RBU-B.Tech-2-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "failure mode, Use of I.S. 456",
+      "hours": null,
+      "topics": [
+        "Limit state Design Concept",
+        "Partial safety factors",
+        "load factors",
+        "stress-strain relationship",
+        "stress block parameters",
+        "failure criteria",
+        "Balanced failure mode and primary compression failure mode",
+        "Use of I.S. 456:2000",
+        "Limit state of collapse in flexure: Design of one-way single span and continuous slabs",
+        "cantilever slabs",
+        "AnalysisandDesignofSinglyreinforcedBeams,\u201cT\u201dand\u201cL\u201dbeams.DesignofDog-legged Staircases",
+        "Limit state of collapse under compression axially loaded short column with axial load",
+        "uniaxial moment",
+        "Interaction diagram/ Charts",
+        "Isolated footing for axially loaded columns",
+        "Limit state of collapse in shear & bond: design of beam for shear",
+        "shear span",
+        "post cracking resistance,shearmechanism approach",
+        "shear failure modes and collapse load,interaction of shear",
+        "flexure and axialforce"
+      ],
+      "raw_text": "Limit state Design Concept, Partial safety factors, load factors, stress-strain relationship, stress block parameters, failure criteria, Balanced failure mode and primary compression failure mode, Use of I.S. 456:2000. Limit state of collapse in flexure: Design of one-way single span and continuous slabs, cantilever slabs. AnalysisandDesignofSinglyreinforcedBeams,\u201cT\u201dand\u201cL\u201dbeams.DesignofDog-legged Staircases. Limit state of collapse under compression axially loaded short column with axial load, uniaxial moment, Interaction diagram/ Charts. Isolated footing for axially loaded columns. Limit state of collapse in shear & bond: design of beam for shear, shear span, post cracking resistance,shearmechanism approach, shear failure modes and collapse load,interaction of shear, flexure and axialforce."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

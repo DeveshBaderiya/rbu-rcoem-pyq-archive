@@ -1,0 +1,81 @@
+{
+  "course_slug": "data-visualization-in-healthcare",
+  "course_code": "BMT8003",
+  "course_name": "Data Visualization in Healthcare",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Healthcare Data Handling and Preprocessing: Understand",
+      "hours": 6,
+      "topics": [
+        "Introduction to Healthcare Data Handling and Preprocessing: Understanding biomedical data including types such as clinical data",
+        "imaging",
+        "and biosignals",
+        "along with data sources like hospitals and wearable devices",
+        "Overview of structured and unstructured data",
+        "Data collection methods",
+        "data cleaning",
+        "preprocessing techniques",
+        "handling missing data and outliers",
+        "and basic data wrangling using Pandas and NumPy"
+      ],
+      "raw_text": "Introduction to Healthcare Data Handling and Preprocessing: Understanding biomedical data including types such as clinical data, imaging, and biosignals, along with data sources like hospitals and wearable devices. Overview of structured and unstructured data. Data collection methods, data cleaning, preprocessing techniques, handling missing data and outliers, and basic data wrangling using Pandas and NumPy."
+    },
+    {
+      "unit_number": 2,
+      "title": "Fundamentals and Basic Visualization Techniques in Healthcare: Importa",
+      "hours": 6,
+      "topics": [
+        "Fundamentals and Basic Visualization Techniques in Healthcare: Importance of data visualization in healthcare and principles of effective visualization",
+        "Introduction to visualization tools including Matplotlib and Seaborn",
+        "Creation of basic plots such as line charts",
+        "bar graphs",
+        "scatter plots",
+        "and histograms using healthcare and patient datasets"
+      ],
+      "raw_text": "Fundamentals and Basic Visualization Techniques in Healthcare: Importance of data visualization in healthcare and principles of effective visualization. Introduction to visualization tools including Matplotlib and Seaborn. Creation of basic plots such as line charts, bar graphs, scatter plots, and histograms using healthcare and patient datasets."
+    },
+    {
+      "unit_number": 3,
+      "title": "Advanced and Specialized Visualization Techniques: Multivariate data v",
+      "hours": 6,
+      "topics": [
+        "Advanced and Specialized Visualization Techniques: Multivariate data visualization for clinical datasets",
+        "correlation analysis using heatmaps",
+        "and distribution analysis using boxplots and violin plots",
+        "Time-series visualization of biomedical signals such as ECG and EEG",
+        "Introduction to interactive visualization using Plotly",
+        "Basics of geospatial healthcare data and visualization techniques including choropleth maps",
+        "along with network graphs and tree maps for representing healthcare systems and resource allocation"
+      ],
+      "raw_text": "Advanced and Specialized Visualization Techniques: Multivariate data visualization for clinical datasets, correlation analysis using heatmaps, and distribution analysis using boxplots and violin plots. Time-series visualization of biomedical signals such as ECG and EEG. Introduction to interactive visualization using Plotly. Basics of geospatial healthcare data and visualization techniques including choropleth maps, along with network graphs and tree maps for representing healthcare systems and resource allocation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Clinical Applications",
+      "hours": 6,
+      "topics": [
+        "Clinical Applications",
+        "Decision Making",
+        "and Case Studies: Visualization for clinical decision-making including storytelling with healthcare data",
+        "data aggregation",
+        "and summary statistics",
+        "Introduction to dashboards and reporting systems in healthcare",
+        "along with overview of business intelligence tools such as Power BI and Tableau",
+        "Healthcare-specific visualization practices",
+        "common pitfalls",
+        "ethical considerations including patient privacy and misleading visuals",
+        "and case studies involving analysis and visualization of real- world healthcare datasets"
+      ],
+      "raw_text": "Clinical Applications, Decision Making, and Case Studies: Visualization for clinical decision-making including storytelling with healthcare data, data aggregation, and summary statistics. Introduction to dashboards and reporting systems in healthcare, along with overview of business intelligence tools such as Power BI and Tableau. Healthcare-specific visualization practices, common pitfalls, ethical considerations including patient privacy and misleading visuals, and case studies involving analysis and visualization of real- world healthcare datasets."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

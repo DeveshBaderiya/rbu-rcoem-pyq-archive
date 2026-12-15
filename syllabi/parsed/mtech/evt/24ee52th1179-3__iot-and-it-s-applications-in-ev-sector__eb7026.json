@@ -1,0 +1,94 @@
+{
+  "course_slug": "iot-and-it-s-applications-in-ev-sector",
+  "course_code": "24EE52TH1179-3",
+  "course_name": "IoT and It\u2019s Applications in EV Sector",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_M.Tech-Electrical-Vehicle-Technology-2024-25-onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to IoT and Electric Vehicles",
+      "hours": null,
+      "topics": [
+        "Overview of Internet of Things (IoT) technology and its applications",
+        "Introduction to electric vehicles (EVs) and their significance in the automotive industry",
+        "Intersection of IoT and EVs: opportunities and challenges"
+      ],
+      "raw_text": "Overview of Internet of Things (IoT) technology and its applications, Introduction to electric vehicles (EVs) and their significance in the automotive industry, Intersection of IoT and EVs: opportunities and challenges."
+    },
+    {
+      "unit_number": 2,
+      "title": "IoT Fundamentals",
+      "hours": null,
+      "topics": [
+        "Basics of IoT architecture: sensors",
+        "actuators",
+        "connectivity",
+        "and cloud computing",
+        "Communication protocols for IoT devices: MQTT",
+        "CoAP",
+        "HTTP",
+        "etc",
+        "IoT platforms and frameworks for data collection",
+        "processing",
+        "and analysis"
+      ],
+      "raw_text": "Basics of IoT architecture: sensors, actuators, connectivity, and cloud computing, Communication protocols for IoT devices: MQTT, CoAP, HTTP, etc., IoT platforms and frameworks for data collection, processing, and analysis."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sensors and Data Acquisition in EVs",
+      "hours": null,
+      "topics": [
+        "Types of sensors used in electric vehicles: temperature sensors",
+        "current sensors",
+        "voltage sensors",
+        "etc",
+        "Sensor fusion techniques for accurate data acquisition",
+        "Data acquisition systems in EVs: onboard diagnostics (OBD)",
+        "CAN bus",
+        "LIN bus"
+      ],
+      "raw_text": "Types of sensors used in electric vehicles: temperature sensors, current sensors, voltage sensors, etc. Sensor fusion techniques for accurate data acquisition, Data acquisition systems in EVs: onboard diagnostics (OBD), CAN bus, LIN bus, etc."
+    },
+    {
+      "unit_number": 4,
+      "title": "IoT-enabled Vehicle Monitoring and Diagnostics",
+      "hours": null,
+      "topics": [
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025 Remote monitoring of EV components: battery health",
+        "motor performance",
+        "charging status",
+        "etc",
+        "Predictive maintenance using IoT data: early fault detection",
+        "condition monitoring",
+        "prognostics Real-time diagnostics and troubleshooting for EV systems"
+      ],
+      "raw_text": "M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025 Remote monitoring of EV components: battery health, motor performance, charging status, etc. Predictive maintenance using IoT data: early fault detection, condition monitoring, prognostics Real-time diagnostics and troubleshooting for EV systems."
+    },
+    {
+      "unit_number": 5,
+      "title": "Smart Charging and Energy Management",
+      "hours": null,
+      "topics": [
+        "IoT-enabled charging infrastructure: smart charging stations",
+        "EVSE communication protocols",
+        "Dynamic load management and demand response in electric vehicle charging",
+        "Energy management strategies for optimizing charging schedules and grid integration",
+        "Test Books: 1 Internet of Things by Rajkamak",
+        "McGraw Hills Publications 2 eIoT- The Development of the Energy Internet of Things in Energy Infrastructure",
+        "by Steffi O",
+        "Muhanji, Alison E",
+        "Flint, Amro M",
+        "Farid Infrastructure, Springer Open access publication"
+      ],
+      "raw_text": "IoT-enabled charging infrastructure: smart charging stations, EVSE communication protocols, Dynamic load management and demand response in electric vehicle charging, Energy management strategies for optimizing charging schedules and grid integration. Test Books: 1 Internet of Things by Rajkamak, McGraw Hills Publications 2 eIoT- The Development of the Energy Internet of Things in Energy Infrastructure, by Steffi O. Muhanji, Alison E. Flint, Amro M. Farid Infrastructure, Springer Open access publication"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250711,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "Electric Vehicle Tech",
+  "dept_slug": "evt"
+}

@@ -1,0 +1,116 @@
+{
+  "course_slug": "biomedical-sensors-and-measurement-devices",
+  "course_code": "24EE03TH0501",
+  "course_name": "Biomedical Sensors & Measurement Devices",
+  "source_file": "RBU_Biomedical_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Sensors and Measurement: General structure of the measuremen",
+      "hours": 7,
+      "topics": [
+        "Basics of Sensors and Measurement: General structure of the measurement system",
+        "classification of transducers",
+        "performance characteristics of transducers",
+        "static and dynamic characteristics",
+        "basic transduction techniques",
+        "bridge-based measurement including DC and AC bridges",
+        "Introduction to smart sensors",
+        "digital sensors",
+        "and IoT-enabled biomedical sensing systems"
+      ],
+      "raw_text": "Basics of Sensors and Measurement: General structure of the measurement system, classification of transducers, performance characteristics of transducers, static and dynamic characteristics, basic transduction techniques, bridge-based measurement including DC and AC bridges. Introduction to smart sensors, digital sensors, and IoT-enabled biomedical sensing systems."
+    },
+    {
+      "unit_number": 2,
+      "title": "Temperature and Displacement Measurement: Resistance temperature detec",
+      "hours": 7,
+      "topics": [
+        "Temperature and Displacement Measurement: Resistance temperature detectors (RTD)",
+        "thermistors",
+        "radiant temperature sensors",
+        "IC-based temperature sensors",
+        "fiber-optic temperature sensors",
+        "Strain gauges",
+        "load cell",
+        "biomedical applications of strain gauges",
+        "displacement sensors",
+        "motion transducers",
+        "Introduction to wearable sensors for body temperature and motion monitoring"
+      ],
+      "raw_text": "Temperature and Displacement Measurement: Resistance temperature detectors (RTD), thermistors, radiant temperature sensors, IC-based temperature sensors, fiber-optic temperature sensors. Strain gauges, load cell, biomedical applications of strain gauges, displacement sensors, motion transducers. Introduction to wearable sensors for body temperature and motion monitoring."
+    },
+    {
+      "unit_number": 3,
+      "title": "Pressure and Flow Measurement: Types of flows in physiological systems",
+      "hours": 7,
+      "topics": [
+        "Pressure and Flow Measurement: Types of flows in physiological systems",
+        "differential pressure flow transducers",
+        "ultrasound flow transducers",
+        "electromagnetic flow transducers",
+        "Pressure transducers",
+        "physiological pressure measurement",
+        "implantable pressure sensors",
+        "indirect measurement of systolic",
+        "diastolic",
+        "and mean blood pressure"
+      ],
+      "raw_text": "Pressure and Flow Measurement: Types of flows in physiological systems, differential pressure flow transducers, ultrasound flow transducers, electromagnetic flow transducers. Pressure transducers, physiological pressure measurement, implantable pressure sensors, indirect measurement of systolic, diastolic, and mean blood pressure."
+    },
+    {
+      "unit_number": 4,
+      "title": "Electrochemical Sensors: Electrode potential and reference electrode",
+      "hours": 6,
+      "topics": [
+        "Electrochemical Sensors: Electrode potential and reference electrode",
+        "potentiometric",
+        "amperometric",
+        "and impedimetric sensors",
+        "electroanalytical methods",
+        "Introduction to biosensors including glucose sensors and point-of-care diagnostic systems"
+      ],
+      "raw_text": "Electrochemical Sensors: Electrode potential and reference electrode, potentiometric, amperometric, and impedimetric sensors, electroanalytical methods. Introduction to biosensors including glucose sensors and point-of-care diagnostic systems."
+    },
+    {
+      "unit_number": 5,
+      "title": "Optical Transducer: Principle of pulse oximetry",
+      "hours": 7,
+      "topics": [
+        "Optical Transducer: Principle of pulse oximetry",
+        "transmission and reflectance configurations",
+        "IR light sources and detectors",
+        "Beer-Lambert law",
+        "Capnography including electromechanical and solid-state transducers",
+        "Introduction to optical biosensors and wearable optical devices",
+        "Case study: Smart healthcare sensors and remote patient monitoring systems"
+      ],
+      "raw_text": "Optical Transducer: Principle of pulse oximetry, transmission and reflectance configurations, IR light sources and detectors, Beer-Lambert law. Capnography including electromechanical and solid-state transducers. Introduction to optical biosensors and wearable optical devices. Case study: Smart healthcare sensors and remote patient monitoring systems."
+    },
+    {
+      "unit_number": 6,
+      "title": "Data Acquisition System: Interfacing transducers with electronic contr",
+      "hours": 6,
+      "topics": [
+        "Data Acquisition System: Interfacing transducers with electronic control and measurement systems",
+        "instrumentation amplifier",
+        "isolation amplifier",
+        "Introduction to computer-controlled test systems",
+        "data acquisition systems",
+        "portable and wearable monitoring devices",
+        "Measurement and display systems including digital meters",
+        "digital storage oscilloscopes",
+        "frequency and time interval measurement basics",
+        "Introduction to wireless healthcare systems and IoT-based monitoring"
+      ],
+      "raw_text": "Data Acquisition System: Interfacing transducers with electronic control and measurement systems, instrumentation amplifier, isolation amplifier. Introduction to computer-controlled test systems, data acquisition systems, portable and wearable monitoring devices. Measurement and display systems including digital meters, digital storage oscilloscopes, frequency and time interval measurement basics. Introduction to wireless healthcare systems and IoT-based monitoring."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

@@ -1,0 +1,84 @@
+{
+  "course_slug": "artificial-intelligence",
+  "course_code": "ITT5005",
+  "course_name": "Artificial Intelligence",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Evolution of AI",
+        "State of Art -Different Types of Artificial Intelligence- Applications of AI-Subfields of AI-Intelligent Agents- Structure of Intelligent Agents",
+        "Characteristics of Environments",
+        "Types of Agents"
+      ],
+      "raw_text": "Evolution of AI, State of Art -Different Types of Artificial Intelligence- Applications of AI-Subfields of AI-Intelligent Agents- Structure of Intelligent Agents, Characteristics of Environments, Types of Agents."
+    },
+    {
+      "unit_number": 2,
+      "title": "Problem Solving based on Searching",
+      "hours": null,
+      "topics": [
+        "Problem Solving by searching Methods-State Space search",
+        "Uninformed Search Methods \u2013 Uniform Cost Search",
+        "Breadth First Search- Depth First Search-Depth limited search",
+        "Iterative deepening depth-first",
+        "Informed Search Methods- Best First Search",
+        "A* Search",
+        "RBFS"
+      ],
+      "raw_text": "Problem Solving by searching Methods-State Space search, Uninformed Search Methods \u2013 Uniform Cost Search, Breadth First Search- Depth First Search-Depth limited search, Iterative deepening depth-first, Informed Search Methods- Best First Search, A* Search, RBFS."
+    },
+    {
+      "unit_number": 3,
+      "title": "Local and Adversarial Search",
+      "hours": null,
+      "topics": [
+        "Local Search algorithms \u2013 Hill-climbing search",
+        "Simulated annealing",
+        "Genetic Algorithm",
+        "Adversarial Search: Game Trees and Minimax Evaluation",
+        "Elementary two-players games: tic-tac-toe",
+        "Minimax with Alpha-Beta Pruning",
+        "Constraint Satisfaction Problem: Cryptarithmetic problem",
+        "Backtrack search and Constraint Propagation"
+      ],
+      "raw_text": "Local Search algorithms \u2013 Hill-climbing search, Simulated annealing, Genetic Algorithm, Adversarial Search: Game Trees and Minimax Evaluation, Elementary two-players games: tic-tac-toe, Minimax with Alpha-Beta Pruning. Constraint Satisfaction Problem: Cryptarithmetic problem, Backtrack search and Constraint Propagation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Logic and Reasoning",
+      "hours": null,
+      "topics": [
+        "Propositional Logic: Representation and Inference Techniques",
+        "First Order Logic: Representation",
+        "Inference using Unification",
+        "Forward Chaining",
+        "Backward Chaining",
+        "Resolution"
+      ],
+      "raw_text": "Propositional Logic: Representation and Inference Techniques. First Order Logic: Representation, Inference using Unification, Forward Chaining, Backward Chaining, Resolution."
+    },
+    {
+      "unit_number": 5,
+      "title": "Uncertain Knowledge and Planning",
+      "hours": null,
+      "topics": [
+        "Quantifying Uncertainty- Bayes Rule -Bayesian Belief Network",
+        "Approximate Inference in Bayesian networks",
+        "Introduction to Classical Planning, Hierarchical Planning",
+        "PROGRAM"
+      ],
+      "raw_text": "Quantifying Uncertainty- Bayes Rule -Bayesian Belief Network, Approximate Inference in Bayesian networks. Introduction to Classical Planning, Hierarchical Planning. PROGRAM SCHEME & SYLLABUS B. TECH. (INFORMATION TECHNOLOGY) 2023-27 (NEP)"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

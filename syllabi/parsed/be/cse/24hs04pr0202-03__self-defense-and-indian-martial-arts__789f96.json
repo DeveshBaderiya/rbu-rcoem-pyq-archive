@@ -1,0 +1,72 @@
+{
+  "course_slug": "self-defense-and-indian-martial-arts",
+  "course_code": "24HS04PR0202-03",
+  "course_name": "Self Defense & Indian Martial Arts",
+  "source_file": "RBU-CSE-AIML-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Mental Awareness",
+      "hours": null,
+      "topics": [
+        "Mental Awareness"
+      ],
+      "raw_text": "1. Mental Awareness \uf0b7"
+    },
+    {
+      "unit_number": 2,
+      "title": "Importance of Self Defense",
+      "hours": null,
+      "topics": [
+        "Types of Self Defense"
+      ],
+      "raw_text": "\uf0b7 Types of Self Defense \uf0b7"
+    },
+    {
+      "unit_number": 3,
+      "title": "Rules of Self Defense",
+      "hours": null,
+      "topics": [
+        "Physical Session"
+      ],
+      "raw_text": "2. Physical Session \uf0b7"
+    },
+    {
+      "unit_number": 4,
+      "title": "Various Self Defense Techniques",
+      "hours": null,
+      "topics": [
+        "Different Situational Defense Techniques 3",
+        "Improvise Weapon",
+        "Knowledge and practice of different equipment\u2019s which can be used for self defense 4",
+        "Martial Arts"
+      ],
+      "raw_text": "\uf0b7 Different Situational Defense Techniques 3. Improvise Weapon \uf0b7 Knowledge and practice of different equipment\u2019s which can be used for self defense 4. Martial Arts \uf0b7"
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction of Indian Martial Arts",
+      "hours": null,
+      "topics": [
+        "Demonstration of Indian Martial Arts"
+      ],
+      "raw_text": "\uf0b7 Demonstration of Indian Martial Arts \uf0b7"
+    },
+    {
+      "unit_number": 6,
+      "title": "Training of Indian Martial Arts (Lathi Kathi)",
+      "hours": null,
+      "topics": [
+        "Pattern of Classes: Training/Classes at Campus"
+      ],
+      "raw_text": "Pattern of Classes: Training/Classes at Campus"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

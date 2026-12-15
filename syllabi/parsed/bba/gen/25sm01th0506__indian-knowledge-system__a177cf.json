@@ -1,0 +1,83 @@
+{
+  "course_slug": "indian-knowledge-system",
+  "course_code": "25SM01TH0506",
+  "course_name": "Indian Knowledge System",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Bhartiya Civilization and Development of Knowledge System",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Bhartiya Arts, Literature, and Scholars",
+      "hours": null,
+      "topics": [
+        "Bhartiya Arts, Literature, and Scholars"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Ancient Science, Astronomy, and Mathematics",
+      "hours": null,
+      "topics": [
+        "Ancient Science, Astronomy, and Mathematics"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Engineering, Technology, and Architecture",
+      "hours": null,
+      "topics": [
+        "Engineering, Technology, and Architecture"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Indian Health Wellness and Psychology",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "Life, Environment, and Health",
+      "hours": null,
+      "topics": [
+        "Life, Environment, and Health"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 7,
+      "title": "Indian Traditional/tribal/ethnic communities, their livelihood and local wisdom",
+      "hours": null,
+      "topics": [
+        "Indian Traditional/tribal/ethnic communities, their livelihood and local wisdom"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 8,
+      "title": "Protection, preservation, conservation and Management of Indian Knowledge",
+      "hours": null,
+      "topics": [
+        "System"
+      ],
+      "raw_text": "System"
+    }
+  ],
+  "scheme_year": 2029,
+  "source_date": 20260723,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

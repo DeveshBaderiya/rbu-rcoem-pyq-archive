@@ -1,0 +1,38 @@
+{
+  "course_slug": "design-of-environmental-structures",
+  "course_code": "CETH81-1",
+  "course_name": "Design of Environmental Structures",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to water treatment",
+      "hours": null,
+      "topics": [
+        "Introduction to water treatment",
+        "Characteristics of raw water",
+        "various treatment processes used in water treatment",
+        "treatment flow sheet and site selection for water treatment plant",
+        "Hydraulic design of various units of Water Treatment Plant",
+        "Design of Circular Cascade Aerator Design of"
+      ],
+      "raw_text": "Introduction to water treatment, Characteristics of raw water, various treatment processes used in water treatment, treatment flow sheet and site selection for water treatment plant. Hydraulic design of various units of Water Treatment Plant. Design of Circular Cascade Aerator Design of"
+    },
+    {
+      "unit_number": 2,
+      "title": "Flash Mixer",
+      "hours": null,
+      "topics": [
+        "Design of Circular Sedimentation tank and Clariflocculator Design of Underground Water Tanks"
+      ],
+      "raw_text": "Design of Circular Sedimentation tank and Clariflocculator Design of Underground Water Tanks"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

@@ -1,0 +1,33 @@
+{
+  "course_slug": "mini-project-ii",
+  "course_code": "25CS18PR0606",
+  "course_name": "Mini Project \u2013 II",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Develop a demonstrable minor project based on the subjects learned til",
+      "hours": null,
+      "topics": [
+        "Develop a demonstrable minor project based on the subjects learned till this semester"
+      ],
+      "raw_text": "Develop a demonstrable minor project based on the subjects learned till this semester."
+    },
+    {
+      "unit_number": 2,
+      "title": "SYLLABUS",
+      "hours": null,
+      "topics": [
+        "OF SEMESTER - VI, BCA (BACHELOR OF"
+      ],
+      "raw_text": "OF SEMESTER - VI, BCA (BACHELOR OF"
+    }
+  ],
+  "scheme_year": 2029,
+  "source_date": 20251108,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

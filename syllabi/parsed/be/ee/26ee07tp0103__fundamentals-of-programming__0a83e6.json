@@ -1,0 +1,109 @@
+{
+  "course_slug": "fundamentals-of-programming",
+  "course_code": "26EE07TP0103",
+  "course_name": "Fundamentals of Programming",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-B.Tech-Electrical-Engineering-Specialization-AI-and-Applications-2026-27-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Programming",
+      "hours": 10,
+      "topics": [
+        "Algorithm building, Representation of Algorithm: Flowchart/Pseudo code with examples",
+        "Introduction to C language: Structure of C Program",
+        "Keywords",
+        "Data Types and Variables",
+        "Operators and Expressions",
+        "Control Structures: Decision making",
+        "switch case statement",
+        "Looping statements and Nested loop. break",
+        "continue",
+        "and goto statements"
+      ],
+      "raw_text": "Algorithm building, Representation of Algorithm: Flowchart/Pseudo code with examples. Introduction to C language: Structure of C Program, Keywords, Data Types and Variables, Operators and Expressions, Control Structures: Decision making, switch case statement, Looping statements and Nested loop. break, continue, and goto statements."
+    },
+    {
+      "unit_number": 2,
+      "title": "Functions and Arrays",
+      "hours": 10,
+      "topics": [
+        "Introduction to functions and modular programming: Function declaration",
+        "definition",
+        "and calling",
+        "Function arguments and return values",
+        "Call by value and call by reference",
+        "Function prototypes",
+        "Library functions vs. user-defined functions",
+        "Concept of Recursion",
+        "Introduction to storage classes",
+        "Concepts of array",
+        "one- and two-dimensional arrays",
+        "declaration and initialization of arrays for algorithm building",
+        "Passing arrays to functions",
+        "String declaration and initialization String input/output functions",
+        "String manipulation functions",
+        "Array of strings"
+      ],
+      "raw_text": "Introduction to functions and modular programming: Function declaration, definition, and calling, Function arguments and return values, Call by value and call by reference, Function prototypes, Library functions vs. user-defined functions. Concept of Recursion. Introduction to storage classes. Concepts of array, one- and two-dimensional arrays, declaration and initialization of arrays for algorithm building. Passing arrays to functions. String declaration and initialization String input/output functions, String manipulation functions, Array of strings."
+    },
+    {
+      "unit_number": 3,
+      "title": "Pointers and Structures",
+      "hours": 8,
+      "topics": [
+        "Introduction to Pointers and memory addressing",
+        "Pointer declaration and initialization",
+        "Pointer operators",
+        "Pointer arithmetic",
+        "Pointers and arrays",
+        "Pointers and functions",
+        "Pointer to Pointer",
+        "Introduction to Structures: Structure declaration and initialization",
+        "Accessing structure members",
+        "Array of structures",
+        "Structures and functions",
+        "Nested structures",
+        "Pointers to structures"
+      ],
+      "raw_text": "Introduction to Pointers and memory addressing, Pointer declaration and initialization, Pointer operators, Pointer arithmetic, Pointers and arrays, Pointers and functions, Pointer to Pointer. Introduction to Structures: Structure declaration and initialization, Accessing structure members, Array of structures, Structures and functions, Nested structures, Pointers to structures."
+    },
+    {
+      "unit_number": 4,
+      "title": "File Handling (Teaching Hours : 04 Hours)",
+      "hours": null,
+      "topics": [
+        "Streams in C",
+        "Types of Files",
+        "File Input/output Operations: Modes of file opening",
+        "Reading and writing the file",
+        "Closing the files"
+      ],
+      "raw_text": "Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech Electrical Engineering (Specialization Artificial Intelligence and Applications) Streams in C, Types of Files, File Input/output Operations: Modes of file opening, Reading and writing the file, Closing the files."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to C++ and Object-Oriented Programming",
+      "hours": 7,
+      "topics": [
+        "Basics of C++",
+        "Object-oriented programming concepts: encapsulation",
+        "abstraction",
+        "polymorphism",
+        "inheritance",
+        "Structure of a C++ program",
+        "Classes and Objects: Class declaration and definition",
+        "Access specifiers",
+        "Creating and accessing objects",
+        "Concept of Operator Overloading and Inheritance"
+      ],
+      "raw_text": "Basics of C++, Object-oriented programming concepts: encapsulation, abstraction, polymorphism, inheritance, Structure of a C++ program, Classes and Objects: Class declaration and definition, Access specifiers, Creating and accessing objects, Concept of Operator Overloading and Inheritance."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260723,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

@@ -1,0 +1,85 @@
+{
+  "course_slug": "data-structure-and-oop",
+  "course_code": "25ES03TP0204",
+  "course_name": "Data Structure and OOP",
+  "source_file": "RAI_-2025-26_Schemes-and-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Data Structure Basics",
+      "hours": null,
+      "topics": [
+        "Introduction: Basic terminologies",
+        "elementary data organizations",
+        "data structure operations",
+        "Abstract data types (ADT) and their characteristics",
+        "Array ADT: Definition, operations and representations \u2013 row-major and column- major"
+      ],
+      "raw_text": "08 Hrs. Introduction: Basic terminologies, elementary data organizations, data structure operations; Abstract data types (ADT) and their characteristics. Array ADT: Definition, operations and representations \u2013 row-major and column- major."
+    },
+    {
+      "unit_number": 2,
+      "title": "Linked List, Stacks and Queues",
+      "hours": null,
+      "topics": [
+        "Singly Linked Lists: representation in memory",
+        "algorithms of several operations: traversing",
+        "searching",
+        "insertion",
+        "deletion",
+        "etc",
+        "Types of Linked list Stack ADT: Allowable operations",
+        "applications of stacks",
+        "Queue ADT: Allowable operations",
+        "simple queue and circular queue",
+        "double-ended queues and priority queues"
+      ],
+      "raw_text": "08 Hrs. Singly Linked Lists: representation in memory, algorithms of several operations: traversing, searching, insertion, deletion, etc. Types of Linked list Stack ADT: Allowable operations, applications of stacks, Queue ADT: Allowable operations, simple queue and circular queue, double-ended queues and priority queues."
+    },
+    {
+      "unit_number": 3,
+      "title": "Basics of Object Oriented programming",
+      "hours": null,
+      "topics": [
+        "Concept of a class, Object, Features of Object-Oriented Programming, Need for OOP",
+        "Access control of members of a class",
+        "constructors",
+        "Destructor",
+        "Friend Function",
+        "Static class members",
+        "member functions",
+        "Object as a variable",
+        "object as an argument",
+        "array of objects. 08 Hrs"
+      ],
+      "raw_text": "08 Hrs. Concept of a class, Object, Features of Object-Oriented Programming, Need for OOP. Access control of members of a class, constructors, Destructor, Friend Function, Static class members, member functions, Object as a variable, object as an argument, array of objects. 08 Hrs."
+    },
+    {
+      "unit_number": 4,
+      "title": "Constructors and passing of object",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Polymorphism",
+      "hours": null,
+      "topics": [
+        "Static and Dynamic bindings",
+        "Function/Operator overloading",
+        "Virtual functions",
+        "Concept of Inheritance",
+        "forms of inheritance"
+      ],
+      "raw_text": "08 Hrs. Static and Dynamic bindings, Function/Operator overloading, Virtual functions, Concept of Inheritance, forms of inheritance."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

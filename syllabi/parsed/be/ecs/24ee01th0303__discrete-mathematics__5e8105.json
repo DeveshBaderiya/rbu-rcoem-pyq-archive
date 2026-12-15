@@ -1,0 +1,96 @@
+{
+  "course_slug": "discrete-mathematics",
+  "course_code": "24EE01TH0303",
+  "course_name": "Discrete Mathematics",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Modular Arithmetic",
+      "hours": 7,
+      "topics": [
+        "Modular Arithmetic",
+        "Euclid\u2019s Algorithm",
+        "Primes",
+        "Fermat\u2019s Algorithm",
+        "Euler\u2019s Theorem",
+        "Linear Congruences",
+        "Chinese Remainder Theorem",
+        "Application to Cryptography"
+      ],
+      "raw_text": "Modular Arithmetic, Euclid\u2019s Algorithm, Primes, Fermat\u2019s Algorithm, Euler\u2019s Theorem, Linear Congruences, Chinese Remainder Theorem, Application to Cryptography."
+    },
+    {
+      "unit_number": 2,
+      "title": "Combinatorics",
+      "hours": 8,
+      "topics": [
+        "Addition and multiplication rules in combinatories",
+        "Linear and circular permutation",
+        "Combination",
+        "Inclusion and Exclusion Principle",
+        "recurrence relations",
+        "generating function",
+        "examples using ordinary power series and exponential generating functions"
+      ],
+      "raw_text": "Addition and multiplication rules in combinatories, Linear and circular permutation, Combination, Inclusion and Exclusion Principle, recurrence relations, generating function, examples using ordinary power series and exponential generating functions."
+    },
+    {
+      "unit_number": 3,
+      "title": "Graph Theory",
+      "hours": 7,
+      "topics": [
+        "Graphs and their properties",
+        "Degree",
+        "Connectivity",
+        "Path",
+        "Cycle",
+        "Sub-Graph",
+        "Isomorphism",
+        "Eulerian and Hamiltonian Walks",
+        "Graph Coloring",
+        "Coloring maps and Planar Graphs",
+        "Perfect Graph"
+      ],
+      "raw_text": "Graphs and their properties, Degree, Connectivity, Path, Cycle, Sub-Graph, Isomorphism, Eulerian and Hamiltonian Walks, Graph Coloring, Coloring maps and Planar Graphs, Perfect Graph."
+    },
+    {
+      "unit_number": 4,
+      "title": "Lattice theory",
+      "hours": 7,
+      "topics": [
+        "Lattices as partially ordered set",
+        "Definitions and Examples",
+        "some properties of Lattices",
+        "Lattices as algebraic system",
+        "sub lattices",
+        "direct product",
+        "homomorphism",
+        "some special Lattices"
+      ],
+      "raw_text": "Lattices as partially ordered set, Definitions and Examples, some properties of Lattices, Lattices as algebraic system, sub lattices, direct product, homomorphism, some special Lattices."
+    },
+    {
+      "unit_number": 5,
+      "title": "Groups and Fields",
+      "hours": 7,
+      "topics": [
+        "Group definitions and examples",
+        "cyclic group",
+        "permutation groups",
+        "subgroups and homomorphism",
+        "co-sets",
+        "Lagrange's theorem",
+        "Finite field"
+      ],
+      "raw_text": "Group definitions and examples, cyclic group, permutation groups, subgroups and homomorphism, co-sets, Lagrange's theorem, Finite field."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

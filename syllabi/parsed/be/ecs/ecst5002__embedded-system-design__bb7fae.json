@@ -1,0 +1,111 @@
+{
+  "course_slug": "embedded-system-design",
+  "course_code": "ECST5002",
+  "course_name": "Embedded System Design",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to embedded System",
+      "hours": 5,
+      "topics": [
+        "Introduction to embedded System",
+        "RISC Principles",
+        "ARM Processor Families",
+        "AMBA Bus Architecture"
+      ],
+      "raw_text": "Introduction to embedded System, RISC Principles, ARM Processor Families, AMBA Bus Architecture."
+    },
+    {
+      "unit_number": 2,
+      "title": "The Cortex - M processor: Simplified view block diagram",
+      "hours": 6,
+      "topics": [
+        "The Cortex - M processor: Simplified view block diagram",
+        "programming model \u2013 Registers",
+        "Operation modes",
+        "Exceptions and Interrupts",
+        "Reset Sequence",
+        "Instruction Set",
+        "Pipeline",
+        "Bus",
+        "Priority",
+        "Vector Tables",
+        "Interrupt Inputs and Pending behavior",
+        "Fault Exceptions",
+        "Supervisor and Pendable Service Call",
+        "Nested Vectored Interrupt Controller"
+      ],
+      "raw_text": "The Cortex - M processor: Simplified view block diagram, programming model \u2013 Registers, Operation modes, Exceptions and Interrupts, Reset Sequence, Instruction Set, Pipeline, Bus, Priority, Vector Tables, Interrupt Inputs and Pending behavior, Fault Exceptions, Supervisor and Pendable Service Call, Nested Vectored Interrupt Controller."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to the Cortex microcontroller software interface standard",
+      "hours": 6,
+      "topics": [
+        "Introduction to the Cortex microcontroller software interface standard (CMSIS)",
+        "Interfacing of GPIOs",
+        "Timers",
+        "ADC",
+        "PWM"
+      ],
+      "raw_text": "Introduction to the Cortex microcontroller software interface standard (CMSIS), Interfacing of GPIOs, Timers, ADC, PWM."
+    },
+    {
+      "unit_number": 4,
+      "title": "Communication Protocols: I2C",
+      "hours": 6,
+      "topics": [
+        "Communication Protocols: I2C",
+        "SPI",
+        "UART",
+        "MODBUS",
+        "USB and its Interfacing with Cortex - M Microcontrollers"
+      ],
+      "raw_text": "Communication Protocols: I2C, SPI, UART, MODBUS, USB and its Interfacing with Cortex - M Microcontrollers."
+    },
+    {
+      "unit_number": 5,
+      "title": "RTOS Concepts-Critical section",
+      "hours": 6,
+      "topics": [
+        "RTOS Concepts-Critical section",
+        "Shared Resources",
+        "Context Switching",
+        "Pre-emptive and non-pre- emptive Schedulers",
+        "Priority Inversion",
+        "Mutual exclusion",
+        "Synchronization",
+        "Inter task communication mechanisms"
+      ],
+      "raw_text": "RTOS Concepts-Critical section, Shared Resources, Context Switching, Pre-emptive and non-pre- emptive Schedulers, Priority Inversion, Mutual exclusion, Synchronization, Inter task communication mechanisms."
+    },
+    {
+      "unit_number": 6,
+      "title": "Structure of \u00b5COS-II: Introduction to \u00b5COS-II",
+      "hours": 6,
+      "topics": [
+        "Structure of \u00b5COS-II: Introduction to \u00b5COS-II",
+        "kernel structure",
+        "Task States",
+        "Inter task communication",
+        "Task Scheduling",
+        "Task Synchronization",
+        "Critical section",
+        "Shared Resources",
+        "Context Switching",
+        "Priority Inversion",
+        "Mutual exclusion",
+        "Introduction to embedded Linux"
+      ],
+      "raw_text": "Structure of \u00b5COS-II: Introduction to \u00b5COS-II-, kernel structure, Task States, Inter task communication, Task Scheduling, Task Synchronization, Critical section, Shared Resources, Context Switching, Priority Inversion, Mutual exclusion. Introduction to embedded Linux."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

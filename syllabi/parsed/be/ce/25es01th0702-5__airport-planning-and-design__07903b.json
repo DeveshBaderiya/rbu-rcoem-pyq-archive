@@ -1,0 +1,58 @@
+{
+  "course_slug": "airport-planning-and-design",
+  "course_code": "25ES01TH0702-5",
+  "course_name": "Airport Planning and Design",
+  "source_file": "RBU-B.Tech-2-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Aircraft characteristics; Aircraft performance characteristics: Airport planning Airport Site",
+      "hours": null,
+      "topics": [
+        "Selection",
+        "Wind rose, cross wind component, Runway Orientation and configuration"
+      ],
+      "raw_text": "Selection; Wind rose, cross wind component, Runway Orientation and configuration."
+    },
+    {
+      "unit_number": 2,
+      "title": "Terminal Building, Facilities for passengers, Aircraft Parking",
+      "hours": null,
+      "topics": [
+        "Terminal Building, Facilities for passengers, Aircraft Parking"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Geometric Design of the Airfield: Determination of Runway Capacity and Delay - Taxiway and",
+      "hours": null,
+      "topics": [
+        "Gate Capacity"
+      ],
+      "raw_text": "Gate Capacity"
+    },
+    {
+      "unit_number": 4,
+      "title": "Air Traffic Management: Navigational aids: ground based systems, satellite based systems \u2013 Air",
+      "hours": null,
+      "topics": [
+        "traffic control and surveillance facilities",
+        "Visual Aids: AirPort marking and Lighting for runway, Taxiway and other areas",
+        "Air traffic control: Need",
+        "network",
+        "control aids",
+        "instrumental landing systems",
+        "advances in air traffic controls"
+      ],
+      "raw_text": "traffic control and surveillance facilities. Visual Aids: AirPort marking and Lighting for runway, Taxiway and other areas. Air traffic control: Need, network, control aids, instrumental landing systems, advances in air traffic controls."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

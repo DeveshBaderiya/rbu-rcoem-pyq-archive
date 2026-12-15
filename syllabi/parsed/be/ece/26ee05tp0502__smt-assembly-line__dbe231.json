@@ -1,0 +1,71 @@
+{
+  "course_slug": "smt-assembly-line",
+  "course_code": "26EE05TP0502",
+  "course_name": "SMT Assembly Line",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of SMT Assembly Line",
+      "hours": null,
+      "topics": [
+        "Introduction to SMT Assembly Plant"
+      ],
+      "raw_text": "Introduction to SMT Assembly Plant"
+    },
+    {
+      "unit_number": 2,
+      "title": "SOP of Equipment Used in SMT Assembly Line",
+      "hours": null,
+      "topics": [
+        "Significance of PPE / Electrostatic Discharge (ESD) in Protected Environment"
+      ],
+      "raw_text": "Significance of PPE / Electrostatic Discharge (ESD) in Protected Environment"
+    },
+    {
+      "unit_number": 3,
+      "title": "Programming of Pick & Place Machine",
+      "hours": null,
+      "topics": [
+        "Function",
+        "Major Specifications and SOP of Equipment used in Assembly Line Pick and Place Machine"
+      ],
+      "raw_text": "Function, Major Specifications and SOP of Equipment used in Assembly Line Pick and Place Machine"
+    },
+    {
+      "unit_number": 4,
+      "title": "Operation of Stencil Printer, SPI, AXI & AOI",
+      "hours": null,
+      "topics": [
+        "Semi-Automatic & Fully Automatic Stencil Printer Auto Loader and Unloader",
+        "Conveyors Solder Paste Inspection (SPI) Machine Reflow Oven Automatic Optical Inspection (AOI) System"
+      ],
+      "raw_text": "Semi-Automatic & Fully Automatic Stencil Printer Auto Loader and Unloader, Conveyors Solder Paste Inspection (SPI) Machine Reflow Oven Automatic Optical Inspection (AOI) System"
+    },
+    {
+      "unit_number": 5,
+      "title": "Temperature Profile Configuration in Reflow oven",
+      "hours": null,
+      "topics": [
+        "X-ray Machine 116 Wave Soldering Machine"
+      ],
+      "raw_text": "X-ray Machine Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 116 Wave Soldering Machine"
+    },
+    {
+      "unit_number": 6,
+      "title": "EHS in SMT Assembly Lineparameter variation, Control system components",
+      "hours": null,
+      "topics": [
+        "SMT Assembly Process Flow Introduction to ISO 9001 Quality Management Systems: Functional Test and Quality Auditing Process 117"
+      ],
+      "raw_text": "SMT Assembly Process Flow Introduction to ISO 9001 Quality Management Systems: Functional Test and Quality Auditing Process Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 117"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

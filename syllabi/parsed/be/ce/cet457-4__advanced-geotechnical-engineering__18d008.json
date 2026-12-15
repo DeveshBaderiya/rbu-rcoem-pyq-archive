@@ -1,0 +1,90 @@
+{
+  "course_slug": "advanced-geotechnical-engineering",
+  "course_code": "CET457-4",
+  "course_name": "Advanced Geotechnical Engineering",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "General Concepts",
+      "hours": null,
+      "topics": [
+        "\uf06c General Concepts: Soil Structure",
+        "Consistency of Cohesive Soils",
+        "plasticity",
+        "Clay Activity",
+        "Atterberg Limits",
+        "USCS and AASHTO Soil Classification. \uf06c Stresses in Soils: Geostatic and External Stresses in Soils",
+        "Pore Water Pressure Concept",
+        "Boussinesq and Westergaard Relationships for External Stress",
+        "Calculations",
+        "Effect of Ground Water Table. \uf06c Shear Strength of Soils: Stress Path",
+        "Mohr Circle",
+        "Mohr-Coulomb Failure Criteria",
+        "Shear Strength in the Laboratory (Direct Shear Test, Triaxial Compression Test, CU, UU and CD tests)",
+        "Skempton's Pore Water Pressure Parameters",
+        "Shear Strength in the Field (Vane Shear",
+        "CPT",
+        "SPT",
+        "PMT"
+      ],
+      "raw_text": "\uf06c General Concepts: Soil Structure, Consistency of Cohesive Soils, plasticity, Clay Activity, Atterberg Limits, USCS and AASHTO Soil Classification. \uf06c Stresses in Soils: Geostatic and External Stresses in Soils, Pore Water Pressure Concept, Boussinesq and Westergaard Relationships for External Stress. Calculations, Effect of Ground Water Table. \uf06c Shear Strength of Soils: Stress Path, Mohr Circle, Mohr-Coulomb Failure Criteria, Shear Strength in the Laboratory (Direct Shear Test, Triaxial Compression Test, CU, UU and CD tests), Skempton's Pore Water Pressure Parameters, Shear Strength in the Field (Vane Shear, CPT, SPT, PMT,"
+    },
+    {
+      "unit_number": 2,
+      "title": "CBR)",
+      "hours": null,
+      "topics": [
+        "\uf06c Settlement Analysis of Soils: Consolidation Theory",
+        "Immediate Settlement in Granular Soils",
+        "Primary consolidation",
+        "Secondary Compression",
+        "Time Rate of Settlement",
+        "Methods for Accelerating Consolidation Settlements",
+        "Pre-compression. \uf06c Design of Foundations: Introduction",
+        "general principles",
+        "strip and pad foundations",
+        "building on shrinkable soil",
+        "building on fill",
+        "raft foundation \u2013 variable soil and make up gound",
+        "pile foundation \u2013 choice",
+        "types",
+        "construction problems. \uf06c Introduction to Unsaturated Soil Mechanics: Types of problems",
+        "typical profiles of unsaturated",
+        "tropical and residual soil",
+        "expansive and collapsing type of soils",
+        "Origin and formation",
+        "identification and classification of expansive and collapsing soils",
+        "Contractile skin. \uf06c Collapse and Heave: Collapse potential and swell potential",
+        "importance and their determination by different laboratory methods",
+        "Heave prediction based on Oedometer tests",
+        "suction tests and empirical procedures",
+        "heave and collapse settlement"
+      ],
+      "raw_text": "\uf06c Settlement Analysis of Soils: Consolidation Theory, Immediate Settlement in Granular Soils, Primary consolidation, Secondary Compression, Time Rate of Settlement, Methods for Accelerating Consolidation Settlements, Pre-compression. \uf06c Design of Foundations: Introduction, general principles, strip and pad foundations, building on shrinkable soil, building on fill, raft foundation \u2013 variable soil and make up gound, pile foundation \u2013 choice, types; construction problems. \uf06c Introduction to Unsaturated Soil Mechanics: Types of problems, typical profiles of unsaturated, tropical and residual soil, expansive and collapsing type of soils. Origin and formation, identification and classification of expansive and collapsing soils, Contractile skin. \uf06c Collapse and Heave: Collapse potential and swell potential, importance and their determination by different laboratory methods, Heave prediction based on Oedometer tests, suction tests and empirical procedures, heave and collapse settlement."
+    },
+    {
+      "unit_number": 3,
+      "title": "178",
+      "hours": null,
+      "topics": [
+        "Shri Ramdeobaba College of Engineering and Management",
+        "Nagpur \uf06c Technical Forensic Investigation: Collection of data",
+        "proble characterization",
+        "development of failure hypotheses",
+        "a realistic backanalysis",
+        "field observations and performance monitoring",
+        "modelling of failure hypothesis and quality control of formal and technical aspects of the work",
+        "Numerical Problems"
+      ],
+      "raw_text": "Shri Ramdeobaba College of Engineering and Management, Nagpur \uf06c Technical Forensic Investigation: Collection of data, proble characterization, development of failure hypotheses, a realistic backanalysis, field observations and performance monitoring, modelling of failure hypothesis and quality control of formal and technical aspects of the work. Numerical Problems."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

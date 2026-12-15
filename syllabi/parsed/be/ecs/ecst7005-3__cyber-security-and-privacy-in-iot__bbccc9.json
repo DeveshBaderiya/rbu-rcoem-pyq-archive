@@ -1,0 +1,58 @@
+{
+  "course_slug": "cyber-security-and-privacy-in-iot",
+  "course_code": "ECST7005-3",
+  "course_name": "Cyber security and Privacy in IoT",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cybersecurity,Confidentiality, Integrity, and Availability (CIA)",
+      "hours": null,
+      "topics": [
+        "Security principles and models"
+      ],
+      "raw_text": "Security principles and models"
+    },
+    {
+      "unit_number": 2,
+      "title": "Security policies Encryption and Pretty Good Privacy (PGP)",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Vulnerability at various levels in IoT, Security at different levels in IoT",
+      "hours": null,
+      "topics": [
+        "perception, Network, Transport, Application"
+      ],
+      "raw_text": "perception, Network, Transport, Application"
+    },
+    {
+      "unit_number": 4,
+      "title": "Secure Elements in IoT, Hardware Authenticators, Trusted Platform Modules",
+      "hours": null,
+      "topics": [
+        "(TPM), Transport Layer Shell etc"
+      ],
+      "raw_text": "(TPM), Transport Layer Shell etc"
+    },
+    {
+      "unit_number": 5,
+      "title": "Use cases of deployment different security scenarios Hardware Authenticators",
+      "hours": null,
+      "topics": [
+        "Trusted Platform Modules (TPM), SSH etc"
+      ],
+      "raw_text": "Trusted Platform Modules (TPM), SSH etc."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

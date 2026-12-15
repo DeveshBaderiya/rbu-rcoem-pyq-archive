@@ -1,0 +1,87 @@
+{
+  "course_slug": "data-exploration-and-analytics",
+  "course_code": "26MC60TP1278",
+  "course_name": "Data Exploration & Analytics",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Data Analytics & Tools: Data Analytics vs Data Science, Types of Analytics",
+      "hours": null,
+      "topics": [
+        "Descriptive",
+        "Diagnostic",
+        "Predictive",
+        "Data Analytics lifecycle",
+        "Types of data (structured, unstructured, categorical, numerical)",
+        "Introduction to tools: Excel / Python (Pandas-overview)"
+      ],
+      "raw_text": "Descriptive, Diagnostic, Predictive, Data Analytics lifecycle, Types of data (structured, unstructured, categorical, numerical), Introduction to tools: Excel / Python (Pandas-overview)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Collection and Preprocessing: Types and sources of data: Structured, Unstructured, Semi",
+      "hours": null,
+      "topics": [
+        "structured",
+        "Data formats: CSV",
+        "JSON",
+        "XML",
+        "SQL",
+        "APIs",
+        "handling missing data",
+        "duplicate values",
+        "and outliers Data transformation: encoding",
+        "normalization",
+        "scaling",
+        "Data wrangling and cleaning",
+        "Handling missing data and outliers",
+        "Feature engineering and normalization"
+      ],
+      "raw_text": "structured, Data formats: CSV, JSON, XML, SQL, APIs, handling missing data, duplicate values, and outliers Data transformation: encoding, normalization, scaling, Data wrangling and cleaning, Handling missing data and outliers, Feature engineering and normalization."
+    },
+    {
+      "unit_number": 3,
+      "title": "Exploratory Data Analysis (EDA): Concept and importance of EDA, Summary statistics (mean",
+      "hours": null,
+      "topics": [
+        "median, variance, correlation",
+        "Univariate",
+        "bivariate",
+        "multivariate analysis",
+        "Pattern identification and hypothesis generation",
+        "Outlier detection and feature understanding"
+      ],
+      "raw_text": "median, variance, correlation), Univariate, bivariate, multivariate analysis, Pattern identification and hypothesis generation, Outlier detection and feature understanding."
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Visualization Techniques: Principles of data visualization, Charts: bar, pie, histogram, box",
+      "hours": null,
+      "topics": [
+        "plot",
+        "scatter plot",
+        "Correlation heatmaps",
+        "Dashboard concepts using Tableau or Python visualization",
+        "Storytelling with data"
+      ],
+      "raw_text": "plot, scatter plot, Correlation heatmaps, Dashboard concepts using Tableau or Python visualization. Storytelling with data."
+    },
+    {
+      "unit_number": 5,
+      "title": "Basic Analytics & Interpretation: Descriptive analytics techniques, Introduction to inferential",
+      "hours": null,
+      "topics": [
+        "statistics, Correlation vs causation, Trend analysis and pattern recognition. 27"
+      ],
+      "raw_text": "statistics, Correlation vs causation, Trend analysis and pattern recognition. 27"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

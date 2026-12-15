@@ -1,0 +1,77 @@
+{
+  "course_slug": "disaster-recovery-and-business-continuity-management",
+  "course_code": "CCT8001",
+  "course_name": "Disaster Recovery and Business Continuity Management",
+  "source_file": "RBU-CSE-CS-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Business Continuity Management (BCM) and Disaster Recovery (DR)-Terms and",
+      "hours": null,
+      "topics": [
+        "definitions, BCP under a Governance and BCP Policy making Project Scope and Planning"
+      ],
+      "raw_text": "definitions, BCP under a Governance and BCP Policy making Project Scope and Planning,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Business Organization Analysis, BCP Team Selection, Resource Requirements, Legal and Regulatory",
+      "hours": null,
+      "topics": [
+        "Requirements, Business Impact Analysis"
+      ],
+      "raw_text": "Requirements, Business Impact Analysis"
+    },
+    {
+      "unit_number": 3,
+      "title": "Concepts of threat, vulnerabilities, and hazard - Risk Management process - Risk assessment, risk control",
+      "hours": null,
+      "topics": [
+        "options analysis",
+        "risk control implementation",
+        "risk control decision",
+        "and risk reporting -Business Impact Analysis (BIA) concept",
+        "benefits and responsibilities - BIA methodology - Assessment of financial and operational impacts",
+        "identification of critical IT systems and applications",
+        "identifications of recovery requirements and BIA reporting"
+      ],
+      "raw_text": "options analysis, risk control implementation, risk control decision, and risk reporting -Business Impact Analysis (BIA) concept, benefits and responsibilities - BIA methodology - Assessment of financial and operational impacts, identification of critical IT systems and applications, identifications of recovery requirements and BIA reporting"
+    },
+    {
+      "unit_number": 4,
+      "title": "IT recovery strategy, Business continuity strategy development framework - Cost- benefit assessment",
+      "hours": null,
+      "topics": [
+        "Site assessment and selection - Selection of recovery options -Strategy considerations and selection - Linking strategy to plan - Coordinating with External Agencies -Business continuity plan contents - Information Systems aspects of BCP - Crisis Management - Emergency response plan and crisis communication plan - Awareness",
+        "training and communication - Plan activation - Business Continuity Planning Tools"
+      ],
+      "raw_text": "Site assessment and selection - Selection of recovery options -Strategy considerations and selection - Linking strategy to plan - Coordinating with External Agencies -Business continuity plan contents - Information Systems aspects of BCP - Crisis Management - Emergency response plan and crisis communication plan - Awareness, training and communication - Plan activation - Business Continuity Planning Tools."
+    },
+    {
+      "unit_number": 5,
+      "title": "Database recovery - Recovery Plan Development, Personnel Notification, DR site- concepts and",
+      "hours": null,
+      "topics": [
+        "management",
+        "Backups and Offsite Storage",
+        "Backup Media Formats",
+        "Software Escrow Arrangements",
+        "External Communications",
+        "Utilities Logistics and Supplies",
+        "Emergency Handling for Crisis Management",
+        "safety and rescue of personnel in emergency Plan maintenance requirements and parameters - Change management and control - Business Continuity Plan Audits",
+        "Disaster Recovery \u2013 Definitions - Backup and recovery - Threat and risk assessment - Site assessment and selection - Disaster Recovery Road map - Disaster Recovery Plan (DRP)preparation - Vendor selection and implementation - Difference between BCP and DRP - Systems and communication security during recovery and repair",
+        "ISMS policies",
+        "ISO 27000"
+      ],
+      "raw_text": "management, Backups and Offsite Storage, Backup Media Formats, Software Escrow Arrangements, External Communications, Utilities Logistics and Supplies, Emergency Handling for Crisis Management, safety and rescue of personnel in emergency Plan maintenance requirements and parameters - Change management and control - Business Continuity Plan Audits. Disaster Recovery \u2013 Definitions - Backup and recovery - Threat and risk assessment - Site assessment and selection - Disaster Recovery Road map - Disaster Recovery Plan (DRP)preparation - Vendor selection and implementation - Difference between BCP and DRP - Systems and communication security during recovery and repair, ISMS policies, ISO 27000"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

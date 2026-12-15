@@ -1,0 +1,85 @@
+{
+  "course_slug": "waste-water-engineering",
+  "course_code": "25ES01TH0502",
+  "course_name": "Waste Water Engineering",
+  "source_file": "RBU-B.Tech-CIVIL-INFRA-3-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "General Aspects of waste water sanitation and treatment: Necessity of sanitation and",
+      "hours": null,
+      "topics": [
+        "treatment",
+        "classification of waste water",
+        "system of sanitation",
+        "patterns of sewage collection systems",
+        "Estimation of storm water and sanitary waste water",
+        "Conveyance of sewage: Types, hydraulic design of sewer"
+      ],
+      "raw_text": "treatment, classification of waste water, system of sanitation, patterns of sewage collection systems. Estimation of storm water and sanitary waste water. Conveyance of sewage: Types, hydraulic design of sewer."
+    },
+    {
+      "unit_number": 2,
+      "title": "Laying of sewer: Procedure for laying of sewer to grade, testing of sewer line",
+      "hours": null,
+      "topics": [
+        "Sewer Appurtenances: Manhole",
+        "street inlets",
+        "storm water overflows",
+        "inverted syphons",
+        "flushing",
+        "ventilation",
+        "drop manhole",
+        "lamp hole",
+        "clean out and catch basin",
+        "House plumbing systems: Ideal requirements of HPS, types of HPS, anti-syphonage"
+      ],
+      "raw_text": "Sewer Appurtenances: Manhole, street inlets, storm water overflows, inverted syphons, flushing, ventilation, drop manhole, lamp hole, clean out and catch basin. House plumbing systems: Ideal requirements of HPS, types of HPS, anti-syphonage."
+    },
+    {
+      "unit_number": 3,
+      "title": "Characteristics of sewage: Physical, chemical and biological characteristics of wastewater",
+      "hours": null,
+      "topics": [
+        "and its significance",
+        "BOD rate constant",
+        "BOD equation and its application to simple analysis",
+        "Rural sanitation: Pit privy, aqua privy, bio-gas recovery",
+        "Septic tank including soak pit",
+        "(including design problem)",
+        "sullage collection and disposal",
+        "Wastewater treatment: Wastewater treatment flow sheet and its site selection"
+      ],
+      "raw_text": "and its significance, BOD rate constant, BOD equation and its application to simple analysis. Rural sanitation: Pit privy, aqua privy, bio-gas recovery. Septic tank including soak pit, (including design problem), sullage collection and disposal. Wastewater treatment: Wastewater treatment flow sheet and its site selection,"
+    },
+    {
+      "unit_number": 4,
+      "title": "Preliminary treatment: Screens, Grit chambers",
+      "hours": null,
+      "topics": [
+        "Primary treatment: Primary Settling Tank (including simple design)"
+      ],
+      "raw_text": "Primary treatment: Primary Settling Tank (including simple design)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Secondary treatment: Types of secondary treatment, principle of biological treatment",
+      "hours": null,
+      "topics": [
+        "aerobic and anaerobic treatment processes, activated sludge process and trickling filter",
+        "Treatment of sludge: sludge digestion, sludge drying beds",
+        "Disposal of wastewater: Disposal standards",
+        "disposal by dilution",
+        "disposal by land treatment"
+      ],
+      "raw_text": "aerobic and anaerobic treatment processes, activated sludge process and trickling filter. Treatment of sludge: sludge digestion, sludge drying beds. Disposal of wastewater: Disposal standards, disposal by dilution, disposal by land treatment."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

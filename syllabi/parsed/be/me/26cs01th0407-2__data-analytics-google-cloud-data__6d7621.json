@@ -1,0 +1,73 @@
+{
+  "course_slug": "data-analytics-google-cloud-data",
+  "course_code": "26CS01TH0407-2",
+  "course_name": "Data Analytics + Google Cloud Data",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "FUNDAMENTALS OF DATA ANALYTICS",
+      "hours": null,
+      "topics": [
+        "Definition and scope of data analytics",
+        "basic concept of the data analytics lifecycle",
+        "overview of types of analytics: descriptive",
+        "diagnostic",
+        "predictive and prescriptive"
+      ],
+      "raw_text": "Definition and scope of data analytics, basic concept of the data analytics lifecycle, overview of types of analytics: descriptive, diagnostic, predictive and prescriptive."
+    },
+    {
+      "unit_number": 2,
+      "title": "DATA STORAGE AND PROCESSING ON GCP",
+      "hours": null,
+      "topics": [
+        "Overview of Google Cloud Storage services",
+        "basic concept of BigQuery",
+        "overview of data ingestion techniques on GCP"
+      ],
+      "raw_text": "Overview of Google Cloud Storage services, basic concept of BigQuery, overview of data ingestion techniques on GCP."
+    },
+    {
+      "unit_number": 3,
+      "title": "BIG DATA PROCESSING AND ANALYTICS TOOLS",
+      "hours": null,
+      "topics": [
+        "Overview of big data processing frameworks",
+        "basic concept of Dataflow and Dataproc",
+        "basic concept of data pipelines on GCP"
+      ],
+      "raw_text": "Overview of big data processing frameworks, basic concept of Dataflow and Dataproc, basic concept of data pipelines on GCP."
+    },
+    {
+      "unit_number": 4,
+      "title": "DATA VISUALIZATION AND REPORTING",
+      "hours": null,
+      "topics": [
+        "Basic concept of data visualization principles",
+        "overview of Looker Studio (Data Studio)",
+        "basic concept of building dashboards and reports"
+      ],
+      "raw_text": "Basic concept of data visualization principles, overview of Looker Studio (Data Studio), basic concept of building dashboards and reports."
+    },
+    {
+      "unit_number": 5,
+      "title": "PREPARATION FOR DATA ANALYTICS CERTIFICATION",
+      "hours": null,
+      "topics": [
+        "Overview of the Google Cloud Data Analytics certification domains",
+        "basic concept of hands-on use of analytics tools on GCP",
+        "case studies of data analytics projects",
+        "overview of certification preparation guidance"
+      ],
+      "raw_text": "Overview of the Google Cloud Data Analytics certification domains, basic concept of hands-on use of analytics tools on GCP, case studies of data analytics projects, overview of certification preparation guidance."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,60 @@
+{
+  "course_slug": "digital-signal-processing",
+  "course_code": "26EE52TH1179-2",
+  "course_name": "Digital Signal Processing",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-M.Tech-Electrical-Vehicle-Technology-2026-27-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Introduction: Signals",
+        "systems and signal processing",
+        "classification of signal concept of discrete time signals",
+        "sampling of analog signal and sampling theorem",
+        "anatomy of digital filter",
+        "Discrete Time Signals & Systems: Classification",
+        "analysis of discrete time signals and systems",
+        "implementation of discrete time systems",
+        "correlation of discrete time signals",
+        "z transform and its application to the analysis of linear time invariant systems",
+        "Discrete and Fast Fourier Transforms: Frequency domain sampling",
+        "proportion of DFT",
+        "efficient computation of DFT: FFT algorithms",
+        "Quantization effects in the computation of M",
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2026-2027 the DFT",
+        "Digital Filters: Structures of FIR and IIR filters, design of FIR filters using windows",
+        "Optimum approximations of FIR filters using Parks- McClellan algorithm",
+        "Design of IIR filters from analog filters by bilinear transformations",
+        "impulse invariance method"
+      ],
+      "raw_text": "Introduction: Signals, systems and signal processing, classification of signal concept of discrete time signals, sampling of analog signal and sampling theorem, anatomy of digital filter. Discrete Time Signals & Systems: Classification, analysis of discrete time signals and systems, implementation of discrete time systems, correlation of discrete time signals, z transform and its application to the analysis of linear time invariant systems. Discrete and Fast Fourier Transforms: Frequency domain sampling, proportion of DFT, efficient computation of DFT: FFT algorithms, Quantization effects in the computation of M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2026-2027 the DFT. Digital Filters: Structures of FIR and IIR filters, design of FIR filters using windows; Optimum approximations of FIR filters using Parks- McClellan algorithm, Design of IIR filters from analog filters by bilinear transformations; impulse invariance method."
+    },
+    {
+      "unit_number": 2,
+      "title": "Applications",
+      "hours": null,
+      "topics": [
+        "of DSP"
+      ],
+      "raw_text": "of DSP:"
+    },
+    {
+      "unit_number": 3,
+      "title": "Applications",
+      "hours": null,
+      "topics": [
+        "of DSP to power system/power electronics/Instrumentation"
+      ],
+      "raw_text": "of DSP to power system/power electronics/Instrumentation."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260726,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "Electric Vehicle Tech",
+  "dept_slug": "evt"
+}

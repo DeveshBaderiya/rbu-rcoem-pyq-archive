@@ -1,0 +1,40 @@
+{
+  "course_slug": "sports-yoga-recreation",
+  "course_code": "24HS04PR0101",
+  "course_name": "Sports Yoga Recreation",
+  "source_file": "RBU-CSE-CS-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Unit",
+      "hours": null,
+      "topics": [
+        "Warm up and Cool Down and Stretching Exercises",
+        "General and Specific Exercises",
+        "Calculation of BMI & Resting Pulse Rate",
+        "General and Specific exercises for strength",
+        "Speed",
+        "Agility",
+        "Cardiovascular Endurance",
+        "Flexibility",
+        "Coordinative abilities",
+        "Practice of Fundamental Skills of Volleyball, Table Tennis and Chess, etc",
+        "Knowledge and practice of the Equipment used in a Gymnasium and its application",
+        "Yoga: Standing, Sitting, Prone & Supine positions",
+        "Suryanamaskar",
+        "Pranayama, Meditation and Relaxation Techniques",
+        "Recreational Games",
+        "Practice of Fundamental Skills of Basketball, Football, Carrom, etc",
+        "Health related Physical Fitness Test"
+      ],
+      "raw_text": "2: \u25cf Warm up and Cool Down and Stretching Exercises. \u25cf General and Specific Exercises. \u25cf Calculation of BMI & Resting Pulse Rate. \u25cf General and Specific exercises for strength, Speed, Agility, Cardiovascular Endurance, Flexibility, Coordinative abilities. \u25cf Practice of Fundamental Skills of Volleyball, Table Tennis and Chess, etc. \u25cf Knowledge and practice of the Equipment used in a Gymnasium and its application. \u25cf Yoga: Standing, Sitting, Prone & Supine positions. \u25cf Suryanamaskar. \u25cf Pranayama, Meditation and Relaxation Techniques. \u25cf Recreational Games. \u25cf Practice of Fundamental Skills of Basketball, Football, Carrom, etc. \u25cf Health related Physical Fitness Test."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,40 @@
+{
+  "course_slug": "english-for-professional-communication-ii",
+  "course_code": "26SM50PR1278",
+  "course_name": "English for Professional Communication II",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "English for Professional Communication II focuses on developing advanc",
+      "hours": null,
+      "topics": [
+        "English for Professional Communication II focuses on developing advanced English communication skills required for managerial",
+        "workplace",
+        "and professional interactions",
+        "The course emphasizes professional speaking",
+        "presentation delivery",
+        "workplace discussions",
+        "meeting communication",
+        "listening comprehension",
+        "persuasive speaking",
+        "professional writing",
+        "conversational fluency",
+        "and integrated communication practice through interactive language activities and expert feedback",
+        "Students will strengthen their confidence",
+        "accuracy",
+        "articulation",
+        "vocabulary usage",
+        "and ability to communicate effectively and professionally in business and organizational environments"
+      ],
+      "raw_text": "English for Professional Communication II focuses on developing advanced English communication skills required for managerial, workplace, and professional interactions. The course emphasizes professional speaking, presentation delivery, workplace discussions, meeting communication, listening comprehension, persuasive speaking, professional writing, conversational fluency, and integrated communication practice through interactive language activities and expert feedback. Students will strengthen their confidence, accuracy, articulation, vocabulary usage, and ability to communicate effectively and professionally in business and organizational environments."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

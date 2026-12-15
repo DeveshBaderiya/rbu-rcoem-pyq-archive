@@ -1,0 +1,84 @@
+{
+  "course_slug": "cognitive-robotics",
+  "course_code": "26ES03TH0706-1",
+  "course_name": "Cognitive Robotics",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO COGNITIVE ROBOTICS",
+      "hours": null,
+      "topics": [
+        "Definition and scope of cognitive robotics",
+        "distinction between programmed automation",
+        "and cognitive systems",
+        "Embodiment hypothesis: role of physical interaction in intelligence",
+        "Overview of cognitive architectures: SOAR, ACT-R, and Subsumption architecture",
+        "Symbolic vs connectionist approaches",
+        "knowledge representation using semantic networks and ontologies",
+        "Engineering, Teaching and Evaluation Scheme Session: 2026-27"
+      ],
+      "raw_text": "08 Hrs. Definition and scope of cognitive robotics, distinction between programmed automation, AI, and cognitive systems. Embodiment hypothesis: role of physical interaction in intelligence. Overview of cognitive architectures: SOAR, ACT-R, and Subsumption architecture. Symbolic vs connectionist approaches, knowledge representation using semantic networks and ontologies. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27"
+    },
+    {
+      "unit_number": 2,
+      "title": "COGNITIVE PERCEPTION AND ATTENTION",
+      "hours": null,
+      "topics": [
+        "Active perception and goal-driven sensing",
+        "Selective attention mechanisms",
+        "Object affordances and action-based understanding",
+        "Multimodal perception integrating vision, audio, and haptics",
+        "Spatial cognition: cognitive maps",
+        "landmark recognition",
+        "and environment representation"
+      ],
+      "raw_text": "08 Hrs. Active perception and goal-driven sensing. Selective attention mechanisms. Object affordances and action-based understanding. Multimodal perception integrating vision, audio, and haptics. Spatial cognition: cognitive maps, landmark recognition, and environment representation."
+    },
+    {
+      "unit_number": 3,
+      "title": "LEARNING AND DEVELOPMENTAL ROBOTICS",
+      "hours": null,
+      "topics": [
+        "Developmental learning concepts: exploration and motor babbling",
+        "Imitation learning and programming by demonstration",
+        "Memory systems: working, episodic, and procedural memory",
+        "Reinforcement learning for decision-making in dynamic environments"
+      ],
+      "raw_text": "08 Hrs. Developmental learning concepts: exploration and motor babbling. Imitation learning and programming by demonstration. Memory systems: working, episodic, and procedural memory. Reinforcement learning for decision-making in dynamic environments."
+    },
+    {
+      "unit_number": 4,
+      "title": "REASONING, PLANNING, AND ANTICIPATION",
+      "hours": null,
+      "topics": [
+        "Decision making under uncertainty using Bayesian and fuzzy logic",
+        "Predictive modeling and anticipation of future states",
+        "Planning methods: STRIPS, hierarchical task networks (HTN)",
+        "Introduction to Theory of Mind (ToM) for modeling intentions of agents"
+      ],
+      "raw_text": "08 Hrs. Decision making under uncertainty using Bayesian and fuzzy logic. Predictive modeling and anticipation of future states. Planning methods: STRIPS, hierarchical task networks (HTN). Introduction to Theory of Mind (ToM) for modeling intentions of agents."
+    },
+    {
+      "unit_number": 5,
+      "title": "SOCIAL COGNITION AND HUMAN-ROBOT INTERACTION",
+      "hours": null,
+      "topics": [
+        "Social robotics: emotion recognition, gesture and speech understanding",
+        "Human-robot collaboration and joint action",
+        "Natural language grounding in robotics",
+        "Ethical considerations",
+        "safety standards",
+        "and autonomous decision-making in human environments"
+      ],
+      "raw_text": "08 Hrs. Social robotics: emotion recognition, gesture and speech understanding. Human-robot collaboration and joint action. Natural language grounding in robotics. Ethical considerations, safety standards, and autonomous decision-making in human environments."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

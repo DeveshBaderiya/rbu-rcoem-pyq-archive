@@ -1,0 +1,61 @@
+{
+  "course_slug": "bharatnatayam",
+  "course_code": "24HS02PR0106-01",
+  "course_name": "Bharatnatayam",
+  "source_file": "RAI-2024-25_scheme-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical-1",
+      "hours": null,
+      "topics": [
+        "Practical-1:OrientationinBharatnatayam Practical-2:TattuAdavutill8,NaattaAdavu4Steps,PakkaAdavu1step",
+        "MettaAdavu1Step,KudittaMettaAdavu 4 Steps",
+        "Practical-3:Practicesessions Practical-4"
+      ],
+      "raw_text": "Practical-1:OrientationinBharatnatayam Practical-2:TattuAdavutill8,NaattaAdavu4Steps,PakkaAdavu1step, MettaAdavu1Step,KudittaMettaAdavu 4 Steps, Practical-3:Practicesessions Practical-4:"
+    },
+    {
+      "unit_number": 2,
+      "title": "TattaKudittaAdavu",
+      "hours": null,
+      "topics": [
+        "(Metta), TattaKudittaAdavu"
+      ],
+      "raw_text": "(Metta), TattaKudittaAdavu"
+    },
+    {
+      "unit_number": 3,
+      "title": "(Metta)",
+      "hours": null,
+      "topics": [
+        "2 Steps",
+        "TirmanamAdavu 3 Steps,KattuAdav-3 Steps",
+        "KattuAdav-3 Steps Practical-5:Practicesessions Practical-6:Tiramanam(front)3Steps,Repeatof Tiramanam(Overhead) 3Steps",
+        "Practical-7:Practicesessions Practical -8:finalpracticesessionsandperformances"
+      ],
+      "raw_text": "2 Steps, TirmanamAdavu 3 Steps,KattuAdav-3 Steps, KattuAdav-3 Steps Practical-5:Practicesessions Practical-6:Tiramanam(front)3Steps,Repeatof Tiramanam(Overhead) 3Steps, Practical-7:Practicesessions Practical -8:finalpracticesessionsandperformances."
+    },
+    {
+      "unit_number": 4,
+      "title": "Recommended reading",
+      "hours": null,
+      "topics": [
+        "IntroductiontoBharata'sNatyasastra,AdyaRangacharya,2011 2",
+        "TheNatyasastra and theBodyinPerformance:EssaysontheAncient Text",
+        "edited bySreenath Nair,2015 3",
+        "Bharatanatyam How to ...: A Step-by-step Approach to Learn the Classical Form",
+        "EshwarJayalakshmi,2011 46 RBU",
+        "Nagpur ("
+      ],
+      "raw_text": "1. IntroductiontoBharata'sNatyasastra,AdyaRangacharya,2011 2. TheNatyasastra and theBodyinPerformance:EssaysontheAncient Text, edited bySreenath Nair,2015 3. Bharatanatyam How to ...: A Step-by-step Approach to Learn the Classical Form, EshwarJayalakshmi,2011 46 RBU, Nagpur ("
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

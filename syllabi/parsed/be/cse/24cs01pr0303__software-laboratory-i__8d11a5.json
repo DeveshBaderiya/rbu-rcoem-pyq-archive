@@ -1,0 +1,45 @@
+{
+  "course_slug": "software-laboratory-i",
+  "course_code": "24CS01PR0303",
+  "course_name": "Software Laboratory \u2013 I",
+  "source_file": "RBU-CSE-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practicals based on the following syllabus",
+      "hours": null,
+      "topics": [
+        "Practicals based on the following syllabus",
+        "Python Execution model and Basic building blocks of Python"
+      ],
+      "raw_text": "Practicals based on the following syllabus: \u2022 Python Execution model and Basic building blocks of Python"
+    },
+    {
+      "unit_number": 2,
+      "title": "Programs/Scripts/Modules",
+      "hours": null,
+      "topics": [
+        "Various keywords, Operators , control and loop constructs used in Python",
+        "User defined Function generation in Python",
+        "Dealing with Python files",
+        "Modules and Packages SciPy",
+        "an Open Source Python- based library",
+        "which is used in mathematics",
+        "scientific computing",
+        "Engineering",
+        "and technical computing",
+        "Developing small mathematical applications using packages like Numpy, Matplotlib etc",
+        "Introduction of with Web scraping and its need",
+        "Application development to scrape the web with the help of standard libraries like Requests and bs4(Beautiful Soup)"
+      ],
+      "raw_text": "\u2022 Various keywords, Operators , control and loop constructs used in Python \u2022 User defined Function generation in Python \u2022 Dealing with Python files, Modules and Packages SciPy, an Open Source Python- based library, which is used in mathematics, scientific computing, Engineering, and technical computing. \u2022 Developing small mathematical applications using packages like Numpy, Matplotlib etc. \u2022 Introduction of with Web scraping and its need \u2022 Application development to scrape the web with the help of standard libraries like Requests and bs4(Beautiful Soup)."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250617,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

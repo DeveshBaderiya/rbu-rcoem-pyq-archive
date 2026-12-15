@@ -1,0 +1,108 @@
+{
+  "course_slug": "iot-system-architecture-mdm-course",
+  "course_code": "26EE05TH0506-1",
+  "course_name": "IoT System Architecture (MDM Course)",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "IoT Fundamentals and Architecture Models",
+      "hours": null,
+      "topics": [
+        "Evolution of IoT and its characteristics",
+        "IoT ecosystem and stakeholders",
+        "IoT vs M2M vs Cyber-Physical Systems",
+        "3-layer and 5-layer architecture models",
+        "Functional blocks of IoT systems",
+        "IPv6 in IoT and device addressing",
+        "Middleware in IoT",
+        "Scalability",
+        "reliability and heterogeneity challenges"
+      ],
+      "raw_text": "Evolution of IoT and its characteristics, IoT ecosystem and stakeholders, IoT vs M2M vs Cyber-Physical Systems, 3-layer and 5-layer architecture models, Functional blocks of IoT systems, IPv6 in IoT and device addressing, Middleware in IoT, Scalability, reliability and heterogeneity challenges"
+    },
+    {
+      "unit_number": 2,
+      "title": "IoT Communication & Networking Technologies",
+      "hours": null,
+      "topics": [
+        "OSI vs TCP/IP model in IoT",
+        "IPv4 vs IPv6",
+        "Wi-Fi",
+        "Bluetooth",
+        "ZigBee",
+        "NFCLoRa",
+        "NB- IoT",
+        "Sigfox",
+        "5GApplication protocols: MQTT",
+        "CoAP",
+        "HTTP",
+        "Transport protocols: TCP vs UDP",
+        "QoS levels in MQTT",
+        "Data formats: JSON",
+        "XML",
+        "CBOR",
+        "Protocol selection strategy and interoperability"
+      ],
+      "raw_text": "OSI vs TCP/IP model in IoT, IPv4 vs IPv6, Wi-Fi, Bluetooth, ZigBee, NFCLoRa, NB- IoT, Sigfox, 5GApplication protocols: MQTT, CoAP, HTTP, Transport protocols: TCP vs UDP, QoS levels in MQTT, Data formats: JSON, XML, CBOR, Protocol selection strategy and interoperability"
+    },
+    {
+      "unit_number": 3,
+      "title": "Edge, Fog and Cloud Computing in IoT",
+      "hours": null,
+      "topics": [
+        "Cloud computing models: IaaS",
+        "PaaS",
+        "SaaS",
+        "IoT cloud platforms overview",
+        "Edge computing architecture and analytics",
+        "Fog computing architecture",
+        "IoT gateway architecture",
+        "Edge vs Cloud comparison",
+        "Data lifecycle in IoT",
+        "Scalability",
+        "latency and cost-performance trade-offs"
+      ],
+      "raw_text": "Cloud computing models: IaaS, PaaS, SaaS, IoT cloud platforms overview, Edge computing architecture and analytics, Fog computing architecture, IoT gateway architecture, Edge vs Cloud comparison, Data lifecycle in IoT, Scalability, latency and cost-performance trade-offs"
+    },
+    {
+      "unit_number": 4,
+      "title": "IoT Security, Privacy and Risk Management",
+      "hours": null,
+      "topics": [
+        "CIA triad and threat modeling",
+        "Device authentication mechanisms",
+        "Symmetric and asymmetric encryption",
+        "TLS/SSL and PKI in IoT",
+        "Role-Based Access Control (RBAC)",
+        "Common IoT attacks (DoS, Replay, MITM, Botnets)Privacy issues and regulatory considerations",
+        "Security-by-design principles 183"
+      ],
+      "raw_text": "CIA triad and threat modeling, Device authentication mechanisms, Symmetric and asymmetric encryption, TLS/SSL and PKI in IoT, Role-Based Access Control (RBAC), Common IoT attacks (DoS, Replay, MITM, Botnets)Privacy issues and regulatory considerations, Security-by-design principles Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 183"
+    },
+    {
+      "unit_number": 5,
+      "title": "IoT System Design and Case Studies",
+      "hours": null,
+      "topics": [
+        "IoT system design methodology",
+        "Requirement and stakeholder analysis",
+        "Technology and protocol selection",
+        "Smart City architecture",
+        "Industrial IoT (IIoT)Smart Agriculture systems",
+        "Healthcare IoT systems",
+        "Emerging trends: AIoT",
+        "Digital Twin",
+        "Green IoT 184 (MDM \u2013 4 [Embedded Systems and IoT Track])"
+      ],
+      "raw_text": "IoT system design methodology, Requirement and stakeholder analysis, Technology and protocol selection, Smart City architecture, Industrial IoT (IIoT)Smart Agriculture systems, Healthcare IoT systems, Emerging trends: AIoT, Digital Twin, Green IoT Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 184 Syllabus for Semester VI, (MDM \u2013 4 [Embedded Systems and IoT Track])"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

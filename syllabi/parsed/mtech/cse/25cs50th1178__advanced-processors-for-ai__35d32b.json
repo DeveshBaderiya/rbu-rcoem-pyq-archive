@@ -1,0 +1,86 @@
+{
+  "course_slug": "advanced-processors-for-ai",
+  "course_code": "25CS50TH1178",
+  "course_name": "Advanced processors for AI",
+  "source_file": "RBU-M-tech-2025-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "ARM Introduction and Pipeline structures",
+      "hours": null,
+      "topics": [
+        "ARM Design Philosophy & RISC Architecture, Programmer's Model",
+        "ARM Cortex M",
+        "Cortex M Architecture",
+        "ARM Cortex-M Internals & Debugging",
+        "Thumb-2 and Instruction Set Architecture",
+        "Instruction Examples"
+      ],
+      "raw_text": "ARM Design Philosophy & RISC Architecture, Programmer's Model. ARM Cortex M, Cortex M Architecture, ARM Cortex-M Internals & Debugging, Thumb-2 and Instruction Set Architecture, Instruction Examples."
+    },
+    {
+      "unit_number": 2,
+      "title": "Embedded C",
+      "hours": null,
+      "topics": [
+        "Embedded System",
+        "Programming Embedded system",
+        "Factor for selecting the Programming language",
+        "Embedded C programming Language"
+      ],
+      "raw_text": "Embedded System, Programming Embedded system, Factor for selecting the Programming language, Embedded C programming Language."
+    },
+    {
+      "unit_number": 3,
+      "title": "Timer, converters and GPIOs",
+      "hours": null,
+      "topics": [
+        "GPIO Configuration",
+        "Timers",
+        "ADC & DAC Basics",
+        "Interfacing IO devices",
+        "Interrupts",
+        "Protocol configurations"
+      ],
+      "raw_text": "GPIO Configuration, Timers, ADC & DAC Basics, Interfacing IO devices, Interrupts, Protocol configurations"
+    },
+    {
+      "unit_number": 4,
+      "title": "Helium Architecture and Instruction Set",
+      "hours": null,
+      "topics": [
+        "Helium Fundamentals",
+        "Helium Registers",
+        "Instruction Examples",
+        "Helium Vector Processing",
+        "Helium Instruction Set: Data Processing Instructions",
+        "Memory Access Instructions",
+        "Helium Branch",
+        "Scalar and Other Instructions"
+      ],
+      "raw_text": "Helium Fundamentals, Helium Registers, Instruction Examples, Helium Vector Processing, Helium Instruction Set: Data Processing Instructions, Memory Access Instructions, Helium Branch, Scalar and Other Instructions"
+    },
+    {
+      "unit_number": 5,
+      "title": "Neural Networks and Machine Learning",
+      "hours": null,
+      "topics": [
+        "Introduction to Neural Networks",
+        "Cortex Microcontroller Software Interface Standard (CMSIS)-NN",
+        "Tensor Flow Lite for Microcontrollers",
+        "Model Conversion",
+        "Model Deployment",
+        "Converting a Neural Network for Helium",
+        "Sample use cases"
+      ],
+      "raw_text": "Introduction to Neural Networks, Cortex Microcontroller Software Interface Standard (CMSIS)-NN, Tensor Flow Lite for Microcontrollers, Model Conversion, Model Deployment, Converting a Neural Network for Helium, Sample use cases."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

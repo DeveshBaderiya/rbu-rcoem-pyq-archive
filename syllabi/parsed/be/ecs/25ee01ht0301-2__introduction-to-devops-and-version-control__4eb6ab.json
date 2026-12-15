@@ -1,0 +1,87 @@
+{
+  "course_slug": "introduction-to-devops-and-version-control",
+  "course_code": "25EE01HT0301-2",
+  "course_name": "Introduction to DevOps and Version Control",
+  "source_file": "RBU_ECS_2025_26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of DevOps",
+      "hours": 7,
+      "topics": [
+        "Evolution of Software Development",
+        "Traditional Development vs Agile vs DevOps",
+        "DevOps Principles and Culture",
+        "DevOps Lifecycle",
+        "Benefits and Challenges of DevOps Roles and Responsibilities in DevOps Teams"
+      ],
+      "raw_text": "Evolution of Software Development, Traditional Development vs Agile vs DevOps, DevOps Principles and Culture , DevOps Lifecycle , Benefits and Challenges of DevOps Roles and Responsibilities in DevOps Teams"
+    },
+    {
+      "unit_number": 2,
+      "title": "Linux for Devops",
+      "hours": 7,
+      "topics": [
+        "User and Group Management",
+        "Password Policies",
+        "Environment Variables",
+        "Process Management",
+        "Job Scheduling",
+        "System Services and Daemons",
+        "Systemd Fundamentals",
+        "Resource Monitoring ,Input and Output Handling",
+        "Text Processing Tools (grep, awk, sed)",
+        "Automation Scripts for DevOps Tasks",
+        "Log File Analysis"
+      ],
+      "raw_text": "User and Group Management, Password Policies, Environment Variables , Process Management , Job Scheduling , System Services and Daemons , Systemd Fundamentals , Resource Monitoring ,Input and Output Handling , Text Processing Tools (grep, awk, sed) , Automation Scripts for DevOps Tasks, Log File Analysis"
+    },
+    {
+      "unit_number": 3,
+      "title": "Linux Networking and Security",
+      "hours": 7,
+      "topics": [
+        "Linux Networking Fundamentals",
+        "IP Addressing and DNS",
+        "Network Configuration ,SSH and Remote Access",
+        "Linux Firewall Configuration",
+        "Security Best Practices ,Access Control and Sudo ,SSL/TLS Concepts ,Security Monitoring",
+        "SCP and Rsync",
+        "Network Troubleshooting Tools"
+      ],
+      "raw_text": "Linux Networking Fundamentals, IP Addressing and DNS , Network Configuration ,SSH and Remote Access , Linux Firewall Configuration , Security Best Practices ,Access Control and Sudo ,SSL/TLS Concepts ,Security Monitoring, SCP and Rsync , Network Troubleshooting Tools"
+    },
+    {
+      "unit_number": 4,
+      "title": "Version Control in DevOps and Project Management",
+      "hours": 7,
+      "topics": [
+        "Introduction to Version Control",
+        "Centralized vs Distributed Version Control Systems ,Git Architecture and Workflow",
+        "Repository Creation and Management",
+        "Branching",
+        "Branch Protection Rules Merging",
+        "and Rebasing ,Conflict Resolution and Best Practices"
+      ],
+      "raw_text": "Introduction to Version Control , Centralized vs Distributed Version Control Systems ,Git Architecture and Workflow , Repository Creation and Management , Branching, Branch Protection Rules Merging, and Rebasing ,Conflict Resolution and Best Practices"
+    },
+    {
+      "unit_number": 5,
+      "title": "Collaborative Development with GitHub/GitLab",
+      "hours": 7,
+      "topics": [
+        "Remote Repositories",
+        "GitHub/GitLab Features",
+        "Forking and Cloning Repositories ,Pull Requests and Merge Requests ,Code Review Practices ,team Collaboration and Repository Management"
+      ],
+      "raw_text": "Remote Repositories , GitHub/GitLab Features , Forking and Cloning Repositories ,Pull Requests and Merge Requests ,Code Review Practices ,team Collaboration and Repository Management"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -1,0 +1,71 @@
+{
+  "course_slug": "constitution-of-india",
+  "course_code": "HUT152",
+  "course_name": "Constitution of India",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Meaning of the constitution law and constitutionalism",
+      "hours": null,
+      "topics": [
+        "Meaning of the constitution law and constitutionalism"
+      ],
+      "raw_text": "2."
+    },
+    {
+      "unit_number": 3,
+      "title": "Historical perspective of the Constitution of India",
+      "hours": null,
+      "topics": [
+        "Salient features and characteristics of the Constitution of India 4"
+      ],
+      "raw_text": "3. Salient features and characteristics of the Constitution of India 4."
+    },
+    {
+      "unit_number": 4,
+      "title": "Scheme of the Fundamental Rights",
+      "hours": null,
+      "topics": [
+        "The scheme of the Fundamental Duties and its legal status 6",
+        "The Directive Principles of State Policy \u2013 Its importance and implementation 7",
+        "Federal structure and distribution of legislative and financial powers between the Union and the"
+      ],
+      "raw_text": "5. The scheme of the Fundamental Duties and its legal status 6. The Directive Principles of State Policy \u2013 Its importance and implementation 7. Federal structure and distribution of legislative and financial powers between the Union and the"
+    },
+    {
+      "unit_number": 5,
+      "title": "States",
+      "hours": null,
+      "topics": [
+        "Parliamentary Form of Government in India \u2013 The constitution powers and status of the President of"
+      ],
+      "raw_text": "8. Parliamentary Form of Government in India \u2013 The constitution powers and status of the President of"
+    },
+    {
+      "unit_number": 6,
+      "title": "India",
+      "hours": null,
+      "topics": [
+        "Union Executive: structure, functions 10",
+        "Judiciary: Structure",
+        "role with special reference to PIL",
+        "writ petitions",
+        "strengthening of democracy & social justice 11",
+        "Amendment of the Constitutional Powers and Procedure 12",
+        "Emergency Provisions: National Emergency, President Rule, Financial Emergency 13",
+        "Local Self Government \u2013 Constitutional Scheme in India 14",
+        "Provisions of civil services: Characteristics, functions, merits and demerits 15",
+        "Democratic principles in industry"
+      ],
+      "raw_text": "9. Union Executive: structure, functions 10. Judiciary: Structure, role with special reference to PIL, writ petitions, strengthening of democracy & social justice 11. Amendment of the Constitutional Powers and Procedure 12. Emergency Provisions: National Emergency, President Rule, Financial Emergency 13. Local Self Government \u2013 Constitutional Scheme in India 14. Provisions of civil services: Characteristics, functions, merits and demerits 15. Democratic principles in industry"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

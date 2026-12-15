@@ -1,0 +1,88 @@
+{
+  "course_slug": "artificial-intelligence-professional-core",
+  "course_code": "26ESPSE04TH0606-5",
+  "course_name": "Artificial Intelligence Professional Core",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Artificial Intelligence and Agents",
+      "hours": null,
+      "topics": [
+        "Introduction to AI",
+        "history and applications",
+        "task domains",
+        "Basics of problem solving",
+        "problem characteristics",
+        "problem representation (toy and real-world problems)",
+        "Intelligent agents",
+        "rational agents",
+        "task environment",
+        "performance measures",
+        "simple real-world examples of AI systems"
+      ],
+      "raw_text": "07 Hrs. Introduction to AI, history and applications, task domains, Basics of problem solving, problem characteristics, problem representation (toy and real-world problems); Intelligent agents, rational agents, task environment, performance measures, simple real-world examples of AI systems"
+    },
+    {
+      "unit_number": 2,
+      "title": "Uninformed Search Techniques",
+      "hours": null,
+      "topics": [
+        "State space representation",
+        "Breadth First Search",
+        "Depth First Search",
+        "Uniform Cost Search",
+        "Depth Limited Search",
+        "Iterative Deepening DFS",
+        "Bidirectional Search",
+        "simple problem-solving examples"
+      ],
+      "raw_text": "7 Hrs. State space representation, Breadth First Search, Depth First Search, Uniform Cost Search, Depth Limited Search, Iterative Deepening DFS, Bidirectional Search, simple problem-solving examples"
+    },
+    {
+      "unit_number": 3,
+      "title": "Informed Search and Learning Basics",
+      "hours": null,
+      "topics": [
+        "Heuristic based search, Greedy Best First Search, A* Search",
+        "Local search algorithms: Hill- climbing, Genetic Algorithms (conceptual)",
+        "Introduction to learning in AI, basic idea of machine learning"
+      ],
+      "raw_text": "7 Hrs. Heuristic based search, Greedy Best First Search, A* Search; Local search algorithms: Hill- climbing, Genetic Algorithms (conceptual); Introduction to learning in AI, basic idea of machine learning"
+    },
+    {
+      "unit_number": 4,
+      "title": "Adversarial Search and Constraint Satisfaction",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2026-27 143 of 257 Two-player games",
+        "Min-Max algorithm",
+        "Alpha-Beta pruning (conceptual)",
+        "Constraint Satisfaction Problems",
+        "backtracking search",
+        "constraint propagation",
+        "real-world examples (puzzles, scheduling)"
+      ],
+      "raw_text": "7 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 143 of 257 Two-player games, Min-Max algorithm, Alpha-Beta pruning (conceptual); Constraint Satisfaction Problems, backtracking search, constraint propagation, real-world examples (puzzles, scheduling)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Knowledge Representation and Introduction to Modern AI",
+      "hours": null,
+      "topics": [
+        "Propositional logic",
+        "First Order Logic (basic syntax and semantics)",
+        "inference mechanisms (forward and backward chaining)",
+        "Introduction to probability and Bayes\u2018 theorem, Na\u00efve Bayes (concept only)"
+      ],
+      "raw_text": "7 Hrs. Propositional logic, First Order Logic (basic syntax and semantics), inference mechanisms (forward and backward chaining); Introduction to probability and Bayes\u2018 theorem, Na\u00efve Bayes (concept only);"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

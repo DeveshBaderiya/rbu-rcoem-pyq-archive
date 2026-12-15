@@ -1,0 +1,88 @@
+{
+  "course_slug": "foundations-of-business-english",
+  "course_code": "26HS02TP0201",
+  "course_name": "Foundations of Business English",
+  "source_file": "ECS-Scheme-and-Syllabus_RBU_2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Listening Comprehension and Remedial Grammar 5 Hours Listening Comprehension: Active",
+      "hours": null,
+      "topics": [
+        "listening",
+        "Reasons for poor listening",
+        "Barriers to effective listening",
+        "Traits of a good listener",
+        "Note-making Remedial Grammar: Common Errors in Indian English",
+        "Subject-verb agreement",
+        "Tenses"
+      ],
+      "raw_text": "listening, Reasons for poor listening, Barriers to effective listening, Traits of a good listener, Note-making Remedial Grammar: Common Errors in Indian English, Subject-verb agreement, Tenses"
+    },
+    {
+      "unit_number": 2,
+      "title": "Structural Communication and Reading Comprehension 5 Hours",
+      "hours": null,
+      "topics": [
+        "Verbal Aptitude: Para-jumbles",
+        "Analogies",
+        "Sentence completion",
+        "Syllogisms Business Vocabulary: Use of power verbs",
+        "power adjectives and power adverbs",
+        "Common technical affixes",
+        "Avoiding corporate jargons Reading Comprehension: Types and Strategies"
+      ],
+      "raw_text": "Verbal Aptitude: Para-jumbles, Analogies, Sentence completion, Syllogisms Business Vocabulary: Use of power verbs, power adjectives and power adverbs, Common technical affixes, Avoiding corporate jargons Reading Comprehension: Types and Strategies"
+    },
+    {
+      "unit_number": 3,
+      "title": "Speaking Skills",
+      "hours": null,
+      "topics": [
+        "5 Hours Public Speaking: Mechanics of Public Speaking",
+        "Five-C model of storytelling (audience-centric)",
+        "principles of effective introductions and welcome addresses",
+        "and questioning techniques",
+        "Professional Oral Communication: Meetings",
+        "Seeking and giving feedback",
+        "Professional Etiquette: greetings",
+        "introductions",
+        "politeness strategies",
+        "telephone and virtual communication"
+      ],
+      "raw_text": "5 Hours Public Speaking: Mechanics of Public Speaking, Five-C model of storytelling (audience-centric), principles of effective introductions and welcome addresses, and questioning techniques. Professional Oral Communication: Meetings, Seeking and giving feedback, Professional Etiquette: greetings, introductions, politeness strategies, telephone and virtual communication"
+    },
+    {
+      "unit_number": 4,
+      "title": "Communication for Employment 5 Hours",
+      "hours": null,
+      "topics": [
+        "Group Discussions: concepts",
+        "types",
+        "roles",
+        "and evaluation parameters R\u00e9sum\u00e9 Building: structure",
+        "content",
+        "and formatting techniques Introduction to Interview Skills: types of interviews",
+        "commonly asked questions",
+        "and response strategies"
+      ],
+      "raw_text": "Group Discussions: concepts, types, roles, and evaluation parameters R\u00e9sum\u00e9 Building: structure, content, and formatting techniques Introduction to Interview Skills: types of interviews, commonly asked questions, and response strategies"
+    },
+    {
+      "unit_number": 5,
+      "title": "Professional Communication",
+      "hours": null,
+      "topics": [
+        "6 Hours Principles of professional document design Academic and professional email writing (format, tone, etiquette) Instruction writing (clarity, sequencing, audience awareness) Statement of Purpose (SOP): structure and content Introduction to AI-assisted communication (AI prompts and applications) and Ethical considerations in the use of AI in professional communication"
+      ],
+      "raw_text": "6 Hours Principles of professional document design Academic and professional email writing (format, tone, etiquette) Instruction writing (clarity, sequencing, audience awareness) Statement of Purpose (SOP): structure and content Introduction to AI-assisted communication (AI prompts and applications) and Ethical considerations in the use of AI in professional communication"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

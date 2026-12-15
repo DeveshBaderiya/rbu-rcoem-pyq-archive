@@ -1,0 +1,80 @@
+{
+  "course_slug": "fundamentals-of-robotics-03-00-00",
+  "course_code": "26ES03TH0307-2",
+  "course_name": "Fundamentals of Robotics 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO ROBOTICS",
+      "hours": null,
+      "topics": [
+        "0 Definition and history of robotics",
+        "laws of robotics",
+        "classification of robots",
+        "basic concept of robot generations",
+        "advantages and limitations of robots"
+      ],
+      "raw_text": "0 Definition and history of robotics, laws of robotics, classification of robots, basic concept of robot generations, advantages and limitations of robots."
+    },
+    {
+      "unit_number": 2,
+      "title": "ROBOT ANATOMY AND MECHANICAL COMPONENTS",
+      "hours": null,
+      "topics": [
+        "0 Robot anatomy: links and joints",
+        "basic concept of degrees of freedom",
+        "overview of robot configurations: Cartesian",
+        "cylindrical",
+        "spherical and articulated",
+        "basic concept of end effectors and grippers"
+      ],
+      "raw_text": "0 Robot anatomy: links and joints, basic concept of degrees of freedom, overview of robot configurations: Cartesian, cylindrical, spherical and articulated, basic concept of end effectors and grippers."
+    },
+    {
+      "unit_number": 3,
+      "title": "SENSORS AND ACTUATORS IN ROBOTICS",
+      "hours": null,
+      "topics": [
+        "0 Overview of classification of sensors used in robots: position",
+        "proximity and force sensors",
+        "basic concept of actuators: pneumatic",
+        "hydraulic and electric",
+        "sensor and actuator selection criteria"
+      ],
+      "raw_text": "0 Overview of classification of sensors used in robots: position, proximity and force sensors, basic concept of actuators: pneumatic, hydraulic and electric, sensor and actuator selection criteria."
+    },
+    {
+      "unit_number": 4,
+      "title": "ROBOT CONTROL AND PROGRAMMING",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of robot control systems",
+        "overview of robot programming methods: teach pendant and offline programming",
+        "introduction to robot programming languages",
+        "basic concept of robot work cell design"
+      ],
+      "raw_text": "0 Basic concept of robot control systems, overview of robot programming methods: teach pendant and offline programming, introduction to robot programming languages, basic concept of robot work cell design."
+    },
+    {
+      "unit_number": 5,
+      "title": "APPLICATIONS OF ROBOTICS",
+      "hours": null,
+      "topics": [
+        "0 Overview of industrial applications: material handling",
+        "welding and assembly",
+        "basic concept of applications in healthcare",
+        "agriculture and service sectors",
+        "emerging trends in robotics"
+      ],
+      "raw_text": "0 Overview of industrial applications: material handling, welding and assembly, basic concept of applications in healthcare, agriculture and service sectors, emerging trends in robotics."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

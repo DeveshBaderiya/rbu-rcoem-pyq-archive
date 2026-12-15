@@ -1,0 +1,96 @@
+{
+  "course_slug": "data-exploration-and-visualization",
+  "course_code": "26ES03TH0606-2",
+  "course_name": "Data Exploration and Visualization",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of Data Exploration",
+      "hours": null,
+      "topics": [
+        "Introduction to data analytics ecosystem and its role in Robotics and AI",
+        "Types of datasets: structured, semi-structured, and unstructured",
+        "Data structures such as tables, arrays, and data frames",
+        "Data acquisition from sensors, CSV files, databases, and APIs",
+        "Data quality dimensions: accuracy, completeness, consistency, and validity",
+        "Basics of descriptive statistics including mean",
+        "median",
+        "mode",
+        "variance",
+        "and standard deviation",
+        "Data distributions, summaries, and introductory data understanding techniques"
+      ],
+      "raw_text": "08 Hrs. Introduction to data analytics ecosystem and its role in Robotics and AI. Types of datasets: structured, semi-structured, and unstructured. Data structures such as tables, arrays, and data frames. Data acquisition from sensors, CSV files, databases, and APIs. Data quality dimensions: accuracy, completeness, consistency, and validity. Basics of descriptive statistics including mean, median, mode, variance, and standard deviation. Data distributions, summaries, and introductory data understanding techniques."
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Preparation for Exploration",
+      "hours": null,
+      "topics": [
+        "Data pre-processing concepts and importance",
+        "Missing value treatment methods",
+        "Outlier detection and handling techniques",
+        "Data cleaning, duplicate removal, and consistency checks",
+        "Data transformation, encoding, and aggregation",
+        "Data normalization methods and feature scaling techniques",
+        "Sampling methods including random",
+        "stratified",
+        "and systematic sampling for representative analysis"
+      ],
+      "raw_text": "08 Hrs. Data pre-processing concepts and importance. Missing value treatment methods. Outlier detection and handling techniques. Data cleaning, duplicate removal, and consistency checks. Data transformation, encoding, and aggregation. Data normalization methods and feature scaling techniques. Sampling methods including random, stratified, and systematic sampling for representative analysis."
+    },
+    {
+      "unit_number": 3,
+      "title": "Exploratory Data Analysis (EDA)",
+      "hours": null,
+      "topics": [
+        "Introduction to EDA and its objectives",
+        "Univariate, bivariate, and multivariate analysis",
+        "Correlation and covariance analysis",
+        "Pattern identification and anomaly detection",
+        "Trend discovery from datasets",
+        "Hypothesis generation through data observation",
+        "Dimensional summaries using grouping, pivot tables, and aggregation techniques"
+      ],
+      "raw_text": "08 Hrs. Introduction to EDA and its objectives. Univariate, bivariate, and multivariate analysis. Correlation and covariance analysis. Pattern identification and anomaly detection. Trend discovery from datasets. Hypothesis generation through data observation. Dimensional summaries using grouping, pivot tables, and aggregation techniques."
+    },
+    {
+      "unit_number": 4,
+      "title": "Visualization Techniques",
+      "hours": null,
+      "topics": [
+        "Principles of data visualization",
+        "Charts including bar, line, histogram, scatter, and boxplot",
+        "Comparative and categorical visualization",
+        "Time-series visualization methods",
+        "Basics of geospatial visualization",
+        "Interactive dashboards and reporting",
+        "Visualization ethics, bias prevention, and effective communication"
+      ],
+      "raw_text": "08 Hrs. Principles of data visualization. Charts including bar, line, histogram, scatter, and boxplot. Comparative and categorical visualization. Time-series visualization methods. Basics of geospatial visualization. Interactive dashboards and reporting. Visualization ethics, bias prevention, and effective communication."
+    },
+    {
+      "unit_number": 5,
+      "title": "Tools and Applications",
+      "hours": null,
+      "topics": [
+        "Python libraries: Pandas, Matplotlib, and Seaborn basics",
+        "Tableau and Power BI fundamentals",
+        "Dashboard creation and reporting basics",
+        "Robotics sensor data visualization",
+        "AI model output interpretation through graphs and visual summaries",
+        "Mini-project on data exploration and dashboard Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27 development"
+      ],
+      "raw_text": "08 Hrs. Python libraries: Pandas, Matplotlib, and Seaborn basics. Tableau and Power BI fundamentals. Dashboard creation and reporting basics. Robotics sensor data visualization. AI model output interpretation through graphs and visual summaries. Mini-project on data exploration and dashboard Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 development."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

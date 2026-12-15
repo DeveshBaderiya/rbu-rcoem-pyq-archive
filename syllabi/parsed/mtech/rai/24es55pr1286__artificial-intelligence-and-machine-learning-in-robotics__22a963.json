@@ -1,0 +1,99 @@
+{
+  "course_slug": "artificial-intelligence-and-machine-learning-in-robotics",
+  "course_code": "24ES55PR1286",
+  "course_name": "Artificial Intelligence and Machine Learning in Robotics",
+  "source_file": "M.-Tech.Ind-Automation-Robotics-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Artificial Intelligence",
+      "hours": null,
+      "topics": [
+        "History",
+        "state of the art",
+        "Need for AI in Robotics. thinking and acting humanly",
+        "intelligent agents",
+        "structureof agents",
+        "Solving problems by searching",
+        "informed search and exploration",
+        "constraint satisfaction problems",
+        "knowledge and reasoning",
+        "knowledge representation",
+        "first order logic"
+      ],
+      "raw_text": "History, state of the art, Need for AI in Robotics. thinking and acting humanly, intelligent agents, structureof agents. Solving problems by searching, informed search and exploration, constraint satisfaction problems, knowledge and reasoning, knowledge representation, first order logic."
+    },
+    {
+      "unit_number": 2,
+      "title": "Planning",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "planning with forward and backward state space search",
+        "partial order planning",
+        "planning graphs",
+        "planning with propositional logic",
+        "planning and acting in real world"
+      ],
+      "raw_text": "Introduction, planning with forward and backward state space search, partial order planning, planning graphs, planning with propositional logic, planning and acting in real world."
+    },
+    {
+      "unit_number": 3,
+      "title": "Reasoning",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "uncertainty",
+        "probabilistic reasoning",
+        "filtering and prediction",
+        "Hidden Markov models",
+        "Kalman filters",
+        "Dynamic Bayesian Networks",
+        "Speech recognition",
+        "making decisions"
+      ],
+      "raw_text": "Introduction, uncertainty, probabilistic reasoning, filtering and prediction, Hidden Markov models, Kalman filters, Dynamic Bayesian Networks, Speech recognition, making decisions."
+    },
+    {
+      "unit_number": 4,
+      "title": "Supervised Learning",
+      "hours": null,
+      "topics": [
+        "Introduction to machine learning",
+        "learning input- output functions",
+        "types of learning",
+        "performance evaluation",
+        "noise",
+        "Decision trees and inductive bias",
+        "geometry and nearest neighbours",
+        "logistic regression",
+        "binary classification"
+      ],
+      "raw_text": "Introduction to machine learning, learning input- output functions, types of learning, performance evaluation, noise. Decision trees and inductive bias, geometry and nearest neighbours, logistic regression, binary classification."
+    },
+    {
+      "unit_number": 5,
+      "title": "Unsupervised Learning",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "curse of dimensionality",
+        "dimensionality Reduction",
+        "PCA",
+        "clustering",
+        "K-means",
+        "expectation maximization algorithm",
+        "hierarchical clustering",
+        "applications in robotics"
+      ],
+      "raw_text": "Introduction, curse of dimensionality, dimensionality Reduction, PCA, clustering, K-means, expectation maximization algorithm, hierarchical clustering, applications in robotics."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

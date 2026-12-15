@@ -1,0 +1,72 @@
+{
+  "course_slug": "deep-learning-i-lab",
+  "course_code": "CDP6002",
+  "course_name": "Deep Learning \u2013 I Lab",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction and Overview",
+      "hours": null,
+      "topics": [
+        "Introduction and Overview: Importance of analytics and visualization",
+        "data preprocessing",
+        "Basic Analysis Techniques",
+        "Data"
+      ],
+      "raw_text": "Introduction and Overview: Importance of analytics and visualization, data preprocessing, Basic Analysis Techniques, Data"
+    },
+    {
+      "unit_number": 2,
+      "title": "Analytics Lifecycle and Different Phases",
+      "hours": null,
+      "topics": [
+        "Association Rules and Regression: Apriori Algorithm",
+        "Evaluation of Candidate Rules",
+        "Frequent Itemsets and Rule Generation",
+        "Validation and Testing",
+        "Diagnostics",
+        "Linear Regression",
+        "Logistic Regression",
+        "Choice of a Model",
+        "Time Series Analysis: Box-Jenkins Methodology",
+        "ARIMA (Auto Regressive Integrated Moving Average) Model",
+        "Overview of ARMAX",
+        "Spectral Analysis and GARCH",
+        "Data Visualization with Tools: Principles of effective visualization",
+        "mapping data to uncertainty (error bars) using Tableau",
+        "Power BI",
+        "and Dash",
+        "Hands-on creation of interactive charts: bar/line/scatter plots",
+        "geographic maps",
+        "filters (dimension, date, measure)",
+        "and custom calculations in Tableau",
+        "DAX measures and table visuals in Power BI",
+        "Plotly Dash apps for web-based dashboards",
+        "Commonly used file formats (CSV, Excel, JSON) and software integration for real-world datasets"
+      ],
+      "raw_text": "Association Rules and Regression: Apriori Algorithm, Evaluation of Candidate Rules, Frequent Itemsets and Rule Generation, Validation and Testing, Diagnostics, Linear Regression, Logistic Regression, Choice of a Model. Time Series Analysis: Box-Jenkins Methodology, ARIMA (Auto Regressive Integrated Moving Average) Model, Choice of a Model, Overview of ARMAX, Spectral Analysis and GARCH. Data Visualization with Tools: Principles of effective visualization, mapping data to uncertainty (error bars) using Tableau, Power BI, and Dash. Hands-on creation of interactive charts: bar/line/scatter plots, geographic maps, filters (dimension, date, measure), and custom calculations in Tableau; DAX measures and table visuals in Power BI; Plotly Dash apps for web-based dashboards. Commonly used file formats (CSV, Excel, JSON) and software integration for real-world datasets."
+    },
+    {
+      "unit_number": 3,
+      "title": "Creating Stories with Data",
+      "hours": null,
+      "topics": [
+        "Dash for Python-coded interactive storytelling with callbacks",
+        "Case studies: Superstore analysis, fiscal calendars, profitability KPIs using these tools",
+        "Building interactive dashboards: Combine visuals with event listeners",
+        "layouts",
+        "and cross-filters in Tableau (publish to Tableau Public)",
+        "Power BI reports/dashboards with AI visuals and sharing"
+      ],
+      "raw_text": "Dash for Python-coded interactive storytelling with callbacks. Case studies: Superstore analysis, fiscal calendars, profitability KPIs using these tools; Building interactive dashboards: Combine visuals with event listeners, layouts, and cross-filters in Tableau (publish to Tableau Public); Power BI reports/dashboards with AI visuals and sharing."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,63 @@
+{
+  "course_slug": "machine-learning",
+  "course_code": "25CS50TH1281",
+  "course_name": "Machine Learning",
+  "source_file": "RBU-M-tech-2025-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "The concept learning task: General-to-specific ordering of hypotheses, Version spaces, Inductive",
+      "hours": null,
+      "topics": [
+        "bias",
+        "Decision Tree Learning",
+        "Over-fitting",
+        "Cross-Validation",
+        "and Experimental Evaluation of Learning Algorithms"
+      ],
+      "raw_text": "bias, Decision Tree Learning, Over-fitting, Cross-Validation, and Experimental Evaluation of Learning Algorithms."
+    },
+    {
+      "unit_number": 2,
+      "title": "Instance-Based Learning: k-Nearest neighbor algorithm, weighted k-NN algorithm, Radial basis",
+      "hours": null,
+      "topics": [
+        "function network (RBFN)",
+        "Regression:Linear Regression, Logistic Regression",
+        "UNIT \u2013 III Artificial Neural Networks: Linear threshold units",
+        "Perceptron",
+        "Multilayer networks and back- propagation",
+        "recurrent networks"
+      ],
+      "raw_text": "function network (RBFN). Regression:Linear Regression, Logistic Regression. UNIT \u2013 III Artificial Neural Networks: Linear threshold units, Perceptron, Multilayer networks and back- propagation, recurrent networks."
+    },
+    {
+      "unit_number": 4,
+      "title": "Probabilistic Machine Learning: Maximum Likelihood Estimation, MAP Bayes Classifiers, Naive",
+      "hours": null,
+      "topics": [
+        "Bayes, Bayes optimal classifiers, Minimum description length principle",
+        "Bayesian Networks",
+        "Inference in Bayesian Networks",
+        "Expectation Maximization (EM) algorithm"
+      ],
+      "raw_text": "Bayes, Bayes optimal classifiers, Minimum description length principle. Bayesian Networks, Inference in Bayesian Networks, Expectation Maximization (EM) algorithm."
+    },
+    {
+      "unit_number": 5,
+      "title": "Unsupervised Learning: K-means Clustering, Hierarchical Clustering. Support Vector Machine, Hidden",
+      "hours": null,
+      "topics": [
+        "Markov Models, and Ensemble learning: boosting, bagging, Random Forest"
+      ],
+      "raw_text": "Markov Models, and Ensemble learning: boosting, bagging, Random Forest."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

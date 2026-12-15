@@ -1,0 +1,98 @@
+{
+  "course_slug": "robot-operating-systems-ros",
+  "course_code": "26ES03PR0508",
+  "course_name": "Robot Operating Systems (ROS)",
+  "source_file": "RAI_-2025-26_Schemes-and-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to ROS",
+      "hours": null,
+      "topics": [
+        "Definition",
+        "need",
+        "components of IIoT",
+        "industrial automation and Industry 4.0",
+        "IIoT architecture",
+        "Discuss key drivers and benefits of IIoT",
+        "examples from smart factories",
+        "oil and gas",
+        "and energy sectors"
+      ],
+      "raw_text": "09 Hrs. Definition, need, components of IIoT, industrial automation and Industry 4.0, IIoT architecture. Discuss key drivers and benefits of IIoT, examples from smart factories, oil and gas, and energy sectors."
+    },
+    {
+      "unit_number": 2,
+      "title": "ROS Programming Basics",
+      "hours": null,
+      "topics": [
+        "Smart sensors",
+        "wired and wireless protocols (Modbus, ZigBee, BLE, LoRa, MQTT)",
+        "sensor interfacing",
+        "Deep dive into sensor characteristics",
+        "calibration",
+        "interfacing techniques",
+        "usecases of LoRa",
+        "MQTT",
+        "and BLE in industry"
+      ],
+      "raw_text": "09 Hrs. Smart sensors, wired and wireless protocols (Modbus, ZigBee, BLE, LoRa, MQTT), sensor interfacing. Deep dive into sensor characteristics, calibration, interfacing techniques, usecases of LoRa, MQTT, and BLE in industry."
+    },
+    {
+      "unit_number": 3,
+      "title": "Visualization and Simulation",
+      "hours": null,
+      "topics": [
+        "Edge devices",
+        "gateways",
+        "data preprocessing",
+        "cloud platforms (AWS, Azure, Google Cloud) for IIoT",
+        "Edge analytics frameworks",
+        "data fusion",
+        "Fog computing",
+        "cloud architecture patterns and deployment models"
+      ],
+      "raw_text": "9 Hrs. Edge devices, gateways, data preprocessing, cloud platforms (AWS, Azure, Google Cloud) for IIoT. Edge analytics frameworks, data fusion, Fog computing, cloud architecture patterns and deployment models."
+    },
+    {
+      "unit_number": 4,
+      "title": "Interfacing Sensors and Actuators",
+      "hours": null,
+      "topics": [
+        "Data acquisition",
+        "storage",
+        "visualization",
+        "analytics using ML for predictive maintenance and fault detection",
+        "Database technologies for IIoT",
+        "timeseries databases",
+        "data cleaning",
+        "dashboards and analytics pipelines"
+      ],
+      "raw_text": "9 Hrs. Data acquisition, storage, visualization, analytics using ML for predictive maintenance and fault detection. Database technologies for IIoT, timeseries databases, data cleaning, dashboards and analytics pipelines."
+    },
+    {
+      "unit_number": 5,
+      "title": "SLAM and Navigation",
+      "hours": null,
+      "topics": [
+        "Cybersecurity in IIoT",
+        "encryption techniques",
+        "standards",
+        "industrial usecases and IIoT in robotics",
+        "Cyber threats in IIoT",
+        "intrusion detection systems",
+        "usecase studies from automotive",
+        "healthcare",
+        "and logistics"
+      ],
+      "raw_text": "9 Hrs. Cybersecurity in IIoT, encryption techniques, standards, industrial usecases and IIoT in robotics. Cyber threats in IIoT, intrusion detection systems, usecase studies from automotive, healthcare, and logistics."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

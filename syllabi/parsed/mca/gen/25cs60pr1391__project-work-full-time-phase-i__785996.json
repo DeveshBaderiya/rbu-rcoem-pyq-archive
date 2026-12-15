@@ -1,0 +1,25 @@
+{
+  "course_slug": "project-work-full-time-phase-i",
+  "course_code": "25CS60PR1391",
+  "course_name": "Project Work- Full Time (Phase-I)",
+  "source_file": "MCAAIML-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "A full-time project work to be carried out under the supervision of on",
+      "hours": null,
+      "topics": [
+        "A full-time project work to be carried out under the supervision of one external guide from industry and one internal guide",
+        "SYLLABUS OF SEMESTER - IV, MCA (MASTER OF COMPUTER APPLICATIONS)"
+      ],
+      "raw_text": "A full-time project work to be carried out under the supervision of one external guide from industry and one internal guide. SYLLABUS OF SEMESTER - IV, MCA (MASTER OF COMPUTER APPLICATIONS)"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

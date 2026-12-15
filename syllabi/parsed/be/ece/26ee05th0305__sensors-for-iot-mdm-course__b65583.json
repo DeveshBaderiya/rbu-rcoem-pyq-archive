@@ -1,0 +1,100 @@
+{
+  "course_slug": "sensors-for-iot-mdm-course",
+  "course_code": "26EE05TH0305",
+  "course_name": "Sensors for IoT (MDM Course)",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Sensors and Transducers",
+      "hours": null,
+      "topics": [
+        "Definitions of Sensors, Transducers, and Actuators",
+        "Classification of Sensors and Actuators based on Signal Type (Analog and Digital) and Energy Domain (Active, Passive, Mechanical, Electrical, and Thermal)",
+        "Measurement System and Block Diagram",
+        "Static and Dynamic Characteristics of Sensors including Accuracy",
+        "Resolution",
+        "Drift",
+        "Linearity",
+        "and Hysteresis",
+        "Error Sources, Standards, and Calibration Procedures"
+      ],
+      "raw_text": "Definitions of Sensors, Transducers, and Actuators. Classification of Sensors and Actuators based on Signal Type (Analog and Digital) and Energy Domain (Active, Passive, Mechanical, Electrical, and Thermal). Measurement System and Block Diagram; Static and Dynamic Characteristics of Sensors including Accuracy, Resolution, Drift, Linearity, and Hysteresis; Error Sources, Standards, and Calibration Procedures."
+    },
+    {
+      "unit_number": 2,
+      "title": "Physical Sensing Mechanisms and Sensors",
+      "hours": null,
+      "topics": [
+        "Mechanical and Displacement Sensors: Potentiometers, LVDT, and Capacitive Sensors",
+        "Thermal Sensors: Thermistors, RTDs, and Thermocouples with Characteristics and Comparison",
+        "Pressure and Force Sensors: Strain Gauge and Piezoelectric Sensors",
+        "Motion and Acceleration Sensors: MEMS Accelerometers and Gyroscopes",
+        "Light and Radiation Sensors: LDR",
+        "Photodiode",
+        "Phototransistor",
+        "Photoconductive and Photovoltaic Sensors",
+        "Chemical and Bio-Sensors: Gas Sensors (MQ Series)",
+        "pH Sensors",
+        "Glucose Sensors",
+        "ECG",
+        "and SpO2 Sensors"
+      ],
+      "raw_text": "Mechanical and Displacement Sensors: Potentiometers, LVDT, and Capacitive Sensors. Thermal Sensors: Thermistors, RTDs, and Thermocouples with Characteristics and Comparison. Pressure and Force Sensors: Strain Gauge and Piezoelectric Sensors. Motion and Acceleration Sensors: MEMS Accelerometers and Gyroscopes. Light and Radiation Sensors: LDR, Photodiode, Phototransistor, Photoconductive and Photovoltaic Sensors. Chemical and Bio-Sensors: Gas Sensors (MQ Series), pH Sensors, Glucose Sensors, ECG, and SpO2 Sensors."
+    },
+    {
+      "unit_number": 3,
+      "title": "Actuators and Their Operating Principles",
+      "hours": null,
+      "topics": [
+        "Classification of Actuators: Mechanical, Electrical, and Fluidic Actuators",
+        "Electromagnetic Actuators: DC Motors",
+        "Stepper Motors",
+        "and Servo Motors with Working and Control Principles",
+        "Thermal Actuators: Shape Memory Alloys (SMA) and Thermopiles",
+        "Piezoelectric Actuators: Operating Principle and Applications",
+        "Hydraulic and Pneumatic Actuators: Force Generation and Control Applications",
+        "Signal Conditioning and Driver Circuits (Qualitative Overview). 178"
+      ],
+      "raw_text": "Classification of Actuators: Mechanical, Electrical, and Fluidic Actuators. Electromagnetic Actuators: DC Motors, Stepper Motors, and Servo Motors with Working and Control Principles. Thermal Actuators: Shape Memory Alloys (SMA) and Thermopiles. Piezoelectric Actuators: Operating Principle and Applications; Hydraulic and Pneumatic Actuators: Force Generation and Control Applications; Signal Conditioning and Driver Circuits (Qualitative Overview). Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 178"
+    },
+    {
+      "unit_number": 4,
+      "title": "Smart Sensors",
+      "hours": null,
+      "topics": [
+        "Smart Sensors: Architecture, On-Chip Signal Processing, and Self-Calibration",
+        "Comparison between Conventional and Smart Sensors",
+        "Digital Communication Protocols: UART, I2C, and SPI (Basics)",
+        "Microelectromechanical Systems (MEMS): Basics and Applications in Sensing and Actuation",
+        "Miniaturization and Integration Trends in Sensor-Actuator Systems"
+      ],
+      "raw_text": "Smart Sensors: Architecture, On-Chip Signal Processing, and Self-Calibration. Comparison between Conventional and Smart Sensors. Digital Communication Protocols: UART, I2C, and SPI (Basics). Microelectromechanical Systems (MEMS): Basics and Applications in Sensing and Actuation; Miniaturization and Integration Trends in Sensor-Actuator Systems."
+    },
+    {
+      "unit_number": 5,
+      "title": "Sensor and Actuator Selection and Applications",
+      "hours": null,
+      "topics": [
+        "Selection Criteria for Sensors and Actuators: Range",
+        "Sensitivity",
+        "Resolution",
+        "Linearity",
+        "and Power Requirements",
+        "Case Studies in Industrial Automation: Position Sensing and Pressure Control",
+        "Health Care Systems: Wearable Sensors and Haptic Feedback",
+        "Automotive Applications: Proximity Sensors and Throttle/Steering Actuators",
+        "Consumer Electronics: Touch Sensors and Vibration Motors",
+        "Reliability, Environmental Considerations, Lifecycle, and Cost Constraints"
+      ],
+      "raw_text": "Selection Criteria for Sensors and Actuators: Range, Sensitivity, Resolution, Linearity, and Power Requirements; Case Studies in Industrial Automation: Position Sensing and Pressure Control; Health Care Systems: Wearable Sensors and Haptic Feedback; Automotive Applications: Proximity Sensors and Throttle/Steering Actuators; Consumer Electronics: Touch Sensors and Vibration Motors; Reliability, Environmental Considerations, Lifecycle, and Cost Constraints."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

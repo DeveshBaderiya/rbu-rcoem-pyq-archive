@@ -1,0 +1,54 @@
+{
+  "course_slug": "stress-management-through-yoga-and-meditation",
+  "course_code": "25HS02PR0102-23",
+  "course_name": "Stress Management Through Yoga & Meditation",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-B.Tech-Electrical-Engineering-Specialization-AI-and-Applications-2025-26-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Stress: The Meaning of Stress, types of stress: distress, eustress",
+      "hours": null,
+      "topics": [
+        "Stress Management Techniques I: Treatment 1- (Asanas): Tadasana",
+        "Trikonasana",
+        "Vrikshasana",
+        "Garudasana",
+        "Ardha- Padamasana",
+        "Padamasana",
+        "Vajarasana",
+        "Ushtrasana",
+        "Gomukhasna",
+        "Paschimottanasan",
+        "Ardha Halasana",
+        "Setu-Bandhanasa",
+        "Naukasana",
+        "Bhujangasana",
+        "and Dhanurasana",
+        "along with relaxing asanas"
+      ],
+      "raw_text": "Stress Management Techniques I: Treatment 1- (Asanas): Tadasana, Trikonasana, Vrikshasana, Garudasana,, Ardha- Padamasana, Padamasana, Vajarasana, Ushtrasana, Gomukhasna,, Paschimottanasan, ,Ardha Halasana, ,Setu-Bandhanasa, Naukasana, Bhujangasana, and Dhanurasana; along with relaxing asanas"
+    },
+    {
+      "unit_number": 2,
+      "title": "Spiritual approach to stress management",
+      "hours": null,
+      "topics": [
+        "Stress Management Techniques II Treatment 2 \u2013 (Prananyam) Deep breathing",
+        "Yoga",
+        "Mindfulness meditation Rechak",
+        "Purak",
+        "Kumbhak",
+        "Nadi Suddhi and Bhramari Pranayama",
+        "Measuring Academic stress- It can be measure using questionnaire: Academic stress Scale (Sun .et al 2011)"
+      ],
+      "raw_text": "Stress Management Techniques II Treatment 2 \u2013 (Prananyam) Deep breathing, Yoga, Mindfulness meditation Rechak, Purak, Kumbhak, Nadi Suddhi and Bhramari Pranayama. Measuring Academic stress- It can be measure using questionnaire: Academic stress Scale (Sun .et al 2011)."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260724,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

@@ -1,0 +1,92 @@
+{
+  "course_slug": "foundations-of-business-english",
+  "course_code": "26HS02TP0101",
+  "course_name": "Foundations of Business English",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Listening Comprehension and Remedial Grammar",
+      "hours": null,
+      "topics": [
+        "Listening Comprehension: Active listening",
+        "Reasons for poor listening",
+        "Barriers to effective listening",
+        "Traits of a good listener",
+        "Note-making",
+        "Remedial Grammar: Common Errors in Indian English, Subject-verb agreement, Tenses 05 Hrs",
+        "Engineering, Teaching and Evaluation Scheme Session: 2026-27"
+      ],
+      "raw_text": "Listening Comprehension: Active listening, Reasons for poor listening, Barriers to effective listening, Traits of a good listener, Note-making. Remedial Grammar: Common Errors in Indian English, Subject-verb agreement, Tenses 05 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27"
+    },
+    {
+      "unit_number": 2,
+      "title": "Structural Communication and Reading Comprehension",
+      "hours": null,
+      "topics": [
+        "Verbal Aptitude: Para-jumbles",
+        "Analogies",
+        "Sentence completion",
+        "Syllogisms Business Vocabulary: Use of power verbs",
+        "power adjectives and power adverbs",
+        "Common technical affixes",
+        "Avoiding corporate jargons Reading Comprehension: Types and Strategies 05 Hrs"
+      ],
+      "raw_text": "Verbal Aptitude: Para-jumbles, Analogies, Sentence completion, Syllogisms Business Vocabulary: Use of power verbs, power adjectives and power adverbs, Common technical affixes, Avoiding corporate jargons Reading Comprehension: Types and Strategies 05 Hrs."
+    },
+    {
+      "unit_number": 3,
+      "title": "Speaking Skills",
+      "hours": null,
+      "topics": [
+        "Public Speaking: Mechanics of Public Speaking",
+        "Five-C model of storytelling (audience- centric)",
+        "principles of effective introductions and welcome addresses",
+        "and questioning techniques",
+        "Professional Oral Communication: Meetings",
+        "seeking and giving feedback Professional Etiquette: greetings",
+        "introductions",
+        "politeness strategies",
+        "telephone and virtual communication 05 Hrs"
+      ],
+      "raw_text": "Public Speaking: Mechanics of Public Speaking, Five-C model of storytelling (audience- centric), principles of effective introductions and welcome addresses, and questioning techniques. Professional Oral Communication: Meetings, seeking and giving feedback Professional Etiquette: greetings, introductions, politeness strategies, telephone and virtual communication 05 Hrs."
+    },
+    {
+      "unit_number": 4,
+      "title": "Communication for Employment",
+      "hours": null,
+      "topics": [
+        "Group Discussions: concepts",
+        "types",
+        "roles",
+        "and evaluation parameters R\u00e9sum\u00e9 Building: structure",
+        "content",
+        "and formatting techniques Introduction to Interview Skills: types of interviews",
+        "commonly asked questions",
+        "and response strategies 05 Hrs"
+      ],
+      "raw_text": "Group Discussions: concepts, types, roles, and evaluation parameters R\u00e9sum\u00e9 Building: structure, content, and formatting techniques Introduction to Interview Skills: types of interviews, commonly asked questions, and response strategies 05 Hrs."
+    },
+    {
+      "unit_number": 5,
+      "title": "Professional Communication",
+      "hours": null,
+      "topics": [
+        "Principles of professional document design Academic and professional email writing (format, tone, etiquette) Instruction writing (clarity, sequencing, audience awareness) Statement of Purpose (SOP): structure and content Introduction to AI-assisted communication (AI prompts and applications) and Ethical considerations in the use of AI in professional communication 05 Hrs",
+        "Foundations of Business English Lab Syllabus List of Practical Computer Assisted + Activity Based Language Learning Practical 1: Everyday Situations: Conversations and Dialogues \u2013 Listening Skills Practical 2: Reading Skills Practical 3: Everyday Situations: Conversations and Dialogues \u2013 Speaking Skills Practical 4: Pronunciation",
+        "Intonation",
+        "Stress",
+        "and Rhythm Activity Based Language Learning Practical 5: Public Speaking Practical 6: Presentation Skills: Orientation Practical 7: Presentation Skills: Mock Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27 Practical 8: Group Discussions: Practice Practical 9: Group Discussions: Mock"
+      ],
+      "raw_text": "Principles of professional document design Academic and professional email writing (format, tone, etiquette) Instruction writing (clarity, sequencing, audience awareness) Statement of Purpose (SOP): structure and content Introduction to AI-assisted communication (AI prompts and applications) and Ethical considerations in the use of AI in professional communication 05 Hrs. Foundations of Business English Lab Syllabus List of Practical Computer Assisted + Activity Based Language Learning Practical 1: Everyday Situations: Conversations and Dialogues \u2013 Listening Skills Practical 2: Reading Skills Practical 3: Everyday Situations: Conversations and Dialogues \u2013 Speaking Skills Practical 4: Pronunciation, Intonation, Stress, and Rhythm Activity Based Language Learning Practical 5: Public Speaking Practical 6: Presentation Skills: Orientation Practical 7: Presentation Skills: Mock Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 Practical 8: Group Discussions: Practice Practical 9: Group Discussions: Mock"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

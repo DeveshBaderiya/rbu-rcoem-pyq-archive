@@ -1,0 +1,25 @@
+{
+  "course_slug": "introductiontodigital-photography",
+  "course_code": "24HS02PR0105-03",
+  "course_name": "IntroductiontoDigital Photography",
+  "source_file": "RBU-Civil-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical 1",
+      "hours": null,
+      "topics": [
+        "Practical 1: Orientation in digital photography: Genres",
+        "camera handling and settings Practical2:RulesofComposition Practical3:RulesofComposition:practicesessions Practical4:UnderstandingExposureandArtofPre-Visualization Practical5:RulesofCompositionandArtofPre-Visualization: practicesessions Practical6:PostProcessingPhotographsandPortfoliocreation Practical7:PostProcessingPhotographs:practicesessions Practical8:Portfoliofinalizationandpresentationinselectedgenre"
+      ],
+      "raw_text": "Practical 1: Orientation in digital photography: Genres, camera handling and settings Practical2:RulesofComposition Practical3:RulesofComposition:practicesessions Practical4:UnderstandingExposureandArtofPre-Visualization Practical5:RulesofCompositionandArtofPre-Visualization: practicesessions Practical6:PostProcessingPhotographsandPortfoliocreation Practical7:PostProcessingPhotographs:practicesessions Practical8:Portfoliofinalizationandpresentationinselectedgenre."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

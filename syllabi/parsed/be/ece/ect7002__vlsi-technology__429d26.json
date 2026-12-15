@@ -1,0 +1,70 @@
+{
+  "course_slug": "vlsi-technology",
+  "course_code": "ECT7002",
+  "course_name": "VLSI Technology",
+  "source_file": "EC_NEP_2023-24_SchemeSyllabus_17-September-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Solid state diffusion modeling & technology, ion implantation technology & damage",
+      "hours": null,
+      "topics": [
+        "annealing, characterization of impurity profiles"
+      ],
+      "raw_text": "annealing, characterization of impurity profiles."
+    },
+    {
+      "unit_number": 2,
+      "title": "Oxidation: Kinetics of Silicon dioxide growth both for thick, thin and ultra thin films",
+      "hours": null,
+      "topics": [
+        "Oxidation techniques in VLSI and ULSI",
+        "characterization of oxides films",
+        "low k and high k dielectrics for ULSI",
+        "Environment for VLSI Technology",
+        "Clean room and safety requirements",
+        "Wafer cleaning process and wet chemical etching techniques"
+      ],
+      "raw_text": "Oxidation techniques in VLSI and ULSI, characterization of oxides films, low k and high k dielectrics for ULSI, Environment for VLSI Technology, Clean room and safety requirements, Wafer cleaning process and wet chemical etching techniques."
+    },
+    {
+      "unit_number": 3,
+      "title": "Lithography: Photolithography, e-beam lithography and newer lithography techniques for",
+      "hours": null,
+      "topics": [
+        "VLSI/ ULSI, mask generation"
+      ],
+      "raw_text": "VLSI/ ULSI, mask generation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Chemical vapor deposition techniques: CVD techniques for deposition of polysilicon",
+      "hours": null,
+      "topics": [
+        "silicon dioxide, silicon nitrite and metal films, epitaxial growth of silicon"
+      ],
+      "raw_text": "silicon dioxide, silicon nitrite and metal films, epitaxial growth of silicon. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 153"
+    },
+    {
+      "unit_number": 5,
+      "title": "Metal film deposition: Evaporation and sputtering techniques, failure mechanisms in metal",
+      "hours": null,
+      "topics": [
+        "interconnect multilevel metallization schemes",
+        "Plasma and rapid thermal processing",
+        "PECVD",
+        "plasma etching and RIE techniques",
+        "RTP techniques for annealing",
+        "growth and deposition of various films for use in VLSI"
+      ],
+      "raw_text": "interconnect multilevel metallization schemes. Plasma and rapid thermal processing, PECVD, plasma etching and RIE techniques, RTP techniques for annealing, growth and deposition of various films for use in VLSI"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260917,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

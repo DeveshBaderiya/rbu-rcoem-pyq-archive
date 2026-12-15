@@ -1,0 +1,60 @@
+{
+  "course_slug": "enterprise-web-application",
+  "course_code": "24CS08TH0506-4",
+  "course_name": "Enterprise web application",
+  "source_file": "RBU-CSE-CS-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Enterprise Architecture: Evolution of web apps, Multi-tier architecture, MVC",
+      "hours": null,
+      "topics": [
+        "(Model-View-Controller) pattern, Microservices vs Monoliths"
+      ],
+      "raw_text": "(Model-View-Controller) pattern, Microservices vs Monoliths. \u2022"
+    },
+    {
+      "unit_number": 2,
+      "title": "Server-Side Development: Working with Frameworks (Spring",
+      "hours": null,
+      "topics": [
+        "Boot/Django/Node.js), RESTful API design, Middleware and Interceptors"
+      ],
+      "raw_text": "Boot/Django/Node.js), RESTful API design, Middleware and Interceptors. \u2022"
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Management & Persistence: ORM (Object-Relational Mapping), NoSQL",
+      "hours": null,
+      "topics": [
+        "databases, Caching strategies (Redis), Transaction management"
+      ],
+      "raw_text": "databases, Caching strategies (Redis), Transaction management. \u2022"
+    },
+    {
+      "unit_number": 4,
+      "title": "Enterprise Security: OAuth2, JWT (JSON Web Tokens), Single Sign-On (SSO)",
+      "hours": null,
+      "topics": [
+        "CSRF/XSS protection, Role-Based Access Control (RBAC)"
+      ],
+      "raw_text": "CSRF/XSS protection, Role-Based Access Control (RBAC). \u2022"
+    },
+    {
+      "unit_number": 5,
+      "title": "Deployment & Scalability: Containerization (Docker, Kubernetes), CI/CD pipelines",
+      "hours": null,
+      "topics": [
+        "for enterprise apps, Cloud-native deployment (AWS/Azure)"
+      ],
+      "raw_text": "for enterprise apps, Cloud-native deployment (AWS/Azure)."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,79 @@
+{
+  "course_slug": "sustainability-and-green-manufacturing",
+  "course_code": "26ESPSE04TH0703-3",
+  "course_name": "Sustainability and Green Manufacturing",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to sustainable manufacturing",
+      "hours": null,
+      "topics": [
+        "8 Hours Introduction of green factory, Sustainability and its relevance",
+        "Metrics for green manufacturing",
+        "Modern approaches for Sustainable Manufacturing",
+        "Toxic substances in industry and need of Renewable sources"
+      ],
+      "raw_text": "8 Hours Introduction of green factory, Sustainability and its relevance. Metrics for green manufacturing. Modern approaches for Sustainable Manufacturing, Toxic substances in industry and need of Renewable sources."
+    },
+    {
+      "unit_number": 2,
+      "title": "importance of green manufacturing",
+      "hours": null,
+      "topics": [
+        "7 Hours Teaching and Evaluation Scheme Session: 2025-26 128 of 148 Difficulties in machining",
+        "Importance of cutting fluids, Health hazard and environmental issues using coolants",
+        "Coolant selection criteria",
+        "Motivations behind the use of green machining",
+        "Study of Green manufacturing techniques and Process performance with Industrial and research based case studies"
+      ],
+      "raw_text": "7 Hours Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 128 of 148 Difficulties in machining. Importance of cutting fluids, Health hazard and environmental issues using coolants. Coolant selection criteria. Motivations behind the use of green machining. Study of Green manufacturing techniques and Process performance with Industrial and research based case studies."
+    },
+    {
+      "unit_number": 3,
+      "title": "Systems concept for productivity improvement",
+      "hours": null,
+      "topics": [
+        "7 Hours Application of productivity measures",
+        "Typical measures of affecting productivity",
+        "Machinability: Techniques for Machinability improvement",
+        "Various Instruments used for Green Machining"
+      ],
+      "raw_text": "7 Hours Application of productivity measures. Typical measures of affecting productivity. Machinability: Techniques for Machinability improvement. Various Instruments used for Green Machining."
+    },
+    {
+      "unit_number": 4,
+      "title": "Modern approaches for Sustainable Manufacturing",
+      "hours": null,
+      "topics": [
+        "7 Hours Efficiency of Manufacturing Processes",
+        "Energy Efficiency characterization of Manufacturing Processes",
+        "Energy Efficiency Practices in Manufacturing"
+      ],
+      "raw_text": "7 Hours Efficiency of Manufacturing Processes. Energy Efficiency characterization of Manufacturing Processes. Energy Efficiency Practices in Manufacturing."
+    },
+    {
+      "unit_number": 5,
+      "title": "Green Manufacturing Techniques",
+      "hours": null,
+      "topics": [
+        "7 Hours Dry Machining",
+        "Near-Dry Machining (Minimum Quantity Lubrication - MQL)",
+        "Edible Oil-Based Cutting Fluids",
+        "Cryogenic Machining \u2013 principles",
+        "working",
+        "advantages",
+        "limitations",
+        "and comparison with conventional machining"
+      ],
+      "raw_text": "7 Hours Dry Machining, Near-Dry Machining (Minimum Quantity Lubrication - MQL), Edible Oil-Based Cutting Fluids, Cryogenic Machining \u2013 principles, working, advantages, limitations, and comparison with conventional machining."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

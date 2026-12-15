@@ -1,0 +1,110 @@
+{
+  "course_slug": "business-communication",
+  "course_code": "24HS02TP0501",
+  "course_name": "Business Communication",
+  "source_file": "RBU-CSE-AIML-2024-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Business Communication",
+      "hours": null,
+      "topics": [
+        "4 hours Introduction to Communication: Nature and Purpose Communication Models: SBAR Framework (Situation, Background, Assessment, Recommendation)",
+        "Schramm\u2019s Interactive Model",
+        "Transactional Model (case-based)"
+      ],
+      "raw_text": "4 hours Introduction to Communication: Nature and Purpose Communication Models: SBAR Framework (Situation, Background, Assessment, Recommendation), Schramm\u2019s Interactive Model, Transactional Model (case-based)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Business Correspondence",
+      "hours": null,
+      "topics": [
+        "4 hours Communication Planning and AI Integration: Planning Business Messages",
+        "Language and sensitivity to various audiences",
+        "Chat communication etiquette",
+        "Human-AI collaboration",
+        "Ethical use of AI Routine Correspondence and prompt engineering: Internal Communication emails",
+        "Client emails",
+        "Escalation emails",
+        "Follow-up emails",
+        "Status update emails",
+        "Action confirmation emails",
+        "Use of AI Prompts for email drafting"
+      ],
+      "raw_text": "4 hours Communication Planning and AI Integration: Planning Business Messages, Language and sensitivity to various audiences, Chat communication etiquette, Human-AI collaboration, Ethical use of AI Routine Correspondence and prompt engineering: Internal Communication emails, Client emails, Escalation emails, Follow-up emails, Status update emails, Action confirmation emails, Use of AI Prompts for email drafting"
+    },
+    {
+      "unit_number": 3,
+      "title": "Business Reports",
+      "hours": null,
+      "topics": [
+        "4 hours Fundamentals of Business Reports: purpose",
+        "structure",
+        "and standard formats Types of Reports and Professional Documents: feasibility",
+        "progress",
+        "and project reports",
+        "agenda, notices, minutes of meetings, and organizational announcements",
+        "writing a business case AI-Assisted Report Writing: Use of AI prompts for planning",
+        "drafting",
+        "and structuring reports"
+      ],
+      "raw_text": "4 hours Fundamentals of Business Reports: purpose, structure, and standard formats Types of Reports and Professional Documents: feasibility, progress, and project reports; agenda, notices, minutes of meetings, and organizational announcements; writing a business case AI-Assisted Report Writing: Use of AI prompts for planning, drafting, and structuring reports"
+    },
+    {
+      "unit_number": 4,
+      "title": "Employment and Workplace Tools",
+      "hours": null,
+      "topics": [
+        "3 hours Employment Communication: job descriptions",
+        "effective use of job portals (LinkedIn, Indeed, etc.)",
+        "and AI in hiring Workplace Etiquette and Ethics: professional and communication etiquette",
+        "ethical practices in organizational context Workplace and AI Tools: use of collaboration tools (Slack, Teams, Signal App) and AI tools (Grammarly, Claude) for professional communication Syllabus: (Practical) Practical 1: Verbal Communication- Formal Topics covered: Channels- Formal and Informal: Vertical",
+        "Horizontal",
+        "Diagonal",
+        "Formal discussion",
+        "Types of meetings (SCRUM, status, planning, problem-solving, brainstorming)",
+        "Giving and receiving feedback",
+        "communicating ideas when not assigned to a project Suggested Activities: Client Call Simulations",
+        "Meeting and Feedback Exchange Role Plays Practical 2: Verbal Communication- Informal Topics covered: Grapevine communication",
+        "Informal discussions",
+        "Art of Small Talk",
+        "Self- Introduction (succinct manner) Suggested Activities: Speed networking",
+        "Small Talk Circles",
+        "Practical 3: Emotional Intelligence Topics covered: Application of Transactional Analysis in workplace contexts (particularly in team and client interactions) Suggested Activities: PAC Role Play",
+        "Reframing negative communication Practical 4: Persuasive Communication Topics covered: Persuasion vs",
+        "Manipulation",
+        "ARGU strategy",
+        "Rhetorical Principle",
+        "Strategies Suggested Activities: Product Pitch",
+        "Business Storytelling Practical 5: Negotiation and Conflict Management Topics covered: Types of Conflicts",
+        "Causes of Conflicts",
+        "Concept of BATNA",
+        "Negotiation strategies",
+        "Understanding the Non-Disclosure Agreement Suggested Activities: Negotiation and Conflict Resolution Case Scenarios",
+        "Diplomacy in Action Practical 6: Group Dynamics and Leadership Skills Topics covered: Stages of Group formation",
+        "Roles in teams",
+        "Leadership Styles",
+        "Strategies to be an effective leader Suggested Activities: Role Plays on Leadership Styles",
+        "Role-based Team Discussions",
+        "Decision- Making Tasks Practical 7: Visual Communication Topics covered: Data Visualization (selecting visuals for presenting data) and Data Verbalisation Suggested Activities: Data to Visual Task Practical 8: Employment and Workplace communication Topics covered: Types of Resumes",
+        "Keyword Optimization",
+        "ATS-friendly resumes",
+        "Interview Questions",
+        "Answering structure",
+        "Body Language",
+        "Strategies for Effective Interviews Suggested Activities: Resume Review",
+        "Mock Interviews (involvement of industry also)",
+        "LinkedIn Optimization"
+      ],
+      "raw_text": "3 hours Employment Communication: job descriptions, effective use of job portals (LinkedIn, Indeed, etc.), and AI in hiring Workplace Etiquette and Ethics: professional and communication etiquette, ethical practices in organizational context Workplace and AI Tools: use of collaboration tools (Slack, Teams, Signal App) and AI tools (Grammarly, Claude) for professional communication Syllabus: (Practical) Practical 1: Verbal Communication- Formal Topics covered: Channels- Formal and Informal: Vertical, Horizontal, Diagonal, Formal discussion, Types of meetings (SCRUM, status, planning, problem-solving, brainstorming), Giving and receiving feedback, communicating ideas when not assigned to a project Suggested Activities: Client Call Simulations, Meeting and Feedback Exchange Role Plays Practical 2: Verbal Communication- Informal Topics covered: Grapevine communication, Informal discussions, Art of Small Talk, Self- Introduction (succinct manner) Suggested Activities: Speed networking, Small Talk Circles, Practical 3: Emotional Intelligence Topics covered: Application of Transactional Analysis in workplace contexts (particularly in team and client interactions) Suggested Activities: PAC Role Play, Reframing negative communication Practical 4: Persuasive Communication Topics covered: Persuasion vs. Manipulation, ARGU strategy, Rhetorical Principle, Strategies Suggested Activities: Product Pitch, Business Storytelling Practical 5: Negotiation and Conflict Management Topics covered: Types of Conflicts, Causes of Conflicts, Concept of BATNA, Negotiation strategies, Understanding the Non-Disclosure Agreement Suggested Activities: Negotiation and Conflict Resolution Case Scenarios, Diplomacy in Action Practical 6: Group Dynamics and Leadership Skills Topics covered: Stages of Group formation, Roles in teams, Leadership Styles, Strategies to be an effective leader Suggested Activities: Role Plays on Leadership Styles, Role-based Team Discussions, Decision- Making Tasks Practical 7: Visual Communication Topics covered: Data Visualization (selecting visuals for presenting data) and Data Verbalisation Suggested Activities: Data to Visual Task Practical 8: Employment and Workplace communication Topics covered: Types of Resumes, Keyword Optimization, ATS-friendly resumes, Interview Questions, Answering structure, Body Language, Strategies for Effective Interviews Suggested Activities: Resume Review, Mock Interviews (involvement of industry also), LinkedIn Optimization"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260507,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

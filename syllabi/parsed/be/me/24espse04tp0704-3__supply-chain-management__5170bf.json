@@ -1,0 +1,75 @@
+{
+  "course_slug": "supply-chain-management",
+  "course_code": "24ESPSE04TP0704-3",
+  "course_name": "Supply Chain Management",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Supply Chain Management",
+      "hours": null,
+      "topics": [
+        "Definition and significance of SCM",
+        "supply chain structure",
+        "decision phases",
+        "process view of a supply chain",
+        "strategic fit and scope, customer focus and responsiveness"
+      ],
+      "raw_text": "09 Hrs. Definition and significance of SCM, supply chain structure, decision phases, process view of a supply chain; strategic fit and scope, customer focus and responsiveness."
+    },
+    {
+      "unit_number": 2,
+      "title": "Supply Chain Drivers and Metrics",
+      "hours": null,
+      "topics": [
+        "Key drivers: inventory, transportation, facilities, information, sourcing, and pricing",
+        "performance metrics: cost, responsiveness, efficiency",
+        "trade-offs among drivers"
+      ],
+      "raw_text": "09 Hrs. Key drivers: inventory, transportation, facilities, information, sourcing, and pricing; performance metrics: cost, responsiveness, efficiency; trade-offs among drivers."
+    },
+    {
+      "unit_number": 3,
+      "title": "Network Design and Inventory Management",
+      "hours": null,
+      "topics": [
+        "Designing distribution networks, facility location and capacity allocation",
+        "models for strategic network design",
+        "inventory models \u2013 cycle inventory, safety stock, EOQ, aggregate planning"
+      ],
+      "raw_text": "9 Hrs. Designing distribution networks, facility location and capacity allocation; models for strategic network design; inventory models \u2013 cycle inventory, safety stock, EOQ, aggregate planning."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sourcing, Logistics, and Coordination",
+      "hours": null,
+      "topics": [
+        "Supplier selection and contracts",
+        "outsourcing and procurement strategies",
+        "logistics and transportation models",
+        "bullwhip effect and coordination",
+        "collaborative planning, forecasting, and replenishment (CPFR)"
+      ],
+      "raw_text": "9 Hrs. Supplier selection and contracts; outsourcing and procurement strategies; logistics and transportation models; bullwhip effect and coordination; collaborative planning, forecasting, and replenishment (CPFR)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Technology, Global Trends, and Sustainability",
+      "hours": null,
+      "topics": [
+        "Role of IT in SCM \u2013 ERP, RFID, IoT, Blockchain",
+        "supply chain risks and disruptions",
+        "green and sustainable supply chains",
+        "global supply chains and future directions"
+      ],
+      "raw_text": "9 Hrs. Role of IT in SCM \u2013 ERP, RFID, IoT, Blockchain; supply chain risks and disruptions; green and sustainable supply chains; global supply chains and future directions."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,130 @@
+{
+  "course_slug": "digital-signal-processing",
+  "course_code": "26EE01TH0201",
+  "course_name": "Digital Signal Processing",
+  "source_file": "ECS-Scheme-and-Syllabus_RBU_2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Signals and Systems",
+      "hours": null,
+      "topics": [
+        "Introduction to continuous-time and discrete-time signals and systems",
+        "classification of signals (energy/power, periodic/aperiodic, deterministic/random)",
+        "basic operations on signals",
+        "elementary signals",
+        "system properties (linearity, causality, time invariance, stability)",
+        "convolution of continuous and discrete signals",
+        "correlation",
+        "impulse and step response of LTI systems",
+        "Frequency-domain representation of signals",
+        "sampling theorem",
+        "aliasing",
+        "reconstruction of signals",
+        "quantization and A/D\u2013D/A conversion fundamentals"
+      ],
+      "raw_text": "Introduction to continuous-time and discrete-time signals and systems, classification of signals (energy/power, periodic/aperiodic, deterministic/random), basic operations on signals, elementary signals, system properties (linearity, causality, time invariance, stability), convolution of continuous and discrete signals, correlation, impulse and step response of LTI systems. Frequency-domain representation of signals, sampling theorem, aliasing, reconstruction of signals, quantization and A/D\u2013D/A conversion fundamentals."
+    },
+    {
+      "unit_number": 2,
+      "title": "Z-Transform and Discrete-Time System Analysis",
+      "hours": null,
+      "topics": [
+        "Need for Z-transform",
+        "relation with Fourier and Laplace transforms",
+        "Region of Convergence (ROC)",
+        "properties of Z-transform",
+        "pole-zero plots",
+        "system function representation",
+        "analysis of causality and stability of LTI systems",
+        "difference equations",
+        "Inverse Z-transform",
+        "partial fraction expansion",
+        "power series method",
+        "frequency response of discrete-time systems",
+        "realization of digital systems"
+      ],
+      "raw_text": "Need for Z-transform, relation with Fourier and Laplace transforms, Region of Convergence (ROC), properties of Z-transform, pole-zero plots, system function representation, analysis of causality and stability of LTI systems, difference equations, Inverse Z-transform, partial fraction expansion, power series method, frequency response of discrete-time systems, realization of digital systems."
+    },
+    {
+      "unit_number": 3,
+      "title": "DFT and FFT Algorithms Discrete-Time Fourier Transform (DTFT), frequency domain",
+      "hours": null,
+      "topics": [
+        "sampling",
+        "Discrete Fourier Transform (DFT)",
+        "DFT properties",
+        "circular convolution",
+        "linear convolution using DFT",
+        "computation efficiency",
+        "Fast Fourier Transform (FFT)",
+        "Decimation-In-Time (DIT)",
+        "Decimation-In- Frequency (DIF)",
+        "Radix-2 FFT algorithms",
+        "Computational complexity and applications of FFT in signal analysis"
+      ],
+      "raw_text": "sampling, Discrete Fourier Transform (DFT), DFT properties, circular convolution, linear convolution using DFT, computation efficiency, Fast Fourier Transform (FFT), Decimation-In-Time (DIT), Decimation-In- Frequency (DIF), Radix-2 FFT algorithms. Computational complexity and applications of FFT in signal analysis."
+    },
+    {
+      "unit_number": 4,
+      "title": "IIR Filter Design and Realization Analog filter approximations (Butterworth, Chebyshev)",
+      "hours": null,
+      "topics": [
+        "IIR design via Impulse Invariance",
+        "Bilinear Transformation Method (BTM)",
+        "frequency warping",
+        "IIR realization structures",
+        "Direct Form I",
+        "Direct Form II",
+        "Cascade form",
+        "Parallel form",
+        "finite word-length effects"
+      ],
+      "raw_text": "IIR design via Impulse Invariance, Bilinear Transformation Method (BTM), frequency warping, IIR realization structures, Direct Form I, Direct Form II, Cascade form, Parallel form, finite word-length effects."
+    },
+    {
+      "unit_number": 5,
+      "title": "FIR Filter Design: FIR vs IIR comparison, Linear phase FIR filters, symmetry and antisymmetric",
+      "hours": null,
+      "topics": [
+        "conditions",
+        "Gibbs phenomenon",
+        "windowing techniques (Rectangular, Hamming, Hanning, Blackman)",
+        "frequency sampling method",
+        "FIR realization",
+        "Direct form",
+        "Cascade form",
+        "Lattice structures"
+      ],
+      "raw_text": "conditions, Gibbs phenomenon, windowing techniques (Rectangular, Hamming, Hanning, Blackman), frequency sampling method, FIR realization, Direct form, Cascade form, Lattice structures."
+    },
+    {
+      "unit_number": 6,
+      "title": "Fundamentals of Digital Image Processing",
+      "hours": null,
+      "topics": [
+        "Introduction to digital image processing",
+        "image acquisition and representation",
+        "basic properties of images",
+        "point processing operations and gray-level transformations",
+        "Histogram processing and histogram equalization techniques for image enhancement",
+        "Spatial domain filtering techniques, 2D convolution, smoothing and sharpening filters",
+        "Edge detection fundamentals",
+        "Frequency-domain image enhancement",
+        "2D Fourier Transform",
+        "2D FFT for image processing",
+        "frequency-domain filtering",
+        "low-pass and high-pass filters",
+        "and basic applications of frequency-domain enhancement"
+      ],
+      "raw_text": "Introduction to digital image processing, image acquisition and representation, basic properties of images, point processing operations and gray-level transformations. Histogram processing and histogram equalization techniques for image enhancement. Spatial domain filtering techniques, 2D convolution, smoothing and sharpening filters. Edge detection fundamentals. Frequency-domain image enhancement, 2D Fourier Transform, 2D FFT for image processing, frequency-domain filtering, low-pass and high-pass filters, and basic applications of frequency-domain enhancement."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

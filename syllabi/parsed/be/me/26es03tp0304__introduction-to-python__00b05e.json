@@ -1,0 +1,91 @@
+{
+  "course_slug": "introduction-to-python",
+  "course_code": "26ES03TP0304",
+  "course_name": "Introduction to Python",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Python Fundamentals and Control Structures",
+      "hours": null,
+      "topics": [
+        "Python installation",
+        "IDEs (IDLE, VS Code)",
+        "Python syntax",
+        "keywords",
+        "identifiers",
+        "variables",
+        "data types",
+        "type casting",
+        "input/output functions",
+        "arithmetic operators",
+        "logical operators",
+        "conditional statements (if, elif, else)",
+        "loops (for, while)",
+        "loop control statements (break, continue, pass)"
+      ],
+      "raw_text": "08 Hrs. Python installation, IDEs (IDLE, VS Code), Python syntax, keywords, identifiers, variables, data types, type casting, input/output functions, arithmetic operators, logical operators, conditional statements (if, elif, else), loops (for, while), loop control statements (break, continue, pass)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Functions, Modular Programming, and Data Structures",
+      "hours": null,
+      "topics": [
+        "Function definition",
+        "calling functions",
+        "parameters",
+        "return values",
+        "variable scope (local, global)",
+        "user-defined functions",
+        "string operations and methods",
+        "list creation and manipulation",
+        "tuple operations",
+        "dictionary operations",
+        "set operations",
+        "Concept of OOPs using Python"
+      ],
+      "raw_text": "9 Hrs. Function definition, calling functions, parameters, return values, variable scope (local, global), user-defined functions, string operations and methods, list creation and manipulation, tuple operations, dictionary operations, set operations, Concept of OOPs using Python"
+    },
+    {
+      "unit_number": 3,
+      "title": "File Handling, Exception Management, and Libraries",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2026-27 93 of 257 File operations (read, write, append)",
+        "working with CSV files",
+        "structured data handling",
+        "exception handling (try, except, finally, raise)",
+        "math library",
+        "random library",
+        "datetime library",
+        "introduction to numpy",
+        "introduction to pandas"
+      ],
+      "raw_text": "9 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 93 of 257 File operations (read, write, append), working with CSV files, structured data handling, exception handling (try, except, finally, raise), math library, random library, datetime library, introduction to numpy, introduction to pandas"
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Handling, Visualization, and Applications",
+      "hours": null,
+      "topics": [
+        "Data processing tasks",
+        "data cleaning using Pandas",
+        "data analysis using NumPy and Pandas",
+        "data visualization using Matplotlib (plots, bar charts, histograms, customization)",
+        "integration of Python concepts for problem-solving",
+        "project planning",
+        "coding and debugging",
+        "testing and documentation",
+        "mini project development and presentation"
+      ],
+      "raw_text": "8 Hrs. Data processing tasks, data cleaning using Pandas, data analysis using NumPy and Pandas, data visualization using Matplotlib (plots, bar charts, histograms, customization), integration of Python concepts for problem-solving, project planning, coding and debugging, testing and documentation, mini project development and presentation."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

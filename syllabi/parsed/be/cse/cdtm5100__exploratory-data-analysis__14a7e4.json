@@ -1,0 +1,87 @@
+{
+  "course_slug": "exploratory-data-analysis",
+  "course_code": "CDTM5100",
+  "course_name": "Exploratory Data Analysis",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Exploratory Data Analysis",
+      "hours": null,
+      "topics": [
+        "Introduction to Exploratory Data Analysis (EDA) \u2013Steps in EDA",
+        "Data Types: Numerical Data \u2013 Discrete data",
+        "continuous data \u2013 Categorical data \u2013 Measurement Scales: Nominal",
+        "Ordinal",
+        "Interval",
+        "Ratio \u2013 Comparing EDA with classical and Bayesian Analysis \u2013 Software tools for EDA"
+      ],
+      "raw_text": "Introduction to Exploratory Data Analysis (EDA) \u2013Steps in EDA, Data Types: Numerical Data \u2013 Discrete data, continuous data \u2013 Categorical data \u2013 Measurement Scales: Nominal, Ordinal, Interval, Ratio \u2013 Comparing EDA with classical and Bayesian Analysis \u2013 Software tools for EDA."
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Transformation",
+      "hours": null,
+      "topics": [
+        "Transformation Techniques: Performing data deduplication - replacing values \u2013 Discretization and binning",
+        "Introduction to Missing data",
+        "handling missing data: Traditional methods - Maximum Likelihood Estimation"
+      ],
+      "raw_text": "Transformation Techniques: Performing data deduplication - replacing values \u2013 Discretization and binning. Introduction to Missing data, handling missing data: Traditional methods - Maximum Likelihood Estimation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Descriptive statistics: mean, median, mode, range, variance, standard deviation",
+      "hours": null,
+      "topics": [
+        "Frequency distributions"
+      ],
+      "raw_text": "Frequency distributions"
+    },
+    {
+      "unit_number": 4,
+      "title": "Correlation Analysis and Time Series Analysis",
+      "hours": null,
+      "topics": [
+        "Types of analysis: Univariate analysis - bivariate analysis - multivariate analysis",
+        "Time Series Analysis (TSA): Fundamentals of TSA - characteristics of TSA \u2013 Time based indexing - visualizing time series \u2013 grouping time series data - resampling time series data"
+      ],
+      "raw_text": "Types of analysis: Univariate analysis - bivariate analysis - multivariate analysis. Time Series Analysis (TSA): Fundamentals of TSA - characteristics of TSA \u2013 Time based indexing - visualizing time series \u2013 grouping time series data - resampling time series data."
+    },
+    {
+      "unit_number": 5,
+      "title": "Data Summarization and Visualization",
+      "hours": null,
+      "topics": [
+        "Statistical summary measures",
+        "data elaboration",
+        "1-D Statistical data analysis",
+        "2-D Statistical data Analysis",
+        "contingency tables",
+        "n-D Statistical data analysis",
+        "Visualization: Scatter plots \u2013 Dot charts- Bar plots"
+      ],
+      "raw_text": "Statistical summary measures, data elaboration, 1-D Statistical data analysis, 2-D Statistical data Analysis, contingency tables, n-D Statistical data analysis. Visualization: Scatter plots \u2013 Dot charts- Bar plots."
+    },
+    {
+      "unit_number": 6,
+      "title": "Feature Engineering & Dimensionality Reduction",
+      "hours": null,
+      "topics": [
+        "Feature creation (binning",
+        "interaction terms",
+        "polynomial features",
+        "Principal Component Analysis (PCA) for dimensionality reduction",
+        "t-SNE for high-dimensional data visualization"
+      ],
+      "raw_text": "Feature creation (binning, interaction terms, polynomial features, Principal Component Analysis (PCA) for dimensionality reduction, t-SNE for high-dimensional data visualization."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

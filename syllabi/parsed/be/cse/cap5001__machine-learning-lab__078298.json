@@ -1,0 +1,32 @@
+{
+  "course_slug": "machine-learning-lab",
+  "course_code": "CAP5001",
+  "course_name": "Machine Learning Lab",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "To implement Find-S algorithm to find maximally specific hypothesis on",
+      "hours": null,
+      "topics": [
+        "To implement Find-S algorithm to find maximally specific hypothesis on given dataset. 2",
+        "To implement Candidate Elimination algorithm on Enjoy Sports dataset and find candidate hypothesis. 3",
+        "To implement linear regression algorithm on given dataset. 4",
+        "To implement decision tree classifier on given dataset and display generated tree. 5",
+        "To Implement KNN algorithm for classification and regression on given datasets. 6",
+        "To implement the perceptron algorithm for AND, OR and NOR Boolean functions. 7",
+        "To implement the backpropagation algorithm for machine learning using suitable dataset. 8",
+        "To implement the Na\u00efve Bayes algorithm on given dataset. 9",
+        "To implement the support vector machine algorithm on given dataset"
+      ],
+      "raw_text": "1. To implement Find-S algorithm to find maximally specific hypothesis on given dataset. 2. To implement Candidate Elimination algorithm on Enjoy Sports dataset and find candidate hypothesis. 3. To implement linear regression algorithm on given dataset. 4. To implement decision tree classifier on given dataset and display generated tree. 5. To Implement KNN algorithm for classification and regression on given datasets. 6. To implement the perceptron algorithm for AND, OR and NOR Boolean functions. 7. To implement the backpropagation algorithm for machine learning using suitable dataset. 8. To implement the Na\u00efve Bayes algorithm on given dataset. 9. To implement the support vector machine algorithm on given dataset."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

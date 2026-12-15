@@ -1,0 +1,68 @@
+{
+  "course_slug": "network-theory",
+  "course_code": "26EE05TH0101",
+  "course_name": "Network Theory",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Circuit Analysis and Network Transformations: Solution of resistive DC circuits, star-delta",
+      "hours": null,
+      "topics": [
+        "and delta-star transformation",
+        "source transformation",
+        "node analysis and mesh analysis of electrical networks",
+        "application of KCL and KVL",
+        "analysis of circuits containing voltage sources and current sources",
+        "basic treatment of dependent sources"
+      ],
+      "raw_text": "and delta-star transformation, source transformation, node analysis and mesh analysis of electrical networks, application of KCL and KVL, analysis of circuits containing voltage sources and current sources, basic treatment of dependent sources"
+    },
+    {
+      "unit_number": 2,
+      "title": "Network theorems: Superposition theorem, Reciprocity theorem, Thevenin\u2018s theorem",
+      "hours": null,
+      "topics": [
+        "Norton\u2018s theorem, Maximum power transfer theorem, as applied to D.C. and AC",
+        "Circuits with their applications"
+      ],
+      "raw_text": "Norton\u2018s theorem, Maximum power transfer theorem, as applied to D.C. and AC. Circuits with their applications."
+    },
+    {
+      "unit_number": 3,
+      "title": "Time-Domain and Frequency-Domain Analysis of Linear Circuits: Evaluation of initial",
+      "hours": null,
+      "topics": [
+        "conditions in RL, RC and RLC networks",
+        "Transient analysis of RL",
+        "RC and RLC circuits",
+        "evaluation of initial and final conditions",
+        "natural response and forced response",
+        "Laplace transform",
+        "inverse Laplace transform",
+        "partial fraction expansion",
+        "solution of network equations using Laplace transform",
+        "analysis of RL",
+        "RC and RLC circuits with and without initial conditions"
+      ],
+      "raw_text": "conditions in RL, RC and RLC networks. Transient analysis of RL, RC and RLC circuits, evaluation of initial and final conditions, natural response and forced response. Laplace transform, inverse Laplace transform, partial fraction expansion, solution of network equations using Laplace transform, analysis of RL, RC and RLC circuits with and without initial conditions."
+    },
+    {
+      "unit_number": 4,
+      "title": "Two-Port Networks: Linear two-port network parameters: impedance parameters, admittance",
+      "hours": null,
+      "topics": [
+        "parameters, transmission/ABCD parameters and hybrid parameters",
+        "Interconnection of two- port networks"
+      ],
+      "raw_text": "parameters, transmission/ABCD parameters and hybrid parameters. Interconnection of two- port networks."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

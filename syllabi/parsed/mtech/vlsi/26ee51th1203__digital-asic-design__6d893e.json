@@ -1,0 +1,74 @@
+{
+  "course_slug": "digital-asic-design",
+  "course_code": "26EE51TH1203",
+  "course_name": "Digital ASIC Design",
+  "source_file": "M.-Tech.-Scheme-and-Syllabus_VLSI-RBU-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Synthesis, CDC, and Constraints",
+      "hours": 7,
+      "topics": [
+        "Translating logic to gate-level netlists",
+        "Clock Domain Crossing (CDC) analysis, multi-flop synchronizers, and asynchronous FIFOs",
+        "Writing Synopsys Design Constraints (SDC) for clocks, false paths, and I/O delays"
+      ],
+      "raw_text": "Translating logic to gate-level netlists. Clock Domain Crossing (CDC) analysis, multi-flop synchronizers, and asynchronous FIFOs. Writing Synopsys Design Constraints (SDC) for clocks, false paths, and I/O delays."
+    },
+    {
+      "unit_number": 2,
+      "title": "Floorplanning and Power Planning",
+      "hours": 6,
+      "topics": [
+        "Core area estimation, macro placement heuristics, and routing blockages",
+        "Designing the Power Grid/Rings",
+        "Multi-VDD domains, power-gating, and interpreting Unified Power Format (UPF)"
+      ],
+      "raw_text": "Core area estimation, macro placement heuristics, and routing blockages. Designing the Power Grid/Rings. Multi-VDD domains, power-gating, and interpreting Unified Power Format (UPF)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Placement and Clock Tree Synthesis (CTS)",
+      "hours": 8,
+      "topics": [
+        "Placement algorithms (simulated annealing, min-cut)",
+        "Congestion-driven placement and tie-cell insertion",
+        "Goals of CTS: minimizing skew and latency",
+        "Buffer insertion, delay balancing, and post-CTS hold-time fixing"
+      ],
+      "raw_text": "Placement algorithms (simulated annealing, min-cut). Congestion-driven placement and tie-cell insertion. Goals of CTS: minimizing skew and latency. Buffer insertion, delay balancing, and post-CTS hold-time fixing."
+    },
+    {
+      "unit_number": 4,
+      "title": "Signal Routing and Signal Integrity (SI)",
+      "hours": 7,
+      "topics": [
+        "Global vs. detailed routing algorithms (Maze routing)",
+        "Handling Design Rule Constraints (spacing, via rules)",
+        "Mitigating SI issues in layout: crosstalk delay",
+        "crosstalk noise (glitch)",
+        "and Electromigration (EM) fixing"
+      ],
+      "raw_text": "Global vs. detailed routing algorithms (Maze routing). Handling Design Rule Constraints (spacing, via rules). Mitigating SI issues in layout: crosstalk delay, crosstalk noise (glitch), and Electromigration (EM) fixing."
+    },
+    {
+      "unit_number": 5,
+      "title": "Static Timing Analysis (STA) and Sign-Off",
+      "hours": 7,
+      "topics": [
+        "Exhaustive setup and hold timing closure using STA engines across On-Chip Variation (OCV) and PVT corners",
+        "Parasitic extraction (SPEF)",
+        "Physical verification for tape-out: Design Rule Checking (DRC) and Layout Versus Schematic (LVS)",
+        "concluding with final GDSII / OASIS database generation for foundry manufacturing"
+      ],
+      "raw_text": "Exhaustive setup and hold timing closure using STA engines across On-Chip Variation (OCV) and PVT corners. Parasitic extraction (SPEF). Physical verification for tape-out: Design Rule Checking (DRC) and Layout Versus Schematic (LVS), concluding with final GDSII / OASIS database generation for foundry manufacturing."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "VLSI Design",
+  "dept_slug": "vlsi"
+}

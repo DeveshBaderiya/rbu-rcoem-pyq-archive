@@ -1,0 +1,109 @@
+{
+  "course_slug": "machine-learning",
+  "course_code": "BMT308",
+  "course_name": "Machine Learning",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to machine learning",
+      "hours": 5,
+      "topics": [
+        "Introduction to machine learning",
+        "the concept learning task",
+        "Inductive Learning Bias",
+        "FIND-S and Candidate- Elimination algorithm",
+        "Decision Trees",
+        "Basic decision trees learning algorithm",
+        "inductive bias in decision tree learning",
+        "overfitting"
+      ],
+      "raw_text": "Introduction to machine learning, the concept learning task, Inductive Learning Bias, FIND-S and Candidate- Elimination algorithm, Decision Trees, Basic decision trees learning algorithm, inductive bias in decision tree learning, overfitting."
+    },
+    {
+      "unit_number": 2,
+      "title": "Supervised learning algorithms: Linear and Logistic Regression \u2013 Bias/",
+      "hours": 6,
+      "topics": [
+        "Supervised learning algorithms: Linear and Logistic Regression \u2013 Bias/Variance Trade-off",
+        "Regularization",
+        "Variants of Gradient Descent",
+        "Support Vector Machines",
+        "Kernel functions in SVM",
+        "K-Nearest Neighbors",
+        "and Applications"
+      ],
+      "raw_text": "Supervised learning algorithms: Linear and Logistic Regression \u2013 Bias/Variance Trade-off, Regularization, Variants of Gradient Descent, Support Vector Machines, Kernel functions in SVM, K-Nearest Neighbors, and Applications."
+    },
+    {
+      "unit_number": 3,
+      "title": "Artificial Neural Networks",
+      "hours": 7,
+      "topics": [
+        "Artificial Neural Networks",
+        "Perceptron",
+        "Multilayer networks and Backpropagation algorithm",
+        "Introduction to Deep Neural networks",
+        "Recurrent Neural Networks (RNNs) and Convolutional Neural Networks (CNNs)"
+      ],
+      "raw_text": "Artificial Neural Networks, Perceptron, Multilayer networks and Backpropagation algorithm, Introduction to Deep Neural networks, Recurrent Neural Networks (RNNs) and Convolutional Neural Networks (CNNs)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Probabilistic Machine Learning- Bayesian learning and Bayesian network",
+      "hours": 6,
+      "topics": [
+        "Probabilistic Machine Learning- Bayesian learning and Bayesian networks",
+        "Gibbs algorithm",
+        "Naive Bayes classifier",
+        "Bayes optimal classifiers, Maximum Likelihood Estimation, MAP",
+        "Gaussian Discriminant Analysis"
+      ],
+      "raw_text": "Probabilistic Machine Learning- Bayesian learning and Bayesian networks, Gibbs algorithm, Naive Bayes classifier. Bayes optimal classifiers, Maximum Likelihood Estimation, MAP; Gaussian Discriminant Analysis."
+    },
+    {
+      "unit_number": 5,
+      "title": "Unsupervised learning algorithms: Instance based learning",
+      "hours": 6,
+      "topics": [
+        "Unsupervised learning algorithms: Instance based learning",
+        "K-Means clustering",
+        "Expectation Maximization",
+        "and Gaussian Mixture Models",
+        "Dimensionality Reduction-PCA",
+        "LDA",
+        "and Feature Selection",
+        "PAC Learnability",
+        "Multi-class Classification"
+      ],
+      "raw_text": "Unsupervised learning algorithms: Instance based learning, K-Means clustering, Expectation Maximization, and Gaussian Mixture Models. Dimensionality Reduction-PCA, LDA, and Feature Selection, PAC Learnability , Multi-class Classification ."
+    },
+    {
+      "unit_number": 6,
+      "title": "Reinforcement Learning: Introduction to RL terminology",
+      "hours": 5,
+      "topics": [
+        "Reinforcement Learning: Introduction to RL terminology",
+        "Markov property",
+        "Markov chains",
+        "Markov reward process (MRP)",
+        "Overview of Monte Carlo methods for model free RL",
+        "Overview of dynamic programming for",
+        "Markov Decision Process (MDP)",
+        "Overview TD(0)",
+        "TD(1) and TD(\u03bb)",
+        "k-step estimators",
+        "unified view of DP",
+        "MC and TD evaluation methods"
+      ],
+      "raw_text": "Reinforcement Learning: Introduction to RL terminology, Markov property, Markov chains, Markov reward process (MRP). Overview of Monte Carlo methods for model free RL. Overview of dynamic programming for | Markov Decision Process (MDP). Overview TD(0), TD(1) and TD(\u03bb), k-step estimators, unified view of DP, MC and TD evaluation methods."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

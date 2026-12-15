@@ -1,0 +1,106 @@
+{
+  "course_slug": "pavement-design",
+  "course_code": "25ES01TP0605-4",
+  "course_name": "Pavement Design",
+  "source_file": "RBU-B.Tech-2-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "General: Types and component parts of pavements, Factors affecting design and",
+      "hours": null,
+      "topics": [
+        "performance of pavements",
+        "Design parameters: Design wheel load",
+        "Standard axle load and wheel assemblies for road vehicles",
+        "Under carriage system of aircraft",
+        "Tyre and contact pressure",
+        "contact area",
+        "imprints",
+        "computation of ESWL for flexible and rigid pavements",
+        "ESWL of multiple wheels, repeated loads and EWL factors",
+        "Pavement behaviour under transient traffic loads. airport traffic areas",
+        "Serviceability concept"
+      ],
+      "raw_text": "performance of pavements. Design parameters: Design wheel load, Standard axle load and wheel assemblies for road vehicles. Under carriage system of aircraft. Tyre and contact pressure, contact area, imprints, computation of ESWL for flexible and rigid pavements. ESWL of multiple wheels, repeated loads and EWL factors. Pavement behaviour under transient traffic loads. airport traffic areas, Serviceability concept."
+    },
+    {
+      "unit_number": 2,
+      "title": "Analysis of flexible pavement : Stress, strain, deflection analysis one layer system by",
+      "hours": null,
+      "topics": [
+        "Boussinesq's",
+        "Burmister's two layer theory, three layer and multi-layer theories",
+        "wheel load stresses",
+        "Layer equivalent concepts",
+        "Stress and deflections for rigid pavements due to load and temperature",
+        "influence charts Analysis of Rigid pavement : Wheel load stresses",
+        "warping stresses",
+        "frictional stresses",
+        "combined stresses"
+      ],
+      "raw_text": "Boussinesq's. Burmister's two layer theory, three layer and multi-layer theories; wheel load stresses, Layer equivalent concepts, Stress and deflections for rigid pavements due to load and temperature, influence charts Analysis of Rigid pavement : Wheel load stresses, warping stresses, frictional stresses, combined stresses."
+    },
+    {
+      "unit_number": 3,
+      "title": "Highway Flexible pavement design : Empirical, semi-empirical and theoretical approaches",
+      "hours": null,
+      "topics": [
+        "Triaxial (Kansas state method)",
+        "Design using the latest IRC code",
+        "AASHTO method of design"
+      ],
+      "raw_text": "Triaxial (Kansas state method), Design using the latest IRC code, AASHTO method of design."
+    },
+    {
+      "unit_number": 4,
+      "title": "Highway Rigid pavement design: Design of CC pavement for roads and runways as per IRC",
+      "hours": null,
+      "topics": [
+        "latest code",
+        "design of joint details for longitudinal joints",
+        "contraction joints and expansion joints",
+        "PCA and AASHTO methods"
+      ],
+      "raw_text": "latest code, design of joint details for longitudinal joints, contraction joints and expansion joints, PCA and AASHTO methods"
+    },
+    {
+      "unit_number": 5,
+      "title": "Airfield flexible pavement design : Mcleod (Canadian method), FAA, US Corps of",
+      "hours": null,
+      "topics": [
+        "engineering, CBR",
+        "Airfield rigid pavement design : Definitions of ACN",
+        "PCN",
+        "LCN",
+        "Calculation of LCN value",
+        "Ultimate load analysis and yield lines patterns method",
+        "FAA",
+        "PCA & LCN methods"
+      ],
+      "raw_text": "engineering, CBR. Airfield rigid pavement design : Definitions of ACN, PCN, LCN, Calculation of LCN value, Ultimate load analysis and yield lines patterns method, FAA, PCA & LCN methods."
+    },
+    {
+      "unit_number": 6,
+      "title": "Pavement testing and evaluation : Pavement Failures in both Flexible P",
+      "hours": null,
+      "topics": [
+        "Pavement testing and evaluation : Pavement Failures in both Flexible Pavement & Rigid Pavement - types and causes",
+        "condition surveys and surface evaluation for unevenness",
+        "rut depth",
+        "profilometers",
+        "bump integrators",
+        "falling weight deflectometer",
+        "Failures of pavements : Causes and remedies, maintenance and rehabilitation of pavements",
+        "Strengthening of pavements : Benkleman beam deflection study"
+      ],
+      "raw_text": "Pavement testing and evaluation : Pavement Failures in both Flexible Pavement & Rigid Pavement - types and causes, condition surveys and surface evaluation for unevenness, rut depth, profilometers, bump integrators, falling weight deflectometer. Failures of pavements : Causes and remedies, maintenance and rehabilitation of pavements. Strengthening of pavements : Benkleman beam deflection study."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

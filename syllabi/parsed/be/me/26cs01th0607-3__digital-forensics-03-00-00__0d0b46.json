@@ -1,0 +1,74 @@
+{
+  "course_slug": "digital-forensics-03-00-00",
+  "course_code": "26CS01TH0607-3",
+  "course_name": "Digital Forensics 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO DIGITAL FORENSICS",
+      "hours": null,
+      "topics": [
+        "Definition and scope of digital forensics",
+        "basic concept of the digital forensic investigation process",
+        "overview of types of digital forensics: disk",
+        "network",
+        "mobile and cloud"
+      ],
+      "raw_text": "Definition and scope of digital forensics, basic concept of the digital forensic investigation process, overview of types of digital forensics: disk, network, mobile and cloud."
+    },
+    {
+      "unit_number": 2,
+      "title": "EVIDENCE COLLECTION AND PRESERVATION",
+      "hours": null,
+      "topics": [
+        "Basic concept of the chain of custody",
+        "overview of evidence acquisition techniques",
+        "basic concept of forensic imaging",
+        "data preservation best practices"
+      ],
+      "raw_text": "Basic concept of the chain of custody, overview of evidence acquisition techniques, basic concept of forensic imaging, data preservation best practices."
+    },
+    {
+      "unit_number": 3,
+      "title": "FILE SYSTEM AND OPERATING SYSTEM FORENSICS",
+      "hours": null,
+      "topics": [
+        "Basic concept of file system forensics (overview of FAT and NTFS)",
+        "basic concept of operating system artifacts",
+        "overview of recovering deleted files"
+      ],
+      "raw_text": "Basic concept of file system forensics (overview of FAT and NTFS), basic concept of operating system artifacts, overview of recovering deleted files."
+    },
+    {
+      "unit_number": 4,
+      "title": "NETWORK AND CLOUD FORENSICS",
+      "hours": null,
+      "topics": [
+        "Basic concept of network forensics",
+        "overview of packet capture and analysis",
+        "basic concept of cloud forensics and its challenges"
+      ],
+      "raw_text": "Basic concept of network forensics, overview of packet capture and analysis, basic concept of cloud forensics and its challenges."
+    },
+    {
+      "unit_number": 5,
+      "title": "FORENSIC REPORTING AND LEGAL ASPECTS",
+      "hours": null,
+      "topics": [
+        "Basic concept of forensic report writing",
+        "overview of legal and ethical considerations in digital forensics",
+        "basic concept of admissibility of digital evidence",
+        "case studies of digital forensic investigations"
+      ],
+      "raw_text": "Basic concept of forensic report writing, overview of legal and ethical considerations in digital forensics, basic concept of admissibility of digital evidence, case studies of digital forensic investigations."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,80 @@
+{
+  "course_slug": "operations-management",
+  "course_code": "26SM50TH1275",
+  "course_name": "Operations Management",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Introduction to Operations Management and Productivity",
+        "Operations and Competitiveness",
+        "Operation Strategy",
+        "Decision Analysis"
+      ],
+      "raw_text": "Introduction to Operations Management and Productivity, Operations and Competitiveness, Operation Strategy, Decision Analysis."
+    },
+    {
+      "unit_number": 2,
+      "title": "Designing Services",
+      "hours": null,
+      "topics": [
+        "Characteristics of Services",
+        "Service Design Process",
+        "Waiting Line Analysis for Service Improvements"
+      ],
+      "raw_text": "Characteristics of Services, Service Design Process, Waiting Line Analysis for Service Improvements."
+    },
+    {
+      "unit_number": 3,
+      "title": "Capacity Planning & Layout",
+      "hours": null,
+      "topics": [
+        "Types of Layout, Factors of Location, Location Analysis Technique"
+      ],
+      "raw_text": "Types of Layout, Factors of Location, Location Analysis Technique."
+    },
+    {
+      "unit_number": 4,
+      "title": "Quality Management",
+      "hours": null,
+      "topics": [
+        "Introduction to Quality Management",
+        "Quality Management Systems",
+        "Quality Tools",
+        "TQM & QMS",
+        "QM- Customer Focus",
+        "Role of Employee",
+        "Quality in Services",
+        "Six Sigma",
+        "Quality Costs",
+        "ISO-9000"
+      ],
+      "raw_text": "Introduction to Quality Management, Quality Management Systems, Quality Tools, TQM & QMS, QM- Customer Focus, Role of Employee, Quality in Services, Six Sigma, Quality Costs, ISO-9000."
+    },
+    {
+      "unit_number": 5,
+      "title": "Inventory Management",
+      "hours": null,
+      "topics": [
+        "Elements of Inventory Management",
+        "Inventory Control Systems",
+        "EOQ Models",
+        "Quantity Discounts",
+        "MPS",
+        "MRP",
+        "Lean Production"
+      ],
+      "raw_text": "Elements of Inventory Management, Inventory Control Systems, EOQ Models, Quantity Discounts, MPS, MRP, Lean Production."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

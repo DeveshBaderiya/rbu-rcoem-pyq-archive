@@ -1,0 +1,82 @@
+{
+  "course_slug": "devops",
+  "course_code": "24CS08TH0604-5",
+  "course_name": "DevOps",
+  "source_file": "RBU-CSE-CS-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to DevOps",
+      "hours": null,
+      "topics": [
+        "Definition and evolution of DevOps",
+        "Key principles and goals of DevOps - Benefits and challenges of adopting DevOps practices - Cultural and organizational aspects of DevOps adoption"
+      ],
+      "raw_text": "Definition and evolution of DevOps, Key principles and goals of DevOps - Benefits and challenges of adopting DevOps practices - Cultural and organizational aspects of DevOps adoption"
+    },
+    {
+      "unit_number": 2,
+      "title": "Continuous Integration (CI)",
+      "hours": null,
+      "topics": [
+        "Introduction to continuous integration (CI) concepts - Setting up CI pipelines with Jenkins or GitLab CI - Automating builds",
+        "tests",
+        "and code quality checks - Best practices for CI",
+        "including version control and automated testing"
+      ],
+      "raw_text": "- Introduction to continuous integration (CI) concepts - Setting up CI pipelines with Jenkins or GitLab CI - Automating builds, tests, and code quality checks - Best practices for CI, including version control and automated testing"
+    },
+    {
+      "unit_number": 3,
+      "title": "Continuous Deployment and Delivery (CD)",
+      "hours": null,
+      "topics": [
+        "Introduction to continuous deployment and delivery (CD) - Implementing CD pipelines with tools like Jenkins",
+        "GitLab CI",
+        "or CircleCI - Automating deployment processes and release management - Implementing blue-green deployments and canary releases"
+      ],
+      "raw_text": "- Introduction to continuous deployment and delivery (CD) - Implementing CD pipelines with tools like Jenkins, GitLab CI, or CircleCI - Automating deployment processes and release management - Implementing blue-green deployments and canary releases"
+    },
+    {
+      "unit_number": 4,
+      "title": "Infrastructure as Code (IaC)",
+      "hours": null,
+      "topics": [
+        "Introduction to infrastructure as code (IaC) concepts - Managing infrastructure with tools like Terraform or AWS CloudFormation - Automating provisioning",
+        "configuration",
+        "and management of infrastructure - Benefits of IaC for scalability",
+        "repeatability",
+        "and reliability"
+      ],
+      "raw_text": "- Introduction to infrastructure as code (IaC) concepts - Managing infrastructure with tools like Terraform or AWS CloudFormation - Automating provisioning, configuration, and management of infrastructure - Benefits of IaC for scalability, repeatability, and reliability"
+    },
+    {
+      "unit_number": 5,
+      "title": "Configuration Management",
+      "hours": null,
+      "topics": [
+        "Introduction to configuration management concepts - Managing configuration with tools like Ansible",
+        "Puppet",
+        "or Chef - Automating configuration tasks",
+        "such as software installation and updates - Ensuring consistency and compliance across infrastructure environments"
+      ],
+      "raw_text": "- Introduction to configuration management concepts - Managing configuration with tools like Ansible, Puppet, or Chef - Automating configuration tasks, such as software installation and updates - Ensuring consistency and compliance across infrastructure environments"
+    },
+    {
+      "unit_number": 6,
+      "title": "Monitoring and Logging",
+      "hours": null,
+      "topics": [
+        "Importance of monitoring and logging in DevOps practices - Implementing monitoring solutions with tools like Prometheus or Grafana - Collecting and analyzing metrics to identify performance bottlenecks - Implementing centralized logging and log aggregation for troubleshooting"
+      ],
+      "raw_text": "- Importance of monitoring and logging in DevOps practices - Implementing monitoring solutions with tools like Prometheus or Grafana - Collecting and analyzing metrics to identify performance bottlenecks - Implementing centralized logging and log aggregation for troubleshooting"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

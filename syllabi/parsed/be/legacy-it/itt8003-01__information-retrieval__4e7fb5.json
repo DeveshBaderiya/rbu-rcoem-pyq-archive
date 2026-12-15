@@ -1,0 +1,69 @@
+{
+  "course_slug": "information-retrieval",
+  "course_code": "ITT8003-01",
+  "course_name": "Information Retrieval",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Introduction to Information Retrieval, Comparison of Database Management System",
+      "hours": null,
+      "topics": [
+        "and IR system, Components of IR system",
+        "Boolean Model: Inverted Index and the terms vocabulary and postings lists",
+        "Data structures used in Information retrieval",
+        "Dictionaries and tolerant retrieval"
+      ],
+      "raw_text": "and IR system, Components of IR system. Boolean Model: Inverted Index and the terms vocabulary and postings lists, Data structures used in Information retrieval, Dictionaries and tolerant retrieval."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to index-construction and index-compression",
+      "hours": null,
+      "topics": [
+        "Ranking Model: Scoring",
+        "term weighting and the vector space model",
+        "Cosine similarity measures",
+        "tf- idf model",
+        "Computing scores in a complete search system"
+      ],
+      "raw_text": "Ranking Model: Scoring, term weighting and the vector space model, Cosine similarity measures, tf- idf model, Computing scores in a complete search system."
+    },
+    {
+      "unit_number": 3,
+      "title": "Evaluation in unranked and ranked information retrieval, relevance feedback and query",
+      "hours": null,
+      "topics": [
+        "expansion"
+      ],
+      "raw_text": "expansion."
+    },
+    {
+      "unit_number": 4,
+      "title": "Probabilistic Model: Review of basic probability theory, the probability ranking principle, the binary",
+      "hours": null,
+      "topics": [
+        "independence model, BM25 ranking function",
+        "Language models"
+      ],
+      "raw_text": "independence model, BM25 ranking function. Language models."
+    },
+    {
+      "unit_number": 5,
+      "title": "Web Search: Introduction to Web search basics, Web crawling and indexes, Link analysis, rank",
+      "hours": null,
+      "topics": [
+        "computation, Concept of Hub and Authority, near-duplicates, and spam detection",
+        "Latent semantic Indexing, clustering and neural based retrieval(embeddings) ingand Nr"
+      ],
+      "raw_text": "computation, Concept of Hub and Authority, near-duplicates, and spam detection. Latent semantic Indexing, clustering and neural based retrieval(embeddings) ingand Nr"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

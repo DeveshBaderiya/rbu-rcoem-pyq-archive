@@ -1,0 +1,81 @@
+{
+  "course_slug": "network-planning-and-management-policies",
+  "course_code": "ECT8001",
+  "course_name": "Network Planning and Management Policies",
+  "source_file": "EC_NEP_2023-24_SchemeSyllabus_17-September-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Network Planning",
+      "hours": null,
+      "topics": [
+        "Network Management Goals: Understanding service level agreements (SLAs)",
+        "network provisioning",
+        "and operations",
+        "Design Methodology: Comparing top-down versus bottom-up design approaches and analyzing business and technical goals",
+        "Requirements Analysis: Identifying user needs",
+        "application requirements",
+        "and constraints such as scalability",
+        "availability",
+        "and affordability"
+      ],
+      "raw_text": "Network Management Goals: Understanding service level agreements (SLAs), network provisioning, and operations. Design Methodology: Comparing top-down versus bottom-up design approaches and analyzing business and technical goals. Requirements Analysis: Identifying user needs, application requirements, and constraints such as scalability, availability, and affordability."
+    },
+    {
+      "unit_number": 2,
+      "title": "Network Management Architecture & Models",
+      "hours": null,
+      "topics": [
+        "Management Frameworks: Studying standards like the OSI Management Model and Internet Management Model (SNMP)",
+        "Organization Models: Understanding manager-agent relationships and network management station (NMS) platforms",
+        "Information Models: Exploring Management Information Bases (MIBs) and Management Information Trees"
+      ],
+      "raw_text": "Management Frameworks: Studying standards like the OSI Management Model and Internet Management Model (SNMP). Organization Models: Understanding manager-agent relationships and network management station (NMS) platforms. Information Models: Exploring Management Information Bases (MIBs) and Management Information Trees."
+    },
+    {
+      "unit_number": 3,
+      "title": "Management Protocols & Monitoring",
+      "hours": null,
+      "topics": [
+        "SNMP (Simple Network Management Protocol): Versions v1",
+        "and v3",
+        "including structure of management information (SMI) and operations",
+        "RMON (Remote Monitoring): Implementing RMON1 and RMON2 for Ethernet and Token Ring groups to monitor traffic at remote sites"
+      ],
+      "raw_text": "SNMP (Simple Network Management Protocol): Versions v1, v2, and v3, including structure of management information (SMI) and operations. RMON (Remote Monitoring): Implementing RMON1 and RMON2 for Ethernet and Token Ring groups to monitor traffic at remote sites."
+    },
+    {
+      "unit_number": 4,
+      "title": "Network Management Functions (FCAPS)",
+      "hours": null,
+      "topics": [
+        "Fault Management: Detection, isolation, and correction of network errors",
+        "Configuration Management: Maintaining inventory and managing device settings and updates",
+        "Accounting Management: Tracking user usage and resource allocation Performance Management: Monitoring throughput",
+        "response time",
+        "and capacity planning",
+        "Security Management: Implementing firewalls, ACLs, and encryption policies"
+      ],
+      "raw_text": "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 228 Fault Management: Detection, isolation, and correction of network errors. Configuration Management: Maintaining inventory and managing device settings and updates. Accounting Management: Tracking user usage and resource allocation Performance Management: Monitoring throughput, response time, and capacity planning. Security Management: Implementing firewalls, ACLs, and encryption policies."
+    },
+    {
+      "unit_number": 5,
+      "title": "Policy-Based Management & Trends",
+      "hours": null,
+      "topics": [
+        "Policy Management: Defining rules for traffic prioritization (QoS) and network access control",
+        "Emerging Technologies: Overview of Software Defined Networking (SDN)",
+        "Cloud management",
+        "and broadband management (DSL/Cable Modem)"
+      ],
+      "raw_text": "Policy Management: Defining rules for traffic prioritization (QoS) and network access control. Emerging Technologies: Overview of Software Defined Networking (SDN), Cloud management, and broadband management (DSL/Cable Modem)"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260917,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

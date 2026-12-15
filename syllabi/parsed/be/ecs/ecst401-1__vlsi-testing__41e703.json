@@ -1,0 +1,60 @@
+{
+  "course_slug": "vlsi-testing",
+  "course_code": "ECST401-1",
+  "course_name": "VLSI Testing",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Testing and Fault Modeling- Introduction to Testing - Faults",
+      "hours": 5,
+      "topics": [
+        "Basics of Testing and Fault Modeling- Introduction to Testing - Faults in digital circuits - Modeling of faults - Logical Fault Models - Fault detection - Fault location - Fault dominance - Logic Simulation - Types of simulation - Delay models - Gate level Event-driven simulation"
+      ],
+      "raw_text": "Basics of Testing and Fault Modeling- Introduction to Testing - Faults in digital circuits - Modeling of faults - Logical Fault Models - Fault detection - Fault location - Fault dominance - Logic Simulation - Types of simulation - Delay models - Gate level Event-driven simulation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Test Generation for Combinational and Sequential Circuits- Test genera",
+      "hours": 9,
+      "topics": [
+        "Test Generation for Combinational and Sequential Circuits- Test generation for combinational logic circuits - Testable combinational logic circuit design - Test generation for Sequential circuits - design of testable sequential circuits"
+      ],
+      "raw_text": "Test Generation for Combinational and Sequential Circuits- Test generation for combinational logic circuits - Testable combinational logic circuit design - Test generation for Sequential circuits - design of testable sequential circuits."
+    },
+    {
+      "unit_number": 3,
+      "title": "Design For Testability -Design for Testability - Ad-hoc design - Gener",
+      "hours": 6,
+      "topics": [
+        "Design For Testability -Design for Testability - Ad-hoc design - Generic scan based design - Classical scan based design \u2013 System level DFT approaches"
+      ],
+      "raw_text": "Design For Testability -Design for Testability - Ad-hoc design - Generic scan based design - Classical scan based design \u2013 System level DFT approaches."
+    },
+    {
+      "unit_number": 4,
+      "title": "Self-Test and Test Algorithms -Built-In Self-Test - Test pattern gener",
+      "hours": 6,
+      "topics": [
+        "Self-Test and Test Algorithms -Built-In Self-Test - Test pattern generation for BIST - Circular BIST - BIST Architectures - Testable Memory Design \u2013 Test algorithms - Test generation for Embedded RAMs"
+      ],
+      "raw_text": "Self-Test and Test Algorithms -Built-In Self-Test - Test pattern generation for BIST - Circular BIST - BIST Architectures - Testable Memory Design \u2013 Test algorithms - Test generation for Embedded RAMs."
+    },
+    {
+      "unit_number": 5,
+      "title": "Fault Diagnosis Logic Level Diagnosis -Diagnosis by UUT reduction - Fa",
+      "hours": 5,
+      "topics": [
+        "Fault Diagnosis Logic Level Diagnosis -Diagnosis by UUT reduction - Fault Diagnosis for Combinational Circuits - Self-checking design - System Level Diagnosis"
+      ],
+      "raw_text": "Fault Diagnosis Logic Level Diagnosis -Diagnosis by UUT reduction - Fault Diagnosis for Combinational Circuits - Self-checking design - System Level Diagnosis"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

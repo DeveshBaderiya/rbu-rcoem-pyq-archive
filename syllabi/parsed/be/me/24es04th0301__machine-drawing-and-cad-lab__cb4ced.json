@@ -1,0 +1,82 @@
+{
+  "course_slug": "machine-drawing-and-cad-lab",
+  "course_code": "24ES04TH0301",
+  "course_name": "Machine Drawing and CAD Lab",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "09 Hrs",
+      "hours": null,
+      "topics": [
+        "Conventional representations of standard machine elements like: Bolts",
+        "Nuts",
+        "Washers",
+        "Rivets",
+        "Keys and Couplings",
+        "Selection of standard machine elements",
+        "Thread terminology, Types of Threads and their representations",
+        "Machining Symbols"
+      ],
+      "raw_text": "Conventional representations of standard machine elements like: Bolts, Nuts, Washers, Rivets, Keys and Couplings. Selection of standard machine elements. Thread terminology, Types of Threads and their representations. Machining Symbols."
+    },
+    {
+      "unit_number": 2,
+      "title": "09 Hrs",
+      "hours": null,
+      "topics": [
+        "Limits: Terminology Fits: Types and Applications of fits",
+        "Dimensional Tolerance, Geometrical Tolerance",
+        "Tolerance Grades and Tolerance Charts, calculations of dimensional tolerance"
+      ],
+      "raw_text": "Limits: Terminology Fits: Types and Applications of fits. Dimensional Tolerance, Geometrical Tolerance. Tolerance Grades and Tolerance Charts, calculations of dimensional tolerance."
+    },
+    {
+      "unit_number": 3,
+      "title": "9 Hrs",
+      "hours": null,
+      "topics": [
+        "Assembly Drawing: Introduction",
+        "Study of some Standard Assemblies based on actual machine components",
+        "Selection of machine component for assembly drawing",
+        "Subassembly Drawing, Full Assembly Drawing, Preparation of Bill of material",
+        "Production drawing preparation"
+      ],
+      "raw_text": "Assembly Drawing: Introduction, Study of some Standard Assemblies based on actual machine components. Selection of machine component for assembly drawing. Subassembly Drawing, Full Assembly Drawing, Preparation of Bill of material. Production drawing preparation"
+    },
+    {
+      "unit_number": 4,
+      "title": "9 Hrs",
+      "hours": null,
+      "topics": [
+        "Part Drawing: Introduction",
+        "Study and selection of machine component for part drawing based on actual machine components",
+        "Part Drawing from Assembly by incorporating manufacturing considerations: machining allowances",
+        "tolerances",
+        "and surface finish"
+      ],
+      "raw_text": "Part Drawing: Introduction, Study and selection of machine component for part drawing based on actual machine components. Part Drawing from Assembly by incorporating manufacturing considerations: machining allowances, tolerances, and surface finish."
+    },
+    {
+      "unit_number": 5,
+      "title": "9 Hrs",
+      "hours": null,
+      "topics": [
+        "CAD-Based Machine Drawing: Introduction to CAD tools like AutoCAD, CATIA, etc",
+        "Creating orthographic projections and part models",
+        "Dimensioning and tolerance application in CAD",
+        "Layers, blocks, hatching, and annotations",
+        "Importing and exporting technical drawings",
+        "Printing and plotting drawings"
+      ],
+      "raw_text": "CAD-Based Machine Drawing: Introduction to CAD tools like AutoCAD, CATIA, etc. Creating orthographic projections and part models. Dimensioning and tolerance application in CAD. Layers, blocks, hatching, and annotations. Importing and exporting technical drawings. Printing and plotting drawings"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

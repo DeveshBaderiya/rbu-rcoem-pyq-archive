@@ -1,0 +1,55 @@
+{
+  "course_slug": "self-defence-and-indian-martial-arts",
+  "course_code": "25HS04PR0301",
+  "course_name": "Self Defence & Indian Martial Arts",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Mental Awareness",
+      "hours": null,
+      "topics": [
+        "Mental Awareness",
+        "Importance of Self Defense"
+      ],
+      "raw_text": "1. Mental Awareness \u2022 Importance of Self Defense"
+    },
+    {
+      "unit_number": 2,
+      "title": "\u2022 Rules of Self Defense",
+      "hours": null,
+      "topics": [
+        "Physical Session",
+        "Various Self Defense Techniques"
+      ],
+      "raw_text": "2. Physical Session \u2022 Various Self Defense Techniques"
+    },
+    {
+      "unit_number": 3,
+      "title": "\u2022 Different Situational Defense Techniques",
+      "hours": null,
+      "topics": [
+        "Improvise Weapon",
+        "Knowledge and practice of different equipment\u2019s which can be used for self defense 4",
+        "Martial Arts"
+      ],
+      "raw_text": "3. Improvise Weapon \u2022 Knowledge and practice of different equipment\u2019s which can be used for self defense 4. Martial Arts"
+    },
+    {
+      "unit_number": 4,
+      "title": "\u2022 Training of Indian Martial Arts (Lathi Kathi)",
+      "hours": null,
+      "topics": [
+        "Pattern of Classes: Training/Classes at Campus"
+      ],
+      "raw_text": "Pattern of Classes: Training/Classes at Campus"
+    }
+  ],
+  "scheme_year": 2029,
+  "source_date": 20251108,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

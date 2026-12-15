@@ -1,0 +1,55 @@
+{
+  "course_slug": "software-laboratory-i",
+  "course_code": "25CS01PR0304",
+  "course_name": "Software Laboratory \u2013 I",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Mental Awareness",
+      "hours": null,
+      "topics": [
+        "Mental Awareness",
+        "Importance of Self Defense"
+      ],
+      "raw_text": "1. Mental Awareness \uf0b7 Importance of Self Defense"
+    },
+    {
+      "unit_number": 2,
+      "title": "\uf0b7 Rules of Self Defense",
+      "hours": null,
+      "topics": [
+        "Physical Session",
+        "Various Self Defense Techniques"
+      ],
+      "raw_text": "2. Physical Session \uf0b7 Various Self Defense Techniques"
+    },
+    {
+      "unit_number": 3,
+      "title": "\uf0b7 Different Situational Defense Techniques",
+      "hours": null,
+      "topics": [
+        "Improvise Weapon",
+        "Knowledge and practice of different equipment\u2019s which can be used for self defense 4",
+        "Martial Arts"
+      ],
+      "raw_text": "3. Improvise Weapon \uf0b7 Knowledge and practice of different equipment\u2019s which can be used for self defense 4. Martial Arts"
+    },
+    {
+      "unit_number": 4,
+      "title": "\uf0b7 Training of Indian Martial Arts (Lathi Kathi)",
+      "hours": null,
+      "topics": [
+        "Pattern of Classes: Training/Classes at Campus"
+      ],
+      "raw_text": "Pattern of Classes: Training/Classes at Campus"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

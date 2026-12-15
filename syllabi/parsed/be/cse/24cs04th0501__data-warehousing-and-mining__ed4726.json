@@ -1,0 +1,104 @@
+{
+  "course_slug": "data-warehousing-and-mining",
+  "course_code": "24CS04TH0501",
+  "course_name": "Data Warehousing and Mining",
+  "source_file": "RBU-CSE-DSA-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Data Warehouse, Data Warehouse basic Concepts, Architecture of Data",
+      "hours": null,
+      "topics": [
+        "Warehouse",
+        "Dimensional modelling: dimensions and facts",
+        "Star and Snowflake schema",
+        "pros & cons of the Star / Snowflake schema",
+        "Types of dimension and facts. and OLAP OLTP integration\u2013 comparison of OLAP with OLTP systems",
+        "ROLAP",
+        "MOLAP and HOLAP",
+        "Multidimensional modelling",
+        "Data Cube",
+        "Data Cube Computation methods",
+        "Advanced SQL support for OLAP"
+      ],
+      "raw_text": "Warehouse, Dimensional modelling: dimensions and facts, Star and Snowflake schema, pros & cons of the Star / Snowflake schema, Types of dimension and facts. and OLAP OLTP integration\u2013 comparison of OLAP with OLTP systems, ROLAP, MOLAP and HOLAP, Multidimensional modelling, Data Cube, Data Cube Computation methods, Advanced SQL support for OLAP"
+    },
+    {
+      "unit_number": 2,
+      "title": "Basics of data preprocessing, concepts of data integration and data transformation, data",
+      "hours": null,
+      "topics": [
+        "reduction",
+        "data summarization",
+        "introduction to data quality",
+        "data profiling concepts and applications",
+        "Extraction, Transformation, and Load",
+        "Data Cleaning methods",
+        "Descriptive Data Summarization",
+        "Data Reduction",
+        "Data Discretization",
+        "Data partitions",
+        "and Concept hierarchy generation"
+      ],
+      "raw_text": "reduction, data summarization, introduction to data quality, data profiling concepts and applications. Extraction, Transformation, and Load. Data Cleaning methods, Descriptive Data Summarization, Data Reduction, Data Discretization, Data partitions, and Concept hierarchy generation"
+    },
+    {
+      "unit_number": 3,
+      "title": "Space Management in Data warehouse. Schemas for storing data in warehouse using different",
+      "hours": null,
+      "topics": [
+        "storage structures",
+        "B-tree index",
+        "hash index",
+        "clusters",
+        "Bitmap index functional index",
+        "domain index"
+      ],
+      "raw_text": "storage structures, B-tree index, hash index, clusters, Bitmap index functional index, domain index."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction: - What is Data mining? Data Mining on what kind of data, Data mining",
+      "hours": null,
+      "topics": [
+        "Functionalities",
+        "Classification of Data Mining Systems",
+        "Major Issues on Data mining",
+        "KDD Process",
+        "Market Basket Analysis",
+        "Classification and Prediction: - Classification by Back propagation",
+        "A Multilayer Feed-Forward Neural Network",
+        "Support Vector Machines",
+        "Genetic Algorithms",
+        "Techniques to Improve Classification Accuracy"
+      ],
+      "raw_text": "Functionalities, Classification of Data Mining Systems, Major Issues on Data mining, KDD Process, Market Basket Analysis, Classification and Prediction: - Classification by Back propagation, A Multilayer Feed-Forward Neural Network, Support Vector Machines, Genetic Algorithms, Techniques to Improve Classification Accuracy."
+    },
+    {
+      "unit_number": 5,
+      "title": "Clustering: Measuring Data Similarity and Dissimilarity Partition based Clustering, k-Means",
+      "hours": null,
+      "topics": [
+        "k-Medoids",
+        "Hierarchical based clustering",
+        "BIRCH",
+        "Chameleon",
+        "Density based clustering",
+        "OPTICS",
+        "DENCLUE",
+        "Grid-Based Clustering",
+        "STING",
+        "CLIQUE",
+        "Outlier Detection"
+      ],
+      "raw_text": "k-Medoids, Hierarchical based clustering, BIRCH, Chameleon, Density based clustering, OPTICS, DENCLUE, Grid-Based Clustering, STING, CLIQUE, Outlier Detection."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

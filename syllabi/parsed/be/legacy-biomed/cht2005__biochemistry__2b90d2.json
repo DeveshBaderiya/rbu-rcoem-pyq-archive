@@ -1,0 +1,85 @@
+{
+  "course_slug": "biochemistry",
+  "course_code": "CHT2005",
+  "course_name": "Biochemistry",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Biochemistry",
+      "hours": 8,
+      "topics": [
+        "Introduction to Biochemistry",
+        "weak acid and bases",
+        "buffers",
+        "physiological buffers in living systems",
+        "Hydrogen Bonding",
+        "Hydrophilic and Hydrophobic Interactions",
+        "van der Waals Interactions",
+        "Impurities in natural water",
+        "hardness and alkalinity"
+      ],
+      "raw_text": "Introduction to Biochemistry, weak acid and bases, pH, buffers, physiological buffers in living systems, Hydrogen Bonding, Hydrophilic and Hydrophobic Interactions, van der Waals Interactions, Impurities in natural water, hardness and alkalinity,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Biomolecules",
+      "hours": 7,
+      "topics": [
+        "Carbohydrates: Chemistry of few carbohydrates",
+        "Glycolysis and glycogenolysis",
+        "glycogensis",
+        "Amino Acid: Chemistry properties and metabolism",
+        "Proteins: primary, Secondary, tertiary and quaternary structure, Isoenzymes",
+        "Lipids: Chemistry",
+        "Metabolism of fatty acids",
+        "Phospholipids",
+        "Cholesterol regulation of metabolism",
+        "Nucleic Acid: Chemistry of DNA and RNA",
+        "Enzymes: Classification and role in biological system",
+        "Michaelis- Menten equation",
+        "Vitamins: Structure and functions of some vitamins"
+      ],
+      "raw_text": "Carbohydrates: Chemistry of few carbohydrates , Glycolysis and glycogenolysis, glycogensis, Amino Acid: Chemistry properties and metabolism. Proteins: primary, Secondary, tertiary and quaternary structure, Isoenzymes. Lipids: Chemistry, Metabolism of fatty acids, Phospholipids, Cholesterol regulation of metabolism. Nucleic Acid: Chemistry of DNA and RNA, Enzymes: Classification and role in biological system, Michaelis- Menten equation. Vitamins: Structure and functions of some vitamins"
+    },
+    {
+      "unit_number": 3,
+      "title": "Fundamental Biochemical Concepts",
+      "hours": 7,
+      "topics": [
+        "Basic concept in Techniques \u2013 Different methods of concentration calculations",
+        "Purification techniques: Centrifugation",
+        "Filtration",
+        "Adsorption",
+        "Absorption",
+        "Sedimentation",
+        "Paper chromatography"
+      ],
+      "raw_text": "Basic concept in Techniques \u2013 Different methods of concentration calculations, Purification techniques: Centrifugation, Filtration, Adsorption, Absorption, Sedimentation, Paper chromatography"
+    },
+    {
+      "unit_number": 4,
+      "title": "Material Characterization using different Spectroscopic Techniques",
+      "hours": 8,
+      "topics": [
+        "Fundamentals of spectroscopy",
+        "concept of photochemical reaction",
+        "absorption",
+        "Beers Lamberts law",
+        "Infrared Spectroscopy",
+        "Electronic Spectroscopy",
+        "Nuclear Magnetic Resonance Spectroscopy",
+        "MRI",
+        "Fundamentals of X-Ray Diffractions (XRD), X-Ray Fluorescence (XRF) spectroscopy"
+      ],
+      "raw_text": "Fundamentals of spectroscopy, concept of photochemical reaction, absorption, Beers Lamberts law, Infrared Spectroscopy, Electronic Spectroscopy, Nuclear Magnetic Resonance Spectroscopy, MRI. Fundamentals of X-Ray Diffractions (XRD), X-Ray Fluorescence (XRF) spectroscopy."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

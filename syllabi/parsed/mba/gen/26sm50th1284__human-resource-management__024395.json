@@ -1,0 +1,98 @@
+{
+  "course_slug": "human-resource-management",
+  "course_code": "26SM50TH1284",
+  "course_name": "Human Resource Management",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Strategic and Contemporary HRM",
+      "hours": null,
+      "topics": [
+        "HRM as a Competitive Advantage",
+        "Employee Lifecycle and Employee Experience",
+        "Evolution of HRM and Future of Work",
+        "The New HR Manager",
+        "HR Functions",
+        "Trends Shaping HRM",
+        "HR Models and their Application"
+      ],
+      "raw_text": "HRM as a Competitive Advantage; Employee Lifecycle and Employee Experience; Evolution of HRM and Future of Work; The New HR Manager; HR Functions; Trends Shaping HRM; HR Models and their Application"
+    },
+    {
+      "unit_number": 2,
+      "title": "Job Analysis and Job Design",
+      "hours": null,
+      "topics": [
+        "Job Analysis (Concept, Process, Uses and Methods)",
+        "Job Description and Job Specification",
+        "Competency Mapping",
+        "Designing Job Description and Job Specification",
+        "Job Design (Concept and Job Characteristics Model)",
+        "Factors Affecting Job Design",
+        "Job Design Approaches",
+        "Contemporary Job Design (Flexible Work Design, Gig Roles)",
+        "Technology and Analytics in Job Analysis and Design",
+        "Green Job Design and Sustainability Integration"
+      ],
+      "raw_text": "Job Analysis (Concept, Process, Uses and Methods); Job Description and Job Specification; Competency Mapping; Designing Job Description and Job Specification; Job Design (Concept and Job Characteristics Model); Factors Affecting Job Design; Job Design Approaches; Contemporary Job Design (Flexible Work Design, Gig Roles); Technology and Analytics in Job Analysis and Design; Green Job Design and Sustainability Integration"
+    },
+    {
+      "unit_number": 3,
+      "title": "Human Resource Planning and Talent Acquisition",
+      "hours": null,
+      "topics": [
+        "Human Resource Planning (Concept, Process, Gap Analysis and Workforce Strategies)",
+        "Recruitment (Concept, Process and Employee Value Proposition)",
+        "Sources of Recruitment (Internal and External)",
+        "Contemporary Recruitment (Online Recruitment, Social Media Recruitment, Diversity Hiring)",
+        "Technology and Analytics in Recruitment (Applicant Tracking Systems, Recruitment Metrics)",
+        "Selection (Person-Job Fit and Person-Organization Fit, Selection Process)",
+        "Selection Methods (Interviews, Work-Based Methods, Assessment Centres)",
+        "Interview Techniques and Biases",
+        "Selection Decision and Errors",
+        "Induction (Concept and Process)",
+        "Talent Acquisition Planning"
+      ],
+      "raw_text": "Human Resource Planning (Concept, Process, Gap Analysis and Workforce Strategies); Recruitment (Concept, Process and Employee Value Proposition); Sources of Recruitment (Internal and External); Contemporary Recruitment (Online Recruitment, Social Media Recruitment, Diversity Hiring); Technology and Analytics in Recruitment (Applicant Tracking Systems, Recruitment Metrics); Selection (Person-Job Fit and Person-Organization Fit, Selection Process); Selection Methods (Interviews, Work-Based Methods, Assessment Centres); Interview Techniques and Biases; Selection Decision and Errors; Induction (Concept and Process); Talent Acquisition Planning"
+    },
+    {
+      "unit_number": 4,
+      "title": "Talent Management",
+      "hours": null,
+      "topics": [
+        "Learning and Development (Training and Development Concepts, Training Process, Training Needs Analysis, Designing Training Programs)",
+        "Performance Management (Concept, Performance Management Cycle, Contemporary Performance Management Methods, Performance Appraisal Errors, Performance vs Potential Matrix)",
+        "Compensation and Benefits (Components of Compensation, Job Evaluation and Market- Based Pay, Incentives and Recognition, CTC)",
+        "Technology and Analytics in L&D, Performance and Compensation",
+        "ESG and Employee Wellbeing in Talent Management 56"
+      ],
+      "raw_text": "Learning and Development (Training and Development Concepts, Training Process, Training Needs Analysis, Designing Training Programs); Performance Management (Concept, Performance Management Cycle, Contemporary Performance Management Methods, Performance Appraisal Errors, Performance vs Potential Matrix); Compensation and Benefits (Components of Compensation, Job Evaluation and Market- Based Pay, Incentives and Recognition, CTC); Technology and Analytics in L&D, Performance and Compensation; ESG and Employee Wellbeing in Talent Management 56"
+    },
+    {
+      "unit_number": 5,
+      "title": "Employee Experience and Industrial Relations",
+      "hours": null,
+      "topics": [
+        "Employee Experience Management (Concept, Dimensions and Employee Journey Mapping, Designing Employee Experience)",
+        "Employee Engagement (Concept, Drivers and Measurement, Kahn\u2019s Model and Job Demands\u2013Resources Model)",
+        "Organizational Citizenship Behaviour",
+        "Technology and Analytics in Employee Experience and Engagement",
+        "Introduction to Industrial Relations (Concept and Stakeholders)",
+        "Employee Relations",
+        "Trade Unions and Collective Bargaining",
+        "Grievance Management",
+        "Employee Welfare and Wellbeing (Concept and Types)",
+        "ESG and Employee Wellbeing"
+      ],
+      "raw_text": "Employee Experience Management (Concept, Dimensions and Employee Journey Mapping, Designing Employee Experience); Employee Engagement (Concept, Drivers and Measurement, Kahn\u2019s Model and Job Demands\u2013Resources Model); Organizational Citizenship Behaviour; Technology and Analytics in Employee Experience and Engagement; Introduction to Industrial Relations (Concept and Stakeholders); Employee Relations; Trade Unions and Collective Bargaining; Grievance Management; Employee Welfare and Wellbeing (Concept and Types); ESG and Employee Wellbeing"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

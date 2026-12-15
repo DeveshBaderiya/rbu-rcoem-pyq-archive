@@ -1,0 +1,111 @@
+{
+  "course_slug": "lab-on-chip-technologies",
+  "course_code": "BMT7002-2",
+  "course_name": "Lab-on-Chip Technologies",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Lab-on-Chip Technology: Evolution of MEMS",
+      "hours": 6,
+      "topics": [
+        "Introduction to Lab-on-Chip Technology: Evolution of MEMS",
+        "BioMEMS and Lab-on-Chip systems",
+        "Benefits of miniaturization",
+        "Components of LOC devices",
+        "Comparison with conventional laboratories",
+        "Point-of-care diagnostics",
+        "Biomedical relevance"
+      ],
+      "raw_text": "Introduction to Lab-on-Chip Technology: Evolution of MEMS, BioMEMS and Lab-on-Chip systems, Benefits of miniaturization, Components of LOC devices, Comparison with conventional laboratories, Point-of-care diagnostics, Biomedical relevance."
+    },
+    {
+      "unit_number": 2,
+      "title": "Materials and Fabrication Techniques: Silicon",
+      "hours": 6,
+      "topics": [
+        "Materials and Fabrication Techniques: Silicon",
+        "Glass",
+        "Polymers",
+        "PDMS",
+        "Paper substrates",
+        "Photolithography",
+        "Soft lithography",
+        "Etching processes",
+        "Wafer bonding",
+        "3D printing",
+        "Packaging of biomedical chips"
+      ],
+      "raw_text": "Materials and Fabrication Techniques: Silicon, Glass, Polymers, PDMS, Paper substrates, Photolithography, Soft lithography, Etching processes, Wafer bonding, 3D printing, Packaging of biomedical chips."
+    },
+    {
+      "unit_number": 3,
+      "title": "Biosensors and Detection Methods: Electrochemical sensors",
+      "hours": 6,
+      "topics": [
+        "Biosensors and Detection Methods: Electrochemical sensors",
+        "Optical sensors",
+        "Fluorescence sensing",
+        "Colorimetric detection",
+        "Surface plasmon resonance",
+        "Immunosensors",
+        "DNA/RNA sensing",
+        "Signal acquisition systems"
+      ],
+      "raw_text": "Biosensors and Detection Methods: Electrochemical sensors, Optical sensors, Fluorescence sensing, Colorimetric detection, Surface plasmon resonance, Immunosensors, DNA/RNA sensing, Signal acquisition systems."
+    },
+    {
+      "unit_number": 4,
+      "title": "BioMEMS and Implantable Microsystems: Microneedles",
+      "hours": 6,
+      "topics": [
+        "BioMEMS and Implantable Microsystems: Microneedles",
+        "Implantable sensors",
+        "Neural probes",
+        "Retinal implants",
+        "Drug infusion chips",
+        "Controlled drug release systems",
+        "Biocompatibility and sterilization issues"
+      ],
+      "raw_text": "BioMEMS and Implantable Microsystems: Microneedles, Implantable sensors, Neural probes, Retinal implants, Drug infusion chips, Controlled drug release systems, Biocompatibility and sterilization issues."
+    },
+    {
+      "unit_number": 5,
+      "title": "Organ-on-Chip and Tissue Engineering Platforms: Cell culture chips",
+      "hours": 6,
+      "topics": [
+        "Organ-on-Chip and Tissue Engineering Platforms: Cell culture chips",
+        "Organ-on-chip concepts",
+        "Lung-on-chip",
+        "Heart-on-chip",
+        "Liver-on-chip",
+        "Tissue scaffolds",
+        "Disease modeling",
+        "Drug toxicity testing"
+      ],
+      "raw_text": "Organ-on-Chip and Tissue Engineering Platforms: Cell culture chips, Organ-on-chip concepts, Lung-on-chip, Heart-on-chip, Liver-on-chip, Tissue scaffolds, Disease modeling, Drug toxicity testing."
+    },
+    {
+      "unit_number": 6,
+      "title": "Advanced Biomedical Applications: Cancer biomarker detection",
+      "hours": 6,
+      "topics": [
+        "Advanced Biomedical Applications: Cancer biomarker detection",
+        "Pathogen detection",
+        "Wearable sweat sensors",
+        "Smart bandage systems",
+        "Personalized medicine",
+        "AI-enabled LOC systems",
+        "Commercialization challenges and future trends"
+      ],
+      "raw_text": "Advanced Biomedical Applications: Cancer biomarker detection, Pathogen detection, Wearable sweat sensors, Smart bandage systems, Personalized medicine, AI-enabled LOC systems, Commercialization challenges and future trends."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

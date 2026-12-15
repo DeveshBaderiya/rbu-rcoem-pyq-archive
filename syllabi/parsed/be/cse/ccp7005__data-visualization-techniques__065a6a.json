@@ -1,0 +1,77 @@
+{
+  "course_slug": "data-visualization-techniques",
+  "course_code": "CCP7005",
+  "course_name": "Data Visualization Techniques",
+  "source_file": "RBU-CSE-CS-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Advanced Python/R Visualization: Mastery of specialized libraries (Seaborn, Plotly",
+      "hours": null,
+      "topics": [
+        "Plotnine) for multi-variate data and high-dimensional aesthetics"
+      ],
+      "raw_text": "Plotnine) for multi-variate data and high-dimensional aesthetics. \u2022"
+    },
+    {
+      "unit_number": 2,
+      "title": "Interactive Visuals & Web Frameworks: Introduction to building web-based interactive",
+      "hours": null,
+      "topics": [
+        "charts using Bokeh, Dash, or Streamlit"
+      ],
+      "raw_text": "charts using Bokeh, Dash, or Streamlit. \u2022"
+    },
+    {
+      "unit_number": 3,
+      "title": "Geospatial and Temporal Mapping: Visualizing data with geographical components using",
+      "hours": null,
+      "topics": [
+        "Folium, Geopandas, or Leaflet"
+      ],
+      "raw_text": "Folium, Geopandas, or Leaflet. \u2022"
+    },
+    {
+      "unit_number": 4,
+      "title": "Dashboarding & Business Intelligence: Design and development of professional",
+      "hours": null,
+      "topics": [
+        "dashboards using industry tools like Tableau, Power BI, or Google Data Studio"
+      ],
+      "raw_text": "dashboards using industry tools like Tableau, Power BI, or Google Data Studio. \u2022"
+    },
+    {
+      "unit_number": 5,
+      "title": "Data Storytelling: Techniques for creating author-driven and reader-driven narratives with",
+      "hours": null,
+      "topics": [
+        "emphasis on annotations and highlighting",
+        "List of Practicals 1",
+        "Multi-variate Analysis: Create a matrix of visualizations (Facet Grids/Pair Plots) to explore correlations in a high-dimensional dataset. 2",
+        "Interactive Distributions: Design an interactive histogram and box-plot set that allows users to filter data by categories using Plotly. 3",
+        "Geospatial Visualization: Create a Choropleth map to visualize regional statistics (e.g., COVID-19 cases or Sales by state) using Folium. 4",
+        "Network Graphing: Visualize a social network or a relationship dataset using NetworkX or Gephi to identify clusters and influencers. 5",
+        "Interactive Time-Series: Build a time-series dashboard with \"range sliders\" and \"selectors\" to analyze trends over a decade. 6",
+        "Hierarchical Data: Implement a Treemap or Sunburst chart to represent nested categories (e.g., Product Hierarchy or File Systems). 7",
+        "Web-based Dashboard (Part 1): Develop a single- interactive data app using Streamlit that takes user input to update charts in real-time. 8",
+        "Web-based Dashboard (Part 2): Deploy a multi- dashboard with Dash/Plotly incorporating data tables and download features. 9",
+        "Business Intelligence Case Study: Create a sales performance dashboard in Tableau/Power BI featuring KPIs",
+        "Gauges",
+        "and Drill-down charts. 10",
+        "Visualizing Uncertainty: Create a plot representing error bars",
+        "confidence intervals",
+        "and probability distributions for a predictive model. 11",
+        "Final Project: Data Story: Develop a comprehensive \"Data Story\" on a public dataset (e.g., Kaggle/UCI) using an interactive notebook or dashboard",
+        "adhering to best practices of perception"
+      ],
+      "raw_text": "emphasis on annotations and highlighting. List of Practicals 1. Multi-variate Analysis: Create a matrix of visualizations (Facet Grids/Pair Plots) to explore correlations in a high-dimensional dataset. 2. Interactive Distributions: Design an interactive histogram and box-plot set that allows users to filter data by categories using Plotly. 3. Geospatial Visualization: Create a Choropleth map to visualize regional statistics (e.g., COVID-19 cases or Sales by state) using Folium. 4. Network Graphing: Visualize a social network or a relationship dataset using NetworkX or Gephi to identify clusters and influencers. 5. Interactive Time-Series: Build a time-series dashboard with \"range sliders\" and \"selectors\" to analyze trends over a decade. 6. Hierarchical Data: Implement a Treemap or Sunburst chart to represent nested categories (e.g., Product Hierarchy or File Systems). 7. Web-based Dashboard (Part 1): Develop a single- interactive data app using Streamlit that takes user input to update charts in real-time. 8. Web-based Dashboard (Part 2): Deploy a multi- dashboard with Dash/Plotly incorporating data tables and download features. 9. Business Intelligence Case Study: Create a sales performance dashboard in Tableau/Power BI featuring KPIs, Gauges, and Drill-down charts. 10. Visualizing Uncertainty: Create a plot representing error bars, confidence intervals, and probability distributions for a predictive model. 11. Final Project: Data Story: Develop a comprehensive \"Data Story\" on a public dataset (e.g., Kaggle/UCI) using an interactive notebook or dashboard, adhering to best practices of perception."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

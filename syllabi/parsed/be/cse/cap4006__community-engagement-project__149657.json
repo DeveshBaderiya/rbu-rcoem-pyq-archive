@@ -1,0 +1,127 @@
+{
+  "course_slug": "community-engagement-project",
+  "course_code": "CAP4006",
+  "course_name": "Community Engagement Project",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24_2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Week 1-2",
+      "hours": null,
+      "topics": [
+        "Week 1-2: Appreciation of Rural Society: Rural lifestyle",
+        "rural society",
+        "caste and gender relations",
+        "rural values with respect to community",
+        "nature and resources",
+        "elaboration of \u201csoul of India lies in villages\u2019 (Gandhi)",
+        "rural infrastructure",
+        "Week 3-4: Understanding rural and local economy & livelihood: Agriculture",
+        "farming",
+        "land ownership",
+        "water management",
+        "animal husbandry",
+        "non-farm livelihoods and artisans",
+        "rural entrepreneurs",
+        "rural markets",
+        "migrant labour",
+        "Week 5-7: Rural and local Institutions: Traditional rural & community organisations",
+        "Self- help Groups"
+      ],
+      "raw_text": "Week 1-2: Appreciation of Rural Society: Rural lifestyle, rural society, caste and gender relations, rural values with respect to community, nature and resources, elaboration of \u201csoul of India lies in villages\u2019 (Gandhi), rural infrastructure. Week 3-4: Understanding rural and local economy & livelihood: Agriculture, farming, land ownership, water management, animal husbandry, non-farm livelihoods and artisans, rural entrepreneurs, rural markets, migrant labour. Week 5-7: Rural and local Institutions: Traditional rural & community organisations, Self- help Groups,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Panchayati",
+      "hours": null,
+      "topics": [
+        "raj institutions"
+      ],
+      "raw_text": "raj institutions"
+    },
+    {
+      "unit_number": 3,
+      "title": "(Gram",
+      "hours": null,
+      "topics": [
+        "Sabha, Gram Panchayat"
+      ],
+      "raw_text": "Sabha, Gram Panchayat,"
+    },
+    {
+      "unit_number": 4,
+      "title": "Standing",
+      "hours": null,
+      "topics": [
+        "Committees), Nagarpalikas and municipalities, local civil society, local administration",
+        "Week 8-10: Rural & National Development Programmes: History of various /development in India",
+        "current national programmes: Sarva Shiksha Abhiyan",
+        "Beti Bachao",
+        "Beti Padhao",
+        "Ayushman Bharat",
+        "Swatchh Bharat",
+        "PM Awaas Yojana",
+        "Skill India",
+        "Gram Panchayat Decentralised Planning",
+        "NRLM",
+        "MNREGA",
+        "SHRAM",
+        "Jal Jeevan Mission",
+        "SFURTI",
+        "Atma Nirbhar Bharat",
+        "etc"
+      ],
+      "raw_text": "Committees), Nagarpalikas and municipalities, local civil society, local administration. Week 8-10: Rural & National Development Programmes: History of various /development in India, current national programmes: Sarva Shiksha Abhiyan, Beti Bachao, Beti Padhao, Ayushman Bharat, Swatchh Bharat, PM Awaas Yojana, Skill India, Gram Panchayat Decentralised Planning, NRLM, MNREGA, SHRAM, Jal Jeevan Mission, SFURTI, Atma Nirbhar Bharat, etc."
+    },
+    {
+      "unit_number": 5,
+      "title": "Teaching/ Learning Methodology",
+      "hours": null,
+      "topics": [
+        "Classroom discussions",
+        "Group discussions",
+        "Field visit",
+        "Group presentation",
+        "Written assignment",
+        "Interaction with self-help groups women members",
+        "and study of their functions and challenges",
+        "planning for their skill building and livelihood activities",
+        "Conduct Mission Antyodaya surveys to support under Gram Panchayat Development Plan (GPDP)",
+        "Participate in Gram Sabha meetings, and study community participation",
+        "Associate with Social audit exercises at the Gram Panchayat level",
+        "and interact with programme beneficiaries",
+        "Visit MGNREGS project sites",
+        "interact with beneficiaries and interview functionaries at the site",
+        "Field visit to Swachh Bharat project sites",
+        "conduct analysis and initiate problem solving measures",
+        "Visit Rural Schools / mid-day meal centres",
+        "study academic and infrastructural resources and gaps",
+        "Visit local Anganwadi Centre and observe the services being provided",
+        "Visit local NGOs",
+        "civil society organisations and interact with their staff and beneficiaries",
+        "Organize awareness programmes, health camps, Disability camps and cleanliness camps",
+        "Organise orientation programmes for farmers regarding organic cultivation",
+        "rational use of irrigation and fertilizers and promotion of traditional species of crops and plants",
+        "Formation of committees for common property resource management",
+        "village pond maintenance and fishing"
+      ],
+      "raw_text": "\u25cf Classroom discussions, Group discussions, Field visit, Group presentation, Written assignment \u25cf Interaction with self-help groups women members, and study of their functions and challenges; planning for their skill building and livelihood activities \u25cf Conduct Mission Antyodaya surveys to support under Gram Panchayat Development Plan (GPDP) \u25cf Participate in Gram Sabha meetings, and study community participation \u25cf Associate with Social audit exercises at the Gram Panchayat level, and interact with programme beneficiaries \u25cf Visit MGNREGS project sites, interact with beneficiaries and interview functionaries at the site \u25cf Field visit to Swachh Bharat project sites, conduct analysis and initiate problem solving measures \u25cf Visit Rural Schools / mid-day meal centres, study academic and infrastructural resources and gaps \u25cf Visit local Anganwadi Centre and observe the services being provided \u25cf Visit local NGOs, civil society organisations and interact with their staff and beneficiaries, \u25cf Organize awareness programmes, health camps, Disability camps and cleanliness camps \u25cf Organise orientation programmes for farmers regarding organic cultivation, rational use of irrigation and fertilizers and promotion of traditional species of crops and plants \u25cf Formation of committees for common property resource management, village pond maintenance and fishing"
+    },
+    {
+      "unit_number": 6,
+      "title": "Online Reference Course",
+      "hours": null,
+      "topics": [
+        "https://onlinecourses.swayam2.ac.in/ugc23_ge04/preview"
+      ],
+      "raw_text": "\u25cf https://onlinecourses.swayam2.ac.in/ugc23_ge04/preview"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

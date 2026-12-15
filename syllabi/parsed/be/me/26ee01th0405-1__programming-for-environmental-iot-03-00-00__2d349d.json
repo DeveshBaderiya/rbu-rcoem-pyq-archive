@@ -1,0 +1,72 @@
+{
+  "course_slug": "programming-for-environmental-iot-03-00-00",
+  "course_code": "26EE01TH0405-1",
+  "course_name": "Programming for Environmental IoT 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "PROGRAMMING FUNDAMENTALS FOR ENVIRONMENTAL IOT",
+      "hours": null,
+      "topics": [
+        "0 Overview of programming languages for IoT (Python, Embedded C)",
+        "basic concept of IoT programming environments",
+        "overview of programming for environmental monitoring applications"
+      ],
+      "raw_text": "0 Overview of programming languages for IoT (Python, Embedded C), basic concept of IoT programming environments, overview of programming for environmental monitoring applications."
+    },
+    {
+      "unit_number": 2,
+      "title": "SENSOR DATA ACQUISITION PROGRAMMING",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of programming for reading environmental sensor data (temperature, humidity, air quality)",
+        "overview of data preprocessing at the device level",
+        "basic concept of sensor calibration in code"
+      ],
+      "raw_text": "0 Basic concept of programming for reading environmental sensor data (temperature, humidity, air quality), overview of data preprocessing at the device level, basic concept of sensor calibration in code."
+    },
+    {
+      "unit_number": 3,
+      "title": "WIRELESS DATA TRANSMISSION PROGRAMMING",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of programming for Wi-Fi/Bluetooth-based data transmission",
+        "overview of MQTT/HTTP protocol programming",
+        "basic concept of error handling in wireless communication"
+      ],
+      "raw_text": "0 Basic concept of programming for Wi-Fi/Bluetooth-based data transmission, overview of MQTT/HTTP protocol programming, basic concept of error handling in wireless communication."
+    },
+    {
+      "unit_number": 4,
+      "title": "CLOUD-BASED DATA LOGGING AND PROCESSING",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of programming for cloud data logging platforms",
+        "basic concept of data processing and storage in the cloud",
+        "overview of dashboard integration for environmental data"
+      ],
+      "raw_text": "0 Basic concept of programming for cloud data logging platforms, basic concept of data processing and storage in the cloud, overview of dashboard integration for environmental data."
+    },
+    {
+      "unit_number": 5,
+      "title": "ENVIRONMENTAL IOT APPLICATION DEVELOPMENT",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of design and development of a simple environmental monitoring application",
+        "integration of sensing",
+        "transmission and cloud logging",
+        "overview of testing and debugging",
+        "case studies of environmental IoT applications"
+      ],
+      "raw_text": "0 Basic concept of design and development of a simple environmental monitoring application, integration of sensing, transmission and cloud logging, overview of testing and debugging, case studies of environmental IoT applications."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

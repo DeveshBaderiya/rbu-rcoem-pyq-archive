@@ -1,0 +1,104 @@
+{
+  "course_slug": "iot-and-cloud-analytics",
+  "course_code": "25CS50TH1283-3",
+  "course_name": "IoT and Cloud Analytics",
+  "source_file": "RBU-M-tech-2025-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to IoT",
+      "hours": null,
+      "topics": [
+        "Definition and Concept of IoT",
+        "Evolution of IoT and Key Enabler",
+        "IoT Ecosystem and Stakeholder",
+        "IoT Architecture and Layers",
+        "Applications of IoT in Various Domains (Healthcare, Industry 4.0, Smart Cities, etc.)"
+      ],
+      "raw_text": "Definition and Concept of IoT, Evolution of IoT and Key Enabler, IoT Ecosystem and Stakeholder, IoT Architecture and Layers, Applications of IoT in Various Domains (Healthcare, Industry 4.0, Smart Cities, etc.)"
+    },
+    {
+      "unit_number": 2,
+      "title": "IoT Hardware and Devices",
+      "hours": null,
+      "topics": [
+        "Introduction to IoT Development Boards: Arduino UNO",
+        "ESP32",
+        "Raspberry Pi",
+        "Node MCU",
+        "Sensors and Actuators for IoT Systems",
+        "Interfacing Sensors with Microcontrollers",
+        "Power Management in IoT Devices",
+        "Real-Time Communication and Data Transfer"
+      ],
+      "raw_text": "Introduction to IoT Development Boards: Arduino UNO, ESP32, Raspberry Pi, Node MCU, Sensors and Actuators for IoT Systems, Interfacing Sensors with Microcontrollers, Power Management in IoT Devices, Real-Time Communication and Data Transfer."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to Cloud Computing",
+      "hours": null,
+      "topics": [
+        "Fundamentals of Cloud Computing",
+        "Cloud Service Models: IaaS",
+        "PaaS",
+        "SaaS",
+        "Cloud Deployment Models: Public",
+        "Private",
+        "Hybrid",
+        "and Community",
+        "Benefits and Challenges of Cloud Analytics",
+        "Key Cloud Providers: AWS",
+        "Azure",
+        "Google Cloud",
+        "IBM Cloud"
+      ],
+      "raw_text": "Fundamentals of Cloud Computing, Cloud Service Models: IaaS, PaaS, SaaS, Cloud Deployment Models: Public, Private, Hybrid, and Community, Benefits and Challenges of Cloud Analytics, Key Cloud Providers: AWS, Azure, Google Cloud, IBM Cloud"
+    },
+    {
+      "unit_number": 4,
+      "title": "Virtualization and Load Balancing",
+      "hours": null,
+      "topics": [
+        "Issues with virtualization",
+        "virtualization technologies and architectures",
+        "Internals of virtual machine monitors/hypervisors",
+        "introduction to Various Hypervisors",
+        "virtualization of data centers",
+        "Load Balancing",
+        "various load balancing techniques"
+      ],
+      "raw_text": "Issues with virtualization, virtualization technologies and architectures, Internals of virtual machine monitors/hypervisors, introduction to Various Hypervisors, virtualization of data centers, Load Balancing, various load balancing techniques."
+    },
+    {
+      "unit_number": 5,
+      "title": "Cloud Security for Analytics",
+      "hours": null,
+      "topics": [
+        "Security: Vulnerability Issues and Security Threats",
+        "Application-level Security",
+        "Data level Security",
+        "and Virtual Machine level Security",
+        "Infrastructure Security",
+        "and Multi-tenancy Issues",
+        "Cloud Security Tools (AWS CloudTrail, Azure Security Center)"
+      ],
+      "raw_text": "Security: Vulnerability Issues and Security Threats, Application-level Security, Data level Security, and Virtual Machine level Security, Infrastructure Security, and Multi-tenancy Issues, Cloud Security Tools (AWS CloudTrail, Azure Security Center)."
+    },
+    {
+      "unit_number": 6,
+      "title": "Cloud Analytics and IOT Applications",
+      "hours": null,
+      "topics": [
+        "Case Studies: Health care Analytics and Predictive Modelling Financial Data Analysis and Fraud Detection E-commerce Analytics for Customer Insights Smart City Solutions with Cloud Data Analytics Industrial Data Analytics and Predictive Maintenance"
+      ],
+      "raw_text": "Case Studies: Health care Analytics and Predictive Modelling Financial Data Analysis and Fraud Detection E-commerce Analytics for Customer Insights Smart City Solutions with Cloud Data Analytics Industrial Data Analytics and Predictive Maintenance"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

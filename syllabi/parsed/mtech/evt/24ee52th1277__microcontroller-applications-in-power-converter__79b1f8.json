@@ -1,0 +1,40 @@
+{
+  "course_slug": "microcontroller-applications-in-power-converter",
+  "course_code": "24EE52TH1277",
+  "course_name": "Microcontroller Applications in Power Converter",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_M.Tech-Electrical-Vehicle-Technology-2024-25-onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Signal conditioning circuits",
+      "hours": null,
+      "topics": [
+        "Signal conditioning circuits: Clipper",
+        "clampers",
+        "zero crossing detectors",
+        "level shifters",
+        "Filters",
+        "Compensators",
+        "Sensor interfacing for measurement of electrical quantities",
+        "Control applications: PWM control",
+        "Implementation of hysteresis control",
+        "PID control Application in Power supplies: Control of DC-DC converters",
+        "Inverter control",
+        "SPWM Technique",
+        "Applications in electric motor drives: DC motor control",
+        "Induction motor control",
+        "BLDC motor control Applications in Power system: Introduction to schemes for basic Numerical Protective relays",
+        "flow charts- programming",
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025"
+      ],
+      "raw_text": "Signal conditioning circuits: Clipper, clampers, zero crossing detectors, level shifters, Filters, Compensators, Sensor interfacing for measurement of electrical quantities, Control applications: PWM control, Implementation of hysteresis control, PI, PID control Application in Power supplies: Control of DC-DC converters, Inverter control, SPWM Technique, Applications in electric motor drives: DC motor control, Induction motor control, BLDC motor control Applications in Power system: Introduction to schemes for basic Numerical Protective relays, flow charts- programming. M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250711,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "Electric Vehicle Tech",
+  "dept_slug": "evt"
+}

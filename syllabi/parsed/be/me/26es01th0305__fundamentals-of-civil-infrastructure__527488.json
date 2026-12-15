@@ -1,0 +1,78 @@
+{
+  "course_slug": "fundamentals-of-civil-infrastructure",
+  "course_code": "26ES01TH0305",
+  "course_name": "Fundamentals of Civil Infrastructure",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO CIVIL INFRASTRUCTURE",
+      "hours": null,
+      "topics": [
+        "Scope of civil engineering",
+        "overview of types of civil infrastructure: buildings",
+        "roads",
+        "bridges and water supply",
+        "role of civil engineering in national development"
+      ],
+      "raw_text": "Scope of civil engineering, overview of types of civil infrastructure: buildings, roads, bridges and water supply, role of civil engineering in national development."
+    },
+    {
+      "unit_number": 2,
+      "title": "BUILDING COMPONENTS AND CONSTRUCTION TERMINOLOGY",
+      "hours": null,
+      "topics": [
+        "Basic components of a building: foundation",
+        "superstructure and roof",
+        "overview of construction terminology",
+        "basic concept of types of buildings based on occupancy"
+      ],
+      "raw_text": "Basic components of a building: foundation, superstructure and roof, overview of construction terminology, basic concept of types of buildings based on occupancy."
+    },
+    {
+      "unit_number": 3,
+      "title": "SURVEYING AND SITE PLANNING",
+      "hours": null,
+      "topics": [
+        "Basic concept of surveying",
+        "overview of surveying instruments",
+        "basic concept of site planning and layout",
+        "basic concept of site investigation"
+      ],
+      "raw_text": "Basic concept of surveying, overview of surveying instruments, basic concept of site planning and layout, basic concept of site investigation."
+    },
+    {
+      "unit_number": 4,
+      "title": "CONSTRUCTION MATERIALS OVERVIEW",
+      "hours": null,
+      "topics": [
+        "Overview of basic construction materials: cement",
+        "aggregates",
+        "bricks and steel",
+        "basic concept of properties of construction materials",
+        "overview of material selection criteria"
+      ],
+      "raw_text": "Overview of basic construction materials: cement, aggregates, bricks and steel, basic concept of properties of construction materials, overview of material selection criteria."
+    },
+    {
+      "unit_number": 5,
+      "title": "CONSTRUCTION PROJECT LIFECYCLE",
+      "hours": null,
+      "topics": [
+        "Basic concept of the phases of a construction project: planning",
+        "design",
+        "execution and closure",
+        "overview of stakeholders in construction projects",
+        "introduction to construction documentation"
+      ],
+      "raw_text": "Basic concept of the phases of a construction project: planning, design, execution and closure, overview of stakeholders in construction projects, introduction to construction documentation."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

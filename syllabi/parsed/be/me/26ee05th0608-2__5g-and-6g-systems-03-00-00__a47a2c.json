@@ -1,0 +1,73 @@
+{
+  "course_slug": "5g-and-6g-systems-03-00-00",
+  "course_code": "26EE05TH0608-2",
+  "course_name": "5G and 6G Systems 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO 5G NETWORKS",
+      "hours": null,
+      "topics": [
+        "0 Evolution from 4G to 5G",
+        "overview of 5G requirements and objectives",
+        "basic concept of 5G network architecture"
+      ],
+      "raw_text": "0 Evolution from 4G to 5G, overview of 5G requirements and objectives, basic concept of 5G network architecture."
+    },
+    {
+      "unit_number": 2,
+      "title": "5G ENABLING TECHNOLOGIES",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of massive MIMO",
+        "overview of millimeter wave (mmWave) communication",
+        "basic concept of beamforming",
+        "overview of small cells and heterogeneous networks"
+      ],
+      "raw_text": "0 Basic concept of massive MIMO, overview of millimeter wave (mmWave) communication, basic concept of beamforming, overview of small cells and heterogeneous networks."
+    },
+    {
+      "unit_number": 3,
+      "title": "5G USE CASES AND NETWORK SLICING",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of 5G use cases: eMBB",
+        "URLLC and mMTC",
+        "basic concept of network slicing",
+        "overview of software- Teaching and Evaluation Scheme Session: 2026-27 216 of 257 defined networking (SDN) and network function virtualization (NFV) in 5G"
+      ],
+      "raw_text": "0 Basic concept of 5G use cases: eMBB, URLLC and mMTC, basic concept of network slicing, overview of software- Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 216 of 257 defined networking (SDN) and network function virtualization (NFV) in 5G."
+    },
+    {
+      "unit_number": 4,
+      "title": "INTRODUCTION TO 6G NETWORKS",
+      "hours": null,
+      "topics": [
+        "0 Overview of the vision and requirements of 6G networks",
+        "basic concept of key performance indicators for 6G",
+        "basic concept of emerging technologies for 6G: terahertz communication and AI-native networks"
+      ],
+      "raw_text": "0 Overview of the vision and requirements of 6G networks, basic concept of key performance indicators for 6G, basic concept of emerging technologies for 6G: terahertz communication and AI-native networks."
+    },
+    {
+      "unit_number": 5,
+      "title": "FUTURE TRENDS IN BEYOND-5G/6G COMMUNICATION",
+      "hours": null,
+      "topics": [
+        "0 Overview of integration of AI/ML with future networks",
+        "basic concept of satellite and non-terrestrial networks",
+        "overview of applications of 6G: holographic communication and extended reality",
+        "case studies of future communication systems"
+      ],
+      "raw_text": "0 Overview of integration of AI/ML with future networks, basic concept of satellite and non-terrestrial networks, overview of applications of 6G: holographic communication and extended reality, case studies of future communication systems."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,57 @@
+{
+  "course_slug": "product-design-and-3d-printing",
+  "course_code": "MET2980-2",
+  "course_name": "Product Design and 3D Printing",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Product Design- Principles of design",
+      "hours": null,
+      "topics": [
+        "Introduction to Product Design- Principles of design",
+        "Design thinking process",
+        "Design research and ideation techniques",
+        "Fundamentals of 3D Printing Overview of 3D printing technologies-Materials used in 3D printing",
+        "Applications and case studies"
+      ],
+      "raw_text": "Introduction to Product Design- Principles of design, Design thinking process, Design research and ideation techniques, Fundamentals of 3D Printing Overview of 3D printing technologies-Materials used in 3D printing, Applications and case studies,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Computer-Aided Design (CAD) for Product Design",
+      "hours": null,
+      "topics": [
+        "Introduction to CAD software-2D sketching and 3D modeling techniques",
+        "Fused Deposition Modeling (FDM)",
+        "Understanding FDM technology 3D printers",
+        "features and operation",
+        "Material selection and print settings",
+        "Slicing",
+        "Design Thinking in Product Development- Problem identification and definition-Ideation techniques (brainstorming, mind mapping, etc.)",
+        "Prototyping and iteration Hands-on 3D Printing -Preparing 3D models for printing",
+        "Ultimaker setup and operation",
+        "Post-processing techniques 99"
+      ],
+      "raw_text": "Introduction to CAD software-2D sketching and 3D modeling techniques, Fused Deposition Modeling (FDM), Understanding FDM technology 3D printers, features and operation, Material selection and print settings, Slicing. Design Thinking in Product Development- Problem identification and definition-Ideation techniques (brainstorming, mind mapping, etc.), Prototyping and iteration Hands-on 3D Printing -Preparing 3D models for printing, Ultimaker setup and operation, Post-processing techniques 99"
+    },
+    {
+      "unit_number": 3,
+      "title": "Programme Scheme & Syllabi",
+      "hours": null,
+      "topics": [
+        "Advanced Topics in 3D Printing- Additive manufacturing trends",
+        "Future prospects and challenges",
+        "Sustainability in 3D printing"
+      ],
+      "raw_text": "Advanced Topics in 3D Printing- Additive manufacturing trends, Future prospects and challenges, Sustainability in 3D printing"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

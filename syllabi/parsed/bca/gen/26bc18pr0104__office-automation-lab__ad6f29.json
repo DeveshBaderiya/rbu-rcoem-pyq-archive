@@ -1,0 +1,59 @@
+{
+  "course_slug": "office-automation-lab",
+  "course_code": "26BC18PR0104",
+  "course_name": "Office Automation Lab",
+  "source_file": "BCA-2026-2030.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "MS-WORD",
+      "hours": null,
+      "topics": [
+        "Text Manipulation: Write a paragraph about your institution and change the font size and type",
+        "Spell check",
+        "Aligning and justification of Text 2",
+        "Bio data: Prepare a Bio-data. 3",
+        "Find and Replace: Write a paragraph about yourself and do the following",
+        "Find and Replace -Use Numbering Bullets, Footer and Headers",
+        "Tables and manipulation: Creation, Insertion, Deletion (Columns and Rows)",
+        "Create a marksheet",
+        "Mail Merge: Prepare an invitation to invite your friends to your birthday party"
+      ],
+      "raw_text": "1. Text Manipulation: Write a paragraph about your institution and change the font size and type, Spell check, Aligning and justification of Text 2. Bio data: Prepare a Bio-data. 3. Find and Replace: Write a paragraph about yourself and do the following. Find and Replace -Use Numbering Bullets, Footer and Headers. \uf0b7 Tables and manipulation: Creation, Insertion, Deletion (Columns and Rows). Create a marksheet. \uf0b7 Mail Merge: Prepare an invitation to invite your friends to your birthday party."
+    },
+    {
+      "unit_number": 2,
+      "title": "MS-EXCEL",
+      "hours": null,
+      "topics": [
+        "Data Sorting-Ascending and Descending (both numbers and alphabets) 2",
+        "Mark list preparation for a student 3",
+        "Individual Pay Bill preparation. 4",
+        "Invoice Report preparation. 5",
+        "Drawing Graphs",
+        "Take your own table"
+      ],
+      "raw_text": "1. Data Sorting-Ascending and Descending (both numbers and alphabets) 2. Mark list preparation for a student 3. Individual Pay Bill preparation. 4. Invoice Report preparation. 5. Drawing Graphs. Take your own table."
+    },
+    {
+      "unit_number": 3,
+      "title": "MS-POWERPOINT",
+      "hours": null,
+      "topics": [
+        "Create a slide show presentation for a seminar. 2",
+        "Preparation of Organisation Charts 3",
+        "Create a slide show presentation to display percentage of marks in each semester for all Students 4",
+        "Use bar chart (X-axis: Semester, Y-axis: % marks). 5",
+        "Use different presentation template different transition effect for each slide"
+      ],
+      "raw_text": "1. Create a slide show presentation for a seminar. 2. Preparation of Organisation Charts 3. Create a slide show presentation to display percentage of marks in each semester for all Students 4. Use bar chart (X-axis: Semester, Y-axis: % marks). 5. Use different presentation template different transition effect for each slide"
+    }
+  ],
+  "scheme_year": 2030,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

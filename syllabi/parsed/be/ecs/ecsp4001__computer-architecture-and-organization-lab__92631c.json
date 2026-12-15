@@ -1,0 +1,78 @@
+{
+  "course_slug": "computer-architecture-and-organization-lab",
+  "course_code": "ECSP4001",
+  "course_name": "Computer Architecture and Organization Lab",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Mathematical foundations for arithmetic and geometric series, Principles of designing algorithms and",
+      "hours": null,
+      "topics": [
+        "complexity calculation",
+        "Asymptotic notations for analysis of algorithms",
+        "worst case and average case analysis",
+        "amortized analysis and its applications"
+      ],
+      "raw_text": "complexity calculation, Asymptotic notations for analysis of algorithms, worst case and average case analysis, amortized analysis and its applications."
+    },
+    {
+      "unit_number": 2,
+      "title": "Divide and Conquer - Introduction to Divide and Conquer, Min Max Problem, Maximum sub-array",
+      "hours": null,
+      "topics": [
+        "problem, Closest pair of points problems, Convex hull problem"
+      ],
+      "raw_text": "problem, Closest pair of points problems, Convex hull problem."
+    },
+    {
+      "unit_number": 3,
+      "title": "Greedy method \u2013 basic strategy, fractional knapsack problem, Minimum cost spanning trees, activity",
+      "hours": null,
+      "topics": [
+        "selection problem, find maximum sum possible equal to sum of three stacks"
+      ],
+      "raw_text": "selection problem, find maximum sum possible equal to sum of three stacks."
+    },
+    {
+      "unit_number": 4,
+      "title": "Dynamic Programming - basic strategy, Bellman Ford algorithm, all pairs shortest path, multistage",
+      "hours": null,
+      "topics": [
+        "graphs",
+        "optimal binary search trees",
+        "traveling salesman problem",
+        "Longest Common Subsequence problem"
+      ],
+      "raw_text": "graphs, optimal binary search trees, traveling salesman problem, Longest Common Subsequence problem."
+    },
+    {
+      "unit_number": 5,
+      "title": "Basic Traversal and Search Techniques, connected components, Backtracking basic strategy, 8",
+      "hours": null,
+      "topics": [
+        "Queen's problem, sum of subset problem, Introduction to Approximation algorithm"
+      ],
+      "raw_text": "Queen's problem, sum of subset problem, Introduction to Approximation algorithm."
+    },
+    {
+      "unit_number": 6,
+      "title": "NP-hard and NP-complete - basic concepts, non-deterministic algorithms, NP-hard and NP complete",
+      "hours": null,
+      "topics": [
+        "decision and optimization problems",
+        "polynomial reduction",
+        "vertex cover problem",
+        "clique cover problem"
+      ],
+      "raw_text": "decision and optimization problems, polynomial reduction, vertex cover problem, clique cover problem."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

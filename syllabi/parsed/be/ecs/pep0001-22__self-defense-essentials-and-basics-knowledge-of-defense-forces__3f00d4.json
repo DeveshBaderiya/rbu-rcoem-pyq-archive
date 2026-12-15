@@ -1,0 +1,30 @@
+{
+  "course_slug": "self-defense-essentials-and-basics-knowledge-of-defense-forces",
+  "course_code": "PEP0001-22",
+  "course_name": "Self-defense Essentials and Basics Knowledge of Defense forces",
+  "source_file": "NEP_ECS_2023_24.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "General conditioning and self-defense specific conditioning",
+      "hours": null,
+      "topics": [
+        "Applications of techniques of combative sports for self-defense. 3",
+        "Self-defense techniques for specific situations: chain snatching",
+        "knife or stick attack",
+        "holding from back or front etc. 4",
+        "Basic Military Knowledge and exposure making students Confident",
+        "bold",
+        "disciplined and trains them to join Armed Forces"
+      ],
+      "raw_text": "2. Applications of techniques of combative sports for self-defense. 3. Self-defense techniques for specific situations: chain snatching, knife or stick attack, holding from back or front etc. 4. Basic Military Knowledge and exposure making students Confident, bold, disciplined and trains them to join Armed Forces."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -1,0 +1,89 @@
+{
+  "course_slug": "programming-for-data-science-and-ai-pe-i",
+  "course_code": "24CS03TH0506-3",
+  "course_name": "Programming for Data Science and AI (PE-I)",
+  "source_file": "RBU-CSE-AIML-2024-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "R Studio, R data types and objects, reading and writing data, sub setting R-Objects",
+      "hours": null,
+      "topics": [
+        "Essentials of the R Language",
+        "Installing R",
+        "Running R",
+        "Packages in R",
+        "Calculations",
+        "Complex numbers in R",
+        "Rounding",
+        "Arithmetic",
+        "Modulo and integer quotients",
+        "Variable names and assignment",
+        "Operators",
+        "Integers",
+        "Factors",
+        "Logical operations"
+      ],
+      "raw_text": "Essentials of the R Language, Installing R, Running R, Packages in R, Calculations, Complex numbers in R, Rounding, Arithmetic, Modulo and integer quotients, Variable names and assignment, Operators, Integers, Factors, Logical operations"
+    },
+    {
+      "unit_number": 2,
+      "title": "Logical Statements, Loops, Repeats and Functions, Data Wrangling, Interacting with",
+      "hours": null,
+      "topics": [
+        "Data in R",
+        "Vectors and Scatterplots",
+        "Histograms",
+        "Barcharts",
+        "Boxplots",
+        "and Grouping Data"
+      ],
+      "raw_text": "Data in R , Vectors and Scatterplots, Histograms, Barcharts, Boxplots, and Grouping Data"
+    },
+    {
+      "unit_number": 3,
+      "title": "Subsamples and Random variable distributions, Testing, Regression, Create a GIT",
+      "hours": null,
+      "topics": [
+        "Repo, Review a Repo History"
+      ],
+      "raw_text": "Repo, Review a Repo History"
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction: What is AI? Foundations of AI, AI Agents, Problem Solving Agents",
+      "hours": null,
+      "topics": [
+        "Forward and Backward Chaining",
+        "Learning from Observations",
+        "Forms of Learning",
+        "Inductive Learning",
+        "Learning Decision Trees",
+        "Learning in Neural and Belief networks"
+      ],
+      "raw_text": "Forward and Backward Chaining, Learning from Observations, Forms of Learning, Inductive Learning, Learning Decision Trees, Learning in Neural and Belief networks,"
+    },
+    {
+      "unit_number": 5,
+      "title": "Practical Natural Language Processing: Practical applications, Efficient parsing",
+      "hours": null,
+      "topics": [
+        "scaling up the lexicon",
+        "Scaling up the Grammar",
+        "Ambiguity",
+        "Perception",
+        "Image formation",
+        "Image processing operations for Early vision",
+        "Speech recognition and Speech Synthesis"
+      ],
+      "raw_text": "scaling up the lexicon, Scaling up the Grammar, Ambiguity, Perception, Image formation, Image processing operations for Early vision, Speech recognition and Speech Synthesis"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260507,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

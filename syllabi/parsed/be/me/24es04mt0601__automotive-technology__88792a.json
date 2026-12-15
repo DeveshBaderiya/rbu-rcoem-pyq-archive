@@ -1,0 +1,84 @@
+{
+  "course_slug": "automotive-technology",
+  "course_code": "24ES04MT0601",
+  "course_name": "Automotive Technology",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Vehicle Layout and Powertrain Systems",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2024-25 142 of 151",
+        "Classification and layout of vehicles (FWD, RWD, AWD)",
+        "Chassis and body types",
+        "IC engine types, construction and working (SI and CI engines)",
+        "Engine components, valve timing, engine balancing",
+        "Power transmission system: clutch",
+        "gearbox (manual and automatic)",
+        "differential",
+        "propeller shaft"
+      ],
+      "raw_text": "09 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 142 of 151 \u2022 Classification and layout of vehicles (FWD, RWD, AWD) \u2022 Chassis and body types \u2022 IC engine types, construction and working (SI and CI engines) \u2022 Engine components, valve timing, engine balancing \u2022 Power transmission system: clutch, gearbox (manual and automatic), differential, propeller shaft"
+    },
+    {
+      "unit_number": 2,
+      "title": "Suspension, Steering, and Braking Systems",
+      "hours": null,
+      "topics": [
+        "Suspension types: rigid axle, independent suspension",
+        "Springs: leaf spring, coil spring, torsion bar",
+        "Hydraulic shock absorbers, active suspension",
+        "Steering systems: rack and pinion, power steering, steering geometry",
+        "Braking systems: disc, drum, ABS, EBD, regenerative braking"
+      ],
+      "raw_text": "09 Hrs. \u2022 Suspension types: rigid axle, independent suspension \u2022 Springs: leaf spring, coil spring, torsion bar \u2022 Hydraulic shock absorbers, active suspension \u2022 Steering systems: rack and pinion, power steering, steering geometry \u2022 Braking systems: disc, drum, ABS, EBD, regenerative braking"
+    },
+    {
+      "unit_number": 3,
+      "title": "Automotive Electronics and Control",
+      "hours": null,
+      "topics": [
+        "Sensors: throttle position, MAP, oxygen, speed, temperature",
+        "ECUs and their functions (engine, transmission, ABS, airbag)",
+        "Communication protocols: CAN, LIN, FlexRay",
+        "Vehicle diagnostics: OBD-I and OBD-II standards",
+        "Instrument clusters and electronic dashboard systems"
+      ],
+      "raw_text": "09 Hrs. \u2022 Sensors: throttle position, MAP, oxygen, speed, temperature \u2022 ECUs and their functions (engine, transmission, ABS, airbag) \u2022 Communication protocols: CAN, LIN, FlexRay \u2022 Vehicle diagnostics: OBD-I and OBD-II standards \u2022 Instrument clusters and electronic dashboard systems"
+    },
+    {
+      "unit_number": 4,
+      "title": "Advanced Vehicle Technologies",
+      "hours": null,
+      "topics": [
+        "Introduction to Hybrid Electric Vehicles (HEV) and Electric Vehicles (EV)",
+        "Types of hybrid configurations: series, parallel, power-split",
+        "Battery technologies (Li-ion, NiMH), BMS and thermal management",
+        "Power electronics in EVs: inverters, converters, controllers",
+        "Introduction to Fuel Cell Vehicles (FCV)"
+      ],
+      "raw_text": "09 Hrs. \u2022 Introduction to Hybrid Electric Vehicles (HEV) and Electric Vehicles (EV) \u2022 Types of hybrid configurations: series, parallel, power-split \u2022 Battery technologies (Li-ion, NiMH), BMS and thermal management \u2022 Power electronics in EVs: inverters, converters, controllers \u2022 Introduction to Fuel Cell Vehicles (FCV)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Safety, Emissions and Diagnostics",
+      "hours": null,
+      "topics": [
+        "Passive and active safety systems: airbags, crumple zones, ESC",
+        "ADAS: cruise control, lane assist, parking assist",
+        "Emission norms: BS-VI, Euro VI",
+        "Catalytic converters, DPF, SCR technologies",
+        "Diagnostic Trouble Codes (DTCs) and scan tools"
+      ],
+      "raw_text": "09 Hrs. \u2022 Passive and active safety systems: airbags, crumple zones, ESC \u2022 ADAS: cruise control, lane assist, parking assist \u2022 Emission norms: BS-VI, Euro VI \u2022 Catalytic converters, DPF, SCR technologies \u2022 Diagnostic Trouble Codes (DTCs) and scan tools"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

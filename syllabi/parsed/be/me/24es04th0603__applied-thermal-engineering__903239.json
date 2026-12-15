@@ -1,0 +1,94 @@
+{
+  "course_slug": "applied-thermal-engineering",
+  "course_code": "24ES04TH0603",
+  "course_name": "Applied Thermal Engineering",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Thermal System Design & Power Cycles",
+      "hours": null,
+      "topics": [
+        "Introduction to thermal systems",
+        "power cycles \u2013 Carnot",
+        "Rankine",
+        "Brayton",
+        "and Otto cycles",
+        "Analysis of steam and gas power plants",
+        "Combined cycle systems",
+        "Performance parameters",
+        "Case studies of thermal system designs. 09 Hrs"
+      ],
+      "raw_text": "Introduction to thermal systems, power cycles \u2013 Carnot, Rankine, Brayton, and Otto cycles, Analysis of steam and gas power plants, Combined cycle systems, Performance parameters, Case studies of thermal system designs. 09 Hrs."
+    },
+    {
+      "unit_number": 2,
+      "title": "Heat Exchangers",
+      "hours": null,
+      "topics": [
+        "Classification of heat exchangers",
+        "LMTD and NTU methods",
+        "Effectiveness calculation",
+        "Design considerations for shell-and-tube and compact heat exchangers",
+        "Fouling and maintenance",
+        "Thermal performance and selection criteria. 09 Hrs"
+      ],
+      "raw_text": "Classification of heat exchangers, LMTD and NTU methods, Effectiveness calculation, Design considerations for shell-and-tube and compact heat exchangers, Fouling and maintenance, Thermal performance and selection criteria. 09 Hrs."
+    },
+    {
+      "unit_number": 3,
+      "title": "Refrigeration and Air Conditioning Systems",
+      "hours": null,
+      "topics": [
+        "Vapor compression and vapor absorption refrigeration systems",
+        "COP",
+        "refrigerants",
+        "Psychometrics \u2013 processes",
+        "charts",
+        "Air conditioning systems \u2013 summer and winter air conditioning",
+        "Load calculations and system design 09 Hrs"
+      ],
+      "raw_text": "Vapor compression and vapor absorption refrigeration systems, COP, refrigerants, Psychometrics \u2013 processes, charts, Air conditioning systems \u2013 summer and winter air conditioning, Load calculations and system design 09 Hrs."
+    },
+    {
+      "unit_number": 4,
+      "title": "Internal Combustion Engines",
+      "hours": null,
+      "topics": [
+        "Classification of engines",
+        "working principles",
+        "fuel systems",
+        "combustion in SI and CI engines",
+        "Performance characteristics and testing",
+        "Emissions and control techniques",
+        "Engine cooling and lubrication systems. 09 Hrs",
+        "Teaching and Evaluation Scheme Session: 2024-25 91 of 151"
+      ],
+      "raw_text": "Classification of engines, working principles, fuel systems, combustion in SI and CI engines, Performance characteristics and testing, Emissions and control techniques, Engine cooling and lubrication systems. 09 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 91 of 151"
+    },
+    {
+      "unit_number": 5,
+      "title": "Renewable Thermal Energy & Waste Heat Recovery",
+      "hours": null,
+      "topics": [
+        "Solar thermal systems \u2013 collectors",
+        "storage",
+        "applications",
+        "Biomass combustion and gasification",
+        "Geothermal energy basics",
+        "Waste heat recovery methods \u2013 recuperators",
+        "regenerators",
+        "heat pipes",
+        "Energy conservation opportunities. 09 Hrs"
+      ],
+      "raw_text": "Solar thermal systems \u2013 collectors, storage, applications, Biomass combustion and gasification, Geothermal energy basics, Waste heat recovery methods \u2013 recuperators, regenerators, heat pipes, Energy conservation opportunities. 09 Hrs."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

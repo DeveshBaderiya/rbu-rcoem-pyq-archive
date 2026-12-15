@@ -1,0 +1,86 @@
+{
+  "course_slug": "executive-governance-and-management-in-it-security",
+  "course_code": "CCT8002",
+  "course_name": "Executive Governance and Management in IT Security",
+  "source_file": "RBU-CSE-CS-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Information Security Strategy: Evolution of Information Security, Organization Historical Perspective",
+      "hours": null,
+      "topics": [
+        "Understand the External Environment",
+        "The Internal Company Culture",
+        "Prior Security Incidents",
+        "Audits",
+        "Security Strategy Development Techniques"
+      ],
+      "raw_text": "Understand the External Environment, The Internal Company Culture, Prior Security Incidents, Audits, Security Strategy Development Techniques"
+    },
+    {
+      "unit_number": 2,
+      "title": "Security Management Organization Structure: Relevance of Security Leadership Roles, Security Leader",
+      "hours": null,
+      "topics": [
+        "Titles",
+        "Techie versus Leader",
+        "The Security Leaders Library",
+        "Security Leadership Defined",
+        "Security Leader Soft Skills",
+        "Security Functions"
+      ],
+      "raw_text": "Titles, Techie versus Leader, The Security Leaders Library, Security Leadership Defined, Security Leader Soft Skills, Security Functions"
+    },
+    {
+      "unit_number": 3,
+      "title": "Managing the Risk: Accepting Organizational Risk, Risk Ownership Management, Qualitative vs",
+      "hours": null,
+      "topics": [
+        "Quantitative Risk Analysis, Risk Management Process, Risk Mitigation Options"
+      ],
+      "raw_text": "Quantitative Risk Analysis, Risk Management Process, Risk Mitigation Options"
+    },
+    {
+      "unit_number": 4,
+      "title": "Creation of Information Security Policies: Importance of Information Security Policies, Canned",
+      "hours": null,
+      "topics": [
+        "Security Policies",
+        "Policies",
+        "Standards",
+        "Guidelines Definitions",
+        "Approach for Developing Information Security Policies",
+        "Policy Review Process"
+      ],
+      "raw_text": "Security Policies, Policies, Standards, Guidelines Definitions, Approach for Developing Information Security Policies, Policy Review Process"
+    },
+    {
+      "unit_number": 5,
+      "title": "Security Compliance & Control Frameworks: Security Control Frameworks and Standard Examples",
+      "hours": null,
+      "topics": [
+        "Existence of Standards",
+        "Integration of Standards and Control Frameworks",
+        "Auditing Compliance",
+        "Adoption Rate of Standards",
+        "The Standards/Framework Value Proposition Security Controls & Incidents",
+        "Managerial Controls",
+        "Technical Controls",
+        "Operational Controls",
+        "Anatomy of an Audit",
+        "Audit Execution Phase",
+        "Effective Security Communication",
+        "Security Incidents & Handling",
+        "The Law and Information Security"
+      ],
+      "raw_text": "Existence of Standards, Integration of Standards and Control Frameworks, Auditing Compliance, Adoption Rate of Standards, The Standards/Framework Value Proposition Security Controls & Incidents. Managerial Controls, Technical Controls, Operational Controls, Anatomy of an Audit, Audit Execution Phase, Effective Security Communication, Security Incidents & Handling, The Law and Information Security"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

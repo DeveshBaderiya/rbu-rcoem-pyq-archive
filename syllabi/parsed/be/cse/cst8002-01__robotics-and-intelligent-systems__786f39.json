@@ -1,0 +1,96 @@
+{
+  "course_slug": "robotics-and-intelligent-systems",
+  "course_code": "CST8002-01",
+  "course_name": "Robotics & Intelligent Systems",
+  "source_file": "B.-Tech-CSE-NEP-2023-24-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Robotics",
+      "hours": null,
+      "topics": [
+        "History and classification of robots",
+        "Robot components: manipulators",
+        "mobile robots",
+        "end effectors",
+        "Degrees of freedom",
+        "workspace",
+        "Coordinate frames and transformations",
+        "Forward and inverse kinematics",
+        "Robot specifications and applications"
+      ],
+      "raw_text": "History and classification of robots, Robot components: manipulators, mobile robots, end effectors, Degrees of freedom, workspace, Coordinate frames and transformations, Forward and inverse kinematics, Robot specifications and applications."
+    },
+    {
+      "unit_number": 2,
+      "title": "Robot Dynamics and Actuation",
+      "hours": null,
+      "topics": [
+        "Robot dynamics: Lagrangian formulation",
+        "Actuators: DC motors",
+        "servo motors",
+        "stepper motors",
+        "Sensors: proprioceptive and exteroceptive",
+        "encoders",
+        "IMUs",
+        "LIDAR",
+        "cameras",
+        "Sensor fusion basics",
+        "Trajectory generation and motion planning"
+      ],
+      "raw_text": "Robot dynamics: Lagrangian formulation, Actuators: DC motors, servo motors, stepper motors, Sensors: proprioceptive and exteroceptive, encoders, IMUs, LIDAR, cameras, Sensor fusion basics, Trajectory generation and motion planning."
+    },
+    {
+      "unit_number": 3,
+      "title": "Robot Perception and Localization",
+      "hours": null,
+      "topics": [
+        "Computer vision for robotics",
+        "Feature extraction and object recognition",
+        "Simultaneous Localization and Mapping (SLAM)",
+        "Probabilistic robotics: Bayes filters",
+        "Kalman filter",
+        "particle filter",
+        "Map representation techniques"
+      ],
+      "raw_text": "Computer vision for robotics, Feature extraction and object recognition, Simultaneous Localization and Mapping (SLAM), Probabilistic robotics: Bayes filters, Kalman filter, particle filter, Map representation techniques."
+    },
+    {
+      "unit_number": 4,
+      "title": "Motion Planning and Control",
+      "hours": null,
+      "topics": [
+        "Path planning algorithms: A*",
+        "RRT",
+        "Potential fields",
+        "Obstacle avoidance techniques",
+        "PID control for robot manipulators",
+        "Trajectory tracking control",
+        "Multi-robot coordination basics"
+      ],
+      "raw_text": "Path planning algorithms: A*, RRT, Potential fields, Obstacle avoidance techniques, PID control for robot manipulators, Trajectory tracking control, Multi-robot coordination basics."
+    },
+    {
+      "unit_number": 5,
+      "title": "Intelligent Robotic Systems",
+      "hours": null,
+      "topics": [
+        "Machine learning in robotics: reinforcement learning for control",
+        "Human-robot interaction",
+        "Autonomous navigation systems",
+        "Industrial and service robotics case studies",
+        "Emerging trends: swarm robotics",
+        "soft robotics",
+        "humanoid robots"
+      ],
+      "raw_text": "Machine learning in robotics: reinforcement learning for control, Human-robot interaction, Autonomous navigation systems, Industrial and service robotics case studies, Emerging trends: swarm robotics, soft robotics, humanoid robots."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

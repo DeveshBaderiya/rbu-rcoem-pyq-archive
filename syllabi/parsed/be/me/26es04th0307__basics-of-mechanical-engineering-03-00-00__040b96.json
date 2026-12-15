@@ -1,0 +1,91 @@
+{
+  "course_slug": "basics-of-mechanical-engineering-03-00-00",
+  "course_code": "26ES04TH0307",
+  "course_name": "Basics of Mechanical Engineering 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "ENGINEERING MATERIALS",
+      "hours": null,
+      "topics": [
+        "Classification of engineering materials",
+        "mechanical properties: strength",
+        "hardness",
+        "ductility and toughness",
+        "structure-property relationship",
+        "ferrous and non-ferrous metals",
+        "introduction to composites",
+        "ceramics and polymers",
+        "selection of materials for engineering applications"
+      ],
+      "raw_text": "Classification of engineering materials, mechanical properties: strength, hardness, ductility and toughness, structure-property relationship, ferrous and non-ferrous metals, introduction to composites, ceramics and polymers, selection of materials for engineering applications."
+    },
+    {
+      "unit_number": 2,
+      "title": "MECHANISMS AND MACHINE ELEMENTS",
+      "hours": null,
+      "topics": [
+        "Basic concepts of mechanisms",
+        "types of motion",
+        "simple mechanisms: four bar chain and slider crank mechanism",
+        "power transmission elements: belts",
+        "gears and chains - basic concept",
+        "introduction to bearings",
+        "keys and couplings",
+        "Teaching and Evaluation Scheme Session: 2026-27 193 of 257"
+      ],
+      "raw_text": "Basic concepts of mechanisms, types of motion, simple mechanisms: four bar chain and slider crank mechanism, power transmission elements: belts, gears and chains - basic concept, introduction to bearings, keys and couplings. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 193 of 257"
+    },
+    {
+      "unit_number": 3,
+      "title": "THERMAL ENGINEERING",
+      "hours": null,
+      "topics": [
+        "Basic concepts of thermodynamics: system",
+        "process",
+        "overview of first and second law of thermodynamics",
+        "introduction to IC engines",
+        "boilers",
+        "refrigeration and air conditioning systems",
+        "applications of thermal engineering in industry"
+      ],
+      "raw_text": "Basic concepts of thermodynamics: system, process, overview of first and second law of thermodynamics, introduction to IC engines, boilers, refrigeration and air conditioning systems, applications of thermal engineering in industry."
+    },
+    {
+      "unit_number": 4,
+      "title": "FLUID MECHANICS",
+      "hours": null,
+      "topics": [
+        "Properties of fluids",
+        "basic concepts of fluid statics and dynamics",
+        "overview of Bernoulli's equation",
+        "introduction to pumps and hydraulic machines",
+        "applications of fluid mechanics in engineering systems"
+      ],
+      "raw_text": "Properties of fluids, basic concepts of fluid statics and dynamics, overview of Bernoulli's equation, introduction to pumps and hydraulic machines, applications of fluid mechanics in engineering systems."
+    },
+    {
+      "unit_number": 5,
+      "title": "MANUFACTURING PROCESSES",
+      "hours": null,
+      "topics": [
+        "Overview of manufacturing processes: casting",
+        "forming",
+        "machining",
+        "welding and joining",
+        "introduction to CNC machines",
+        "basic concepts of quality control in manufacturing",
+        "overview of Industry 4.0 in manufacturing"
+      ],
+      "raw_text": "Overview of manufacturing processes: casting, forming, machining, welding and joining, introduction to CNC machines, basic concepts of quality control in manufacturing, overview of Industry 4.0 in manufacturing."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

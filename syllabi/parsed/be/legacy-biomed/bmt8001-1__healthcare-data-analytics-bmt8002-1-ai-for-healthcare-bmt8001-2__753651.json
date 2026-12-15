@@ -1,0 +1,89 @@
+{
+  "course_slug": "healthcare-data-analytics-bmt8002-1-ai-for-healthcare-bmt8001-2",
+  "course_code": "BMT8001-1",
+  "course_name": "Healthcare Data Analytics BMT8002-1 AI for Healthcare BMT8001-2",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Electrical and thermal conduction in Solids Classical Theory of electrical conduction in Metals, Resistivity of",
+      "hours": null,
+      "topics": [
+        "Materials, Thermal conduction, Electrical conductivity in non-metals"
+      ],
+      "raw_text": "Materials, Thermal conduction, Electrical conductivity in non-metals"
+    },
+    {
+      "unit_number": 2,
+      "title": "Quantum Physics",
+      "hours": null,
+      "topics": [
+        "Electron in Quantum Mechanics",
+        "Wave-particle duality",
+        "wave packets",
+        "Heisenberg uncertainty relations",
+        "Wave function, probability, phenomenon of tunnelling, application to tunnel diode"
+      ],
+      "raw_text": "Electron in Quantum Mechanics, Wave-particle duality, wave packets, Heisenberg uncertainty relations; Wave function, probability, phenomenon of tunnelling, application to tunnel diode."
+    },
+    {
+      "unit_number": 3,
+      "title": "Laser and Optical Fibre",
+      "hours": null,
+      "topics": [
+        "Interaction of matter and radiation",
+        "LASER",
+        "spontaneous and stimulated emission",
+        "population inversion",
+        "Common types of lasers and their applications",
+        "Optical fibre",
+        "structure",
+        "types",
+        "propagation in a fibre",
+        "modes of propagation",
+        "signal attenuation",
+        "signal distortion Applications of lasers and fibre in biomedical instrumentation"
+      ],
+      "raw_text": "Interaction of matter and radiation, LASER, spontaneous and stimulated emission, population inversion; Common types of lasers and their applications; Optical fibre, structure, types, propagation in a fibre, modes of propagation, signal attenuation, signal distortion Applications of lasers and fibre in biomedical instrumentation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Semiconductors",
+      "hours": null,
+      "topics": [
+        "Intrinsic and Extrinsic Semiconductors",
+        "Carrier concentrations",
+        "Drift and diffusion current density",
+        "mobility",
+        "Junction physics",
+        "Semiconductor diode",
+        "Zener diode",
+        "LED and bipolar junction transistor",
+        "Applications of these devices in bioelectric sensors"
+      ],
+      "raw_text": "Intrinsic and Extrinsic Semiconductors, Carrier concentrations, Drift and diffusion current density, mobility, Junction physics, Semiconductor diode, Zener diode, LED and bipolar junction transistor, Applications of these devices in bioelectric sensors"
+    },
+    {
+      "unit_number": 5,
+      "title": "Dielectric Materials and Insulation",
+      "hours": null,
+      "topics": [
+        "Polarization and relative permittivity",
+        "Type of polarization",
+        "Dielectric loss",
+        "Dielectric strength and Insulation breakdown",
+        "Capacitor dielectric materials",
+        "Piezo-ferro and Pyroelectricity",
+        "Applications in Transducers"
+      ],
+      "raw_text": "Polarization and relative permittivity, Type of polarization, Dielectric loss, Dielectric strength and Insulation breakdown, Capacitor dielectric materials, Piezo-ferro and Pyroelectricity, Applications in Transducers."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

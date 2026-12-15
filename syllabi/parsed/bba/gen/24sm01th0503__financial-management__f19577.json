@@ -1,0 +1,84 @@
+{
+  "course_slug": "financial-management",
+  "course_code": "24SM01TH0503",
+  "course_name": "Financial Management",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Introduce the concept of business finance",
+        "meaning",
+        "and scope",
+        "Goals of financial management",
+        "Roles and Responsibilities of a finance executive",
+        "Overview of financial markets",
+        "Time Value of Money concept and importance",
+        "calculation of Future and Present value of a single cash flow",
+        "multiple cash flows and an annuity"
+      ],
+      "raw_text": "Introduce the concept of business finance, meaning, and scope, Goals of financial management. Roles and Responsibilities of a finance executive, Overview of financial markets, Time Value of Money concept and importance, calculation of Future and Present value of a single cash flow, multiple cash flows and an annuity."
+    },
+    {
+      "unit_number": 2,
+      "title": "Cost of Capital",
+      "hours": null,
+      "topics": [
+        "Sources of Finance",
+        "Understand the concept",
+        "meaning & importance of cost of capital",
+        "factors affecting cost of capital",
+        "Computation of cost of different sources of finance",
+        "weighted average cost of capital"
+      ],
+      "raw_text": "Sources of Finance, Understand the concept, meaning & importance of cost of capital, factors affecting cost of capital, Computation of cost of different sources of finance, weighted average cost of capital."
+    },
+    {
+      "unit_number": 3,
+      "title": "Capital Structure",
+      "hours": null,
+      "topics": [
+        "Understanding the meaning and concept of Capital Structure",
+        "Leverage",
+        "and EBIT-EPS analysis"
+      ],
+      "raw_text": "Understanding the meaning and concept of Capital Structure, Leverage, and EBIT-EPS analysis."
+    },
+    {
+      "unit_number": 4,
+      "title": "Working Capital Management",
+      "hours": null,
+      "topics": [
+        "Concept of working Capital",
+        "significance",
+        "Financing approaches for working capital",
+        "Factors affecting working capital needs",
+        "operating cycle",
+        "estimation of working capital requirements"
+      ],
+      "raw_text": "Concept of working Capital, significance, Financing approaches for working capital, Factors affecting working capital needs, operating cycle, estimation of working capital requirements."
+    },
+    {
+      "unit_number": 5,
+      "title": "Investment Decision",
+      "hours": null,
+      "topics": [
+        "Capital budgeting-Nature and significance",
+        "techniques of capital budgeting - Payback Method",
+        "Accounting Rate of Return",
+        "Net Present Value",
+        "Profitability Index and Internal Rate of Return"
+      ],
+      "raw_text": "Capital budgeting-Nature and significance, techniques of capital budgeting - Payback Method, Accounting Rate of Return, Net Present Value, Profitability Index and Internal Rate of Return."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

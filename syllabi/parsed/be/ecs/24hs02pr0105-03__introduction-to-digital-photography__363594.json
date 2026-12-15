@@ -1,0 +1,36 @@
+{
+  "course_slug": "introduction-to-digital-photography",
+  "course_code": "24HS02PR0105-03",
+  "course_name": "Introduction to Digital Photography",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "1. Orientation in digital photography",
+      "hours": null,
+      "topics": [
+        "Orientation in digital photography: Genres,camera handling and settings 2",
+        "Rules of Composition 3",
+        "Rules of Composition: practice sessions4.UnderstandingExposureandArtofPre"
+      ],
+      "raw_text": "1. Orientation in digital photography: Genres,camera handling and settings 2. Rules of Composition 3. Rules of Composition: practice sessions4.UnderstandingExposureandArtofPre-"
+    },
+    {
+      "unit_number": 2,
+      "title": "Visualization",
+      "hours": null,
+      "topics": [
+        "5.Rules of Composition and Art of Pre-Visualization: practice sessions 6",
+        "Post Processing Photographs and Portfolio creation 7.Post Processing Photographs: practice sessions 8.Portfoliofinalizationandpresentationinselectedgenre"
+      ],
+      "raw_text": "5.Rules of Composition and Art of Pre-Visualization: practice sessions 6. Post Processing Photographs and Portfolio creation 7.Post Processing Photographs: practice sessions 8.Portfoliofinalizationandpresentationinselectedgenre."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

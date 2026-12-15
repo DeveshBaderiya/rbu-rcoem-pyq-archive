@@ -1,0 +1,80 @@
+{
+  "course_slug": "analytical-and-diagnostic-equipments",
+  "course_code": "BMT403",
+  "course_name": "Analytical & Diagnostic Equipments",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction of to Biomedical analytical instruments: Colorimeter",
+      "hours": 8,
+      "topics": [
+        "Introduction of to Biomedical analytical instruments: Colorimeter",
+        "Spectrophotometer",
+        "Biochemical Analyzer",
+        "Principles of Electrophoresis apparatus",
+        "Principles of Chromatography",
+        "Enzyme Linked Immuno Sorbant Assay (ELISA)"
+      ],
+      "raw_text": "Introduction of to Biomedical analytical instruments: Colorimeter, Spectrophotometer, Biochemical Analyzer, Principles of Electrophoresis apparatus, Principles of Chromatography, Enzyme Linked Immuno Sorbant Assay (ELISA)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Pulmonary Function Analyzer",
+      "hours": 6,
+      "topics": [
+        "Pulmonary Function Analyzer",
+        "Respiration measurement technique: lung volume and capacities",
+        "spirometry",
+        "nitrogen washout",
+        "helium dilution"
+      ],
+      "raw_text": "Pulmonary Function Analyzer, Respiration measurement technique: lung volume and capacities, spirometry, nitrogen washout, helium dilution"
+    },
+    {
+      "unit_number": 3,
+      "title": "Ventilators: Artificial ventilation",
+      "hours": 7,
+      "topics": [
+        "Ventilators: Artificial ventilation",
+        "ventilator terms and its types",
+        "modes of ventilators",
+        "classification of ventilators",
+        "pressure volume flow and time diagrams",
+        "Microprocessor controlled ventilator"
+      ],
+      "raw_text": "Ventilators: Artificial ventilation, ventilator terms and its types, modes of ventilators, classification of ventilators, pressure volume flow and time diagrams. Microprocessor controlled ventilator"
+    },
+    {
+      "unit_number": 4,
+      "title": "Anesthesia Machine: Need for anesthesia",
+      "hours": 7,
+      "topics": [
+        "Anesthesia Machine: Need for anesthesia",
+        "anesthesia machine: gas supply",
+        "flow and delivery system vapor delivery and humidification and patient breathing capnography"
+      ],
+      "raw_text": "Anesthesia Machine: Need for anesthesia, anesthesia machine: gas supply, flow and delivery system vapor delivery and humidification and patient breathing capnography."
+    },
+    {
+      "unit_number": 5,
+      "title": "Hemodialysis machine: Basic principle of dialysis",
+      "hours": 7,
+      "topics": [
+        "Hemodialysis machine: Basic principle of dialysis",
+        "different types of dialyzer membranes",
+        "portable dialyzers and various monitoring circuits Unit \u2013VI (5 Hours) Automated drug delivery systems: Infusion pumps",
+        "components of drug infusion systems",
+        "syringe and peristaltic pumps"
+      ],
+      "raw_text": "Hemodialysis machine: Basic principle of dialysis, different types of dialyzer membranes, portable dialyzers and various monitoring circuits Unit \u2013VI (5 Hours) Automated drug delivery systems: Infusion pumps, components of drug infusion systems, syringe and peristaltic pumps |"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

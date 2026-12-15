@@ -1,0 +1,70 @@
+{
+  "course_slug": "international-finance-and-trade",
+  "course_code": "24SM01TH0604-8",
+  "course_name": "International Finance and Trade",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "The Foreign Exchange Market: Meaning &concept, Structure and the Participants, Types",
+      "hours": null,
+      "topics": [
+        "of Transactions",
+        "Mechanics of Currency Dealing",
+        "Exchange Rate Quotations",
+        "Quotes for various kinds of merchant transactions"
+      ],
+      "raw_text": "of Transactions, Mechanics of Currency Dealing, Exchange Rate Quotations, Quotes for various kinds of merchant transactions."
+    },
+    {
+      "unit_number": 2,
+      "title": "MNCs: Introduction, FDI and the multinational enterprise, Global Strategy : managing the",
+      "hours": null,
+      "topics": [
+        "multinational, taxation norms"
+      ],
+      "raw_text": "multinational, taxation norms."
+    },
+    {
+      "unit_number": 3,
+      "title": "Exchange Risk Management: Defining Foreign Exchange Exposure, Measuring Foreign",
+      "hours": null,
+      "topics": [
+        "Exchange Exposure",
+        "Classification of Foreign Exchange Exposure (Transactions Exposure, Translation Exposure, Operating Exposure)",
+        "and their measurement"
+      ],
+      "raw_text": "Exchange Exposure, Classification of Foreign Exchange Exposure (Transactions Exposure, Translation Exposure, Operating Exposure), and their measurement."
+    },
+    {
+      "unit_number": 4,
+      "title": "International Financial markets & Instruments Origin, instruments in the international",
+      "hours": null,
+      "topics": [
+        "markets",
+        "players",
+        "resource mobilization",
+        "equity instruments",
+        "Debt instruments",
+        "Euro credit syndication"
+      ],
+      "raw_text": "markets, players, resource mobilization, equity instruments, Debt instruments, Euro credit syndication."
+    },
+    {
+      "unit_number": 5,
+      "title": "EXIM Policy & Regulations: Historical Perspective, Objectives, Highlights of the Current",
+      "hours": null,
+      "topics": [
+        "Policy, trade regulations governing Imports/ Exports & letter of credit"
+      ],
+      "raw_text": "Policy, trade regulations governing Imports/ Exports & letter of credit."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

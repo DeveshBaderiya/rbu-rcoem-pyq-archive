@@ -1,0 +1,26 @@
+{
+  "course_slug": "mini-project",
+  "course_code": "MEP270",
+  "course_name": "Mini Project",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "A group of students (not more than 5 students in a group) should fabri",
+      "hours": null,
+      "topics": [
+        "A group of students (not more than 5 students in a group) should fabricate a working model of any mechanical or electro-mechanical system",
+        "Computer / mathematical model or simulation is not acceptable",
+        "Students should submit (at least) one abstract and a photograph of the model. 68"
+      ],
+      "raw_text": "A group of students (not more than 5 students in a group) should fabricate a working model of any mechanical or electro-mechanical system. Computer / mathematical model or simulation is not acceptable. Students should submit (at least) one abstract and a photograph of the model. 68"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,71 @@
+{
+  "course_slug": "cloud-computing-using-raspberry-pi",
+  "course_code": "ECSTM5100",
+  "course_name": "Cloud Computing Using Raspberry Pi",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Internet of Everything",
+      "hours": 5,
+      "topics": [
+        "Introduction to Internet of Everything",
+        "IoT Reference Model",
+        "Different IoT models",
+        "Elements in IoT Infrastructure"
+      ],
+      "raw_text": "Introduction to Internet of Everything, IoT Reference Model, Different IoT models, Elements in IoT Infrastructure"
+    },
+    {
+      "unit_number": 2,
+      "title": "IoT Infrastructure Elements and their roles at Different Layer in IoT ",
+      "hours": 8,
+      "topics": [
+        "IoT Infrastructure Elements and their roles at Different Layer in IoT Reference Model",
+        "Devices/ Function of elements in IoT Sensors",
+        "Controllers Raspberry-Pi",
+        "Network",
+        "Cloud",
+        "User Applications and Data Analytics"
+      ],
+      "raw_text": "IoT Infrastructure Elements and their roles at Different Layer in IoT Reference Model, Devices/ Function of elements in IoT Sensors, Controllers Raspberry-Pi , Network, Cloud, User Applications and Data Analytics"
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to Network layer device and their role as Gateways",
+      "hours": 7,
+      "topics": [
+        "Introduction to Network layer device and their role as Gateways",
+        "Introduction to various access technologies used in IoT"
+      ],
+      "raw_text": "Introduction to Network layer device and their role as Gateways. Introduction to various access technologies used in IoT"
+    },
+    {
+      "unit_number": 4,
+      "title": "Modelling Network communication",
+      "hours": 6,
+      "topics": [
+        "Modelling Network communication",
+        "Introduction to socket programming",
+        "Use cases of different protocols in the networking"
+      ],
+      "raw_text": "Modelling Network communication, Introduction to socket programming, Use cases of different protocols in the networking"
+    },
+    {
+      "unit_number": 5,
+      "title": "Building aCloud Server",
+      "hours": 6,
+      "topics": [
+        "Modules VI: (4 Hrs) Use cases of different data gathering paradigms on different cloud platforms"
+      ],
+      "raw_text": "Modules VI: (4 Hrs) Use cases of different data gathering paradigms on different cloud platforms"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

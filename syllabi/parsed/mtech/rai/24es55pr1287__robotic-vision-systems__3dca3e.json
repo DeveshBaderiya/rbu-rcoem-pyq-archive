@@ -1,0 +1,89 @@
+{
+  "course_slug": "robotic-vision-systems",
+  "course_code": "24ES55PR1287",
+  "course_name": "Robotic Vision Systems",
+  "source_file": "M.-Tech.Ind-Automation-Robotics-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Robotic Vision",
+      "hours": null,
+      "topics": [
+        "Image formation and camera geometry",
+        "Pinhole and perspective projection models",
+        "Camera calibration (intrinsic and extrinsic parameters)",
+        "Image acquisition systems and sensors (RGB, IR, Depth)",
+        "Radiometry and color models"
+      ],
+      "raw_text": "Image formation and camera geometry, Pinhole and perspective projection models, Camera calibration (intrinsic and extrinsic parameters), Image acquisition systems and sensors (RGB, IR, Depth), Radiometry and color models"
+    },
+    {
+      "unit_number": 2,
+      "title": "Image Processing and Feature Extraction",
+      "hours": null,
+      "topics": [
+        "Image filtering",
+        "enhancement",
+        "edge detection",
+        "Feature detection: corners",
+        "blobs (Harris, SIFT, SURF, ORB)",
+        "Image descriptors and matching",
+        "Morphological operations and region growing",
+        "Object tracking basics (Kalman and Particle filters)"
+      ],
+      "raw_text": "Image filtering, enhancement, edge detection, Feature detection: corners, blobs (Harris, SIFT, SURF, ORB), Image descriptors and matching, Morphological operations and region growing, Object tracking basics (Kalman and Particle filters)"
+    },
+    {
+      "unit_number": 3,
+      "title": "3D Vision and Scene Understanding",
+      "hours": null,
+      "topics": [
+        "Stereo vision and disparity maps",
+        "Structure from motion (SfM)",
+        "Depth sensing with RGB-D and LiDAR",
+        "Point cloud processing and 3D object reconstruction",
+        "SLAM (Visual and RGB-D based overview)"
+      ],
+      "raw_text": "Stereo vision and disparity maps, Structure from motion (SfM), Depth sensing with RGB-D and LiDAR, Point cloud processing and 3D object reconstruction, SLAM (Visual and RGB-D based overview)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Vision-Based Robotic Control",
+      "hours": null,
+      "topics": [
+        "Visual servoing (position-based and image-based)",
+        "Object pose estimation",
+        "Grasping and manipulation using vision",
+        "Human-robot interaction using vision (gesture, face, posture detection)",
+        "Vision-based obstacle avoidance"
+      ],
+      "raw_text": "Visual servoing (position-based and image-based), Object pose estimation, Grasping and manipulation using vision, Human-robot interaction using vision (gesture, face, posture detection), Vision-based obstacle avoidance"
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications and Tools",
+      "hours": null,
+      "topics": [
+        "Machine learning and deep learning in robotic vision (CNN basics)",
+        "Object detection with YOLO/SSD for robots",
+        "ROS-based integration of robotic vision",
+        "Case studies: industrial inspection",
+        "autonomous vehicles",
+        "drones",
+        "Hands-on tools: OpenCV",
+        "ROS",
+        "MATLAB",
+        "RealSense",
+        "ZED cameras"
+      ],
+      "raw_text": "Machine learning and deep learning in robotic vision (CNN basics), Object detection with YOLO/SSD for robots, ROS-based integration of robotic vision, Case studies: industrial inspection, autonomous vehicles, drones, Hands-on tools: OpenCV, ROS, MATLAB, RealSense, ZED cameras"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

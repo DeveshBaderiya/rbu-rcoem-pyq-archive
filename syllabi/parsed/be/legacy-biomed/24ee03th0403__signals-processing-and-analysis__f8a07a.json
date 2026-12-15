@@ -1,0 +1,37 @@
+{
+  "course_slug": "signals-processing-and-analysis",
+  "course_code": "24EE03TH0403",
+  "course_name": "Signals Processing and Analysis",
+  "source_file": "RBU_Biomedical_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 4,
+      "title": "Discrete Fourier Transform (DFT)",
+      "hours": 7,
+      "topics": [
+        "Frequency Domain sampling",
+        "DFT and its properties",
+        "filtering of long data sequences using overlap- save method and overlap-add method",
+        "Radix-2 Fast Fourier Transform (FFT) algorithms",
+        "Module \u2013 V Z-transform(8 hrs): Z-transform and its properties",
+        "analysis of LTI discrete time system using Z transform",
+        "Relation between Laplace and Z transform",
+        "Inverse Z-transform",
+        "Unilateral Z- transform",
+        "Module \u2013 VI Basic of FIR filter and IIR filter(8 hrs): Digital filter concepts",
+        "FIR filters Design techniques: Fourier series",
+        "Windows (Rectangular, Bartlett, Hanning, Hamming, Blackman, Kaiser) and Optimal frequency sampling",
+        "structures for FIR systems",
+        "Design of Butterworth and Chebyshev filters, structures for IIR systems"
+      ],
+      "raw_text": "Frequency Domain sampling, DFT and its properties, filtering of long data sequences using overlap- save method and overlap-add method, Radix-2 Fast Fourier Transform (FFT) algorithms. Module \u2013 V Z-transform(8 hrs): Z-transform and its properties, analysis of LTI discrete time system using Z transform, Relation between Laplace and Z transform, Inverse Z-transform, Unilateral Z- transform. Module \u2013 VI Basic of FIR filter and IIR filter(8 hrs): Digital filter concepts, FIR filters Design techniques: Fourier series, Windows (Rectangular, Bartlett, Hanning, Hamming, Blackman, Kaiser) and Optimal frequency sampling, structures for FIR systems. Design of Butterworth and Chebyshev filters, structures for IIR systems."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

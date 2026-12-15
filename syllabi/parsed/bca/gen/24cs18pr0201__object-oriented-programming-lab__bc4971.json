@@ -1,0 +1,30 @@
+{
+  "course_slug": "object-oriented-programming-lab",
+  "course_code": "24CS18PR0201",
+  "course_name": "Object Oriented Programming Lab",
+  "source_file": "BCA-2024-2028.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Minimum 8 practicals based on but not limited to the following topics:",
+      "hours": null,
+      "topics": [
+        "Minimum 8 practicals based on but not limited to the following topics: Classes and Objects",
+        "Inheritance",
+        "Overloading",
+        "Polymorphism",
+        "Collections",
+        "Generics",
+        "File"
+      ],
+      "raw_text": "Minimum 8 practicals based on but not limited to the following topics: Classes and Objects, Inheritance, Overloading, Polymorphism, Collections, Generics, File"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

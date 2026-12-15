@@ -1,0 +1,50 @@
+{
+  "course_slug": "foundation-design",
+  "course_code": "CETH71",
+  "course_name": "Foundation Design",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Design of isolated and combined footings, proportioning of footing for",
+      "hours": null,
+      "topics": [
+        "Design of isolated and combined footings, proportioning of footing for equal settlements",
+        "Theory of sub grade reaction, beam on elastic foundation",
+        "Design of rafts \u2013 I",
+        "S. code method, introduction to various methods",
+        "Introduction to floating foundation",
+        "analysis and design of pile foundations",
+        "negative skin friction",
+        "group action in piles",
+        "design of pile cap",
+        "Foundation subjected to eccentric loads"
+      ],
+      "raw_text": "Design of isolated and combined footings, proportioning of footing for equal settlements. Theory of sub grade reaction, beam on elastic foundation. Design of rafts \u2013 I. S. code method, introduction to various methods. Introduction to floating foundation, analysis and design of pile foundations, negative skin friction, group action in piles, design of pile cap. Foundation subjected to eccentric loads."
+    },
+    {
+      "unit_number": 2,
+      "title": "References Books",
+      "hours": null,
+      "topics": [
+        "Beam on Elastic Foundation: Hetenyi, M., University of Michigan Press, (1946). 2",
+        "Foundation Analysis & Design 5th ed.: Bowles J",
+        "E., McGraw Hill, (1996). 3",
+        "Soil Dynamics and Machine Foundation: Swami Saran",
+        "Galgotia Publications (P) Ltd",
+        "New Delhi (1999). 4",
+        "Handbook of Machine Foundation: Srinivasulu P., Vaidyanathan C",
+        "V. 5",
+        "Modern Foundations- Introduction to Advanced Techniques: Kurian, N"
+      ],
+      "raw_text": "1. Beam on Elastic Foundation: Hetenyi, M., University of Michigan Press, (1946). 2. Foundation Analysis & Design 5th ed.: Bowles J. E., McGraw Hill, (1996). 3. Soil Dynamics and Machine Foundation: Swami Saran, Galgotia Publications (P) Ltd, New Delhi (1999). 4. Handbook of Machine Foundation: Srinivasulu P., Vaidyanathan C. V. 5. Modern Foundations- Introduction to Advanced Techniques: Kurian, N. P."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

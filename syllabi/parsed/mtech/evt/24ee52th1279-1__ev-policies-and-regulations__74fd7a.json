@@ -1,0 +1,109 @@
+{
+  "course_slug": "ev-policies-and-regulations",
+  "course_code": "24EE52TH1279-1",
+  "course_name": "EV Policies and regulations",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_M.Tech-Electrical-Vehicle-Technology-2024-25-onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Environmental and Emission Regulations",
+      "hours": null,
+      "topics": [
+        "Emission Standards for Vehicles: Euro Standards",
+        "US EPA Standards",
+        "China VI Emission Standards",
+        "Impact of EVs on Emission Reduction, Policies for Environmental Sustainability"
+      ],
+      "raw_text": "Emission Standards for Vehicles: Euro Standards, US EPA Standards, China VI Emission Standards. Impact of EVs on Emission Reduction, Policies for Environmental Sustainability"
+    },
+    {
+      "unit_number": 2,
+      "title": "National and International EV Policies",
+      "hours": null,
+      "topics": [
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025 National Policies for EV Promotion: Incentives and Subsidies",
+        "Taxation Policies",
+        "Mandates and Regulations",
+        "Regional and Local Policies: Urban Mobility Plans",
+        "Local Incentives and Restrictions",
+        "Case Studies of Successful Regional Policies Overview of International EV Policy Frameworks",
+        "Key Policies from Leading EV Markets: US",
+        "China",
+        "Japan",
+        "International Standards and Regulations for EVs: UNECE Regulations",
+        "ISO Standards",
+        "IEC Standards"
+      ],
+      "raw_text": "M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025 National Policies for EV Promotion: Incentives and Subsidies, Taxation Policies, Mandates and Regulations. Regional and Local Policies: Urban Mobility Plans, Local Incentives and Restrictions, Case Studies of Successful Regional Policies Overview of International EV Policy Frameworks, Key Policies from Leading EV Markets: US, EU, China, Japan, International Standards and Regulations for EVs: UNECE Regulations, ISO Standards, IEC Standards."
+    },
+    {
+      "unit_number": 3,
+      "title": "Energy and Infrastructure Policies",
+      "hours": null,
+      "topics": [
+        "Charging Infrastructure Policies: Public and Private Charging Infrastructure",
+        "Standards for Charging Stations (CCS, CHAdeMO, GB/T)",
+        "Grid Integration and Smart Charging Policies",
+        "Renewable Energy Integration with EVs, Energy Storage and Grid Stability Policies"
+      ],
+      "raw_text": "Charging Infrastructure Policies: Public and Private Charging Infrastructure, Standards for Charging Stations (CCS, CHAdeMO, GB/T), Grid Integration and Smart Charging Policies. Renewable Energy Integration with EVs, Energy Storage and Grid Stability Policies."
+    },
+    {
+      "unit_number": 4,
+      "title": "Economic and Market Incentives",
+      "hours": null,
+      "topics": [
+        "Financial Incentives for EV Adoption: Purchase Subsidies and Tax Credits",
+        "Research and Development Grants",
+        "Loan and Lease Programs",
+        "Market-Based Mechanisms: Cap-and-Trade Programs, Carbon Credits and Trading, Fleet"
+      ],
+      "raw_text": "Financial Incentives for EV Adoption: Purchase Subsidies and Tax Credits, Research and Development Grants, Loan and Lease Programs. Market-Based Mechanisms: Cap-and-Trade Programs, Carbon Credits and Trading, Fleet"
+    },
+    {
+      "unit_number": 5,
+      "title": "Safety and Compliance Regulations",
+      "hours": null,
+      "topics": [
+        "Safety Standards for EV Components and Systems: Battery Safety Standards",
+        "Crashworthiness and Vehicle Safety Regulations",
+        "Compliance and Certification Processes, Recall and Warranty Policies"
+      ],
+      "raw_text": "Safety Standards for EV Components and Systems: Battery Safety Standards, Crashworthiness and Vehicle Safety Regulations. Compliance and Certification Processes, Recall and Warranty Policies."
+    },
+    {
+      "unit_number": 6,
+      "title": "Social and Equity Considerations",
+      "hours": null,
+      "topics": [
+        "Policies for Equitable EV Adoption: Access to Charging Infrastructure in Low-Income Areas",
+        "Subsidies and Incentives for Low-Income Households",
+        "Impact of EV Policies on Employment and Workforce Development",
+        "Community Engagement and Public Awareness Campaigns"
+      ],
+      "raw_text": "Policies for Equitable EV Adoption: Access to Charging Infrastructure in Low-Income Areas, Subsidies and Incentives for Low-Income Households. Impact of EV Policies on Employment and Workforce Development. Community Engagement and Public Awareness Campaigns."
+    },
+    {
+      "unit_number": 7,
+      "title": "Future Trends and Policy Innovations",
+      "hours": null,
+      "topics": [
+        "Emerging Trends in EV Policies and Regulations: Autonomous Vehicles and Policy Implications",
+        "Shared Mobility and EV Integration",
+        "Blockchain and Smart Contracts in EV Ecosystems",
+        "Policy Innovations for Sustainable Mobility: Green New Deals",
+        "Zero Emission Zones (ZEZs)",
+        "Future Mobility Scenarios",
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025"
+      ],
+      "raw_text": "Emerging Trends in EV Policies and Regulations: Autonomous Vehicles and Policy Implications, Shared Mobility and EV Integration, Blockchain and Smart Contracts in EV Ecosystems. Policy Innovations for Sustainable Mobility: Green New Deals, Zero Emission Zones (ZEZs), Future Mobility Scenarios. M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250711,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "Electric Vehicle Tech",
+  "dept_slug": "evt"
+}

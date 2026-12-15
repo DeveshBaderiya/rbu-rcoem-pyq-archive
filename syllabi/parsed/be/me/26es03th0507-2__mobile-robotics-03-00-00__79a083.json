@@ -1,0 +1,75 @@
+{
+  "course_slug": "mobile-robotics-03-00-00",
+  "course_code": "26ES03TH0507-2",
+  "course_name": "Mobile Robotics 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO MOBILE ROBOTICS",
+      "hours": null,
+      "topics": [
+        "0 Definition and classification of mobile robots",
+        "applications of mobile robots",
+        "basic concept of mobile robot architecture",
+        "challenges in mobile robotics"
+      ],
+      "raw_text": "0 Definition and classification of mobile robots, applications of mobile robots, basic concept of mobile robot architecture, challenges in mobile robotics."
+    },
+    {
+      "unit_number": 2,
+      "title": "LOCOMOTION MECHANISMS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of wheeled locomotion: types and kinematics",
+        "overview of legged locomotion",
+        "basic concept of tracked locomotion",
+        "locomotion mechanism selection criteria"
+      ],
+      "raw_text": "0 Basic concept of wheeled locomotion: types and kinematics, overview of legged locomotion, basic concept of tracked locomotion, locomotion mechanism selection criteria."
+    },
+    {
+      "unit_number": 3,
+      "title": "SENSING AND PERCEPTION",
+      "hours": null,
+      "topics": [
+        "0 Overview of sensors for mobile robots: proximity",
+        "vision and range sensors",
+        "basic concept of sensor fusion",
+        "basic concept of perception for obstacle detection"
+      ],
+      "raw_text": "0 Overview of sensors for mobile robots: proximity, vision and range sensors, basic concept of sensor fusion, basic concept of perception for obstacle detection."
+    },
+    {
+      "unit_number": 4,
+      "title": "LOCALIZATION AND MAPPING",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of robot localization",
+        "overview of mapping techniques",
+        "introduction to the basic concept of Simultaneous Localization and Mapping (SLAM)",
+        "Teaching and Evaluation Scheme Session: 2026-27 205 of 257"
+      ],
+      "raw_text": "0 Basic concept of robot localization, overview of mapping techniques, introduction to the basic concept of Simultaneous Localization and Mapping (SLAM). Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 205 of 257"
+    },
+    {
+      "unit_number": 5,
+      "title": "NAVIGATION AND PATH PLANNING",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of path planning algorithms",
+        "overview of obstacle avoidance techniques",
+        "basic concept of autonomous navigation",
+        "case studies of mobile robot applications"
+      ],
+      "raw_text": "0 Basic concept of path planning algorithms, overview of obstacle avoidance techniques, basic concept of autonomous navigation, case studies of mobile robot applications."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

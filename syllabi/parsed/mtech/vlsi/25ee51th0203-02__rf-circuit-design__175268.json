@@ -1,0 +1,45 @@
+{
+  "course_slug": "rf-circuit-design",
+  "course_code": "25EE51TH0203-02",
+  "course_name": "RF Circuit Design",
+  "source_file": "Scheme-M.-Tech.-VLSI-RBU-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Active devices for RF circuits",
+      "hours": null,
+      "topics": [
+        "Characteristics of passive components for RF circuits",
+        "Passive RLC networks",
+        "Transmission lines",
+        "Two- port network modeling",
+        "S-parameter model",
+        "The Smith Chart and its applications",
+        "Active devices for RF circuits:SiGe MOSFET, GaAs pHEMT, HBT and MESFET",
+        "PIN diode",
+        "Device parameters and their impact on circuit performance",
+        "Review of analog filter design: Low-pass, high-pass, band-pass and band-reject filters",
+        "RF Amplifier design, single and multi-stage amplifiers",
+        "Low Noise Amplifier design: noise types and their characterization",
+        "LNA topologies",
+        "power match vs noise match",
+        "Linearity and large-signal performance",
+        "RF Power amplifiers: General properties",
+        "Class A, B, AB, C, D, E and F amplifiers",
+        "Modulation of power amplifiers",
+        "Analog communication circuits: Mixers",
+        "phase-locked loops",
+        "oscillators",
+        "Transreceiver Architecture and performance specification"
+      ],
+      "raw_text": "Characteristics of passive components for RF circuits. Passive RLC networks. Transmission lines. Two- port network modeling. S-parameter model. The Smith Chart and its applications. Active devices for RF circuits:SiGe MOSFET, GaAs pHEMT, HBT and MESFET. PIN diode. Device parameters and their impact on circuit performance. Review of analog filter design: Low-pass, high-pass, band-pass and band-reject filters. RF Amplifier design, single and multi-stage amplifiers. Low Noise Amplifier design: noise types and their characterization, LNA topologies, power match vs noise match. Linearity and large-signal performance. RF Power amplifiers: General properties. Class A, B, AB, C, D, E and F amplifiers. Modulation of power amplifiers. Analog communication circuits: Mixers, phase-locked loops, oscillators, Transreceiver Architecture and performance specification."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "VLSI Design",
+  "dept_slug": "vlsi"
+}

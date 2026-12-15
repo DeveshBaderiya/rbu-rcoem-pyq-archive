@@ -1,0 +1,77 @@
+{
+  "course_slug": "mobile-and-micro-robotics",
+  "course_code": "26ES03HT0501",
+  "course_name": "Mobile and Micro Robotics",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO MOBILE AND MICRO ROBOTS",
+      "hours": null,
+      "topics": [
+        "Overview of micro robotic applications",
+        "size constraints",
+        "locomotion mechanisms at micro scale",
+        "challenges in miniaturization",
+        "Comparison between macro and micro robots in terms of design",
+        "mobility and application domains",
+        "Regulatory challenges in micro-robot deployments"
+      ],
+      "raw_text": "08Hrs. Overview of micro robotic applications, size constraints, locomotion mechanisms at micro scale, challenges in miniaturization. Comparison between macro and micro robots in terms of design, mobility and application domains. Regulatory challenges in micro-robot deployments."
+    },
+    {
+      "unit_number": 2,
+      "title": "LOCOMOTION AND ACTUATION",
+      "hours": null,
+      "topics": [
+        "Locomotion mechanisms: wheeled, legged, snake-like, and bio-inspired systems",
+        "Micro-scale actuation: piezoelectric, electrostatic, magnetic, and soft actuators",
+        "Hybrid mobility systems and compliant mechanisms",
+        "Performance comparison and selection of actuation techniques"
+      ],
+      "raw_text": "08 Hrs. Locomotion mechanisms: wheeled, legged, snake-like, and bio-inspired systems. Micro-scale actuation: piezoelectric, electrostatic, magnetic, and soft actuators. Hybrid mobility systems and compliant mechanisms. Performance comparison and selection of actuation techniques."
+    },
+    {
+      "unit_number": 3,
+      "title": "SENSING AND CONTROL",
+      "hours": null,
+      "topics": [
+        "MEMS-based sensors, minimal sensing strategies, and sensor integration",
+        "On-board vs external control, embedded controllers for micro robots",
+        "Sensor noise, filtering techniques, and basic control strategies",
+        "Wireless sensing and decentralized control concepts"
+      ],
+      "raw_text": "8 Hrs. MEMS-based sensors, minimal sensing strategies, and sensor integration. On-board vs external control, embedded controllers for micro robots. Sensor noise, filtering techniques, and basic control strategies. Wireless sensing and decentralized control concepts."
+    },
+    {
+      "unit_number": 4,
+      "title": "POWER AND COMMUNICATION",
+      "hours": null,
+      "topics": [
+        "Energy sources: micro batteries, energy harvesting, and wireless charging",
+        "Power density and energy management strategies",
+        "Communication techniques: RF, optical, and magnetic",
+        "Design considerations for low-latency and reliable communication in micro systems"
+      ],
+      "raw_text": "8 Hrs. Energy sources: micro batteries, energy harvesting, and wireless charging. Power density and energy management strategies. Communication techniques: RF, optical, and magnetic. Design considerations for low-latency and reliable communication in micro systems."
+    },
+    {
+      "unit_number": 5,
+      "title": "APPLICATIONS AND CASE STUDIES",
+      "hours": null,
+      "topics": [
+        "Applications in medical, surveillance, precision agriculture, and hazardous environments",
+        "Bio-inspired and swarm micro-robot systems",
+        "Case studies of recent research developments and performance evaluation"
+      ],
+      "raw_text": "8 Hrs. Applications in medical, surveillance, precision agriculture, and hazardous environments. Bio-inspired and swarm micro-robot systems. Case studies of recent research developments and performance evaluation."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

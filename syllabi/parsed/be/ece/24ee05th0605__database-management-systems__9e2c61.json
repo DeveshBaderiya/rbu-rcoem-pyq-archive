@@ -1,0 +1,75 @@
+{
+  "course_slug": "database-management-systems",
+  "course_code": "24EE05TH0605",
+  "course_name": "Database Management Systems",
+  "source_file": "EC_RBU_2024-25_SchemeSyllabus_20-July-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview, File systems Vs DBMS, Database architectures, Data models, Levels of",
+      "hours": null,
+      "topics": [
+        "abstraction",
+        "Structures of DBMS",
+        "Relational model",
+        "Relations and Integrity constraints",
+        "Relational algebra"
+      ],
+      "raw_text": "abstraction, Structures of DBMS, Relational model, Relations and Integrity constraints, Relational algebra."
+    },
+    {
+      "unit_number": 2,
+      "title": "Overview of database design, ER model, Features of ER model, Conceptual design using ER",
+      "hours": null,
+      "topics": [
+        "model",
+        "Scheme refinement",
+        "Use of decompositions",
+        "Functional dependencies",
+        "Normalization"
+      ],
+      "raw_text": "model, Scheme refinement, Use of decompositions, Functional dependencies, Normalization,"
+    },
+    {
+      "unit_number": 3,
+      "title": "SQL query, Aggregate operators, Nested queries, Joins, Views, introduction to NoSQL",
+      "hours": null,
+      "topics": [
+        "databases such as MongoDB"
+      ],
+      "raw_text": "databases such as MongoDB."
+    },
+    {
+      "unit_number": 4,
+      "title": "Storage media, Buffer management, File organizations, Indexing, Hashing and external",
+      "hours": null,
+      "topics": [
+        "sorting"
+      ],
+      "raw_text": "sorting."
+    },
+    {
+      "unit_number": 5,
+      "title": "146 Introduction to query processing",
+      "hours": null,
+      "topics": [
+        "146 Introduction to query processing",
+        "estimating the cost",
+        "Concepts of transaction",
+        "Transactions and schedules",
+        "concurrency control protocols",
+        "Introduction to crash recovery",
+        "Log recovery",
+        "Check pointing"
+      ],
+      "raw_text": "146 Introduction to query processing, estimating the cost, Concepts of transaction, Transactions and schedules, concurrency control protocols, Introduction to crash recovery, Log recovery, Check pointing."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260720,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

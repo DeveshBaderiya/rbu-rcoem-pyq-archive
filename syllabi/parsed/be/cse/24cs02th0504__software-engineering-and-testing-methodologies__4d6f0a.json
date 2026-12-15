@@ -1,0 +1,97 @@
+{
+  "course_slug": "software-engineering-and-testing-methodologies",
+  "course_code": "24CS02TH0504",
+  "course_name": "Software Engineering and Testing Methodologies",
+  "source_file": "RBU-CSE-AIDS-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "The Evolving Role of Software - Software Characteristics, Applications, Principles and Myths",
+      "hours": null,
+      "topics": [
+        "Software Engineering as a Layered Technology",
+        "Software Process Framework",
+        "Software Process Models - Waterfall Model",
+        "Evolutionary Models",
+        "Unified Process Model",
+        "Agile Process Models",
+        "Extreme Programming (XP)",
+        "Scrum Model"
+      ],
+      "raw_text": "Software Engineering as a Layered Technology; Software Process Framework. Software Process Models - Waterfall Model, Evolutionary Models, Unified Process Model, Agile Process Models, Extreme Programming (XP), Scrum Model."
+    },
+    {
+      "unit_number": 2,
+      "title": "Understanding Requirements: Requirements Engineering, Eliciting Requirements, Analysis",
+      "hours": null,
+      "topics": [
+        "Requirements Analysis, Modeling Approaches",
+        "Data Modeling",
+        "Object-Oriented Analysis",
+        "Scenario-Based Modeling",
+        "Flow-Oriented Modeling",
+        "Class-based Modeling",
+        "Behavioral Model",
+        "Design Concepts, The Design Model, Component Level Design, User Interface Design"
+      ],
+      "raw_text": "Requirements Analysis, Modeling Approaches; Data Modeling, Object-Oriented Analysis, Scenario-Based Modeling, Flow-Oriented Modeling, Class-based Modeling, Behavioral Model. Design Concepts, The Design Model, Component Level Design, User Interface Design."
+    },
+    {
+      "unit_number": 3,
+      "title": "Software Project Management - Plans, Methods and Methodology; Project Success and Failure",
+      "hours": null,
+      "topics": [
+        "Factors",
+        "Project Scheduling",
+        "Software Quality Management, Quality Attributes",
+        "Software Effort Estimation - Albrecht Function Point Analysis",
+        "Cost Estimation - COCOMO Model",
+        "Product Metrics - Metrics for Analysis & Design Models",
+        "Metrics for Source Code",
+        "Defect Metrics",
+        "Process & Project Metrics - Productivity Metrics, Software Measurement",
+        "Unit \u2013 IV: Software Testing Fundamentals: Software Testing life cycle",
+        "Verification & Validation",
+        "Testing Levels: Unit, Integration, System, Acceptance",
+        "White-Box Testing: Basis Path, Control Structure, Condition Coverage, Loop Testing",
+        "Black-Box Testing: Equivalence Partitioning",
+        "Boundary Value Analysis",
+        "Decision Table",
+        "State Transition",
+        "Use Case Testing",
+        "Debugging & Defect Management",
+        "Test Case Design, Test Data & Environment Setup",
+        "Web Testing",
+        "Automated Testing",
+        "Ad hoc & Exploratory Testing",
+        "Agile & Extreme Testing",
+        "Test Metrics",
+        "Testing Standards",
+        "Test Process Improvement (TPI)"
+      ],
+      "raw_text": "Factors; Project Scheduling; Software Quality Management, Quality Attributes; Software Effort Estimation - Albrecht Function Point Analysis, Cost Estimation - COCOMO Model; Product Metrics - Metrics for Analysis & Design Models, Metrics for Source Code, Defect Metrics; Process & Project Metrics - Productivity Metrics, Software Measurement; Unit \u2013 IV: Software Testing Fundamentals: Software Testing life cycle; Verification & Validation; Testing Levels: Unit, Integration, System, Acceptance; White-Box Testing: Basis Path, Control Structure, Condition Coverage, Loop Testing; Black-Box Testing: Equivalence Partitioning, Boundary Value Analysis, Decision Table, State Transition, Use Case Testing. Debugging & Defect Management; Test Case Design, Test Data & Environment Setup; Web Testing; Automated Testing; Ad hoc & Exploratory Testing; Agile & Extreme Testing; Test Metrics; Testing Standards; Test Process Improvement (TPI)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Software Quality Assurance (SQA), Software Configuration Management (SCM), SCM",
+      "hours": null,
+      "topics": [
+        "Process, SCM Repository, Version Control, Change Management",
+        "Reactive vs",
+        "Proactive Risk Strategies, Software Risks, Risk Identification",
+        "Defect Prevention & Root Cause Analysis",
+        "Software Maintenance and Software Reengineering",
+        "Reverse Engineering",
+        "Restructuring and Forward Engineering"
+      ],
+      "raw_text": "Process, SCM Repository, Version Control, Change Management; Reactive vs. Proactive Risk Strategies, Software Risks, Risk Identification. Defect Prevention & Root Cause Analysis; Software Maintenance and Software Reengineering, Reverse Engineering, Restructuring and Forward Engineering."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

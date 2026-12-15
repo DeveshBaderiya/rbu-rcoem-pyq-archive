@@ -1,0 +1,87 @@
+{
+  "course_slug": "kinematics-and-dynamics-of-machinery",
+  "course_code": "24ES04TH0401",
+  "course_name": "Kinematics and Dynamics of Machinery",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Kinematic Analysis of Mechanisms",
+      "hours": null,
+      "topics": [
+        "Displacement",
+        "velocity and acceleration analysis of simple mechanisms",
+        "kinematic analysis of simple mechanisms- slider crank mechanism",
+        "coincident points- Coriolis component of acceleration"
+      ],
+      "raw_text": "9 Hrs. Displacement, velocity and acceleration analysis of simple mechanisms, kinematic analysis of simple mechanisms- slider crank mechanism, coincident points- Coriolis component of acceleration"
+    },
+    {
+      "unit_number": 2,
+      "title": "Kinematics of Gear and Gear Trains",
+      "hours": null,
+      "topics": [
+        "Involute and cycloidal gear tooth profiles",
+        "gear terminologies",
+        "fundamental law of gearing and conjugate action",
+        "spur gear",
+        "length of path of contact",
+        "length of arc of contact",
+        "contact ratio and interference/undercutting",
+        "kinematics of regular and epicyclic gear trains"
+      ],
+      "raw_text": "9 Hrs. Involute and cycloidal gear tooth profiles, gear terminologies, fundamental law of gearing and conjugate action, spur gear, length of path of contact, length of arc of contact, contact ratio and interference/undercutting, kinematics of regular and epicyclic gear trains"
+    },
+    {
+      "unit_number": 3,
+      "title": "Gyroscopic Motion",
+      "hours": null,
+      "topics": [
+        "Rigid body motion in space",
+        "Euler\u2019s equation of motion",
+        "simple precession and gyroscopic couple",
+        "gyroscopic effect on airplane",
+        "ship",
+        "four-wheeler and grinding mills"
+      ],
+      "raw_text": "9 Hrs. Rigid body motion in space, Euler\u2019s equation of motion, simple precession and gyroscopic couple, gyroscopic effect on airplane, ship, four-wheeler and grinding mills"
+    },
+    {
+      "unit_number": 4,
+      "title": "Balancing of Rotary and Reciprocating Masses",
+      "hours": null,
+      "topics": [
+        "Inertia forces and their balancing for rotating and reciprocating machines",
+        "static & dynamic balancing in rotating machines",
+        "balancing by vector diagram",
+        "balancing of different masses rotating in different planes",
+        "Partial balancing of reciprocate masses",
+        "balancing of multi cylinder inline engines"
+      ],
+      "raw_text": "9 Hrs. Inertia forces and their balancing for rotating and reciprocating machines, static & dynamic balancing in rotating machines, balancing by vector diagram, balancing of different masses rotating in different planes, Partial balancing of reciprocate masses, balancing of multi cylinder inline engines"
+    },
+    {
+      "unit_number": 5,
+      "title": "Vibrations of Simple Mechanical Systems",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2024-25 68 of 151 Derivation of equation of motion for vibratory system",
+        "free vibration of single-degree of freedom system with and without damping",
+        "Logarithmic decrement and damping estimation",
+        "Forced vibration of single degree of freedom and vibration isolation",
+        "whirling speed of shaft",
+        "Vibration absorbers",
+        "Torsional oscillations of two-disc and three-disc rotors",
+        "with varying cross-section and gear ratio"
+      ],
+      "raw_text": "9 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 68 of 151 Derivation of equation of motion for vibratory system, free vibration of single-degree of freedom system with and without damping. Logarithmic decrement and damping estimation, Forced vibration of single degree of freedom and vibration isolation, whirling speed of shaft, Vibration absorbers, Torsional oscillations of two-disc and three-disc rotors, with varying cross-section and gear ratio."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

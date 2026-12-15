@@ -1,0 +1,104 @@
+{
+  "course_slug": "cloud-technologies-for-data-analytics",
+  "course_code": "24CS04TH0503",
+  "course_name": "Cloud Technologies for Data Analytics",
+  "source_file": "RBU-CSE-DSA-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Virtualization & Containerization",
+      "hours": null,
+      "topics": [
+        "Traditional and virtualized infrastructure",
+        "Hypervisors: Type 1 and Type 2",
+        "Types of virtualizations: server, storage, and OS-level",
+        "Limitations of virtualization",
+        "Containerization concepts",
+        "Containers and virtual machines",
+        "Docker basics: images, containers, and lifecycle",
+        "Introduction to container orchestration",
+        "Kubernetes basics: Pods, Deployments, and Services",
+        "Industry use cases"
+      ],
+      "raw_text": "Traditional and virtualized infrastructure. Hypervisors: Type 1 and Type 2. Types of virtualizations: server, storage, and OS-level. Limitations of virtualization. Containerization concepts. Containers and virtual machines. Docker basics: images, containers, and lifecycle. Introduction to container orchestration. Kubernetes basics: Pods, Deployments, and Services. Industry use cases."
+    },
+    {
+      "unit_number": 2,
+      "title": "Foundations of Cloud & Analytics",
+      "hours": null,
+      "topics": [
+        "Introduction to cloud computing",
+        "Cloud service models: IaaS, PaaS, and SaaS",
+        "Deployment models: public, private, hybrid, and community cloud",
+        "Cloud architecture principles: scalability",
+        "high availability",
+        "fault tolerance",
+        "and elasticity",
+        "AWS global infrastructure: regions, availability zones, and edge locations",
+        "Basics of data analytics: types and lifecycle",
+        "Data analytics architecture on AWS",
+        "Cloud migration",
+        "Shared responsibility model"
+      ],
+      "raw_text": "Introduction to cloud computing. Cloud service models: IaaS, PaaS, and SaaS. Deployment models: public, private, hybrid, and community cloud. Cloud architecture principles: scalability, high availability, fault tolerance, and elasticity. AWS global infrastructure: regions, availability zones, and edge locations. Basics of data analytics: types and lifecycle. Data analytics architecture on AWS. Cloud migration. Shared responsibility model."
+    },
+    {
+      "unit_number": 3,
+      "title": "Cloud Networking, Security & Costing",
+      "hours": null,
+      "topics": [
+        "IP addressing concepts",
+        "Cloud networking: Virtual Private Cloud (VPC), subnets, and CIDR",
+        "Internet Gateway and NAT Gateway",
+        "Cloud security: Identity and Access Management (IAM), security groups, and network ACLs",
+        "Data security basics",
+        "Costing: pay-as-you-go pricing",
+        "total cost of ownership (TCO)",
+        "and cost optimization basics"
+      ],
+      "raw_text": "IP addressing concepts. Cloud networking: Virtual Private Cloud (VPC), subnets, and CIDR. Internet Gateway and NAT Gateway. Cloud security: Identity and Access Management (IAM), security groups, and network ACLs. Data security basics. Costing: pay-as-you-go pricing, total cost of ownership (TCO), and cost optimization basics."
+    },
+    {
+      "unit_number": 4,
+      "title": "Core Cloud Services",
+      "hours": null,
+      "topics": [
+        "Compute services: AWS EC2 and Azure Virtual Machines",
+        "Virtual machine configuration for Windows and Linux",
+        "Remote access: SSH and RDP",
+        "Storage services: AWS S3, EBS, EFS, and S3 for data lake",
+        "Database services: AWS RDS, DynamoDB, and Redshift for data warehouse",
+        "Data types: structured, semi-structured, and unstructured",
+        "Data lakes and data warehouses",
+        "Data modeling fundamentals"
+      ],
+      "raw_text": "Compute services: AWS EC2 and Azure Virtual Machines. Virtual machine configuration for Windows and Linux. Remote access: SSH and RDP. Storage services: AWS S3, EBS, EFS, and S3 for data lake. Database services: AWS RDS, DynamoDB, and Redshift for data warehouse. Data types: structured, semi-structured, and unstructured. Data lakes and data warehouses. Data modeling fundamentals."
+    },
+    {
+      "unit_number": 5,
+      "title": "Cloud Application Deployment, Data Processing & ETL Pipelines",
+      "hours": null,
+      "topics": [
+        "Application deployment in cloud",
+        "Hosting web applications on virtual machines",
+        "Platform services: Elastic Beanstalk",
+        "Load balancing and auto scaling",
+        "Infrastructure as Code: CloudFormation and ARM Templates",
+        "ETL and ELT concepts",
+        "ETL pipeline using AWS Glue",
+        "Batch processing and stream processing",
+        "AWS Lambda for serverless processing",
+        "Data integration and transformation",
+        "AWS Step Functions for workflow orchestration"
+      ],
+      "raw_text": "Application deployment in cloud. Hosting web applications on virtual machines. Platform services: Elastic Beanstalk. Load balancing and auto scaling. Infrastructure as Code: CloudFormation and ARM Templates. ETL and ELT concepts. ETL pipeline using AWS Glue. Batch processing and stream processing. AWS Lambda for serverless processing. Data integration and transformation. AWS Step Functions for workflow orchestration."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

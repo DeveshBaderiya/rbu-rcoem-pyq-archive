@@ -1,0 +1,99 @@
+{
+  "course_slug": "software-engineering",
+  "course_code": "26MC60TP1178",
+  "course_name": "Software Engineering",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Software Engineering",
+      "hours": null,
+      "topics": [
+        "The evolving role of software, changing nature of software, software myths",
+        "A Generic view of process: Software engineering- a layered technology",
+        "a process framework",
+        "the capability maturity model integration (CMMI)",
+        "Process models: The waterfall model, Spiral model and Agile methodology"
+      ],
+      "raw_text": "The evolving role of software, changing nature of software, software myths. A Generic view of process: Software engineering- a layered technology, a process framework, the capability maturity model integration (CMMI). Process models: The waterfall model, Spiral model and Agile methodology."
+    },
+    {
+      "unit_number": 2,
+      "title": "Software Requirements: Functional and non-functional requirements, user requirements, system",
+      "hours": null,
+      "topics": [
+        "requirements, interface specification, the software requirements document (SRS)",
+        "Requirements engineering process: Feasibility studies",
+        "requirements elicitation and analysis",
+        "requirements validation",
+        "requirements management,Use Case Diagrams and User Stories"
+      ],
+      "raw_text": "requirements, interface specification, the software requirements document (SRS). Requirements engineering process: Feasibility studies, requirements elicitation and analysis, requirements validation, requirements management,Use Case Diagrams and User Stories"
+    },
+    {
+      "unit_number": 3,
+      "title": "Software Design and Development",
+      "hours": null,
+      "topics": [
+        "Design Principles: Cohesion",
+        "Coupling",
+        "and Modularity",
+        "Architectural Design: MVC",
+        "Client- Server",
+        "and Microservices Architecture",
+        "User Interface Design and Prototyping",
+        "Coding Standards and Guidelines",
+        "Software Configuration Management"
+      ],
+      "raw_text": "Design Principles: Cohesion, Coupling, and Modularity, Architectural Design: MVC, Client- Server, and Microservices Architecture, User Interface Design and Prototyping, Coding Standards and Guidelines, Software Configuration Management"
+    },
+    {
+      "unit_number": 4,
+      "title": "Software Testing Fundamentals",
+      "hours": null,
+      "topics": [
+        "Introduction to Software Testing: Objectives",
+        "Principles",
+        "and Importance",
+        "Types of Testing: Manual and Automated Testing",
+        "Levels of Testing: Unit Testing",
+        "Integration Testing",
+        "System 16 Testing",
+        "and Acceptance Testing",
+        "Black Box and White Box Testing Techniques",
+        "Testing Tools Overview: Selenium",
+        "JUnit",
+        "TestNG"
+      ],
+      "raw_text": "Introduction to Software Testing: Objectives, Principles, and Importance, Types of Testing: Manual and Automated Testing, Levels of Testing: Unit Testing, Integration Testing, System 16 Testing, and Acceptance Testing, Black Box and White Box Testing Techniques, Testing Tools Overview: Selenium, JUnit, TestNG"
+    },
+    {
+      "unit_number": 5,
+      "title": "Risk Management & Quality Assurance",
+      "hours": null,
+      "topics": [
+        "Risk management: Reactive Vs proactive risk strategies",
+        "software risks",
+        "risk identification",
+        "risk projection",
+        "risk refinement",
+        "RMMM",
+        "Quality Management: Quality concepts",
+        "Software quality assurance (SQA)",
+        "software reviews",
+        "formal technical reviews",
+        "statistical software quality assurance",
+        "software reliability",
+        "the ISO 9000 quality standards"
+      ],
+      "raw_text": "Risk management: Reactive Vs proactive risk strategies, software risks, risk identification, risk projection, risk refinement, RMMM. Quality Management: Quality concepts, Software quality assurance (SQA), software reviews, formal technical reviews, statistical software quality assurance, software reliability, the ISO 9000 quality standards"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

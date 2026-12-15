@@ -1,0 +1,50 @@
+{
+  "course_slug": "internet-of-things",
+  "course_code": "CAT6005",
+  "course_name": "Internet of Things",
+  "source_file": "RBU-CSE-AIML-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "UNIT\u2013I",
+      "hours": null,
+      "topics": [
+        "UNIT\u2013I: Fundamentals of Internet of Things Introduction to Internet of Things (IoT)",
+        "Characteristics",
+        "IoT Architecture (Physical and Logical)",
+        "IoT System Components and IoT Levels (Level 1-6 architectures)",
+        "IoT Communication Models (Request-Response, Publish-Subscribe, Push-Pull, and Exclusive Pair)",
+        "IoT Communication APIs (REST, WebSocket etc)",
+        "UNIT\u2013II: IoT Hardware and Software Sensor and Actuator Interfacing",
+        "ESP Platform Overview and Programming",
+        "Basic IoT Applications (LED, Button, Analog operations, DHT, Ultrasonic, Relay, PWM, Motor, LCD/OLED etc..)",
+        "IoT Communication Interfaces (Bluetooth, Wi-Fi, I2C, SPI)",
+        "Introduction to Raspberry Pi and Programming",
+        "IoT System Implementation",
+        "UNIT\u2013III: IoT Protocols Basics of Networking",
+        "IoT Protocol stack, Application Layer protocol (HTTP, CoAP and MQTT)",
+        "Sensor Networks",
+        "Machine-to-Machine Communications (M2M System Architecture, ZigBee 3.0, Zigbee full stack, ZigBee Architecture, 6LowPAN, Bluetooth, LoRa)",
+        "Interoperability in IoT",
+        "Cloud Integration",
+        "UNIT\u2013IV: Data Management and Analytics Data Handling and Analytics for IoT",
+        "Cloud Computing and Fog Computing",
+        "Introduction to Industrial Internet of Things (IIoT)",
+        "UNIT\u2013V: IoT Applications and Case Studies Case Studies on Smart Cities and Smart Homes",
+        "Connected Vehicles",
+        "Smart Grid",
+        "Smart Agriculture",
+        "Healthcare Systems",
+        "Activity Monitoring Applications, ethical practises"
+      ],
+      "raw_text": "UNIT\u2013I: Fundamentals of Internet of Things Introduction to Internet of Things (IoT); Characteristics, IoT Architecture (Physical and Logical) , IoT System Components and IoT Levels (Level 1-6 architectures); IoT Communication Models (Request-Response, Publish-Subscribe, Push-Pull, and Exclusive Pair); IoT Communication APIs (REST, WebSocket etc); UNIT\u2013II: IoT Hardware and Software Sensor and Actuator Interfacing; ESP Platform Overview and Programming; Basic IoT Applications (LED, Button, Analog operations, DHT, Ultrasonic, Relay, PWM, Motor, LCD/OLED etc..), IoT Communication Interfaces (Bluetooth, Wi-Fi, I2C, SPI); Introduction to Raspberry Pi and Programming; IoT System Implementation. UNIT\u2013III: IoT Protocols Basics of Networking; IoT Protocol stack, Application Layer protocol (HTTP, CoAP and MQTT); Sensor Networks; Machine-to-Machine Communications (M2M System Architecture, ZigBee 3.0, Zigbee full stack, ZigBee Architecture, 6LowPAN, Bluetooth, LoRa), Interoperability in IoT, Cloud Integration. UNIT\u2013IV: Data Management and Analytics Data Handling and Analytics for IoT; Cloud Computing and Fog Computing; Introduction to Industrial Internet of Things (IIoT). UNIT\u2013V: IoT Applications and Case Studies Case Studies on Smart Cities and Smart Homes; Connected Vehicles; Smart Grid; Smart Agriculture; Healthcare Systems; Activity Monitoring Applications, ethical practises."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260729,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

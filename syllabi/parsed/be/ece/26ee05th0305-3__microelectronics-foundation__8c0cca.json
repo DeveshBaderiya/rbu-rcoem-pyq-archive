@@ -1,0 +1,38 @@
+{
+  "course_slug": "microelectronics-foundation",
+  "course_code": "26EE05TH0305-3",
+  "course_name": "Microelectronics Foundation",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 4,
+      "title": "Delay, Power, and Local Interconnects",
+      "hours": 8,
+      "topics": [
+        "RC delay modeling, Elmore delay, and the Method of Logical Effort for sizing gate chains",
+        "Sources of power dissipation (dynamic, static, short-circuit)",
+        "Modeling local wire capacitance and resistance"
+      ],
+      "raw_text": "RC delay modeling, Elmore delay, and the Method of Logical Effort for sizing gate chains. Sources of power dissipation (dynamic, static, short-circuit). Modeling local wire capacitance and resistance."
+    },
+    {
+      "unit_number": 5,
+      "title": "Layout Methodologies and Cell Characterization",
+      "hours": 7,
+      "topics": [
+        "Stick diagrams and standard cell layout techniques",
+        "Lambda-based vs. absolute design rules",
+        "Antenna rules and latch-up prevention",
+        "Cell characterization (Liberty .lib), PVT corners, and timing/power lookup tables"
+      ],
+      "raw_text": "Stick diagrams and standard cell layout techniques. Lambda-based vs. absolute design rules. Antenna rules and latch-up prevention. Cell characterization (Liberty .lib), PVT corners, and timing/power lookup tables."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

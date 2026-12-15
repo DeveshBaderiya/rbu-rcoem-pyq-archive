@@ -1,0 +1,71 @@
+{
+  "course_slug": "integrated-marketing-communication",
+  "course_code": "24SM01TH0606",
+  "course_name": "Integrated Marketing Communication",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to IMC and Marketing Communication Environment: Concept and",
+      "hours": null,
+      "topics": [
+        "Evolution of IMC",
+        "Role of IMC in Marketing",
+        "Components of IMC",
+        "Marketing Communication Mix",
+        "Overview of the IMC Planning Process",
+        "Challenges and Opportunities in IMC"
+      ],
+      "raw_text": "Evolution of IMC, Role of IMC in Marketing, Components of IMC, Marketing Communication Mix, Overview of the IMC Planning Process, Challenges and Opportunities in IMC"
+    },
+    {
+      "unit_number": 2,
+      "title": "Brand Communication: Communication Models in Marketing, Role of Perception, Brand",
+      "hours": null,
+      "topics": [
+        "Equity and IMC, Segmentation, Targeting, and Positioning (STP) in IMC"
+      ],
+      "raw_text": "Equity and IMC, Segmentation, Targeting, and Positioning (STP) in IMC."
+    },
+    {
+      "unit_number": 3,
+      "title": "Advertising Strategy and Creative Development: Advertising Objectives and Strategy",
+      "hours": null,
+      "topics": [
+        "Creative Strategy Development",
+        "Message Design and Execution",
+        "Copywriting and Art Direction"
+      ],
+      "raw_text": "Creative Strategy Development, Message Design and Execution, Copywriting and Art Direction."
+    },
+    {
+      "unit_number": 4,
+      "title": "Media Planning",
+      "hours": null,
+      "topics": [
+        "Media Objectives and Budgeting",
+        "Media Types and Characteristics",
+        "Media Scheduling and Evaluation",
+        "Integrating Online and Offline Media",
+        "Emerging Trends in Media"
+      ],
+      "raw_text": "Media Objectives and Budgeting, Media Types and Characteristics, Media Scheduling and Evaluation, Integrating Online and Offline Media, Emerging Trends in Media."
+    },
+    {
+      "unit_number": 5,
+      "title": "Measuring IMC Effectiveness",
+      "hours": null,
+      "topics": [
+        "IMC Budgeting Approaches, Evaluating IMC Campaign Effectiveness, IMC Metrics and ROI"
+      ],
+      "raw_text": "IMC Budgeting Approaches, Evaluating IMC Campaign Effectiveness, IMC Metrics and ROI."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

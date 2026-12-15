@@ -1,0 +1,89 @@
+{
+  "course_slug": "software-lab-ii",
+  "course_code": "CAP4004",
+  "course_name": "Software Lab - II",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Machine Learning Tools",
+      "hours": null,
+      "topics": [
+        "Introduction to Machine Learning Tools"
+      ],
+      "raw_text": "1. Introduction to Machine Learning Tools \u25cf"
+    },
+    {
+      "unit_number": 2,
+      "title": "Overview of Scikit-learn library",
+      "hours": null,
+      "topics": [
+        "Exploring various machine learning algorithms"
+      ],
+      "raw_text": "\u25cf Exploring various machine learning algorithms \u25cf"
+    },
+    {
+      "unit_number": 3,
+      "title": "Data preprocessing and feature engineering techniques",
+      "hours": null,
+      "topics": [
+        "Deep Learning Frameworks",
+        "Introduction to Keras, TensorFlow, and PyTorch"
+      ],
+      "raw_text": "2. Deep Learning Frameworks \u25cf Introduction to Keras, TensorFlow, and PyTorch \u25cf"
+    },
+    {
+      "unit_number": 4,
+      "title": "Neural network architectures and training",
+      "hours": null,
+      "topics": [
+        "Transfer learning and fine-tuning pre-trained models 3",
+        "Natural Language Processing (NLP) Libraries"
+      ],
+      "raw_text": "\u25cf Transfer learning and fine-tuning pre-trained models 3. Natural Language Processing (NLP) Libraries \u25cf"
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to NLTK (Natural Language Toolkit)",
+      "hours": null,
+      "topics": [
+        "Text preprocessing and cleaning"
+      ],
+      "raw_text": "\u25cf Text preprocessing and cleaning \u25cf"
+    },
+    {
+      "unit_number": 6,
+      "title": "Text classification and sentiment analysis using NLTK",
+      "hours": null,
+      "topics": [
+        "Advanced NLP with Spacy"
+      ],
+      "raw_text": "4. Advanced NLP with Spacy \u25cf"
+    },
+    {
+      "unit_number": 7,
+      "title": "Overview of Spacy library for NLP tasks",
+      "hours": null,
+      "topics": [
+        "Named Entity Recognition (NER)"
+      ],
+      "raw_text": "\u25cf Named Entity Recognition (NER) \u25cf"
+    },
+    {
+      "unit_number": 8,
+      "title": "Dependency parsing and text processing",
+      "hours": null,
+      "topics": [
+        "Web Scraping Techniques"
+      ],
+      "raw_text": "5. Web Scraping Techniques \u25cf"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,67 @@
+{
+  "course_slug": "biomedical-product-design",
+  "course_code": "BMT411-3",
+  "course_name": "Biomedical Product Design",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to product design, Role of industrial design in the domain of industry, Generic product development",
+      "hours": null,
+      "topics": [
+        "process",
+        "Industrial Design process",
+        "product innovations",
+        "Introduction to Patents and Intellectual Property Rights",
+        "Process for preparing an invention disclosure"
+      ],
+      "raw_text": "process, Industrial Design process, product innovations, Introduction to Patents and Intellectual Property Rights, Process for preparing an invention disclosure."
+    },
+    {
+      "unit_number": 2,
+      "title": "Design Development and Planning, Solution Generation and Selection, Product architecture, Product prototypes",
+      "hours": null,
+      "topics": [
+        "Validation and Veri\ufb01cation Testing, Testing in Living Systems"
+      ],
+      "raw_text": "Validation and Veri\ufb01cation Testing, Testing in Living Systems"
+    },
+    {
+      "unit_number": 3,
+      "title": "Electronic product design and development Methodology, Design for Manufacturing, Ergonomics in product",
+      "hours": null,
+      "topics": [
+        "design, Aesthetics: Elements of aesthetics, aesthetics of control panel design",
+        "Visual Communication Techniques",
+        "Value Engineering",
+        "Costing and Pricing of Industrial design"
+      ],
+      "raw_text": "design, Aesthetics: Elements of aesthetics, aesthetics of control panel design. Visual Communication Techniques, Value Engineering, Costing and Pricing of Industrial design,"
+    },
+    {
+      "unit_number": 4,
+      "title": "Medical Device Standards Regulations, and Ethics",
+      "hours": null,
+      "topics": [
+        "Case Studies",
+        "Case Study 1: Control/Front panel design of an electronic instrument",
+        "Case Study 2: Biomedical Application",
+        "Design optimization of Medical Equipment like BP measuring instrument",
+        "Pulse Oximeter",
+        "Infrared thermometer",
+        "Multi-patient monitors",
+        "IOT based devices",
+        "wearable biomedical devices",
+        "etc"
+      ],
+      "raw_text": "Case Studies | Case Study 1: Control/Front panel design of an electronic instrument. Case Study 2: Biomedical Application, Design optimization of Medical Equipment like BP measuring instrument, Pulse Oximeter, Infrared thermometer, Multi-patient monitors, IOT based devices, wearable biomedical devices, etc."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

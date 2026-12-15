@@ -1,0 +1,91 @@
+{
+  "course_slug": "cost-and-management-accounting",
+  "course_code": "26SM50TH1285",
+  "course_name": "Cost and Management Accounting",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of Cost and Management Accounting",
+      "hours": null,
+      "topics": [
+        "Meaning",
+        "scope",
+        "and importance of Management Accounting",
+        "Role of Management Accountant in modern organizations",
+        "Difference: Financial vs Cost vs Management Accounting",
+        "Cost Determination: Objectives and cost classification",
+        "Elements of cost (Material, Labour, Overheads)",
+        "Preparation of Cost Sheet and Quotations",
+        "Spreadsheet-based costing exercises (practical orientation)"
+      ],
+      "raw_text": "Meaning, scope, and importance of Management Accounting, Role of Management Accountant in modern organizations, Difference: Financial vs Cost vs Management Accounting, Cost Determination: Objectives and cost classification, Elements of cost (Material, Labour, Overheads), Preparation of Cost Sheet and Quotations, Spreadsheet-based costing exercises (practical orientation)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Service Costing and Applications",
+      "hours": null,
+      "topics": [
+        "Concept of Operating/Service Costing",
+        "Composite cost units (e.g., passenger-km, room-day)",
+        "Cost analysis in service sectors: Transportation",
+        "Hospitality (Hotels)",
+        "Healthcare / Logistics (introductory exposure)",
+        "Practical problem-solving and case applications"
+      ],
+      "raw_text": "Concept of Operating/Service Costing, Composite cost units (e.g., passenger-km, room-day), Cost analysis in service sectors: Transportation, Hospitality (Hotels), Healthcare / Logistics (introductory exposure), Practical problem-solving and case applications"
+    },
+    {
+      "unit_number": 3,
+      "title": "Activity-Based Costing (ABC) and Cost Management",
+      "hours": null,
+      "topics": [
+        "Traditional Costing (Full/Absorption Costing)",
+        "Limitations of traditional costing",
+        "Concept and mechanics of Activity-Based Costing (ABC)",
+        "Cost drivers and activity pools",
+        "Comparison: Traditional vs ABC",
+        "ABC as a tool for cost reduction and process improvement",
+        "Introduction to Activity-Based Management (ABM)"
+      ],
+      "raw_text": "Traditional Costing (Full/Absorption Costing), Limitations of traditional costing, Concept and mechanics of Activity-Based Costing (ABC), Cost drivers and activity pools, Comparison: Traditional vs ABC, ABC as a tool for cost reduction and process improvement, Introduction to Activity-Based Management (ABM)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Cost-Based Decision-Making Techniques",
+      "hours": null,
+      "topics": [
+        "Marginal Costing and Differential Costing",
+        "Cost-Volume-Profit (CVP) Analysis",
+        "Break-Even Analysis (BEP)",
+        "Margin of Safety and Profit Planning",
+        "Key/limiting factor analysis",
+        "Managerial decision applications: Make or Buy",
+        "Product Mix decisions",
+        "Pricing decisions (introductory)"
+      ],
+      "raw_text": "Marginal Costing and Differential Costing, Cost-Volume-Profit (CVP) Analysis, Break-Even Analysis (BEP), Margin of Safety and Profit Planning, Key/limiting factor analysis, Managerial decision applications: Make or Buy, Product Mix decisions, Pricing decisions (introductory)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Budgeting and Budgetary Control",
+      "hours": null,
+      "topics": [
+        "Concept and objectives of budgeting",
+        "Types of Budgets: Fixed Budget",
+        "Flexible Budget",
+        "Cash Budget",
+        "Functional Budgets (overview: sales, production)",
+        "Budgetary Control and performance evaluation"
+      ],
+      "raw_text": "Concept and objectives of budgeting, Types of Budgets: Fixed Budget, Flexible Budget, Cash Budget, Functional Budgets (overview: sales, production), Budgetary Control and performance evaluation"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

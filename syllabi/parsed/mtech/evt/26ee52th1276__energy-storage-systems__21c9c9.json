@@ -1,0 +1,53 @@
+{
+  "course_slug": "energy-storage-systems",
+  "course_code": "26EE52TH1276",
+  "course_name": "Energy Storage Systems",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-M.Tech-Electrical-Vehicle-Technology-2026-27-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Introduction: Needs and opportunities in energy storage",
+        "Energy storage in the power and transportation sectors",
+        "Types of energy storage, Compressed Air storage, Pumped Hydro Storage system, Advanced Flywheel: Construction and working principle, advantages and disadvantages, economic considerations, comparison of energy storage technologies Electrochemical storage system: Battery technologies: Electrochemical energy storage mechanisms, Battery terminology, classifications, types Based on electrode materials and electrolytes, Basic operation and key characteristics) of batteries (Lead-Acid, Nickel Cadmium, Nickel Hydrogen, Nickel Metal Hydride) and applications",
+        "Lithium ion battery: Classifications based on cathode and anode materials",
+        "Components",
+        "functions",
+        "Charge/discharge cycles",
+        "Safety",
+        "Lifetime",
+        "comparison",
+        "Battery pack design",
+        "Battery modelling",
+        "battery management systems",
+        "cell balancing techniques",
+        "SoC and SoH estimation techniques",
+        "applications in EV",
+        "overview on research activities",
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2026-2027 Super capacitor: Energy Storage Mechanisms: Electrostatic vs. pseudo capacitive",
+        "Comparison with Batteries",
+        "electric charge",
+        "electric field",
+        "capacitance",
+        "charging/discharging",
+        "Materials for Super capacitors: Electrolytes: Aqueous",
+        "organic",
+        "ionic liquids",
+        "Electrode materials: Carbon materials (activated carbon, CNTs, graphene)",
+        "metal oxides/sulfides conducting polymers",
+        "Fuel cells: Working principle and types, applications in Electric vehicle",
+        "Hybrid Energy storage systems: configurations and applications"
+      ],
+      "raw_text": "Introduction: Needs and opportunities in energy storage, Energy storage in the power and transportation sectors. Types of energy storage, Compressed Air storage, Pumped Hydro Storage system, Advanced Flywheel: Construction and working principle, advantages and disadvantages, economic considerations, comparison of energy storage technologies Electrochemical storage system: Battery technologies: Electrochemical energy storage mechanisms, Battery terminology, classifications, types Based on electrode materials and electrolytes, Basic operation and key characteristics) of batteries (Lead-Acid, Nickel Cadmium, Nickel Hydrogen, Nickel Metal Hydride) and applications. Lithium ion battery: Classifications based on cathode and anode materials, Components, functions, Charge/discharge cycles, Safety, Lifetime, comparison, Battery pack design, Battery modelling, battery management systems, cell balancing techniques, SoC and SoH estimation techniques, applications in EV, overview on research activities. M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2026-2027 Super capacitor: Energy Storage Mechanisms: Electrostatic vs. pseudo capacitive, Comparison with Batteries, electric charge, electric field, capacitance, charging/discharging, Materials for Super capacitors: Electrolytes: Aqueous, organic, ionic liquids. Electrode materials: Carbon materials (activated carbon, CNTs, graphene), metal oxides/sulfides conducting polymers. Fuel cells: Working principle and types, applications in Electric vehicle. Hybrid Energy storage systems: configurations and applications,"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260726,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "Electric Vehicle Tech",
+  "dept_slug": "evt"
+}

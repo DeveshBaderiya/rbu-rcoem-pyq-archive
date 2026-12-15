@@ -1,0 +1,116 @@
+{
+  "course_slug": "insurance-management",
+  "course_code": "24SM01TH0501",
+  "course_name": "Insurance Management",
+  "source_file": "8-MBA_-track1_Banking-Financial-Services-and-Insurance-BFSI.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Insurance",
+      "hours": null,
+      "topics": [
+        "Definition",
+        "purpose",
+        "and significance of insurance",
+        "Risk and uncertainty: types of risks",
+        "risk pooling and risk transfer",
+        "Principles of insurance: Utmost Good Faith",
+        "Insurable Interest",
+        "Indemnity",
+        "Contribution",
+        "Subrogation",
+        "Proximate Cause Types of insurance: Life",
+        "General",
+        "Health",
+        "Social Role of insurance in the Indian economy and BFSI sector",
+        "Overview of the insurance industry in India (LIC, GIC, private insurers)"
+      ],
+      "raw_text": "Definition, purpose, and significance of insurance, Risk and uncertainty: types of risks, risk pooling and risk transfer, Principles of insurance: Utmost Good Faith, Insurable Interest, Indemnity, Contribution, Subrogation, Proximate Cause Types of insurance: Life, General, Health, Social Role of insurance in the Indian economy and BFSI sector, Overview of the insurance industry in India (LIC, GIC, private insurers)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Legal and Regulatory Framework of Insurance",
+      "hours": null,
+      "topics": [
+        "Insurance Act",
+        "1938 \u2013 key provisions",
+        "IRDAI: functions",
+        "powers",
+        "and regulatory role",
+        "Consumer Protection Act and insurance",
+        "Policyholder rights and grievance redressal",
+        "Key documents in insurance contracts: Proposal form",
+        "Cover note",
+        "Policy document",
+        "Endorsements",
+        "Contractual obligations and legal aspects of underwriting and claims"
+      ],
+      "raw_text": "Insurance Act, 1938 \u2013 key provisions, IRDAI: functions, powers, and regulatory role, Consumer Protection Act and insurance, Policyholder rights and grievance redressal, Key documents in insurance contracts: Proposal form, Cover note, Policy document, Endorsements, Contractual obligations and legal aspects of underwriting and claims"
+    },
+    {
+      "unit_number": 3,
+      "title": "Fire and Marine Insurance",
+      "hours": null,
+      "topics": [
+        "Fire Insurance: Scope",
+        "standard fire and special perils policy",
+        "exclusions",
+        "claims process",
+        "Marine Insurance: Types \u2013 Cargo",
+        "Hull",
+        "Freight",
+        "Marine policy types: Voyage",
+        "Time",
+        "Mixed Clauses in marine insurance (Institute Cargo Clauses)",
+        "Risk assessment",
+        "underwriting",
+        "and loss minimization practices",
+        "Case studies: Industrial and commercial claims in fire and marine insurance"
+      ],
+      "raw_text": "Fire Insurance: Scope, standard fire and special perils policy, exclusions, claims process, Marine Insurance: Types \u2013 Cargo, Hull, Freight, Marine policy types: Voyage, Time, Mixed Clauses in marine insurance (Institute Cargo Clauses), Risk assessment, underwriting, and loss minimization practices, Case studies: Industrial and commercial claims in fire and marine insurance"
+    },
+    {
+      "unit_number": 4,
+      "title": "Life Insurance and Motor Insurance",
+      "hours": null,
+      "topics": [
+        "Life insurance: Term",
+        "Endowment",
+        "ULIP",
+        "Whole Life",
+        "Annuities",
+        "Riders and policyholder options",
+        "Motor insurance: Third-party liability and comprehensive coverage",
+        "Motor Vehicles Act provisions related to insurance",
+        "Claims process in life and motor insurance",
+        "Fraud detection and technology adoption (e-KYC, telematics)"
+      ],
+      "raw_text": "Life insurance: Term, Endowment, ULIP, Whole Life, Annuities, Riders and policyholder options, Motor insurance: Third-party liability and comprehensive coverage, Motor Vehicles Act provisions related to insurance, Claims process in life and motor insurance, Fraud detection and technology adoption (e-KYC, telematics)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Liability and Emerging Trends in Insurance",
+      "hours": null,
+      "topics": [
+        "Liability insurance: Professional liability",
+        "product liability",
+        "employer\u2019s liability",
+        "Group insurance schemes and bancassurance",
+        "Health and microinsurance \u2013 Ayushman Bharat",
+        "PMFBY",
+        "Digital transformation in insurance: InsurTech",
+        "AI in underwriting",
+        "Blockchain for claims IRDAI\u2019s sandbox initiative and emerging innovations",
+        "Career paths in insurance domain for tech roles (claims automation, policy administration systems)"
+      ],
+      "raw_text": "Liability insurance: Professional liability, product liability, employer\u2019s liability, Group insurance schemes and bancassurance, Health and microinsurance \u2013 Ayushman Bharat, PMFBY, Digital transformation in insurance: InsurTech, AI in underwriting, Blockchain for claims IRDAI\u2019s sandbox initiative and emerging innovations, Career paths in insurance domain for tech roles (claims automation, policy administration systems)"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250707,
+  "is_latest": false,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

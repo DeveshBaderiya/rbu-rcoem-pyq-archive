@@ -1,0 +1,81 @@
+{
+  "course_slug": "energy-systems-and-technologies",
+  "course_code": "24ES04MT0401",
+  "course_name": "Energy Systems and Technologies",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Energy Systems",
+      "hours": null,
+      "topics": [
+        "Global and Indian Energy Scenario",
+        "Classification of Energy Sources",
+        "Characteristics of Conventional and Non-Conventional Energy",
+        "Energy Chain: Source \u2192 Conversion \u2192 Transmission \u2192 Utilization",
+        "Energy Conversion Principles and Efficiencies"
+      ],
+      "raw_text": "09 Hrs. \u2022 Global and Indian Energy Scenario \u2022 Classification of Energy Sources \u2022 Characteristics of Conventional and Non-Conventional Energy \u2022 Energy Chain: Source \u2192 Conversion \u2192 Transmission \u2192 Utilization \u2022 Energy Conversion Principles and Efficiencies"
+    },
+    {
+      "unit_number": 2,
+      "title": "Conventional Energy Systems",
+      "hours": null,
+      "topics": [
+        "Fossil Fuel-Based Systems: Thermal Power Plants",
+        "Combustion Systems",
+        "Efficiency Improvement",
+        "Nuclear Energy Systems: Reactor Types, Fuel Cycles, Safety Aspects",
+        "Hydropower Systems: Types, Site Selection, Components, Environmental Impact",
+        "Emissions and Carbon Footprint of Conventional Systems"
+      ],
+      "raw_text": "09 Hrs. \u2022 Fossil Fuel-Based Systems: Thermal Power Plants, Combustion Systems, Efficiency Improvement \u2022 Nuclear Energy Systems: Reactor Types, Fuel Cycles, Safety Aspects \u2022 Hydropower Systems: Types, Site Selection, Components, Environmental Impact \u2022 Emissions and Carbon Footprint of Conventional Systems \u2022"
+    },
+    {
+      "unit_number": 3,
+      "title": "Renewable Energy Technologies",
+      "hours": null,
+      "topics": [
+        "Solar Energy Systems: Thermal Collectors, PV Systems, Storage",
+        "Wind Energy Systems: Aerodynamics, Turbines, Siting, Hybrid Integration",
+        "Biomass and Bioenergy: Biogas, Gasifiers, Biofuels",
+        "Geothermal and Ocean Energy Systems: Tidal, Wave, OTEC",
+        "Comparison and Suitability of Renewable Systems"
+      ],
+      "raw_text": "09 Hrs. \u2022 Solar Energy Systems: Thermal Collectors, PV Systems, Storage \u2022 Wind Energy Systems: Aerodynamics, Turbines, Siting, Hybrid Integration \u2022 Biomass and Bioenergy: Biogas, Gasifiers, Biofuels \u2022 Geothermal and Ocean Energy Systems: Tidal, Wave, OTEC \u2022 Comparison and Suitability of Renewable Systems"
+    },
+    {
+      "unit_number": 4,
+      "title": "Integrated and Emerging Energy Systems",
+      "hours": null,
+      "topics": [
+        "Hybrid Energy Systems: Solar-Wind-Diesel, Smart Grids, Microgrids",
+        "Energy Storage Technologies: Thermal, Electrochemical, Mechanical",
+        "Cogeneration and Trigeneration Systems",
+        "Fuel Cells and Hydrogen-Based Systems",
+        "Smart Energy Networks and Demand Response"
+      ],
+      "raw_text": "09 Hrs. \u2022 Hybrid Energy Systems: Solar-Wind-Diesel, Smart Grids, Microgrids \u2022 Energy Storage Technologies: Thermal, Electrochemical, Mechanical \u2022 Cogeneration and Trigeneration Systems \u2022 Fuel Cells and Hydrogen-Based Systems \u2022 Smart Energy Networks and Demand Response"
+    },
+    {
+      "unit_number": 5,
+      "title": "Energy System Management and Policy",
+      "hours": null,
+      "topics": [
+        "Energy Efficiency in Systems and Devices",
+        "Economic Evaluation: Costing, LCOE, Payback, NPV",
+        "Life Cycle Analysis and Environmental Impact Assessment",
+        "Government Policies and Incentives (MNRE, BEE, International Energy Agencies)",
+        "Case Studies: Integrated Energy Planning for Urban and Rural Areas"
+      ],
+      "raw_text": "09 Hrs. \u2022 Energy Efficiency in Systems and Devices \u2022 Economic Evaluation: Costing, LCOE, Payback, NPV \u2022 Life Cycle Analysis and Environmental Impact Assessment \u2022 Government Policies and Incentives (MNRE, BEE, International Energy Agencies) \u2022 Case Studies: Integrated Energy Planning for Urban and Rural Areas"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,100 @@
+{
+  "course_slug": "discrete-mathematics",
+  "course_code": "MAT2002",
+  "course_name": "Discrete Mathematics",
+  "source_file": "RBU-CSE-CS-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Combinatorics: Addition and multiplication rule in combinatorics",
+      "hours": 9,
+      "topics": [
+        "Combinatorics: Addition and multiplication rule in combinatorics",
+        "Linear and Circular permutation",
+        "Combination",
+        "Binomial Identities",
+        "Inclusion and Exclusion Principle",
+        "distribution Principle",
+        "recurrence relations",
+        "generating function",
+        "examples using ordinary power series and exponential generating functions"
+      ],
+      "raw_text": "Combinatorics: Addition and multiplication rule in combinatorics, Linear and Circular permutation, Combination, Binomial Identities, Inclusion and Exclusion Principle, distribution Principle, recurrence relations, generating function, examples using ordinary power series and exponential generating functions."
+    },
+    {
+      "unit_number": 2,
+      "title": "Modular Arithmetic: Modular Arithmetic",
+      "hours": 8,
+      "topics": [
+        "Modular Arithmetic: Modular Arithmetic",
+        "Euclid's Algorithm",
+        "primes",
+        "Fermat\u2019s theorem",
+        "Euler\u2019s theorem",
+        "Diophantine equations",
+        "Linear congruences",
+        "Chinese Remainder theorem",
+        "application to Cryptography"
+      ],
+      "raw_text": "Modular Arithmetic: Modular Arithmetic, Euclid's Algorithm, primes, Fermat\u2019s theorem, Euler\u2019s theorem, Diophantine equations, Linear congruences, Chinese Remainder theorem, application to Cryptography."
+    },
+    {
+      "unit_number": 3,
+      "title": "Mathematical Logic: Statement and notations",
+      "hours": 7,
+      "topics": [
+        "Mathematical Logic: Statement and notations",
+        "connectives",
+        "Negation",
+        "conjunction",
+        "disjunction",
+        "conditional & bi-conditional statement",
+        "Tautologies",
+        "equivalence of formulas",
+        "Duality law",
+        "Tautological implications",
+        "Theory of inference for statement calculus"
+      ],
+      "raw_text": "Mathematical Logic: Statement and notations, connectives, Negation, conjunction, disjunction, conditional & bi-conditional statement. Tautologies, equivalence of formulas, Duality law, Tautological implications, Theory of inference for statement calculus."
+    },
+    {
+      "unit_number": 4,
+      "title": "Groups and Fields: Group definitions and examples",
+      "hours": 9,
+      "topics": [
+        "Groups and Fields: Group definitions and examples",
+        "cyclic group",
+        "permutation groups",
+        "subgroups and homomorphism",
+        "co-sets",
+        "Lagrange's theorem and Normal subgroup",
+        "Error correcting codes",
+        "Hamming codes",
+        "Finite field, Galois field"
+      ],
+      "raw_text": "Groups and Fields: Group definitions and examples, cyclic group, permutation groups, subgroups and homomorphism, co-sets, Lagrange's theorem and Normal subgroup, Error correcting codes, Hamming codes. Finite field, Galois field."
+    },
+    {
+      "unit_number": 5,
+      "title": "Lattice theory: Lattices as partially ordered set",
+      "hours": 7,
+      "topics": [
+        "Lattice theory: Lattices as partially ordered set",
+        "Properties of Lattice",
+        "Lattices as algebraic system",
+        "sub lattices",
+        "direct product",
+        "homomorphism",
+        "some special Lattices"
+      ],
+      "raw_text": "Lattice theory: Lattices as partially ordered set, Properties of Lattice, Lattices as algebraic system, sub lattices, direct product, homomorphism, some special Lattices."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

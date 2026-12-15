@@ -1,0 +1,89 @@
+{
+  "course_slug": "software-architecture",
+  "course_code": "ITT7001",
+  "course_name": "Software Architecture",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of Software Architecture: Definition and significance of software architecture",
+      "hours": null,
+      "topics": [
+        "The Architecture Business Cycle (ABC)",
+        "Architectural structures and views",
+        "Architectural drivers: functional requirements",
+        "quality attributes",
+        "constraints",
+        "Stakeholders and their concerns",
+        "Architectural views and viewpoints",
+        "Architecture description languages (ADLs)",
+        "Role and responsibilities of a software architect"
+      ],
+      "raw_text": "The Architecture Business Cycle (ABC), Architectural structures and views, Architectural drivers: functional requirements, quality attributes, constraints, Stakeholders and their concerns, Architectural views and viewpoints, Architecture description languages (ADLs), Role and responsibilities of a software architect."
+    },
+    {
+      "unit_number": 2,
+      "title": "Architectural Styles and Patterns: Common architectural styles: layered, client-server",
+      "hours": null,
+      "topics": [
+        "microservices",
+        "event-driven",
+        "service-oriented",
+        "pipe-and-filter",
+        "Design patterns: Model-View Controller (MVC)",
+        "Broker",
+        "Blackboard",
+        "Publish-Subscribe",
+        "Applying patterns to solve architectural problems",
+        "Case studies demonstrating the use of architectural patterns"
+      ],
+      "raw_text": "microservices, event-driven, service-oriented, pipe-and-filter, Design patterns: Model-View Controller (MVC), Broker, Blackboard, Publish-Subscribe, Applying patterns to solve architectural problems, Case studies demonstrating the use of architectural patterns."
+    },
+    {
+      "unit_number": 3,
+      "title": "Architecture Design and Documentation: Architecture design processes and methodologies",
+      "hours": null,
+      "topics": [
+        "Documenting architectures using UML and other notations",
+        "ISO/IEC/IEEE 42010 standard for architecture descriptions",
+        "Tools and best practices for effective documentation"
+      ],
+      "raw_text": "Documenting architectures using UML and other notations, ISO/IEC/IEEE 42010 standard for architecture descriptions, Tools and best practices for effective documentation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Quality Attributes and Architecture Evaluation: Understanding quality attributes",
+      "hours": null,
+      "topics": [
+        "performance",
+        "scalability",
+        "security",
+        "modifiability",
+        "availability",
+        "Tactics and strategies to achieve quality attributes",
+        "Architecture evaluation methods: ATAM (Architecture Tradeoff Analysis Method)",
+        "CBAM (Cost Benefit Analysis Method)",
+        "Risk assessment and mitigation in architectural decisions"
+      ],
+      "raw_text": "performance, scalability, security, modifiability, availability, Tactics and strategies to achieve quality attributes, Architecture evaluation methods: ATAM (Architecture Tradeoff Analysis Method), CBAM (Cost Benefit Analysis Method), Risk assessment and mitigation in architectural decisions."
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced Topics in Software Architecture: Microservices architecture: principles, benefits",
+      "hours": null,
+      "topics": [
+        "challenges",
+        "Evolutionary architecture and managing change over Ethical considerations and PROGRAM sustainability in software architecture",
+        "Future directions and ongoing research in the field"
+      ],
+      "raw_text": "challenges, Evolutionary architecture and managing change over Ethical considerations and PROGRAM SCHEME & SYLLABUS B. TECH. (INFORMATION TECHNOLOGY) 2023-2027 (NEP) sustainability in software architecture, Future directions and ongoing research in the field"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

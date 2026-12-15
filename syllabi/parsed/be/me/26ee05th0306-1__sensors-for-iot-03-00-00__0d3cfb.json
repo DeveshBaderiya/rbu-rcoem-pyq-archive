@@ -1,0 +1,78 @@
+{
+  "course_slug": "sensors-for-iot-03-00-00",
+  "course_code": "26EE05TH0306-1",
+  "course_name": "Sensors for IoT 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO SENSORS FOR IOT",
+      "hours": null,
+      "topics": [
+        "0 Definition and role of sensors in IoT systems",
+        "classification of sensors",
+        "basic concept of sensor characteristics: sensitivity",
+        "accuracy and response time",
+        "overview of IoT sensing architecture"
+      ],
+      "raw_text": "0 Definition and role of sensors in IoT systems, classification of sensors, basic concept of sensor characteristics: sensitivity, accuracy and response time, overview of IoT sensing architecture."
+    },
+    {
+      "unit_number": 2,
+      "title": "PHYSICAL AND ENVIRONMENTAL SENSORS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of temperature sensors: thermocouple",
+        "RTD and thermistor",
+        "overview of humidity sensors",
+        "basic concept of pressure sensors",
+        "overview of gas and air quality sensors"
+      ],
+      "raw_text": "0 Basic concept of temperature sensors: thermocouple, RTD and thermistor, overview of humidity sensors, basic concept of pressure sensors, overview of gas and air quality sensors."
+    },
+    {
+      "unit_number": 3,
+      "title": "PROXIMITY, MOTION AND POSITION SENSORS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of proximity sensors: capacitive",
+        "inductive and ultrasonic",
+        "overview of motion sensors: PIR",
+        "accelerometer and gyroscope",
+        "basic concept of position and location sensors: GPS"
+      ],
+      "raw_text": "0 Basic concept of proximity sensors: capacitive, inductive and ultrasonic, overview of motion sensors: PIR, accelerometer and gyroscope, basic concept of position and location sensors: GPS."
+    },
+    {
+      "unit_number": 4,
+      "title": "SENSOR SIGNAL CONDITIONING AND INTERFACING",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of signal conditioning circuits",
+        "overview of amplification and filtering",
+        "basic concept of analog-to- digital conversion",
+        "overview of sensor interfacing with microcontrollers"
+      ],
+      "raw_text": "0 Basic concept of signal conditioning circuits, overview of amplification and filtering, basic concept of analog-to- digital conversion, overview of sensor interfacing with microcontrollers."
+    },
+    {
+      "unit_number": 5,
+      "title": "SENSOR SELECTION AND APPLICATIONS IN IOT",
+      "hours": null,
+      "topics": [
+        "0 Sensor selection criteria for IoT applications",
+        "basic concept of power consumption considerations",
+        "overview of wireless sensor nodes",
+        "case studies of sensor-based IoT applications"
+      ],
+      "raw_text": "0 Sensor selection criteria for IoT applications, basic concept of power consumption considerations, overview of wireless sensor nodes, case studies of sensor-based IoT applications."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

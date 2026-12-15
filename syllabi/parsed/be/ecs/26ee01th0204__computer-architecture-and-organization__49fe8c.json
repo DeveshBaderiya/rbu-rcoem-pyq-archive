@@ -1,0 +1,96 @@
+{
+  "course_slug": "computer-architecture-and-organization",
+  "course_code": "26EE01TH0204",
+  "course_name": "Computer Architecture and Organization",
+  "source_file": "ECS-Scheme-and-Syllabus_RBU_2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "(03 Hrs.): Introduction",
+      "hours": null,
+      "topics": [
+        "Basics of Computer Architecture and Organization",
+        "Evolution of Computing System",
+        "Performance Metrics (MIPS, FLOPS, CPI, IPC, Execution time)",
+        "the CPU performance equation",
+        "CPU performance equation",
+        "and Amdahl\u2019s Law",
+        "RISC Vs",
+        "CISC"
+      ],
+      "raw_text": "Basics of Computer Architecture and Organization, Evolution of Computing System, Performance Metrics (MIPS, FLOPS, CPI, IPC, Execution time), the CPU performance equation, CPU performance equation, and Amdahl\u2019s Law, RISC Vs. CISC"
+    },
+    {
+      "unit_number": 2,
+      "title": "(08 Hrs.) : Instruction set architecture and algorithms",
+      "hours": null,
+      "topics": [
+        "Instruction Execution cycle",
+        "RISC V ISA",
+        "translating a program (C to ALP)",
+        "procedure calls",
+        "Multiplication: Booth Algorithm, Integer Division- restoring and non-restoring division",
+        "Floating-Point (IEEE 754) representation"
+      ],
+      "raw_text": "Instruction Execution cycle, RISC V ISA, translating a program (C to ALP), procedure calls. Multiplication: Booth Algorithm, Integer Division- restoring and non-restoring division. Floating-Point (IEEE 754) representation"
+    },
+    {
+      "unit_number": 3,
+      "title": "(10 Hrs.): Processor Design and Pipelining",
+      "hours": null,
+      "topics": [
+        "Datapath and control unit design",
+        "Performance Consideration",
+        "Single Cycle CPU",
+        "Motivation for Pipelining",
+        "Clock period and CPI",
+        "Pipelined data path",
+        "graphical representation",
+        "Pipelining Hazards"
+      ],
+      "raw_text": "Datapath and control unit design, Performance Consideration, Single Cycle CPU, Motivation for Pipelining, Clock period and CPI, Pipelined data path, graphical representation, Pipelining Hazards."
+    },
+    {
+      "unit_number": 4,
+      "title": "(06 Hrs.): Memory Hierarchy and Management",
+      "hours": null,
+      "topics": [
+        "Memory hierarchy",
+        "Types of memory in computer System and Their Characteristics",
+        "Cache memory: Mapping functions",
+        "Replacement policies",
+        "Virtual Memory"
+      ],
+      "raw_text": "Memory hierarchy, Types of memory in computer System and Their Characteristics, Cache memory: Mapping functions, Replacement policies, Virtual Memory."
+    },
+    {
+      "unit_number": 5,
+      "title": "System Interfacing and Advanced Architectures",
+      "hours": 8,
+      "topics": [
+        "I/O Organization and Data Transfer: Introduction to I/O systems",
+        "bus systems",
+        "and I/O interface design",
+        "I/O addressing techniques (Memory-mapped vs",
+        "Isolated I/O",
+        "Interrupts and DMA: Modes of data transfer: Programmed I/O",
+        "Interrupt-driven I/O",
+        "and Direct Memory Access (DMA)",
+        "Interrupts, prioritizing, and interrupt handling mechanisms",
+        "Instruction-Level Parallelism: Pipelining basics and superscalar execution (issuing multiple instructions per clock cycle)",
+        "Advanced Computing Trends: Flynn\u2019s Taxonomy for parallel architectures",
+        "The shift to parallel processing",
+        "Multicore Architecture",
+        "and the architecture and role of GPUs in modern computing"
+      ],
+      "raw_text": "I/O Organization and Data Transfer: Introduction to I/O systems, bus systems, and I/O interface design. I/O addressing techniques (Memory-mapped vs. Isolated I/O). Interrupts and DMA: Modes of data transfer: Programmed I/O, Interrupt-driven I/O, and Direct Memory Access (DMA). Interrupts, prioritizing, and interrupt handling mechanisms. Instruction-Level Parallelism: Pipelining basics and superscalar execution (issuing multiple instructions per clock cycle). Advanced Computing Trends: Flynn\u2019s Taxonomy for parallel architectures. The shift to parallel processing, Multicore Architecture, and the architecture and role of GPUs in modern computing."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

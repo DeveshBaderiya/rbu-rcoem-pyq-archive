@@ -1,0 +1,61 @@
+{
+  "course_slug": "business-law",
+  "course_code": "26SM50TH1276",
+  "course_name": "Business Law",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Provisions of Companies Act, Companies Act, 2013 and Companies Amendment Act, 2020",
+      "hours": null,
+      "topics": [
+        "Provisions of Companies Act, Companies Act, 2013 and Companies Amendment Act, 2020"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Nature of partnership firm, Different types of partner, Difference between Partnership & Company",
+      "hours": null,
+      "topics": [
+        "Reconstitution of partnership firm, Dissolution of partnership firm",
+        "Limited Liability Partnership (LLP) Act, 2008"
+      ],
+      "raw_text": "Reconstitution of partnership firm, Dissolution of partnership firm. Limited Liability Partnership (LLP) Act, 2008"
+    },
+    {
+      "unit_number": 3,
+      "title": "Definition, Different types of Contract, Essential elements of Valid Contract, Consequences of breach of",
+      "hours": null,
+      "topics": [
+        "contract"
+      ],
+      "raw_text": "contract"
+    },
+    {
+      "unit_number": 4,
+      "title": "Consumer Protection Act, 2019: Scope, Provisions & overview, rights and duties of consumer, Consumer",
+      "hours": null,
+      "topics": [
+        "Dispute Redressal machinery"
+      ],
+      "raw_text": "Dispute Redressal machinery."
+    },
+    {
+      "unit_number": 5,
+      "title": "The Right to Information (Amendment) Act, 2019: Scope, Provisions & overview (for self-study)",
+      "hours": null,
+      "topics": [
+        "Intellectual Property Rights Act: Scope, Provisions & overview. (for self-study)"
+      ],
+      "raw_text": "Intellectual Property Rights Act: Scope, Provisions & overview. (for self-study)"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

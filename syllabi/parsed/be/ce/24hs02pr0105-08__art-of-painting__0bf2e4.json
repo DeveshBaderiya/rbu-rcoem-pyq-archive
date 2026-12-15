@@ -1,0 +1,28 @@
+{
+  "course_slug": "art-of-painting",
+  "course_code": "24HS02PR0105-08",
+  "course_name": "Art of Painting",
+  "source_file": "RBUCivilInfraschemesyallbusuptoIVsem.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical1",
+      "hours": null,
+      "topics": [
+        "Practical1:Orientation in Paintingtools&basics of lines",
+        "shapes",
+        "light",
+        "shadowsandtextures Practical2:Theartofobservationhowtoseeshapesindrawing Practical3:IntroductionWatercolorhowtohandlewaterpaints Practical4:Introductiontoacryliccolorshowtohandleacrylicpaints Practical5:Explorelayeringpaintandcapturingthequalityoflightwithpaint",
+        "Practical6:Createlandscapepainting Practical7:CreateAbstractpainting Practical8:PaintonCanvas(trytorecreateanyfamouspainting)"
+      ],
+      "raw_text": "Practical1:Orientation in Paintingtools&basics of lines, shapes, light, shadowsandtextures Practical2:Theartofobservationhowtoseeshapesindrawing Practical3:IntroductionWatercolorhowtohandlewaterpaints Practical4:Introductiontoacryliccolorshowtohandleacrylicpaints Practical5:Explorelayeringpaintandcapturingthequalityoflightwithpaint. Practical6:Createlandscapepainting Practical7:CreateAbstractpainting Practical8:PaintonCanvas(trytorecreateanyfamouspainting)"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

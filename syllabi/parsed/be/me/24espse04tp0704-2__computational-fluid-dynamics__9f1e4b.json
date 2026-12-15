@@ -1,0 +1,83 @@
+{
+  "course_slug": "computational-fluid-dynamics",
+  "course_code": "24ESPSE04TP0704-2",
+  "course_name": "Computational Fluid Dynamics",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to CFD",
+      "hours": null,
+      "topics": [
+        "Need for CFD",
+        "applications in various fields",
+        "physical laws \u2013 conservation of mass",
+        "momentum",
+        "and energy",
+        "classification of partial differential equations",
+        "mathematical behavior and implications for solution methods",
+        "role of computational methods"
+      ],
+      "raw_text": "09 Hrs. Need for CFD, applications in various fields, physical laws \u2013 conservation of mass, momentum, and energy; classification of partial differential equations, mathematical behavior and implications for solution methods, role of computational methods."
+    },
+    {
+      "unit_number": 2,
+      "title": "Governing Equations and Discretization",
+      "hours": null,
+      "topics": [
+        "General form of governing equations \u2013 Navier-Stokes equations",
+        "Discretization \u2013 Finite Difference Method (FDM)",
+        "Finite Volume Method (FVM)",
+        "Finite Element Method (FEM)",
+        "Introduction to numerical errors, consistency, stability, and convergence"
+      ],
+      "raw_text": "09 Hrs. General form of governing equations \u2013 Navier-Stokes equations; Discretization \u2013 Finite Difference Method (FDM), Finite Volume Method (FVM), Finite Element Method (FEM); Introduction to numerical errors, consistency, stability, and convergence."
+    },
+    {
+      "unit_number": 3,
+      "title": "Solution of Fluid Flow Equations",
+      "hours": 9,
+      "topics": [
+        "Steady and unsteady flows",
+        "Explicit and Implicit methods",
+        "One-dimensional heat conduction and convection-diffusion equations",
+        "Pressure correction techniques \u2013 SIMPLE",
+        "SIMPLER",
+        "and PISO algorithms",
+        "and orientation planning"
+      ],
+      "raw_text": "9 Hrs. Steady and unsteady flows; Explicit and Implicit methods; One-dimensional heat conduction and convection-diffusion equations; Pressure correction techniques \u2013 SIMPLE, SIMPLER, and PISO algorithms., and orientation planning."
+    },
+    {
+      "unit_number": 4,
+      "title": "Turbulence Modeling and Heat Transfer",
+      "hours": null,
+      "topics": [
+        "Need for turbulence models, Reynolds-averaged Navier-Stokes equations (RANS)",
+        "k-\u03b5 and k-\u03c9 models",
+        "Introduction to Large Eddy Simulation (LES)",
+        "modeling of heat transfer problems in conduction, convection, and radiation using CFD"
+      ],
+      "raw_text": "9 Hrs. Need for turbulence models, Reynolds-averaged Navier-Stokes equations (RANS); k-\u03b5 and k-\u03c9 models; Introduction to Large Eddy Simulation (LES); modeling of heat transfer problems in conduction, convection, and radiation using CFD."
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications and CFD Software",
+      "hours": null,
+      "topics": [
+        "Meshing and grid generation techniques",
+        "Pre-processing, solution, and post-processing steps",
+        "Use of commercial software (e.g., ANSYS Fluent/OpenFOAM)",
+        "Industrial applications \u2013 HVAC, aerospace, automotive, combustion analysis"
+      ],
+      "raw_text": "9 Hrs. Meshing and grid generation techniques; Pre-processing, solution, and post-processing steps; Use of commercial software (e.g., ANSYS Fluent/OpenFOAM); Industrial applications \u2013 HVAC, aerospace, automotive, combustion analysis."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

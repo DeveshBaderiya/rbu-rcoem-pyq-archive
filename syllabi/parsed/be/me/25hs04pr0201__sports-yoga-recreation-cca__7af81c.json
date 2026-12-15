@@ -1,0 +1,60 @@
+{
+  "course_slug": "sports-yoga-recreation-cca",
+  "course_code": "25HS04PR0201",
+  "course_name": "Sports - Yoga - Recreation CCA",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Orientation and Fitness Assessment 2 Hours",
+      "hours": null,
+      "topics": [
+        "Introduction to CCA activities, baseline fitness assessment"
+      ],
+      "raw_text": "Introduction to CCA activities, baseline fitness assessment."
+    },
+    {
+      "unit_number": 2,
+      "title": "Sports Practice 5 Hours",
+      "hours": null,
+      "topics": [
+        "Practice sessions in selected sport (athletics/team games) with basic skill drills"
+      ],
+      "raw_text": "Practice sessions in selected sport (athletics/team games) with basic skill drills."
+    },
+    {
+      "unit_number": 3,
+      "title": "Yoga Practice 5 Hours",
+      "hours": null,
+      "topics": [
+        "Basic asanas, pranayama and relaxation techniques"
+      ],
+      "raw_text": "Basic asanas, pranayama and relaxation techniques."
+    },
+    {
+      "unit_number": 4,
+      "title": "Recreational Activities 4 Hours",
+      "hours": null,
+      "topics": [
+        "Group recreational games, indoor/outdoor activities"
+      ],
+      "raw_text": "Group recreational games, indoor/outdoor activities."
+    },
+    {
+      "unit_number": 5,
+      "title": "Assessment 2 Hours",
+      "hours": null,
+      "topics": [
+        "Fitness re-assessment and participation evaluation"
+      ],
+      "raw_text": "Fitness re-assessment and participation evaluation."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,47 @@
+{
+  "course_slug": "optical-and-satellite-communication",
+  "course_code": "ECT7004",
+  "course_name": "Optical and Satellite Communication",
+  "source_file": "EC_NEP_2023-24_SchemeSyllabus_17-September-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 4,
+      "title": "Introduction, Origin of satellite communication, Current state of satellite communication",
+      "hours": null,
+      "topics": [
+        "General features",
+        "Satellite Frequency bands allocation Introduction to Keplers laws",
+        "Orbital dynamics",
+        "Orbital characteristics",
+        "Satellite spacing and orbital capacity",
+        "Angle of Elevation eclipses",
+        "Launching and positioning"
+      ],
+      "raw_text": "General features, Satellite Frequency bands allocation Introduction to Keplers laws, Orbital dynamics, Orbital characteristics, Satellite spacing and orbital capacity, Angle of Elevation eclipses, Launching and positioning Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) 161"
+    },
+    {
+      "unit_number": 5,
+      "title": "Satellite construction (Space segment), Attitude and orbit control system, Telemetry",
+      "hours": null,
+      "topics": [
+        "Tracking and command",
+        "Power systems",
+        "Communication sub-systems",
+        "Antenna sub-systems",
+        "Satellite transponder,Earth station subsystems",
+        "different types of earth stations",
+        "Satellite links: Introduction to general link design equation",
+        "System noise temperature",
+        "Satellite uplink & downlink design and analysis"
+      ],
+      "raw_text": "Tracking and command, Power systems, Communication sub-systems, Antenna sub-systems, Satellite transponder,Earth station subsystems, different types of earth stations. Satellite links: Introduction to general link design equation, System noise temperature, Satellite uplink & downlink design and analysis."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260917,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

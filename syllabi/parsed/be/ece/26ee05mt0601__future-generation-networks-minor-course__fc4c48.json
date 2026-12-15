@@ -1,0 +1,69 @@
+{
+  "course_slug": "future-generation-networks-minor-course",
+  "course_code": "26EE05MT0601",
+  "course_name": "Future Generation Networks (MINOR Course)",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of wireless communications and systems, Review of digital communications",
+      "hours": null,
+      "topics": [
+        "Cellular systems from 1G to 3G"
+      ],
+      "raw_text": "Cellular systems from 1G to 3G"
+    },
+    {
+      "unit_number": 2,
+      "title": "Wide-area wireless networks (WANs),3G and 4G Wireless Standards- GSM, GPRS",
+      "hours": null,
+      "topics": [
+        "WCDMA"
+      ],
+      "raw_text": "WCDMA"
+    },
+    {
+      "unit_number": 3,
+      "title": "Long Term Evolution Technologies (LTE), OFDM, MIMO channels, LTE Advanced",
+      "hours": null,
+      "topics": [
+        "Long Term Evolution Technologies (LTE), OFDM, MIMO channels, LTE Advanced"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "OFDM -Introduction, Multicarrier Modulation and Cyclic Prefix, Channel model and SNR",
+      "hours": null,
+      "topics": [
+        "performance, OFDM Issues \u2013 PAPR, Frequency and Timing Offset Issues"
+      ],
+      "raw_text": "performance, OFDM Issues \u2013 PAPR, Frequency and Timing Offset Issues"
+    },
+    {
+      "unit_number": 5,
+      "title": "MIMO -Introduction, MIMO Channel Capacity, Other Wireless systems IEEE 802.11",
+      "hours": null,
+      "topics": [
+        "WLAN (Wi-Fi) WiMAX"
+      ],
+      "raw_text": "WLAN (Wi-Fi) WiMAX"
+    },
+    {
+      "unit_number": 6,
+      "title": "5G \u2013 Introduction, Architecture, Basics about RAN Architecture, Physical Architecture and",
+      "hours": null,
+      "topics": [
+        "5G Deployment 219"
+      ],
+      "raw_text": "5G Deployment Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 219"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

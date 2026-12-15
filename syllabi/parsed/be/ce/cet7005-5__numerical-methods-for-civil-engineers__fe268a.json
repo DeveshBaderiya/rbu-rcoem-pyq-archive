@@ -1,0 +1,40 @@
+{
+  "course_slug": "numerical-methods-for-civil-engineers",
+  "course_code": "CET7005-5",
+  "course_name": "Numerical Methods for Civil Engineers",
+  "source_file": "RCOEM-B.Tech-NEP-4-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Solution of algebraic equations",
+      "hours": null,
+      "topics": [
+        "Solution of algebraic equations : Bisection Method",
+        "Regula Falsi Method",
+        "Newton-Raphson method Interpolation & Extrapolation techniques : Newton's Foreword Difference Technique"
+      ],
+      "raw_text": "Solution of algebraic equations : Bisection Method, Regula Falsi Method, Newton-Raphson method Interpolation & Extrapolation techniques : Newton's Foreword Difference Technique,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Backward Difference Technique",
+      "hours": null,
+      "topics": [
+        "Numerical integration techniques : Simpson's method",
+        "Trapezoidal method",
+        "Gauss Quadrature method Solution of linear algebraic equations : Direct methods and iterative methods Eigen values problems:Direct",
+        "Jacobi",
+        "Givens Method",
+        "Householders method"
+      ],
+      "raw_text": "Numerical integration techniques : Simpson's method, Trapezoidal method, Gauss Quadrature method Solution of linear algebraic equations : Direct methods and iterative methods Eigen values problems:Direct, Jacobi, Givens Method, Householders method."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

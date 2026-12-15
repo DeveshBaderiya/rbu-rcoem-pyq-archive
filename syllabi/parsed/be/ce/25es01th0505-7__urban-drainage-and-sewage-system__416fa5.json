@@ -1,0 +1,117 @@
+{
+  "course_slug": "urban-drainage-and-sewage-system",
+  "course_code": "25ES01TH0505-7",
+  "course_name": "Urban Drainage and Sewage System",
+  "source_file": "RBU-B.Tech-CIVIL-INFRA-3-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Urban Drainage Systems",
+      "hours": 6,
+      "topics": [
+        "Need and importance of urban drainage",
+        "Types of drainage systems: combined, separate, partially separate",
+        "Components of sewerage system",
+        "Dry weather flow (DWF) and wet weather flow (WWF)",
+        "Population forecasting and wastewater estimation"
+      ],
+      "raw_text": "\u25cf Need and importance of urban drainage \u25cf Types of drainage systems: combined, separate, partially separate \u25cf Components of sewerage system \u25cf Dry weather flow (DWF) and wet weather flow (WWF) \u25cf Population forecasting and wastewater estimation"
+    },
+    {
+      "unit_number": 2,
+      "title": "Stormwater Drainage",
+      "hours": 8,
+      "topics": [
+        "Urban hydrology concepts",
+        "Rainfall analysis and IDF curves",
+        "Runoff estimation methods (Rational Method, empirical methods)",
+        "Time of concentration",
+        "Design of stormwater drains (open channels, closed conduits)",
+        "Urban flooding issues and mitigation"
+      ],
+      "raw_text": "\u25cf Urban hydrology concepts \u25cf Rainfall analysis and IDF curves \u25cf Runoff estimation methods (Rational Method, empirical methods) \u25cf Time of concentration \u25cf Design of stormwater drains (open channels, closed conduits) \u25cf Urban flooding issues and mitigation"
+    },
+    {
+      "unit_number": 3,
+      "title": "Sewer Design and Hydraulics",
+      "hours": 10,
+      "topics": [
+        "Types of sewers and materials",
+        "Hydraulic design of sewers (self-cleansing velocity, minimum velocity)",
+        "Design of circular sewers (running partially full and full)",
+        "Sewer alignment and layout",
+        "Hydraulic equations (Manning\u2019s formula)",
+        "House sewer connections"
+      ],
+      "raw_text": "\u25cf Types of sewers and materials \u25cf Hydraulic design of sewers (self-cleansing velocity, minimum velocity) \u25cf Design of circular sewers (running partially full and full) \u25cf Sewer alignment and layout \u25cf Hydraulic equations (Manning\u2019s formula) \u25cf House sewer connections"
+    },
+    {
+      "unit_number": 4,
+      "title": "Sewer Appurtenances",
+      "hours": 6,
+      "topics": [
+        "Manholes: types, spacing, design considerations",
+        "Drop manholes",
+        "Flushing tanks",
+        "Inverted siphons",
+        "Ventilation of sewers",
+        "Inspection and maintenance practices"
+      ],
+      "raw_text": "\u25cf Manholes: types, spacing, design considerations \u25cf Drop manholes \u25cf Flushing tanks \u25cf Inverted siphons \u25cf Ventilation of sewers \u25cf Inspection and maintenance practices"
+    },
+    {
+      "unit_number": 5,
+      "title": "Sewage Pumping and Conveyance",
+      "hours": 6,
+      "topics": [
+        "Need for pumping stations",
+        "Types of pumps used in sewerage systems",
+        "Pump selection and design basics",
+        "Rising mains design",
+        "Operation and maintenance of pumping stations"
+      ],
+      "raw_text": "\u25cf Need for pumping stations \u25cf Types of pumps used in sewerage systems \u25cf Pump selection and design basics \u25cf Rising mains design \u25cf Operation and maintenance of pumping stations"
+    },
+    {
+      "unit_number": 6,
+      "title": "Wastewater Collection & Treatment Interface",
+      "hours": 6,
+      "topics": [
+        "Sewer system interaction with treatment plants",
+        "Preliminary and primary treatment overview (revision linkage)",
+        "Combined sewer overflow (CSO)",
+        "Industrial wastewater in municipal systems",
+        "Sludge handling basics"
+      ],
+      "raw_text": "\u25cf Sewer system interaction with treatment plants \u25cf Preliminary and primary treatment overview (revision linkage) \u25cf Combined sewer overflow (CSO) \u25cf Industrial wastewater in municipal systems \u25cf Sludge handling basics"
+    },
+    {
+      "unit_number": 7,
+      "title": "Sustainable Urban Drainage Systems (SUDS)",
+      "hours": 6,
+      "topics": [
+        "Concepts of Low Impact Development (LID)",
+        "Rainwater harvesting in urban areas",
+        "Permeable pavements",
+        "Green roofs and bio-retention systems",
+        "Smart drainage and real-time monitoring",
+        "Case studies (Indian cities) Practical / Laboratory Component (2 Hours/Week) 1",
+        "Estimation of stormwater runoff using rainfall data 2",
+        "Design of stormwater drain using Rational Method 3",
+        "Hydraulic design of sewer (using Manning\u2019s equation) 4",
+        "Design of manhole and sewer appurtenances 5",
+        "Pump selection and head calculation 6",
+        "Field visit to sewage treatment plant / drainage system 7",
+        "Mini-project: Design of urban drainage network for a locality"
+      ],
+      "raw_text": "\u25cf Concepts of Low Impact Development (LID) \u25cf Rainwater harvesting in urban areas \u25cf Permeable pavements \u25cf Green roofs and bio-retention systems \u25cf Smart drainage and real-time monitoring \u25cf Case studies (Indian cities) Practical / Laboratory Component (2 Hours/Week) 1. Estimation of stormwater runoff using rainfall data 2. Design of stormwater drain using Rational Method 3. Hydraulic design of sewer (using Manning\u2019s equation) 4. Design of manhole and sewer appurtenances 5. Pump selection and head calculation 6. Field visit to sewage treatment plant / drainage system 7. Mini-project: Design of urban drainage network for a locality"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

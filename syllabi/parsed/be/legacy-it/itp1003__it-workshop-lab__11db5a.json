@@ -1,0 +1,65 @@
+{
+  "course_slug": "it-workshop-lab",
+  "course_code": "ITP1003",
+  "course_name": "IT Workshop Lab",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "MS Excel",
+      "hours": null,
+      "topics": [
+        "MS Excel: Introduction to MS Excel",
+        "Accessing, overview of toolbars, saving spreadsheet files, Using help and resources",
+        "Creating a Scheduler: Gridlines",
+        "Format Cells",
+        "Summation",
+        "auto fill",
+        "Formatting Text",
+        "Calculating CGPA and insert graphs with all options",
+        "Create a PivotTable report",
+        "Mail merge using an Excel spreadsheet",
+        "Design application HTML: HTML Basics: Intro to HTML Syntax",
+        "The HTML",
+        "head",
+        "title",
+        "& body tags",
+        "Headings",
+        "paragraphs",
+        "& lists",
+        "The strong & em tags",
+        "The doctype",
+        "The lang attribute",
+        "The meta tag & the"
+      ],
+      "raw_text": "MS Excel: Introduction to MS Excel. Accessing, overview of toolbars, saving spreadsheet files, Using help and resources. Creating a Scheduler: Gridlines, Format Cells, Summation, auto fill, Formatting Text, Calculating CGPA and insert graphs with all options, Create a PivotTable report. Mail merge using an Excel spreadsheet. Design application HTML: HTML Basics: Intro to HTML Syntax, The HTML, head, title, & body tags, Headings, paragraphs, & lists, The strong & em tags, The doctype, The lang attribute, The meta tag & the"
+    },
+    {
+      "unit_number": 2,
+      "title": "Unicode character set",
+      "hours": null,
+      "topics": [
+        "Links: Absolute & Relative URLs",
+        "Using the width",
+        "height",
+        "& alt attributes",
+        "Using horizontal rules CSS: Intro to Cascading Style Sheets (CSS)",
+        "The style tag",
+        "Tag selectors",
+        "The font size",
+        "font- family",
+        "color",
+        "& line-height properties",
+        "Hexadecimal color code"
+      ],
+      "raw_text": "Links: Absolute & Relative URLs, Using the width, height, & alt attributes, Using horizontal rules CSS: Intro to Cascading Style Sheets (CSS), The style tag, Tag selectors, The font size, font- family, color, & line-height properties, Hexadecimal color code"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

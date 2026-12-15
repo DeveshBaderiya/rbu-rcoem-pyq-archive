@@ -1,0 +1,108 @@
+{
+  "course_slug": "foundational-literature-of-indian-civilization",
+  "course_code": "HUT1001",
+  "course_name": "Foundational Literature of Indian Civilization",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of Indian Knowledge System: Importance of ancient knowledge, defining IKS, IKS",
+      "hours": null,
+      "topics": [
+        "classification framework, Historicity of IKS, Some unique aspects of IKS"
+      ],
+      "raw_text": "classification framework, Historicity of IKS, Some unique aspects of IKS."
+    },
+    {
+      "unit_number": 2,
+      "title": "The Vedic corpus: Introduction of Vedas, four Vedas, divisions of four Vedas, six Vedangas",
+      "hours": null,
+      "topics": [
+        "Distinct features of Vedic life"
+      ],
+      "raw_text": "Distinct features of Vedic life."
+    },
+    {
+      "unit_number": 3,
+      "title": "Indian Philosophical systems: Development and unique features, Vedic schools of philosophy",
+      "hours": null,
+      "topics": [
+        "Samkhya and Yoga School of philosophy",
+        "Nayay and Vaisesika school of philosophy",
+        "Purva-mimamsa and Vedanta schools of Philosophy",
+        "Non-vedic philosophies: Jainism",
+        "Buddhism",
+        "and other approaches"
+      ],
+      "raw_text": "Samkhya and Yoga School of philosophy, Nayay and Vaisesika school of philosophy, Purva-mimamsa and Vedanta schools of Philosophy, Non-vedic philosophies: Jainism, Buddhism, and other approaches"
+    },
+    {
+      "unit_number": 4,
+      "title": "Indian wisdom through ages: Panchtantras, Purans: contents and issues of interests, Itihasa",
+      "hours": null,
+      "topics": [
+        "uniqueness of the two epics (Ramayan and Mahabharata)",
+        "Key issues and messages from Ramayana",
+        "Mahabharata \u2013 a source of worldly wisdom",
+        "Indian ancient Sanskrit literature: Kalidas",
+        "Vishakadutta",
+        "Bhavbhuti",
+        "Shudraka* *any one text as decided by the course teacher"
+      ],
+      "raw_text": "uniqueness of the two epics (Ramayan and Mahabharata), Key issues and messages from Ramayana, Mahabharata \u2013 a source of worldly wisdom; Indian ancient Sanskrit literature: Kalidas, Vishakadutta, Bhavbhuti, Shudraka* *any one text as decided by the course teacher"
+    },
+    {
+      "unit_number": 2,
+      "title": "Practical- Exercises for Health and Wellness",
+      "hours": null,
+      "topics": [
+        "Warm-Up and Cool Down - General & Specific Exercises",
+        "Physical Fitness Activities",
+        "Stretching Exercises",
+        "General & Specific Exercises for Strength",
+        "Speed",
+        "Agility",
+        "Flexibility",
+        "coordinative abilities",
+        "Cardiovascular Exercises",
+        "Assessment of BMI",
+        "Relaxation techniques",
+        "Physical Efficiency Tests"
+      ],
+      "raw_text": "\uf0b7 Warm-Up and Cool Down - General & Specific Exercises \uf0b7 Physical Fitness Activities \uf0b7 Stretching Exercises \uf0b7 General & Specific Exercises for Strength, Speed, Agility, Flexibility, coordinative abilities \uf0b7 Cardiovascular Exercises \uf0b7 Assessment of BMI \uf0b7 Relaxation techniques \uf0b7 Physical Efficiency Tests"
+    },
+    {
+      "unit_number": 3,
+      "title": "Yoga",
+      "hours": null,
+      "topics": [
+        "Shukshma Vyayam",
+        "Suryanamaskar",
+        "Basic Set of Yogasanas \u2013 Sitting, standing, supine and prone position",
+        "Basic Set of Pranayama & Meditation References: 1",
+        "Russell, R.P. (1994)",
+        "Health and Fitness Through Physical Education",
+        "USA: Human Kinetics. 2",
+        "Uppal, A.K. (1992)",
+        "Physical Fitness",
+        "New Delhi: Friends Publication. 3",
+        "AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 4",
+        "Kumar, Ajith. (1984) Yoga Pravesha",
+        "Bengaluru: Rashtrothanna Prakashana. 5",
+        "Devinder K",
+        "Kansal",
+        "A Textbook of Test Evaluation",
+        "Accreditation",
+        "Measurements and Standards (TEAMS \u2018Science) Syllabus for"
+      ],
+      "raw_text": "\uf0b7 Shukshma Vyayam \uf0b7 Suryanamaskar \uf0b7 Basic Set of Yogasanas \u2013 Sitting, standing, supine and prone position \uf0b7 Basic Set of Pranayama & Meditation References: 1. Russell, R.P. (1994). Health and Fitness Through Physical Education. USA: Human Kinetics. 2. Uppal, A.K. (1992). Physical Fitness. New Delhi: Friends Publication. 3. AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 4. Kumar, Ajith. (1984) Yoga Pravesha. Bengaluru: Rashtrothanna Prakashana. 5. Dr. Devinder K. Kansal, A Textbook of Test Evaluation, Accreditation, Measurements and Standards (TEAMS \u2018Science) Syllabus for B.Tech. Semester Department of Information Technology"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

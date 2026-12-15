@@ -1,0 +1,74 @@
+{
+  "course_slug": "computer-networks",
+  "course_code": "ITT5003",
+  "course_name": "Computer Networks",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Network hardware, Network software, Protocol hierarchies, Design issues for layers",
+      "hours": null,
+      "topics": [
+        "The ISO-OSI reference model, TCP/IP model",
+        "Physical Layer: Issues, Transmission Impairments, Data Rate Limits, Performance",
+        "Bandwidth Utilization: Multiplexing, Transmission Media: Guided and Unguided"
+      ],
+      "raw_text": "The ISO-OSI reference model, TCP/IP model. Physical Layer: Issues, Transmission Impairments, Data Rate Limits, Performance. Bandwidth Utilization: Multiplexing, Transmission Media: Guided and Unguided."
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Link Layer - Design issues, Services, Error Detection and Correction, Data Link Control",
+      "hours": null,
+      "topics": [
+        "Elementary Data Link Layer protocols",
+        "Medium Access Sub Layer: Multiple Access Protocols",
+        "IEEE standards: Ethernet (802.3)",
+        "Wireless LAN (802.11)"
+      ],
+      "raw_text": "Elementary Data Link Layer protocols. Medium Access Sub Layer: Multiple Access Protocols, IEEE standards: Ethernet (802.3), Wireless LAN (802.11)."
+    },
+    {
+      "unit_number": 1,
+      "title": "I I",
+      "hours": null,
+      "topics": [
+        "Network Layer: Design issues",
+        "Comparison of Virtual Circuit and Datagram subnets",
+        "Routing algorithms",
+        "Congestion control algorithms",
+        "Congestion control in Virtual Circuit subnets"
+      ],
+      "raw_text": "Network Layer: Design issues, Comparison of Virtual Circuit and Datagram subnets, Routing algorithms, Congestion control algorithms, Congestion control in Virtual Circuit subnets."
+    },
+    {
+      "unit_number": 4,
+      "title": "IPv4 Addressing: Datagram forwarding in IP4, Subnetting, CIDR Notation. Address Translation",
+      "hours": null,
+      "topics": [
+        "(ARP), Host Configuration (DHCP), Error Reporting (ICMP), Introduction to IPv6"
+      ],
+      "raw_text": "(ARP), Host Configuration (DHCP), Error Reporting (ICMP), Introduction to IPv6."
+    },
+    {
+      "unit_number": 5,
+      "title": "Transport and Application layers: Services, Addressing, Establishing and releasing a connection",
+      "hours": null,
+      "topics": [
+        "Flow control/buffering, Multiplexing and Crash recovery",
+        "Congestion control and Quality of Service",
+        "Introduction to UDP and TCP",
+        "Application Layer: Domain Name Space (DNS)",
+        "MAIL server",
+        "File Transfer Protocol (FTP) PROGRAM"
+      ],
+      "raw_text": "Flow control/buffering, Multiplexing and Crash recovery. Congestion control and Quality of Service. Introduction to UDP and TCP. Application Layer: Domain Name Space (DNS), MAIL server, File Transfer Protocol (FTP) PROGRAM SCHEME & SYLLABUS B. TECH. (INFORMATION TECHNOLOGY) 2023-27 (NEP)"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

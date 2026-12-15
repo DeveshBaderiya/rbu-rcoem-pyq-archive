@@ -1,0 +1,95 @@
+{
+  "course_slug": "deep-learning-professional-core",
+  "course_code": "26ES03TP0603",
+  "course_name": "Deep Learning Professional Core",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Deep Learning and Neural Networks",
+      "hours": null,
+      "topics": [
+        "Machine Learning vs Deep Learning",
+        "biological neuron vs artificial neuron",
+        "perceptron model",
+        "multilayer perceptron (MLP)",
+        "activation functions (sigmoid, ReLU, tanh)",
+        "loss functions",
+        "gradient descent and variants",
+        "forward propagation",
+        "backpropagation algorithm",
+        "challenges in training deep networks (vanishing gradient, overfitting)",
+        "introduction to TensorFlow and Keras"
+      ],
+      "raw_text": "09 Hrs. Machine Learning vs Deep Learning, biological neuron vs artificial neuron, perceptron model, multilayer perceptron (MLP), activation functions (sigmoid, ReLU, tanh), loss functions, gradient descent and variants, forward propagation, backpropagation algorithm, challenges in training deep networks (vanishing gradient, overfitting), introduction to TensorFlow and Keras."
+    },
+    {
+      "unit_number": 2,
+      "title": "Deep Feedforward Networks and Optimization Techniques",
+      "hours": null,
+      "topics": [
+        "Deep feedforward networks",
+        "weight initialization techniques",
+        "regularization (L1, L2, dropout)",
+        "batch normalization",
+        "optimization algorithms (SGD, Adam, RMSProp)",
+        "hyperparameter tuning",
+        "model evaluation metrics"
+      ],
+      "raw_text": "09 Hrs. Deep feedforward networks, weight initialization techniques, regularization (L1, L2, dropout), batch normalization, optimization algorithms (SGD, Adam, RMSProp), hyperparameter tuning, model evaluation metrics."
+    },
+    {
+      "unit_number": 3,
+      "title": "Convolutional Neural Networks (CNNs)",
+      "hours": null,
+      "topics": [
+        "Introduction to CNN",
+        "convolution operation",
+        "pooling layers",
+        "padding and stride",
+        "feature maps",
+        "CNN architectures",
+        "transfer learning",
+        "image classification",
+        "object detection basics",
+        "applications in computer vision"
+      ],
+      "raw_text": "9 Hrs. Introduction to CNN, convolution operation, pooling layers, padding and stride, feature maps, CNN architectures, transfer learning, image classification, object detection basics, applications in computer vision"
+    },
+    {
+      "unit_number": 4,
+      "title": "Recurrent Neural Networks (RNNs) and Sequence Models",
+      "hours": null,
+      "topics": [
+        "Sequence data and time series",
+        "recurrent neural networks",
+        "vanishing gradient problem in RNN",
+        "Long Short- Term Memory (LSTM)",
+        "Gated Recurrent Units (GRU)",
+        "bidirectional RNN",
+        "sequence-to-sequence models"
+      ],
+      "raw_text": "9 Hrs. Sequence data and time series, recurrent neural networks, vanishing gradient problem in RNN, Long Short- Term Memory (LSTM), Gated Recurrent Units (GRU), bidirectional RNN, sequence-to-sequence models."
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced Deep Learning and Applications",
+      "hours": null,
+      "topics": [
+        "Autoencoders",
+        "Generative models (GANs)",
+        "transformers basics",
+        "deep learning for reinforcement learning",
+        "model deployment basics"
+      ],
+      "raw_text": "9 Hrs. Autoencoders, Generative models (GANs), transformers basics, deep learning for reinforcement learning, model deployment basics."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

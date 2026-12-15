@@ -1,0 +1,94 @@
+{
+  "course_slug": "data-science-essentials",
+  "course_code": "CDTH3100",
+  "course_name": "Data Science Essentials",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Data Science",
+      "hours": null,
+      "topics": [
+        "Definition and overview of Data Science",
+        "Data Science workflow and processes",
+        "Applications of Data Science across various domains",
+        "Understanding different data types and sources",
+        "Ethics, privacy, and responsible data handling",
+        "Case studies and real-world examples of data science applications",
+        "Understanding the data science project lifecycle",
+        "Project ideation, planning, and management"
+      ],
+      "raw_text": "Definition and overview of Data Science; Data Science workflow and processes; Applications of Data Science across various domains; Understanding different data types and sources; Ethics, privacy, and responsible data handling; Case studies and real-world examples of data science applications; Understanding the data science project lifecycle; Project ideation, planning, and management"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Analysis with Excel",
+      "hours": null,
+      "topics": [
+        "Excel basics: workbooks, worksheets, formulas, and data formatting",
+        "Data cleaning and transformation techniques in Excel",
+        "Pivot tables for data summarization and analysis",
+        "Creating effective charts and graphs for data visualization",
+        "Statistical functions in Excel (e.g., AVERAGE, STDEV, CORREL)",
+        "Introduction to Excel VBA and macros for automation"
+      ],
+      "raw_text": "Excel basics: workbooks, worksheets, formulas, and data formatting; Data cleaning and transformation techniques in Excel; Pivot tables for data summarization and analysis; Creating effective charts and graphs for data visualization; Statistical functions in Excel (e.g., AVERAGE, STDEV, CORREL); Introduction to Excel VBA and macros for automation"
+    },
+    {
+      "unit_number": 3,
+      "title": "Advanced Data analysis with Excel",
+      "hours": null,
+      "topics": [
+        "What-if analysis: Goal Seek & Scenarios, Introduction to Solver / optimization",
+        "Advanced formulas: nested and array functions",
+        "Advanced charts: scatter",
+        "histograms",
+        "map charts",
+        "Sparklines & trendlines",
+        "Dynamic dashboards with slicers & timelines",
+        "Power View / Pivot Charts in dashboards",
+        "Interactive controls : dropdowns",
+        "sliders",
+        "Geospatial visuals: map charts Dashboard planning & layout principles",
+        "Report templating & presentation-ready formatting",
+        "Exporting dashboards & sharing best practices"
+      ],
+      "raw_text": "What-if analysis: Goal Seek & Scenarios, Introduction to Solver / optimization; Advanced formulas: nested and array functions; Advanced charts: scatter, histograms, map charts, Sparklines & trendlines, Dynamic dashboards with slicers & timelines, Power View / Pivot Charts in dashboards, Interactive controls : dropdowns, sliders, Geospatial visuals: map charts Dashboard planning & layout principles, Report templating & presentation-ready formatting, Exporting dashboards & sharing best practices"
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Pre-processing and Exploratory Analysis",
+      "hours": null,
+      "topics": [
+        "Important Python libraries",
+        "Data cleaning and formatting techniques",
+        "Handling missing data and outliers",
+        "Feature engineering and selection",
+        "Descriptive statistics and summary measures",
+        "Correlation analysis and identifying relationships",
+        "Exploratory data analysis (EDA) techniques and best practices"
+      ],
+      "raw_text": "Important Python libraries; Data cleaning and formatting techniques; Handling missing data and outliers; Feature engineering and selection; Descriptive statistics and summary measures; Correlation analysis and identifying relationships; Exploratory data analysis (EDA) techniques and best practices"
+    },
+    {
+      "unit_number": 5,
+      "title": "Dash",
+      "hours": null,
+      "topics": [
+        "Dash fundamentals",
+        "Callbacks and interactivity",
+        "Graphing and Visualization with Plotly",
+        "Web based dashboards",
+        "Real world applications and best practices"
+      ],
+      "raw_text": "Dash fundamentals; Callbacks and interactivity; Graphing and Visualization with Plotly; Web based dashboards; Real world applications and best practices."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

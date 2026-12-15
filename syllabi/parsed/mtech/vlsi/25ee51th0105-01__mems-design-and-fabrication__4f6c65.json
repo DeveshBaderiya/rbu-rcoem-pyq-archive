@@ -1,0 +1,67 @@
+{
+  "course_slug": "mems-design-and-fabrication",
+  "course_code": "25EE51TH0105-01",
+  "course_name": "MEMS Design and Fabrication",
+  "source_file": "Scheme-M.-Tech.-VLSI-RBU-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Micro-fabrication and Micromachining",
+      "hours": null,
+      "topics": [
+        "Micro-fabrication and Micromachining: Integrated Circuit Processes",
+        "Bulk Micromachining: Isotropic Etching and Anisotropic Etching",
+        "Wafer Bonding",
+        "High Aspect-Ratio Processes"
+      ],
+      "raw_text": "Micro-fabrication and Micromachining: Integrated Circuit Processes, Bulk Micromachining: Isotropic Etching and Anisotropic Etching, Wafer Bonding, High Aspect-Ratio Processes"
+    },
+    {
+      "unit_number": 2,
+      "title": "(LIGA)",
+      "hours": null,
+      "topics": [
+        "Physical Micro-sensors: Classification of physical sensors",
+        "Integrated",
+        "Intelligent",
+        "or Smart sensors",
+        "Sensor Principles and Examples : Thermal sensors",
+        "Electrical Sensors",
+        "Mechanical Sensors",
+        "Chemical and Biosensors Micro-actuators : Electromagnetic and Thermal micro-actuation",
+        "Mechanical design of micro- actuators",
+        "Micro-actuator examples",
+        "micro-valves",
+        "micro-pumps",
+        "micro-motors-Micro-actuator systems : Success Stories",
+        "Ink-Jet printer heads",
+        "Micro-mirror TV Projector Surface Micromachining: One or two sacrificial layer processes",
+        "Surface micromachining requirements",
+        "Polysilicon surface micromachining",
+        "Other compatible materials",
+        "Silicon Dioxide",
+        "Silicon Nitride",
+        "Piezoelectric materials",
+        "Surface Micromachined Systems: Success Stories",
+        "Micromotors",
+        "Gear trains",
+        "Mechanisms Application Areas: All-mechanical miniature devices",
+        "3-D electromagnetic actuators and sensors",
+        "RF/Electronics devices",
+        "Optical/Photonic devices",
+        "Medical devices e.g",
+        "DNA-chip, micro-arrays",
+        "MEMS for RF Applications: Need for RF MEMS components in communications",
+        "space and defense applications"
+      ],
+      "raw_text": "Physical Micro-sensors: Classification of physical sensors, Integrated, Intelligent, or Smart sensors, Sensor Principles and Examples : Thermal sensors, Electrical Sensors, Mechanical Sensors, Chemical and Biosensors Micro-actuators : Electromagnetic and Thermal micro-actuation, Mechanical design of micro- actuators, Micro-actuator examples, micro-valves, micro-pumps, micro-motors-Micro-actuator systems : Success Stories, Ink-Jet printer heads, Micro-mirror TV Projector Surface Micromachining: One or two sacrificial layer processes, Surface micromachining requirements, Polysilicon surface micromachining, Other compatible materials, Silicon Dioxide, Silicon Nitride, Piezoelectric materials, Surface Micromachined Systems: Success Stories, Micromotors, Gear trains, Mechanisms Application Areas: All-mechanical miniature devices, 3-D electromagnetic actuators and sensors, RF/Electronics devices, Optical/Photonic devices, Medical devices e.g. DNA-chip, micro-arrays. MEMS for RF Applications: Need for RF MEMS components in communications, space and defense applications."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "VLSI Design",
+  "dept_slug": "vlsi"
+}

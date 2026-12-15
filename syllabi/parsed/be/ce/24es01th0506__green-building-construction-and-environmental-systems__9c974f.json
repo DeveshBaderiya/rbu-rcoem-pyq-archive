@@ -1,0 +1,67 @@
+{
+  "course_slug": "green-building-construction-and-environmental-systems",
+  "course_code": "24ES01TH0506",
+  "course_name": "Green Building Construction and Environmental Systems",
+  "source_file": "Civil_Track_Civil-Engineering-for-Sustainable-Development-1.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Solar energy fundamentals & practices in building design- solar astronomical relations and",
+      "hours": null,
+      "topics": [
+        "radiation physics and measurements",
+        "Elements of design of energy efficient building",
+        "Climate responsive process of design",
+        "Sun Path Diagram"
+      ],
+      "raw_text": "radiation physics and measurements. Elements of design of energy efficient building, Climate responsive process of design, Climate responsive process of design. Sun Path Diagram"
+    },
+    {
+      "unit_number": 2,
+      "title": "( HVAC)",
+      "hours": null,
+      "topics": [
+        "Heating and ventilation design: Human thermal comfort",
+        "climatological factors",
+        "material specifications and heat transfer principles Heat loss from buildings",
+        "design of insulators",
+        "Thermal performance evaluation for energy efficient materials",
+        "Advances in construction components pertaining to thermal comfort in building",
+        "Various wall treatments to the existing structures",
+        "Passive cooling features"
+      ],
+      "raw_text": "Heating and ventilation design: Human thermal comfort, climatological factors, material specifications and heat transfer principles Heat loss from buildings, design of insulators. Thermal performance evaluation for energy efficient materials. Advances in construction components pertaining to thermal comfort in building. Various wall treatments to the existing structures. Passive cooling features."
+    },
+    {
+      "unit_number": 3,
+      "title": "Energy efficient lighting system design: Basic terminologies and standards, Day lighting and",
+      "hours": null,
+      "topics": [
+        "artificial lighting design, auditing",
+        "Design of artificial ventilation system",
+        "Natural lightening systems types"
+      ],
+      "raw_text": "artificial lighting design, auditing. Design of artificial ventilation system. Natural lightening systems types."
+    },
+    {
+      "unit_number": 4,
+      "title": "Renewable energy sources: Solar and wind. Simple design calculations. Advances in",
+      "hours": null,
+      "topics": [
+        "computational energy conservation- implementation of computer energy simulation programs into building designs. e.g",
+        "TRNSYS, Design Builder etc. 195 Building Code Norms of Energy Conservation Building code",
+        "Introduction to Green Rating Systems",
+        "Its factors",
+        "Any Case study for green certified building"
+      ],
+      "raw_text": "computational energy conservation- implementation of computer energy simulation programs into building designs. e.g. TRNSYS, Design Builder etc. 195 Building Code Norms of Energy Conservation Building code. Introduction to Green Rating Systems. Its factors. Any Case study for green certified building."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250705,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

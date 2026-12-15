@@ -1,0 +1,44 @@
+{
+  "course_slug": "software-laboratory-ii",
+  "course_code": "24CS01PR0404",
+  "course_name": "Software Laboratory \u2013 II",
+  "source_file": "RBU-CSE-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Layout Manager",
+      "hours": null,
+      "topics": [
+        "Layout Manager: Linear, Relative, Table, Frame, Constraint Layout",
+        "UI Widgets: Basic Views, Picker Views, List Views",
+        "Activity, Intent: Implicit and Explicit"
+      ],
+      "raw_text": "\u2022 Layout Manager: Linear, Relative, Table, Frame, Constraint Layout \u2022 UI Widgets: Basic Views, Picker Views, List Views \u2022 Activity, Intent: Implicit and Explicit \u2022"
+    },
+    {
+      "unit_number": 2,
+      "title": "Android Notification and Dialog",
+      "hours": null,
+      "topics": [
+        "Data Storage: Shared Preference, Internal Storage and External Storage"
+      ],
+      "raw_text": "\u2022 Data Storage: Shared Preference, Internal Storage and External Storage \u2022"
+    },
+    {
+      "unit_number": 3,
+      "title": "SQLite and NoSQL",
+      "hours": null,
+      "topics": [
+        "Services and Location Based Services"
+      ],
+      "raw_text": "\u2022 Services and Location Based Services"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250617,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

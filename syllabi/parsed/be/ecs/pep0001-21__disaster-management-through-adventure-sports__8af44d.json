@@ -1,0 +1,30 @@
+{
+  "course_slug": "disaster-management-through-adventure-sports",
+  "course_code": "PEP0001-21",
+  "course_name": "Disaster Management Through Adventure Sports",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic adventure 2",
+      "hours": null,
+      "topics": [
+        "Basic adventure 2",
+        "First Aid 3",
+        "Various types of knots 4",
+        "Shelter making 5",
+        "Disaster management 6",
+        "Team building and goal setting 7",
+        "Realization of fear, risk and their roles and analyzing safety management plan"
+      ],
+      "raw_text": "1. Basic adventure 2. First Aid 3. Various types of knots 4. Shelter making 5. Disaster management 6. Team building and goal setting 7. Realization of fear, risk and their roles and analyzing safety management plan"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

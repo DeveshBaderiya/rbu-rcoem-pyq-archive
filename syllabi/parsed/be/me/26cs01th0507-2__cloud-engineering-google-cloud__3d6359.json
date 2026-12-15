@@ -1,0 +1,72 @@
+{
+  "course_slug": "cloud-engineering-google-cloud",
+  "course_code": "26CS01TH0507-2",
+  "course_name": "Cloud Engineering + Google Cloud",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "FUNDAMENTALS OF CLOUD ENGINEERING",
+      "hours": null,
+      "topics": [
+        "Basic concept of the role of a cloud engineer",
+        "overview of GCP compute options: Compute Engine",
+        "App Engine",
+        "Kubernetes Engine and Cloud Run"
+      ],
+      "raw_text": "Basic concept of the role of a cloud engineer, overview of GCP compute options: Compute Engine, App Engine, Kubernetes Engine and Cloud Run."
+    },
+    {
+      "unit_number": 2,
+      "title": "STORAGE AND NETWORKING ON GCP",
+      "hours": null,
+      "topics": [
+        "Overview of GCP storage options",
+        "basic concept of the virtual private cloud (VPC)",
+        "overview of networking components on GCP"
+      ],
+      "raw_text": "Overview of GCP storage options, basic concept of the virtual private cloud (VPC), overview of networking components on GCP."
+    },
+    {
+      "unit_number": 3,
+      "title": "APPLICATION DEPLOYMENT AND MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "Basic concept of deploying applications on GCP",
+        "overview of containerization using Docker and Kubernetes Engine",
+        "basic concept of application monitoring and logging"
+      ],
+      "raw_text": "Basic concept of deploying applications on GCP, overview of containerization using Docker and Kubernetes Engine, basic concept of application monitoring and logging."
+    },
+    {
+      "unit_number": 4,
+      "title": "INFRASTRUCTURE AS CODE AND AUTOMATION",
+      "hours": null,
+      "topics": [
+        "Basic concept of infrastructure as code",
+        "overview of Terraform/Deployment Manager",
+        "basic concept of automation and CI/CD on GCP"
+      ],
+      "raw_text": "Basic concept of infrastructure as code, overview of Terraform/Deployment Manager, basic concept of automation and CI/CD on GCP."
+    },
+    {
+      "unit_number": 5,
+      "title": "PREPARATION FOR CLOUD ENGINEER CERTIFICATION",
+      "hours": null,
+      "topics": [
+        "Overview of the Google Cloud Engineer certification domains",
+        "basic concept of hands-on GCP engineering Teaching and Evaluation Scheme Session: 2026-27 235 of 257 tasks",
+        "case studies of cloud infrastructure projects",
+        "overview of certification preparation guidance"
+      ],
+      "raw_text": "Overview of the Google Cloud Engineer certification domains, basic concept of hands-on GCP engineering Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 235 of 257 tasks, case studies of cloud infrastructure projects, overview of certification preparation guidance."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

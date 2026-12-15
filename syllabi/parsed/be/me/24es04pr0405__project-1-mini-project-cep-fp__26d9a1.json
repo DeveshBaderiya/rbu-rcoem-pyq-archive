@@ -1,0 +1,28 @@
+{
+  "course_slug": "project-1-mini-project-cep-fp",
+  "course_code": "24ES04PR0405",
+  "course_name": "Project-1(Mini Project) CEP/FP",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Idea Generation and Selection \u2013 Brainstorming, identifying real-world ",
+      "hours": null,
+      "topics": [
+        "Idea Generation and Selection \u2013 Brainstorming, identifying real-world micro-problems. 2",
+        "Design Phase \u2013 2D/3D CAD modeling or concept sketches. 3",
+        "Material Selection & Basic Fabrication \u2013 Use of locally available/low-cost materials. 4",
+        "Testing/Validation \u2013 Performance check under basic parameters. 5",
+        "Presentation & Reporting \u2013 Technical writing and oral communication"
+      ],
+      "raw_text": "1. Idea Generation and Selection \u2013 Brainstorming, identifying real-world micro-problems. 2. Design Phase \u2013 2D/3D CAD modeling or concept sketches. 3. Material Selection & Basic Fabrication \u2013 Use of locally available/low-cost materials. 4. Testing/Validation \u2013 Performance check under basic parameters. 5. Presentation & Reporting \u2013 Technical writing and oral communication."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,92 @@
+{
+  "course_slug": "artificial-intelligence-for-robotics-pe-iii",
+  "course_code": "24CS03TH0604-3",
+  "course_name": "Artificial Intelligence for Robotics (PE-III)",
+  "source_file": "RBU-CSE-AIML-2024-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Robotics: Introduction to robotics: classification and applications",
+      "hours": null,
+      "topics": [
+        "Components of robots: sensors",
+        "actuators",
+        "controllers",
+        "Data flow in robotics systems",
+        "Coordinate frames and transformations",
+        "Forward and inverse kinematics",
+        "Degree of Freedom (DOF)",
+        "Basics of robot dynamics",
+        "Types of mobile robots (holonomic and non-holonomic)"
+      ],
+      "raw_text": "Components of robots: sensors, actuators, controllers, Data flow in robotics systems, Coordinate frames and transformations, Forward and inverse kinematics, Degree of Freedom (DOF), Basics of robot dynamics, Types of mobile robots (holonomic and non-holonomic)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Artificial Intelligence for Robotics: Intelligent agents and environments, State-space",
+      "hours": null,
+      "topics": [
+        "representation",
+        "Search algorithms for robotics",
+        "logic-based knowledge representation",
+        "Planning in robotics",
+        "Introduction to probabilistic robotics",
+        "finite state machines (FSM) for behavior-based control"
+      ],
+      "raw_text": "representation, Search algorithms for robotics, logic-based knowledge representation, Planning in robotics, Introduction to probabilistic robotics, finite state machines (FSM) for behavior-based control."
+    },
+    {
+      "unit_number": 3,
+      "title": "Perception and Computer Vision: Sensors for robotic perception (Ultrasonic, IR",
+      "hours": null,
+      "topics": [
+        "Camera, LiDAR",
+        "Image formation basics",
+        "Feature detection and matching",
+        "Object recognition and tracking",
+        "Introduction to basic localization concepts",
+        "Odometry",
+        "GPS vs indoor localization",
+        "SLAM (Simultaneous Localization and Mapping)",
+        "Sensor fusion concepts"
+      ],
+      "raw_text": "Camera, LiDAR), Image formation basics, Feature detection and matching, Object recognition and tracking, Introduction to basic localization concepts, Odometry, GPS vs indoor localization, SLAM (Simultaneous Localization and Mapping), Sensor fusion concepts."
+    },
+    {
+      "unit_number": 4,
+      "title": "Machine Learning, Motion Planning and control: Machine learning in robotics",
+      "hours": null,
+      "topics": [
+        "supervised and unsupervised learning",
+        "Reinforcement learning (MDP, Q-learning)",
+        "TinyML for embedded robotics",
+        "Path planning algorithms (Dijkstra, A*)",
+        "Motion planning and trajectory generation",
+        "Introduction to Open-loop and closed-loop control",
+        "PID control and feedback systems",
+        "PID tuning basics"
+      ],
+      "raw_text": "supervised and unsupervised learning, Reinforcement learning (MDP, Q-learning), TinyML for embedded robotics, Path planning algorithms (Dijkstra, A*), Motion planning and trajectory generation, Introduction to Open-loop and closed-loop control, PID control and feedback systems, PID tuning basics."
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced Robotics Applications: Autonomous robots (self-driving systems, drones)",
+      "hours": null,
+      "topics": [
+        "Human-Robot Interaction (HRI)",
+        "Multi-robot systems and swarm robotics",
+        "Robot Operating System (ROS) basic concepts (nodes, topics, communication)",
+        "Ethical and safety issues in robotics",
+        "Case studies of industrial and service robots"
+      ],
+      "raw_text": "Human-Robot Interaction (HRI), Multi-robot systems and swarm robotics, Robot Operating System (ROS) basic concepts (nodes, topics, communication), Ethical and safety issues in robotics, Case studies of industrial and service robots."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260507,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

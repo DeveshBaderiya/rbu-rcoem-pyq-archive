@@ -1,0 +1,47 @@
+{
+  "course_slug": "fundamentalsofindianclassicaldance-kathak",
+  "course_code": "24HS02PR0105-02",
+  "course_name": "FundamentalsofIndianClassicalDance:Kathak",
+  "source_file": "RBU-Civil-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical",
+      "hours": null,
+      "topics": [
+        "1:OrientationinKathak.Correctpostureofkathak,BasicMovementsandexerciseStepping,Chakkaro f5count(Bhramari)",
+        "Practical-2:practicesessionsofpractical1 Practical -3: Hastaks",
+        "Hastaks and Steppings",
+        "Reciting asamyukta Mudra shloka,Hastakandsteppings Practical-4:practicesessionsofpractical3 Practical-5:TodasandAsamyuktahastamudrashlok,VandanaofShlok",
+        "2TodasandVandana,GhanteKiTihai",
+        "Practical -6:practicesessionsofpractical5"
+      ],
+      "raw_text": "1:OrientationinKathak.Correctpostureofkathak,BasicMovementsandexerciseStepping,Chakkaro f5count(Bhramari), Practical-2:practicesessionsofpractical1 Practical -3: Hastaks, Hastaks and Steppings, Reciting asamyukta Mudra shloka,Hastakandsteppings Practical-4:practicesessionsofpractical3 Practical-5:TodasandAsamyuktahastamudrashlok,VandanaofShlok, 2TodasandVandana,GhanteKiTihai, Practical -6:practicesessionsofpractical5"
+    },
+    {
+      "unit_number": 2,
+      "title": "Practical",
+      "hours": null,
+      "topics": [
+        "7:21ChakkardarTodaandGinntiKiTihai,2Todasand1ChakkardarToda,practicesessions Practical-8:Finalperformances"
+      ],
+      "raw_text": "7:21ChakkardarTodaandGinntiKiTihai,2Todasand1ChakkardarToda,practicesessions Practical-8:Finalperformances."
+    },
+    {
+      "unit_number": 3,
+      "title": "Recommendedreading",
+      "hours": null,
+      "topics": [
+        "1.KathakVolume1A\"Theoretical&PracticalGuide\"(KathakDanceBook),MaramiMedh i&DebasishTalukdar,2022,AnshikaPublication(13September2022)"
+      ],
+      "raw_text": "1.KathakVolume1A\"Theoretical&PracticalGuide\"(KathakDanceBook),MaramiMedh i&DebasishTalukdar,2022,AnshikaPublication(13September2022)"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

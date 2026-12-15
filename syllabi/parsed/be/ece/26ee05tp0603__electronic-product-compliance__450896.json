@@ -1,0 +1,73 @@
+{
+  "course_slug": "electronic-product-compliance",
+  "course_code": "26EE05TP0603",
+  "course_name": "Electronic Product Compliance",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of New Product Development Cycle",
+      "hours": null,
+      "topics": [
+        "Overview of New Product Development Cycle Significance of Product Certification - Need for Pre-compliance Testing"
+      ],
+      "raw_text": "Overview of New Product Development Cycle Significance of Product Certification - Need for Pre-compliance Testing"
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Standards",
+      "hours": null,
+      "topics": [
+        "Introduction to Different Standards \u2013 IEC/IEEE/UL/MIL Switching Surges & Harmonics - Source of Surges IEC 61000-4-2",
+        "IEC 61000-4-4 and IEC 61000-4-5 Standards on ESD",
+        "Electric Fast Transients (EFT) Surge - Protection Techniques Against Surge",
+        "EFT & ESD Characteristics of Metal Oxide Varistors (MOV) - Selection of MOVs Instruments used for Conducting Surge",
+        "EFT & ESD Test Source of Harmonics \u2013 Types of Non-Linear loads IEC 61000-3-2 Standard on Harmonics"
+      ],
+      "raw_text": "Introduction to Different Standards \u2013 IEC/IEEE/UL/MIL Switching Surges & Harmonics - Source of Surges IEC 61000-4-2, IEC 61000-4-4 and IEC 61000-4-5 Standards on ESD, Electric Fast Transients (EFT) Surge - Protection Techniques Against Surge, EFT & ESD Characteristics of Metal Oxide Varistors (MOV) - Selection of MOVs Instruments used for Conducting Surge, EFT & ESD Test Source of Harmonics \u2013 Types of Non-Linear loads IEC 61000-3-2 Standard on Harmonics"
+    },
+    {
+      "unit_number": 3,
+      "title": "Significance of Product Compliance",
+      "hours": null,
+      "topics": [
+        "Harmonic Compliance Techniques - Passive and Active Power Filters - Concept of Power Factor Correction (PFC) Rectifiers Instruments for Harmonic Measurement - True RMS meters \u2013 Power Quality (PQ) Analyzer"
+      ],
+      "raw_text": "Harmonic Compliance Techniques - Passive and Active Power Filters - Concept of Power Factor Correction (PFC) Rectifiers Instruments for Harmonic Measurement - True RMS meters \u2013 Power Quality (PQ) Analyzer"
+    },
+    {
+      "unit_number": 4,
+      "title": "EMI & EMC Standards and Compliance",
+      "hours": null,
+      "topics": [
+        "136 Electro Magnetic Interference (EMI) & Electro Magnetic Compatibility (EMC) Concepts of EMI \u2013 Emissions & Susceptibility"
+      ],
+      "raw_text": "Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 136 Electro Magnetic Interference (EMI) & Electro Magnetic Compatibility (EMC) Concepts of EMI \u2013 Emissions & Susceptibility"
+    },
+    {
+      "unit_number": 5,
+      "title": "Compliance Test Procedure",
+      "hours": null,
+      "topics": [
+        "Electromagnetic Field (EMF) Source & Coupling Paths \u2013 Types of Noise Coupling Paths EMI Shielding Techniques \u2013 PCB Level Shielding \u2013 Grounding Concepts \u2013 Radiated Emission (RE) \u2013 Conducted Emission (CE) - Conducted Immunity (CI) - Radiated Immunity (RI)"
+      ],
+      "raw_text": "Electromagnetic Field (EMF) Source & Coupling Paths \u2013 Types of Noise Coupling Paths EMI Shielding Techniques \u2013 PCB Level Shielding \u2013 Grounding Concepts \u2013 Radiated Emission (RE) \u2013 Conducted Emission (CE) - Conducted Immunity (CI) - Radiated Immunity (RI)"
+    },
+    {
+      "unit_number": 6,
+      "title": "Design for EMI/EMC Compliance",
+      "hours": null,
+      "topics": [
+        "IEC 61000-6 Series Standards on EMC Test procedures for EMC \u2013Transverse Electromagnetic (TEM) cell \u2013 Anechoic Chamber Introduction to Network Analyzer and Spectrum Analyzer 137 List of Experiment: Electronic Product Compliance Sr No Experiment"
+      ],
+      "raw_text": "IEC 61000-6 Series Standards on EMC Test procedures for EMC \u2013Transverse Electromagnetic (TEM) cell \u2013 Anechoic Chamber Introduction to Network Analyzer and Spectrum Analyzer Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 137 List of Experiment: Electronic Product Compliance Sr No Experiment"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

@@ -1,0 +1,93 @@
+{
+  "course_slug": "mining-massive-datasets",
+  "course_code": "CDT8001-1",
+  "course_name": "Mining Massive Datasets",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Similarity Search",
+      "hours": null,
+      "topics": [
+        "Introduction to similarity measures",
+        "Jaccard similarity (sets, documents)",
+        "Shingling of Documents- k- Shingles",
+        "Choosing the Shingle Size",
+        "Hashing Shingles",
+        "Shingles Built from Words",
+        "Min Hashing technique",
+        "Locality Sensitive hashing and Analysis of the Banding Technique",
+        "Distance Measures- Euclidean Distances",
+        "Jaccard Distance",
+        "Cosine Distance",
+        "Edit Distance",
+        "Hamming Distance",
+        "Locality- Sensitive Families for Jaccard Distance",
+        "Applications of Locality-Sensitive Hashing- An Entity- Resolution Example",
+        "Fingerprint Matching"
+      ],
+      "raw_text": "Introduction to similarity measures; Jaccard similarity (sets, documents); Shingling of Documents- k- Shingles, Choosing the Shingle Size, Hashing Shingles, Shingles Built from Words; Min Hashing technique; Locality Sensitive hashing and Analysis of the Banding Technique, Distance Measures- Euclidean Distances, Jaccard Distance, Cosine Distance, Edit Distance, Hamming Distance; Locality- Sensitive Families for Jaccard Distance; Applications of Locality-Sensitive Hashing- An Entity- Resolution Example, Fingerprint Matching."
+    },
+    {
+      "unit_number": 2,
+      "title": "Mining Data Streams",
+      "hours": null,
+      "topics": [
+        "Stream data model and challenges",
+        "Sampling techniques- Reservoir sampling",
+        "Bloom filters",
+        "Counting Distinct Elements in a Stream- Count-Distinct Problem",
+        "Flajolet-Martin Algorithm",
+        "Estimating Moments- Alon-Matias-Szegedy Algorithm for Second Moments",
+        "Sliding window models- Fixed window, Datar-Gionis-Indyk-Motwani Algorithm",
+        "Decaying Windows",
+        "Estimating frequencies in streams"
+      ],
+      "raw_text": "Stream data model and challenges; Sampling techniques- Reservoir sampling; Bloom filters; Counting Distinct Elements in a Stream- Count-Distinct Problem, Flajolet-Martin Algorithm; Estimating Moments- Alon-Matias-Szegedy Algorithm for Second Moments; Sliding window models- Fixed window, Datar-Gionis-Indyk-Motwani Algorithm; Decaying Windows; Estimating frequencies in streams."
+    },
+    {
+      "unit_number": 3,
+      "title": "Clustering at Scale",
+      "hours": null,
+      "topics": [
+        "Hierarchical Clustering in a Euclidean Space",
+        "Hierarchical Clustering in Non-Euclidean Spaces",
+        "CURE Algorithm",
+        "Representing Clusters in RGPF Algorithm",
+        "Stream-Clustering Algorithm",
+        "Unit \u2013 IV: Recommender Systems and Link Analysis Recommender Systems: long tail problem",
+        "content-based recommendations",
+        "Collaborative filtering Item based and user based",
+        "Matrix factorization",
+        "Link Analysis: Web as a graph",
+        "PageRank algorithm, Modified Rank with personalization, Weighted rank",
+        "HITS algorithm (Hub & Authority)"
+      ],
+      "raw_text": "Hierarchical Clustering in a Euclidean Space, Hierarchical Clustering in Non-Euclidean Spaces, CURE Algorithm, Representing Clusters in RGPF Algorithm, Stream-Clustering Algorithm. Unit \u2013 IV: Recommender Systems and Link Analysis Recommender Systems: long tail problem, content-based recommendations, Collaborative filtering Item based and user based, Matrix factorization. Link Analysis: Web as a graph; PageRank algorithm, Modified Rank with personalization, Weighted rank; HITS algorithm (Hub & Authority)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Social Network Graph Analysis",
+      "hours": null,
+      "topics": [
+        "Degree centrality",
+        "Closeness centrality",
+        "Betweenness centrality",
+        "Clustering of Social-Network Graphs",
+        "Girvan-Newman Algorithm",
+        "Betweenness to Find Communities",
+        "Partitioning of Graphs",
+        "Random Walkers on a Social Graph",
+        "Random Walks with Restart"
+      ],
+      "raw_text": "Degree centrality, Closeness centrality, Betweenness centrality, Clustering of Social-Network Graphs, Girvan-Newman Algorithm, Betweenness to Find Communities; Partitioning of Graphs; Random Walkers on a Social Graph; Random Walks with Restart"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

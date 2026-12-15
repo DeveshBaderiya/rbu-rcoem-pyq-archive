@@ -1,0 +1,86 @@
+{
+  "course_slug": "design-for-testability",
+  "course_code": "ECST6004-2",
+  "course_name": "Design for Testability",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Design for Testability for Combinational Circuits: Stuck at Faults",
+      "hours": 5,
+      "topics": [
+        "Design for Testability for Combinational Circuits: Stuck at Faults",
+        "Fault diagnosis by Path Sensitization Technique",
+        "Reed Muller\u2019s expansion technique",
+        "OR-AND-OR design",
+        "Automatic Synthesis of Testable Logic",
+        "Testable design of Multilevel Combinational Circuits"
+      ],
+      "raw_text": "Design for Testability for Combinational Circuits: Stuck at Faults, Fault diagnosis by Path Sensitization Technique, Reed Muller\u2019s expansion technique, OR-AND-OR design, Automatic Synthesis of Testable Logic, Testable design of Multilevel Combinational Circuits"
+    },
+    {
+      "unit_number": 2,
+      "title": "Design for Testability for Sequential Circuits: Controllability and ob",
+      "hours": 7,
+      "topics": [
+        "Design for Testability for Sequential Circuits: Controllability and observability",
+        "Ad-Hoc Design Rules for Improving Testability",
+        "Scan Path Technique for testable Sequential Circuit design",
+        "Level Sensitive Scan Design (LSSD)",
+        "Random Access Scan Technique",
+        "partial Scan",
+        "Boundary Scan"
+      ],
+      "raw_text": "Design for Testability for Sequential Circuits: Controllability and observability, Ad-Hoc Design Rules for Improving Testability, Scan Path Technique for testable Sequential Circuit design, Level Sensitive Scan Design (LSSD), Random Access Scan Technique, partial Scan, Boundary Scan."
+    },
+    {
+      "unit_number": 3,
+      "title": "Built-In Self-Test: Test Pattern generation for BIST",
+      "hours": 6,
+      "topics": [
+        "Built-In Self-Test: Test Pattern generation for BIST",
+        "Output Response Analysis",
+        "Circular BIST",
+        "Built-In logic Block observer",
+        "Self-Testing using an MISR and Parallel Shift register Sequence generator",
+        "LSSD On-Chip Self-Test"
+      ],
+      "raw_text": "Built-In Self-Test: Test Pattern generation for BIST, Output Response Analysis, Circular BIST, Built-In logic Block observer, Self-Testing using an MISR and Parallel Shift register Sequence generator, LSSD On-Chip Self-Test."
+    },
+    {
+      "unit_number": 4,
+      "title": "Testable Memory Design: RAM fault Models",
+      "hours": 6,
+      "topics": [
+        "Testable Memory Design: RAM fault Models",
+        "Test Algorithms for RAMs-Galloping 0\u2019s and 1\u2019s,Walking 0\u2019s and 1\u2019s",
+        "March Test",
+        "MATS Check Board Test",
+        "Detection of Pattern-Sensitive Faults",
+        "BIST Techniques for RAM Chips"
+      ],
+      "raw_text": "Testable Memory Design: RAM fault Models, Test Algorithms for RAMs-Galloping 0\u2019s and 1\u2019s,Walking 0\u2019s and 1\u2019s, March Test, MATS Check Board Test, Detection of Pattern-Sensitive Faults, BIST Techniques for RAM Chips."
+    },
+    {
+      "unit_number": 5,
+      "title": "Self - Checking Circuits: Basic concepts of Self checking circuits",
+      "hours": 5,
+      "topics": [
+        "Self - Checking Circuits: Basic concepts of Self checking circuits",
+        "Design of Totally Self Checking checker- Self Checking using m/n codes",
+        "Equality Checkers",
+        "Berger code",
+        "Self-Checking Combinational Circuits",
+        "Self -Checking Sequential Circuit"
+      ],
+      "raw_text": "Self - Checking Circuits: Basic concepts of Self checking circuits, Design of Totally Self Checking checker- Self Checking using m/n codes, Equality Checkers, Berger code, Self-Checking Combinational Circuits, Self -Checking Sequential Circuit."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

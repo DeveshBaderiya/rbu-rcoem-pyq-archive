@@ -1,0 +1,87 @@
+{
+  "course_slug": "robotic-vision-system",
+  "course_code": "26ES03TP0602",
+  "course_name": "Robotic Vision System",
+  "source_file": "RAI_-2025-26_Schemes-and-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO ROBOTIC VISION",
+      "hours": null,
+      "topics": [
+        "Introduction to robot vision and applications",
+        "Components of vision system (camera, sensors, optics)",
+        "Image formation and acquisition",
+        "Digital image representation (pixels, resolution, color models)"
+      ],
+      "raw_text": "09 Hrs. Introduction to robot vision and applications, Components of vision system (camera, sensors, optics), Image formation and acquisition, Digital image representation (pixels, resolution, color models)"
+    },
+    {
+      "unit_number": 2,
+      "title": "IMAGE PROCESSING FUNDAMENTALS",
+      "hours": null,
+      "topics": [
+        "Image histograms and intensity distribution",
+        "Histogram contrast enhancing",
+        "Histogram scaling shifting and equalization",
+        "Image filtering (smoothing, sharpening)",
+        "Histogram specification"
+      ],
+      "raw_text": "09 Hrs. Image histograms and intensity distribution, Histogram contrast enhancing, Histogram scaling shifting and equalization , Image filtering (smoothing, sharpening), Histogram specification"
+    },
+    {
+      "unit_number": 3,
+      "title": "GEOMETRIC TRANSFORMATION AND MAPPING",
+      "hours": null,
+      "topics": [
+        "Coordinate systems and homogeneous coordinates",
+        "Translation",
+        "rotation",
+        "scaling",
+        "Affine transformation (properties and applications)",
+        "Homography and perspective transformation",
+        "Direct Linear Transformation (DLT)"
+      ],
+      "raw_text": "09 Hrs. Coordinate systems and homogeneous coordinates, Translation, rotation, scaling, Affine transformation (properties and applications), Homography and perspective transformation, Direct Linear Transformation (DLT)"
+    },
+    {
+      "unit_number": 4,
+      "title": "CAMERA MODELS AND 3D VISION",
+      "hours": null,
+      "topics": [
+        "Pinhole camera model",
+        "Camera projection equation",
+        "Intrinsic and extrinsic parameters",
+        "Camera calibration techniques",
+        "3D to 2D mapping and reconstruction basics"
+      ],
+      "raw_text": "9 Hrs. Pinhole camera model, Camera projection equation, Intrinsic and extrinsic parameters, Camera calibration techniques, 3D to 2D mapping and reconstruction basics"
+    },
+    {
+      "unit_number": 5,
+      "title": "VISION-BASED CONTROL AND APPLICATIONS",
+      "hours": null,
+      "topics": [
+        "Visual servoing",
+        "SLAM overview",
+        "object tracking",
+        "vision-guided pick and place",
+        "ROS integration",
+        "real- world case studies",
+        "Visual SLAM",
+        "EKF SLAM",
+        "2-D LiDAR SLAM",
+        "Factor Graph (Multi-Sensor SLAM Framework)",
+        "Pose Graphs"
+      ],
+      "raw_text": "9 Hrs. Visual servoing, SLAM overview, object tracking, vision-guided pick and place, ROS integration, real- world case studies, Visual SLAM, EKF SLAM, 2-D LiDAR SLAM, Factor Graph (Multi-Sensor SLAM Framework), Pose Graphs"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

@@ -1,0 +1,96 @@
+{
+  "course_slug": "data-privacy-and-security",
+  "course_code": "25CS60TP1476-3",
+  "course_name": "Data Privacy and Security",
+  "source_file": "MCAAIML-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Data Privacy",
+      "hours": null,
+      "topics": [
+        "Definition and scope of data privacy",
+        "Historical evolution of data privacy",
+        "Importance of data privacy in the digital era",
+        "Types of data: personal",
+        "sensitive",
+        "and non-personal data",
+        "Personally Identifiable Information (PII)",
+        "Privacy risks in modern information systems"
+      ],
+      "raw_text": "Definition and scope of data privacy, Historical evolution of data privacy, Importance of data privacy in the digital era, Types of data: personal, sensitive, and non-personal data, Personally Identifiable Information (PII), Privacy risks in modern information systems."
+    },
+    {
+      "unit_number": 2,
+      "title": "Privacy Laws, Regulations, and Compliance",
+      "hours": null,
+      "topics": [
+        "Overview of data protection laws",
+        "General Data Protection Regulation (GDPR)",
+        "Indian data protection framework (IT Act, DPDP Act)",
+        "International regulations (HIPAA, CCPA)",
+        "Data subject rights",
+        "Organizational responsibilities",
+        "Compliance challenges and penalties"
+      ],
+      "raw_text": "Overview of data protection laws, General Data Protection Regulation (GDPR), Indian data protection framework (IT Act, DPDP Act), International regulations (HIPAA, CCPA), Data subject rights, Organizational responsibilities, Compliance challenges and penalties."
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Privacy Attacks and Data Protection Techniques",
+      "hours": null,
+      "topics": [
+        "Types of data privacy attacks and data breaches",
+        "Insider threats",
+        "phishing and malware attacks",
+        "Impact of data breaches on individuals and organizations",
+        "Introduction to cryptography",
+        "Symmetric and asymmetric encryption",
+        "Hashing techniques",
+        "Digital signatures",
+        "Role of cryptography in data protection"
+      ],
+      "raw_text": "Types of data privacy attacks and data breaches, Insider threats, phishing and malware attacks, Impact of data breaches on individuals and organizations, Introduction to cryptography, Symmetric and asymmetric encryption, Hashing techniques, Digital signatures, Role of cryptography in data protection."
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Collection, Anonymization, Use and Reuse",
+      "hours": null,
+      "topics": [
+        "Data collection practices and privacy concerns",
+        "Harms associated with data collection",
+        "use and reuse",
+        "Introduction to data anonymization",
+        "Anonymization techniques: data masking",
+        "generalization",
+        "suppression",
+        "k-anonymity",
+        "l-diversity",
+        "Challenges and limitations in anonymizing data",
+        "Re-identification risks"
+      ],
+      "raw_text": "Data collection practices and privacy concerns, Harms associated with data collection, use and reuse, Introduction to data anonymization, Anonymization techniques: data masking, generalization, suppression, k-anonymity, l-diversity, Challenges and limitations in anonymizing data, Re-identification risks."
+    },
+    {
+      "unit_number": 5,
+      "title": "Ethical Considerations in Data Privacy",
+      "hours": null,
+      "topics": [
+        "Ethical principles in data privacy",
+        "Privacy and surveillance",
+        "Ethics of data collection and use",
+        "Consent and transparency",
+        "Bias and discrimination in data analysis",
+        "Ethical challenges in AI and big data systems"
+      ],
+      "raw_text": "Ethical principles in data privacy, Privacy and surveillance, Ethics of data collection and use, Consent and transparency, Bias and discrimination in data analysis, Ethical challenges in AI and big data systems."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

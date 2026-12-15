@@ -1,0 +1,87 @@
+{
+  "course_slug": "applied-physics",
+  "course_code": "24HS05TH0104",
+  "course_name": "Applied Physics",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Oscillations, Waves, and Acoustics",
+      "hours": null,
+      "topics": [
+        "Simple harmonic motion, damped and forced oscillations, resonance",
+        "Waves: Types of waves, wave equation, velocity of waves in different media",
+        "Acoustics of buildings: Reverberation",
+        "absorption coefficient",
+        "Sabine\u2019s formula",
+        "sound insulation",
+        "sound absorption materials"
+      ],
+      "raw_text": "7 Hrs. \u2022 Simple harmonic motion, damped and forced oscillations, resonance. \u2022 Waves: Types of waves, wave equation, velocity of waves in different media. \u2022 Acoustics of buildings: Reverberation, absorption coefficient, Sabine\u2019s formula, sound insulation, sound absorption materials."
+    },
+    {
+      "unit_number": 2,
+      "title": "Optics",
+      "hours": null,
+      "topics": [
+        "Interference of light: Newton\u2019s rings, thin films",
+        "Diffraction: Single slit and diffraction grating, resolving power of grating",
+        "Polarization: Methods of polarization",
+        "Malus law",
+        "double refraction",
+        "Nicol\u2019s prism",
+        "half and quarter wave plates",
+        "engineering applications"
+      ],
+      "raw_text": "8 Hrs. \u2022 Interference of light: Newton\u2019s rings, thin films. \u2022 Diffraction: Single slit and diffraction grating, resolving power of grating. \u2022 Polarization: Methods of polarization, Malus law, double refraction, Nicol\u2019s prism, half and quarter wave plates, engineering applications."
+    },
+    {
+      "unit_number": 3,
+      "title": "Semiconductor Physics",
+      "hours": null,
+      "topics": [
+        "Intrinsic and extrinsic semiconductors, Fermi level, carrier concentration",
+        "Hall effect and applications",
+        "pn-junction diode, Zener diode, LED, photodiode, solar cell",
+        "Applications of semiconductors in engineering devices"
+      ],
+      "raw_text": "7 Hrs. \u2022 Intrinsic and extrinsic semiconductors, Fermi level, carrier concentration. \u2022 Hall effect and applications. \u2022 pn-junction diode, Zener diode, LED, photodiode, solar cell. \u2022 Applications of semiconductors in engineering devices."
+    },
+    {
+      "unit_number": 4,
+      "title": "Quantum Mechanics",
+      "hours": null,
+      "topics": [
+        "Dual nature of matter and radiation, de-Broglie hypothesis",
+        "Heisenberg\u2019s uncertainty principle",
+        "Schr\u00f6dinger\u2019s wave equation and its applications: particle in a box",
+        "Quantum tunneling, quantum wells, wires, and dots",
+        "Teaching and Evaluation Scheme Session: 2024-25 24 of 151",
+        "Applications in nanotechnology"
+      ],
+      "raw_text": "10 Hrs. \u2022 Dual nature of matter and radiation, de-Broglie hypothesis. \u2022 Heisenberg\u2019s uncertainty principle. \u2022 Schr\u00f6dinger\u2019s wave equation and its applications: particle in a box. \u2022 Quantum tunneling, quantum wells, wires, and dots. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 24 of 151 \u2022 Applications in nanotechnology."
+    },
+    {
+      "unit_number": 5,
+      "title": "Material Science and Superconductivity",
+      "hours": null,
+      "topics": [
+        "Crystal structure: Types of lattices, Miller indices",
+        "X-ray diffraction \u2013 Bragg\u2019s law",
+        "Magnetic materials: Dia, para, ferro, antiferro and ferri-magnetism",
+        "Superconductivity: Properties",
+        "Meissner effect",
+        "types of superconductors",
+        "applications in engineering (SQUID, maglev trains, MRI)"
+      ],
+      "raw_text": "8 Hrs. \u2022 Crystal structure: Types of lattices, Miller indices. \u2022 X-ray diffraction \u2013 Bragg\u2019s law. \u2022 Magnetic materials: Dia, para, ferro, antiferro and ferri-magnetism. \u2022 Superconductivity: Properties, Meissner effect, types of superconductors, applications in engineering (SQUID, maglev trains, MRI)."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

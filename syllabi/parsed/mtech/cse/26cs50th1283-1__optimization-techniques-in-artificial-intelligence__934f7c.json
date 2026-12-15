@@ -1,0 +1,82 @@
+{
+  "course_slug": "optimization-techniques-in-artificial-intelligence",
+  "course_code": "26CS50TH1283-1",
+  "course_name": "Optimization Techniques in Artificial Intelligence",
+  "source_file": "RBU-M.-Tech.-26-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Optimization problem definition, fundamental concepts of search and optimization",
+      "hours": null,
+      "topics": [
+        "Classification of Optimization Problem",
+        "Constraints",
+        "Feasible Region",
+        "Natural computing",
+        "Classification of Natural Computing and Evolutionary computing"
+      ],
+      "raw_text": "Classification of Optimization Problem, Constraints, Feasible Region, Natural computing, Classification of Natural Computing and Evolutionary computing."
+    },
+    {
+      "unit_number": 2,
+      "title": "Genetic Algorithm: Basic Genetic Algorithm, Fitness function, Evaluation, Selection, Crossover and",
+      "hours": null,
+      "topics": [
+        "Mutation, Chromosome Encoding, Roulette wheel selection, genotype and phenotype",
+        "Optimization problem solving using Genetic Algorithm"
+      ],
+      "raw_text": "Mutation, Chromosome Encoding, Roulette wheel selection, genotype and phenotype. Optimization problem solving using Genetic Algorithm."
+    },
+    {
+      "unit_number": 3,
+      "title": "Fuzzy Set and Fuzzy Logic : Crisp sets and fuzzy sets, Fuzzy set and Operations on fuzzy sets, Fuzzy",
+      "hours": null,
+      "topics": [
+        "relations",
+        "Uncertainty and Fuzzy",
+        "Alpha Cuts",
+        "Linguistic variables",
+        "Fuzzy logic",
+        "Fuzzy Languages",
+        "Approximate Reasoning",
+        "Expert systems",
+        "Uncertainty modeling in expert system",
+        "Fuzzy control",
+        "Fuzzy clustering",
+        "Methods of Defuzzification, Fuzzy Logic based Optimization"
+      ],
+      "raw_text": "relations, Uncertainty and Fuzzy, Alpha Cuts, Linguistic variables, Fuzzy logic, Fuzzy Languages, Approximate Reasoning, Expert systems, Uncertainty modeling in expert system, Fuzzy control, Fuzzy clustering. Methods of Defuzzification, Fuzzy Logic based Optimization."
+    },
+    {
+      "unit_number": 4,
+      "title": "Swarm Intelligence: Collective Behavior and Swarm Intelligence, Social Insects, Particle Swarm",
+      "hours": null,
+      "topics": [
+        "Optimization (PSO) Algorithm, Optimization using PSO",
+        "Ant Colony Optimization concepts",
+        "Artificial Pheromone",
+        "Ant model to solve the traveling salesman problem"
+      ],
+      "raw_text": "Optimization (PSO) Algorithm, Optimization using PSO. Ant Colony Optimization concepts, Artificial Pheromone, Ant model to solve the traveling salesman problem."
+    },
+    {
+      "unit_number": 5,
+      "title": "Artificial Neural Network: Artificial Neuron, Activation function, Supervised and Unsupervised",
+      "hours": null,
+      "topics": [
+        "Learning methods",
+        "Single layer and Multilayer Perceptron",
+        "Gradient Descent and Stochastic Gradient Descent (SGD)",
+        "ADAM"
+      ],
+      "raw_text": "Learning methods, Single layer and Multilayer Perceptron, Gradient Descent and Stochastic Gradient Descent (SGD), ADAM."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260806,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

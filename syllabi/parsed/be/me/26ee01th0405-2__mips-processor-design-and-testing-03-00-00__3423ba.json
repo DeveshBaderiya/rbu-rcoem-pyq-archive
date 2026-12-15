@@ -1,0 +1,75 @@
+{
+  "course_slug": "mips-processor-design-and-testing-03-00-00",
+  "course_code": "26EE01TH0405-2",
+  "course_name": "MIPS Processor Design and Testing 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "PROCESSOR ARCHITECTURE FUNDAMENTALS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of computer organization",
+        "basic concept of instruction set architecture",
+        "overview of RISC versus CISC architecture",
+        "basic concept of processor performance metrics"
+      ],
+      "raw_text": "0 Basic concept of computer organization, basic concept of instruction set architecture, overview of RISC versus CISC architecture, basic concept of processor performance metrics."
+    },
+    {
+      "unit_number": 2,
+      "title": "MIPS INSTRUCTION SET ARCHITECTURE",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of MIPS instruction formats: R-type",
+        "I-type and J-type",
+        "overview of MIPS instruction categories",
+        "basic concept of addressing modes in MIPS"
+      ],
+      "raw_text": "0 Basic concept of MIPS instruction formats: R-type, I-type and J-type, overview of MIPS instruction categories, basic concept of addressing modes in MIPS."
+    },
+    {
+      "unit_number": 3,
+      "title": "SINGLE-CYCLE AND MULTI-CYCLE MIPS DESIGN",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of single-cycle datapath design",
+        "overview of control unit design for a single-cycle processor",
+        "basic concept of multi-cycle MIPS processor design"
+      ],
+      "raw_text": "0 Basic concept of single-cycle datapath design, overview of control unit design for a single-cycle processor, basic concept of multi-cycle MIPS processor design."
+    },
+    {
+      "unit_number": 4,
+      "title": "PIPELINED MIPS PROCESSOR DESIGN",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of pipelining",
+        "overview of pipeline stages in a MIPS processor",
+        "basic concept of pipeline hazards: structural",
+        "data and control hazards",
+        "overview of hazard resolution techniques"
+      ],
+      "raw_text": "0 Basic concept of pipelining, overview of pipeline stages in a MIPS processor, basic concept of pipeline hazards: structural, data and control hazards, overview of hazard resolution techniques."
+    },
+    {
+      "unit_number": 5,
+      "title": "DESIGN AND TESTING OF MIPS PROCESSOR",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of Verilog implementation of MIPS processor modules",
+        "testbench design for processor verification",
+        "overview of functional testing of the MIPS processor",
+        "case study of a simple MIPS processor design"
+      ],
+      "raw_text": "0 Basic concept of Verilog implementation of MIPS processor modules, testbench design for processor verification, overview of functional testing of the MIPS processor, case study of a simple MIPS processor design."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

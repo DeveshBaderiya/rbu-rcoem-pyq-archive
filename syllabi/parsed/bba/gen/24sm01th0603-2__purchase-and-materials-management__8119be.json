@@ -1,0 +1,68 @@
+{
+  "course_slug": "purchase-and-materials-management",
+  "course_code": "24SM01TH0603-2",
+  "course_name": "Purchase & Materials Management",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Purchase Management: Overview, Purchase organization, Ethical Concepts in purchases",
+      "hours": null,
+      "topics": [
+        "Purchase Parameters, purchase Methods"
+      ],
+      "raw_text": "Purchase Parameters, purchase Methods."
+    },
+    {
+      "unit_number": 2,
+      "title": "International Purchasing: Problems, Role in supply chain, documents used, International",
+      "hours": null,
+      "topics": [
+        "purchasing procedures"
+      ],
+      "raw_text": "purchasing procedures."
+    },
+    {
+      "unit_number": 3,
+      "title": "Vendor Management: Vendor Evaluation - factors, advantages, parameters. Vendor",
+      "hours": null,
+      "topics": [
+        "management process"
+      ],
+      "raw_text": "management process."
+    },
+    {
+      "unit_number": 4,
+      "title": "Materials Handling: Handling Principles, handling costs, unit load concept, flow pattern",
+      "hours": null,
+      "topics": [
+        "material handling equipment\u2019s",
+        "evaluation of materials handling performance",
+        "safety in materials handling"
+      ],
+      "raw_text": "material handling equipment\u2019s, evaluation of materials handling performance, safety in materials handling."
+    },
+    {
+      "unit_number": 5,
+      "title": "Inventory Management: Types of Inventory, Costs Associated with Inventory, Inventory",
+      "hours": null,
+      "topics": [
+        "Control",
+        "Selective Inventory Control",
+        "Economic Order Quantity",
+        "Safety Stocks",
+        "Inventory Management Systems",
+        "Forecasting Techniques",
+        "Material Requirement Planning"
+      ],
+      "raw_text": "Control, Selective Inventory Control, Economic Order Quantity, Safety Stocks, Inventory Management Systems, Forecasting Techniques, Material Requirement Planning."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

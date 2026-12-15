@@ -1,0 +1,91 @@
+{
+  "course_slug": "thermodynamics",
+  "course_code": "25ES04TH0301",
+  "course_name": "Thermodynamics",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Thermodynamics",
+      "hours": null,
+      "topics": [
+        "Introduction To Thermodynamics: Basic concepts of Thermodynamics",
+        "Zeroth Law of Thermodynamics",
+        "Introduction to First Law of Thermodynamics",
+        "Heat and Work",
+        "The Ideal Gas equation of state",
+        "Internal energy and specific heats of gases",
+        "Universal Gas Constants. 09 Hrs"
+      ],
+      "raw_text": "09 Hrs. Introduction To Thermodynamics: Basic concepts of Thermodynamics, Zeroth Law of Thermodynamics, Introduction to First Law of Thermodynamics, Heat and Work, The Ideal Gas equation of state, Internal energy and specific heats of gases, Universal Gas Constants. 09 Hrs."
+    },
+    {
+      "unit_number": 2,
+      "title": "First Law of Thermodynamics",
+      "hours": null,
+      "topics": [
+        "First Law of Thermodynamics: Closed Systems",
+        "Work done",
+        "Change in Internal energy",
+        "Heat transferred during various thermodynamic processes",
+        "P-V diagrams",
+        "Flow work and enthalpy",
+        "Steady flow process. 9 Hrs"
+      ],
+      "raw_text": "First Law of Thermodynamics: Closed Systems, Work done, Change in Internal energy, Heat transferred during various thermodynamic processes, P-V diagrams, Flow work and enthalpy, Steady flow process. 9 Hrs."
+    },
+    {
+      "unit_number": 3,
+      "title": "Second Law of Thermodynamics",
+      "hours": null,
+      "topics": [
+        "Second Law of Thermodynamics: Introduction",
+        "Kelvin-Plank & Clausius statements",
+        "Heat engines",
+        "Refrigerator and Heat pump",
+        "Perpetual motion machines",
+        "Reversible and Irreversible processes",
+        "Carnot cycle",
+        "Thermodynamic temperature scale",
+        "Entropy: The Clausius inequality",
+        "Entropy",
+        "Principle of increase of entropy",
+        "Change in entropy for Closed and Steady flow open systems. 9 Hrs"
+      ],
+      "raw_text": "Second Law of Thermodynamics: Introduction, Kelvin-Plank & Clausius statements, Heat engines, Refrigerator and Heat pump, Perpetual motion machines, Reversible and Irreversible processes, Carnot cycle, Thermodynamic temperature scale. Entropy: The Clausius inequality, Entropy, Principle of increase of entropy, Change in entropy for Closed and Steady flow open systems. 9 Hrs."
+    },
+    {
+      "unit_number": 4,
+      "title": "Properties of System",
+      "hours": null,
+      "topics": [
+        "Properties of Steam: Formation of Steam",
+        "Application of Steam Table",
+        "Dryness fraction",
+        "Internal energy of steam",
+        "T-S diagram",
+        "Mollier chart",
+        "Work and Heat transfer during various Thermo dynamics processes with steam as working 9 Hrs",
+        "Teaching and Evaluation Scheme Session: 2026-27 86 of 257 fluid",
+        "Determination of dryness fraction using various calorimeters"
+      ],
+      "raw_text": "Properties of Steam: Formation of Steam, Application of Steam Table, Dryness fraction, Internal energy of steam, T-S diagram, Mollier chart. Work and Heat transfer during various Thermo dynamics processes with steam as working 9 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 86 of 257 fluid. Determination of dryness fraction using various calorimeters"
+    },
+    {
+      "unit_number": 5,
+      "title": "Rankine Cycle",
+      "hours": null,
+      "topics": [
+        "Simple and Modified Rankine cycle with reheat &regeneration, Binary cycle. 7 Hrs"
+      ],
+      "raw_text": "Simple and Modified Rankine cycle with reheat &regeneration, Binary cycle. 7 Hrs."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

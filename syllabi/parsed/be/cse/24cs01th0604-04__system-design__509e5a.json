@@ -1,0 +1,65 @@
+{
+  "course_slug": "system-design",
+  "course_code": "24CS01TH0604-04",
+  "course_name": "System Design",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to System Design, System Design fundamentals, System Design Life Cycle",
+      "hours": null,
+      "topics": [
+        "components of System Design, Scalability in System Design and System design patterns"
+      ],
+      "raw_text": "components of System Design, Scalability in System Design and System design patterns."
+    },
+    {
+      "unit_number": 2,
+      "title": "Databases in Designing Systems: Relational databases, Non-relational databases, How to",
+      "hours": null,
+      "topics": [
+        "choose a database, Database sharding and partitioning, Database indexing"
+      ],
+      "raw_text": "choose a database, Database sharding and partitioning, Database indexing."
+    },
+    {
+      "unit_number": 3,
+      "title": "Distributed system basics: Distributed system fundamentals, Distributed system failures",
+      "hours": null,
+      "topics": [
+        "MapReduce Stateless and stateful systems, Distributed system design patterns"
+      ],
+      "raw_text": "MapReduce Stateless and stateful systems, Distributed system design patterns"
+    },
+    {
+      "unit_number": 4,
+      "title": "High level Design (HLD) and LLD (Low Level Design)",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Event management, message passing, log file , Scalable web applications, DNS and load",
+      "hours": null,
+      "topics": [
+        "balancing",
+        "N-tier applications",
+        "HTTP and REST",
+        "Stream processing",
+        "Caching",
+        "Machine learning and System Design",
+        "Containerization and System Design",
+        "The cloud and System Design"
+      ],
+      "raw_text": "balancing, N-tier applications, HTTP and REST, Stream processing, Caching, Machine learning and System Design, Containerization and System Design, The cloud and System Design"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

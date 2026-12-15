@@ -1,0 +1,88 @@
+{
+  "course_slug": "self-defense-and-protection-system-mdm",
+  "course_code": "26ES04TH0507-1",
+  "course_name": "Self-Defense & Protection system (MDM)",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Self-Defense & Protection System",
+      "hours": null,
+      "topics": [
+        "08 Hrs Threat landscape: Civilian and military",
+        "Classification: Personal",
+        "vehicle",
+        "infrastructure protection",
+        "Principles of threat assessment and risk analysis",
+        "Historical evolution of armor and protective technologies"
+      ],
+      "raw_text": "08 Hrs Threat landscape: Civilian and military, Classification: Personal, vehicle, infrastructure protection, Principles of threat assessment and risk analysis, Historical evolution of armor and protective technologies"
+    },
+    {
+      "unit_number": 2,
+      "title": "Personal Protective Equipment (PPE)",
+      "hours": null,
+      "topics": [
+        "08 Hrs Ballistic vests",
+        "helmets",
+        "shields \u2013 materials and manufacturing",
+        "Stab and blast resistant clothing",
+        "Riot gear and tactical suits",
+        "Standards: NIJ",
+        "STANAG",
+        "IS codes"
+      ],
+      "raw_text": "08 Hrs Ballistic vests, helmets, shields \u2013 materials and manufacturing, Stab and blast resistant clothing, Riot gear and tactical suits, Standards: NIJ, STANAG, IS codes."
+    },
+    {
+      "unit_number": 3,
+      "title": "Vehicle Protection Systems",
+      "hours": null,
+      "topics": [
+        "08 Hrs Armoring of military and VIP vehicles",
+        "Design of MRAPs",
+        "blast seats",
+        "and underbody protection",
+        "Transparent armor: bulletproof glass and visors",
+        "Add-on and reactive armor systems"
+      ],
+      "raw_text": "08 Hrs Armoring of military and VIP vehicles, Design of MRAPs, blast seats, and underbody protection, Transparent armor: bulletproof glass and visors, Add-on and reactive armor systems."
+    },
+    {
+      "unit_number": 4,
+      "title": "Infrastructure and Perimeter Protection",
+      "hours": null,
+      "topics": [
+        "08 Hrs Blast-proof bunkers and shelters \u2013 structural design",
+        "Perimeter security: fences",
+        "intrusion sensors",
+        "drones",
+        "Access control",
+        "surveillance systems",
+        "and automated countermeasures",
+        "Engineering, Teaching and Evaluation Scheme Session: 2026-27"
+      ],
+      "raw_text": "08 Hrs Blast-proof bunkers and shelters \u2013 structural design, Perimeter security: fences, intrusion sensors, drones, Access control, surveillance systems, and automated countermeasures. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27"
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced & Smart Protection Technologies",
+      "hours": null,
+      "topics": [
+        "08 Hrs Exoskeletons and wearable robotics",
+        "Active protection systems (APS): Trophy",
+        "Iron Fist",
+        "Drone detection and counter-UAV systems",
+        "AI-based threat detection and emergency response systems"
+      ],
+      "raw_text": "08 Hrs Exoskeletons and wearable robotics, Active protection systems (APS): Trophy, Iron Fist, Drone detection and counter-UAV systems, AI-based threat detection and emergency response systems."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

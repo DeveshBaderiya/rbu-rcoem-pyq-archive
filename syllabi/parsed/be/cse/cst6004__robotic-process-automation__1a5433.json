@@ -1,0 +1,80 @@
+{
+  "course_slug": "robotic-process-automation",
+  "course_code": "CST6004",
+  "course_name": "Robotic Process Automation",
+  "source_file": "RCOEM-CSE-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "UNIT \u2013 I",
+      "hours": null,
+      "topics": [
+        "UNIT \u2013 I: Introduction to Robotic Process Automation (RPA): Overview of RPA: Definition",
+        "Scope",
+        "and Benefits",
+        "Automation Techniques: What and How to Automate?",
+        "Components and Platforms of RPA",
+        "Introduction to UiPath: Installation and Setup",
+        "Recording and Playback: Task Recorder",
+        "Automating"
+      ],
+      "raw_text": "UNIT \u2013 I: Introduction to Robotic Process Automation (RPA): Overview of RPA: Definition, Scope, and Benefits, Automation Techniques: What and How to Automate?, Components and Platforms of RPA, Introduction to UiPath: Installation and Setup, Recording and Playback: Task Recorder, Automating"
+    },
+    {
+      "unit_number": 2,
+      "title": "Gmail Trash & Recycle Bin",
+      "hours": null,
+      "topics": [
+        "UNIT \u2013 II: Workflow and Data Manipulation: Workflow Design: Sequences",
+        "Flowcharts",
+        "and Control Flow",
+        "Looping and Decision-Making Mechanisms",
+        "Data Manipulation: Variables",
+        "Scope",
+        "Collections",
+        "Arguments",
+        "Working with Data Tables",
+        "Clipboard Management",
+        "and File Operations",
+        "CSV/Excel Integration: Data Table Conversion UNIT \u2013 III: UI Interaction and Plugins: Identifying and Interacting with UI Controls",
+        "Techniques for Waiting and Acting on Controls",
+        "Screen Scraping and Optical Character Recognition (OCR)",
+        "Integrating Plugins: SAP",
+        "Java",
+        "Citrix",
+        "Mail",
+        "PDF",
+        "Web",
+        "Excel",
+        "Word",
+        "Credential Management and Security Considerations UNIT \u2013 IV: Bot Development and Exception Handling: Assistant Bots and Event Monitoring",
+        "Exception Handling: Common Errors and Debugging Techniques",
+        "Logging and Crash Reporting",
+        "Debugging Strategies and"
+      ],
+      "raw_text": "UNIT \u2013 II: Workflow and Data Manipulation: Workflow Design: Sequences, Flowcharts, and Control Flow, Looping and Decision-Making Mechanisms, Data Manipulation: Variables, Scope, Collections, Arguments, Working with Data Tables, Clipboard Management, and File Operations, CSV/Excel Integration: Data Table Conversion UNIT \u2013 III: UI Interaction and Plugins: Identifying and Interacting with UI Controls, Techniques for Waiting and Acting on Controls, Screen Scraping and Optical Character Recognition (OCR), Integrating Plugins: SAP, Java, Citrix, Mail, PDF, Web, Excel, Word, Credential Management and Security Considerations UNIT \u2013 IV: Bot Development and Exception Handling: Assistant Bots and Event Monitoring, Exception Handling: Common Errors and Debugging Techniques, Logging and Crash Reporting, Debugging Strategies and"
+    },
+    {
+      "unit_number": 3,
+      "title": "Error Reporting",
+      "hours": null,
+      "topics": [
+        "UNIT \u2013 V: Deployment and Maintenance of RPA Bots: Project Organization and Workflow Reusability",
+        "Best Practices: Commenting",
+        "Config Files",
+        "State Machines",
+        "Publishing and Deploying Bots Using UiPath",
+        "Orchestration Server: Bot Management and Control",
+        "Monitoring and Maintaining Automated Processes"
+      ],
+      "raw_text": "UNIT \u2013 V: Deployment and Maintenance of RPA Bots: Project Organization and Workflow Reusability, Best Practices: Commenting, Config Files, State Machines, Publishing and Deploying Bots Using UiPath, Orchestration Server: Bot Management and Control, Monitoring and Maintaining Automated Processes"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

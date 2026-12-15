@@ -1,0 +1,77 @@
+{
+  "course_slug": "rf-circuit-design",
+  "course_code": "ECT8002",
+  "course_name": "RF Circuit Design",
+  "source_file": "EC_NEP_2023-24_SchemeSyllabus_17-September-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Importance of radio frequency design, frequency spectrum, RF behavior of passive",
+      "hours": null,
+      "topics": [
+        "components: High frequency resistors",
+        "capacitors & inductors",
+        "Chip components and Circuit board considerations",
+        "Non-Linearity in RF Circuits",
+        "Noise in RF circuits",
+        "Insertion loss",
+        "Link Budget Calculation",
+        "Noise Figure",
+        "Sensitivity and Dynamic Range"
+      ],
+      "raw_text": "components: High frequency resistors, capacitors & inductors, Chip components and Circuit board considerations, Non-Linearity in RF Circuits, Noise in RF circuits, Insertion loss, Link Budget Calculation, Noise Figure, Sensitivity and Dynamic Range"
+    },
+    {
+      "unit_number": 2,
+      "title": "The Smith Chart- Reflection coefficient in Phasor form, Normalized Impedance equation",
+      "hours": null,
+      "topics": [
+        "Parametric reflection coefficient equation",
+        "graphical representation",
+        "Impedance transformation for general load",
+        "Standing wave ratio",
+        "Special transformation conditions",
+        "Admittance Transformations"
+      ],
+      "raw_text": "Parametric reflection coefficient equation, graphical representation, Impedance transformation for general load, Standing wave ratio, Special transformation conditions, Admittance Transformations"
+    },
+    {
+      "unit_number": 3,
+      "title": "RF Filter Design: Filter types and parameters, Low pass filter, High pass filter, Bandpass and",
+      "hours": null,
+      "topics": [
+        "bandstop filter",
+        "Insertion Loss",
+        "Special Filter Realizations",
+        "Filter Implementation: Unit Elements",
+        "Kuroda's Identities and Examples of Microstrip Filter Design"
+      ],
+      "raw_text": "bandstop filter, Insertion Loss, Special Filter Realizations, Filter Implementation: Unit Elements, Kuroda's Identities and Examples of Microstrip Filter Design."
+    },
+    {
+      "unit_number": 4,
+      "title": "Active RF Components and Biasing Networks, Matching Network, Microstrip lines Matching",
+      "hours": null,
+      "topics": [
+        "Network, LNA Topologies , Gain Switching , Band Switching , Nonlinearity Calculations"
+      ],
+      "raw_text": "Network, LNA Topologies , Gain Switching , Band Switching , Nonlinearity Calculations"
+    },
+    {
+      "unit_number": 5,
+      "title": "Reciever and Transmitter Architectures, Transreceiver Architecture and performance specification",
+      "hours": null,
+      "topics": [
+        "Recent Trends/Developments"
+      ],
+      "raw_text": "Recent Trends/Developments."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260917,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

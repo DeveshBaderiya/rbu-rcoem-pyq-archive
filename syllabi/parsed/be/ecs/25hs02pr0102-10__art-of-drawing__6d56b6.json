@@ -1,0 +1,31 @@
+{
+  "course_slug": "art-of-drawing",
+  "course_code": "25HS02PR0102-10",
+  "course_name": "Art of Drawing",
+  "source_file": "RBU_ECS_2025_26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "6. Figure drawing",
+      "hours": null,
+      "topics": [
+        "Orientation in Drawing tools & basics of lines, shapes, light, shadows and textures 2",
+        "The art of observation how to see shapes in drawing 3",
+        "One/two-point basic linear perspective 4",
+        "Nature drawing and landscapes 5",
+        "Gestalt principles of visual composition 6",
+        "Figure drawing: structure and proportions of human body 7",
+        "Gesture drawing: expression and compositions of human figures 8",
+        "Memory drawing: an exercise to combine the techniques learnt"
+      ],
+      "raw_text": "1. Orientation in Drawing tools & basics of lines, shapes, light, shadows and textures 2. The art of observation how to see shapes in drawing 3. One/two-point basic linear perspective 4. Nature drawing and landscapes 5. Gestalt principles of visual composition 6. Figure drawing: structure and proportions of human body 7. Gesture drawing: expression and compositions of human figures 8. Memory drawing: an exercise to combine the techniques learnt"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

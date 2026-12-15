@@ -1,0 +1,111 @@
+{
+  "course_slug": "research-methodology",
+  "course_code": "26MC60TH1478",
+  "course_name": "Research Methodology",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Research",
+      "hours": null,
+      "topics": [
+        "The concept of research",
+        "characteristics of good research",
+        "Application of Research",
+        "Meaning and sources of Research problem",
+        "characteristics of good Research problem",
+        "Research process",
+        "outcomes",
+        "Meaning and types of Research hypothesis",
+        "Importance of Review of Literature",
+        "Organizing the Review of Literature"
+      ],
+      "raw_text": "The concept of research, characteristics of good research, Application of Research, Meaning and sources of Research problem, characteristics of good Research problem, Research process, outcomes, application of Research, Meaning and types of Research hypothesis, Importance of Review of Literature, Organizing the Review of Literature."
+    },
+    {
+      "unit_number": 2,
+      "title": "Types of Research",
+      "hours": null,
+      "topics": [
+        "Types of research",
+        "pure (basic, fundamental) and applied research",
+        "qualitative and",
+        "quantitative",
+        "Research Design: Meaning",
+        "need",
+        "types of research design \u2013 Exploratory",
+        "Descriptive",
+        "Casual research Design",
+        "Components of research design",
+        "and Features of good Research design",
+        "Experiments",
+        "surveys and case study Research design"
+      ],
+      "raw_text": "Types of research, pure (basic, fundamental) and applied research, qualitative and, quantitative. Research Design: Meaning, need, types of research design \u2013 Exploratory, Descriptive, Casual research Design, Components of research design, and Features of good Research design, Experiments, surveys and case study Research design."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sampling, Data Collection and analysis",
+      "hours": null,
+      "topics": [
+        "Types and sources of data \u2013 Primary and secondary",
+        "Methods of collecting data",
+        "Concept of sampling and sampling methods \u2013 sampling frame",
+        "sample",
+        "characteristics of good sample",
+        "simple random sampling",
+        "purposive sampling",
+        "convenience sampling",
+        "snowball sampling",
+        "classification and tabulation of data",
+        "graphical representation of data",
+        "graphs and",
+        "charts \u2013 Histograms",
+        "frequency polygon and frequency curves",
+        "bell shaped curve and its properties",
+        "Statistical Methods for Data Analysis : Applications of Statistics in Research",
+        "measures of central",
+        "tendency and dispersion"
+      ],
+      "raw_text": "Types and sources of data \u2013 Primary and secondary, Methods of collecting data, Concept of sampling and sampling methods \u2013 sampling frame, sample,, characteristics of good sample, simple random sampling, purposive sampling, convenience sampling, snowball sampling, classification and tabulation of data, graphical representation of data, graphs and, charts \u2013 Histograms, frequency polygon and frequency curves, bell shaped curve and its properties., Statistical Methods for Data Analysis : Applications of Statistics in Research,, measures of central, tendency and dispersion"
+    },
+    {
+      "unit_number": 4,
+      "title": "Research Report",
+      "hours": null,
+      "topics": [
+        "Research report and its structure",
+        "journal articles \u2013",
+        "Components of journal article",
+        "Explanation of various components",
+        "Structure of an abstract and keywords",
+        "Thesis and dissertations, components of thesis and dissertations",
+        "Referencing styles and bibliography. 62"
+      ],
+      "raw_text": "Research report and its structure, journal articles \u2013, Components of journal article., Explanation of various components. Structure of an abstract and keywords. Thesis and dissertations, components of thesis and dissertations. Referencing styles and bibliography. 62"
+    },
+    {
+      "unit_number": 5,
+      "title": "Ethics in Research",
+      "hours": null,
+      "topics": [
+        "Plagiarism - Definition",
+        "ICT Tools for Research: Role of computers in research",
+        "maintenance of data using software such as Mendeley",
+        "Endnote",
+        "Tabulation and graphical presentation of research data and software tools",
+        "Web search: Introduction to Internet",
+        "use of Internet and WWW",
+        "using search engines and Advanced Tools like Generative AI"
+      ],
+      "raw_text": "Plagiarism - Definition, ICT Tools for Research: Role of computers in research, maintenance of data using software such as Mendeley, Endnote, Tabulation and graphical presentation of research data and software tools, Web search: Introduction to Internet, use of Internet and WWW, using search engines and Advanced Tools like Generative AI."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

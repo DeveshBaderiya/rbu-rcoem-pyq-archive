@@ -1,0 +1,95 @@
+{
+  "course_slug": "use-cases-of-iot-mdm-course",
+  "course_code": "26EE05TH0607",
+  "course_name": "Use Cases of IoT (MDM Course)",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Smart Home and Consumer IoT Use Cases",
+      "hours": null,
+      "topics": [
+        "Introduction to IoT use cases and application domains",
+        "Smart home automation systems",
+        "Smart lighting and HVAC systems",
+        "Home security and surveillance systems",
+        "Wearable devices and fitness tracking",
+        "Voice assistants and connected appliances",
+        "Architecture of smart home systems",
+        "Benefits and limitations of consumer IoT"
+      ],
+      "raw_text": "\u25cf Introduction to IoT use cases and application domains \u25cf Smart home automation systems \u25cf Smart lighting and HVAC systems \u25cf Home security and surveillance systems \u25cf Wearable devices and fitness tracking \u25cf Voice assistants and connected appliances \u25cf Architecture of smart home systems \u25cf Benefits and limitations of consumer IoT"
+    },
+    {
+      "unit_number": 2,
+      "title": "Smart City and Infrastructure Use Cases",
+      "hours": null,
+      "topics": [
+        "Smart traffic management systems",
+        "Smart parking systems",
+        "Waste management and smart bins",
+        "Environmental monitoring systems",
+        "Smart street lighting",
+        "Public safety and surveillance",
+        "Smart energy grids and metering",
+        "Challenges in urban IoT deployment"
+      ],
+      "raw_text": "\u25cf Smart traffic management systems \u25cf Smart parking systems \u25cf Waste management and smart bins \u25cf Environmental monitoring systems \u25cf Smart street lighting \u25cf Public safety and surveillance \u25cf Smart energy grids and metering \u25cf Challenges in urban IoT deployment"
+    },
+    {
+      "unit_number": 3,
+      "title": "Industrial and Manufacturing IoT (IIoT)",
+      "hours": null,
+      "topics": [
+        "Industrial IoT overview",
+        "Predictive maintenance systems",
+        "Asset tracking and monitoring",
+        "Supply chain and logistics monitoring",
+        "Remote monitoring of industrial equipment",
+        "SCADA and automation integration",
+        "Industrial communication protocols 185",
+        "Cost-benefit analysis in IIoT"
+      ],
+      "raw_text": "\u25cf Industrial IoT overview \u25cf Predictive maintenance systems \u25cf Asset tracking and monitoring \u25cf Supply chain and logistics monitoring \u25cf Remote monitoring of industrial equipment \u25cf SCADA and automation integration \u25cf Industrial communication protocols Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 185 \u25cf Cost-benefit analysis in IIoT"
+    },
+    {
+      "unit_number": 4,
+      "title": "Healthcare and Agriculture IoT Use Cases",
+      "hours": null,
+      "topics": [
+        "Healthcare IoT (IoMT) overview",
+        "Remote patient monitoring",
+        "Smart medical devices",
+        "Wearable health sensors",
+        "Smart agriculture systems",
+        "Precision farming and irrigation control",
+        "Livestock monitoring systems",
+        "Challenges in healthcare and agriculture IoT"
+      ],
+      "raw_text": "\u25cf Healthcare IoT (IoMT) overview \u25cf Remote patient monitoring \u25cf Smart medical devices \u25cf Wearable health sensors \u25cf Smart agriculture systems \u25cf Precision farming and irrigation control \u25cf Livestock monitoring systems \u25cf Challenges in healthcare and agriculture IoT"
+    },
+    {
+      "unit_number": 5,
+      "title": "Emerging IoT Use Cases and Future Trends",
+      "hours": null,
+      "topics": [
+        "AIoT (Artificial Intelligence of Things)",
+        "Digital Twin applications",
+        "Autonomous vehicles and connected transportation",
+        "Smart energy management systems",
+        "IoT in education and retail",
+        "Green IoT and sustainability",
+        "Blockchain integration in IoT",
+        "Future research directions in IoT use cases 186 MDM COURSES (Mobile Communication Track) 187 (MDM \u2013 1 [Mobile Communication Track])"
+      ],
+      "raw_text": "\u25cf AIoT (Artificial Intelligence of Things) \u25cf Digital Twin applications \u25cf Autonomous vehicles and connected transportation \u25cf Smart energy management systems \u25cf IoT in education and retail \u25cf Green IoT and sustainability \u25cf Blockchain integration in IoT \u25cf Future research directions in IoT use cases Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 186 MDM COURSES (Mobile Communication Track) Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 187 Syllabus for Semester III, (MDM \u2013 1 [Mobile Communication Track])"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

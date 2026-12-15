@@ -1,0 +1,80 @@
+{
+  "course_slug": "introduction-to-engineering-project-management-03-00-00",
+  "course_code": "26MT04TH0307",
+  "course_name": "Introduction to Engineering Project Management 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO PROJECT MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "Definition and characteristics of a project",
+        "difference between project and operations",
+        "importance of project management in engineering",
+        "evolution of project management",
+        "overview of project management knowledge areas"
+      ],
+      "raw_text": "Definition and characteristics of a project, difference between project and operations, importance of project management in engineering, evolution of project management, overview of project management knowledge areas."
+    },
+    {
+      "unit_number": 2,
+      "title": "PROJECT LIFE CYCLE AND ORGANIZATION",
+      "hours": null,
+      "topics": [
+        "Project life cycle phases: initiation",
+        "planning",
+        "execution",
+        "monitoring and closure",
+        "project organizational structures: functional",
+        "matrix and projectized",
+        "roles and responsibilities in project organizations"
+      ],
+      "raw_text": "Project life cycle phases: initiation, planning, execution, monitoring and closure, project organizational structures: functional, matrix and projectized, roles and responsibilities in project organizations."
+    },
+    {
+      "unit_number": 3,
+      "title": "PROJECT SELECTION AND INITIATION",
+      "hours": null,
+      "topics": [
+        "Project identification and feasibility analysis",
+        "overview of project selection methods: payback period",
+        "net present value and internal rate of return",
+        "project charter",
+        "project scope statement"
+      ],
+      "raw_text": "Project identification and feasibility analysis, overview of project selection methods: payback period, net present value and internal rate of return, project charter, project scope statement."
+    },
+    {
+      "unit_number": 4,
+      "title": "PROJECT MANAGER AND STAKEHOLDER MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2026-27 253 of 257 Role and responsibilities of a project manager",
+        "skills required for project management",
+        "stakeholder identification and analysis",
+        "stakeholder communication and engagement strategies"
+      ],
+      "raw_text": "Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 253 of 257 Role and responsibilities of a project manager, skills required for project management, stakeholder identification and analysis, stakeholder communication and engagement strategies."
+    },
+    {
+      "unit_number": 5,
+      "title": "PROJECT MANAGEMENT TOOLS AND TECHNIQUES",
+      "hours": null,
+      "topics": [
+        "Overview of project management software tools",
+        "work breakdown structure (WBS)",
+        "basics of project documentation",
+        "introduction to project management standards and certifications (overview of PMI and PMBOK)"
+      ],
+      "raw_text": "Overview of project management software tools, work breakdown structure (WBS), basics of project documentation, introduction to project management standards and certifications (overview of PMI and PMBOK)."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

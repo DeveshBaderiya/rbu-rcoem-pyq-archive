@@ -1,0 +1,74 @@
+{
+  "course_slug": "introduction-to-renewable-energy-sources-03-00-00",
+  "course_code": "26EE07TH0309",
+  "course_name": "Introduction to Renewable Energy Sources 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO RENEWABLE ENERGY",
+      "hours": null,
+      "topics": [
+        "Conventional versus renewable energy sources",
+        "need for renewable energy",
+        "overview of the global and Indian renewable energy scenario",
+        "environmental benefits of renewable energy"
+      ],
+      "raw_text": "Conventional versus renewable energy sources, need for renewable energy, overview of the global and Indian renewable energy scenario, environmental benefits of renewable energy."
+    },
+    {
+      "unit_number": 2,
+      "title": "SOLAR ENERGY TECHNOLOGIES",
+      "hours": null,
+      "topics": [
+        "Basic concept of solar radiation",
+        "overview of solar thermal systems",
+        "basic concept of solar photovoltaic systems: principle and types",
+        "applications of solar energy"
+      ],
+      "raw_text": "Basic concept of solar radiation, overview of solar thermal systems, basic concept of solar photovoltaic systems: principle and types, applications of solar energy."
+    },
+    {
+      "unit_number": 3,
+      "title": "WIND ENERGY TECHNOLOGIES",
+      "hours": null,
+      "topics": [
+        "Basic concept of wind energy potential",
+        "overview of wind turbine types and components",
+        "basic concept of wind farm layout",
+        "applications of wind energy"
+      ],
+      "raw_text": "Basic concept of wind energy potential, overview of wind turbine types and components, basic concept of wind farm layout, applications of wind energy."
+    },
+    {
+      "unit_number": 4,
+      "title": "BIOMASS, GEOTHERMAL AND OTHER RENEWABLE SOURCES",
+      "hours": null,
+      "topics": [
+        "Basic concept of biomass and biogas energy",
+        "overview of geothermal energy",
+        "basic concept of tidal and ocean energy",
+        "overview of hydrogen energy and fuel cells"
+      ],
+      "raw_text": "Basic concept of biomass and biogas energy, overview of geothermal energy, basic concept of tidal and ocean energy, overview of hydrogen energy and fuel cells."
+    },
+    {
+      "unit_number": 5,
+      "title": "RENEWABLE ENERGY INTEGRATION AND POLICY",
+      "hours": null,
+      "topics": [
+        "Basic concept of grid integration of renewable energy",
+        "overview of energy storage for renewable integration",
+        "basic concept of renewable energy policies and incentives in India"
+      ],
+      "raw_text": "Basic concept of grid integration of renewable energy, overview of energy storage for renewable integration, basic concept of renewable energy policies and incentives in India."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

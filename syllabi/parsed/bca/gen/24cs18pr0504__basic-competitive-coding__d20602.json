@@ -1,0 +1,36 @@
+{
+  "course_slug": "basic-competitive-coding",
+  "course_code": "24CS18PR0504",
+  "course_name": "Basic Competitive Coding",
+  "source_file": "BCA-2024-2028.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Note",
+      "hours": null,
+      "topics": [
+        "Minimum 7-8 practical\u2019s and assignments based on but not limited to the following topics: 1",
+        "Input/Output Basics 2",
+        "Conditional Statements and Loops 3",
+        "Arrays and Matrices 4",
+        "String Manipulation 5",
+        "Hash Map, Hash Set, Tree Map, Tree Set 6",
+        "Stack and Queue Problems 7",
+        "Linked Lists \u2013 Traversal-Based Problems 8",
+        "Tree Basics \u2013 Types and Traversals 9",
+        "Basic Sorting Algorithms 10",
+        "Time and Space Complexity (Introductory Level) Note : Platforms Used: HackerRank",
+        "CodeChef (Beginner Track)",
+        "LeetCode (Easy)"
+      ],
+      "raw_text": "Minimum 7-8 practical\u2019s and assignments based on but not limited to the following topics: 1. Input/Output Basics 2. Conditional Statements and Loops 3. Arrays and Matrices 4. String Manipulation 5. Hash Map, Hash Set, Tree Map, Tree Set 6. Stack and Queue Problems 7. Linked Lists \u2013 Traversal-Based Problems 8. Tree Basics \u2013 Types and Traversals 9. Basic Sorting Algorithms 10. Time and Space Complexity (Introductory Level) Note : Platforms Used: HackerRank, CodeChef (Beginner Track), LeetCode (Easy)"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

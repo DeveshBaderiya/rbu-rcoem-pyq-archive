@@ -1,0 +1,75 @@
+{
+  "course_slug": "self-defence-and-protection-system-03-00-02",
+  "course_code": "25ES03TH0607",
+  "course_name": "Self-defence & Protection System 03-00-02",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "FUNDAMENTALS OF PERSONAL PROTECTION",
+      "hours": null,
+      "topics": [
+        "Concept of personal protection and situational awareness",
+        "basic principles of self-defense",
+        "basic concept of risk assessment and threat perception",
+        "role of physical fitness and training in personal protection"
+      ],
+      "raw_text": "06 Hrs. Concept of personal protection and situational awareness, basic principles of self-defense, basic concept of risk assessment and threat perception, role of physical fitness and training in personal protection."
+    },
+    {
+      "unit_number": 2,
+      "title": "PERSONAL PROTECTIVE EQUIPMENT",
+      "hours": null,
+      "topics": [
+        "Types and classification of body armor",
+        "overview of materials used in ballistic protection (e.g. aramid fibers, ceramic composites)",
+        "basic concept of helmet design and protection levels",
+        "overview of standards and certification of protective equipment"
+      ],
+      "raw_text": "08 Hrs. Types and classification of body armor, overview of materials used in ballistic protection (e.g. aramid fibers, ceramic composites), basic concept of helmet design and protection levels, overview of standards and certification of protective equipment."
+    },
+    {
+      "unit_number": 3,
+      "title": "VEHICLE AND PLATFORM PROTECTION SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Basic concept of vehicle armor and protection levels",
+        "overview of active and passive protection systems",
+        "basic concept of blast and mine protection",
+        "overview of materials used in platform protection"
+      ],
+      "raw_text": "08 Hrs. Basic concept of vehicle armor and protection levels, overview of active and passive protection systems, basic concept of blast and mine protection, overview of materials used in platform protection."
+    },
+    {
+      "unit_number": 4,
+      "title": "CAMOUFLAGE AND CONCEALMENT TECHNIQUES",
+      "hours": null,
+      "topics": [
+        "Principles of camouflage and concealment",
+        "types of camouflage patterns and materials",
+        "basic concept of detection-avoidance (visual, thermal and radar signature reduction)",
+        "applications in defense and civilian contexts"
+      ],
+      "raw_text": "09 Hrs. Principles of camouflage and concealment, types of camouflage patterns and materials, basic concept of detection-avoidance (visual, thermal and radar signature reduction), applications in defense and civilian contexts."
+    },
+    {
+      "unit_number": 5,
+      "title": "EMERGENCY RESPONSE AND SURVIVAL SKILLS",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2025-26 148 of 148 Basic first aid and trauma care in emergency situations",
+        "basic concept of survival skills",
+        "overview of disaster and emergency response procedures",
+        "psychological resilience and stress management in high- risk scenarios"
+      ],
+      "raw_text": "08 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 148 of 148 Basic first aid and trauma care in emergency situations, basic concept of survival skills, overview of disaster and emergency response procedures, psychological resilience and stress management in high- risk scenarios."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

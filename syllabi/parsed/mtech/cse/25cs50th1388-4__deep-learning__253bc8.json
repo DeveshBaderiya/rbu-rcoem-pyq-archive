@@ -1,0 +1,97 @@
+{
+  "course_slug": "deep-learning",
+  "course_code": "25CS50TH1388-4",
+  "course_name": "Deep Learning",
+  "source_file": "RBU-M-tech-2025-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Deep Learning",
+      "hours": null,
+      "topics": [
+        "History of Deep Learning",
+        "McCulloch Pitts Neuron",
+        "Thresholding Logic",
+        "Perceptrons",
+        "Perceptron Learning Algorithm and Convergence",
+        "Multilayer Perceptrons (MLPs)",
+        "Representation Power of MLPs",
+        "Sigmoid Neurons"
+      ],
+      "raw_text": "History of Deep Learning, McCulloch Pitts Neuron, Thresholding Logic, Perceptrons, Perceptron Learning Algorithm and Convergence, Multilayer Perceptrons (MLPs), Representation Power of MLPs, Sigmoid Neurons."
+    },
+    {
+      "unit_number": 2,
+      "title": "Training of Feedforward Neural Networks",
+      "hours": null,
+      "topics": [
+        "Feedforward Neural Networks",
+        "Representation Power of Feedforward Neural Networks",
+        "Training of Feedforward Neural Networks",
+        "Activation Function and Initialization Methods: Sigmoid",
+        "Tanh",
+        "ReLU",
+        "Xavier and He Initialization",
+        "Gradient Descent (GD)"
+      ],
+      "raw_text": "Feedforward Neural Networks, Representation Power of Feedforward Neural Networks, Training of Feedforward Neural Networks, Activation Function and Initialization Methods: Sigmoid, Tanh, ReLU, Xavier and He Initialization, Gradient Descent (GD)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Fine tuning of deep neural networks",
+      "hours": null,
+      "topics": [
+        "Momentum Based GD",
+        "Nesterov Accelerated GD",
+        "Stochastic GD",
+        "AdaGrad",
+        "RMSProp",
+        "Adam Regularization: Bias and Variance",
+        "Overfitting",
+        "Hyperparameters Tuning",
+        "L1 and L2 Regularization",
+        "Data Augmentation and Early Stopping",
+        "Parameter Sharing and Tying"
+      ],
+      "raw_text": "Momentum Based GD, Nesterov Accelerated GD, Stochastic GD, AdaGrad, RMSProp, Adam Regularization: Bias and Variance, Overfitting, Hyperparameters Tuning, L1 and L2 Regularization, Data Augmentation and Early Stopping, Parameter Sharing and Tying."
+    },
+    {
+      "unit_number": 4,
+      "title": "Convolutional Neural Network",
+      "hours": null,
+      "topics": [
+        "Operations of Convolutional Neural Networks",
+        "1D convolution network",
+        "2D convolution network",
+        "backpropagation of CNN",
+        "Self-Supervised Pretraining",
+        "AlexNet",
+        "VGG",
+        "GoogleNet",
+        "Residual Network (ResNet)",
+        "DenseNet",
+        "Transfer Learning"
+      ],
+      "raw_text": "Operations of Convolutional Neural Networks, 1D convolution network, 2D convolution network, backpropagation of CNN, Self-Supervised Pretraining, AlexNet, VGG, GoogleNet, Residual Network (ResNet), DenseNet, Transfer Learning"
+    },
+    {
+      "unit_number": 5,
+      "title": "Sequence Learning Problems",
+      "hours": null,
+      "topics": [
+        "Introduction to sequence learning problems",
+        "Recurrent Neural Networks",
+        "Backpropagation through Time (BPTT)",
+        "Vanishing and Exploding Gradients"
+      ],
+      "raw_text": "Introduction to sequence learning problems, Recurrent Neural Networks, Backpropagation through Time (BPTT), Vanishing and Exploding Gradients"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,111 @@
+{
+  "course_slug": "advanced-digital-system-design",
+  "course_code": "24EE01TH0506-2",
+  "course_name": "Advanced Digital System Design",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "FPGA Foundations for System Design",
+      "hours": 7,
+      "topics": [
+        "Overview of FPGA device families and design flow",
+        "FPGA architecture (CLBs, LUTs, Flip- Flops, DSP slices, BRAM, routing)",
+        "clocking resources (global clocks, PLL/MMCM)",
+        "FPGA fabric mapping",
+        "multi-module design",
+        "I/O planning",
+        "timing constraints",
+        "Static Timing Analysis (STA)",
+        "and timing budget concepts"
+      ],
+      "raw_text": "Overview of FPGA device families and design flow, FPGA architecture (CLBs, LUTs, Flip- Flops, DSP slices, BRAM, routing), clocking resources (global clocks, PLL/MMCM), FPGA fabric mapping, multi-module design, I/O planning, timing constraints, Static Timing Analysis (STA), and timing budget concepts."
+    },
+    {
+      "unit_number": 2,
+      "title": "Synthesizable RTL Coding Fundamentals",
+      "hours": 7,
+      "topics": [
+        "Synthesizable RTL coding practices",
+        "combinational and sequential logic design",
+        "blocking vs. non-blocking assignments",
+        "sensitivity lists",
+        "case vs. if-else statements",
+        "latch and combinational loop avoidance",
+        "reset strategies",
+        "finite state machine (FSM) design",
+        "FPGA resource inference",
+        "and synthesis report analysis"
+      ],
+      "raw_text": "Synthesizable RTL coding practices, combinational and sequential logic design, blocking vs. non-blocking assignments, sensitivity lists, case vs. if-else statements, latch and combinational loop avoidance, reset strategies, finite state machine (FSM) design, FPGA resource inference, and synthesis report analysis."
+    },
+    {
+      "unit_number": 3,
+      "title": "Synthesis-Aware Design (Resource & Power Optimization)",
+      "hours": 7,
+      "topics": [
+        "Resource inference using HDL",
+        "FIFO-based memory design",
+        "FSM encoding techniques",
+        "resource sharing",
+        "power optimization using clock enable and operand isolation",
+        "synthesis optimization with don't-care conditions",
+        "and an overview of fixed-point and floating-point arithmetic for embedded and DSP applications"
+      ],
+      "raw_text": "Resource inference using HDL, FIFO-based memory design, FSM encoding techniques, resource sharing, power optimization using clock enable and operand isolation, synthesis optimization with don't-care conditions, and an overview of fixed-point and floating-point arithmetic for embedded and DSP applications."
+    },
+    {
+      "unit_number": 4,
+      "title": "Timing Closure & High-Performance RTL Design",
+      "hours": 7,
+      "topics": [
+        "Timing optimization through pipelining and register retiming",
+        "resource sharing versus parallel architectures",
+        "critical path analysis",
+        "combinational delay reduction",
+        "parameterized RTL design",
+        "dual-port RAM",
+        "FIFO implementation",
+        "and line buffer design for high-throughput image processing applications. 121",
+        "Pag"
+      ],
+      "raw_text": "Timing optimization through pipelining and register retiming, resource sharing versus parallel architectures, critical path analysis, combinational delay reduction, parameterized RTL design, dual-port RAM, FIFO implementation, and line buffer design for high-throughput image processing applications. 121|Pag"
+    },
+    {
+      "unit_number": 5,
+      "title": "Communication Protocols",
+      "hours": 7,
+      "topics": [
+        "Design and implementation of SPI Master/Slave",
+        "multi-slave SPI communication",
+        "I\u00b2C protocol implementation",
+        "protocol FSM design",
+        "and introduction to AXI4",
+        "AXI4-Lite",
+        "and AXI-Stream interfaces for high-performance FPGA communication"
+      ],
+      "raw_text": "Design and implementation of SPI Master/Slave, multi-slave SPI communication, I\u00b2C protocol implementation, protocol FSM design, and introduction to AXI4, AXI4-Lite, and AXI-Stream interfaces for high-performance FPGA communication"
+    },
+    {
+      "unit_number": 6,
+      "title": "AI-Assisted HDL Design for Industry Protocols",
+      "hours": 7,
+      "topics": [
+        "AI-assisted HDL generation using Large Language Models (LLMs)",
+        "prompt engineering for hardware design",
+        "generation of synthesizable RTL from specifications",
+        "validation through simulation and synthesis",
+        "debugging AI-generated HDL",
+        "and AI-assisted timing constraint generation"
+      ],
+      "raw_text": "AI-assisted HDL generation using Large Language Models (LLMs), prompt engineering for hardware design, generation of synthesizable RTL from specifications, validation through simulation and synthesis, debugging AI-generated HDL, and AI-assisted timing constraint generation."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

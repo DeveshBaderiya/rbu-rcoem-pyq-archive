@@ -1,0 +1,56 @@
+{
+  "course_slug": "basics-of-electrical-systems",
+  "course_code": "EET2004",
+  "course_name": "Basics of Electrical Systems",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Electrical System",
+      "hours": null,
+      "topics": [
+        "Introduction to Electrical System: DC Circuits: Electrical circuit elements (R, L and C)",
+        "voltage and current sources",
+        "Kirchhoff's currentand voltage laws",
+        "analysis of simple circuits with DC excitation",
+        "AC Circuits: Representation of sinusoidal waveforms, peak and RMS values",
+        "Concept of Impedance,Power, Energy",
+        "Electromechanical Systems: Introduction to electromechanical systems: Basics of electric motors",
+        "actuators",
+        "and sensors",
+        "Design considerations for integrating electrical and mechanical components",
+        "Applications of power electronics in mechanical systems",
+        "Selection and sizing of motors for mechanical systems",
+        "Motor control techniques and applications",
+        "Introduction to power converters: Basic schematic introduction to power converters",
+        "Types of Power converter",
+        "AC-DC",
+        "DC-DC",
+        "DC-AC converters",
+        "applications"
+      ],
+      "raw_text": "Introduction to Electrical System: DC Circuits: Electrical circuit elements (R, L and C), voltage and current sources, Kirchhoff's currentand voltage laws, analysis of simple circuits with DC excitation. AC Circuits: Representation of sinusoidal waveforms, peak and RMS values. Concept of Impedance,Power, Energy. Electromechanical Systems: Introduction to electromechanical systems: Basics of electric motors, actuators, and sensors, Design considerations for integrating electrical and mechanical components, Applications of power electronics in mechanical systems. Selection and sizing of motors for mechanical systems, Motor control techniques and applications. Introduction to power converters: Basic schematic introduction to power converters, Types of Power converter, AC-DC, DC-DC, DC-AC converters, applications"
+    },
+    {
+      "unit_number": 2,
+      "title": "Programme Scheme & Syllabi",
+      "hours": null,
+      "topics": [
+        "60 Programme Scheme & Syllabi Energy Storage Systems: Types of Batteries",
+        "working principle",
+        "Important Characteristics for Batteries",
+        "design and selection ofbattery pack for given application",
+        "battery charging",
+        "and BMS introduction"
+      ],
+      "raw_text": "60 Programme Scheme & Syllabi Energy Storage Systems: Types of Batteries, working principle, Important Characteristics for Batteries, design and selection ofbattery pack for given application, battery charging, and BMS introduction."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

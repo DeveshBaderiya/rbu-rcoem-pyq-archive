@@ -1,0 +1,107 @@
+{
+  "course_slug": "operating-systems",
+  "course_code": "ITT5002",
+  "course_name": "Operating Systems",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Concept of Operating Systems, Generations of Operating systems, Types of",
+      "hours": null,
+      "topics": [
+        "Operating Systems, OS Services, System Calls",
+        "Process Management: Concept of a process",
+        "Different states of a Process",
+        "Process State transitions",
+        "Process Control Block (PCB)",
+        "Context switching",
+        "Types of Schedulers and their role",
+        "Scheduling criteria: CPU utilization",
+        "Throughput",
+        "Turnaround Time",
+        "Waiting Time",
+        "Response Time",
+        "Scheduling algorithms: Pre-emptive and Non-pre-emptive: FCFS",
+        "SRTF",
+        "Priority",
+        "Multilevel queue and multilevel feedback queue"
+      ],
+      "raw_text": "Operating Systems, OS Services, System Calls. Process Management: Concept of a process, Different states of a Process, Process State transitions, Process Control Block (PCB), Context switching, Types of Schedulers and their role, Scheduling criteria: CPU utilization, Throughput, Turnaround Time, Waiting Time, Response Time. Scheduling algorithms: Pre-emptive and Non-pre-emptive: FCFS, SRTF, Priority, RR, Multilevel queue and multilevel feedback queue."
+    },
+    {
+      "unit_number": 2,
+      "title": "Threads: difference between a process and a thread, Benefits of threads, Types of threads, Concept",
+      "hours": null,
+      "topics": [
+        "of multithreads",
+        "Inter-process Synchronization: Critical Section",
+        "Race Conditions",
+        "Mutual Exclusion",
+        "Peterson\u2019s solution for synchronization",
+        "Hardware Solutions",
+        "Semaphores",
+        "Monitors",
+        "Classical synchronization Problems: Producer-Consumer Problem",
+        "Reader-Writer Problem",
+        "Dinning Philosopher Problem"
+      ],
+      "raw_text": "of multithreads. Inter-process Synchronization: Critical Section, Race Conditions, Mutual Exclusion, Peterson\u2019s solution for synchronization, Hardware Solutions, Semaphores, Monitors, Classical synchronization Problems: Producer-Consumer Problem, Reader-Writer Problem, Dinning Philosopher Problem."
+    },
+    {
+      "unit_number": 3,
+      "title": "Deadlocks: Necessary and sufficient conditions for Deadlock, Deadlock Prevention, Deadlock",
+      "hours": null,
+      "topics": [
+        "Avoidance: Banker\u2019s algorithm, Deadlock Detection and Recovery"
+      ],
+      "raw_text": "Avoidance: Banker\u2019s algorithm, Deadlock Detection and Recovery."
+    },
+    {
+      "unit_number": 4,
+      "title": "Memory Management: Memory management techniques, contiguous and non-contiguous, paging",
+      "hours": null,
+      "topics": [
+        "and segmentation",
+        "translation look-aside buffers and overheads",
+        "virtual memory and demand PROGRAM paging",
+        "faults and instruction restart",
+        "problems of large address spaces",
+        "tables and replacement algorithms",
+        "miscellaneous issues"
+      ],
+      "raw_text": "and segmentation, translation look-aside buffers and overheads, virtual memory and demand PROGRAM SCHEME & SYLLABUS B. TECH. (INFORMATION TECHNOLOGY) 2023-27 (NEP) paging, faults and instruction restart, problems of large address spaces, tables and replacement algorithms, miscellaneous issues."
+    },
+    {
+      "unit_number": 5,
+      "title": "File Management: Concept of File, Access methods, File types, File operations, Directory",
+      "hours": null,
+      "topics": [
+        "structure, File System structure, Allocation methods, Free-space management",
+        "Disk Management: Disk structure",
+        "Disk scheduling - FCFS",
+        "SSTF",
+        "SCAN",
+        "C-SCAN",
+        "LOOK",
+        "C-LOOK",
+        "Boot block",
+        "Bad blocks",
+        "Protection: Principles",
+        "Rings",
+        "Access Matrix",
+        "Role-based Access Control",
+        "Mandatory Access control",
+        "Capability-based systems",
+        "Language-based protection"
+      ],
+      "raw_text": "structure, File System structure, Allocation methods, Free-space management. Disk Management: Disk structure, Disk scheduling - FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK, Boot block, Bad blocks. Protection: Principles, Rings, Access Matrix, Role-based Access Control, Mandatory Access control, Capability-based systems, Language-based protection."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

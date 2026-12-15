@@ -1,0 +1,101 @@
+{
+  "course_slug": "chemistry",
+  "course_code": "CHT152",
+  "course_name": "Chemistry",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Chemical Bonding",
+      "hours": 7,
+      "topics": [
+        "Bonding in atoms: Primary bonding \u2014 ionic, covalent, metallic",
+        "Secondary bonding \u2014 dipole-dipole",
+        "induced dipole-induced dipole",
+        "London dispersion/van der Waals",
+        "hydrogen bonding",
+        "LCAO-MO Electronic material: Band theory \u2014 metals, insulators, and semiconductors",
+        "Band gaps, doping, silicon wafer production",
+        "Integrated circuits, Light Emitting Diodes (LEDs)"
+      ],
+      "raw_text": "\uf0b7 Bonding in atoms: Primary bonding \u2014 ionic, covalent, metallic. \uf0b7 Secondary bonding \u2014 dipole-dipole, induced dipole-induced dipole, London dispersion/van der Waals, hydrogen bonding. \uf0b7 LCAO-MO Electronic material: Band theory \u2014 metals, insulators, and semiconductors. \uf0b7 Band gaps, doping, silicon wafer production. \uf0b7 Integrated circuits, Light Emitting Diodes (LEDs)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Nano-materials",
+      "hours": 7,
+      "topics": [
+        "Basics of Nanochemistry: Definition of Nano",
+        "carbon age \u2014 new forms of carbon (CNT to Graphene)",
+        "One-dimensional, two-dimensional, and three-dimensional nanostructured materials",
+        "Mechanical, physical, chemical, optical properties",
+        "Application of Nanomaterials: Molecular electronics and nanoelectronics",
+        "Nanotechnology for waste reduction and improved energy efficiency",
+        "Carbon Nanotubes for energy storage",
+        "Hydrogen storage in Carbon Nanotubes"
+      ],
+      "raw_text": "\uf0b7 Basics of Nanochemistry: Definition of Nano, carbon age \u2014 new forms of carbon (CNT to Graphene). \uf0b7 One-dimensional, two-dimensional, and three-dimensional nanostructured materials. \uf0b7 Mechanical, physical, chemical, optical properties. \uf0b7 Application of Nanomaterials: Molecular electronics and nanoelectronics. \uf0b7 Nanotechnology for waste reduction and improved energy efficiency. \uf0b7 Carbon Nanotubes for energy storage. \uf0b7 Hydrogen storage in Carbon Nanotubes."
+    },
+    {
+      "unit_number": 3,
+      "title": "Advanced Materials",
+      "hours": 7,
+      "topics": [
+        "Introduction to Composites and their classification: Ceramic",
+        "Carbon\u2013Carbon composites",
+        "Fiber-Reinforced composites and applications",
+        "Reinforcements: Kevlar, silicon carbide, boron carbide",
+        "Industrial Polymers: Thermoplastics, Thermosetting plastics",
+        "Polymers used in electronic industries and optical media data storage devices"
+      ],
+      "raw_text": "\uf0b7 Introduction to Composites and their classification: Ceramic, Carbon\u2013Carbon composites, Fiber-Reinforced composites and applications. \uf0b7 Reinforcements: Kevlar, silicon carbide, boron carbide. \uf0b7 Industrial Polymers: Thermoplastics, Thermosetting plastics. \uf0b7 Polymers used in electronic industries and optical media data storage devices."
+    },
+    {
+      "unit_number": 4,
+      "title": "Computational Chemistry",
+      "hours": 6,
+      "topics": [
+        "Rate of reaction, order and molecularity of reaction",
+        "Rate expression for zero order, first order, and second order reactions",
+        "Effect of temperature on reaction rates",
+        "Use of computational tools for determining rate of reaction"
+      ],
+      "raw_text": "\uf0b7 Rate of reaction, order and molecularity of reaction. \uf0b7 Rate expression for zero order, first order, and second order reactions. \uf0b7 Effect of temperature on reaction rates. \uf0b7 Use of computational tools for determining rate of reaction."
+    },
+    {
+      "unit_number": 5,
+      "title": "Material Characterization using Different Spectroscopic Techniques",
+      "hours": 7,
+      "topics": [
+        "Fundamentals of spectroscopy",
+        "Infrared Spectroscopy (IR)",
+        "Electronic Spectroscopy",
+        "Nuclear Magnetic Resonance Spectroscopy (NMR)",
+        "Fundamentals of X-Ray Diffraction (XRD)"
+      ],
+      "raw_text": "\uf0b7 Fundamentals of spectroscopy. \uf0b7 Infrared Spectroscopy (IR). \uf0b7 Electronic Spectroscopy. \uf0b7 Nuclear Magnetic Resonance Spectroscopy (NMR). \uf0b7 Fundamentals of X-Ray Diffraction (XRD)."
+    },
+    {
+      "unit_number": 6,
+      "title": "Biomaterials",
+      "hours": 8,
+      "topics": [
+        "Introduction to biomaterials",
+        "Metallic biomaterials like stainless steel, Co-Cr alloy",
+        "Corrosion of metallic implants",
+        "Ceramic biomaterials like calcium phosphate",
+        "bioactive or surface-reactive biomaterials",
+        "Biodegradable polymers",
+        "Biocompatibility"
+      ],
+      "raw_text": "\uf0b7 Introduction to biomaterials. \uf0b7 Metallic biomaterials like stainless steel, Co-Cr alloy. \uf0b7 Corrosion of metallic implants. \uf0b7 Ceramic biomaterials like calcium phosphate, bioactive or surface-reactive biomaterials. \uf0b7 Biodegradable polymers. \uf0b7 Biocompatibility."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

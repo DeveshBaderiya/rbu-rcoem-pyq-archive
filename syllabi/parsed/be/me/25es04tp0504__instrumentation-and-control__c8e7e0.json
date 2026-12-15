@@ -1,0 +1,84 @@
+{
+  "course_slug": "instrumentation-and-control",
+  "course_code": "25ES04TP0504",
+  "course_name": "Instrumentation and Control",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "8Hrs",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2026-27 114 of 257 Measurement Systems",
+        "generalized measurement system",
+        "static and dynamic characteristics of measurement systems",
+        "errors",
+        "Sensors and Industrial Instrumentation Resistive",
+        "capacitive",
+        "inductive- piezoelectric",
+        "Hall effect sensors and associated signal conditioning circuits"
+      ],
+      "raw_text": "Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 114 of 257 Measurement Systems, generalized measurement system, static and dynamic characteristics of measurement systems, errors, Sensors and Industrial Instrumentation Resistive-, capacitive -, inductive- piezoelectric -, Hall effect sensors and associated signal conditioning circuits."
+    },
+    {
+      "unit_number": 2,
+      "title": "8Hrs",
+      "hours": null,
+      "topics": [
+        "Sensors :Working principla,construction of displacement",
+        "velocity (Speed)",
+        "acceleration",
+        "force",
+        "torque",
+        "vibration",
+        "pressure",
+        "temperature flow",
+        "liquid level and viscosity measurement sensors"
+      ],
+      "raw_text": "Sensors :Working principla,construction of displacement, velocity (Speed), acceleration, force, torque, vibration, pressure, temperature flow, liquid level and viscosity measurement sensors"
+    },
+    {
+      "unit_number": 3,
+      "title": "8Hrs",
+      "hours": null,
+      "topics": [
+        "Introduction to data acquisition,types of data acquisition systems elements of data acquisition systems",
+        "A-D D-A convertors",
+        "Signal conditioning"
+      ],
+      "raw_text": "Introduction to data acquisition,types of data acquisition systems elements of data acquisition systems, A-D D-A convertors, Signal conditioning."
+    },
+    {
+      "unit_number": 4,
+      "title": "8Hrs",
+      "hours": null,
+      "topics": [
+        "Introduction of control system and concept of transfer function",
+        "system representation through block diagram and signal flow graph",
+        "transfer function through block diagram simplification and Mason's Gain formula"
+      ],
+      "raw_text": "Introduction of control system and concept of transfer function, system representation through block diagram and signal flow graph, transfer function through block diagram simplification and Mason's Gain formula."
+    },
+    {
+      "unit_number": 5,
+      "title": "8Hrs",
+      "hours": null,
+      "topics": [
+        "Mathematical Modelling of Physical Systems",
+        "mechanical system",
+        "electrical system",
+        "hydraulic systems",
+        "pneumatic system",
+        "thermal systems"
+      ],
+      "raw_text": "Mathematical Modelling of Physical Systems, mechanical system, electrical system, hydraulic systems, pneumatic system, thermal systems."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

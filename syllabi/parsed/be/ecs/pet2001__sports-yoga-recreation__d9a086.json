@@ -1,0 +1,47 @@
+{
+  "course_slug": "sports-yoga-recreation",
+  "course_code": "PET2001",
+  "course_name": "Sports-Yoga-Recreation",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Theory: Introduction",
+      "hours": null,
+      "topics": [
+        "Meaning, definition and importance of health & wellness",
+        "Dimensions of health and wellness",
+        "Factors influencing health and wellness",
+        "Physical fitness, nutrition, habits, age, gender, lifestyle, body types",
+        "Health & wellness through physical activities",
+        "sports",
+        "games",
+        "yoga and recreation activities",
+        "Causes of stress & stress relief through exercise and yoga",
+        "Safety in sport References 1",
+        "Russell, R.P. (1994)",
+        "Health and Fitness Through Physical Education",
+        "USA: Human Kinetics. 2",
+        "Uppal, A.K. (1992)",
+        "Physical Fitness",
+        "New Delhi: Friends Publication. 3",
+        "AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d 1980 Published by Association drive Reston Virginia 4",
+        "Kumar, Ajith. (1984) Yoga Pravesha",
+        "Bengaluru: Rashtrothanna Prakashana. 5",
+        "Devinder K",
+        "Kansal",
+        "A Textbook of Test Evaluation",
+        "Accreditation",
+        "Measurements and Standards (TEAMS \u2018Science)"
+      ],
+      "raw_text": "\u25cf Meaning, definition and importance of health & wellness \u25cf Dimensions of health and wellness \u25cf Factors influencing health and wellness \u25cf Physical fitness, nutrition, habits, age, gender, lifestyle, body types \u25cf Health & wellness through physical activities, sports, games, yoga and recreation activities \u25cf Causes of stress & stress relief through exercise and yoga \u25cf Safety in sport References 1. Russell, R.P. (1994). Health and Fitness Through Physical Education. USA: Human Kinetics. 2. Uppal, A.K. (1992). Physical Fitness. New Delhi: Friends Publication. 3. AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d 1980 Published by Association drive Reston Virginia 4. Kumar, Ajith. (1984) Yoga Pravesha. Bengaluru: Rashtrothanna Prakashana. 5. Dr. Devinder K. Kansal, A Textbook of Test Evaluation, Accreditation, Measurements and Standards (TEAMS \u2018Science)"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -521,9 +521,10 @@ def crawl_with_fallback(
     partition: tuple[int, int] | None = None,
 ) -> tuple[str, list[RemoteEntry]]:
     """Try primary FTP host first, falling back to campus LAN IP if configured."""
-    hosts = [config.ftp_host]
-    if config.ftp_fallback_host and config.ftp_fallback_host != config.ftp_host:
-        hosts.append(config.ftp_fallback_host)
+    hosts = [h for h in (config.ftp_host, config.ftp_fallback_host) if h]
+    hosts = list(dict.fromkeys(hosts))
+    if not hosts:
+        raise RuntimeError("FTP_HOST is not set; set FTP_HOST environment variable.")
 
     errors: list[str] = []
     for host in hosts:

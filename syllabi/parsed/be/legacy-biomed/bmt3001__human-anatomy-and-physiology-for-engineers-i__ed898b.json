@@ -1,0 +1,101 @@
+{
+  "course_slug": "human-anatomy-and-physiology-for-engineers-i",
+  "course_code": "BMT3001",
+  "course_name": "Human Anatomy and Physiology for Engineers - I",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Module \u2013 1 Fundamentals of Anatomy, Cells and Tissues Introduction to ",
+      "hours": null,
+      "topics": [
+        "Module \u2013 1 Fundamentals of Anatomy, Cells and Tissues Introduction to Human Body",
+        "Cell Level Organization",
+        "Types of cell and their function",
+        "Tissue Level"
+      ],
+      "raw_text": "Module \u2013 1 Fundamentals of Anatomy, Cells and Tissues Introduction to Human Body; Cell Level Organization; Types of cell and their function; Tissue Level"
+    },
+    {
+      "unit_number": 2,
+      "title": "Module \u2013 2 Integumentary System and Special senses",
+      "hours": null,
+      "topics": [
+        "Structure and Function of Skin",
+        "Accessory structures of skin",
+        "Skin Wound Healing",
+        "Development and Aging of Integumentary System",
+        "Anatomy and Physiology of Olfaction, Gustation, Vison, Hearing and Equilibrium senses",
+        "Aging of senses"
+      ],
+      "raw_text": "Structure and Function of Skin; Accessory structures of skin; Skin Wound Healing; Development and Aging of Integumentary System; Anatomy and Physiology of Olfaction, Gustation, Vison, Hearing and Equilibrium senses; Aging of senses"
+    },
+    {
+      "unit_number": 3,
+      "title": "Module \u2013 3 Skeletal System",
+      "hours": null,
+      "topics": [
+        "Structure and Function of Bone and the Skeletal System",
+        "Bone formation",
+        "Fracture and Repair",
+        "Types of Bones",
+        "Structure and Function of Axial and Appendicular Skeleton",
+        "Joint and its classification",
+        "Types of Movements at Synovial Joints and Types of Synovial Joints",
+        "Aging of Joints"
+      ],
+      "raw_text": "Structure and Function of Bone and the Skeletal System; Bone formation; Fracture and Repair; Types of Bones; Structure and Function of Axial and Appendicular Skeleton; Joint and its classification; Types of Movements at Synovial Joints and Types of Synovial Joints; Aging of Joints"
+    },
+    {
+      "unit_number": 4,
+      "title": "Module \u2013 4 Muscular System",
+      "hours": null,
+      "topics": [
+        "Overview of Muscular Tissue",
+        "Skeletal Muscle Tissue",
+        "Working of Muscle Fibers",
+        "Metabolism",
+        "Control of Muscle Tension",
+        "Types of Muscle Fiber and Tissue",
+        "Regeneration",
+        "Development and Aging of Muscle"
+      ],
+      "raw_text": "Overview of Muscular Tissue; Skeletal Muscle Tissue; Working of Muscle Fibers; Metabolism; Control of Muscle Tension; Types of Muscle Fiber and Tissue; Regeneration; Development and Aging of Muscle."
+    },
+    {
+      "unit_number": 5,
+      "title": "Module \u2013 5 Digestive System",
+      "hours": null,
+      "topics": [
+        "Overview of the Digestive System",
+        "Layers of the GI Tract",
+        "Neural Innervation of the GI Tract",
+        "Structure and Function of Organs of Digestive system",
+        "Phases of Digestion",
+        "Development and Aging"
+      ],
+      "raw_text": "Overview of the Digestive System; Layers of the GI Tract; Neural Innervation of the GI Tract; Structure and Function of Organs of Digestive system; Phases of Digestion; Development and Aging"
+    },
+    {
+      "unit_number": 6,
+      "title": "Module \u2013 6 Excretory system",
+      "hours": null,
+      "topics": [
+        "Overview of Renal Physiology",
+        "Anatomy and Physiology of the Kidney",
+        "Glomerular Filtration",
+        "Reabsorption and Secretion",
+        "Waste Management of in other body system",
+        "Aging of Urinary System"
+      ],
+      "raw_text": "Overview of Renal Physiology; Anatomy and Physiology of the Kidney; Glomerular Filtration; Reabsorption and Secretion; Waste Management of in other body system; Aging of Urinary System"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

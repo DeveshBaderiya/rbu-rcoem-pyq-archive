@@ -1,0 +1,42 @@
+{
+  "course_slug": "data-exploration-and-visualization-lab",
+  "course_code": "24CS02PR0303",
+  "course_name": "Data Exploration and Visualization Lab",
+  "source_file": "RBU-CSE-AIDS-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Experiments may include, but are not limited to the following",
+      "hours": null,
+      "topics": [
+        "Experiments may include, but are not limited to the following",
+        "Extract data from different sources like text files, APIs, databases"
+      ],
+      "raw_text": "Experiments may include, but are not limited to the following : \u25cf Extract data from different sources like text files, APIs, databases."
+    },
+    {
+      "unit_number": 2,
+      "title": "\u25cf Data loading techniques",
+      "hours": null,
+      "topics": [
+        "Data visualization techniques like plots (line plot, scatter plot, etc)",
+        "charts (bar charts, pie chart, donut chart, etc)",
+        "histograms",
+        "Box and Whisker Plot",
+        "Maps",
+        "Word Clouds",
+        "Network diagrams",
+        "Correlation Matrices",
+        "etc"
+      ],
+      "raw_text": "\u25cf Data visualization techniques like plots (line plot, scatter plot, etc), charts (bar charts, pie chart, donut chart, etc) , histograms, Box and Whisker Plot, Maps, Word Clouds, Network diagrams, Correlation Matrices, etc"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

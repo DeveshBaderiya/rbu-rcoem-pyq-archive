@@ -1,0 +1,45 @@
+{
+  "course_slug": "1course-name-fundamentals-of-indian-classical-dance-bharatnatayam",
+  "course_code": "24HS02PR0105-01",
+  "course_name": "1Course Name: Fundamentals of Indian classical dance:Bharatnatayam",
+  "source_file": "RBUCivilInfraschemesyallbusuptoIVsem.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical-1",
+      "hours": null,
+      "topics": [
+        "Practical-1:OrientationinBharatnatayam Practical- 2:TattuAdavutill8,NaattaAdavu4Steps,PakkaAdavu1step,MettaAdavu1Step,KudittaMettaAda vu4Steps",
+        "Practical-3:Practicesessions"
+      ],
+      "raw_text": "Practical-1:OrientationinBharatnatayam Practical- 2:TattuAdavutill8,NaattaAdavu4Steps,PakkaAdavu1step,MettaAdavu1Step,KudittaMettaAda vu4Steps, Practical-3:Practicesessions"
+    },
+    {
+      "unit_number": 2,
+      "title": "Practical-",
+      "hours": null,
+      "topics": [
+        "4:TattaKudittaAdavu(Metta),TattaKudittaAdavu(Metta)2Steps,TirmanamAdavu3Steps,Kattu Adav-3Steps,KattuAdav-3Steps Practical-5:Practicesessions Practical-6:Tiramanam(front)3Steps,RepeatofTiramanam(Overhead)3Steps,Practical- 7:practicesessions Practical\u20138:finalpracticesessionsandperformances"
+      ],
+      "raw_text": "4:TattaKudittaAdavu(Metta),TattaKudittaAdavu(Metta)2Steps,TirmanamAdavu3Steps,Kattu Adav-3Steps,KattuAdav-3Steps Practical-5:Practicesessions Practical-6:Tiramanam(front)3Steps,RepeatofTiramanam(Overhead)3Steps,Practical- 7:practicesessions Practical\u20138:finalpracticesessionsandperformances."
+    },
+    {
+      "unit_number": 3,
+      "title": "Recommendedreading",
+      "hours": null,
+      "topics": [
+        "IntroductiontoBharata'sNatyasastra,AdyaRangacharya,2011 2",
+        "The NatyasastraandtheBodyinPerformance:EssaysontheAncientText,editedbySreenath Nair,2015 3",
+        "Bharatanatyam How to ... : A Step-by-step Approach to Learn the Classical Form,EshwarJayalakshmi,2011"
+      ],
+      "raw_text": "1. IntroductiontoBharata'sNatyasastra,AdyaRangacharya,2011 2. The NatyasastraandtheBodyinPerformance:EssaysontheAncientText,editedbySreenath Nair,2015 3. Bharatanatyam How to ... : A Step-by-step Approach to Learn the Classical Form,EshwarJayalakshmi,2011"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

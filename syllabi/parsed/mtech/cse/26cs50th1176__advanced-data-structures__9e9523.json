@@ -1,0 +1,73 @@
+{
+  "course_slug": "advanced-data-structures",
+  "course_code": "26CS50TH1176",
+  "course_name": "Advanced Data Structures",
+  "source_file": "RBU-M.-Tech.-26-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Linked Lists: Singly Linked Lists and Operations, Doubly Linked Lists and Operation, Linked",
+      "hours": null,
+      "topics": [
+        "Stacks and Linked Queues"
+      ],
+      "raw_text": "Stacks and Linked Queues."
+    },
+    {
+      "unit_number": 2,
+      "title": "Graphs: Classification, Representation, Breadth First Search, Depth First Search, Connected",
+      "hours": null,
+      "topics": [
+        "Components, Spanning Trees, Shortest Paths"
+      ],
+      "raw_text": "Components, Spanning Trees, Shortest Paths."
+    },
+    {
+      "unit_number": 3,
+      "title": "Dictionaries: Definition, Dictionary Abstract Data Type, Implementation of Dictionaries",
+      "hours": null,
+      "topics": [
+        "Hashing: Open Addressing and Separate Chaining",
+        "Collision Resolution",
+        "Cuckoo Hashing",
+        "Hopscotch Hashing",
+        "Extendible Hashing"
+      ],
+      "raw_text": "Hashing: Open Addressing and Separate Chaining, Collision Resolution, Cuckoo Hashing, Hopscotch Hashing, Extendible Hashing."
+    },
+    {
+      "unit_number": 4,
+      "title": "Red Black Trees: Height of a Red Black Tree, Bottom-Up Red Black Tree & Operations",
+      "hours": null,
+      "topics": [
+        "Insertion",
+        "Deletion and Searching. 2-3 Trees: Advantage of 2-3 trees over Binary Search Trees",
+        "Search and Update Operations on 2-3 Trees",
+        "B+-Trees: Advantage of B+-trees over BSTs",
+        "Height of B+-Tree",
+        "Search and Update Operations on B+-Trees",
+        "Splay Trees: Splaying, Search and Update Operations on Splay Trees"
+      ],
+      "raw_text": "Insertion, Deletion and Searching. 2-3 Trees: Advantage of 2-3 trees over Binary Search Trees, Search and Update Operations on 2-3 Trees. B+-Trees: Advantage of B+-trees over BSTs, Height of B+-Tree, Search and Update Operations on B+-Trees. Splay Trees: Splaying, Search and Update Operations on Splay Trees."
+    },
+    {
+      "unit_number": 5,
+      "title": "Dynamic Programming: Basic Strategy, Multistage Graphs, All Pairs Shortest Path, Optimal",
+      "hours": null,
+      "topics": [
+        "Binary Search Trees",
+        "Traveling Salesman Problem",
+        "String Editing",
+        "Longest Common Subsequence Problem and its variations"
+      ],
+      "raw_text": "Binary Search Trees, Traveling Salesman Problem, String Editing, Longest Common Subsequence Problem and its variations. ."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260806,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

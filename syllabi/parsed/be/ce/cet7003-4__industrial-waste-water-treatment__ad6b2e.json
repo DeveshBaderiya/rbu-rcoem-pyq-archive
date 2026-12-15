@@ -1,0 +1,68 @@
+{
+  "course_slug": "industrial-waste-water-treatment",
+  "course_code": "CET7003-4",
+  "course_name": "Industrial Waste Water Treatment",
+  "source_file": "RCOEM-B.Tech-NEP-4-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Necessity and importance of industrial waste water treatment, Generation of Industrial",
+      "hours": null,
+      "topics": [
+        "wastewater",
+        "characteristics of industrial waste water and its variation",
+        "sampling and analysis of wastewater",
+        "statistical analysis of data",
+        "standards for wastewater disposal",
+        "Environmental impacts due to discharge of wastewater on streams",
+        "land and sewerage system"
+      ],
+      "raw_text": "wastewater, characteristics of industrial waste water and its variation, sampling and analysis of wastewater, statistical analysis of data, standards for wastewater disposal, Environmental impacts due to discharge of wastewater on streams, land and sewerage system."
+    },
+    {
+      "unit_number": 2,
+      "title": "Basic concept of Reuse, Recycling and Resource recovery; Volume and strength reduction",
+      "hours": null,
+      "topics": [
+        "Construction",
+        "working",
+        "design parameters and design of Equalization",
+        "and Neutralization and floatation",
+        "Unit \u2013 III Treatment flow sheet of wastewater from various industries viz",
+        "Pulp and paper, tanning, Sugar, Dairy, Cement, Fertilizers, Metal Finishing, textile, Etc",
+        "Joint treatment of industrial waste"
+      ],
+      "raw_text": "Construction, working, design parameters and design of Equalization, and Neutralization and floatation. Unit \u2013 III Treatment flow sheet of wastewater from various industries viz. Pulp and paper, tanning, Sugar, Dairy, Cement, Fertilizers, Metal Finishing, textile, Etc. Joint treatment of industrial waste."
+    },
+    {
+      "unit_number": 4,
+      "title": "Types of biological processes used in treatment of wastewater. Construction, working and",
+      "hours": null,
+      "topics": [
+        "design parameters of Stabilization pond",
+        "aerated lagoon",
+        "oxidation ditch",
+        "biological de- nitrification processes",
+        "membrane biological reactors",
+        "Anaerobic treatment of industrial wastewater"
+      ],
+      "raw_text": "design parameters of Stabilization pond, aerated lagoon, oxidation ditch, biological de- nitrification processes, membrane biological reactors. Anaerobic treatment of industrial wastewater."
+    },
+    {
+      "unit_number": 5,
+      "title": "Industrial waste survey; Stream sanitation, stream sampling, Stream survey; Principles and",
+      "hours": null,
+      "topics": [
+        "techniques for Industrial pollution prevention and control"
+      ],
+      "raw_text": "techniques for Industrial pollution prevention and control."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

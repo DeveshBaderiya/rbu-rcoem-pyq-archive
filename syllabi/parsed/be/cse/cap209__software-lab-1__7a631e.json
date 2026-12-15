@@ -1,0 +1,30 @@
+{
+  "course_slug": "software-lab-1",
+  "course_code": "CAP209",
+  "course_name": "Software Lab - 1",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Dev Ops",
+      "hours": null,
+      "topics": [
+        "Introduction to Dev Ops",
+        "Version Control System (Git and Git Hub)",
+        "Integration, Deployment and Building (Jenkins)",
+        "Resource Management and Configuration (Puppet and Chef)",
+        "Containerization (Docker)",
+        "Working with Nagios Monitoring Tool",
+        "Cloud services and DevOps"
+      ],
+      "raw_text": "\uf0b7 Introduction to Dev Ops. \uf0b7 Version Control System (Git and Git Hub). \uf0b7 Integration, Deployment and Building (Jenkins). \uf0b7 Resource Management and Configuration (Puppet and Chef). \uf0b7 Containerization (Docker). \uf0b7 Working with Nagios Monitoring Tool. \uf0b7 Cloud services and DevOps."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250107,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

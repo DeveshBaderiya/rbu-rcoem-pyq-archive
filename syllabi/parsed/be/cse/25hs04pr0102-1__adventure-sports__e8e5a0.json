@@ -1,0 +1,29 @@
+{
+  "course_slug": "adventure-sports",
+  "course_code": "25HS04PR0102-1",
+  "course_name": "Adventure Sports",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Pattern of Classes",
+      "hours": null,
+      "topics": [
+        "Tent pitching, knot practice session and Tent allotment",
+        "Activities like Jumaring and Climbing",
+        "Individual challenge like Burma bridge, ladder bridge, multi vine",
+        "Group Task like improvise raft making and Kayaking",
+        "activities like Archery rifle shooting",
+        "cycle ride Pattern of Classes: 2 Days and 1 Night Camp"
+      ],
+      "raw_text": "\uf0b7 Tent pitching, knot practice session and Tent allotment \uf0b7 Activities like Jumaring and Climbing \uf0b7 Individual challenge like Burma bridge, ladder bridge, multi vine \uf0b7 Group Task like improvise raft making and Kayaking \uf0b7 activities like Archery rifle shooting, cycle ride Pattern of Classes: 2 Days and 1 Night Camp"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

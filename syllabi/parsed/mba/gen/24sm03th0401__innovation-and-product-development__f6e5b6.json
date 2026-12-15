@@ -1,0 +1,95 @@
+{
+  "course_slug": "innovation-and-product-development",
+  "course_code": "24SM03TH0401",
+  "course_name": "Innovation and Product Development",
+  "source_file": "9-MBA_Track2__Entrepreneurship-and-Venture-Development.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Innovation & Product Development: What is",
+      "hours": null,
+      "topics": [
+        "Innovation? Disruptive vs",
+        "Incremental Innovation, Case Studies: Successful vs",
+        "Failed Product Innovations",
+        "The Role of Creativity in Product Development",
+        "Technology Trends & Emerging Markets",
+        "The Innovator\u2019s Dilemma: Why companies fail to innovate",
+        "Activity: Brainstorm an innovative product idea based on a real-world problem"
+      ],
+      "raw_text": "Innovation? Disruptive vs. Incremental Innovation, Case Studies: Successful vs. Failed Product Innovations, The Role of Creativity in Product Development, Technology Trends & Emerging Markets, The Innovator\u2019s Dilemma: Why companies fail to innovate. Activity: Brainstorm an innovative product idea based on a real-world problem"
+    },
+    {
+      "unit_number": 2,
+      "title": "Understanding User Needs: User-Centric Approach to Innovation",
+      "hours": null,
+      "topics": [
+        "Conducting User Research & Customer Interviews",
+        "Identifying Pain Points",
+        "Needs",
+        "& Desires",
+        "Empathy Mapping & Customer Personas",
+        "Analysing Market Trends & Competitive Landscape Activity: Conduct a Customer Discovery exercise for a business idea"
+      ],
+      "raw_text": "Conducting User Research & Customer Interviews, Identifying Pain Points, Needs, & Desires, Empathy Mapping & Customer Personas, Analysing Market Trends & Competitive Landscape Activity: Conduct a Customer Discovery exercise for a business idea"
+    },
+    {
+      "unit_number": 3,
+      "title": "Prototyping & Iterative Development: Concept to Prototype: Low vs. High",
+      "hours": null,
+      "topics": [
+        "Fidelity Prototypes",
+        "building a Minimum Viable Product (MVP)",
+        "User Testing & Feedback Loops",
+        "Rapid Experimentation & A/B Testing",
+        "The Lean Startup Approach: Build-Measure-Learn Cycle",
+        "Activity: Develop a paper prototype or wireframe for a product idea and conduct a usability test"
+      ],
+      "raw_text": "Fidelity Prototypes, building a Minimum Viable Product (MVP), User Testing & Feedback Loops, Rapid Experimentation & A/B Testing, The Lean Startup Approach: Build-Measure-Learn Cycle, Activity: Develop a paper prototype or wireframe for a product idea and conduct a usability test"
+    },
+    {
+      "unit_number": 4,
+      "title": "Bringing a Product to Market: Product Roadmap & Feature Prioritisation",
+      "hours": null,
+      "topics": [
+        "Manufacturing & Production Considerations",
+        "Pricing Strategies & Business Models",
+        "Marketing & Positioning a New Product",
+        "Funding & Investment for Product Development",
+        "Activity: Develop a Go-To-Market Strategy for a product idea"
+      ],
+      "raw_text": "Manufacturing & Production Considerations, Pricing Strategies & Business Models, Marketing & Positioning a New Product, Funding & Investment for Product Development, Activity: Develop a Go-To-Market Strategy for a product idea"
+    },
+    {
+      "unit_number": 5,
+      "title": "Scaling & Achieving Product-Market Fit: What is Product-Market Fit",
+      "hours": null,
+      "topics": [
+        "(PMF)? Metrics to Measure PMF",
+        "Retention",
+        "NPS",
+        "Churn Rate",
+        "Pivoting Based on Market Feedback",
+        "Growth Hacking & Scaling Strategies",
+        "Sustaining Innovation & Staying Competitive Activity: Conduct a PMF Assessment for a chosen startup or business Recommended Books & Readings: 1",
+        "Innovator's Playbook: How to Create Great Products",
+        "Services and Experiences that Your Customers Will Love: Nathan Baird",
+        "Wiley Publications 2",
+        "New Products Management: Merle Crawford",
+        "Anthony Di Benedetto",
+        "McGraw- Hill Publications 3",
+        "An Introduction to Critical Thinking and Creativity: Think More, Think Better: J",
+        "Lau, Wiley Publications",
+        "Minor in Entrepreneurship and Venture Development SYLLABUS"
+      ],
+      "raw_text": "(PMF)? Metrics to Measure PMF, Retention, NPS, Churn Rate, Pivoting Based on Market Feedback, Growth Hacking & Scaling Strategies, Sustaining Innovation & Staying Competitive Activity: Conduct a PMF Assessment for a chosen startup or business Recommended Books & Readings: 1. Innovator's Playbook: How to Create Great Products, Services and Experiences that Your Customers Will Love: Nathan Baird, Wiley Publications 2. New Products Management: Merle Crawford, Anthony Di Benedetto, McGraw- Hill Publications 3. An Introduction to Critical Thinking and Creativity: Think More, Think Better: J. Y. F. Lau, Wiley Publications BTech Semester V | Minor in Entrepreneurship and Venture Development SYLLABUS"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250707,
+  "is_latest": false,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

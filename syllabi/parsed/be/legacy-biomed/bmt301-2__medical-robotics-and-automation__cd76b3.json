@@ -1,0 +1,90 @@
+{
+  "course_slug": "medical-robotics-and-automation",
+  "course_code": "BMT301-2",
+  "course_name": "Medical Robotics & Automation",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic Concepts: Definition and origin of robotics",
+      "hours": 7,
+      "topics": [
+        "Basic Concepts: Definition and origin of robotics",
+        "Different types of robotics",
+        "various generations of robots",
+        "Asimov\u2019s law s of robotics",
+        "Degrees of freedom \u2013 dynamic stabilization of robots"
+      ],
+      "raw_text": "Basic Concepts: Definition and origin of robotics, Different types of robotics, various generations of robots, Asimov\u2019s law s of robotics, Degrees of freedom \u2013 dynamic stabilization of robots"
+    },
+    {
+      "unit_number": 2,
+      "title": "Review of Mathematical Preliminaries",
+      "hours": 7,
+      "topics": [
+        "Review of Mathematical Preliminaries",
+        "Robot Forward Kinematics - Position",
+        "velocity",
+        "and acceleration analysis",
+        "Robot Inverse Kinematics",
+        "Manipulator Jacobian"
+      ],
+      "raw_text": "Review of Mathematical Preliminaries, Robot Forward Kinematics - Position, velocity, and acceleration analysis, Robot Inverse Kinematics, Manipulator Jacobian"
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to medical robotics applications and paradigms",
+      "hours": 7,
+      "topics": [
+        "Introduction to medical robotics applications and paradigms",
+        "robotics exoskeleton military applications",
+        "Robotic control and sensing systems",
+        "human-robot interaction",
+        "Basic control concepts -impedance",
+        "admittance"
+      ],
+      "raw_text": "Introduction to medical robotics applications and paradigms, robotics exoskeleton military applications, Robotic control and sensing systems, human-robot interaction, Basic control concepts -impedance, admittance"
+    },
+    {
+      "unit_number": 4,
+      "title": "Minimally Invasive Surgery (MIS)",
+      "hours": 7,
+      "topics": [
+        "Minimally Invasive Surgery (MIS)",
+        "Human-machine interfaces",
+        "Robot design concepts",
+        "Video images in MIS",
+        "Augmented reality",
+        "Image-Guided Interventions",
+        "Robot compatibility with medical imagers(e.g., MRI, US, X- ray, CT)",
+        "Image segmentation and modeling",
+        "Tracking devices",
+        "Surgical navigation",
+        "Calibration"
+      ],
+      "raw_text": "Minimally Invasive Surgery (MIS), Human-machine interfaces, Robot design concepts, Video images in MIS, Augmented reality, Image-Guided Interventions, Robot compatibility with medical imagers(e.g., MRI, US, X- ray, CT), Image segmentation and modeling, Tracking devices, Surgical navigation, Calibration"
+    },
+    {
+      "unit_number": 5,
+      "title": "Case Studies: Cardiac",
+      "hours": 7,
+      "topics": [
+        "Case Studies: Cardiac",
+        "abdominal",
+        "and urologic procedures with tele-operated robots",
+        "Robotic catheters for heart electrophysiology",
+        "Orthopedic surgery with cooperative robots",
+        "Prostate interventions with manual robots",
+        "Rehabilitation robotics"
+      ],
+      "raw_text": "Case Studies: Cardiac, abdominal, and urologic procedures with tele-operated robots, Robotic catheters for heart electrophysiology, Orthopedic surgery with cooperative robots, Prostate interventions with manual robots, Rehabilitation robotics"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

@@ -1,0 +1,64 @@
+{
+  "course_slug": "behavioural-skills-lab",
+  "course_code": "26SM50PR1180",
+  "course_name": "Behavioural Skills Lab",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of Individual Behaviour Johari Window exercise (self-awareness & feedback), Locus of",
+      "hours": null,
+      "topics": [
+        "Control scale, Case analysis: individual behaviour in workplace scenarios"
+      ],
+      "raw_text": "Control scale, Case analysis: individual behaviour in workplace scenarios."
+    },
+    {
+      "unit_number": 2,
+      "title": "Personality & Perception Personality assessment (Big Five / MBTI-style discussion), Perception experiment",
+      "hours": null,
+      "topics": [
+        "(ambiguous images, bias testing)",
+        "Role play: perception errors in hiring/performance appraisal",
+        "Video-based analysis of stereotyping & halo effect Thematic Apperception Test"
+      ],
+      "raw_text": "(ambiguous images, bias testing), Role play: perception errors in hiring/performance appraisal, Video-based analysis of stereotyping & halo effect Thematic Apperception Test."
+    },
+    {
+      "unit_number": 3,
+      "title": "Workplace Mind-set & drive Job satisfaction survey design & analysis ,Motivation mapping (intrinsic vs",
+      "hours": null,
+      "topics": [
+        "extrinsic) ,Case discussion: demotivated employee",
+        "Simulation: designing a motivation strategy for a team"
+      ],
+      "raw_text": "extrinsic) ,Case discussion: demotivated employee , Simulation: designing a motivation strategy for a team."
+    },
+    {
+      "unit_number": 4,
+      "title": "Group dynamics & interpersonal effectiveness Team-building exercises (survival game, marshmallow",
+      "hours": null,
+      "topics": [
+        "challenge) ,Group role analysis (leader, facilitator, blocker, etc.) ,Conflict handling styles assessment (Thomas-Kilmann",
+        "Role play: workplace conflict scenarios"
+      ],
+      "raw_text": "challenge) ,Group role analysis (leader, facilitator, blocker, etc.) ,Conflict handling styles assessment (Thomas-Kilmann) , Role play: workplace conflict scenarios."
+    },
+    {
+      "unit_number": 5,
+      "title": "Organizational systems & adaptability Culture mapping of a real company Case study: failed change",
+      "hours": null,
+      "topics": [
+        "initiative Simulation: managing resistance to change Group discussion: \u201cToxic vs. healthy cultures\u201d"
+      ],
+      "raw_text": "initiative Simulation: managing resistance to change Group discussion: \u201cToxic vs. healthy cultures\u201d."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

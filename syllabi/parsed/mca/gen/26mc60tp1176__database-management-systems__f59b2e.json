@@ -1,0 +1,92 @@
+{
+  "course_slug": "database-management-systems",
+  "course_code": "26MC60TP1176",
+  "course_name": "Database Management Systems",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Database Management Systems",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Conventional File Processing System",
+        "Components of DBMS",
+        "Advantages and Disadvantages",
+        "Three-level Architecture proposal for DBMS",
+        "Abstraction and Data Integration",
+        "Data Independence",
+        "Data Models: Introduction",
+        "Types of Data Models",
+        "Entity-Relationship Model: E-R diagram",
+        "Reduction to relational schemas",
+        "Generalization",
+        "Specialization & Aggregation",
+        "The Relational Model: Keys, Relationship, Integrity rules, Relational Algebra"
+      ],
+      "raw_text": "Introduction, Conventional File Processing System, Components of DBMS, Advantages and Disadvantages, Three-level Architecture proposal for DBMS, Abstraction and Data Integration, Data Independence. Data Models: Introduction, Types of Data Models, Entity-Relationship Model: E-R diagram, Reduction to relational schemas, Generalization, Specialization & Aggregation. The Relational Model: Keys, Relationship, Integrity rules, Relational Algebra."
+    },
+    {
+      "unit_number": 2,
+      "title": "SQL: Overview of SQL, DDL, integrity constraints, DML, set operations, null values, aggregate",
+      "hours": null,
+      "topics": [
+        "functions, sub-queries",
+        "Intermediate SQL: Joins, Views",
+        "Advanced SQL: Introduction to PL-SQL, Cursors, Triggers"
+      ],
+      "raw_text": "functions, sub-queries. Intermediate SQL: Joins, Views. Advanced SQL: Introduction to PL-SQL, Cursors, Triggers"
+    },
+    {
+      "unit_number": 3,
+      "title": "Relational Database Design: Functional Dependency, Normalization",
+      "hours": null,
+      "topics": [
+        "File Organization",
+        "Indexing and Hashing: Introduction",
+        "Ordered indices",
+        "B-Tree and B+-Tree file organization",
+        "Static & Dynamic hashing"
+      ],
+      "raw_text": "File Organization, Indexing and Hashing: Introduction, Ordered indices, B-Tree and B+-Tree file organization, Static & Dynamic hashing."
+    },
+    {
+      "unit_number": 4,
+      "title": "Query Processing and Optimization",
+      "hours": null,
+      "topics": [
+        "Query Processing: Overview, Selection Operation, Join Operation",
+        "Query Optimization: Overview",
+        "Transformation of Relational Expressions",
+        "Cost-Based Optimization",
+        "Heuristic Optimization. 12 Concurrency Control and Database Recovery: Concept of Transaction",
+        "Serializability",
+        "locking protocols",
+        "Deadlock Detection and Recovery"
+      ],
+      "raw_text": "Query Processing: Overview, Selection Operation, Join Operation. Query Optimization: Overview, Transformation of Relational Expressions, Cost-Based Optimization, Heuristic Optimization. 12 Concurrency Control and Database Recovery: Concept of Transaction, Serializability, locking protocols. Deadlock Detection and Recovery."
+    },
+    {
+      "unit_number": 5,
+      "title": "NoSQL Databases: Introduction to NoSQL, Difference between SQL and NoSQL, Types of",
+      "hours": null,
+      "topics": [
+        "NoSQL Databases",
+        "MongoDB: Introduction to MongoDB",
+        "JSON Documents & Collections",
+        "CRUD Operations in MongoDB",
+        "Indexing in MongoDB",
+        "Aggregation Framework",
+        "Advantages of MongoDB"
+      ],
+      "raw_text": "NoSQL Databases. MongoDB: Introduction to MongoDB, JSON Documents & Collections, CRUD Operations in MongoDB, Indexing in MongoDB, Aggregation Framework, Advantages of MongoDB"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

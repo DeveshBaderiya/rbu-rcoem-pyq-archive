@@ -1,0 +1,125 @@
+{
+  "course_slug": "microcontroller-and-interfacing",
+  "course_code": "24ES03TH0303",
+  "course_name": "Microcontroller and Interfacing",
+  "source_file": "RAI-2024-25_scheme-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to microcontrollers",
+      "hours": null,
+      "topics": [
+        "Micro-controller Vs Micro-processor",
+        "Embedded System",
+        "Criterion for selection of Microcontrollers",
+        "Other members of 8051 Family",
+        "8051 architecture",
+        "Pin diagram",
+        "clock and oscillator",
+        "flags",
+        "PSW register",
+        "Internal Memory",
+        "External Memory",
+        "Idle mode",
+        "Power down mode",
+        "SFR\u2018s",
+        "counter",
+        "timer",
+        "I/O Port Pins and their functions",
+        "Assembling and running an 8051 Program"
+      ],
+      "raw_text": "07 Hrs. Micro-controller Vs Micro-processor, Embedded System, Criterion for selection of Microcontrollers, Other members of 8051 Family, 8051 architecture, Pin diagram, clock and oscillator, flags, PSW register, Internal Memory, External Memory, Idle mode, Power down mode, SFR\u2018s, counter, timer, I/O Port Pins and their functions, Assembling and running an 8051 Program."
+    },
+    {
+      "unit_number": 2,
+      "title": "Microcontroller Instruction Set and programming",
+      "hours": null,
+      "topics": [
+        "Register Banks",
+        "ROM Memory Map",
+        "RAM Memory Map",
+        "Program Counter",
+        "Stack in 8051",
+        "Overview of Assembly Language instruction set",
+        "Addressing modes of 8051",
+        "Advantages of 8051 Programming in Embedded C",
+        "Data types in Embedded C",
+        "Timer & Counter Programming",
+        "Serial Communication",
+        "Interrupts"
+      ],
+      "raw_text": "08 Hrs. Register Banks, ROM Memory Map, RAM Memory Map, Program Counter, Stack in 8051, Overview of Assembly Language instruction set, Addressing modes of 8051, Advantages of 8051 Programming in Embedded C, Data types in Embedded C, Timer & Counter Programming, Serial Communication, Interrupts."
+    },
+    {
+      "unit_number": 3,
+      "title": "8051 Interfacing 08",
+      "hours": null,
+      "topics": [
+        "LCD and Keyboard Interfacing",
+        "Sensor Interfacing",
+        "Ultrasonic and IR distance sensor interfacing for obstacle detection",
+        "DC motor control via PWM and H-Bridge (L293D)",
+        "Servo motor interfacing for robotic arm positioning",
+        "Interfacing external SRAM",
+        "EPROM/Flash memory to 8051 microcontroller",
+        "Interfacing external RAM and Flash",
+        "Timing diagrams and wait states in memory interfacing",
+        "8051 69 RBU",
+        "Nagpur ( Interfacing with 8255"
+      ],
+      "raw_text": "LCD and Keyboard Interfacing, Sensor Interfacing, Ultrasonic and IR distance sensor interfacing for obstacle detection, DC motor control via PWM and H-Bridge (L293D), Servo motor interfacing for robotic arm positioning, Interfacing external SRAM, EPROM/Flash memory to 8051 microcontroller, Interfacing external RAM and Flash, Timing diagrams and wait states in memory interfacing, 8051 69 RBU, Nagpur (B. Tech. Robotics &AI) Interfacing with 8255"
+    },
+    {
+      "unit_number": 4,
+      "title": "Communications and protocols",
+      "hours": null,
+      "topics": [
+        "Buses and protocols",
+        "RS-232C",
+        "RS-485",
+        "I2C",
+        "SPI",
+        "Modbus",
+        "CAN",
+        "DeviceNet",
+        "EtherNet/IP Protocols",
+        "Wireless Protocols",
+        "Protocols for IIoT",
+        "IR sensors",
+        "Wireless Sensors & Actuators Network",
+        "MQTT protocol for robot telemetry and IIoT data pipelines",
+        "BLE (Bluetooth Low Energy) for short-range robot communication",
+        "Zigbee/Thread for mesh-based wireless sensor networks",
+        "LoRaWAN for long-range low-power field robots",
+        "OPC-UA for smart factory and collaborative robot integration"
+      ],
+      "raw_text": "Buses and protocols, RS-232C, RS-485, I2C, SPI, Modbus, CAN, DeviceNet, EtherNet/IP Protocols, Wireless Protocols, Protocols for IIoT, IR sensors, Wireless Sensors & Actuators Network, MQTT protocol for robot telemetry and IIoT data pipelines, BLE (Bluetooth Low Energy) for short-range robot communication, Zigbee/Thread for mesh-based wireless sensor networks, LoRaWAN for long-range low-power field robots, OPC-UA for smart factory and collaborative robot integration."
+    },
+    {
+      "unit_number": 5,
+      "title": "ARM Microcontroller",
+      "hours": null,
+      "topics": [
+        "Features",
+        "comparison & selection of ARM series as per application (Cortex-M0/M3/M4/M7/M33 selection for robotics workloads)",
+        "ATMEL AVR architecture \u2014 MCU",
+        "Program and Data memory organization",
+        "Pin out diagram",
+        "Overview of instruction set",
+        "STM32 as practical ARM platform: HAL library",
+        "advanced PWM for BLDC/servo control",
+        "DMA for sensor pipelines",
+        "FreeRTOS task and queue model for real-time robot firmware",
+        "micro-ROS on FreeRTOS as bridge between embedded firmware and ROS2 ecosystem"
+      ],
+      "raw_text": "Features, comparison & selection of ARM series as per application (Cortex-M0/M3/M4/M7/M33 selection for robotics workloads), ATMEL AVR architecture \u2014 MCU, Program and Data memory organization, Pin out diagram, Overview of instruction set, STM32 as practical ARM platform: HAL library, advanced PWM for BLDC/servo control, DMA for sensor pipelines, FreeRTOS task and queue model for real-time robot firmware, micro-ROS on FreeRTOS as bridge between embedded firmware and ROS2 ecosystem"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

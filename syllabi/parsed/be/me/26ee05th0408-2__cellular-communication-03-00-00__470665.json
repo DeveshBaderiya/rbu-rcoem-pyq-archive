@@ -1,0 +1,74 @@
+{
+  "course_slug": "cellular-communication-03-00-00",
+  "course_code": "26EE05TH0408-2",
+  "course_name": "Cellular Communication 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO CELLULAR COMMUNICATION",
+      "hours": null,
+      "topics": [
+        "0 Evolution of cellular systems",
+        "cellular system architecture",
+        "basic concept of cell structure",
+        "overview of mobile station and base station"
+      ],
+      "raw_text": "0 Evolution of cellular systems, cellular system architecture, basic concept of cell structure, overview of mobile station and base station."
+    },
+    {
+      "unit_number": 2,
+      "title": "CELLULAR CONCEPTS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of frequency reuse",
+        "channel assignment strategies",
+        "basic concept of cell splitting and sectoring",
+        "overview of handoff strategies"
+      ],
+      "raw_text": "0 Basic concept of frequency reuse, channel assignment strategies, basic concept of cell splitting and sectoring, overview of handoff strategies."
+    },
+    {
+      "unit_number": 3,
+      "title": "1G AND 2G TECHNOLOGIES",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of 1G analog cellular systems",
+        "overview of 2G digital cellular systems: GSM architecture",
+        "basic concept of GSM channels and services"
+      ],
+      "raw_text": "0 Basic concept of 1G analog cellular systems, overview of 2G digital cellular systems: GSM architecture, basic concept of GSM channels and services."
+    },
+    {
+      "unit_number": 4,
+      "title": "3G TECHNOLOGIES",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of 3G network architecture",
+        "overview of UMTS/WCDMA",
+        "3G services and applications",
+        "basic concept of the evolution from 2G to 3G"
+      ],
+      "raw_text": "0 Basic concept of 3G network architecture, overview of UMTS/WCDMA, 3G services and applications, basic concept of the evolution from 2G to 3G."
+    },
+    {
+      "unit_number": 5,
+      "title": "CELLULAR NETWORK PLANNING",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of cellular network planning",
+        "basic concept of capacity estimation",
+        "overview of interference management",
+        "case studies of cellular network deployment"
+      ],
+      "raw_text": "0 Basic concept of cellular network planning, basic concept of capacity estimation, overview of interference management, case studies of cellular network deployment."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

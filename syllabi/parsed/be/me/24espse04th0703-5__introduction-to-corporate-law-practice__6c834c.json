@@ -1,0 +1,82 @@
+{
+  "course_slug": "introduction-to-corporate-law-practice",
+  "course_code": "24ESPSE04TH0703-5",
+  "course_name": "Introduction to Corporate Law Practice",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of Corporate Law",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "historical development",
+        "key statutes \u2013 Companies Act 2013",
+        "SEBI regulations",
+        "corporate personality",
+        "types of companies. 9"
+      ],
+      "raw_text": "Introduction, historical development, key statutes \u2013 Companies Act 2013, SEBI regulations, corporate personality, types of companies. 9"
+    },
+    {
+      "unit_number": 2,
+      "title": "Incorporation and Capital Structure",
+      "hours": null,
+      "topics": [
+        "9 Formation",
+        "Memorandum and Articles of Association",
+        "capital structure",
+        "types of shares",
+        "issue and allotment",
+        "regulatory requirements"
+      ],
+      "raw_text": "9 Formation, Memorandum and Articles of Association, capital structure, types of shares, issue and allotment, regulatory requirements."
+    },
+    {
+      "unit_number": 3,
+      "title": "Corporate Governance and Management",
+      "hours": null,
+      "topics": [
+        "9 Directors: appointment, duties, liabilities",
+        "board meetings",
+        "corporate social responsibility (CSR)",
+        "stakeholder roles"
+      ],
+      "raw_text": "9 Directors: appointment, duties, liabilities; board meetings; corporate social responsibility (CSR); stakeholder roles."
+    },
+    {
+      "unit_number": 4,
+      "title": "Regulatory Compliance and Legal Procedures",
+      "hours": null,
+      "topics": [
+        "9 Teaching and Evaluation Scheme Session: 2024-25 109 of 151 Audits",
+        "disclosures",
+        "annual filings",
+        "penalties for non-compliance",
+        "role of Company Secretary",
+        "dispute resolution"
+      ],
+      "raw_text": "9 Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 109 of 151 Audits, disclosures, annual filings, penalties for non-compliance, role of Company Secretary, dispute resolution."
+    },
+    {
+      "unit_number": 5,
+      "title": "Recent Trends and Case Studies in Corporate Law",
+      "hours": null,
+      "topics": [
+        "9 Corporate frauds (e.g., Satyam)",
+        "insider trading",
+        "mergers & acquisitions",
+        "whistleblower protection",
+        "NCLT/NCLAT rulings"
+      ],
+      "raw_text": "9 Corporate frauds (e.g., Satyam), insider trading, mergers & acquisitions, whistleblower protection, NCLT/NCLAT rulings."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

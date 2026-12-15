@@ -14,7 +14,7 @@ from pyq_pipeline.notifier import (
 
 def test_format_change_summary():
     subject, body = format_change_summary(
-        status={"host": "103.220.82.76", "checked_at": "2026-11-30T00:00:00Z", "diff_hash": "abc123"},
+        status={"host": "ftp.example.invalid", "checked_at": "2026-11-30T00:00:00Z", "diff_hash": "abc123"},
         added=[{"ftp_path": "/B. E/CSE/OS.pdf", "size": 12345}],
         modified=[],
         removed=[],
@@ -32,7 +32,7 @@ def test_cmd_notify_uses_github_issue_without_smtp_password(tmp_path: Path, monk
         json.dumps(
             {
                 "status": {
-                    "host": "103.220.82.76",
+                    "host": "ftp.example.invalid",
                     "checked_at": "2026-11-30T00:00:00Z",
                     "changed": True,
                     "diff_hash": "deadbeef01",
@@ -81,7 +81,7 @@ def test_read_github_gist_json_authenticates_and_skips_duplicate_hash(tmp_path: 
         json.dumps(
             {
                 "status": {
-                    "host": "103.220.82.76",
+                    "host": "ftp.example.invalid",
                     "checked_at": "2026-12-01T00:00:00Z",
                     "changed": True,
                     "diff_hash": "already123",
@@ -177,7 +177,7 @@ def test_update_github_gist_retries_transient_503_and_sends_smtp(monkeypatch):
     monkeypatch.setenv("NOTIFY_EMAIL", "owner@example.com")
     with patch("pyq_pipeline.notifier.smtplib.SMTP_SSL", FakeSMTP):
         send_change_email(
-            status={"host": "103.220.82.76", "checked_at": "now", "diff_hash": "h1"},
+            status={"host": "ftp.example.invalid", "checked_at": "now", "diff_hash": "h1"},
             added=[{"ftp_path": "/a.pdf", "size": 42}],
             modified=[],
             removed=[],

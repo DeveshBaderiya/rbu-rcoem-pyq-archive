@@ -1,0 +1,70 @@
+{
+  "course_slug": "millimeterwave-communication-honors-course",
+  "course_code": "26EE05HT0601",
+  "course_name": "MillimeterWave Communication (HONORS Course)",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Millimeter wave characteristics \u2013 Millimeter wave characteristics, Radio wave propagation",
+      "hours": null,
+      "topics": [
+        "for mm wave, emerging applications of millimeter wave communications"
+      ],
+      "raw_text": "for mm wave, emerging applications of millimeter wave communications."
+    },
+    {
+      "unit_number": 2,
+      "title": "Radio Wave propagation for mm wave: Large-scale propagation channel effects, small",
+      "hours": null,
+      "topics": [
+        "scale channel effects, Path loss, directivity"
+      ],
+      "raw_text": "scale channel effects, Path loss, directivity"
+    },
+    {
+      "unit_number": 3,
+      "title": "Millimeter",
+      "hours": null,
+      "topics": [
+        "wave Communication Systems: Modulations for millimeter wave communications: OOK",
+        "PSK",
+        "FSK",
+        "QAM",
+        "OFDM",
+        "Transceiver architecture",
+        "Millimeter wave calibration",
+        "Millimeter wave design considerations"
+      ],
+      "raw_text": "wave Communication Systems: Modulations for millimeter wave communications: OOK, PSK, FSK, QAM, OFDM, Transceiver architecture, Millimeter wave calibration, Millimeter wave design considerations."
+    },
+    {
+      "unit_number": 4,
+      "title": "Millimeter Wave MIMO Systems: Massive MIMO Communications, Noise coupling in",
+      "hours": null,
+      "topics": [
+        "MIMO systems, Dynamic spatial, frequency and modulation allocation. 210"
+      ],
+      "raw_text": "MIMO systems, Dynamic spatial, frequency and modulation allocation. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 210"
+    },
+    {
+      "unit_number": 5,
+      "title": "Millimeter Wave Beamforming: Antenna beam width, polarization, advanced beam",
+      "hours": null,
+      "topics": [
+        "steering and beam forming",
+        "mm wave design consideration",
+        "Implementation for mm wave in adaptive antenna arrays",
+        "Device-to-Device communications over 5G systems"
+      ],
+      "raw_text": "steering and beam forming, mm wave design consideration, Implementation for mm wave in adaptive antenna arrays, Device-to-Device communications over 5G systems."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

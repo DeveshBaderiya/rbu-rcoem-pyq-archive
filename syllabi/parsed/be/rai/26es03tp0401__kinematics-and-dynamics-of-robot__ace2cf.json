@@ -1,0 +1,93 @@
+{
+  "course_slug": "kinematics-and-dynamics-of-robot",
+  "course_code": "26ES03TP0401",
+  "course_name": "Kinematics and Dynamics of Robot",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Coordinate Frames, Mapping & Transforms",
+      "hours": null,
+      "topics": [
+        "Significance of Coordinate Frames, Mapping & Transforms in robotics",
+        "Description of object in space",
+        "Mapping between rotated frames",
+        "translated frame and combined rotation & translation",
+        "Homogeneous transformation",
+        "Difference between fixed & movable frame",
+        "Composite/multiple transformation",
+        "Fixed angle rotation and Euler angle rotation"
+      ],
+      "raw_text": "08 Hrs. Significance of Coordinate Frames, Mapping & Transforms in robotics. Description of object in space, Mapping between rotated frames, translated frame and combined rotation & translation. Homogeneous transformation, Difference between fixed & movable frame, Composite/multiple transformation, Fixed angle rotation and Euler angle rotation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Forward Kinematics of Robot",
+      "hours": null,
+      "topics": [
+        "Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27 Introduction manipulator kinematics",
+        "Mechanical structure and notation",
+        "Description of links and joints",
+        "kinematic modelling of the manipulator",
+        "Difference between direct and inverse kinematics",
+        "Denavit-Hartenberg (D-H) notation and algorithms",
+        "Kinematic relationship between adjacent link",
+        "Manipulator Transformation Matrix",
+        "Workspace analysis"
+      ],
+      "raw_text": "08 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 Introduction manipulator kinematics, Mechanical structure and notation, Description of links and joints, kinematic modelling of the manipulator, Difference between direct and inverse kinematics, Denavit-Hartenberg (D-H) notation and algorithms, Kinematic relationship between adjacent link, Manipulator Transformation Matrix, Workspace analysis."
+    },
+    {
+      "unit_number": 3,
+      "title": "Inverse Kinematics of Robot",
+      "hours": null,
+      "topics": [
+        "Problem formulation of inverse kinematics",
+        "Analytical and numerical methods",
+        "Closed-form solutions for simple manipulators (2R and 3R planer)",
+        "Redundant manipulators",
+        "Multiple solutions and singular configurations",
+        "Workspace and reachability analysis"
+      ],
+      "raw_text": "08 Hrs. Problem formulation of inverse kinematics, Analytical and numerical methods, Closed-form solutions for simple manipulators (2R and 3R planer), Redundant manipulators, Multiple solutions and singular configurations, Workspace and reachability analysis"
+    },
+    {
+      "unit_number": 4,
+      "title": "Jacobian and Singularity Analysis",
+      "hours": null,
+      "topics": [
+        "Linear and angular velocity of a rigid body",
+        "relationship between transformation matrix and angular velocity",
+        "Jacobian matrix and its significance",
+        "Jacobian inverse",
+        "Jacobian Singularity",
+        "Manipulability",
+        "Dexterity analysis of manipulators",
+        "Redundancy and its impact on kinematic performance"
+      ],
+      "raw_text": "8 Hrs. Linear and angular velocity of a rigid body, relationship between transformation matrix and angular velocity, Jacobian matrix and its significance, Jacobian inverse, Jacobian Singularity, Manipulability, Dexterity analysis of manipulators, Redundancy and its impact on kinematic performance."
+    },
+    {
+      "unit_number": 5,
+      "title": "Dynamic modelling & Trajectory planning",
+      "hours": null,
+      "topics": [
+        "Lagrangian mechanics",
+        "Dynamic model of n-DOF manipulator",
+        "Lagrange-Euler and Newton-Euler formulation to dynamic solution",
+        "Inverse Dynamics",
+        "Terminology related to trajectory planning",
+        "trajectory planning to determine the joint velocity and acceleration"
+      ],
+      "raw_text": "8 Hrs. Lagrangian mechanics, Dynamic model of n-DOF manipulator, Lagrange-Euler and Newton-Euler formulation to dynamic solution. Inverse Dynamics, Terminology related to trajectory planning, trajectory planning to determine the joint velocity and acceleration."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

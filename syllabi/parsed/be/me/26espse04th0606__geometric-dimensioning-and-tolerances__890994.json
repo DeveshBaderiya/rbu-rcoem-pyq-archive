@@ -1,0 +1,72 @@
+{
+  "course_slug": "geometric-dimensioning-and-tolerances",
+  "course_code": "26ESPSE04TH0606",
+  "course_name": "Geometric Dimensioning and Tolerances",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Micromachining: Macro, micro and nano machining: Principle of micro",
+      "hours": null,
+      "topics": [
+        "machining",
+        "Historical background",
+        "Classification of micromachining and nano finishing processes",
+        "Requirements of micro-machining systems",
+        "Nanotechnology"
+      ],
+      "raw_text": "machining, Historical background, Classification of micromachining and nano finishing processes, Requirements of micro-machining systems, Nanotechnology."
+    },
+    {
+      "unit_number": 2,
+      "title": "Mechanical Advanced Micromachining and Nano-finishing Processes: Introduction of basic",
+      "hours": null,
+      "topics": [
+        "elements and mechanism of material removal for processes as Abrasive Jet Micromachining",
+        "Ultrasonic Micromachining",
+        "Abrasive Water Jet Machining",
+        "Abrasive Flow nano finishing"
+      ],
+      "raw_text": "elements and mechanism of material removal for processes as Abrasive Jet Micromachining, Ultrasonic Micromachining, Abrasive Water Jet Machining, Abrasive Flow nano finishing."
+    },
+    {
+      "unit_number": 3,
+      "title": "Thermoelectric Advanced Micromachining Processes: Electric Discharge Micromachining",
+      "hours": null,
+      "topics": [
+        "Electric Discharge Grinding",
+        "Wire Electric Discharge Micromachining",
+        "Laser Beam Micromachining",
+        "Electron Beam Micromachining",
+        "Ion Beam Machining"
+      ],
+      "raw_text": "Electric Discharge Grinding, Wire Electric Discharge Micromachining, Laser Beam Micromachining, Electron Beam Micromachining, Ion Beam Machining."
+    },
+    {
+      "unit_number": 4,
+      "title": "Electrochemical",
+      "hours": null,
+      "topics": [
+        "and Chemical Micromachining Processes: Electrochemical Micromachining",
+        "Electrochemical Micro Grinding",
+        "Electro stream Micro milling and drilling",
+        "Electrochemical Micro deburring",
+        "Teaching and Evaluation Scheme Session: 2025-26 118 of 148 Unit \u2013 V Micro Metrology: Scanning Electron Microscopy",
+        "Optical Microscopy",
+        "Atomic Force Microscope",
+        "Molecular Measuring Machine",
+        "Transmission Electron Microscope",
+        "Micro- CMM",
+        "Recent trends in micromachining and applications"
+      ],
+      "raw_text": "and Chemical Micromachining Processes: Electrochemical Micromachining, Electrochemical Micro Grinding, Electro stream Micro milling and drilling, Electrochemical Micro deburring. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 118 of 148 Unit \u2013 V Micro Metrology: Scanning Electron Microscopy, Optical Microscopy, Atomic Force Microscope, Molecular Measuring Machine, Transmission Electron Microscope, Micro- CMM, Recent trends in micromachining and applications."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

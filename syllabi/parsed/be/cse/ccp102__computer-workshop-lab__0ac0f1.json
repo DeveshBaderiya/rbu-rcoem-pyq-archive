@@ -1,0 +1,29 @@
+{
+  "course_slug": "computer-workshop-lab",
+  "course_code": "CCP102",
+  "course_name": "Computer Workshop Lab",
+  "source_file": "B.-Tech-Cyber-Security_Syllabus_2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Programs based on",
+      "hours": null,
+      "topics": [
+        "Programs based on: 1",
+        "Illustration tool box 2",
+        "Storytelling and typography tools 3",
+        "UX writing and AR/VR tools 4",
+        "Voice technology tools 5",
+        "Motion Design, Animated graphics"
+      ],
+      "raw_text": "Programs based on: 1. Illustration tool box 2. Storytelling and typography tools 3. UX writing and AR/VR tools 4. Voice technology tools 5. Motion Design, Animated graphics"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221102,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

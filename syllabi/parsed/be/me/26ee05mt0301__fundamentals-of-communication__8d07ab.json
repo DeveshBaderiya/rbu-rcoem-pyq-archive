@@ -1,0 +1,79 @@
+{
+  "course_slug": "fundamentals-of-communication",
+  "course_code": "26EE05MT0301",
+  "course_name": "Fundamentals of Communication",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO COMMUNICATION SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Elements of a communication system",
+        "need for modulation",
+        "classification of signals",
+        "basic concept of noise in communication systems",
+        "overview of communication system performance parameters",
+        "Teaching and Evaluation Scheme Session: 2026-27 187 of 257"
+      ],
+      "raw_text": "Elements of a communication system, need for modulation, classification of signals, basic concept of noise in communication systems, overview of communication system performance parameters. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 187 of 257"
+    },
+    {
+      "unit_number": 2,
+      "title": "ANALOG MODULATION TECHNIQUES",
+      "hours": null,
+      "topics": [
+        "Amplitude modulation (AM): principle and generation",
+        "basic concept of frequency modulation (FM) and phase modulation (PM)",
+        "comparison of analog modulation techniques",
+        "basic concept of AM/FM receivers"
+      ],
+      "raw_text": "Amplitude modulation (AM): principle and generation, basic concept of frequency modulation (FM) and phase modulation (PM), comparison of analog modulation techniques, basic concept of AM/FM receivers."
+    },
+    {
+      "unit_number": 3,
+      "title": "DIGITAL MODULATION TECHNIQUES",
+      "hours": null,
+      "topics": [
+        "Introduction to digital communication",
+        "basic concept of sampling and quantization",
+        "overview of digital modulation techniques: ASK",
+        "FSK and PSK",
+        "basic concept of pulse code modulation (PCM)"
+      ],
+      "raw_text": "Introduction to digital communication, basic concept of sampling and quantization, overview of digital modulation techniques: ASK, FSK and PSK, basic concept of pulse code modulation (PCM)."
+    },
+    {
+      "unit_number": 4,
+      "title": "INFORMATION THEORY AND CHANNEL CAPACITY",
+      "hours": null,
+      "topics": [
+        "Basic concept of information and entropy",
+        "basic concept of Shannon's channel capacity theorem",
+        "overview of error control coding",
+        "basic concept of source coding"
+      ],
+      "raw_text": "Basic concept of information and entropy, basic concept of Shannon's channel capacity theorem, overview of error control coding, basic concept of source coding."
+    },
+    {
+      "unit_number": 5,
+      "title": "COMMUNICATION MEDIA AND SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Overview of wired communication media: twisted pair",
+        "coaxial cable and optical fiber",
+        "wireless communication systems: basic concept of radio",
+        "microwave and satellite communication",
+        "introduction to mobile communication systems"
+      ],
+      "raw_text": "Overview of wired communication media: twisted pair, coaxial cable and optical fiber, wireless communication systems: basic concept of radio, microwave and satellite communication, introduction to mobile communication systems."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

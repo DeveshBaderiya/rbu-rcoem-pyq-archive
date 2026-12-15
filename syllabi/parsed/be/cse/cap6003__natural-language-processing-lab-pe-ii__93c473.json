@@ -1,0 +1,31 @@
+{
+  "course_slug": "natural-language-processing-lab-pe-ii",
+  "course_code": "CAP6003",
+  "course_name": "Natural Language Processing Lab(PE-II)",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24_2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Experiments based on the syllabus of CAT6003",
+      "hours": null,
+      "topics": [
+        "Few lab sessions shall be conducted using virtual lab platforms to enhance learning experiences and accessibility. 2",
+        "Utilise Hugging Face",
+        "Stanford",
+        "Kaggle",
+        "MIT OpenCourseWare",
+        "OpenAI Learning",
+        "Fast.ai",
+        "AllenNLP like repositories and platforms"
+      ],
+      "raw_text": "1. Few lab sessions shall be conducted using virtual lab platforms to enhance learning experiences and accessibility. 2. Utilise Hugging Face, Stanford, Kaggle, MIT OpenCourseWare, OpenAI Learning, Fast.ai, AllenNLP like repositories and platforms."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

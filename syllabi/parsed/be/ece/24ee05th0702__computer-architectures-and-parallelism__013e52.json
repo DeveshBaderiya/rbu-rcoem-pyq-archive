@@ -1,0 +1,100 @@
+{
+  "course_slug": "computer-architectures-and-parallelism",
+  "course_code": "24EE05TH0702",
+  "course_name": "Computer Architectures and Parallelism",
+  "source_file": "EC_RBU_2024-25_SchemeSyllabus_20-July-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Computational Model: Basic computational models, evolution and interpretation of",
+      "hours": null,
+      "topics": [
+        "computer architecture",
+        "concept of computer architecture as a multilevel hierarchical framework",
+        "Classification of parallel architectures",
+        "Relationships between programming languages and parallel architectures"
+      ],
+      "raw_text": "computer architecture, concept of computer architecture as a multilevel hierarchical framework. Classification of parallel architectures, Relationships between programming languages and parallel architectures."
+    },
+    {
+      "unit_number": 2,
+      "title": "Parallel Processing: Types and levels of parallelism, Instruction Level Parallel (ILP)",
+      "hours": null,
+      "topics": [
+        "processors",
+        "dependencies between instructions",
+        "principle and general structure of pipelines",
+        "performance measures of pipeline",
+        "pipelined processing of integer",
+        "Boolean",
+        "load and store instructions",
+        "VLIW architecture",
+        "Code Scheduling for ILP- Processors - Basic block scheduling",
+        "loop scheduling",
+        "global scheduling"
+      ],
+      "raw_text": "processors, dependencies between instructions, principle and general structure of pipelines, performance measures of pipeline, pipelined processing of integer, Boolean, load and store instructions, VLIW architecture, Code Scheduling for ILP- Processors - Basic block scheduling, loop scheduling, global scheduling."
+    },
+    {
+      "unit_number": 3,
+      "title": "Superscalar Processors: Emergence of superscalar processors, Tasks of superscalar",
+      "hours": null,
+      "topics": [
+        "processing \u2013 parallel decoding",
+        "superscalar instruction issue",
+        "shelving",
+        "register renaming",
+        "parallel execution",
+        "preserving sequential consistency of instruction execution and exception processing",
+        "comparison of VLIW & superscalar processors Branch Handling: Branch problem",
+        "Approaches to branch handling \u2013 delayed branching",
+        "branch detection and 154 prediction schemes",
+        "branch penalties and schemes to reduce them",
+        "multiway branches",
+        "guarded execution"
+      ],
+      "raw_text": "processing \u2013 parallel decoding, superscalar instruction issue, shelving, register renaming, parallel execution, preserving sequential consistency of instruction execution and exception processing, comparison of VLIW & superscalar processors Branch Handling: Branch problem, Approaches to branch handling \u2013 delayed branching, branch detection and Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 154 prediction schemes, branch penalties and schemes to reduce them, multiway branches, guarded execution."
+    },
+    {
+      "unit_number": 4,
+      "title": "MIMD Architectures: Concepts of distributed and shared memory MIMD architectures",
+      "hours": null,
+      "topics": [
+        "UMA, NUMA, CC-NUMA & COMA models, problems of scalable computers",
+        "Direct Interconnection Networks: Linear array",
+        "ring",
+        "chordal rings",
+        "star",
+        "tree",
+        "2D mesh",
+        "barrel shifter",
+        "hypercubes"
+      ],
+      "raw_text": "UMA, NUMA, CC-NUMA & COMA models, problems of scalable computers. Direct Interconnection Networks: Linear array, ring, chordal rings, star, tree, 2D mesh, barrel shifter, hypercubes."
+    },
+    {
+      "unit_number": 5,
+      "title": "Dynamic interconnection networks: single shared buses, comparison of bandwidths of",
+      "hours": null,
+      "topics": [
+        "locked",
+        "pended & split transaction buses",
+        "arbiter logics",
+        "crossbar",
+        "multistage networks \u2013 omega",
+        "butterfly Cache coherence problem",
+        "hardware based protocols \u2013 snoopy cache protocol",
+        "directory schemes",
+        "and hierarchical cache coherence protocols"
+      ],
+      "raw_text": "locked, pended & split transaction buses, arbiter logics, crossbar, multistage networks \u2013 omega, butterfly Cache coherence problem, hardware based protocols \u2013 snoopy cache protocol, directory schemes, and hierarchical cache coherence protocols."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260720,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

@@ -1,0 +1,75 @@
+{
+  "course_slug": "introduction-to-web-development-03-00-00",
+  "course_code": "26CS01TH0307",
+  "course_name": "Introduction to Web Development 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO WEB DEVELOPMENT",
+      "hours": null,
+      "topics": [
+        "0 Evolution of the web",
+        "basic concept of client-server architecture",
+        "overview of web browsers and web servers",
+        "basic concept of front-end and back-end development"
+      ],
+      "raw_text": "0 Evolution of the web, basic concept of client-server architecture, overview of web browsers and web servers, basic concept of front-end and back-end development."
+    },
+    {
+      "unit_number": 2,
+      "title": "HTML FUNDAMENTALS",
+      "hours": null,
+      "topics": [
+        "0 HTML document structure",
+        "basic concept of HTML tags and elements",
+        "overview of forms and tables in HTML",
+        "basic concept of semantic HTML"
+      ],
+      "raw_text": "0 HTML document structure, basic concept of HTML tags and elements, overview of forms and tables in HTML, basic concept of semantic HTML."
+    },
+    {
+      "unit_number": 3,
+      "title": "CSS FUNDAMENTALS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of CSS syntax and selectors",
+        "overview of the box model",
+        "basic concept of CSS layout techniques: flexbox and grid",
+        "overview of CSS styling for text and backgrounds"
+      ],
+      "raw_text": "0 Basic concept of CSS syntax and selectors, overview of the box model, basic concept of CSS layout techniques: flexbox and grid, overview of CSS styling for text and backgrounds."
+    },
+    {
+      "unit_number": 4,
+      "title": "BASIC JAVASCRIPT",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of JavaScript syntax and data types",
+        "overview of DOM manipulation",
+        "basic concept of event handling",
+        "basic form validation using JavaScript"
+      ],
+      "raw_text": "0 Basic concept of JavaScript syntax and data types, overview of DOM manipulation, basic concept of event handling, basic form validation using JavaScript."
+    },
+    {
+      "unit_number": 5,
+      "title": "RESPONSIVE WEB DESIGN",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of responsive web design",
+        "overview of media queries",
+        "basic concept of the mobile-first design approach",
+        "introduction to CSS frameworks (overview of Bootstrap)"
+      ],
+      "raw_text": "0 Basic concept of responsive web design, overview of media queries, basic concept of the mobile-first design approach, introduction to CSS frameworks (overview of Bootstrap)."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

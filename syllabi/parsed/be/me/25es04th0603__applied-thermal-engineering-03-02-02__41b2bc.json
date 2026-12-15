@@ -1,0 +1,78 @@
+{
+  "course_slug": "applied-thermal-engineering-03-02-02",
+  "course_code": "25ES04TH0603",
+  "course_name": "Applied Thermal Engineering 03-02-02",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTERNAL COMBUSTION ENGINES",
+      "hours": null,
+      "topics": [
+        "Classification and working of IC engines",
+        "engine components",
+        "valve timing diagrams",
+        "performance parameters: IP",
+        "mechanical efficiency and specific fuel consumption",
+        "basic concept of testing of IC engines"
+      ],
+      "raw_text": "06 Hrs. Classification and working of IC engines, engine components, valve timing diagrams, performance parameters: IP, BP, mechanical efficiency and specific fuel consumption, basic concept of testing of IC engines."
+    },
+    {
+      "unit_number": 2,
+      "title": "AIR STANDARD CYCLES",
+      "hours": null,
+      "topics": [
+        "Otto cycle",
+        "Diesel cycle and Dual cycle: analysis and comparison",
+        "Brayton cycle for gas turbines",
+        "basic concept of actual versus air-standard cycle efficiency"
+      ],
+      "raw_text": "08 Hrs. Otto cycle, Diesel cycle and Dual cycle: analysis and comparison, Brayton cycle for gas turbines, basic concept of actual versus air-standard cycle efficiency."
+    },
+    {
+      "unit_number": 3,
+      "title": "REFRIGERATION SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Basics of refrigeration",
+        "vapor compression refrigeration cycle: analysis and COP calculation",
+        "overview of refrigerants and their properties",
+        "basic concept of the vapor absorption refrigeration system"
+      ],
+      "raw_text": "08 Hrs. Basics of refrigeration, vapor compression refrigeration cycle: analysis and COP calculation, overview of refrigerants and their properties, basic concept of the vapor absorption refrigeration system."
+    },
+    {
+      "unit_number": 4,
+      "title": "AIR CONDITIONING SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Psychrometric properties and processes",
+        "basic use of the psychrometric chart",
+        "basic concept of comfort air conditioning",
+        "overview of summer and winter air conditioning systems",
+        "basic concept of cooling load estimation"
+      ],
+      "raw_text": "09 Hrs. Psychrometric properties and processes, basic use of the psychrometric chart, basic concept of comfort air conditioning, overview of summer and winter air conditioning systems, basic concept of cooling load estimation."
+    },
+    {
+      "unit_number": 5,
+      "title": "STEAM POWER PLANT EQUIPMENT",
+      "hours": null,
+      "topics": [
+        "Boilers: classification and working",
+        "steam turbines: classification and working",
+        "basic concept of condensers and cooling towers",
+        "layout of a modern steam power plant"
+      ],
+      "raw_text": "08 Hrs. Boilers: classification and working, steam turbines: classification and working, basic concept of condensers and cooling towers, layout of a modern steam power plant."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

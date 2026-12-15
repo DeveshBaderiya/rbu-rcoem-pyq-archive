@@ -1,0 +1,79 @@
+{
+  "course_slug": "additive-manufacturing",
+  "course_code": "26ESPSE04TH0505-3",
+  "course_name": "Additive manufacturing",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Additive Manufacturing",
+      "hours": null,
+      "topics": [
+        "Definition",
+        "history",
+        "evolution",
+        "Classification: VAT photopolymerization",
+        "powder bed fusion",
+        "extrusion Comparison with conventional manufacturing"
+      ],
+      "raw_text": "Definition, history, evolution, Classification: VAT photopolymerization, powder bed fusion, extrusion Comparison with conventional manufacturing,"
+    },
+    {
+      "unit_number": 2,
+      "title": "AM Process Technologies",
+      "hours": null,
+      "topics": [
+        "FDM",
+        "SLA",
+        "SLS",
+        "DMLS",
+        "Binder Jetting",
+        "Machine components and working principles",
+        "Case studies (aerospace, biomedical)"
+      ],
+      "raw_text": "FDM, SLA, SLS, DMLS, Binder Jetting, Machine components and working principles, Case studies (aerospace, biomedical)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Materials in AM",
+      "hours": null,
+      "topics": [
+        "Polymers",
+        "metals",
+        "ceramics",
+        "composites",
+        "Material properties and selection",
+        "Defects and microstructure"
+      ],
+      "raw_text": "Polymers, metals, ceramics, composites, Material properties and selection, Defects and microstructure"
+    },
+    {
+      "unit_number": 4,
+      "title": "Design for Additive Manufacturing (DfAM)",
+      "hours": null,
+      "topics": [
+        "STL conversion, slicing, Topology optimization, Support structures, Software workflow"
+      ],
+      "raw_text": "STL conversion, slicing, Topology optimization, Support structures, Software workflow"
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications & Future Trends",
+      "hours": null,
+      "topics": [
+        "Industrial applications",
+        "Reverse engineering using EinScan 3D Scanner",
+        "Sustainability and Industry 4.0 integration",
+        "AI in AM"
+      ],
+      "raw_text": "Industrial applications, Reverse engineering using EinScan 3D Scanner, Sustainability and Industry 4.0 integration, AI in AM"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

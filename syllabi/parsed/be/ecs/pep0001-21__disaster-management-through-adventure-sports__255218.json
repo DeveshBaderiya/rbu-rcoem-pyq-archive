@@ -1,0 +1,69 @@
+{
+  "course_slug": "disaster-management-through-adventure-sports",
+  "course_code": "PEP0001-21",
+  "course_name": "Disaster Management Through Adventure Sports",
+  "source_file": "NEP_ECS_2023_24.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Basic adventure",
+      "hours": null,
+      "topics": [
+        "Basic adventure"
+      ],
+      "raw_text": "2."
+    },
+    {
+      "unit_number": 3,
+      "title": "First Aid",
+      "hours": null,
+      "topics": [
+        "First Aid"
+      ],
+      "raw_text": "3."
+    },
+    {
+      "unit_number": 4,
+      "title": "Various types of knots",
+      "hours": null,
+      "topics": [
+        "Various types of knots"
+      ],
+      "raw_text": "4."
+    },
+    {
+      "unit_number": 5,
+      "title": "Shelter making",
+      "hours": null,
+      "topics": [
+        "Shelter making"
+      ],
+      "raw_text": "5."
+    },
+    {
+      "unit_number": 6,
+      "title": "Disaster management",
+      "hours": null,
+      "topics": [
+        "Disaster management"
+      ],
+      "raw_text": "6."
+    },
+    {
+      "unit_number": 7,
+      "title": "Team building and goal setting",
+      "hours": null,
+      "topics": [
+        "Realization of fear, risk and their roles and analyzing safety management plan"
+      ],
+      "raw_text": "7. Realization of fear, risk and their roles and analyzing safety management plan"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

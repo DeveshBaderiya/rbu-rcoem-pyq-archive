@@ -1,0 +1,29 @@
+{
+  "course_slug": "innovation-and-entrepreneurship-lab",
+  "course_code": "24SM07PR0401",
+  "course_name": "Innovation and Entrepreneurship Lab",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_B.Tech_Electrical_AI_And_Applications_2024_25_Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Ideation and Prototyping",
+      "hours": null,
+      "topics": [
+        "Brainstorming and idea generation exercises",
+        "Design thinking methodology for problem- solving",
+        "Creating a prototype or minimum viable product (MVP)",
+        "Validating business ideas through customer feedback Startup Execution and Market Strategies: Business model canvas workshop",
+        "Digital marketing and branding basics for startups",
+        "Pitching an idea to investors or stakeholders"
+      ],
+      "raw_text": "Brainstorming and idea generation exercises, Design thinking methodology for problem- solving, Creating a prototype or minimum viable product (MVP), Validating business ideas through customer feedback Startup Execution and Market Strategies: Business model canvas workshop, Digital marketing and branding basics for startups, Pitching an idea to investors or stakeholders,"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250801,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

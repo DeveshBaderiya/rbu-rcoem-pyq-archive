@@ -1,0 +1,113 @@
+{
+  "course_slug": "biomedical-sensors-and-measurement-devices",
+  "course_code": "BMT3004",
+  "course_name": "Biomedical Sensors and Measurement Devices",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Sensors and Measurement: General Structure of the measuremen",
+      "hours": 7,
+      "topics": [
+        "Basics of Sensors and Measurement: General Structure of the measurement system",
+        "Classification of transducer",
+        "Performance characteristics of transducer",
+        "Static - dynamic Characteristics",
+        "Basic transduction techniques",
+        "Bridge based Measurement: DC bridges",
+        "AC bridges"
+      ],
+      "raw_text": "Basics of Sensors and Measurement: General Structure of the measurement system, Classification of transducer, Performance characteristics of transducer, Static - dynamic Characteristics, Basic transduction techniques, Bridge based Measurement: DC bridges, AC bridges."
+    },
+    {
+      "unit_number": 2,
+      "title": "Temperature and Displacement Measurement: Resistance Temperature Detec",
+      "hours": 7,
+      "topics": [
+        "Temperature and Displacement Measurement: Resistance Temperature Detectors",
+        "Thermistors",
+        "Radiant Temperature Sensors",
+        "ICs based Temperature Sensors",
+        "Fiber-optic Temperature Sensor",
+        "Strain gauges",
+        "Load cell",
+        "Biomedical Application of Strain gauges",
+        "Displacement Sensors",
+        "Motion Transducer"
+      ],
+      "raw_text": "Temperature and Displacement Measurement: Resistance Temperature Detectors, Thermistors, Radiant Temperature Sensors, ICs based Temperature Sensors, Fiber-optic Temperature Sensor, Strain gauges, Load cell, Biomedical Application of Strain gauges, Displacement Sensors, Motion Transducer."
+    },
+    {
+      "unit_number": 3,
+      "title": "Pressure and Flow Measurement: Types of flows in physiological System",
+      "hours": 7,
+      "topics": [
+        "Pressure and Flow Measurement: Types of flows in physiological System",
+        "Differential pressure flow transducers",
+        "Ultrasound flow transducers",
+        "Electromagnetic flow transducers",
+        "Pressure Transducer",
+        "Physiological Pressure Measurement",
+        "Absolute Pressure Sensors for Implantable Devices",
+        "Differential Pressure Measurements",
+        "Indirect Measurement of Systolic",
+        "Diastolic",
+        "and Mean Blood Pressure"
+      ],
+      "raw_text": "Pressure and Flow Measurement: Types of flows in physiological System, Differential pressure flow transducers, Ultrasound flow transducers, Electromagnetic flow transducers, Pressure Transducer, Physiological Pressure Measurement, Absolute Pressure Sensors for Implantable Devices, Differential Pressure Measurements, Indirect Measurement of Systolic, Diastolic, and Mean Blood Pressure"
+    },
+    {
+      "unit_number": 4,
+      "title": "Electrochemical Sensors: Electrode Potential and Reference Electrode",
+      "hours": 6,
+      "topics": [
+        "Electrochemical Sensors: Electrode Potential and Reference Electrode",
+        "Potentiometric Sensors",
+        "Amperometric Sensors",
+        "Impedimetric Sensors",
+        "Electroanalytical methods"
+      ],
+      "raw_text": "Electrochemical Sensors: Electrode Potential and Reference Electrode, Potentiometric Sensors, Amperometric Sensors, Impedimetric Sensors, Electroanalytical methods."
+    },
+    {
+      "unit_number": 5,
+      "title": "Optical Transducer: Principle of the functioning of pulse oximetry",
+      "hours": 7,
+      "topics": [
+        "Optical Transducer: Principle of the functioning of pulse oximetry",
+        "Transmission configuration of pulse oximetry",
+        "IR light sources and detectors",
+        "Transmittance and reflectance pulse oximetry",
+        "Beer-Lambert law",
+        "Capnography: Electromechanics and solid-state transducers",
+        "Case study: Advancing Sensors in Biomedical and Biotechnology"
+      ],
+      "raw_text": "Optical Transducer: Principle of the functioning of pulse oximetry, Transmission configuration of pulse oximetry, IR light sources and detectors, Transmittance and reflectance pulse oximetry, Beer-Lambert law. Capnography: Electromechanics and solid-state transducers, Case study: Advancing Sensors in Biomedical and Biotechnology."
+    },
+    {
+      "unit_number": 6,
+      "title": "Data Acquisition System: Interfacing transducers to Electronics Contro",
+      "hours": 7,
+      "topics": [
+        "Data Acquisition System: Interfacing transducers to Electronics Control and Measuring System",
+        "Instrumentation Amplifier, Isolation Amplifier",
+        "An Introduction to Computer-Controlled Test Systems",
+        "Measurement and display system: Electronic multi-meter",
+        "True-RMS meter",
+        "Digital storage oscilloscope",
+        "Digital meter",
+        "Frequency",
+        "Time interval and pulse width measurement basics",
+        "Portable display units"
+      ],
+      "raw_text": "Data Acquisition System: Interfacing transducers to Electronics Control and Measuring System. Instrumentation Amplifier, Isolation Amplifier. An Introduction to Computer-Controlled Test Systems, Measurement and display system: Electronic multi-meter, True-RMS meter, Digital storage oscilloscope, Digital meter, Frequency, Time interval and pulse width measurement basics, Portable display units"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

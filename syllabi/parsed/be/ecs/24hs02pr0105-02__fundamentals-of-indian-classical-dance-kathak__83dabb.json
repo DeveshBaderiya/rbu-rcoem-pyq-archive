@@ -1,0 +1,47 @@
+{
+  "course_slug": "fundamentals-of-indian-classical-dance-kathak",
+  "course_code": "24HS02PR0105-02",
+  "course_name": "Fundamentals of Indian Classical Dance: Kathak",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "1.Orientation in Kathak",
+      "hours": null,
+      "topics": [
+        "1.Orientation in Kathak",
+        "Correct posture of kathak",
+        "Basic Movements and exercise Stepping",
+        "Chakkar of 5count(Bhramari)",
+        "2.Practice sessions of practical 1 3.Hastaks",
+        "Hastaks and Steppings",
+        "Reciting as amyukta Mudrashloka",
+        "Hastak and steppings4.practicesessions ofpractical3 5.Todas and Asamyukta hasta mudra shlok",
+        "Vandana of Shlok",
+        "2 Todas and Vandana",
+        "Ghante Ki Tihai",
+        "6.practicesessions of practical5 7.21ChakkardarTodaand Ginnti Ki Tihai",
+        "2 Todasand1 Chakkardar Toda,practice sessions 8.Final performances"
+      ],
+      "raw_text": "1.Orientation in Kathak. Correct posture of kathak, Basic Movements and exercise Stepping, Chakkar of 5count(Bhramari), 2.Practice sessions of practical 1 3.Hastaks, Hastaks and Steppings, Reciting as amyukta Mudrashloka, Hastak and steppings4.practicesessions ofpractical3 5.Todas and Asamyukta hasta mudra shlok, Vandana of Shlok, 2 Todas and Vandana, Ghante Ki Tihai, 6.practicesessions of practical5 7.21ChakkardarTodaand Ginnti Ki Tihai, 2 Todasand1 Chakkardar Toda,practice sessions 8.Final performances."
+    },
+    {
+      "unit_number": 2,
+      "title": "Recommended reading",
+      "hours": null,
+      "topics": [
+        "Kathak Volume1 A \"Theoretical & Practical Guide\" (Kathak Dance Book)",
+        "Marami Medhi & DebasishTalukdar,2022",
+        "Anshika Publication(13 September 2022)"
+      ],
+      "raw_text": "1. Kathak Volume1 A \"Theoretical & Practical Guide\" (Kathak Dance Book), Marami Medhi & DebasishTalukdar,2022, Anshika Publication(13 September 2022)"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

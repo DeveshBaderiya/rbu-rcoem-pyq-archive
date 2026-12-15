@@ -1,0 +1,115 @@
+{
+  "course_slug": "semiconductor-physics",
+  "course_code": "26HS05TP0202",
+  "course_name": "Semiconductor Physics",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-B.Tech-Electrical-Engineering-Specialization-AI-and-Applications-2026-27-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Electron Behavior & Band Formation",
+      "hours": null,
+      "topics": [
+        "Concept of Matter Waves",
+        "Wave Function and its Physical Significance",
+        "Schr\u00f6dinger Wave Equations",
+        "Quantum Tunneling Phenomenon",
+        "Formation of Energy Bands in Solids",
+        "Kronig\u2013 Penney Model",
+        "E\u2013k (Energy\u2013Wave Vector) Diagram",
+        "Valence Band",
+        "Conduction Band",
+        "and Forbidden Energy Gap",
+        "Effective Mass of Charge Carriers"
+      ],
+      "raw_text": "Concept of Matter Waves, Wave Function and its Physical Significance, Schr\u00f6dinger Wave Equations, Quantum Tunneling Phenomenon, Formation of Energy Bands in Solids, Kronig\u2013 Penney Model, E\u2013k (Energy\u2013Wave Vector) Diagram, Valence Band, Conduction Band, and Forbidden Energy Gap, Effective Mass of Charge Carriers."
+    },
+    {
+      "unit_number": 2,
+      "title": "Electronic Materials & Carrier Statistics",
+      "hours": null,
+      "topics": [
+        "Classification of electronic materials",
+        "Direct and indirect bandgaps",
+        "Density of States (DOS)",
+        "Fermi-Dirac distribution function",
+        "Fermi Level (EF)"
+      ],
+      "raw_text": "Classification of electronic materials, Direct and indirect bandgaps, Density of States (DOS), Fermi-Dirac distribution function, Fermi Level (EF)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Intrinsic and Extrinsic Semiconductors",
+      "hours": null,
+      "topics": [
+        "Intrinsic and extrinsic semiconductors",
+        "Dependence of Fermi level on carrier-concentration and temperature",
+        "Carrier transport: diffusion and drift"
+      ],
+      "raw_text": "Intrinsic and extrinsic semiconductors, Dependence of Fermi level on carrier-concentration and temperature, Carrier transport: diffusion and drift."
+    },
+    {
+      "unit_number": 4,
+      "title": "Non-Equilibrium Semiconductors",
+      "hours": null,
+      "topics": [
+        "Carrier generation and recombination",
+        "Continuity equation",
+        "p-n junction diode",
+        "Zero-applied bias",
+        "forward bias",
+        "reverse bias"
+      ],
+      "raw_text": "Carrier generation and recombination, Continuity equation, p-n junction diode, Zero-applied bias, forward bias, reverse bias."
+    },
+    {
+      "unit_number": 5,
+      "title": "Optoelectronic Devices",
+      "hours": null,
+      "topics": [
+        "Optical absorption in semiconductors",
+        "Light emitting diodes",
+        "Laser diode",
+        "Stimulated emission and photon amplification",
+        "Einstein Coefficients",
+        "Solar Energy Spectrum",
+        "Solar Cells"
+      ],
+      "raw_text": "Optical absorption in semiconductors, Light emitting diodes, Laser diode, Stimulated emission and photon amplification, Einstein Coefficients, Solar Energy Spectrum, Solar Cells."
+    },
+    {
+      "unit_number": 6,
+      "title": "Electromagnetic Fields",
+      "hours": null,
+      "topics": [
+        "Coulomb's Law",
+        "Electric Field Intensity",
+        "Electric Flux Density",
+        "Gauss's Law",
+        "Divergence",
+        "Electric field and potential due to point",
+        "line",
+        "plane and spherical charge distributions",
+        "Effect of dielectric medium",
+        "Capacitance of simple configurations",
+        "Biot\u2010Savart\u2019s law",
+        "Ampere\u2019s law",
+        "Curl",
+        "Faraday\u2019s law",
+        "Lorentz force",
+        "Inductance",
+        "Magnetomotive force",
+        "Reluctance",
+        "Magnetic circuits",
+        "Self and Mutual inductance of simple configurations"
+      ],
+      "raw_text": "Coulomb's Law, Electric Field Intensity, Electric Flux Density, Gauss's Law, Divergence, Electric field and potential due to point, line, plane and spherical charge distributions, Effect of dielectric medium, Capacitance of simple configurations, Biot\u2010Savart\u2019s law, Ampere\u2019s law, Curl, Faraday\u2019s law, Lorentz force, Inductance, Magnetomotive force, Reluctance, Magnetic circuits, Self and Mutual inductance of Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech Electrical Engineering (Specialization Artificial Intelligence and Applications) simple configurations."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260723,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

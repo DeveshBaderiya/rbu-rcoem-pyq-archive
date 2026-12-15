@@ -454,3 +454,42 @@ def test_per_branch_split_latest_legacy_routing_dedup_quarantine_and_require_emb
     # require_embeddings=True raises RuntimeError when ST is inactive
     with pytest.raises(RuntimeError, match="SentenceTransformer embeddings required"):
         build_web_bundle(manifest, cfg, require_embeddings=True)
+
+
+def test_reconcile_unresolved_code_buckets_upgrades_clipped_titles(tmp_path, monkeypatch):
+    monkeypatch.setattr(bc, "TextSimilarityBackend", _FakeBackend)
+
+    p_clean = _make_rec("ed1", "/B. E/ENT/REGULAR/SUMMER-2016/DESIGN.pdf", "B. E", "be", "ENT", 7, "Design Of Electronic Equipments", "design-of-electronic-equipments", "EDT401", 2016)
+    p_clean["page_texts"] = ["1. Explain thermal design of PCB traces. 6"]
+    p_clip = _make_rec("ed2", "/B. E/ENT/REGULAR/SUMMER-2017/SEVENTH.pdf", "B. E", "be", "ENT", 7, "Ime Design 3 Hours", "ime-design-3-hours", "EDT401", 2017)
+    p_clip["page_texts"] = ["Course Code : EDT 401\nDESIGN\n1. Design a heat sink for power transistor. 6"]
+
+    p_th_clean = _make_rec("mt1", "/M. TECH/HEAT POWER/MAKE-UP/2016/ATD.pdf", "M. TECH", "mtech", "Heat Power", 1, "Advanced Thermodynamics", "advanced-thermodynamics", "MET501", 2016)
+    p_th_clean["page_texts"] = ["1. Derive Maxwell relations. 6"]
+    p_th_other = _make_rec("mt2", "/M. TECH/HEAT POWER/REGULAR/2018/CRHT.pdf", "M. TECH", "mtech", "Heat Power", 1, "Conduction And Radiation Heat Transfer", "conduction-and-radiation-heat-transfer", "MET501", 2018)
+    p_th_other["page_texts"] = ["1. Derive view factor algebra. 6"]
+    p_th_clip = _make_rec("mt3", "/M. TECH/HEAT POWER/REGULAR/2016/FIRST.pdf", "M. TECH", "mtech", "Heat Power", 1, "First Semester-16", "first-semester-16", "MET501", 2016)
+    p_th_clip["page_texts"] = ["Course Code : MET 501\nFirst Semester\nAD\n. Tech. Examination\n‘CED THERMODYNAMICS\n1. Explain exergy destruction. 6"]
+
+    # Ambiguous code with 2 valid candidates and only "ADVANCED" on page 1 must NOT guess
+    p_mc1 = _make_rec("mc1", "/MCA/REGULAR/2018/ADB.pdf", "MCA", "mca", "General", 2, "Advanced Databases", "advanced-databases", "MCT618", 2018)
+    p_mc1["page_texts"] = ["1. Compare distributed locks. 6"]
+    p_mc2 = _make_rec("mc2", "/MCA/REGULAR/2019/AOR.pdf", "MCA", "mca", "General", 2, "Advanced Operation Research", "advanced-operation-research", "MCT618", 2019)
+    p_mc2["page_texts"] = ["1. Formulate dual simplex problem. 6"]
+    p_mc_stub = _make_rec("mc3", "/MCA/MAKE-UP/2017/2nd_Sem.pdf", "MCA", "mca", "General", 2, "2Nd Sem", "2nd-sem", "MCT618", 2017)
+    p_mc_stub["page_texts"] = ["Course Code : MCT 618-2\nADVANCED\n1. State dynamic programming principle. 6"]
+
+    manifest = {
+        "records": {r["ftp_path"]: r for r in (p_clean, p_clip, p_th_clean, p_th_other, p_th_clip, p_mc1, p_mc2, p_mc_stub)}
+    }
+    cfg = PipelineConfig(repo_root=tmp_path)
+    catalog = build_web_bundle(manifest, cfg)
+    by_id = {c["course_id"]: c for c in catalog["courses"]}
+
+    assert "be__legacy-edt__design-of-electronic-equipments" in by_id
+    assert by_id["be__legacy-edt__design-of-electronic-equipments"]["paper_count"] == 2
+    assert "be__legacy-edt__design" not in by_id
+    assert "mtech__hp__advanced-thermodynamics" in by_id
+    assert by_id["mtech__hp__advanced-thermodynamics"]["paper_count"] == 2
+    assert "mtech__hp__first-semester-16" not in by_id
+    assert "mca__gen__2nd-sem" in by_id  # ambiguous MCT618 preserved honestly

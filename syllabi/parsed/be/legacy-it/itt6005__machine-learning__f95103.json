@@ -1,0 +1,75 @@
+{
+  "course_slug": "machine-learning",
+  "course_code": "ITT6005",
+  "course_name": "Machine Learning",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Machine Learning, Supervised Learning, Unsupervised Learning, Cost Function",
+      "hours": null,
+      "topics": [
+        "Overfitting, Cross validation concepts",
+        "Regression, Linear Regression, Multiple linear regressions, Loss function"
+      ],
+      "raw_text": "Overfitting, Cross validation concepts. Regression, Linear Regression, Multiple linear regressions, Loss function."
+    },
+    {
+      "unit_number": 2,
+      "title": "Instance-Based Learning: k-Nearest Neighbour algorithm, Decision Tree Learning, Case-based",
+      "hours": null,
+      "topics": [
+        "learning, Multiclass classification, Multilabel classification, Logistic regression"
+      ],
+      "raw_text": "learning, Multiclass classification, Multilabel classification, Logistic regression."
+    },
+    {
+      "unit_number": 3,
+      "title": "Probabilistic and Ensemble Machine Learning: Maximum Likelihood Estimation, MAP",
+      "hours": null,
+      "topics": [
+        "Bayes Classifiers Na\u00efve Bayes",
+        "Bayes optimal classifiers",
+        "Minimum description length principle"
+      ],
+      "raw_text": "Bayes Classifiers Na\u00efve Bayes, Bayes optimal classifiers, Minimum description length principle."
+    },
+    {
+      "unit_number": 4,
+      "title": "Artificial Neural Networks: Types of Learning, Introduction of Multilayer Networks and back",
+      "hours": null,
+      "topics": [
+        "propagation",
+        "Activation functions",
+        "recurrent neural networks",
+        "Types of RNN",
+        "Vanishing and Exploding gradient problem",
+        "Applications of ANN and RNN"
+      ],
+      "raw_text": "propagation, Activation functions, recurrent neural networks, Types of RNN, Vanishing and Exploding gradient problem, Applications of ANN and RNN."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to Unsupervised Learning: Clustering, Hierarchical Clustering, K-means Clustering",
+      "hours": null,
+      "topics": [
+        "Ensemble Learning",
+        "Ensemble Learning techniques",
+        "Stacking",
+        "Blending",
+        "Bagging",
+        "Boosting",
+        "Adaboost",
+        "Gradient Boosting"
+      ],
+      "raw_text": "Ensemble Learning, Ensemble Learning techniques, Stacking, Blending, Bagging, Boosting, Adaboost, Gradient Boosting."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

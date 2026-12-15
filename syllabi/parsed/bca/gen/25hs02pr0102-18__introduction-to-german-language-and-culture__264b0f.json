@@ -1,0 +1,46 @@
+{
+  "course_slug": "introduction-to-german-language-and-culture",
+  "course_code": "25HS02PR0102-18",
+  "course_name": "Introduction to German Language and culture",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "List of Practicals",
+      "hours": null,
+      "topics": [
+        "Practical-1: Orientation about Germany",
+        "the language",
+        "and culture Practical-2: Vocabulary building for everyday conversations Practical -3: Numbers",
+        "days and time Practical-4: Introducing Oneself & Others Practical-5: Reading Skills: Reading simple text in German language Practical-6: Basic Verbs & Sentence Construction Practical-7: Food & Dining",
+        "Giving Directions & Transportation Practical-8: Writing Skills: Write basic German and practice"
+      ],
+      "raw_text": "Practical-1: Orientation about Germany, the language, and culture Practical-2: Vocabulary building for everyday conversations Practical -3: Numbers, days and time Practical-4: Introducing Oneself & Others Practical-5: Reading Skills: Reading simple text in German language Practical-6: Basic Verbs & Sentence Construction Practical-7: Food & Dining, Giving Directions & Transportation Practical-8: Writing Skills: Write basic German and practice"
+    },
+    {
+      "unit_number": 2,
+      "title": "Recommended reading",
+      "hours": null,
+      "topics": [
+        "German Made Easy by Diego A",
+        "Agundez 2",
+        "Teach Yourself Complete German: Learn to Read",
+        "write",
+        "Speak and Understand A new Language by Paul Coggle",
+        "Heiner Schenke 3",
+        "Netzwerk A1 by Helen Smitz, Stefanie Dengler and Paul Rusch 4",
+        "Deutsche Welle (DW) \u2013 www.dw.com/learngerman 5",
+        "BBC Languages \u2013 German \u2013 www.bbc.co.uk/languages/german 6",
+        "Goethe-Institut \u2013 www.goethe.de"
+      ],
+      "raw_text": "1. German Made Easy by Diego A. Agundez 2. Teach Yourself Complete German: Learn to Read, write, Speak and Understand A new Language by Paul Coggle, Heiner Schenke 3. Netzwerk A1 by Helen Smitz, Stefanie Dengler and Paul Rusch 4. Deutsche Welle (DW) \u2013 www.dw.com/learngerman 5. BBC Languages \u2013 German \u2013 www.bbc.co.uk/languages/german 6. Goethe-Institut \u2013 www.goethe.de"
+    }
+  ],
+  "scheme_year": 2029,
+  "source_date": 20251108,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

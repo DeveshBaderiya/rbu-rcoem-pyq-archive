@@ -1,0 +1,89 @@
+{
+  "course_slug": "information-retrieval",
+  "course_code": "ITP8003-01",
+  "course_name": "Information Retrieval",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Introduction to social network analysis, Fundamental concepts in network analysis",
+      "hours": null,
+      "topics": [
+        "social network data notations for social network data",
+        "Graphs and Matrices",
+        "Graph representation of networks",
+        "random graphs",
+        "network metrics: degree distribution",
+        "clustering coefficient",
+        "path length",
+        "connectivity and components",
+        "bipartite graphs"
+      ],
+      "raw_text": "social network data notations for social network data, Graphs and Matrices, Graph representation of networks, random graphs, network metrics: degree distribution, clustering coefficient, path length, connectivity and components, bipartite graphs."
+    },
+    {
+      "unit_number": 2,
+      "title": "Measures & Metrics: Strategic network formation, Network centrality measures: degree",
+      "hours": null,
+      "topics": [
+        "betweenness",
+        "closeness",
+        "eigenvector",
+        "PageRank Algorithm",
+        "Network centralization",
+        "density",
+        "reciprocity",
+        "transitivity ego network measures for ego network",
+        "Dyadic network",
+        "triadic network \u2013 Cliques",
+        "groups \u2013 Clustering search"
+      ],
+      "raw_text": "betweenness, closeness, eigenvector, PageRank Algorithm, Network centralization, density, reciprocity, transitivity ego network measures for ego network, Dyadic network, triadic network \u2013 Cliques, groups \u2013 Clustering search."
+    },
+    {
+      "unit_number": 3,
+      "title": "Community Networks: Community structure - Modularity, overlapping communities \u2013 Detecting",
+      "hours": null,
+      "topics": [
+        "communities in social networks \u2013 Discovering communities: methodology",
+        "applications \u2013 Community measurement \u2013 Evaluating communities \u2013 Applications"
+      ],
+      "raw_text": "communities in social networks \u2013 Discovering communities: methodology, applications \u2013 Community measurement \u2013 Evaluating communities \u2013 Applications."
+    },
+    {
+      "unit_number": 4,
+      "title": "Models: Small world network \u2013 Watts-Strogatz networks \u2013 Statistical models for social networks",
+      "hours": null,
+      "topics": [
+        "Network evolution models: dynamical models",
+        "growing models \u2013 Nodal attribute model \u2013 Exponential random graph models \u2013 Preferential attachment \u2013 Power law \u2013 Random network model: Erdos-Renyi and Barabasi-Albert \u2013 Epidemics \u2013 Hybrid models of network formation"
+      ],
+      "raw_text": "Network evolution models: dynamical models, growing models \u2013 Nodal attribute model \u2013 Exponential random graph models \u2013 Preferential attachment \u2013 Power law \u2013 Random network model: Erdos-Renyi and Barabasi-Albert \u2013 Epidemics \u2013 Hybrid models of network formation."
+    },
+    {
+      "unit_number": 5,
+      "title": "Information Diffusion and Influence, Application: Information cascades, diffusion models",
+      "hours": null,
+      "topics": [
+        "(independent cascade, linear threshold)",
+        "viral marketing",
+        "influence maximization",
+        "rumor spreading",
+        "social contagion",
+        "temporal networks",
+        "Link analysis and recommendation systems",
+        "social media analytics",
+        "sentiment analysis",
+        "Fake news detection"
+      ],
+      "raw_text": "(independent cascade, linear threshold), viral marketing, influence maximization, rumor spreading, social contagion, temporal networks, Link analysis and recommendation systems, social media analytics, sentiment analysis, Fake news detection."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

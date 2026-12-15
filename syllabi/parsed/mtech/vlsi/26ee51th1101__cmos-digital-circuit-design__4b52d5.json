@@ -1,0 +1,132 @@
+{
+  "course_slug": "cmos-digital-circuit-design",
+  "course_code": "26EE51TH1101",
+  "course_name": "CMOS Digital Circuit Design",
+  "source_file": "M.-Tech.-Scheme-and-Syllabus_VLSI-RBU-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Advanced Semiconductor Devices & Submicron Scaling",
+      "hours": 7,
+      "topics": [
+        "Introduction to planar CMOS logic and scaling laws (Constant Field vs",
+        "Constant Voltage",
+        "Short- Channel Effects (SCEs): DIBL",
+        "Drain-Induced Barrier Lowering",
+        "Velocity Saturation",
+        "Hot-Carrier Injection",
+        "Gate-Induced Drain Leakage (GIDL)",
+        "and Subthreshold Conduction",
+        "Silicon-on-Insulator (SOI) technology: Fully Depleted (FDSOI) vs",
+        "Partially Depleted (PDSOI)",
+        "Advanced 3D Transistor Architectures: FinFET operational physics",
+        "Gate-All-Around (GAAFET)",
+        "Nanosheet",
+        "and Forksheet configurations"
+      ],
+      "raw_text": "Introduction to planar CMOS logic and scaling laws (Constant Field vs. Constant Voltage). Short- Channel Effects (SCEs): DIBL, Drain-Induced Barrier Lowering, Velocity Saturation, Hot-Carrier Injection, Gate-Induced Drain Leakage (GIDL), and Subthreshold Conduction. Silicon-on-Insulator (SOI) technology: Fully Depleted (FDSOI) vs. Partially Depleted (PDSOI). Advanced 3D Transistor Architectures: FinFET operational physics, Gate-All-Around (GAAFET), Nanosheet, and Forksheet configurations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Circuit Characterization & Performance Estimation",
+      "hours": 8,
+      "topics": [
+        "Inverter VTC characteristics, Noise Margins, and Transistor Sizing",
+        "Parasitic Estimation: Resistance extraction",
+        "Capacitance components (junction, overlap, gate, sidewall)",
+        "Delay Analysis: RC Delay Models",
+        "Elmore Delay Model",
+        "Linear Delay Model",
+        "and Logical Effort Methodology for critical path optimization",
+        "Power Dissipation: Static leakage currents, Dynamic switching power, Short-circuit power",
+        "Low-Power Foundations: Multi-VDD design",
+        "Clock-Gating architectures",
+        "and Power-Gating (Sleep Transistors)",
+        "Introduction to Dynamic Voltage and Frequency Scaling (DVFS)"
+      ],
+      "raw_text": "Inverter VTC characteristics, Noise Margins, and Transistor Sizing. Parasitic Estimation: Resistance extraction, Capacitance components (junction, overlap, gate, sidewall). Delay Analysis: RC Delay Models, Elmore Delay Model, Linear Delay Model, and Logical Effort Methodology for critical path optimization. Power Dissipation: Static leakage currents, Dynamic switching power, Short-circuit power. Low-Power Foundations: Multi-VDD design, Clock-Gating architectures, and Power-Gating (Sleep Transistors). Introduction to Dynamic Voltage and Frequency Scaling (DVFS)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Combinational Logic Families & Circuit Optimization",
+      "hours": 7,
+      "topics": [
+        "Static CMOS Logic design, Ratioed Logic (Pseudo-NMOS), and Pass-Transistor Logic (PTL)",
+        "Transmission Gate (TG) logic and complementary TG circuits",
+        "Dynamic CMOS Logic: Precharge- Evaluate mechanics",
+        "Charge Sharing hazards",
+        "Noise Margins",
+        "and Dynamic Leakage",
+        "High- Performance Dynamic Styles: Domino Logic, Dual-Rail Domino, and Zipper CMOS",
+        "I/O Structures and driving large capacitive loads"
+      ],
+      "raw_text": "Static CMOS Logic design, Ratioed Logic (Pseudo-NMOS), and Pass-Transistor Logic (PTL). Transmission Gate (TG) logic and complementary TG circuits. Dynamic CMOS Logic: Precharge- Evaluate mechanics, Charge Sharing hazards, Noise Margins, and Dynamic Leakage. High- Performance Dynamic Styles: Domino Logic, Dual-Rail Domino, and Zipper CMOS. I/O Structures and driving large capacitive loads."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sequential Logic Circuits & Clocking Strategies",
+      "hours": 8,
+      "topics": [
+        "Static vs",
+        "Dynamic Latches and Flip-Flops",
+        "Timing Metrics: Setup time, Hold time, Propagation delay, Clock-to-Q delay",
+        "Dynamic Timing Hazards: Metastability, Clock Skew, and Clock Jitter analysis",
+        "Advanced Sequencing Elements: Pulsed Latches",
+        "Sense-Amplifier Flip-Flops",
+        "Dual-Edge Triggered Flip-Flops",
+        "Clock Distribution Networks: H-tree topologies",
+        "Grid structures",
+        "and Clock- Tree Synthesis (CTS) concepts"
+      ],
+      "raw_text": "Static vs. Dynamic Latches and Flip-Flops. Timing Metrics: Setup time, Hold time, Propagation delay, Clock-to-Q delay. Dynamic Timing Hazards: Metastability, Clock Skew, and Clock Jitter analysis. Advanced Sequencing Elements: Pulsed Latches, Sense-Amplifier Flip-Flops, Dual-Edge Triggered Flip-Flops. Clock Distribution Networks: H-tree topologies, Grid structures, and Clock- Tree Synthesis (CTS) concepts."
+    },
+    {
+      "unit_number": 5,
+      "title": "CMOS Subsystem & Datapath Architecture",
+      "hours": 8,
+      "topics": [
+        "Datapath Arithmetic: High-speed Adders (Ripple Carry, Carry-Lookahead, Carry-Select, Carry- Bypass, Kogge-Stone Parallel Prefix)",
+        "Multipliers: Array Multipliers, Booth Encoding, Wallace Tree Reduction Networks",
+        "High-Speed Shifters and Comparators",
+        "Control Unit Implementation: Finite State Machine (FSM) encoding and synthesis",
+        "Memory Array Architectures: SRAM 6T cell operation (Read/Write noise margins)",
+        "DRAM 1T1C cell",
+        "Register Files",
+        "CAM",
+        "SIPO/FIFO structures",
+        "and ROM"
+      ],
+      "raw_text": "Datapath Arithmetic: High-speed Adders (Ripple Carry, Carry-Lookahead, Carry-Select, Carry- Bypass, Kogge-Stone Parallel Prefix). Multipliers: Array Multipliers, Booth Encoding, Wallace Tree Reduction Networks. High-Speed Shifters and Comparators. Control Unit Implementation: Finite State Machine (FSM) encoding and synthesis. Memory Array Architectures: SRAM 6T cell operation (Read/Write noise margins), DRAM 1T1C cell, Register Files, CAM, SIPO/FIFO structures, and ROM."
+    },
+    {
+      "unit_number": 6,
+      "title": "Physical Design & EDA Layout Engineering",
+      "hours": 7,
+      "topics": [
+        "The ASIC Backend: Introduction to Standard Cell methodology and the complete RTL-to-GDSII design flow",
+        "Overview of the VLSI fabrication flow from GDSII to packaged IC",
+        "including mask generation",
+        "wafer fabrication",
+        "wafer probing (wafer sort)",
+        "packaging",
+        "and final testing",
+        "Layout Topologies: Stick diagrams, Euler paths, and Common-Centroid layout concepts",
+        "Interconnect Engineering: Cross-talk noise",
+        "RC interconnect modeling",
+        "and Buffer insertion",
+        "Power Delivery & Reliability Sign-off: IR Drop analysis",
+        "Electromigration (EM) rules",
+        "and deep-submicron reliability hazards (NBTI and TDDB)",
+        "Physical Verification Flow: DRC, LVS, and Parasitic Extraction (PEX)"
+      ],
+      "raw_text": "The ASIC Backend: Introduction to Standard Cell methodology and the complete RTL-to-GDSII design flow. Overview of the VLSI fabrication flow from GDSII to packaged IC, including mask generation, wafer fabrication, wafer probing (wafer sort), packaging, and final testing. Layout Topologies: Stick diagrams, Euler paths, and Common-Centroid layout concepts. Interconnect Engineering: Cross-talk noise, RC interconnect modeling, and Buffer insertion. Power Delivery & Reliability Sign-off: IR Drop analysis, Electromigration (EM) rules, and deep-submicron reliability hazards (NBTI and TDDB). Physical Verification Flow: DRC, LVS, and Parasitic Extraction (PEX)."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "VLSI Design",
+  "dept_slug": "vlsi"
+}

@@ -1,0 +1,96 @@
+{
+  "course_slug": "basics-of-chip-design-using-verilog-hdl",
+  "course_code": "25EE01TH0305-1",
+  "course_name": "Basics of Chip Design using Verilog HDL",
+  "source_file": "RBU_ECS_2025_26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Digital Design and FPGA",
+      "hours": 7,
+      "topics": [
+        "VLSI Design Flow",
+        "FPGA Architectural Overview",
+        "Exploration of FPGA Development Boards",
+        "Introduction to Hardware Description Languages (HDL)",
+        "Fundamental Language Elements",
+        "Syntax and Semantics"
+      ],
+      "raw_text": "VLSI Design Flow, FPGA Architectural Overview, Exploration of FPGA Development Boards, Introduction to Hardware Description Languages (HDL), Fundamental Language Elements, Syntax and Semantics."
+    },
+    {
+      "unit_number": 2,
+      "title": "Modeling Styles and Verification",
+      "hours": 7,
+      "topics": [
+        "Gate-level Modeling",
+        "Dataflow Modeling",
+        "Behavioral Modeling of Combinational Logic",
+        "Design of Multiplexers",
+        "De-multiplexers",
+        "Encoders",
+        "and Decoders",
+        "Implementation of Flip- flops and Counters",
+        "Development of Verification Testbenches",
+        "File I/O Operations for Automated Testing"
+      ],
+      "raw_text": "Gate-level Modeling, Dataflow Modeling, Behavioral Modeling of Combinational Logic, Design of Multiplexers, De-multiplexers, Encoders, and Decoders, Implementation of Flip- flops and Counters, Development of Verification Testbenches, File I/O Operations for Automated Testing."
+    },
+    {
+      "unit_number": 3,
+      "title": "Arithmetic Circuit Architectures",
+      "hours": 7,
+      "topics": [
+        "Design and Performance Analysis of Combinational Blocks",
+        "Algorithm-to-Architecture Translation for Arithmetic Circuits",
+        "Design of Adders",
+        "Subtractors",
+        "Multipliers",
+        "and Dividers",
+        "Implementation of Shifters",
+        "Arithmetic Logic Units (ALU)",
+        "and Comparators"
+      ],
+      "raw_text": "Design and Performance Analysis of Combinational Blocks, Algorithm-to-Architecture Translation for Arithmetic Circuits, Design of Adders, Subtractors, Multipliers, and Dividers, Implementation of Shifters, Arithmetic Logic Units (ALU), and Comparators."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sequential Logic and State Machines",
+      "hours": 7,
+      "topics": [
+        "Advanced Design and Analysis of Synchronous Sequential Blocks",
+        "Finite State Machine (FSM) Design Methodologies",
+        "Mealy and Moore Machine Implementations",
+        "State Encoding and Optimization Techniques"
+      ],
+      "raw_text": "Advanced Design and Analysis of Synchronous Sequential Blocks, Finite State Machine (FSM) Design Methodologies, Mealy and Moore Machine Implementations, State Encoding and Optimization Techniques."
+    },
+    {
+      "unit_number": 5,
+      "title": "System-Level Design, Synthesis and Timing",
+      "hours": 7,
+      "topics": [
+        "Architecting the Datapath and Control Unit",
+        "Partitioning of Digital Systems",
+        "Micro-architecture Design Strategies",
+        "Practical Case Studies in Integrated System Design",
+        "Logic Synthesis Principles",
+        "Optimization Strategies for Area",
+        "Power",
+        "and Delay",
+        "Static Timing Analysis (STA)",
+        "Management of Setup and Hold Time Violations",
+        "Synthesis Flow for FPGA Platforms",
+        "Identification and Mitigation of Critical Path Delays"
+      ],
+      "raw_text": "Architecting the Datapath and Control Unit, Partitioning of Digital Systems, Micro-architecture Design Strategies, Practical Case Studies in Integrated System Design. Logic Synthesis Principles, Optimization Strategies for Area, Power, and Delay, Static Timing Analysis (STA), Management of Setup and Hold Time Violations, Synthesis Flow for FPGA Platforms, Identification and Mitigation of Critical Path Delays."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

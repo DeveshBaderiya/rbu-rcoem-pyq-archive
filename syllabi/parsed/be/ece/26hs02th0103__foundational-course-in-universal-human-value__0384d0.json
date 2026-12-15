@@ -1,0 +1,82 @@
+{
+  "course_slug": "foundational-course-in-universal-human-value",
+  "course_code": "26HS02TH0103",
+  "course_name": "Foundational course in Universal Human Value",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Course Introduction - Understanding Value Education",
+      "hours": null,
+      "topics": [
+        "4 hours 1.Meaning of Value Education 2.Need of value education",
+        "guidelines and content of value education. 3.Exploring our aspirations and concerns: Self-exploration (Content and process of self-exploration) 4",
+        "Basic human aspirations: Continuous happiness and prosperity 5",
+        "Role of UHV",
+        "Strengthening of self-reflection"
+      ],
+      "raw_text": "4 hours 1.Meaning of Value Education 2.Need of value education, guidelines and content of value education. 3.Exploring our aspirations and concerns: Self-exploration (Content and process of self-exploration) 4. Basic human aspirations: Continuous happiness and prosperity 5. Role of UHV; Strengthening of self-reflection."
+    },
+    {
+      "unit_number": 2,
+      "title": "Understanding Harmony in Human Being",
+      "hours": null,
+      "topics": [
+        "3 hours 1.Harmony of the self and the body. a",
+        "Understanding human being as a co-existence of the sentient \u2017I\u2018 and the material \u2017Body\u2018 b",
+        "Understanding the needs of Self (\u2017I\u2018) and \u2017Body\u2018 . c",
+        "Understanding the activities of Self (\u2017I\u2018) and \u2017Body\u2018 d",
+        "Understanding the Body as an instrument of \u2017I\u2018 (I being the doer, seer and enjoyer). 2",
+        "Programs to ensure Sanyam and Health"
+      ],
+      "raw_text": "3 hours 1.Harmony of the self and the body. a. Understanding human being as a co-existence of the sentient \u2017I\u2018 and the material \u2017Body\u2018 b. Understanding the needs of Self (\u2017I\u2018) and \u2017Body\u2018 . c. Understanding the activities of Self (\u2017I\u2018) and \u2017Body\u2018 d. Understanding the Body as an instrument of \u2017I\u2018 (I being the doer, seer and enjoyer). 2. Programs to ensure Sanyam and Health."
+    },
+    {
+      "unit_number": 3,
+      "title": "Understanding Harmony in the Family: Harmony in Human-Human Relationship 3 hours",
+      "hours": null,
+      "topics": [
+        "Understanding values in human-human relationship: a",
+        "Trust as the foundational value of a relationship and respect in a family b",
+        "Ensuring health of family and friends by implementing values c",
+        "Understanding the meaning of trust",
+        "Difference between intention and competence 39 e",
+        "Understanding the meaning of respect, f",
+        "Difference between respect and differentiation"
+      ],
+      "raw_text": "1. Understanding values in human-human relationship: a. Trust as the foundational value of a relationship and respect in a family b. Ensuring health of family and friends by implementing values c. Understanding the meaning of trust; d. Difference between intention and competence Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 39 e. Understanding the meaning of respect, f. Difference between respect and differentiation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Understanding harmony in the society: Harmony in Human-Human Relationship 2 hours",
+      "hours": null,
+      "topics": [
+        "Understanding harmony in the society (society being an extension of family): Resolution",
+        "Prosperity",
+        "fearlessness (trust) 2",
+        "Visualizing a universal harmonious order in society: Undivided Society",
+        "Universal Order-from family to world family"
+      ],
+      "raw_text": "1. Understanding harmony in the society (society being an extension of family): Resolution, Prosperity, fearlessness (trust) 2. Visualizing a universal harmonious order in society: Undivided Society, Universal Order-from family to world family."
+    },
+    {
+      "unit_number": 5,
+      "title": "Understanding Harmony in Nature and Existence",
+      "hours": null,
+      "topics": [
+        "3 hours 1",
+        "Understanding harmony in Nature 2",
+        "Interconnectedness and mutual fulfilment among the four orders of Nature 3",
+        "Holistic perception of harmony at all the levels of existence"
+      ],
+      "raw_text": "3 hours 1. Understanding harmony in Nature 2. Interconnectedness and mutual fulfilment among the four orders of Nature 3. Holistic perception of harmony at all the levels of existence"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

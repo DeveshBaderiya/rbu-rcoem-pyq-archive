@@ -1,0 +1,88 @@
+{
+  "course_slug": "digital-logic-design",
+  "course_code": "26ES03TP0202",
+  "course_name": "Digital Logic Design",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Digital Logic System",
+      "hours": null,
+      "topics": [
+        "Basics of Digital Electronics: Motivation for digital systems: Number Systems and arithmetic\u2018s",
+        "Logic and Boolean algebra",
+        "logic gates &amp",
+        "truth tables, SOP, POS, Minimization of combinational circuits using Karnaugh- maps"
+      ],
+      "raw_text": "09 Hrs. Basics of Digital Electronics: Motivation for digital systems: Number Systems and arithmetic\u2018s, Logic and Boolean algebra, logic gates &amp; truth tables, SOP, POS, Minimization of combinational circuits using Karnaugh- maps."
+    },
+    {
+      "unit_number": 2,
+      "title": "Circuit Design",
+      "hours": null,
+      "topics": [
+        "Combinational Circuit Design: Multiplexers",
+        "De-multiplexers",
+        "Encoders",
+        "Decoders",
+        "Code Converters",
+        "Adders",
+        "Subtractor (Half, Full)",
+        "BCD Adder/ Subtractor",
+        "ripple and carry look-ahead addition",
+        "Unsigned Multiplier"
+      ],
+      "raw_text": "09 Hrs. Combinational Circuit Design: Multiplexers, De-multiplexers, Encoders, Decoders, Code Converters, Adders, Subtractor (Half, Full), BCD Adder/ Subtractor, ripple and carry look-ahead addition, Unsigned Multiplier."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sequential Circuit Design \u2013 I",
+      "hours": null,
+      "topics": [
+        "Sequential circuit Design-I: Storage elements",
+        "Flip-flops and latches: D",
+        "J/K",
+        "S/R flip-flops: level triggered",
+        "edge triggered",
+        "Master Slave flip-flop",
+        "flip flop conversion",
+        "timing analysis"
+      ],
+      "raw_text": "9 Hrs. Sequential circuit Design-I: Storage elements, Flip-flops and latches: D, T, J/K, S/R flip-flops: level triggered, edge triggered, Master Slave flip-flop, flip flop conversion, timing analysis."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sequential Circuit Design \u2013 II",
+      "hours": null,
+      "topics": [
+        "Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27 Sequential circuit Design-II: Design of asynchronous and synchronous counters",
+        "Registers &amp",
+        "Shift registers",
+        "Application of shift register: ring counter",
+        "Johnson counter",
+        "sequence generator and detector",
+        "serial adder",
+        "Linear feedback shift register (LFSR)"
+      ],
+      "raw_text": "9 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 Sequential circuit Design-II: Design of asynchronous and synchronous counters, Registers &amp; Shift registers, Application of shift register: ring counter, Johnson counter, sequence generator and detector, serial adder; Linear feedback shift register (LFSR)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Synchronous Sequential Circuit Design",
+      "hours": null,
+      "topics": [
+        "Design of synchronous sequential circuit using Mealy model and Moore model: state transition diagram",
+        "algorithm state machine (ASM) chart"
+      ],
+      "raw_text": "9 Hrs. Design of synchronous sequential circuit using Mealy model and Moore model: state transition diagram, algorithm state machine (ASM) chart."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

@@ -1,0 +1,61 @@
+{
+  "course_slug": "embedded-systems-and-iot",
+  "course_code": "BMT5005-4",
+  "course_name": "Embedded Systems & IoT",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Embedded Systems & IoT",
+      "hours": 6,
+      "topics": [
+        "Embedded systems basics",
+        "components",
+        "applications",
+        "and an overview of IoT architecture and components"
+      ],
+      "raw_text": "Embedded systems basics, components, applications, and an overview of IoT architecture and components."
+    },
+    {
+      "unit_number": 4,
+      "title": "Microcontrollers & Programming",
+      "hours": 10,
+      "topics": [
+        "Introduction to microcontrollers such as Rpi and ESP32",
+        "programming and simple sensor interfacing"
+      ],
+      "raw_text": "Introduction to microcontrollers such as Rpi and ESP32, programming and simple sensor interfacing."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sensors, Actuators & Communication",
+      "hours": 8,
+      "topics": [
+        "Understanding different types of sensors and actuators",
+        "communication protocols including UART",
+        "I2C",
+        "SPI",
+        "and wireless IoT connectivity using Wi-Fi",
+        "Bluetooth",
+        "and MQTT"
+      ],
+      "raw_text": "Understanding different types of sensors and actuators, communication protocols including UART, I2C, SPI, and wireless IoT connectivity using Wi-Fi, Bluetooth, and MQTT."
+    },
+    {
+      "unit_number": 4,
+      "title": "IoT Project Development",
+      "hours": 5,
+      "topics": [
+        "Designing and implementing a simple IoT-based project such as a smart home system or weather monitoring application etc"
+      ],
+      "raw_text": "Designing and implementing a simple IoT-based project such as a smart home system or weather monitoring application etc."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

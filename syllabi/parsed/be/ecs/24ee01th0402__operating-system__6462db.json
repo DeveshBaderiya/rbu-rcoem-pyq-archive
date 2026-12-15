@@ -1,0 +1,79 @@
+{
+  "course_slug": "operating-system",
+  "course_code": "24EE01TH0402",
+  "course_name": "Operating System",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Operating Systems: Overview of operating systems, Role, and functions of",
+      "hours": null,
+      "topics": [
+        "operating systems",
+        "Types of operating systems",
+        "Historical perspective",
+        "Operating system structure and components"
+      ],
+      "raw_text": "operating systems, Types of operating systems, Historical perspective, Operating system structure and components."
+    },
+    {
+      "unit_number": 2,
+      "title": "Process Management, Scheduling Algorithms, Process Synchronization, Threads, and",
+      "hours": null,
+      "topics": [
+        "Deadlocks: Process concept and management",
+        "Process states and transitions",
+        "Process scheduling algorithms",
+        "CPU scheduling",
+        "Process synchronization and concurrency",
+        "Inter-process communication",
+        "Deadlock detection and prevention",
+        "Resource allocation and management",
+        "Multiprogramming and multitasking"
+      ],
+      "raw_text": "Deadlocks: Process concept and management, Process states and transitions, Process scheduling algorithms, CPU scheduling, Process synchronization and concurrency, Inter-process communication, Deadlock detection and prevention, Resource allocation and management, Multiprogramming and multitasking."
+    },
+    {
+      "unit_number": 3,
+      "title": "Memory Management: Memory hierarchy, Memory allocation strategies, Virtual",
+      "hours": null,
+      "topics": [
+        "memory concept",
+        "Paging and segmentation",
+        "Memory protection and addressing",
+        "Memory management unit (MMU)"
+      ],
+      "raw_text": "memory concept, Paging and segmentation, Memory protection and addressing, Memory management unit (MMU)."
+    },
+    {
+      "unit_number": 4,
+      "title": "File Systems and I/O Management: File system organization and structure, File system",
+      "hours": null,
+      "topics": [
+        "implementation techniques",
+        "File system operations",
+        "Disk scheduling algorithms",
+        "Device management and drivers",
+        "Input/output operations and buffering"
+      ],
+      "raw_text": "implementation techniques, File system operations, Disk scheduling algorithms, Device management and drivers, Input/output operations and buffering."
+    },
+    {
+      "unit_number": 5,
+      "title": "Virtual Machines \u2013 History, Benefits and Features, Building Blocks, Types of Virtual",
+      "hours": null,
+      "topics": [
+        "Machines and their Implementations, Virtualization and Operating-System Components",
+        "Mobile OS \u2013 iOS and Android"
+      ],
+      "raw_text": "Machines and their Implementations, Virtualization and Operating-System Components; Mobile OS \u2013 iOS and Android."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

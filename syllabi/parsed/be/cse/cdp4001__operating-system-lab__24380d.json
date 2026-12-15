@@ -1,0 +1,31 @@
+{
+  "course_slug": "operating-system-lab",
+  "course_code": "CDP4001",
+  "course_name": "Operating System Lab",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24_2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical based on CDT4001 Syllabus",
+      "hours": null,
+      "topics": [
+        "Linux System Commands 2",
+        "Execution of I/O system calls 3",
+        "CPU scheduling algorithms 4",
+        "Inter process communication 5",
+        "Process synchronization 6",
+        "Deadlock Detection 7",
+        "Memory Management 8",
+        "Disk management"
+      ],
+      "raw_text": "1. Linux System Commands 2. Execution of I/O system calls 3. CPU scheduling algorithms 4. Inter process communication 5. Process synchronization 6. Deadlock Detection 7. Memory Management 8. Disk management"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250618,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

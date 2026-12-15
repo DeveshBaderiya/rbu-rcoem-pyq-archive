@@ -1,0 +1,78 @@
+{
+  "course_slug": "system-verilog-for-verification",
+  "course_code": "ECST309-1",
+  "course_name": "System Verilog for Verification",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Verification Guidelines: Introduction, Verification Process, Verification Plan, Verification",
+      "hours": null,
+      "topics": [
+        "Methodology Manual",
+        "Basic Testbench Functionality",
+        "Directed Testing",
+        "Methodology Basics",
+        "Constrained-Random Stimulus",
+        "Functional Coverage",
+        "Testbench Components",
+        "Layered Testbench"
+      ],
+      "raw_text": "Methodology Manual, Basic Testbench Functionality, Directed Testing, Methodology Basics, Constrained-Random Stimulus, Functional Coverage, Testbench Components, Layered Testbench."
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Types and Procedural Statements: Built-in Data Types, Fixed-Size Arrays, Dynamic Arrays",
+      "hours": null,
+      "topics": [
+        "Queues",
+        "Creating New Types with typedef",
+        "Creating User-Defined Structures",
+        "Enumerated Types",
+        "Constants",
+        "Strings",
+        "Procedural Statements",
+        "Tasks",
+        "Functions",
+        "and Void Functions"
+      ],
+      "raw_text": "Queues, Creating New Types with typedef, Creating User-Defined Structures, Enumerated Types, Constants, Strings, Procedural Statements, Tasks, Functions, and Void Functions"
+    },
+    {
+      "unit_number": 3,
+      "title": "Basic Object-Oriented Programming: Where to Define a Class, OOP Terminology, Understanding",
+      "hours": null,
+      "topics": [
+        "Dynamic Objects"
+      ],
+      "raw_text": "Dynamic Objects"
+    },
+    {
+      "unit_number": 4,
+      "title": "System Verilog Assertions: Types of Assertions and examples",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Inter-process Communication and Functional Coverage: Working with Threads, Inter-process",
+      "hours": null,
+      "topics": [
+        "Communication",
+        "Coverage Types",
+        "Functional Coverage Strategies",
+        "Simple Functional Coverage Example",
+        "Measuring Coverage Statistics During Simulation"
+      ],
+      "raw_text": "Communication, Coverage Types, Functional Coverage Strategies, Simple Functional Coverage Example, Measuring Coverage Statistics During Simulation"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

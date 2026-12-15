@@ -1,0 +1,128 @@
+{
+  "course_slug": "next-generation-databases",
+  "course_code": "24CS02TH0506-1",
+  "course_name": "Next Generation Databases",
+  "source_file": "RBU-CSE-AIDS-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to NoSQL and Data Modeling",
+      "hours": null,
+      "topics": [
+        "Why NoSQL: The Value of Relational Databases",
+        "Impedance Mismatch",
+        "Application and Integration Databases",
+        "Attack of the Clusters",
+        "The Emergence of NoSQL Aggregate Data Models: Aggregates",
+        "Column-Family Stores",
+        "Summarizing Aggregate Oriented Databases More Details on Data Models: Relationships",
+        "Graph Databases",
+        "Schemaless Databases",
+        "Materialized Views",
+        "Modeling for Data Access"
+      ],
+      "raw_text": "Why NoSQL: The Value of Relational Databases, Impedance Mismatch, Application and Integration Databases, Attack of the Clusters, The Emergence of NoSQL Aggregate Data Models: Aggregates, Column-Family Stores, Summarizing Aggregate Oriented Databases More Details on Data Models: Relationships, Graph Databases, Schemaless Databases, Materialized Views, Modeling for Data Access."
+    },
+    {
+      "unit_number": 2,
+      "title": "Distributed Systems and Consistency Models",
+      "hours": null,
+      "topics": [
+        "Distribution Models: Single Server",
+        "Sharding",
+        "Master-Slave Replication",
+        "Peer-to-Peer Replication",
+        "Combining Sharding and Replication Consistency: Update Consistency",
+        "Read Consistency",
+        "Relaxing Consistency",
+        "Relaxing Durability",
+        "Quorums Version Stamps: Business and System Transactions",
+        "Version Stamps on Multiple Nodes"
+      ],
+      "raw_text": "Distribution Models: Single Server, Sharding, Master-Slave Replication, Peer-to-Peer Replication, Combining Sharding and Replication Consistency: Update Consistency, Read Consistency, Relaxing Consistency, Relaxing Durability, Quorums Version Stamps: Business and System Transactions, Version Stamps on Multiple Nodes."
+    },
+    {
+      "unit_number": 3,
+      "title": "Key-Value Databases and Document-Oriented Databases",
+      "hours": null,
+      "topics": [
+        "Key-Value Store: What Is a Key-Value Store",
+        "Key-Value Store Features",
+        "Consistency",
+        "Transactions",
+        "Query Features",
+        "Structure of Data",
+        "Scaling",
+        "Suitable Use Cases Storing Session Information: User Profiles",
+        "Preference",
+        "Shopping Cart Data",
+        "When Not to Use",
+        "Relationships among Data",
+        "Multioperation Transactions",
+        "Query by Data",
+        "Operations by Sets",
+        "NoSQL Key/Value databases using Redis Document-Oriented Databases: Document oriented database: Document",
+        "Collection",
+        "Naming",
+        "Features of document database",
+        "CRUD operation",
+        "querying",
+        "indexing",
+        "Replication",
+        "Sharding",
+        "Consistency Implementation: Distributed consistency",
+        "Eventual Consistency",
+        "Capped Collection",
+        "Case studies-document oriented database",
+        "MongoDB"
+      ],
+      "raw_text": "Key-Value Store: What Is a Key-Value Store, Key-Value Store Features, Consistency, Transactions, Query Features, Structure of Data, Scaling, Suitable Use Cases Storing Session Information: User Profiles, Preference, Shopping Cart Data, When Not to Use, Relationships among Data, Multioperation Transactions, Query by Data, Operations by Sets, NoSQL Key/Value databases using Redis Document-Oriented Databases: Document oriented database: Document, Collection, Naming, Features of document database, CRUD operation, querying, indexing, Replication, Sharding, Consistency Implementation: Distributed consistency, Eventual Consistency, Capped Collection, Case studies-document oriented database, MongoDB."
+    },
+    {
+      "unit_number": 4,
+      "title": "Column-Family Databases",
+      "hours": null,
+      "topics": [
+        "Columnar data: Data warehousing schemas: Comparison of columnar and row-oriented storage",
+        "Column-store Architectures: C-Store and Vector-Wise",
+        "Column-store internals and",
+        "Inserts/updates/deletes",
+        "Indexing",
+        "Adaptive Indexing and Database Cracking",
+        "Column-oriented NoSQL databases using Apache Cassandra"
+      ],
+      "raw_text": "Columnar data: Data warehousing schemas: Comparison of columnar and row-oriented storage, Column-store Architectures: C-Store and Vector-Wise, Column-store internals and, Inserts/updates/deletes, Indexing, Adaptive Indexing and Database Cracking, Column-oriented NoSQL databases using Apache Cassandra"
+    },
+    {
+      "unit_number": 5,
+      "title": "Graph Databases",
+      "hours": null,
+      "topics": [
+        "Graph Database: Comparison of Relational and Graph Modeling",
+        "What Is a Graph Database",
+        "Features",
+        "Consistency",
+        "Transactions",
+        "Availability",
+        "Query Features",
+        "Scaling",
+        "Suitable Use Cases",
+        "Connected Data",
+        "Routing",
+        "Dispatch",
+        "and Location-Based Services",
+        "Recommendation Engines",
+        "When Not to Use",
+        "Graph NoSQL databases using Neo4j"
+      ],
+      "raw_text": "Graph Database: Comparison of Relational and Graph Modeling, What Is a Graph Database, Features, Consistency, Transactions, Availability, Query Features, Scaling, Suitable Use Cases, Connected Data, Routing, Dispatch, and Location-Based Services, Recommendation Engines, When Not to Use, Graph NoSQL databases using Neo4j."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

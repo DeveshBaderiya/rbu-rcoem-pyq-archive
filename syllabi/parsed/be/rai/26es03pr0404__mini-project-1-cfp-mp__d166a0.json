@@ -1,0 +1,48 @@
+{
+  "course_slug": "mini-project-1-cfp-mp",
+  "course_code": "26ES03PR0404",
+  "course_name": "Mini Project-1 CFP/MP",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals & Problem Solving 04x2 Hrs",
+      "hours": null,
+      "topics": [
+        "Algorithm basics, pseudocode, flowcharts 2",
+        "Time & space complexity (intro level) 3",
+        "Input/output handling in coding platforms"
+      ],
+      "raw_text": "1. Algorithm basics, pseudocode, flowcharts 2. Time & space complexity (intro level) 3. Input/output handling in coding platforms"
+    },
+    {
+      "unit_number": 2,
+      "title": "Arrays, Strings & Recursion 04x2 Hrs",
+      "hours": null,
+      "topics": [
+        "1. 1D/2D arrays 2",
+        "String operations 3",
+        "Recursion basics (factorial, Fibonacci, simple problems)"
+      ],
+      "raw_text": "1. 1D/2D arrays 2. String operations 3. Recursion basics (factorial, Fibonacci, simple problems)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Searching, Sorting & Basic Data Structures 04x2 Hrs",
+      "hours": null,
+      "topics": [
+        "Linear & binary search",
+        "Basic sorting (bubble, selection, insertion)",
+        "Introduction to stacks & queues"
+      ],
+      "raw_text": "\uf0b7 Linear & binary search \uf0b7 Basic sorting (bubble, selection, insertion) \uf0b7 Introduction to stacks & queues"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

@@ -1,0 +1,76 @@
+{
+  "course_slug": "5g-and-next-generation-communication-systems",
+  "course_code": "26EE05TH0701",
+  "course_name": "5G and Next Generation Communication Systems",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of 5G Networks: Evolution from 1G to 5G and key technological milestones",
+      "hours": null,
+      "topics": [
+        "Benefits and limitations of 5G compared to earlier generations",
+        "Global standards and organizations shaping 5G development",
+        "5G Use cases"
+      ],
+      "raw_text": "Benefits and limitations of 5G compared to earlier generations, Global standards and organizations shaping 5G development, 5G Use cases"
+    },
+    {
+      "unit_number": 2,
+      "title": "5G Architecture: Basics about RAN architecture, 5G New Radio Access Technology; 5G",
+      "hours": null,
+      "topics": [
+        "NR Global view",
+        "NR- PhysicalLayer: Radio Protocol Architecture",
+        "Functional architecture",
+        "5G flexibility",
+        "Physical architecture and 5G deployment"
+      ],
+      "raw_text": "NR Global view; NR- PhysicalLayer: Radio Protocol Architecture, Functional architecture, 5G flexibility, Physical architecture and 5G deployment"
+    },
+    {
+      "unit_number": 3,
+      "title": "Machine Type Communication and Device-to-Device Communication: Use cases and",
+      "hours": null,
+      "topics": [
+        "categorization of MTC, MTC requirements",
+        "Fundamental techniques for MTC: Data andcontrol for short packets",
+        "non-orthogonal access protocols",
+        "Massive MTC, D2D: from 4G to 5G,Radio resource management for mobile broadband D2D"
+      ],
+      "raw_text": "categorization of MTC, MTC requirements; Fundamental techniques for MTC: Data andcontrol for short packets, non-orthogonal access protocols; Massive MTC, D2D: from 4G to 5G,Radio resource management for mobile broadband D2D"
+    },
+    {
+      "unit_number": 4,
+      "title": "Spectrum and Bandwidth Management: Spectrum challenges in 5G, Spectrum allocation",
+      "hours": null,
+      "topics": [
+        "strategies for 5G deployment",
+        "High",
+        "mid and low band frequencies and their use cases",
+        "Bandwidth optimization techniques for high-performance networks",
+        "Regulatory and policy frameworks for spectrum management"
+      ],
+      "raw_text": "strategies for 5G deployment, High, mid and low band frequencies and their use cases, Bandwidth optimization techniques for high-performance networks, Regulatory and policy frameworks for spectrum management"
+    },
+    {
+      "unit_number": 5,
+      "title": "Beyond 5G \u2013 Emerging Technologies: Early research and vision for 6G communication",
+      "hours": null,
+      "topics": [
+        "systems",
+        "Integration of Satellite and non-terrestrial networks",
+        "Potential of quantum communication in future networks",
+        "Trends shaping evolution of global communication. 147"
+      ],
+      "raw_text": "systems, Integration of Satellite and non-terrestrial networks, Potential of quantum communication in future networks, Trends shaping evolution of global communication. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 147"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

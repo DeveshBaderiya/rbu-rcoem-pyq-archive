@@ -1,0 +1,86 @@
+{
+  "course_slug": "basics-of-geotechnical-engineering",
+  "course_code": "25ES01TP0201",
+  "course_name": "Basics of Geotechnical Engineering",
+  "source_file": "RBU-B.Tech-2-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Unit\u2013I[5 hours]",
+      "hours": null,
+      "topics": [
+        "Introduction: formation of soil,MajordepositsfoundinIndia.Various type of soil. 8",
+        "Phasesofsoil: Varioussoilweight&volumeinter-relationship"
+      ],
+      "raw_text": "7. Introduction: formation of soil,MajordepositsfoundinIndia.Various type of soil. 8. Phasesofsoil: Varioussoilweight&volumeinter-relationship."
+    },
+    {
+      "unit_number": 2,
+      "title": "Unit\u2013II[4 hours]",
+      "hours": null,
+      "topics": [
+        "Index properties of soil and its application, I",
+        "S.classification system"
+      ],
+      "raw_text": "Index properties of soil and its application, I. S.classification system."
+    },
+    {
+      "unit_number": 3,
+      "title": "Unit\u2013III [4 hours]",
+      "hours": null,
+      "topics": [
+        "Permeability:Introduction to permeability & seepage",
+        "their importance",
+        "Factors affecting permeability",
+        "permeability of stratified soil.Characteristics& uses of flow nets",
+        "quick sand condition"
+      ],
+      "raw_text": "Permeability:Introduction to permeability & seepage, their importance, Factors affecting permeability, permeability of stratified soil.Characteristics& uses of flow nets, quick sand condition."
+    },
+    {
+      "unit_number": 4,
+      "title": "Unit\u2013IV[4 hours]",
+      "hours": null,
+      "topics": [
+        "Compaction: Mechanics of compaction",
+        "factors affecting compaction",
+        "field compaction equipment",
+        "quality control",
+        "Consolidation: Introduction to consolidation& importance in settlement calculation"
+      ],
+      "raw_text": "Compaction: Mechanics of compaction, factors affecting compaction, field compaction equipment, quality control. Consolidation: Introduction to consolidation& importance in settlement calculation."
+    },
+    {
+      "unit_number": 5,
+      "title": "Unit\u2013V[4 hours]",
+      "hours": null,
+      "topics": [
+        "Stress Distribution: Stress distribution in soil mass,Boussinesq'stheory,point load",
+        "Newmark'sinfluencechart,andEquivalentpoint load method"
+      ],
+      "raw_text": "Stress Distribution: Stress distribution in soil mass,Boussinesq'stheory,point load, Newmark'sinfluencechart,andEquivalentpoint load method."
+    },
+    {
+      "unit_number": 6,
+      "title": "Unit\u2013VI[5 hours]",
+      "hours": null,
+      "topics": [
+        "ShearStrength \u2013Conceptof Mohr's stresscircle,Mohr-Coloumb'stheory",
+        "Drainage condition",
+        "Pore pressure and its measurement",
+        "shear strength by direct shear test",
+        "tri-axial test",
+        "unconfined compression test",
+        "vane shear test"
+      ],
+      "raw_text": "ShearStrength \u2013Conceptof Mohr's stresscircle,Mohr-Coloumb'stheory, Drainage condition, Pore pressure and its measurement, shear strength by direct shear test, tri-axial test, unconfined compression test, vane shear test."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

@@ -1,0 +1,80 @@
+{
+  "course_slug": "robotic-process-automation-03-00-02",
+  "course_code": "25ES04TH0601",
+  "course_name": "Robotic Process Automation 03-00-02",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO ROBOTIC PROCESS AUTOMATION",
+      "hours": null,
+      "topics": [
+        "Definition and scope of RPA",
+        "evolution of automation technologies",
+        "benefits and limitations of RPA",
+        "difference between RPA and traditional automation",
+        "applications of RPA in industry"
+      ],
+      "raw_text": "06 Hrs. Definition and scope of RPA, evolution of automation technologies, benefits and limitations of RPA, difference between RPA and traditional automation, applications of RPA in industry."
+    },
+    {
+      "unit_number": 2,
+      "title": "RPA LIFE CYCLE AND METHODOLOGY",
+      "hours": null,
+      "topics": [
+        "RPA project life cycle: discovery",
+        "solution design",
+        "development",
+        "testing and deployment",
+        "RPA development methodologies",
+        "roles in an RPA project",
+        "basic concept of an RPA center of excellence"
+      ],
+      "raw_text": "08 Hrs. RPA project life cycle: discovery, solution design, development, testing and deployment, RPA development methodologies, roles in an RPA project, basic concept of an RPA center of excellence."
+    },
+    {
+      "unit_number": 3,
+      "title": "PROCESS IDENTIFICATION AND DESIGN",
+      "hours": null,
+      "topics": [
+        "Criteria for process selection for automation",
+        "process mapping techniques",
+        "overview of the process design document (PDD) and solution design document (SDD)",
+        "exception handling in process design"
+      ],
+      "raw_text": "08 Hrs. Criteria for process selection for automation, process mapping techniques, overview of the process design document (PDD) and solution design document (SDD), exception handling in process design."
+    },
+    {
+      "unit_number": 4,
+      "title": "RPA TOOLS AND BOT DEVELOPMENT",
+      "hours": null,
+      "topics": [
+        "Overview of RPA tools (UiPath / Automation Anywhere / Blue Prism)",
+        "bot development basics: recording",
+        "workflow design and control flow",
+        "basics of data manipulation and screen scraping"
+      ],
+      "raw_text": "09 Hrs. Overview of RPA tools (UiPath / Automation Anywhere / Blue Prism), bot development basics: recording, workflow design and control flow, basics of data manipulation and screen scraping."
+    },
+    {
+      "unit_number": 5,
+      "title": "RPA GOVERNANCE, SECURITY AND FUTURE TRENDS",
+      "hours": null,
+      "topics": [
+        "RPA governance framework",
+        "security considerations in RPA",
+        "basic concept of bot deployment and monitoring",
+        "overview of integration of RPA with artificial intelligence (Intelligent Automation)",
+        "future trends in automation"
+      ],
+      "raw_text": "08 Hrs. RPA governance framework, security considerations in RPA, basic concept of bot deployment and monitoring, overview of integration of RPA with artificial intelligence (Intelligent Automation), future trends in automation."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

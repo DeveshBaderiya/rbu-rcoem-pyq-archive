@@ -1,0 +1,84 @@
+{
+  "course_slug": "use-cases-of-environmental-iot",
+  "course_code": "24EE03TH0605-2",
+  "course_name": "Use cases of Environmental IoT",
+  "source_file": "RBU_Biomedical_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Soft Skills: Definition and significance of soft skills in the",
+      "hours": 7,
+      "topics": [
+        "professional world",
+        "Self-Discovery: SWOT Analysis, Goal setting (SMART goals), and Action planning",
+        "Personality development: Traits, types, and impact on workplace dynamics"
+      ],
+      "raw_text": "professional world. Self-Discovery: SWOT Analysis, Goal setting (SMART goals), and Action planning. Personality development: Traits, types, and impact on workplace dynamics."
+    },
+    {
+      "unit_number": 2,
+      "title": "Communication Skills: Verbal vs. Non-verbal communication, Body",
+      "hours": 7,
+      "topics": [
+        "language, and Etiquette",
+        "Listening Skills: Types of listening and barriers to effective listening",
+        "Written communication: Professional email writing",
+        "report drafting",
+        "and technical documentation"
+      ],
+      "raw_text": "language, and Etiquette. Listening Skills: Types of listening and barriers to effective listening. Written communication: Professional email writing, report drafting, and technical documentation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Interpersonal and Team Skills: Fundamentals of Group Dynamics. Team",
+      "hours": 7,
+      "topics": [
+        "building: Stages of team development (Tuckman\u2019s Model)",
+        "Conflict Management: Negotiation skills and resolution strategies",
+        "Leadership styles and influencing skills"
+      ],
+      "raw_text": "building: Stages of team development (Tuckman\u2019s Model). Conflict Management: Negotiation skills and resolution strategies. Leadership styles and influencing skills."
+    },
+    {
+      "unit_number": 4,
+      "title": "Emotional Intelligence and Stress Management: Concept of EQ vs. IQ",
+      "hours": 6,
+      "topics": [
+        "Self-awareness, self-regulation, and empathy",
+        "Stress management: Identifying triggers, coping mechanisms, and mindfulness",
+        "Time Management: Prioritization (Eisenhower Matrix) and overcoming procrastination"
+      ],
+      "raw_text": "Self-awareness, self-regulation, and empathy. Stress management: Identifying triggers, coping mechanisms, and mindfulness. Time Management: Prioritization (Eisenhower Matrix) and overcoming procrastination."
+    },
+    {
+      "unit_number": 5,
+      "title": "Professional Ethics and Values: Integrity, accountability, and ethical",
+      "hours": 8,
+      "topics": [
+        "decision-making",
+        "Workplace diversity and inclusion",
+        "Corporate social responsibility (CSR)",
+        "Case studies on ethical dilemmas in the engineering and technology sectors"
+      ],
+      "raw_text": "decision-making. Workplace diversity and inclusion. Corporate social responsibility (CSR). Case studies on ethical dilemmas in the engineering and technology sectors."
+    },
+    {
+      "unit_number": 6,
+      "title": "Employability Skills: Resume building and cover letter writing. Interview",
+      "hours": 7,
+      "topics": [
+        "techniques: Mock interviews, Group Discussions (GD), and Presentation skills",
+        "Problem-solving and critical thinking",
+        "Personal branding and professional networking (LinkedIn)"
+      ],
+      "raw_text": "techniques: Mock interviews, Group Discussions (GD), and Presentation skills. Problem-solving and critical thinking. Personal branding and professional networking (LinkedIn)."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

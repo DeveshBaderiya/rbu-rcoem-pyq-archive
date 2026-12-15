@@ -1,0 +1,127 @@
+{
+  "course_slug": "environmental-science",
+  "course_code": "CHT252",
+  "course_name": "Environmental Science",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Air pollution and its control techniques",
+      "hours": null,
+      "topics": [
+        "Principle of contaminant behaviour and recent trends in environmental pollution control I- Air pollution and its control techniques: (4 lectures) Contaminant behaviour in the environment",
+        "Air pollution due to SOx",
+        "NOx",
+        "photochemical smog"
+      ],
+      "raw_text": "Principle of contaminant behaviour and recent trends in environmental pollution control I- Air pollution and its control techniques: (4 lectures) Contaminant behaviour in the environment, Air pollution due to SOx, NOx, photochemical smog,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Indoor air pollution",
+      "hours": null,
+      "topics": [
+        "Natural pathways for degradation: Carbon cycle",
+        "Sulphur cycle",
+        "Nitrogen cycle",
+        "Oxygen cycle",
+        "Factors responsible for altering the composition of atmosphere (deforestation, burning of fossil fuels, industrial and vehicular emissions, CFCs)",
+        "Techniques to control Air pollution",
+        "ambient air quality and continuous air quality monitoring",
+        "Control measures at source",
+        "Kyoto Protocol",
+        "Carbon Credits"
+      ],
+      "raw_text": "Natural pathways for degradation: Carbon cycle, Sulphur cycle, Nitrogen cycle, Oxygen cycle. Factors responsible for altering the composition of atmosphere (deforestation, burning of fossil fuels, industrial and vehicular emissions, CFCs). Techniques to control Air pollution, ambient air quality and continuous air quality monitoring, Control measures at source, Kyoto Protocol, Carbon Credits."
+    },
+    {
+      "unit_number": 3,
+      "title": "II-",
+      "hours": null,
+      "topics": [
+        "Noise pollution and its control techniques: (2 lectures) Introduction to noise pollution and its causes Noise pollution control: Recent advances in noise pollution control and benefits"
+      ],
+      "raw_text": "Noise pollution and its control techniques: (2 lectures) Introduction to noise pollution and its causes Noise pollution control: Recent advances in noise pollution control and benefits."
+    },
+    {
+      "unit_number": 4,
+      "title": "III-",
+      "hours": null,
+      "topics": [
+        "Soil pollution and its control techniques: (5 lectures) Soil pollution: Soil around us",
+        "Soil water characteristics",
+        "soil pollution",
+        "Solid waste management: Composting",
+        "vermiculture",
+        "landfills",
+        "hazardous waste treatment",
+        "bioremediation technologies"
+      ],
+      "raw_text": "Soil pollution and its control techniques: (5 lectures) Soil pollution: Soil around us, Soil water characteristics, soil pollution. Solid waste management: Composting, vermiculture, landfills, hazardous waste treatment, bioremediation technologies, 66"
+    },
+    {
+      "unit_number": 5,
+      "title": "Programme Scheme & Syllabi",
+      "hours": null,
+      "topics": [
+        "conventional techniques (land farming, constructed wetlands), and phytoremediation",
+        "Degradation of xenobiotics in environment: Petroleum hydrocarbons",
+        "pesticides",
+        "heavy metals"
+      ],
+      "raw_text": "conventional techniques (land farming, constructed wetlands), and phytoremediation. Degradation of xenobiotics in environment: Petroleum hydrocarbons, pesticides, heavy metals."
+    },
+    {
+      "unit_number": 6,
+      "title": "IV-",
+      "hours": null,
+      "topics": [
+        "Water pollution and its control techniques: (8 lectures) Major sources of water pollution: Eutrophication",
+        "acid mine drains",
+        "pesticides and fertilizers",
+        "dyeing and tanning",
+        "marine pollution",
+        "microplastics Techniques to control water pollution: Conventional waste water treatment-types of sewage",
+        "sewerage system",
+        "alternative systems",
+        "primary",
+        "secondary and tertiary processes including aerobic and anaerobic techniques",
+        "safe disposal"
+      ],
+      "raw_text": "Water pollution and its control techniques: (8 lectures) Major sources of water pollution: Eutrophication, acid mine drains, pesticides and fertilizers, dyeing and tanning, marine pollution, microplastics Techniques to control water pollution: Conventional waste water treatment-types of sewage, sewerage system, alternative systems, primary, secondary and tertiary processes including aerobic and anaerobic techniques, safe disposal."
+    },
+    {
+      "unit_number": 7,
+      "title": "Case studies",
+      "hours": null,
+      "topics": [
+        "Treatment schemes for waste water from dairy",
+        "textile",
+        "power plants",
+        "pharmaceutical industries",
+        "and agro based industries such as rice mills V"
+      ],
+      "raw_text": "Treatment schemes for waste water from dairy, textile, power plants, pharmaceutical industries, and agro based industries such as rice mills V-"
+    },
+    {
+      "unit_number": 8,
+      "title": "E-wastes (2 lectures)",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "types of e-wastes",
+        "environmental impact",
+        "e-waste recycling",
+        "e-waste management rules"
+      ],
+      "raw_text": "Introduction, types of e-wastes, environmental impact, e-waste recycling, e-waste management rules."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

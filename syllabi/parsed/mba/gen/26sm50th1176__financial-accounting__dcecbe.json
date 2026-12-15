@@ -1,0 +1,80 @@
+{
+  "course_slug": "financial-accounting",
+  "course_code": "26SM50TH1176",
+  "course_name": "Financial Accounting",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Accounting & Conceptual Framework, Nature, scope, and objectives of financial accounting",
+      "hours": null,
+      "topics": [
+        "Accounting principles",
+        "concepts",
+        "and conventions",
+        "Introduction to IFRS/Ind AS presentation",
+        "ESG disclosures in financial reporting",
+        "Accounting equation and transaction analysis",
+        "Journal",
+        "Ledger",
+        "Trial Balance"
+      ],
+      "raw_text": "Accounting principles, concepts, and conventions, Introduction to IFRS/Ind AS presentation, ESG disclosures in financial reporting, Accounting equation and transaction analysis, Journal, Ledger, Trial Balance."
+    },
+    {
+      "unit_number": 2,
+      "title": "Preparation of Financial Statements, Financial statements of companies (basic overview), Introduction to",
+      "hours": null,
+      "topics": [
+        "digital accounting systems"
+      ],
+      "raw_text": "digital accounting systems."
+    },
+    {
+      "unit_number": 3,
+      "title": "Cash Flow & Fund Flow Analysis, Cash Flow Statement (AS-3 / Ind AS 7), Operating, Investing, Financing",
+      "hours": null,
+      "topics": [
+        "activities",
+        "Direct and Indirect methods",
+        "Fund Flow Statement (conceptual understanding)",
+        "Working capital changes",
+        "Importance for decision-making"
+      ],
+      "raw_text": "activities, Direct and Indirect methods, Fund Flow Statement (conceptual understanding), Working capital changes, Importance for decision-making"
+    },
+    {
+      "unit_number": 4,
+      "title": "Financial Statement Analysis, Ratio analysis (liquidity, profitability, solvency, efficiency), Comparative and",
+      "hours": null,
+      "topics": [
+        "common-size statements",
+        "Trend analysis",
+        "Interpretation of financial statements",
+        "Limitations of financial analysis",
+        "Data visualization and dashboards"
+      ],
+      "raw_text": "common-size statements, Trend analysis, Interpretation of financial statements, Limitations of financial analysis, Data visualization and dashboards"
+    },
+    {
+      "unit_number": 5,
+      "title": "Contemporary Issues in Accounting & Technology Integration, Accounting automation and ERP systems",
+      "hours": null,
+      "topics": [
+        "Introduction to AI in accounting (automation, fraud detection)",
+        "Blockchain in accounting (conceptual overview)",
+        "Ethical issues in accounting and reporting",
+        "Sustainability accounting and integrated reporting",
+        "Role of accountants in digital economy"
+      ],
+      "raw_text": "Introduction to AI in accounting (automation, fraud detection), Blockchain in accounting (conceptual overview), Ethical issues in accounting and reporting, Sustainability accounting and integrated reporting, Role of accountants in digital economy"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

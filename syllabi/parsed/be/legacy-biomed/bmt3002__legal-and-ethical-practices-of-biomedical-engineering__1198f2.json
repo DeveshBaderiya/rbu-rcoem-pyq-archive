@@ -1,0 +1,60 @@
+{
+  "course_slug": "legal-and-ethical-practices-of-biomedical-engineering",
+  "course_code": "BMT3002",
+  "course_name": "Legal and Ethical Practices of Biomedical Engineering",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Biomedical Engineers and Intellectual Property",
+      "hours": 7,
+      "topics": [
+        "Role of Biomedical Engineers as a device developer",
+        "Intellectual Property Rights and their Significance in Biomedical Research",
+        "Types of Intellectual Property Rights"
+      ],
+      "raw_text": "Role of Biomedical Engineers as a device developer; Intellectual Property Rights and their Significance in Biomedical Research; Types of Intellectual Property Rights;"
+    },
+    {
+      "unit_number": 2,
+      "title": "Medical Negligence \u2013 Laws in India",
+      "hours": 6,
+      "topics": [
+        "Criminal negligence",
+        "civil negligence",
+        "Negligence under consumer protection act"
+      ],
+      "raw_text": "Criminal negligence; civil negligence; Negligence under consumer protection act"
+    },
+    {
+      "unit_number": 3,
+      "title": "The Medical Devices Rules",
+      "hours": 6,
+      "topics": [
+        "Short title, Commencement and Application of the rules",
+        "Licensing authorities and their power of delegation",
+        "National Accreditation bodies and their functions"
+      ],
+      "raw_text": "Short title, Commencement and Application of the rules; Licensing authorities and their power of delegation; National Accreditation bodies and their functions"
+    },
+    {
+      "unit_number": 4,
+      "title": "Import of Medical Devices",
+      "hours": 6,
+      "topics": [
+        "Application for grant of import license",
+        "Grant of import license",
+        "Conditions to be complied with by license holder",
+        "Suspension and cancellation of license"
+      ],
+      "raw_text": "Application for grant of import license; Grant of import license; Conditions to be complied with by license holder; Suspension and cancellation of license;"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

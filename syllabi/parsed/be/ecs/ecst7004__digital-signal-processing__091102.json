@@ -1,0 +1,138 @@
+{
+  "course_slug": "digital-signal-processing",
+  "course_code": "ECST7004",
+  "course_name": "Digital Signal Processing",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Signals, Sampling, and A/D Conversion Discrete-time signals, sequence",
+      "hours": null,
+      "topics": [
+        "representation",
+        "mathematical operations on sequences",
+        "sampling theorem",
+        "Nyquist rate",
+        "aliasing",
+        "anti-aliasing filters",
+        "quantization error",
+        "A/D and D/A conversion",
+        "reconstruction (Zero-order hold)",
+        "digital processing advantages"
+      ],
+      "raw_text": "representation, mathematical operations on sequences, sampling theorem, Nyquist rate, aliasing, anti-aliasing filters, quantization error, A/D and D/A conversion, reconstruction (Zero-order hold), digital processing advantages."
+    },
+    {
+      "unit_number": 2,
+      "title": "Z-Transform and System Analysis Need for Z-transform, relation to Laplace",
+      "hours": null,
+      "topics": [
+        "and Fourier transforms",
+        "Region of Convergence (ROC) properties",
+        "Z-transform properties",
+        "pole-zero mapping",
+        "time-domain behavior",
+        "stability and causality of LTI systems",
+        "Inverse Z- transform",
+        "partial fraction expansion",
+        "power series method",
+        "solving difference equations"
+      ],
+      "raw_text": "and Fourier transforms, Region of Convergence (ROC) properties, Z-transform properties, pole-zero mapping, time-domain behavior, stability and causality of LTI systems, Inverse Z- transform, partial fraction expansion, power series method, solving difference equations."
+    },
+    {
+      "unit_number": 3,
+      "title": "DFT and FFT Algorithms Discrete-Time Fourier Transform (DTFT)",
+      "hours": null,
+      "topics": [
+        "frequency domain sampling",
+        "Discrete Fourier Transform (DFT)",
+        "DFT properties",
+        "circular convolution",
+        "linear convolution using DFT",
+        "computation efficiency",
+        "Fast Fourier Transform (FFT)",
+        "Decimation-In-Time (DIT)",
+        "Decimation-In-Frequency (DIF)",
+        "Radix-2 FFT algorithms"
+      ],
+      "raw_text": "frequency domain sampling, Discrete Fourier Transform (DFT), DFT properties, circular convolution, linear convolution using DFT, computation efficiency, Fast Fourier Transform (FFT), Decimation-In-Time (DIT), Decimation-In-Frequency (DIF), Radix-2 FFT algorithms."
+    },
+    {
+      "unit_number": 4,
+      "title": "IIR Filter Design and Realization Analog filter approximations (Butterworth",
+      "hours": null,
+      "topics": [
+        "Chebyshev",
+        "IIR design via Impulse Invariance",
+        "Bilinear Transformation Method (BTM)",
+        "frequency warping",
+        "IIR realization structures",
+        "Direct Form I",
+        "Direct Form II",
+        "Cascade form",
+        "Parallel form",
+        "finite word-length effects"
+      ],
+      "raw_text": "Chebyshev), IIR design via Impulse Invariance, Bilinear Transformation Method (BTM), frequency warping, IIR realization structures, Direct Form I, Direct Form II, Cascade form, Parallel form, finite word-length effects."
+    },
+    {
+      "unit_number": 5,
+      "title": "FIR Filter Design Linear phase FIR filters, symmetry and antisymmetry",
+      "hours": null,
+      "topics": [
+        "conditions",
+        "Gibbs phenomenon",
+        "windowing techniques (Rectangular, Hamming, Hanning, Blackman)",
+        "frequency sampling method",
+        "FIR realization",
+        "Direct form",
+        "Cascade form",
+        "Lattice structures"
+      ],
+      "raw_text": "conditions, Gibbs phenomenon, windowing techniques (Rectangular, Hamming, Hanning, Blackman), frequency sampling method, FIR realization, Direct form, Cascade form, Lattice structures."
+    },
+    {
+      "unit_number": 6,
+      "title": "AI in DSP and Modern Trends Introduction to AI-driven signal processing",
+      "hours": null,
+      "topics": [
+        "neural networks for feature extraction",
+        "signal classification using CNNs",
+        "DSP in speech and image recognition",
+        "hardware trends (FPGA and SoC-based DSP)",
+        "real-time processing constraints",
+        "Software Defined Radio (SDR) basics",
+        "emerging trends in edge computing for DSP",
+        "Lab: 1",
+        "Design a MATLAB script to synthesize a musical chord by combining multiple sinusoidal sequences",
+        "Use the soundsc() function to play the result",
+        "Observe how changing the phase and amplitude of harmonics changes the \"timbre\" of the sound. 2",
+        "Capture a high-frequency pure tone (e.g., 15 kHz) and \"undersample\" it below the Nyquist rate (f_s < 2f_{max})",
+        "Use MATLAB to visualize how the signal \"folds\" into a lower frequency (the ghost frequency). 3",
+        "Drone flight controllers and industrial robotics:Given the transfer function of a PID controller for a self-balancing \"Segway\" robot",
+        "map the poles and zeros in the $z$- plane",
+        "Move a pole outside the Unit Circle and simulate the \"catastrophic failure\" (divergence) of the system. 4",
+        "Digital signal processing in smart speakers (Alexa/Google Home) to handle room acoustics-Implement a Recursive (IIR) system that simulates a \"Room Impulse Response.\" Pass a dry voice recording through the system to create a realistic \"Cathedral Reverb\" effect. 5",
+        "Take a noisy ECG signal (simulated) contaminated with 50 Hz power-line interference",
+        "Use the FFT to identify the noise peak and apply a \"Spectral Subtraction\" technique to recover the heartbeat",
+        "Students create a \"Live Spectrogram\" that reacts to their own voice via the computer microphone. 6",
+        "Design a 10-band Graphic Equalizer",
+        "Students must create a set of FIR filters (using fir1 or kaiser windows) that allow them to boost the \"Bass\" or \"Treble\" of a song while keeping the phase linear to avoid distortion",
+        "Compare the computational \"cost\" (number of multiplications) of a high-order FIR vs. a low-order IIR for the same task. 7",
+        "Pre-process a dataset of \"Human Activity\" (Accelerometry data from a phone)",
+        "Extract features like Mean, Variance, and Dominant Frequency (FFT)",
+        "Use MATLAB\u2019s Machine Learning Toolbox to classify if the person is \"Walking\" or \"Running. 8",
+        "Mini Projec t-: AI-DSP combined processing technique"
+      ],
+      "raw_text": "neural networks for feature extraction, signal classification using CNNs, DSP in speech and image recognition, hardware trends (FPGA and SoC-based DSP), real-time processing constraints, Software Defined Radio (SDR) basics, emerging trends in edge computing for DSP. Lab: 1. Design a MATLAB script to synthesize a musical chord by combining multiple sinusoidal sequences. Use the soundsc() function to play the result. Observe how changing the phase and amplitude of harmonics changes the \"timbre\" of the sound. 2. Capture a high-frequency pure tone (e.g., 15 kHz) and \"undersample\" it below the Nyquist rate (f_s < 2f_{max}). Use MATLAB to visualize how the signal \"folds\" into a lower frequency (the ghost frequency). 3. Drone flight controllers and industrial robotics:Given the transfer function of a PID controller for a self-balancing \"Segway\" robot, map the poles and zeros in the $z$- plane. Move a pole outside the Unit Circle and simulate the \"catastrophic failure\" (divergence) of the system. 4. Digital signal processing in smart speakers (Alexa/Google Home) to handle room acoustics-Implement a Recursive (IIR) system that simulates a \"Room Impulse Response.\" Pass a dry voice recording through the system to create a realistic \"Cathedral Reverb\" effect. 5. Take a noisy ECG signal (simulated) contaminated with 50 Hz power-line interference. Use the FFT to identify the noise peak and apply a \"Spectral Subtraction\" technique to recover the heartbeat. Students create a \"Live Spectrogram\" that reacts to their own voice via the computer microphone. 6. Design a 10-band Graphic Equalizer. Students must create a set of FIR filters (using fir1 or kaiser windows) that allow them to boost the \"Bass\" or \"Treble\" of a song while keeping the phase linear to avoid distortion. Compare the computational \"cost\" (number of multiplications) of a high-order FIR vs. a low-order IIR for the same task. 7. Pre-process a dataset of \"Human Activity\" (Accelerometry data from a phone). Extract features like Mean, Variance, and Dominant Frequency (FFT). Use MATLAB\u2019s Machine Learning Toolbox to classify if the person is \"Walking\" or \"Running. 8. Mini Projec t-: AI-DSP combined processing technique"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

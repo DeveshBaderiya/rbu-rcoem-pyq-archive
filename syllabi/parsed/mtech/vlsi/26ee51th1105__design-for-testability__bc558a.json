@@ -1,0 +1,93 @@
+{
+  "course_slug": "design-for-testability",
+  "course_code": "26EE51TH1105",
+  "course_name": "Design for Testability",
+  "source_file": "M.-Tech.-Scheme-and-Syllabus_VLSI-RBU-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "(05 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Scope of testing: Fundamentals of VLSI testing, verification in VLSI design process",
+        "Issues in test and verification of complex chips, embedded cores and SOCs",
+        "VLSI Technology Trends Affecting Testing"
+      ],
+      "raw_text": "Scope of testing: Fundamentals of VLSI testing, verification in VLSI design process. Issues in test and verification of complex chips, embedded cores and SOCs. VLSI Technology Trends Affecting Testing."
+    },
+    {
+      "unit_number": 2,
+      "title": "(08 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Fault modeling and Simulation: Fault Equivalence",
+        "Fault Collapsing",
+        "Fault Dominance",
+        "Algorithms for Fault Simulation",
+        "Serial Fault Simulation",
+        "Parallel Fault Simulation",
+        "Deductive Fault Simulation",
+        "Concurrent Fault Simulation",
+        "IDDQ testing",
+        "Delay testing"
+      ],
+      "raw_text": "Fault modeling and Simulation: Fault Equivalence, Fault Collapsing, Fault Dominance, Algorithms for Fault Simulation, Serial Fault Simulation, Parallel Fault Simulation, Deductive Fault Simulation, Concurrent Fault Simulation, IDDQ testing, Delay testing"
+    },
+    {
+      "unit_number": 3,
+      "title": "(08 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Testability measures and Test pattern generation: controllability and observability SCOAP",
+        "D-Algorithm",
+        "PODEM Algorithm"
+      ],
+      "raw_text": "Testability measures and Test pattern generation: controllability and observability SCOAP, D-Algorithm, PODEM Algorithm,"
+    },
+    {
+      "unit_number": 4,
+      "title": "(06 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Memory Testing: Memory fault model",
+        "stuck at fault",
+        "Transition Faulty",
+        "Coupling Fault",
+        "In version Coupling Fault",
+        "Idempotent Coupling Faults",
+        "Address Decoder Faults",
+        "Neighborhood Pattern Sensitive fault, Memory testing Algorithms"
+      ],
+      "raw_text": "Memory Testing: Memory fault model, stuck at fault, Transition Faulty, Coupling Fault, In version Coupling Fault, Idempotent Coupling Faults. Address Decoder Faults. Neighborhood Pattern Sensitive fault, Memory testing Algorithms."
+    },
+    {
+      "unit_number": 5,
+      "title": "(06 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Design for testability: Tradeoffs, Adhoc Design for Testability Techniques, Scan design",
+        "LSSD, Test interface and boundary scan"
+      ],
+      "raw_text": "Design for testability: Tradeoffs, Adhoc Design for Testability Techniques, Scan design. LSSD, Test interface and boundary scan."
+    },
+    {
+      "unit_number": 6,
+      "title": "(07 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Built in Self-Test (BIST): Test Pattern Generation for BIST",
+        "BIST Architectures",
+        "MCM testing",
+        "Yield models"
+      ],
+      "raw_text": "Built in Self-Test (BIST): Test Pattern Generation for BIST, BIST Architectures, MCM testing, Yield models."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "VLSI Design",
+  "dept_slug": "vlsi"
+}

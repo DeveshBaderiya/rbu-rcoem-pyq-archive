@@ -1,0 +1,81 @@
+{
+  "course_slug": "computer-architecture-and-organization",
+  "course_code": "26EE01TH0107",
+  "course_name": "Computer Architecture and Organization",
+  "source_file": "CSE_Scheme-2026-27_Syllabus-of-1-2-Semester-20-06-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Computer Architecture: Number Systems and their operations",
+      "hours": null,
+      "topics": [
+        "Floating Point number representation",
+        "Basics of Computer Architecture and Organization",
+        "Evolution of Computing System",
+        "Performance Metrics (MIPS, FLOPS, CPI, IPC, Execution time)"
+      ],
+      "raw_text": "Floating Point number representation, Basics of Computer Architecture and Organization, Evolution of Computing System, Performance Metrics (MIPS, FLOPS, CPI, IPC, Execution time)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Instruction Set Architecture and Arithmetic Operations: Instruction Execution",
+      "hours": null,
+      "topics": [
+        "cycle",
+        "Instruction Set Architecture",
+        "addressing modes",
+        "Instruction set classification",
+        "Pipelining Architecture",
+        "Multiplication: Booth's Algorithm",
+        "Bit-pair recoding",
+        "Integer Division: Restoring and non-restoring division"
+      ],
+      "raw_text": "cycle, Instruction Set Architecture, addressing modes, Instruction set classification, Pipelining Architecture, Multiplication: Booth's Algorithm, Bit-pair recoding, Integer Division: Restoring and non-restoring division."
+    },
+    {
+      "unit_number": 3,
+      "title": "Memory Hierarchy and Management: Memory hierarchy, Types of memory in",
+      "hours": null,
+      "topics": [
+        "Computer System and their Characteristics",
+        "Cache memory: Mapping functions",
+        "Replacement policies",
+        "Virtual Memory: Paging and Segmentations",
+        "Memory interleaving"
+      ],
+      "raw_text": "Computer System and their Characteristics, Cache memory: Mapping functions, Replacement policies, Virtual Memory: Paging and Segmentations, Memory interleaving"
+    },
+    {
+      "unit_number": 4,
+      "title": "Input/output Organization: Introduction to I/O systems: I/O interface and bus",
+      "hours": null,
+      "topics": [
+        "systems",
+        "Modes of data Transfer: Program I/O",
+        "Interrupt driven I/O and Direct Memory access (DMA)",
+        "I/O addressing Techniques",
+        "Interrupts: Interrupts and interrupt handling mechanisms"
+      ],
+      "raw_text": "systems, Modes of data Transfer: Program I/O, Interrupt driven I/O and Direct Memory access (DMA), I/O addressing Techniques, Interrupts: Interrupts and interrupt handling mechanisms."
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced Computer Architectures and Parallel Processing: Pipelining and",
+      "hours": null,
+      "topics": [
+        "Super Scalar Execution",
+        "Parallel processing and MultiDomain Architecture",
+        "Flynn\u2019s Taxonomy for parallel architectures",
+        "GPUs and their role in modern computing"
+      ],
+      "raw_text": "Super Scalar Execution, Parallel processing and MultiDomain Architecture, Flynn\u2019s Taxonomy for parallel architectures, GPUs and their role in modern computing."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260620,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

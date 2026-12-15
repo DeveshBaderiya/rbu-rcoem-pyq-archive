@@ -1,0 +1,77 @@
+{
+  "course_slug": "diagnostic-medical-biotechnology",
+  "course_code": "BMT410-1",
+  "course_name": "Diagnostic Medical Biotechnology",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Host pathogen interactions in disease process (Bacterial: Tuberculosis and Staphylococcal Diseases & Viral",
+      "hours": null,
+      "topics": [
+        "Influenza and HIV/AIDS",
+        "Clinical diagnosis of diseases",
+        "Molecular Genetics of the host and the pathogen",
+        "Molecular techniques for analysis of these disorders",
+        "Bioinformatics tools for molecular diagnosis"
+      ],
+      "raw_text": "Influenza and HIV/AIDS); Clinical diagnosis of diseases; Molecular Genetics of the host and the pathogen. Molecular techniques for analysis of these disorders; Bioinformatics tools for molecular diagnosis."
+    },
+    {
+      "unit_number": 2,
+      "title": "Concept of Genomics, Human disease genes; DNA polymorphism including those involved in disease (Ex",
+      "hours": null,
+      "topics": [
+        "Hemoglobin and the anemias",
+        "Phenylketonuria (monogenic) and diabetes (multigenic) genetic disorders",
+        "\u2018disease\u2019 gene vs. \u2018susceptibility\u2019 gene",
+        "SNP detection: hybridization based assays (allele specific probes)",
+        "Polymerization based assays (allele specific nucleotide incorporation, allele-specific PCR)",
+        "Ligation based assays (allele specific oligonucleotide ligation)",
+        "Polymorphism detection without sequence information: SSCP",
+        "Single nucleotide polymorphism and disease association",
+        "High throughput DNA sequencing and diagnosis",
+        "and Array based techniques in diagnosis"
+      ],
+      "raw_text": "Hemoglobin and the anemias); Phenylketonuria (monogenic) and diabetes (multigenic) genetic disorders; \u2018disease\u2019 gene vs. \u2018susceptibility\u2019 gene; SNP detection: hybridization based assays (allele specific probes); Polymerization based assays (allele specific nucleotide incorporation, allele-specific PCR); Ligation based assays (allele specific oligonucleotide ligation); Polymorphism detection without sequence information: SSCP. Single nucleotide polymorphism and disease association; High throughput DNA sequencing and diagnosis; and Array based techniques in diagnosis."
+    },
+    {
+      "unit_number": 3,
+      "title": "Outline of a typical proteomics experiment, clinical proteomics and di",
+      "hours": null,
+      "topics": [
+        "Outline of a typical proteomics experiment, clinical proteomics and disease biomarkers",
+        "Isolation of proteins and other molecules associated with disease",
+        "2D analysis of such proteins by sequencing individual spots by Mass Spectrometry",
+        "Protein Microarray",
+        "Present methods for diagnosis of Specific diseases like Tuberculosis and AIDS",
+        "Ethics in Molecular Diagnosis"
+      ],
+      "raw_text": "Outline of a typical proteomics experiment, clinical proteomics and disease biomarkers. Isolation of proteins and other molecules associated with disease; 2D analysis of such proteins by sequencing individual spots by Mass Spectrometry; Protein Microarray; Present methods for diagnosis of Specific diseases like Tuberculosis and AIDS; Ethics in Molecular Diagnosis"
+    },
+    {
+      "unit_number": 4,
+      "title": "Nanomolecular diagnostics and Biosensor: Introduction to Nanodiagnostics, Nanoarrays for diagnostics",
+      "hours": null,
+      "topics": [
+        "detection of single DNA",
+        "self-assembled protein nanoarrays",
+        "protein nanobiochip nanoparticles for molecular diagnostics",
+        "DNA nanomachines",
+        "Nanobiosensor",
+        "CNT biosensor",
+        "DNA nanosensor",
+        "Nanowire biosensor",
+        "application of nanodiagnostics"
+      ],
+      "raw_text": "detection of single DNA, self-assembled protein nanoarrays, protein nanobiochip nanoparticles for molecular diagnostics, DNA nanomachines, Nanobiosensor, CNT biosensor, DNA nanosensor, Nanowire biosensor, application of nanodiagnostics."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

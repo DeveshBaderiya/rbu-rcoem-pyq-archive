@@ -1,0 +1,106 @@
+{
+  "course_slug": "defense-technology-defense-platforms",
+  "course_code": "24ES03TH0307",
+  "course_name": "Defense Technology -Defense Platforms",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Defense Systems and Platforms",
+      "hours": null,
+      "topics": [
+        "This unit introduces students to the overview of national defense and security framework",
+        "Classification of defense platforms: Land",
+        "Air",
+        "Naval",
+        "Cyber",
+        "and Space",
+        "Basic technology: weapon systems",
+        "support systems",
+        "communication and control",
+        "Role of mechanical engineers in defense"
+      ],
+      "raw_text": "06 Hrs. This unit introduces students to the overview of national defense and security framework, Classification of defense platforms: Land, Air, Naval, Cyber, and Space, Basic technology: weapon systems, support systems, communication and control, Role of mechanical engineers in defense."
+    },
+    {
+      "unit_number": 2,
+      "title": "Land-Based Platforms",
+      "hours": null,
+      "topics": [
+        "This unit give information on Tracked vehicles: Tanks",
+        "ARVs",
+        "Light Tanks",
+        "Infantry Combat Vehicles (ICVs)",
+        "Armoured Personnel Carriers (APCs)",
+        "Artillery systems: Towed",
+        "SPG",
+        "ATAGS",
+        "Design principles: mobility",
+        "armour",
+        "firepower",
+        "Logistics and maintenance systems"
+      ],
+      "raw_text": "06 Hrs. This unit give information on Tracked vehicles: Tanks, ARVs, Light Tanks, Infantry Combat Vehicles (ICVs), Armoured Personnel Carriers (APCs), Artillery systems: Towed, SPG, ATAGS, Design principles: mobility, armour, firepower, Logistics and maintenance systems"
+    },
+    {
+      "unit_number": 3,
+      "title": "Naval Platforms",
+      "hours": null,
+      "topics": [
+        "In this unit",
+        "design",
+        "structure and classification of vessels",
+        "Warships: Destroyers",
+        "Frigates",
+        "Corvettes",
+        "Submarines",
+        "Propulsion systems: Diesel-electric",
+        "nuclear",
+        "Weaponry and stealth in naval platforms",
+        "Vehicle robotics and underwater drones is included"
+      ],
+      "raw_text": "06 Hrs. In this unit, design, structure and classification of vessels, Warships: Destroyers, Frigates, Corvettes, Submarines, Propulsion systems: Diesel-electric, nuclear, Weaponry and stealth in naval platforms, Vehicle robotics and underwater drones is included."
+    },
+    {
+      "unit_number": 4,
+      "title": "Aerial Platforms",
+      "hours": null,
+      "topics": [
+        "This unit covers Fighter aircraft types (Tejas, Sukhoi-30 MKI)",
+        "UAV/drones: Nishant",
+        "Rustom",
+        "Heron",
+        "Helicopters: LCH",
+        "Dhruv",
+        "Apache",
+        "Aerodynamics",
+        "propulsion",
+        "stealth and avionics",
+        "Future aerial combat systems"
+      ],
+      "raw_text": "06 Hrs. This unit covers Fighter aircraft types (Tejas, Sukhoi-30 MKI), UAV/drones: Nishant, Rustom, Heron, Helicopters: LCH, Dhruv, Apache, Aerodynamics, propulsion, stealth and avionics, Future aerial combat systems."
+    },
+    {
+      "unit_number": 5,
+      "title": "Emerging Technologies in Defense",
+      "hours": null,
+      "topics": [
+        "Students will be introduced to Network centric warfare and systems",
+        "Artificial Intelligence and decision making",
+        "Directed Energy Weapons",
+        "Unmanned systems: hypersonics",
+        "swarm drones",
+        "directed-energy weapons",
+        "indigenous technology development Teaching and Evaluation Scheme Session: 2024-25 144 of 151"
+      ],
+      "raw_text": "06 Hrs. Students will be introduced to Network centric warfare and systems, Artificial Intelligence and decision making, Directed Energy Weapons, Unmanned systems: hypersonics, swarm drones, directed-energy weapons, indigenous technology development Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 144 of 151"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

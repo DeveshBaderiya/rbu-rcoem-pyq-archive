@@ -1,0 +1,83 @@
+{
+  "course_slug": "nuclear-concepts-ii-03-00-00",
+  "course_code": "26EE04TH0407",
+  "course_name": "Nuclear Concepts-II 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "NEUTRON TRANSPORT AND DIFFUSION",
+      "hours": null,
+      "topics": [
+        "Neutron sources and the neutron life cycle",
+        "neutron flux",
+        "basic concept of neutron diffusion theory",
+        "moderation of neutrons",
+        "overview of the slowing down process"
+      ],
+      "raw_text": "Neutron sources and the neutron life cycle, neutron flux, basic concept of neutron diffusion theory, moderation of neutrons, overview of the slowing down process."
+    },
+    {
+      "unit_number": 2,
+      "title": "REACTOR CRITICALITY",
+      "hours": null,
+      "topics": [
+        "Four factor formula",
+        "multiplication factor",
+        "criticality condition",
+        "basic concept of reflector and reflector savings",
+        "factors affecting criticality"
+      ],
+      "raw_text": "Four factor formula, multiplication factor, criticality condition, basic concept of reflector and reflector savings, factors affecting criticality."
+    },
+    {
+      "unit_number": 3,
+      "title": "REACTOR KINETICS AND CONTROL",
+      "hours": null,
+      "topics": [
+        "Basic concept of reactor kinetics",
+        "overview of prompt and delayed neutrons",
+        "reactivity: definition and units",
+        "control rods and control mechanisms",
+        "basic concept of temperature and void coefficients",
+        "Teaching and Evaluation Scheme Session: 2026-27 199 of 257"
+      ],
+      "raw_text": "Basic concept of reactor kinetics, overview of prompt and delayed neutrons, reactivity: definition and units, control rods and control mechanisms, basic concept of temperature and void coefficients. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 199 of 257"
+    },
+    {
+      "unit_number": 4,
+      "title": "NUCLEAR FUEL CYCLE",
+      "hours": null,
+      "topics": [
+        "Front end and back end of the nuclear fuel cycle",
+        "uranium mining and enrichment",
+        "fuel fabrication",
+        "basic concept of in-core fuel management",
+        "overview of reprocessing",
+        "closed and open fuel cycles"
+      ],
+      "raw_text": "Front end and back end of the nuclear fuel cycle, uranium mining and enrichment, fuel fabrication, basic concept of in-core fuel management, overview of reprocessing, closed and open fuel cycles."
+    },
+    {
+      "unit_number": 5,
+      "title": "NUCLEAR POWER PLANT LAYOUT",
+      "hours": null,
+      "topics": [
+        "Layout of a nuclear power plant",
+        "reactor core components",
+        "overview of primary and secondary systems",
+        "comparison of PWR",
+        "BWR and PHWR power plant layouts",
+        "basic economics of nuclear power"
+      ],
+      "raw_text": "Layout of a nuclear power plant, reactor core components, overview of primary and secondary systems, comparison of PWR, BWR and PHWR power plant layouts, basic economics of nuclear power."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

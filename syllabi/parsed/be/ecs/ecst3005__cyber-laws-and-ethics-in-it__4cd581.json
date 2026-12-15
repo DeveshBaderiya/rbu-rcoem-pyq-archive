@@ -1,0 +1,73 @@
+{
+  "course_slug": "cyber-laws-and-ethics-in-it",
+  "course_code": "ECST3005",
+  "course_name": "Cyber Laws and Ethics in IT",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "The Linux Foundation: Linux Philosophy and Concepts, Linux Basics and System Startup",
+      "hours": null,
+      "topics": [
+        "The Linux Foundation: Linux Philosophy and Concepts, Linux Basics and System Startup"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Graphical Interface, System Configuration from the Graphical Interface, Common Applications",
+      "hours": null,
+      "topics": [
+        "Command Line Operations, Finding Linux Documentation"
+      ],
+      "raw_text": "Command Line Operations, Finding Linux Documentation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Processes, File Operations, Text Editors, User Environment, Manipulating Text, Network",
+      "hours": null,
+      "topics": [
+        "Operations"
+      ],
+      "raw_text": "Operations."
+    },
+    {
+      "unit_number": 4,
+      "title": "The Bash Shell and bash Scripting: Introduction, Features and Capabilities, Syntax, Constructs",
+      "hours": null,
+      "topics": [
+        "The Bash Shell and bash Scripting: Introduction",
+        "Features and Capabilities",
+        "Syntax",
+        "Constructs"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Printing, Local Security Principles, Understanding Linux Security, root Privileges, sudo, Process",
+      "hours": null,
+      "topics": [
+        "Isolation",
+        "Limiting Hardware Access and Keeping Systems Current",
+        "Working with Passwords",
+        "Securing the Boot Process and Hardware Resources"
+      ],
+      "raw_text": "Isolation, Limiting Hardware Access and Keeping Systems Current, Working with Passwords, Securing the Boot Process and Hardware Resources."
+    },
+    {
+      "unit_number": 6,
+      "title": "Remote access and managing processes through remote login",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

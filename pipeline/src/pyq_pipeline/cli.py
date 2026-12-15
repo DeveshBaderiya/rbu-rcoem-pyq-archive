@@ -83,6 +83,8 @@ def _ocr_error_reason(ocr_engine: str) -> str | None:
 
 def cmd_probe(args: argparse.Namespace, config: PipelineConfig) -> int:
     host = args.host or config.ftp_host
+    if not host:
+        raise RuntimeError("FTP_HOST is not set; pass --host or set FTP_HOST.")
     client = ResilientFTPClient(host=host, port=config.ftp_port, user=config.ftp_user, password=config.ftp_password, timeout=config.ftp_timeout)
     try:
         welcome = client.connect()

@@ -1,0 +1,83 @@
+{
+  "course_slug": "liberal-performing-art",
+  "course_code": "HUP2003",
+  "course_name": "Liberal/Performing Art",
+  "source_file": "RCOEM-CSE-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical -1",
+      "hours": null,
+      "topics": [
+        "Practical -1: Orientation in Bharatnatayam Practical-2: Tattu Adavu till 8",
+        "Naatta Adavu 4 Steps",
+        "Pakka Adavu 1 step",
+        "Metta Adavu 1 Step",
+        "Kuditta Metta Adavu 4 Steps",
+        "Practical -3: Practice sessions Practical-4: Tatta Kuditta Adavu (Metta)",
+        "Tatta Kuditta Adavu (Metta) 2 Steps",
+        "Tirmanam Adavu 3 Steps",
+        "Kattu Adav - 3 Steps",
+        "Kattu Adav - 3 Steps Practical-5: Practice sessions Practical-6: Tiramanam (front) 3 Steps",
+        "Repeat of Tiramanam (Overhead) 3 Steps",
+        "Practical-7: practice sessions Practical \u2013 8: final practice sessions and performances"
+      ],
+      "raw_text": "Practical -1: Orientation in Bharatnatayam Practical-2: Tattu Adavu till 8, Naatta Adavu 4 Steps, Pakka Adavu 1 step, Metta Adavu 1 Step, Kuditta Metta Adavu 4 Steps, Practical -3: Practice sessions Practical-4: Tatta Kuditta Adavu (Metta), Tatta Kuditta Adavu (Metta) 2 Steps, Tirmanam Adavu 3 Steps, Kattu Adav - 3 Steps, Kattu Adav - 3 Steps Practical-5: Practice sessions Practical-6: Tiramanam (front) 3 Steps, Repeat of Tiramanam (Overhead) 3 Steps, Practical-7: practice sessions Practical \u2013 8: final practice sessions and performances."
+    },
+    {
+      "unit_number": 2,
+      "title": "Recommended reading",
+      "hours": null,
+      "topics": [
+        "Introduction to Bharata's Natyasastra, Adya Rangacharya, 2011 2",
+        "The Natyasastra and the Body in Performance: Essays on the Ancient Text",
+        "edited by Sreenath Nair"
+      ],
+      "raw_text": "1. Introduction to Bharata's Natyasastra, Adya Rangacharya, 2011 2. The Natyasastra and the Body in Performance: Essays on the Ancient Text, edited by Sreenath Nair,"
+    },
+    {
+      "unit_number": 3,
+      "title": "2015",
+      "hours": null,
+      "topics": [
+        "Bharatanatyam How to ... : A Step-by-step Approach to Learn the Classical Form",
+        "Eshwar Jayalakshmi"
+      ],
+      "raw_text": "3. Bharatanatyam How to ... : A Step-by-step Approach to Learn the Classical Form, Eshwar Jayalakshmi, 2011"
+    },
+    {
+      "unit_number": 4,
+      "title": "Course Name",
+      "hours": null,
+      "topics": [
+        "Sem"
+      ],
+      "raw_text": "Sem."
+    },
+    {
+      "unit_number": 5,
+      "title": "Hours/w",
+      "hours": null,
+      "topics": [
+        "eek Credits"
+      ],
+      "raw_text": "eek Credits"
+    },
+    {
+      "unit_number": 6,
+      "title": "Fundamentals of Indian",
+      "hours": null,
+      "topics": [
+        "Classical Dance: Kathak I/II 2 1 50"
+      ],
+      "raw_text": "Classical Dance: Kathak I/II 2 1 50"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

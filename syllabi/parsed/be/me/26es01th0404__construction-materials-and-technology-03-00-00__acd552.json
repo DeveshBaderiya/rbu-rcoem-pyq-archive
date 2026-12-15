@@ -1,0 +1,74 @@
+{
+  "course_slug": "construction-materials-and-technology-03-00-00",
+  "course_code": "26ES01TH0404",
+  "course_name": "Construction Materials and Technology 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "CLASSIFICATION AND PROPERTIES OF CONSTRUCTION MATERIALS",
+      "hours": null,
+      "topics": [
+        "Classification of construction materials",
+        "basic concept of physical and mechanical properties of materials",
+        "factors affecting material selection"
+      ],
+      "raw_text": "Classification of construction materials, basic concept of physical and mechanical properties of materials, factors affecting material selection."
+    },
+    {
+      "unit_number": 2,
+      "title": "CEMENT AND CONCRETE",
+      "hours": null,
+      "topics": [
+        "Basic concept of types and properties of cement",
+        "concrete: constituents and properties",
+        "basic concept of concrete mix design",
+        "overview of special concretes"
+      ],
+      "raw_text": "Basic concept of types and properties of cement, concrete: constituents and properties, basic concept of concrete mix design, overview of special concretes."
+    },
+    {
+      "unit_number": 3,
+      "title": "STEEL AND TIMBER",
+      "hours": null,
+      "topics": [
+        "Basic concept of properties and types of structural steel",
+        "overview of steel reinforcement",
+        "basic concept of timber properties and classification",
+        "overview of timber seasoning and preservation"
+      ],
+      "raw_text": "Basic concept of properties and types of structural steel, overview of steel reinforcement, basic concept of timber properties and classification, overview of timber seasoning and preservation."
+    },
+    {
+      "unit_number": 4,
+      "title": "MODERN AND ALTERNATIVE MATERIALS",
+      "hours": null,
+      "topics": [
+        "Overview of modern construction materials: composites and polymers",
+        "overview of alternative and sustainable materials: fly ash and recycled aggregates",
+        "basic concept of smart materials in construction",
+        "Teaching and Evaluation Scheme Session: 2026-27 244 of 257"
+      ],
+      "raw_text": "Overview of modern construction materials: composites and polymers, overview of alternative and sustainable materials: fly ash and recycled aggregates, basic concept of smart materials in construction. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 244 of 257"
+    },
+    {
+      "unit_number": 5,
+      "title": "MATERIAL TESTING AND QUALITY CONTROL",
+      "hours": null,
+      "topics": [
+        "Basic concept of testing of construction materials",
+        "overview of quality control procedures in construction",
+        "basic concept of relevant standards and codes",
+        "case studies of material failures"
+      ],
+      "raw_text": "Basic concept of testing of construction materials, overview of quality control procedures in construction, basic concept of relevant standards and codes, case studies of material failures."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

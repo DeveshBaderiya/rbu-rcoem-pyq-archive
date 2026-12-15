@@ -1,0 +1,122 @@
+{
+  "course_slug": "cloud-computing",
+  "course_code": "26CS50TH1178",
+  "course_name": "Cloud Computing",
+  "source_file": "RBU-M.-Tech.-26-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Virtualization & Containerization",
+      "hours": null,
+      "topics": [
+        "Traditional vs virtualized infrastructure",
+        "Hypervisors (Type 1 & Type 2)",
+        "Types of virtualization: Server",
+        "Storage",
+        "OS- level",
+        "Limitations of virtualization",
+        "Containerization concepts",
+        "Containers vs Virtual Machines",
+        "Docker basics: images",
+        "containers",
+        "lifecycle",
+        "Introduction to container orchestration",
+        "Kubernetes basics (Pods, Deployments, Services)",
+        "Industry use cases"
+      ],
+      "raw_text": "Traditional vs virtualized infrastructure, Hypervisors (Type 1 & Type 2), Types of virtualization: Server, Storage, OS- level, Limitations of virtualization, Containerization concepts, Containers vs Virtual Machines, Docker basics: images, containers, lifecycle, Introduction to container orchestration, Kubernetes basics (Pods, Deployments, Services), Industry use cases."
+    },
+    {
+      "unit_number": 2,
+      "title": "Cloud Fundamentals & Architecture",
+      "hours": null,
+      "topics": [
+        "Introduction to cloud computing",
+        "Cloud service models: IaaS",
+        "PaaS",
+        "SaaS",
+        "Deployment models: Public",
+        "Private",
+        "Hybrid",
+        "Multi-cloud",
+        "Cloud architecture principles: Scalability",
+        "High availability",
+        "Fault tolerance",
+        "Elasticity",
+        "Cloud infrastructure: Regions",
+        "Availability Zones",
+        "Edge locations",
+        "High availability within data center",
+        "Cloud migration",
+        "Shared responsibility model",
+        "Introduction to public cloud platforms (AWS, Microsoft Azure, GCP)",
+        "Introduction to core services in public cloud platforms",
+        "Different methods of deploying services in AWS and Azure",
+        "Concept of subscription and resource groups in Microsoft Azure"
+      ],
+      "raw_text": "Introduction to cloud computing, Cloud service models: IaaS, PaaS, SaaS, Deployment models: Public, Private, Hybrid, Multi-cloud, Cloud architecture principles: Scalability, High availability, Fault tolerance, Elasticity, Cloud infrastructure: Regions, Availability Zones, Edge locations, High availability within data center, Cloud migration, Shared responsibility model, Introduction to public cloud platforms (AWS, Microsoft Azure, GCP), Introduction to core services in public cloud platforms, Different methods of deploying services in AWS and Azure, Concept of subscription and resource groups in Microsoft Azure."
+    },
+    {
+      "unit_number": 3,
+      "title": "Cloud Networking, Security & Costing",
+      "hours": null,
+      "topics": [
+        "Cloud networking: Virtual Private Cloud (VPC) / Virtual Network",
+        "Subnets and CIDR",
+        "Internet gateway",
+        "NAT gateway",
+        "Cloud security: Identity and Access Management (IAM)",
+        "Security groups and Network ACLs",
+        "Data security basics",
+        "Costing: Pay-as-you-go pricing",
+        "Total Cost of Ownership (TCO)",
+        "Cost optimization basics"
+      ],
+      "raw_text": "Cloud networking: Virtual Private Cloud (VPC) / Virtual Network, Subnets and CIDR, Internet gateway, NAT gateway, Cloud security: Identity and Access Management (IAM), Security groups and Network ACLs, Data security basics, Costing: Pay-as-you-go pricing, Total Cost of Ownership (TCO), Cost optimization basics."
+    },
+    {
+      "unit_number": 4,
+      "title": "Core Cloud Services (AWS & Azure)",
+      "hours": null,
+      "topics": [
+        "Compute services: AWS EC2",
+        "Azure Virtual Machines",
+        "VM configuration (Windows/Linux)",
+        "Remote access: SSH",
+        "RDP",
+        "Storage services: AWS S3",
+        "EBS",
+        "EFS",
+        "Azure Blob Storage",
+        "Database services: AWS RDS",
+        "DynamoDB",
+        "Azure Cosmos DB"
+      ],
+      "raw_text": "Compute services: AWS EC2, Azure Virtual Machines, VM configuration (Windows/Linux), Remote access: SSH, RDP, Storage services: AWS S3, EBS, EFS, Azure Blob Storage, Database services: AWS RDS, DynamoDB, Azure Cosmos DB."
+    },
+    {
+      "unit_number": 5,
+      "title": "Cloud Application Deployment & Modern Practices",
+      "hours": null,
+      "topics": [
+        "Application deployment in cloud: Hosting web applications on VM",
+        "Platform services (Elastic Beanstalk, Azure App Services)",
+        "Serverless computing: AWS Lambda",
+        "Azure Functions",
+        "Load balancing and auto scaling",
+        "Infrastructure as Code (CloudFormation, ARM Templates)",
+        "Cloud application architecture: Monolithic vs Microservices (conceptual)",
+        "Basic API-based applications",
+        "Case studies: Cloud architecture examples (e-commerce, media applications)"
+      ],
+      "raw_text": "Application deployment in cloud: Hosting web applications on VM, Platform services (Elastic Beanstalk, Azure App Services), Serverless computing: AWS Lambda, Azure Functions, Load balancing and auto scaling, Infrastructure as Code (CloudFormation, ARM Templates), Cloud application architecture: Monolithic vs Microservices (conceptual), Basic API-based applications, Case studies: Cloud architecture examples (e-commerce, media applications)."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260806,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

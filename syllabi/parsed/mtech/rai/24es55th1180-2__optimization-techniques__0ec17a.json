@@ -1,0 +1,78 @@
+{
+  "course_slug": "optimization-techniques",
+  "course_code": "24ES55TH1180-2",
+  "course_name": "Optimization Techniques",
+  "source_file": "M.-Tech.Ind-Automation-Robotics-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "General Characteristics of mechanical elements",
+        "adequate and optimum design",
+        "principles of optimization",
+        "formulation of objective function",
+        "design constraints \u2013 Classification of optimization problem",
+        "Single variable and multivariable optimization, Techniques of unconstrained minimization"
+      ],
+      "raw_text": "General Characteristics of mechanical elements, adequate and optimum design, principles of optimization, formulation of objective function, design constraints \u2013 Classification of optimization problem. Single variable and multivariable optimization, Techniques of unconstrained minimization"
+    },
+    {
+      "unit_number": 2,
+      "title": "Decision Analysis",
+      "hours": null,
+      "topics": [
+        "Golden section, Random, pattern and gradient search methods \u2013 Interpolation methods",
+        "Optimization with equality and inequality constraints",
+        "Hooks and Jeeves Method"
+      ],
+      "raw_text": "Golden section, Random, pattern and gradient search methods \u2013 Interpolation methods; Optimization with equality and inequality constraints. Hooks and Jeeves Method."
+    },
+    {
+      "unit_number": 3,
+      "title": "Non-Linear Optimization",
+      "hours": null,
+      "topics": [
+        "Decision Trees",
+        "Utility theory",
+        "Game theory",
+        "Multi Objective Optimization",
+        "MCDM- Goal Programming",
+        "Analytic Hierarchy process"
+      ],
+      "raw_text": "Decision Trees, Utility theory, Game theory, Multi Objective Optimization, MCDM- Goal Programming, Analytic Hierarchy process"
+    },
+    {
+      "unit_number": 4,
+      "title": "Non-Traditional Optimization-1",
+      "hours": null,
+      "topics": [
+        "Classes P and NP",
+        "Polynomial time reductions",
+        "Introduction to NP- Hard problems",
+        "Overview of Genetic algorithms",
+        "Simulated Annealing",
+        "neural network based optimization"
+      ],
+      "raw_text": "Classes P and NP, Polynomial time reductions, Introduction to NP- Hard problems, Overview of Genetic algorithms, Simulated Annealing, neural network based optimization."
+    },
+    {
+      "unit_number": 5,
+      "title": "Non-Traditional Optimization-2",
+      "hours": null,
+      "topics": [
+        "Automotive communication technologies \u2013 Design of automotive X-by-Wire systems",
+        "The LIN standard \u2013The IEC/IEEE Train communication network: Applying train communication network for data communications in electrical substations"
+      ],
+      "raw_text": "Automotive communication technologies \u2013 Design of automotive X-by-Wire systems, - The LIN standard \u2013The IEC/IEEE Train communication network: Applying train communication network for data communications in electrical substations."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

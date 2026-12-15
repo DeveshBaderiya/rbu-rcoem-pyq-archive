@@ -1,0 +1,32 @@
+{
+  "course_slug": "physics-of-materials",
+  "course_code": "PHT1002",
+  "course_name": "Physics of Materials",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 6,
+      "title": "Magnetic Materials and Superconductivity",
+      "hours": null,
+      "topics": [
+        "Magnetization vector",
+        "Permeability and Susceptibility",
+        "Magnetic materials",
+        "Ferromagnetism",
+        "Soft and hard magnetic materials",
+        "Ferro fluids for drug delivery",
+        "Superconductivity",
+        "Phenomenological theory of superconductivity",
+        "Superconducting magnets in Biomedical imaging"
+      ],
+      "raw_text": "Magnetization vector, Permeability and Susceptibility, Magnetic materials, Ferromagnetism, Soft and hard magnetic materials, Ferro fluids for drug delivery, Superconductivity, Phenomenological theory of superconductivity, Superconducting magnets in Biomedical imaging."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

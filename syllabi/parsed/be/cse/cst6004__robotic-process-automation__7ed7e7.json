@@ -1,0 +1,69 @@
+{
+  "course_slug": "robotic-process-automation",
+  "course_code": "CST6004",
+  "course_name": "Robotic Process Automation",
+  "source_file": "B.-Tech-CSE-NEP-2023-24-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "UNIT \u2013 I",
+      "hours": null,
+      "topics": [
+        "UNIT \u2013 I: Introduction to Robotic Process Automation (RPA): Overview of RPA: Definition",
+        "Scope",
+        "and Benefits",
+        "Automation Techniques: What and How to Automate?",
+        "Components and Platforms of RPA",
+        "Introduction to UiPath: Installation and Setup",
+        "Recording and Playback: Task Recorder",
+        "Automating Gmail Trash & Recycle Bin UNIT \u2013 II: Workflow and Data Manipulation: Workflow Design: Sequences",
+        "Flowcharts",
+        "and Control Flow",
+        "Looping and Decision-Making Mechanisms",
+        "Data Manipulation: Variables",
+        "Collections",
+        "Arguments",
+        "Working with Data Tables",
+        "Clipboard Management",
+        "and File Operations",
+        "CSV/Excel Integration: Data Table Conversion UNIT \u2013 III: UI Interaction and Plugins: Identifying and Interacting with UI Controls",
+        "Techniques for Waiting and Acting on Controls",
+        "Screen Scraping and Optical Character Recognition (OCR)",
+        "Integrating Plugins: SAP",
+        "Java",
+        "Citrix",
+        "Mail",
+        "PDF",
+        "Web",
+        "Excel",
+        "Word",
+        "Credential Management and Security Considerations UNIT \u2013 IV: Bot Development and Exception Handling: Assistant Bots and Event Monitoring",
+        "Exception Handling: Common Errors and Debugging Techniques",
+        "Logging and Crash Reporting"
+      ],
+      "raw_text": "UNIT \u2013 I: Introduction to Robotic Process Automation (RPA): Overview of RPA: Definition, Scope, and Benefits, Automation Techniques: What and How to Automate?, Components and Platforms of RPA, Introduction to UiPath: Installation and Setup, Recording and Playback: Task Recorder, Automating Gmail Trash & Recycle Bin UNIT \u2013 II: Workflow and Data Manipulation: Workflow Design: Sequences, Flowcharts, and Control Flow, Looping and Decision-Making Mechanisms, Data Manipulation: Variables, Scope, Collections, Arguments, Working with Data Tables, Clipboard Management, and File Operations, CSV/Excel Integration: Data Table Conversion UNIT \u2013 III: UI Interaction and Plugins: Identifying and Interacting with UI Controls, Techniques for Waiting and Acting on Controls, Screen Scraping and Optical Character Recognition (OCR), Integrating Plugins: SAP, Java, Citrix, Mail, PDF, Web, Excel, Word, Credential Management and Security Considerations UNIT \u2013 IV: Bot Development and Exception Handling: Assistant Bots and Event Monitoring, Exception Handling: Common Errors and Debugging Techniques, Logging and Crash Reporting,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Debugging Strategies and Error Reporting",
+      "hours": null,
+      "topics": [
+        "UNIT \u2013 V: Deployment and Maintenance of RPA Bots: Project Organization and Workflow Reusability",
+        "Best Practices: Commenting",
+        "Config Files",
+        "State Machines",
+        "Publishing and Deploying Bots Using UiPath",
+        "Orchestration Server: Bot Management and Control",
+        "Monitoring and"
+      ],
+      "raw_text": "UNIT \u2013 V: Deployment and Maintenance of RPA Bots: Project Organization and Workflow Reusability, Best Practices: Commenting, Config Files, State Machines, Publishing and Deploying Bots Using UiPath, Orchestration Server: Bot Management and Control, Monitoring and"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

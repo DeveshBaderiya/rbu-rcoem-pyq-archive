@@ -1,0 +1,46 @@
+{
+  "course_slug": "surveying-and-geomatics",
+  "course_code": "CET351",
+  "course_name": "Surveying and Geomatics",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "1. Madhu, N, Sathikumar, R and Satheesh Gobi, Advance Surveying",
+      "hours": null,
+      "topics": [
+        "74 Shri Ramdeobaba College of Engineering and Management, Nagpur 1",
+        "Madhu",
+        "Sathikumar",
+        "R and Satheesh Gobi",
+        "Advance Surveying: Total Station",
+        "GIS and Remorte Sensing",
+        "Pearson India",
+        "Manoj",
+        "K Arora and Badjatia",
+        "Geomatics Engineering",
+        "Nem Chand & Bros",
+        "2011 3 Bhavikatti",
+        "S.S",
+        "Surveying and Levelling",
+        "Vol",
+        "I and II, I",
+        "International, 2010 3",
+        "Chandra, A",
+        "Higher Surveying, Third Edition, New Age International (P) Limited, 2002 4",
+        "Anji Reddy, M., Remote sensing Geographical Information system, B",
+        "Publication, 2001 5",
+        "Arora, K",
+        "Surveying, VoI-II and III, Standard Book House, 2015 75"
+      ],
+      "raw_text": "74 Shri Ramdeobaba College of Engineering and Management, Nagpur 1. Madhu, N, Sathikumar, R and Satheesh Gobi, Advance Surveying: Total Station, GIS and Remorte Sensing, Pearson India, 2006 2. Manoj, K Arora and Badjatia, Geomatics Engineering, Nem Chand & Bros, 2011 3 Bhavikatti, S.S, Surveying and Levelling, Vol. I and II, I. K. International, 2010 3. Chandra, A. M. Higher Surveying, Third Edition, New Age International (P) Limited, 2002 4. Anji Reddy, M., Remote sensing Geographical Information system, B. S. Publication, 2001 5. Arora, K. R. Surveying, VoI-II and III, Standard Book House, 2015 75"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

@@ -1,0 +1,37 @@
+{
+  "course_slug": "database-management-systems-lab",
+  "course_code": "24CS60PR1275",
+  "course_name": "Database Management Systems Lab",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "\u2022 SQL",
+      "hours": null,
+      "topics": [
+        "Minimum 4 practicals and assignments based on but not limited to the following topics",
+        "SQL: Overview of SQL",
+        "DDL",
+        "integrity constraints",
+        "DML",
+        "set operations",
+        "null values",
+        "aggregate functions",
+        "sub-queries",
+        "Intermediate SQL: Joins",
+        "Views",
+        "Indexes",
+        "Abstract Data type SYLLABUS OF SEMESTER - II",
+        "MCA (MASTER OF COMPUTER APPLICATIONS)"
+      ],
+      "raw_text": "Minimum 4 practicals and assignments based on but not limited to the following topics: \u2022 SQL: Overview of SQL, DDL, integrity constraints, DML, set operations, null values, aggregate functions, sub-queries. \u2022 Intermediate SQL: Joins, Views, Indexes, Abstract Data type SYLLABUS OF SEMESTER - II, MCA (MASTER OF COMPUTER APPLICATIONS)"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,69 @@
+{
+  "course_slug": "engineering-graphics",
+  "course_code": "24ES03TP0101",
+  "course_name": "Engineering Graphics",
+  "source_file": "RAI-2024-25_scheme-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Engineering Drawing and Engineering Curves: Principles of",
+      "hours": null,
+      "topics": [
+        "Engineering Graphics and their significance",
+        "usage of drawing instruments",
+        "Lettering and dimensioning",
+        "Engineering Curves - Conic sections",
+        "Cycloid and Involute etc"
+      ],
+      "raw_text": "Engineering Graphics and their significance, usage of drawing instruments, Lettering and dimensioning, Engineering Curves - Conic sections, Cycloid and Involute etc."
+    },
+    {
+      "unit_number": 2,
+      "title": "OrthographicProjections: Theory of Projections, Concept of Projection, and First &",
+      "hours": null,
+      "topics": [
+        "Third angle projection methods",
+        "Conversion of given 3-dimensional view to 2-dimensional representation"
+      ],
+      "raw_text": "Third angle projection methods. Conversion of given 3-dimensional view to 2-dimensional representation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Projections of Lines and Planes: Projections of lines (line inclined to both planes)",
+      "hours": null,
+      "topics": [
+        "Projections of planes (inclined to both the planes)",
+        "Concept of auxiliary plane method for projections of the plane"
+      ],
+      "raw_text": "Projections of planes (inclined to both the planes), Concept of auxiliary plane method for projections of the plane."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sections of Solids and Development of Surfaces: Theory of sectioning, sections of",
+      "hours": null,
+      "topics": [
+        "prism",
+        "pyramid",
+        "cylinder and cone",
+        "Development of lateral surfaces of solids,Real-world applications of surface development"
+      ],
+      "raw_text": "prism, pyramid, cylinder and cone, Development of lateral surfaces of solids,Real-world applications of surface development."
+    },
+    {
+      "unit_number": 5,
+      "title": "Isometric Projections: Principles of Isometric projection - Isometric Scale, Isometric",
+      "hours": null,
+      "topics": [
+        "View, and Conversion of Orthographic views to Isometric Views / Projection"
+      ],
+      "raw_text": "View, and Conversion of Orthographic views to Isometric Views / Projection."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

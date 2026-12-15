@@ -41,17 +41,25 @@ _INSTRUCTION_CONT_RE = re.compile(
 )
 
 _PURE_INSTRUCTION_Q_RE = re.compile(
-    r"(?:\b(?:all\s+(?:the\s+)?)?questions?\s+(?:are\s+compulsory|carry\s+(?:equal\s+)?marks(?:\s+as\s+indicated)?|carry\s+marks\s+as\s+indicated)\b|"
-    r"\b(?:due\s+)?credit\s+will\s+be\s+given\s+to\s+neatness\b|"
-    r"\bassume\s+suitable\s+data\b|"
+    r"(?:\b(?:(?:all|each)\s+(?:the\s+)?)?questions?\s+(?:(?:are\s+)?compulsory|carry\s+(?:equal\s+)?marks(?:\s+as\s+indicated)?|(?:has|have)\s+(?:the\s+)?marks(?:\s+(?:that\s+are\s+)?indicated)?)\b|"
+    r"\b(?:(?:due\s+)?credits?|(?:more\s+)?weightage)\s+(?:will|shall)\s+be\s+(?:given|awarded)\s+(?:to|for)\s+(?:neatness|necessary\s+and\s+adequate\s+dimensions|explanation\s+with\s+neat\s+diagram|the\s+point\s+correct\s+answers|clear\s+labeled\s+diagrams)\b|"
+    r"\bclear\s+labeled\s+diagrams\s+will\s+be\s+given\s+due\s+credit\b|"
+    r"\b(?:read\s+all\s+questions\s+thoroughly|indicate\s+assumed\s+data\s+properly)\b|"
+    r"\b(?:assume|make)\s+(?:suitable|appropriate)\s+(?:[a-z]+\s+){0,4}(?:data|assumptions)\b|"
+    r"\b(?:give\s+(?:suitable\s+illustrations\s+and\s+)?examples|support\s+your\s+answers?\s+with\s+examples(?:\s+and\s+cases)?)\b[^.\n]{0,40}\.?$|"
+    r"\bwrite\s+answers?\s+to\s+the\s+point\b[^.\n]{0,40}(?:diagrams|sketches|examples)\b|"
+    r"\bfor\s+programming\s+questions?\s+flowchart\s+is\s+mandatory\b|"
+    r"^\s*explain\s+(?:your\s+answers?\s+)?with\s+(?:a\s+)?diagrams?\s+if\s+required\b|"
     r"\b(?:draw\s+neat|draw\s+well\s+labeled|use\s+(?:neat\s+)?(?:diagrams|examples)|"
-    r"(?:i|ti|ml)l+ustrate|explain\s+your\s+answer\s+with)\b[^.\n]{0,80}"
+    r"(?:i|ti|ml|ub|hl|fl|u|h|il)?l+ustrate|explain\s+your\s+answer\s+with)\b[^.\n]{0,80}"
     r"\b(?:sketches|diagrams?|illustrations?|arduino\s+sketches|answers?|equations)\b[^.\n]{0,60}"
-    r"\bwherever\s+(?:necessary|necc?essary|necgasary|applicable)\b|"
-    r"\bdiagrams\s+and\s+chemical\s+equations\s+should\s+be\s+given\s+wherever\s+(?:necessary|necc?essary|necgasary|applicable)\b|"
-    r"\b(?:i|ti|ml)l+ustrate\s+(?:your\s+)?(?:answers?|arduino\s+sketches)\s+wherever\s+(?:necessary|necc?essary|necgasary|applicable)\b|"
+    r"(?:\b(?:wherev?er|when(?:ev)?er)\s+(?:necessary|necc?essary|necgasary|required|applicable)\b|neat\s+(?:sketches|diagrams)\s*\.?\s*$)|"
+    r"\b(?:diagrams\s+and\s+chemical\s+equations\s+should\s+be\s+given|write\s+chemical\s+reactions?)\b[^.\n]{0,40}\b(?:wherev?er|when(?:ev)?er)\s+(?:necessary|necc?essary|necgasary|required|applicable)\b|"
+    r"\b(?:i|ti|ml|ub|hl|fl|u|h|il)?l+ustrate\s+(?:your\s+)?(?:answers?|arduino\s+sketches)\s+(?:wherev?er|when(?:ev)?er)\s+(?:necessary|necc?essary|necgasary|required|applicable)\b|"
     r"\bfigures\s+to\s+the\s+right\s+indicate\b|"
-    r"\buse\s+of\s+(?:non\s*-\s*programmable\s+)?(?:scientific\s+)?calculator\s+is\s+(?:permitted|allowed)\b|"
+    r"\b(?:use\s+of\s+)?(?:(?:non\s*[-–]?\s*)?(?:programmable\s+)?(?:electronic\s+|scientific\s+)?calculators?(?:\s+and\s+(?:statistical\s+tables?|drawing\s+instruments))?|"
+    r"(?:heat\s+transfer\s+|design\s+|steel\s+|machine\s+design\s+)?data\s+books?(?:\s*/\s*booklets?)?|"
+    r"(?:steam|normal(?:\s+distribution)?|area\s+under\s+normal\s+curve|logarithmic|psychrometric|statistical|interest|present\s+value\s+and\s+future\s+value)[^.\n]{0,45}\s+(?:tables?|charts?)|is\s+codes?)\s+(?:is|are)(?:\s+not)?\s+(?:permitted|allowed|permissible)\b|"
     r"\bmobile\s+phones?\s+(?:is|are)\s+(?:strictly\s+)?prohibited\b|"
     r"\binstructions\s+to\s+candidates\b|\bgive\s+proper\s+justification\s+citing\s+examples\b|"
     r"\b(?:attempt|answer|solve)\s+(?:any\s+(?:one|two|three|four|five|six|seven|eight|\d+)\s+(?:questions?(?:\s+(?:from|of)\s+the\s+following)?|of\s+the\s+following)|the\s+following(?:\s+questions?)?)\s*[:.;\-]*\s*$)",
@@ -59,15 +67,17 @@ _PURE_INSTRUCTION_Q_RE = re.compile(
 )
 
 _STEM_ONLY_HEADER_RE = re.compile(
-    r"^(?:(?:attempt|answer|solve)\s+(?:the\s+following(?:\s+questions?)?|(?:any\s+)?(?:one|two|three|four|five|six|seven|eight|\d+)?\s*(?:\(\s*any\s+(?:one|two|three|four|\d+)\s*\)|(?:of\s+the\s+following\s+)?(?:questions?|of\s+the\s+following)?))|"
-    r"write\s+(?:short\s+)?notes?\s+on(?:\s+(?:the\s+following|(?:any\s+)?(?:one|two|three|four|\d+)(?:\s+of\s+the\s+following)?|\(\s*any\s+(?:one|two|three|four|\d+)\s*\)))?|"
+    r"^(?:(?:attempt|answer|solve|explain|define)\s+(?:the\s+following(?:\s+(?:(?:questions?|terms?)(?:\s+in\s+short)?|in\s+short))?(?:\s*\(\s*any\s+(?:one|two|three|four|\d+)\s*\))?|(?:any\s+)?(?:one|two|three|four|five|six|seven|eight|\d+)?\s*(?:\(\s*any\s+(?:one|two|three|four|\d+)\s*\)|(?:of\s+the\s+following\s+)?(?:questions?|of\s+the\s+following)?)|\(\s*[a-h]\s*\)\s+or\s+\(\s*[a-h]\s*\))|"
+    r"answer\s+the\s+following(?:\s+questions?)?\s+in\s+short|"
+    r"do\s+as\s+directed|"
+    r"write\s+(?:(?:a\s+)?short\s+)?notes?\s+on(?:\s+(?:the\s+following|(?:any\s+)?(?:one|two|three|four|\d+)(?:\s+of\s+the\s+following)?|\(\s*any\s+(?:one|two|three|four|\d+)\s*\)))?|"
     r"(?:attempt|answer|solve)\s*\(\s*any\s+(?:one|two|three|four|\d+)\s*\))"
-    r"(?:\s*[.:;\-~\s]*\s*\d{1,2})?\s*[.:;\-~\s]*$",
+    r"(?:\s*[.:;\-~\s]*(?:-z|\d{1,2}))*\s*[.:;\-~\s]*$",
     re.IGNORECASE,
 )
 
 _MCQ_OPTION_ONLY_RE = re.compile(
-    r"^(?:all\s+of\s+the\s+above|none\s+of\s+the\s+(?:above|mentioned))\s*[.:;]*$",
+    r"^(?:all|none)\s+of\s+the\s+(?:above|mentioned)\s*[.:;]*$",
     re.IGNORECASE,
 )
 

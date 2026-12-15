@@ -1,0 +1,24 @@
+{
+  "course_slug": "mini-project-i",
+  "course_code": "24CS18PR0505",
+  "course_name": "Mini Project \u2013 I",
+  "source_file": "BCA-2024-2028.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Develop a demonstrable minor project based on the subjects learned til",
+      "hours": null,
+      "topics": [
+        "Develop a demonstrable minor project based on the subjects learned till this semester"
+      ],
+      "raw_text": "Develop a demonstrable minor project based on the subjects learned till this semester."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

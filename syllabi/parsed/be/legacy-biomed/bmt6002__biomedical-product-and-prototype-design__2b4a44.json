@@ -1,0 +1,66 @@
+{
+  "course_slug": "biomedical-product-and-prototype-design",
+  "course_code": "BMT6002",
+  "course_name": "Biomedical Product and Prototype Design",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to product design, Role of industrial design in the domain of industry, Generic product",
+      "hours": null,
+      "topics": [
+        "development process",
+        "Industrial Design process",
+        "product innovations",
+        "Introduction to Patents and Intellectual Property Rights",
+        "Process for preparing an invention disclosure"
+      ],
+      "raw_text": "development process, Industrial Design process, product innovations, Introduction to Patents and Intellectual Property Rights, Process for preparing an invention disclosure."
+    },
+    {
+      "unit_number": 2,
+      "title": "Design Development and Planning, Solution Generation and Selection, Product architecture, Product",
+      "hours": null,
+      "topics": [
+        "prototypes, Validation and Veri\ufb01cation Testing, Testing in Living Systems"
+      ],
+      "raw_text": "prototypes, Validation and Veri\ufb01cation Testing, Testing in Living Systems"
+    },
+    {
+      "unit_number": 3,
+      "title": "Electronic product design and development Methodology, Design for Manufacturing, Ergonomics in product",
+      "hours": null,
+      "topics": [
+        "design, Aesthetics: Elements of aesthetics, aesthetics of control panel design",
+        "Visual Communication Techniques",
+        "Value Engineering",
+        "Costing and Pricing of Industrial design,0"
+      ],
+      "raw_text": "design, Aesthetics: Elements of aesthetics, aesthetics of control panel design. Visual Communication Techniques, Value Engineering, Costing and Pricing of Industrial design,0"
+    },
+    {
+      "unit_number": 4,
+      "title": "Medical Device Standards Regulations, and Ethics",
+      "hours": null,
+      "topics": [
+        "Control/Front panel design of an electronic instrument",
+        "Biomedical Application",
+        "Design optimization of Medical Equipment like BP measuring instrument",
+        "Pulse Oximeter",
+        "Infrared thermometer",
+        "Multi-patient monitors",
+        "IOT based devices",
+        "wearable biomedical devices",
+        "etc"
+      ],
+      "raw_text": "Control/Front panel design of an electronic instrument. Biomedical Application, Design optimization of Medical Equipment like BP measuring instrument, Pulse Oximeter, Infrared thermometer, Multi-patient monitors, IOT based devices, wearable biomedical devices, etc."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

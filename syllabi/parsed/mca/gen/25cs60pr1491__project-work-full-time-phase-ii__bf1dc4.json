@@ -1,0 +1,34 @@
+{
+  "course_slug": "project-work-full-time-phase-ii",
+  "course_code": "25CS60PR1491",
+  "course_name": "Project Work- Full Time (Phase-II)",
+  "source_file": "MCAAIML-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "A full-time project work to be carried out under the supervision of on",
+      "hours": null,
+      "topics": [
+        "A full-time project work to be carried out under the supervision of one external guide from industry and one internal guide"
+      ],
+      "raw_text": "A full-time project work to be carried out under the supervision of one external guide from industry and one internal guide."
+    },
+    {
+      "unit_number": 2,
+      "title": "Bridge Courses",
+      "hours": null,
+      "topics": [
+        "SYLLABUS OF SEMESTER - I",
+        "MCA (MASTER OF COMPUTER APPLICATIONS) (Artificial Intelligence and Machine Learning)"
+      ],
+      "raw_text": "SYLLABUS OF SEMESTER - I, MCA (MASTER OF COMPUTER APPLICATIONS) (Artificial Intelligence and Machine Learning)"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

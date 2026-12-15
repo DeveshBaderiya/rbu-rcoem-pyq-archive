@@ -1,0 +1,109 @@
+{
+  "course_slug": "human-computer-interaction",
+  "course_code": "ITT7002",
+  "course_name": "Human Computer Interaction",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Modern User Experience (UX) and Interfaces",
+      "hours": null,
+      "topics": [
+        "Introduction to User Interface (UI) and User Experience (UX)",
+        "importance of user-centered design",
+        "benefits of good design in digital products",
+        "Evolution from traditional interfaces to modern touch, voice, and immersive interfaces",
+        "Graphical User Interfaces (GUI)",
+        "Natural User Interfaces (NUI)",
+        "and Conversational Interfaces",
+        "Web and Mobile UI trends",
+        "principles of modern UI/UX design",
+        "accessibility and inclusive design fundamentals"
+      ],
+      "raw_text": "Introduction to User Interface (UI) and User Experience (UX), importance of user-centered design, benefits of good design in digital products. Evolution from traditional interfaces to modern touch, voice, and immersive interfaces. Graphical User Interfaces (GUI), Natural User Interfaces (NUI), and Conversational Interfaces. Web and Mobile UI trends, principles of modern UI/UX design, accessibility and inclusive design fundamentals."
+    },
+    {
+      "unit_number": 2,
+      "title": "Human-Centered Design and Interactive Technologies",
+      "hours": null,
+      "topics": [
+        "Human cognition, perception, and psychology in interactive system design",
+        "Human interaction speeds and behaviour in digital environments",
+        "Understanding user engagement, emotion, and experience design",
+        "Interaction devices and technologies: touch",
+        "gesture",
+        "voice",
+        "sensors",
+        "wearable devices",
+        "and IoT",
+        "Introduction to immersive technologies including Augmented Reality (AR)",
+        "Virtual Reality (VR)",
+        "and Mixed Reality (MR)",
+        "Interaction paradigms: 2D, 3D, and spatial interfaces"
+      ],
+      "raw_text": "Human cognition, perception, and psychology in interactive system design. Human interaction speeds and behaviour in digital environments. Understanding user engagement, emotion, and experience design. Interaction devices and technologies: touch, gesture, voice, sensors, wearable devices, and IoT. Introduction to immersive technologies including Augmented Reality (AR), Virtual Reality (VR), and Mixed Reality (MR). Interaction paradigms: 2D, 3D, and spatial interfaces."
+    },
+    {
+      "unit_number": 3,
+      "title": "Multimedia Interface Design and Prototyping",
+      "hours": null,
+      "topics": [
+        "Design principles for multimedia interfaces including text",
+        "audio",
+        "video",
+        "animation",
+        "and interactive graphics",
+        "Screen design for mobile, web, and immersive environments",
+        "Information architecture, navigation design, and user flow",
+        "Prototyping tools and techniques (low-fidelity and high-fidelity)",
+        "Iterative design process, usability heuristics, and design systems",
+        "Introduction to UX tools (Figma, Adobe XD) and rapid prototyping for AR/VR environments"
+      ],
+      "raw_text": "Design principles for multimedia interfaces including text, audio, video, animation, and interactive graphics. Screen design for mobile, web, and immersive environments. Information architecture, navigation design, and user flow. Prototyping tools and techniques (low-fidelity and high-fidelity). Iterative design process, usability heuristics, and design systems. Introduction to UX tools (Figma, Adobe XD) and rapid prototyping for AR/VR environments."
+    },
+    {
+      "unit_number": 4,
+      "title": "Immersive Systems and Universal Design",
+      "hours": null,
+      "topics": [
+        "Design and implementation of AR/VR systems",
+        "including spatial UI",
+        "3D interaction",
+        "and immersive storytelling",
+        "Multi-modal interaction (voice, gesture, gaze, haptics)",
+        "Design of virtual environments and user immersion principles",
+        "Universal design for diverse users including accessibility in immersive systems",
+        "Ethical considerations in immersive technologies and user data privacy",
+        "Cross- platform design for mobile, web, and XR applications",
+        "PROGRAM"
+      ],
+      "raw_text": "Design and implementation of AR/VR systems, including spatial UI, 3D interaction, and immersive storytelling. Multi-modal interaction (voice, gesture, gaze, haptics). Design of virtual environments and user immersion principles. Universal design for diverse users including accessibility in immersive systems. Ethical considerations in immersive technologies and user data privacy. Cross- platform design for mobile, web, and XR applications. PROGRAM SCHEME & SYLLABUS B. TECH. (INFORMATION TECHNOLOGY) 2023-2027 (NEP)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Evaluation, Analytics, and Future Interfaces",
+      "hours": null,
+      "topics": [
+        "Evaluation techniques for modern interfaces: usability testing",
+        "A/B testing",
+        "heuristic evaluation",
+        "and analytics-driven design",
+        "User research methods: surveys, interviews, eye-tracking, and behavioural analytics",
+        "User support systems: chatbots, intelligent assistants, and adaptive interfaces",
+        "Introduction to ubiquitous computing and smart environments",
+        "Future trends: AI-driven UX",
+        "immersive analytics",
+        "metaverse interfaces",
+        "and human-AI collaboration"
+      ],
+      "raw_text": "Evaluation techniques for modern interfaces: usability testing, A/B testing, heuristic evaluation, and analytics-driven design. User research methods: surveys, interviews, eye-tracking, and behavioural analytics. User support systems: chatbots, intelligent assistants, and adaptive interfaces. Introduction to ubiquitous computing and smart environments. Future trends: AI-driven UX, immersive analytics, metaverse interfaces, and human-AI collaboration."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

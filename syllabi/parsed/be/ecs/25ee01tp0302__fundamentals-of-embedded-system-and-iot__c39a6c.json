@@ -1,0 +1,114 @@
+{
+  "course_slug": "fundamentals-of-embedded-system-and-iot",
+  "course_code": "25EE01TP0302",
+  "course_name": "Fundamentals of Embedded system and IoT",
+  "source_file": "RBU_ECS_2025_26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to embedded system: characteristics",
+      "hours": 6,
+      "topics": [
+        "Introduction to embedded system: characteristics",
+        "classification",
+        "hardware/software components",
+        "design metrics and challenges",
+        "embedded system design flow",
+        "requirement analysis",
+        "controller and memory selection",
+        "controller comparison",
+        "Introduction to RISC Processor families",
+        "modern development platforms",
+        "and embedded development ecosystems"
+      ],
+      "raw_text": "Introduction to embedded system: characteristics, classification, hardware/software components, design metrics and challenges, embedded system design flow, requirement analysis, controller and memory selection, controller comparison, Introduction to RISC Processor families, modern development platforms, and embedded development ecosystems."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Internet of Things (IoT)",
+      "hours": 7,
+      "topics": [
+        "Introduction to Internet of Things (IoT)",
+        "Functional Characteristics",
+        "Architecture: 3 layers/5 layer model",
+        "Recent Trends in the Adoption of IoT",
+        "Role of cloud in IoT",
+        "Main design principles and needed capabilities",
+        "M2M and IoT Technology",
+        "Societal Benefits of IoT",
+        "Development boards for IoT and Platforms: - Introduction to Arduino",
+        "Raspberry Pi",
+        "ESP8266"
+      ],
+      "raw_text": "Introduction to Internet of Things (IoT), Functional Characteristics, Architecture: 3 layers/5 layer model, Recent Trends in the Adoption of IoT, Role of cloud in IoT, Main design principles and needed capabilities, M2M and IoT Technology, Societal Benefits of IoT. Development boards for IoT and Platforms: - Introduction to Arduino, Raspberry Pi, ESP8266."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sensing and Actuation: -Role of Sensors and Actuators in IoT",
+      "hours": 7,
+      "topics": [
+        "Sensing and Actuation: -Role of Sensors and Actuators in IoT",
+        "Sensors- Definition",
+        "characteristics",
+        "types and their working- Soil moisture sensor",
+        "DHT11",
+        "Ultrasonic sensor",
+        "IR sensor",
+        "PIR sensor",
+        "sound sensor",
+        "touch sensor",
+        "LDR",
+        "Gas sensor",
+        "etc",
+        "Actuator- Definition",
+        "types and their working- LED",
+        "Relay",
+        "DC motor",
+        "stepper motor",
+        "servo motor",
+        "SSD etc"
+      ],
+      "raw_text": "Sensing and Actuation: -Role of Sensors and Actuators in IoT, Sensors- Definition, characteristics, types and their working- Soil moisture sensor, DHT11, Ultrasonic sensor, IR sensor, PIR sensor, sound sensor, touch sensor, LDR, Gas sensor, etc. Actuator- Definition, characteristics, types and their working- LED, Relay, DC motor, stepper motor, servo motor, SSD etc."
+    },
+    {
+      "unit_number": 4,
+      "title": "IoT PROTOCOLS- IoT Access Technologies: Physical and MAC layers",
+      "hours": 7,
+      "topics": [
+        "IoT PROTOCOLS- IoT Access Technologies: Physical and MAC layers",
+        "topology and Security of IEEE 802.15.4 and Lora WAN",
+        "Connectivity and Communication Protocols: WiFi",
+        "Bluetooth",
+        "Zigbee",
+        "6LoWPAN",
+        "Application Layer Protocols: CoAP",
+        "MQTT",
+        "HTTP/HTTPS"
+      ],
+      "raw_text": "IoT PROTOCOLS- IoT Access Technologies: Physical and MAC layers, topology and Security of IEEE 802.15.4 and Lora WAN, Connectivity and Communication Protocols: WiFi, Bluetooth, Zigbee, 6LoWPAN, Application Layer Protocols: CoAP, MQTT, HTTP/HTTPS."
+    },
+    {
+      "unit_number": 5,
+      "title": "Case Studies/Industrial Applications: IoT applications in home",
+      "hours": 8,
+      "topics": [
+        "Case Studies/Industrial Applications: IoT applications in home",
+        "infrastructures",
+        "buildings",
+        "security",
+        "Industries",
+        "Home appliances",
+        "other IoT electronic equipment\u2019s",
+        "Industry 4.0 concepts"
+      ],
+      "raw_text": "Case Studies/Industrial Applications: IoT applications in home, infrastructures, buildings, security, Industries, Home appliances, other IoT electronic equipment\u2019s, Industry 4.0 concepts."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

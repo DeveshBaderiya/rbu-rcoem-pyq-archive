@@ -1,0 +1,47 @@
+{
+  "course_slug": "mobile-application-development-lab",
+  "course_code": "25CS60PR1480-1",
+  "course_name": "Mobile Application Development Lab",
+  "source_file": "MCAAIML-Coursebook-2025-26-2572025-.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Minimum 8 practical\u2019s and assignments based on but not limited to the ",
+      "hours": null,
+      "topics": [
+        "Minimum 8 practical\u2019s and assignments based on but not limited to the following topics",
+        "Install Android studio and Environment setup",
+        "Android architecture , component and activity life cycle"
+      ],
+      "raw_text": "Minimum 8 practical\u2019s and assignments based on but not limited to the following topics: \u2022 Install Android studio and Environment setup \u2022 Android architecture , component and activity life cycle"
+    },
+    {
+      "unit_number": 2,
+      "title": "\u2022 Android Layout / User Interface (UI) design",
+      "hours": null,
+      "topics": [
+        "Android \u2013 Sending Email, SMS",
+        "Phone call",
+        "Android SQLite database and content provider"
+      ],
+      "raw_text": "\u2022 Android \u2013 Sending Email, SMS; Phone call \u2022 Android SQLite database and content provider"
+    },
+    {
+      "unit_number": 3,
+      "title": "\u2022 Machine Learning based Mobile Application Development",
+      "hours": null,
+      "topics": [
+        "SYLLABUS OF SEMESTER - IV",
+        "MCA (MASTER OF COMPUTER APPLICATIONS) (Artificial Intelligence and Machine Learning)"
+      ],
+      "raw_text": "SYLLABUS OF SEMESTER - IV, MCA (MASTER OF COMPUTER APPLICATIONS) (Artificial Intelligence and Machine Learning)"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250725,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

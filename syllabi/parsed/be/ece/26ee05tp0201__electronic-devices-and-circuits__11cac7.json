@@ -1,0 +1,85 @@
+{
+  "course_slug": "electronic-devices-and-circuits",
+  "course_code": "26EE05TP0201",
+  "course_name": "Electronic Devices and Circuits",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Biasing and MOSFET",
+      "hours": null,
+      "topics": [
+        "Need for biasing, DC and AC load lines, Operating Point (Q-Point)",
+        "MOS Technology Fundamentals: MOS capacitor structure",
+        "channel formation",
+        "threshold voltage",
+        "Enhancement vs",
+        "Depletion MOSFETs",
+        "Output and Transfer characteristics"
+      ],
+      "raw_text": "Need for biasing, DC and AC load lines, Operating Point (Q-Point). MOS Technology Fundamentals: MOS capacitor structure, channel formation, threshold voltage, Enhancement vs. Depletion MOSFETs. Output and Transfer characteristics"
+    },
+    {
+      "unit_number": 2,
+      "title": "Small-Signal Analysis & Feedback Amplifiers",
+      "hours": null,
+      "topics": [
+        "Small-signal model for MOSFETs",
+        "Low-frequency response of Common Source (CS) amplifier and Source Follower (Common Drain)",
+        "Feedback: Basic concept, types of feedback, feedback topologies",
+        "Effects of negative feedback on gain, bandwidth, and stability"
+      ],
+      "raw_text": "Small-signal model for MOSFETs. Low-frequency response of Common Source (CS) amplifier and Source Follower (Common Drain). Feedback: Basic concept, types of feedback, feedback topologies. Effects of negative feedback on gain, bandwidth, and stability."
+    },
+    {
+      "unit_number": 3,
+      "title": "Differential Amplifiers & Op-Amp Basics",
+      "hours": null,
+      "topics": [
+        "Introduction to Differential Amplifiers",
+        "Current mirror circuits as active loads and current sources",
+        "Op- Amp Architecture: Internal block diagram",
+        "characteristics of ideal vs. practical Operational Amplifiers"
+      ],
+      "raw_text": "Introduction to Differential Amplifiers, Current mirror circuits as active loads and current sources. Op- Amp Architecture: Internal block diagram, characteristics of ideal vs. practical Operational Amplifiers."
+    },
+    {
+      "unit_number": 4,
+      "title": "Linear & Non Linear Op-Amp Circuits",
+      "hours": null,
+      "topics": [
+        "Inverting",
+        "non-inverting",
+        "adder",
+        "subtractor",
+        "integrator",
+        "differentiator",
+        "log and antilog amplifiers",
+        "instrumentation amplifiers",
+        "Precision Rectifiers",
+        "comparator",
+        "Schmitt triggers. 44"
+      ],
+      "raw_text": "Inverting, non-inverting, adder, subtractor, integrator, differentiator, log and antilog amplifiers, instrumentation amplifiers, Precision Rectifiers, comparator, Schmitt triggers. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 44"
+    },
+    {
+      "unit_number": 5,
+      "title": "Other applications of Op-Amp",
+      "hours": null,
+      "topics": [
+        "Sinusoidal Oscillators: R-C phase shift & Wein bridge type",
+        "Active Filters: low pass and high pass type",
+        "IC 555: block diagram",
+        "astable and monostable mode of operation"
+      ],
+      "raw_text": "Sinusoidal Oscillators: R-C phase shift & Wein bridge type, Active Filters: low pass and high pass type, IC 555: block diagram, astable and monostable mode of operation."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

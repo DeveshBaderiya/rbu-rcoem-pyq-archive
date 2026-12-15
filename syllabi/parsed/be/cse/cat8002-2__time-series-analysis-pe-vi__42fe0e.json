@@ -1,0 +1,111 @@
+{
+  "course_slug": "time-series-analysis-pe-vi",
+  "course_code": "CAT8002-2",
+  "course_name": "Time Series Analysis (PE-VI)",
+  "source_file": "RBU-CSE-AIML-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Time Series Data",
+      "hours": null,
+      "topics": [
+        "Definition",
+        "examples",
+        "and applications in AIML (stock prices, sensor/IoT data, sales forecasting, healthcare vitals, anomaly detection)",
+        "Components: Trend",
+        "seasonality",
+        "cyclical",
+        "irregular/residual",
+        "Time-series visualization and descriptive statistics",
+        "Stationarity vs non- stationarity",
+        "tests (Augmented Dickey-Fuller (ADF), KPSS, Phillips-Perron)",
+        "Ergodicity and weak/strong stationarity concepts (IIT-level rigour)",
+        "Autocorrelation Function (ACF)",
+        "Partial ACF (PACF)",
+        "and correlograms"
+      ],
+      "raw_text": "Definition, examples, and applications in AIML (stock prices, sensor/IoT data, sales forecasting, healthcare vitals, anomaly detection), Components: Trend, seasonality, cyclical, irregular/residual, Time-series visualization and descriptive statistics, Stationarity vs non- stationarity; tests (Augmented Dickey-Fuller (ADF), KPSS, Phillips-Perron), Ergodicity and weak/strong stationarity concepts (IIT-level rigour), Autocorrelation Function (ACF), Partial ACF (PACF), and correlograms."
+    },
+    {
+      "unit_number": 2,
+      "title": "Classical Linear Time Series Models",
+      "hours": null,
+      "topics": [
+        "White noise",
+        "random walk",
+        "and basic stochastic processes",
+        "Moving Average (MA(q))",
+        "Autoregressive (AR(p))",
+        "and ARMA(p,q) models",
+        "ARIMA(p,d,q) model Box-Jenkins methodology (identification, estimation, diagnostic checking)",
+        "Seasonal ARIMA (SARIMA) and SARIMAX (with exogenous variables),Exponential smoothing: Simple",
+        "Holt\u2019s linear",
+        "Holt- Winters (additive/multiplicative),Parameter estimation (MLE, conditional least squares) and model diagnostics (Ljung-Box test, residual analysis)"
+      ],
+      "raw_text": "White noise, random walk, and basic stochastic processes, Moving Average (MA(q)), Autoregressive (AR(p)), and ARMA(p,q) models, ARIMA(p,d,q) model Box-Jenkins methodology (identification, estimation, diagnostic checking), Seasonal ARIMA (SARIMA) and SARIMAX (with exogenous variables),Exponential smoothing: Simple, Holt\u2019s linear, Holt- Winters (additive/multiplicative),Parameter estimation (MLE, conditional least squares) and model diagnostics (Ljung-Box test, residual analysis)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Forecasting, Evaluation & Advanced Statistical Models",
+      "hours": null,
+      "topics": [
+        "Point and interval forecasting",
+        "multi-step ahead prediction, Forecast accuracy metrics: MAE, RMSE, MAPE, sMAPE, MASE",
+        "time-series cross-validation (rolling/windowed)",
+        "Volatility modelling: ARCH/GARCH family (basic introduction for financial time series)",
+        "Multivariate time series: Vector Autoregression (VAR)",
+        "Granger causality",
+        "Brief overview of state-space models and Kalman filter"
+      ],
+      "raw_text": "Point and interval forecasting; multi-step ahead prediction, Forecast accuracy metrics: MAE, RMSE, MAPE, sMAPE, MASE; time-series cross-validation (rolling/windowed), Volatility modelling: ARCH/GARCH family (basic introduction for financial time series), Multivariate time series: Vector Autoregression (VAR), Granger causality, Brief overview of state-space models and Kalman filter."
+    },
+    {
+      "unit_number": 4,
+      "title": "Machine Learning Approaches for Time Series",
+      "hours": null,
+      "topics": [
+        "Feature engineering for time series: lag features",
+        "rolling statistics",
+        "Fourier terms",
+        "calendar features",
+        "trend/seasonality decomposition (STL)",
+        "Supervised ML models: Linear regression with time features",
+        "Decision Trees",
+        "Random Forest",
+        "XGBoost/LightGBM/CatBoost for forecasting",
+        "Handling non-stationarity and seasonality in ML pipelines",
+        "Facebook Prophet library additive model with uncertainty",
+        "Hybrid approaches (statistical + ML)"
+      ],
+      "raw_text": "Feature engineering for time series: lag features, rolling statistics, Fourier terms, calendar features, trend/seasonality decomposition (STL), Supervised ML models: Linear regression with time features, Decision Trees, Random Forest, XGBoost/LightGBM/CatBoost for forecasting, Handling non-stationarity and seasonality in ML pipelines, Facebook Prophet library additive model with uncertainty, Hybrid approaches (statistical + ML)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Deep Learning for Time Series",
+      "hours": null,
+      "topics": [
+        "Sequence modelling fundamentals: RNNs",
+        "vanishing/exploding gradient problem",
+        "LSTM and GRU architectures theory and implementation",
+        "Encoder-Decoder models",
+        "multi-step forecasting",
+        "Attention mechanisms and Transformers for time series (Temporal Fusion Transformer, Informer modern AIML focus)",
+        "Multivariate and multi-horizon forecasting",
+        "Handling irregular time series",
+        "missing values",
+        "and long-sequence challenges",
+        "Libraries: TensorFlow/Keras",
+        "PyTorch",
+        "practical tips for hyperparameter tuning and training"
+      ],
+      "raw_text": "Sequence modelling fundamentals: RNNs, vanishing/exploding gradient problem, LSTM and GRU architectures theory and implementation, Encoder-Decoder models, multi-step forecasting, Attention mechanisms and Transformers for time series (Temporal Fusion Transformer, Informer modern AIML focus), Multivariate and multi-horizon forecasting. Handling irregular time series, missing values, and long-sequence challenges, Libraries: TensorFlow/Keras, PyTorch; practical tips for hyperparameter tuning and training."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260729,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,77 @@
+{
+  "course_slug": "matrices-and-calculus",
+  "course_code": "26HS03TP0108",
+  "course_name": "Matrices and Calculus",
+  "source_file": "BCA-2026-2030.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Algebra of matrices, types of matrices, and matrices of order two and three, Properties of",
+      "hours": null,
+      "topics": [
+        "determinants",
+        "evaluation of determinants",
+        "Adjoint and evaluation of inverse of a square matrix using determinants",
+        "orthogonal matrices",
+        "symmetric matrices"
+      ],
+      "raw_text": "determinants, evaluation of determinants, Adjoint and evaluation of inverse of a square matrix using determinants, orthogonal matrices, symmetric matrices."
+    },
+    {
+      "unit_number": 2,
+      "title": "Rank of matrix, Consistency of system of linear equations and its solution, solution of linear",
+      "hours": null,
+      "topics": [
+        "system of equations by using inverse and rank concept",
+        "linearly dependent and independent vectors",
+        "Eigen values and eigenvectors",
+        "Diagonalization of matrices"
+      ],
+      "raw_text": "system of equations by using inverse and rank concept, linearly dependent and independent vectors, Eigen values and eigenvectors, Diagonalization of matrices"
+    },
+    {
+      "unit_number": 3,
+      "title": "Differentiation: Limits of a function, Differentiability, Differentiation of the sum, difference",
+      "hours": null,
+      "topics": [
+        "product",
+        "and quotient of two functions",
+        "Differentiation of trigonometric",
+        "inverse trigonometric",
+        "logarithmic",
+        "exponential",
+        "composite and implicit functions",
+        "definite Integration and Indefinite integration"
+      ],
+      "raw_text": "product, and quotient of two functions, Differentiation of trigonometric, inverse trigonometric, logarithmic, exponential, composite and implicit functions, definite Integration and Indefinite integration."
+    },
+    {
+      "unit_number": 4,
+      "title": "Partial Differentiation: Partial derivatives, higher order partial derivatives, Euler\u2019s Theorem",
+      "hours": null,
+      "topics": [
+        "Deduction of Euler\u2019s theorem, Chain rule"
+      ],
+      "raw_text": "Deduction of Euler\u2019s theorem, Chain rule"
+    },
+    {
+      "unit_number": 5,
+      "title": "Application of Derivative: Monotonic increasing and decreasing functions, Maxima, and minima",
+      "hours": null,
+      "topics": [
+        "of functions of one variable",
+        "Maxima",
+        "and minima of functions of several variables",
+        "Lagrange\u2019s method for finding Maxima and Minima"
+      ],
+      "raw_text": "of functions of one variable, Maxima, and minima of functions of several variables, Lagrange\u2019s method for finding Maxima and Minima."
+    }
+  ],
+  "scheme_year": 2030,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

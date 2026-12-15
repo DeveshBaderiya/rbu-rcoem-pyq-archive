@@ -1,0 +1,108 @@
+{
+  "course_slug": "pathology-and-medical-microbiology",
+  "course_code": "BMT411-1",
+  "course_name": "Pathology and Medical Microbiology",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Early discovery of pathogenic microorganisms. Pathogenicity and virulence; Quantitative measures of virulence",
+      "hours": null,
+      "topics": [
+        "minimal lethal dose (MLD), LD 50, ID 50, TCID 50",
+        "Normal microbial flora of the human body",
+        "role of the resident flora",
+        "Nosocomial infection",
+        "common types of hospital infections and their diagnosis and control"
+      ],
+      "raw_text": "minimal lethal dose (MLD), LD 50, ID 50, TCID 50. Normal microbial flora of the human body; role of the resident flora. Nosocomial infection, common types of hospital infections and their diagnosis and control,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Important diseases of human beings (short description of causal agent, pathogenesis, diagnosis and treatment)",
+      "hours": null,
+      "topics": [
+        "Bacterial diseases: Typhoid",
+        "Cholera",
+        "Tuberculosis",
+        "Tetanus",
+        "Botulism",
+        "Meningitis",
+        "Pneumonia",
+        "Viral diseases: Influenza, Herpes, AIDS, Rabies, SARS, Human Pox, Mumps and Measles",
+        "Fungal diseases: Ringworm"
+      ],
+      "raw_text": "Bacterial diseases: Typhoid, Cholera, Tuberculosis, Tetanus, Botulism, Meningitis, Pneumonia,. Viral diseases: Influenza, Herpes, AIDS, Rabies, SARS, Human Pox, Mumps and Measles. Fungal diseases: Ringworm, |"
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction & History of pathology, Basic definitions and familiarization with the common terms used in",
+      "hours": null,
+      "topics": [
+        "pathology",
+        "Causes and mechanisms of cell injury",
+        "reversible and irreversible injury",
+        "Introduction of hyperplasia",
+        "hypoplasia",
+        "hypertrophy",
+        "atrophy",
+        "metaplasia",
+        "necrosis and apoptosis"
+      ],
+      "raw_text": "pathology, Causes and mechanisms of cell injury, reversible and irreversible injury, Introduction of hyperplasia, hypoplasia, hypertrophy, atrophy, metaplasia, necrosis and apoptosis"
+    },
+    {
+      "unit_number": 4,
+      "title": "General features of acute and chronic inflammation: Vascular changes, cellular events, Cells and mediators of",
+      "hours": null,
+      "topics": [
+        "inflammation",
+        "Phagocytosis and its mechanism Tissue Renewal and Repair",
+        "healing and fibrosis",
+        "cirrhosis",
+        "introduction of oedema",
+        "hyperaemia",
+        "congestion",
+        "haemorrhage",
+        "haemostasis",
+        "thrombosis",
+        "embolism",
+        "infarction",
+        "shock and hypertension"
+      ],
+      "raw_text": "inflammation, Phagocytosis and its mechanism Tissue Renewal and Repair, healing and fibrosis, cirrhosis, introduction of oedema, hyperaemia, congestion, haemorrhage, haemostasis, thrombosis, embolism, infarction, shock and hypertension"
+    },
+    {
+      "unit_number": 5,
+      "title": "Protein energy malnutrition, deficiency diseases of vitamins and minerals, nutritional excess and imbalances",
+      "hours": null,
+      "topics": [
+        "Role and effect of metals (Zinc, Iron and Calcium) and their deficiency diseases",
+        "arteriosclerosis",
+        "myocardial infarction",
+        "respiratory diseases (COPD)",
+        "Parkinson disease Infectious"
+      ],
+      "raw_text": "Role and effect of metals (Zinc, Iron and Calcium) and their deficiency diseases, arteriosclerosis, myocardial infarction, respiratory diseases (COPD), Parkinson disease Infectious"
+    },
+    {
+      "unit_number": 6,
+      "title": "Cancer: Definitions, nomenclature, characteristics of benign and malignant neoplasm, metastasis, Carcinogens",
+      "hours": null,
+      "topics": [
+        "and cancer",
+        "concept of oncogenes",
+        "tumor suppressor genes",
+        "DNA repair genes and cancers stem cells"
+      ],
+      "raw_text": "and cancer, concept of oncogenes, tumor suppressor genes, DNA repair genes and cancers stem cells."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

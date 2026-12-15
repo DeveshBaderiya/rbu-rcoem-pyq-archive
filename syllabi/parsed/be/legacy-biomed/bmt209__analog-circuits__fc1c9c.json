@@ -1,0 +1,103 @@
+{
+  "course_slug": "analog-circuits",
+  "course_code": "BMT209",
+  "course_name": "Analog Circuits",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Module \u2013 1 Op-amp fundamentals",
+      "hours": null,
+      "topics": [
+        "Block schematic",
+        "Ideal and practical operational amplifier characteristics",
+        "open loop Op-amp circuits",
+        "concept of virtual ground and negative feedback in Op_amp circuits"
+      ],
+      "raw_text": "Block schematic, Ideal and practical operational amplifier characteristics, open loop Op-amp circuits, concept of virtual ground and negative feedback in Op_amp circuits."
+    },
+    {
+      "unit_number": 2,
+      "title": "Module \u2013 2 Op_amp basic circuits",
+      "hours": null,
+      "topics": [
+        "Inverting and Non inverting Op-amp circuits with negative feedback",
+        "Voltage gain",
+        "input resistance",
+        "output resistance",
+        "Bandwidth of op_amp with negative feedback",
+        "Op-amp parameters: Offset voltage",
+        "bias and offset current",
+        "CMRR",
+        "Slew rate"
+      ],
+      "raw_text": "Inverting and Non inverting Op-amp circuits with negative feedback, Voltage gain, input resistance, output resistance, Bandwidth of op_amp with negative feedback, Op-amp parameters: Offset voltage, bias and offset current, CMRR, Slew rate."
+    },
+    {
+      "unit_number": 3,
+      "title": "Module \u2013 3 Op-amp linear applications",
+      "hours": null,
+      "topics": [
+        "Voltage follower",
+        "summing amplifiers",
+        "signal conditioning circuits integrators and differentiators",
+        "difference amplifiers",
+        "instrumentation amplifiers",
+        "Current to voltage and voltage to current converters",
+        "logarithmic amplifiers"
+      ],
+      "raw_text": "Voltage follower, summing amplifiers, signal conditioning circuits integrators and differentiators, difference amplifiers, instrumentation amplifiers, Current to voltage and voltage to current converters, logarithmic amplifiers."
+    },
+    {
+      "unit_number": 4,
+      "title": "Module \u2013 4 Oscillators and Active filters design",
+      "hours": null,
+      "topics": [
+        "Precision rectifiers",
+        "Op-amp based sinusoidal oscillators",
+        "design of Active filters: Low pass",
+        "High pass",
+        "Band pass and Band stop first order and higher order Butter worth filters"
+      ],
+      "raw_text": "Precision rectifiers, Op-amp based sinusoidal oscillators, design of Active filters: Low pass, High pass, Band pass and Band stop first order and higher order Butter worth filters."
+    },
+    {
+      "unit_number": 5,
+      "title": "Module \u2013 5 Op-amp Non-linear applications",
+      "hours": null,
+      "topics": [
+        "Clipper",
+        "Clamper",
+        "Comparators",
+        "Schmitt trigger circuits",
+        "Comparator IC 339",
+        "Triangular wave generator",
+        "multivibrator circuits using op-amps",
+        "Sample/Hold circuits",
+        "Digital to analog converters (DAC)",
+        "Analog to digital converters (ADC)"
+      ],
+      "raw_text": "Clipper, Clamper, Comparators, Schmitt trigger circuits, Comparator IC 339, Triangular wave generator, multivibrator circuits using op-amps, Sample/Hold circuits, Digital to analog converters (DAC), Analog to digital converters (ADC)."
+    },
+    {
+      "unit_number": 6,
+      "title": "Module \u2013 6 Timer IC and PLL IC",
+      "hours": null,
+      "topics": [
+        "Timer IC 555: Internal block schematic and operating principle",
+        "multivibrator configurations",
+        "Operating principle of Phase lock loop (PLL) IC 565 and its applications",
+        "Basic concept and configurations of Switched capacitor",
+        "circuits"
+      ],
+      "raw_text": "Timer IC 555: Internal block schematic and operating principle, multivibrator configurations. Operating principle of Phase lock loop (PLL) IC 565 and its applications, Basic concept and configurations of Switched capacitor | circuits."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

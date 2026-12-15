@@ -1,0 +1,130 @@
+{
+  "course_slug": "industrial-automation",
+  "course_code": "25EE01HT0301-1",
+  "course_name": "Industrial Automation",
+  "source_file": "RBU_ECS_2025_26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Industrial Measurement",
+      "hours": null,
+      "topics": [
+        "Measurement system",
+        "need of instrumentation in industry",
+        "static and dynamic characteristics",
+        "accuracy",
+        "precision",
+        "sensitivity",
+        "resolution",
+        "linearity",
+        "hysteresis",
+        "repeatability",
+        "calibration",
+        "drift",
+        "loading effect",
+        "errors in measurement",
+        "measurement standards",
+        "industrial signal ranges",
+        "voltage signal",
+        "current signal",
+        "4\u201320 mA current loop",
+        "0\u201310 V signal",
+        "two-wire",
+        "three-wire and four-wire transmitters"
+      ],
+      "raw_text": "Measurement system, need of instrumentation in industry, static and dynamic characteristics, accuracy, precision, sensitivity, resolution, linearity, hysteresis, repeatability, calibration, drift, loading effect, errors in measurement, measurement standards, industrial signal ranges, voltage signal, current signal, 4\u201320 mA current loop, 0\u201310 V signal, two-wire, three-wire and four-wire transmitters."
+    },
+    {
+      "unit_number": 2,
+      "title": "Industrial Sensors and Transducers",
+      "hours": null,
+      "topics": [
+        "Temperature measurement using RTD, thermocouple, thermistor, infrared sensors",
+        "pressure measurement using strain gauge, capacitive and piezoelectric sensors",
+        "flow measurement using orifice meter",
+        "venturi meter",
+        "rotameter",
+        "turbine flow meter",
+        "electromagnetic flow meter and ultrasonic flow meter",
+        "level measurement using float, capacitive, ultrasonic and radar level sensors",
+        "proximity sensors, photoelectric sensors, inductive and capacitive sensors"
+      ],
+      "raw_text": "Temperature measurement using RTD, thermocouple, thermistor, infrared sensors; pressure measurement using strain gauge, capacitive and piezoelectric sensors; flow measurement using orifice meter, venturi meter, rotameter, turbine flow meter, electromagnetic flow meter and ultrasonic flow meter; level measurement using float, capacitive, ultrasonic and radar level sensors; proximity sensors, photoelectric sensors, inductive and capacitive sensors."
+    },
+    {
+      "unit_number": 3,
+      "title": "Signal Conditioning and Industrial Interfacing",
+      "hours": null,
+      "topics": [
+        "Bridge circuits",
+        "Wheatstone bridge",
+        "instrumentation amplifier",
+        "isolation amplifier",
+        "filters",
+        "noise reduction",
+        "shielding",
+        "grounding",
+        "signal isolation",
+        "analog-to-digital conversion",
+        "digital- to-analog conversion",
+        "sampling",
+        "multiplexing",
+        "sensor interfacing with microcontroller and PLC",
+        "industrial signal conditioning modules",
+        "loop-powered transmitters",
+        "signal converters and isolators"
+      ],
+      "raw_text": "Bridge circuits, Wheatstone bridge, instrumentation amplifier, isolation amplifier, filters, noise reduction, shielding, grounding, signal isolation, analog-to-digital conversion, digital- to-analog conversion, sampling, multiplexing, sensor interfacing with microcontroller and PLC, industrial signal conditioning modules, loop-powered transmitters, signal converters and isolators."
+    },
+    {
+      "unit_number": 4,
+      "title": "Smart Instruments and Industrial Communication",
+      "hours": null,
+      "topics": [
+        "Smart transmitters",
+        "HART basics",
+        "field instruments",
+        "intelligent sensors",
+        "calibration of smart instruments",
+        "distributed measurement systems",
+        "sensor networks",
+        "industrial data communication basics",
+        "Modbus-enabled instruments",
+        "wireless sensor basics for industrial applications",
+        "data logging and remote monitoring of field parameters"
+      ],
+      "raw_text": "Smart transmitters, HART basics, field instruments, intelligent sensors, calibration of smart instruments, distributed measurement systems, sensor networks, industrial data communication basics, Modbus-enabled instruments, wireless sensor basics for industrial applications, data logging and remote monitoring of field parameters."
+    },
+    {
+      "unit_number": 5,
+      "title": "Calibration, Testing and Instrumentation Practices",
+      "hours": null,
+      "topics": [
+        "Calibration procedure",
+        "zero and span adjustment",
+        "dead weight tester",
+        "temperature bath",
+        "pressure calibrator",
+        "loop calibrator",
+        "documentation of calibration",
+        "instrument datasheets",
+        "sensor selection criteria",
+        "installation practices",
+        "cable selection",
+        "panel wiring basics",
+        "safety practices in instrumentation",
+        "case studies of instrumentation in boiler",
+        "water treatment plant",
+        "chemical process plant and manufacturing line"
+      ],
+      "raw_text": "Calibration procedure, zero and span adjustment, dead weight tester, temperature bath, pressure calibrator, loop calibrator, documentation of calibration, instrument datasheets, sensor selection criteria, installation practices, cable selection, panel wiring basics, safety practices in instrumentation, case studies of instrumentation in boiler, water treatment plant, chemical process plant and manufacturing line."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

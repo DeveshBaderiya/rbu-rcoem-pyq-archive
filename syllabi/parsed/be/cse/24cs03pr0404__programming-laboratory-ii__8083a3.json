@@ -1,0 +1,73 @@
+{
+  "course_slug": "programming-laboratory-ii",
+  "course_code": "24CS03PR0404",
+  "course_name": "Programming Laboratory- II",
+  "source_file": "RBU-CSE-AIML-2024-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Advanced-Data Types and Operations",
+      "hours": null,
+      "topics": [
+        "List comprehensions and generator expressions",
+        "Nested lists, tuples, and dictionary operations"
+      ],
+      "raw_text": "List comprehensions and generator expressions. Nested lists, tuples, and dictionary operations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Object-Oriented Programming (OOP) in Python",
+      "hours": null,
+      "topics": [
+        "Creating and using classes and objects",
+        "Implementing constructors, destructors, and instance methods"
+      ],
+      "raw_text": "Creating and using classes and objects. Implementing constructors, destructors, and instance methods."
+    },
+    {
+      "unit_number": 3,
+      "title": "Exception Handling and Debugging",
+      "hours": null,
+      "topics": [
+        "Handling errors using try-except-else-finally",
+        "raising exceptions with raise",
+        "Debugging techniques and using assert statements"
+      ],
+      "raw_text": "Handling errors using try-except-else-finally, raising exceptions with raise, Debugging techniques and using assert statements."
+    },
+    {
+      "unit_number": 4,
+      "title": "File Handling and Data Processing",
+      "hours": null,
+      "topics": [
+        "Working with different file formats (CSV, JSON, XML), Reading and writing binary files",
+        "Using pandas for data analysis and manipulation"
+      ],
+      "raw_text": "Working with different file formats (CSV, JSON, XML), Reading and writing binary files. Using pandas for data analysis and manipulation."
+    },
+    {
+      "unit_number": 5,
+      "title": "Functional Programming Concepts",
+      "hours": null,
+      "topics": [
+        "Using lambda",
+        "map()",
+        "filter()",
+        "and reduce()",
+        "Decorators and generators",
+        "List comprehensions vs. generator expressions",
+        "Advanced Libraries and Frameworks: Working with NumPy for numerical computing",
+        "Using Matplotlib and Seaborn for data visualization",
+        "and Introduction to Flask/Django for web development"
+      ],
+      "raw_text": "Using lambda, map(), filter(), and reduce(), Decorators and generators, List comprehensions vs. generator expressions. Advanced Libraries and Frameworks: Working with NumPy for numerical computing, Using Matplotlib and Seaborn for data visualization, and Introduction to Flask/Django for web development."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260507,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

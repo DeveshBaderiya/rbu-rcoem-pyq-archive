@@ -1,0 +1,119 @@
+{
+  "course_slug": "biochemistry",
+  "course_code": "CHT153",
+  "course_name": "Biochemistry",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Biochemistry",
+      "hours": 6,
+      "topics": [
+        "Introduction to Biochemistry",
+        "weak acid and bases",
+        "buffers",
+        "Handerson - Hasselbalch equation",
+        "physiological buffers in living systems",
+        "Energy in living organism",
+        "Kinetics of biological systems",
+        "Michaelis- Menten equation"
+      ],
+      "raw_text": "Introduction to Biochemistry, weak acid and bases, pH, buffers, Handerson - Hasselbalch equation, physiological buffers in living systems, Energy in living organism, Kinetics of biological systems; Michaelis- Menten equation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Biomolecules",
+      "hours": 8,
+      "topics": [
+        "Carbohydrates: Chemistry of few carbohydrates",
+        "Glycolysis and glycogenolysis",
+        "glycogensis",
+        "Amino Acid: Chemistry properties and metabolism",
+        "Proteins: primary, Secondary, tertiary and quaternary structure, Isoenzymes",
+        "Lipids: Chemistry",
+        "Metabolism of fatty acids",
+        "Phospholipids",
+        "Cholesterol regulation of metabolism",
+        "Nucleic Acid: Chemistry of DNA and RNA",
+        "Enzymes: Classification and role in biological system Vitamins: Structure and functions of some vitamins"
+      ],
+      "raw_text": "Carbohydrates: Chemistry of few carbohydrates , Glycolysis and glycogenolysis, glycogensis, Amino Acid: Chemistry properties and metabolism. Proteins: primary, Secondary, tertiary and quaternary structure, Isoenzymes. Lipids: Chemistry, Metabolism of fatty acids, Phospholipids, Cholesterol regulation of metabolism. Nucleic Acid: Chemistry of DNA and RNA, Enzymes: Classification and role in biological system Vitamins: Structure and functions of some vitamins"
+    },
+    {
+      "unit_number": 3,
+      "title": "Fundamental Biochemical Concepts",
+      "hours": 7,
+      "topics": [
+        "Basic concept in Techniques \u2013 Different methods of concentration calculations",
+        "Purification techniques",
+        "Centrifugation",
+        "Filtration",
+        "Dialysis",
+        "Homogenization",
+        "Adsorption",
+        "Absorption",
+        "Partition",
+        "Centrifuge- types & application",
+        "Density Gradient centrifugation",
+        "Sedimentation",
+        "Sedimentation coefficient"
+      ],
+      "raw_text": "Basic concept in Techniques \u2013 Different methods of concentration calculations, Purification techniques, Centrifugation, Filtration, Dialysis, Homogenization, Adsorption, Absorption, Partition, Centrifuge- types & application, Density Gradient centrifugation, Sedimentation, Sedimentation coefficient."
+    },
+    {
+      "unit_number": 4,
+      "title": "Biophysical and Biochemical Techniques",
+      "hours": 7,
+      "topics": [
+        "General principles and application of Paper chromatography",
+        "Thin layer chromatography",
+        "Gas chromatography",
+        "High performance liquid chromatography"
+      ],
+      "raw_text": "General principles and application of Paper chromatography, Thin layer chromatography, Gas chromatography, High performance liquid chromatography. | 33"
+    },
+    {
+      "unit_number": 5,
+      "title": "Material Characterization using different Spectroscopic Techniques",
+      "hours": 7,
+      "topics": [
+        "Fundamentals of spectroscopy",
+        "concept of photochemical reaction",
+        "absorption",
+        "beers Lamberts law",
+        "Infrared Spectroscopy",
+        "Electronic Spectroscopy",
+        "Nuclear Magnetic Resonance Spectroscopy",
+        "MRI",
+        "Fundamentals of X-Ray Diffractions (XRD), X-Ray Fluorescence (XRF) spectroscopy"
+      ],
+      "raw_text": "Fundamentals of spectroscopy, concept of photochemical reaction, absorption, beers Lamberts law, Infrared Spectroscopy, Electronic Spectroscopy, Nuclear Magnetic Resonance Spectroscopy, MRI. Fundamentals of X-Ray Diffractions (XRD), X-Ray Fluorescence (XRF) spectroscopy."
+    },
+    {
+      "unit_number": 6,
+      "title": "Role of water in biological systems",
+      "hours": 7,
+      "topics": [
+        "Impurities in natural water",
+        "hardness and alkalinity",
+        "Desalination of water using Reverse Osmosis",
+        "Properties of water and their applications in biological systems",
+        "Weak Interactions in Aqueous Systems",
+        "Hydrogen Bonding",
+        "Hydrophilic and Hydrophobic Interactions",
+        "van der Waals Interactions",
+        "Colligative Properties of Aqueous Solutions",
+        "Osmosis",
+        "Water as a reactant"
+      ],
+      "raw_text": "Impurities in natural water, hardness and alkalinity, Desalination of water using Reverse Osmosis. Properties of water and their applications in biological systems, Weak Interactions in Aqueous Systems, Hydrogen Bonding, Hydrophilic and Hydrophobic Interactions, van der Waals Interactions, Colligative Properties of Aqueous Solutions, Osmosis, Water as a reactant."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

@@ -1,0 +1,55 @@
+{
+  "course_slug": "self-defense-and-indian-martial-arts",
+  "course_code": "24HS04PR0202-3",
+  "course_name": "Self Defense & Indian Martial Arts",
+  "source_file": "RBU-CSE-AIDS-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Mental Awareness",
+      "hours": null,
+      "topics": [
+        "Mental Awareness",
+        "Importance of Self Defense"
+      ],
+      "raw_text": "1. Mental Awareness \u25cf Importance of Self Defense"
+    },
+    {
+      "unit_number": 2,
+      "title": "\u25cf Rules of Self Defense",
+      "hours": null,
+      "topics": [
+        "Physical Session",
+        "Various Self Defense Techniques"
+      ],
+      "raw_text": "2. Physical Session \u25cf Various Self Defense Techniques"
+    },
+    {
+      "unit_number": 3,
+      "title": "\u25cf Different Situational Defense Techniques",
+      "hours": null,
+      "topics": [
+        "Improvise Weapon",
+        "Knowledge and practice of different equipment\u2019s which can be used for self defense 4",
+        "Martial Arts"
+      ],
+      "raw_text": "3. Improvise Weapon \u25cf Knowledge and practice of different equipment\u2019s which can be used for self defense 4. Martial Arts"
+    },
+    {
+      "unit_number": 4,
+      "title": "\u25cf Training of Indian Martial Arts (Lathi Kathi)",
+      "hours": null,
+      "topics": [
+        "Pattern of Classes: Training/Classes at Campus"
+      ],
+      "raw_text": "Pattern of Classes: Training/Classes at Campus"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

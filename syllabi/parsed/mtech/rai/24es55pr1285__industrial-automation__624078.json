@@ -1,0 +1,80 @@
+{
+  "course_slug": "industrial-automation",
+  "course_code": "24ES55PR1285",
+  "course_name": "Industrial Automation",
+  "source_file": "M.-Tech.Ind-Automation-Robotics-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Automation and Production flow lines: Definition, automation principles and strategies, scope of automation, socio-economicconsideration",
+      "hours": null,
+      "topics": [
+        "Production concepts and mathematical models",
+        "Methods of workpart transport",
+        "Transfer mechanisms,Part feeding devices",
+        "analysis of transfer lines without storage",
+        "automated flow lines with storage buffers"
+      ],
+      "raw_text": "Production concepts and mathematical models, Methods of workpart transport, Transfer mechanisms,Part feeding devices, analysis of transfer lines without storage, automated flow lines with storage buffers."
+    },
+    {
+      "unit_number": 2,
+      "title": "Flexible manufacturing systems: Components of FMS, Workstations and Machine centers in FMS, FMS layout configuration, FMS data files, system",
+      "hours": null,
+      "topics": [
+        "reports",
+        "FMS applications",
+        "planning and implementation issues",
+        "Types of material handling equipment,Conveyor systems",
+        "Automated Guided Vehicle Systems and applications",
+        "Analysis of AGVS systems",
+        "Automated Storage & Retrieval System",
+        "Analysis of AS/RS"
+      ],
+      "raw_text": "reports, FMS applications, planning and implementation issues, Types of material handling equipment,Conveyor systems, Automated Guided Vehicle Systems and applications, Analysis of AGVS systems, Automated Storage & Retrieval System, Analysis of AS/RS."
+    },
+    {
+      "unit_number": 3,
+      "title": "Process Control &Automation: Process control principles, Analog and Digital control, Architecture of Industrial Automation Systems,I/Os: Sensors",
+      "hours": null,
+      "topics": [
+        "and switches, Solenoids, Relays and Contactors"
+      ],
+      "raw_text": "and switches, Solenoids, Relays and Contactors."
+    },
+    {
+      "unit_number": 4,
+      "title": "Programmable logic controller: PLC Architecture, Interfacing Input and Output devices with PLC, PLC based automated systems, High",
+      "hours": null,
+      "topics": [
+        "frequency inputs",
+        "PLC standards IEC-61131,latching and internal relays",
+        "Data handling,Timer & Counter Instructions",
+        "Data Handling Instructions",
+        "Sequencing Instructions",
+        "Typical PLC Programming Exercises for Industrial Applications"
+      ],
+      "raw_text": "frequency inputs, PLC standards IEC-61131,latching and internal relays, Data handling,Timer & Counter Instructions, Data Handling Instructions, Sequencing Instructions, Typical PLC Programming Exercises for Industrial Applications."
+    },
+    {
+      "unit_number": 5,
+      "title": "SCADA & Distributed control system: Elements of SCADA, Features of SCADA, MTU, RTUFunctions, Applications of SCADA, Communications",
+      "hours": null,
+      "topics": [
+        "in SCADA",
+        "Introduction to DCS",
+        "Architecture",
+        "Input and output modules",
+        "Specifications of DCS"
+      ],
+      "raw_text": "in SCADA, Introduction to DCS, Architecture, Input and output modules, Specifications of DCS."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

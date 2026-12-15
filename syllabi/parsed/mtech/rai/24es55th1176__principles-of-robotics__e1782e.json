@@ -1,0 +1,110 @@
+{
+  "course_slug": "principles-of-robotics",
+  "course_code": "24ES55TH1176",
+  "course_name": "Principles of Robotics",
+  "source_file": "M.-Tech.Ind-Automation-Robotics-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to robotics",
+      "hours": null,
+      "topics": [
+        "Evolution of robots and robotics",
+        "Laws of robotics",
+        "Progressive advancement in robots",
+        "Robot anatomy: links",
+        "joint and joint notation scheme",
+        "degree of freedom",
+        "arm configuration",
+        "wrist configuration",
+        "End-effector and Grippers",
+        "Classification of robot",
+        "Human arm characteristics",
+        "Design and control issues",
+        "Manipulation and control",
+        "Sensors and vision",
+        "Programming robot",
+        "Future aspect"
+      ],
+      "raw_text": "Evolution of robots and robotics, Laws of robotics, Progressive advancement in robots, Robot anatomy: links, joint and joint notation scheme, degree of freedom, arm configuration, wrist configuration, End-effector and Grippers, Classification of robot, Human arm characteristics, Design and control issues, Manipulation and control, Sensors and vision, Programming robot, Future aspect."
+    },
+    {
+      "unit_number": 2,
+      "title": "Coordinate Frames, Mapping and Transformations",
+      "hours": null,
+      "topics": [
+        "Coordinate frames: Mapping",
+        "Mapping between rotated frames",
+        "Mapping between translated frames",
+        "Mapping between rotated and translated frames",
+        "Description of object in space",
+        "Transformation of vectors: Rotation of vector",
+        "translation of vector",
+        "combined rotation and translation of vectors",
+        "composite transformation",
+        "inverting a homogeneous transform",
+        "Fundamental Rotation matrix: Principal axis rotation",
+        "fixed angle representation",
+        "Euler angle representation",
+        "Equivalent angle axis representation"
+      ],
+      "raw_text": "Coordinate frames: Mapping, Mapping between rotated frames, Mapping between translated frames, Mapping between rotated and translated frames. Description of object in space. Transformation of vectors: Rotation of vector, translation of vector, combined rotation and translation of vectors, composite transformation, inverting a homogeneous transform. Fundamental Rotation matrix: Principal axis rotation, fixed angle representation, Euler angle representation, Equivalent angle axis representation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Direct/Forward kinematics modeling",
+      "hours": null,
+      "topics": [
+        "Mechanical Structure and notation",
+        "Description of links and joints",
+        "Kinematic modeling of manipulator",
+        "Denavit-hartenberg notation",
+        "Kinematic relationship between adjacent links",
+        "Manipulator transformation matrix",
+        "Inverse kinematic modeling Manipulator workspace",
+        "Solvability of inverse kinematic model: existence of solution",
+        "multiple solution",
+        "Solution technique",
+        "closed form solution"
+      ],
+      "raw_text": "Mechanical Structure and notation, Description of links and joints, Kinematic modeling of manipulator, Denavit-hartenberg notation, Kinematic relationship between adjacent links, Manipulator transformation matrix. Inverse kinematic modeling Manipulator workspace, Solvability of inverse kinematic model: existence of solution, multiple solution, Solution technique, closed form solution."
+    },
+    {
+      "unit_number": 4,
+      "title": "Manipulator differential motion and statics",
+      "hours": null,
+      "topics": [
+        "Linear and angular velocity of rigid body",
+        "relationship between transformation matrix and angular velocity",
+        "mapping velocity vector",
+        "velocity propagation along links",
+        "Manipulator Jacobian",
+        "Jacobian inverse",
+        "Jacobian singularity",
+        "static analysis"
+      ],
+      "raw_text": "Linear and angular velocity of rigid body, relationship between transformation matrix and angular velocity, mapping velocity vector, velocity propagation along links, Manipulator Jacobian, Jacobian inverse, Jacobian singularity, static analysis."
+    },
+    {
+      "unit_number": 5,
+      "title": "Dynamic modeling",
+      "hours": null,
+      "topics": [
+        "Lagrangian Mechanics",
+        "Dynamic modeling of two degree of freedom manipulator",
+        "Langrange-Euler Formulation",
+        "Newtion-Euler formulation",
+        "Comparison of Langrange-Euler Formulation and Newtion-Euler formulation",
+        "Inverse dynamics"
+      ],
+      "raw_text": "Lagrangian Mechanics, Dynamic modeling of two degree of freedom manipulator, Langrange-Euler Formulation, Newtion-Euler formulation, Comparison of Langrange-Euler Formulation and Newtion-Euler formulation, Inverse dynamics."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

@@ -1,0 +1,54 @@
+{
+  "course_slug": "climates-change-and-mitigation",
+  "course_code": "25ES01TP0604-2",
+  "course_name": "Climates Change & Mitigation",
+  "source_file": "RBU-B.Tech-2-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "mitigation",
+      "hours": null,
+      "topics": [
+        "The course addresses the main drivers of climate change and the challenge posed by climate mitigation: approaches to avoid a uncontrolled and large climate change through global warming",
+        "The course addresses following issues: (1) The greenhouse effect",
+        "global warming and the response of the climate system to anthropogenic emissions or land use changes",
+        "(2) possible consequences of climate change, adaptation and associated costs",
+        "(3) biogeochemical cycles of carbon and other important greenhouse gases and biophysical properties of land-climate interactions",
+        "(4) analysis of the dynamics of emissions using scenario models (SSPs, RCPs) and quantification of climate change impacts and mitigation benefits (radiative forcing, temperature, - equivalents)",
+        "(5) technological options to reduce emissions (renewable energy, changes in lifestyle, negative emission technologies and solar radiation management) and land management strategies for climate change mitigation",
+        "their characteristics",
+        "costs",
+        "co-benefits and barriers",
+        "(6) climate mitigation status and experience in selected sectors",
+        "such as industry",
+        "transport",
+        "energy and households",
+        "(7) climate policy instruments and framework conditions (Paris Agreements)"
+      ],
+      "raw_text": "The course addresses the main drivers of climate change and the challenge posed by climate mitigation: approaches to avoid a uncontrolled and large climate change through global warming. The course addresses following issues: (1) The greenhouse effect, global warming and the response of the climate system to anthropogenic emissions or land use changes; (2) possible consequences of climate change, adaptation and associated costs; (3) biogeochemical cycles of carbon and other important greenhouse gases and biophysical properties of land-climate interactions; (4) analysis of the dynamics of emissions using scenario models (SSPs, RCPs) and quantification of climate change impacts and mitigation benefits (radiative forcing, temperature, CO2- equivalents); (5) technological options to reduce emissions (renewable energy, changes in lifestyle, negative emission technologies and solar radiation management) and land management strategies for climate change mitigation, their characteristics, costs, co-benefits and barriers; (6) climate mitigation status and experience in selected sectors, such as industry, transport, energy and households; (7) climate policy instruments and framework conditions (Paris Agreements)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Learning outcome",
+      "hours": null,
+      "topics": [
+        "Knowledge: The student should be able to i) explain causes of global warming, as well as emission trends and driving forces that are responsible for fossil fuel emissions and deforestation ii) identify technological options to reduce emissions, their barriers and costs and co-benefits. iii) explain climate policy tools, their theoretical merits and practical experiences iv) explain the understanding of climate mitigation in difference disciplines and the discipline's contribution to climate mitigation. v) recognize co-benefits",
+        "tradeoffs",
+        "potentials",
+        "and limitations of a wide range of climate change mitigation options",
+        "from the energy to the land sector (including negative emission technologies and geoengineering)",
+        "Competences: The student should be able to i) Identify, find and interpret relevant knowledge in the scientific literature on climate mitigation. ii) Explain the terminology and principles for assessing climate mitigation measures. iii) Identify actors and assess potential challenges and barriers associated with the implementation of climate mitigation measures and policies as well as the consequences of these. iv) Quantify climate change impacts and mitigation benefits through appropriate metrics. v) Report and discuss climate-relevant aspects in a scientifically rigorous way",
+        "General competency: The student should be able to i) Understand anthropogenic climate change and its causes. ii) Understand the challenge posed by climate change with respect to ethics and international politics. iii) Understand the assessment of climate mitigation measures. iv) Interpret analyses and model results in the field of climate mitigation",
+        "Course Name: Climates change & mitigation lab Assignments (minimum 8) based on above said syllabus & case studies on Climates change & mitigation"
+      ],
+      "raw_text": "Knowledge: The student should be able to i) explain causes of global warming, as well as emission trends and driving forces that are responsible for fossil fuel emissions and deforestation ii) identify technological options to reduce emissions, their barriers and costs and co-benefits. iii) explain climate policy tools, their theoretical merits and practical experiences iv) explain the understanding of climate mitigation in difference disciplines and the discipline's contribution to climate mitigation. v) recognize co-benefits, tradeoffs, potentials, and limitations of a wide range of climate change mitigation options, from the energy to the land sector (including negative emission technologies and geoengineering). Competences: The student should be able to i) Identify, find and interpret relevant knowledge in the scientific literature on climate mitigation. ii) Explain the terminology and principles for assessing climate mitigation measures. iii) Identify actors and assess potential challenges and barriers associated with the implementation of climate mitigation measures and policies as well as the consequences of these. iv) Quantify climate change impacts and mitigation benefits through appropriate metrics. v) Report and discuss climate-relevant aspects in a scientifically rigorous way. General competency: The student should be able to i) Understand anthropogenic climate change and its causes. ii) Understand the challenge posed by climate change with respect to ethics and international politics. iii) Understand the assessment of climate mitigation measures. iv) Interpret analyses and model results in the field of climate mitigation. Course Name: Climates change & mitigation lab Assignments (minimum 8) based on above said syllabus & case studies on Climates change & mitigation"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

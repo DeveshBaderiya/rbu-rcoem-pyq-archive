@@ -1,0 +1,80 @@
+{
+  "course_slug": "bioinformatics-open-elective-ii",
+  "course_code": "BMT2990",
+  "course_name": "Bioinformatics (Open Elective)-II",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Genomics and sequence analysis- Biomolecular sequence alignment",
+      "hours": 6,
+      "topics": [
+        "Genomics and sequence analysis- Biomolecular sequence alignment",
+        "Dot matrix alignment method",
+        "Dynamic programming",
+        "Needleman-wunsch algorithm",
+        "Smith-waterman algorithm"
+      ],
+      "raw_text": "Genomics and sequence analysis- Biomolecular sequence alignment, Dot matrix alignment method, Dynamic programming, Needleman-wunsch algorithm, Smith-waterman algorithm,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Database Similarity Searches",
+      "hours": 5,
+      "topics": [
+        "Database Similarity Searches",
+        "FASTA",
+        "BLAST",
+        "Multiple sequence alignment algorithms",
+        "CLUSTALW",
+        "MUSCLE",
+        "DALIGN",
+        "T-Coffee",
+        "Sequence logos",
+        "consensus & patterns",
+        "Basic concept of sequence profiles",
+        "Derivation of profiles",
+        "applications, PSI-BLAST"
+      ],
+      "raw_text": "Database Similarity Searches, FASTA, BLAST, Multiple sequence alignment algorithms, CLUSTALW, MUSCLE, DALIGN, T-Coffee, Sequence logos, consensus & patterns, Basic concept of sequence profiles, Derivation of profiles; applications, PSI-BLAST"
+    },
+    {
+      "unit_number": 3,
+      "title": "Overview of Structural Bioinformatics- Prediction of protein structure",
+      "hours": 5,
+      "topics": [
+        "Overview of Structural Bioinformatics- Prediction of protein structure",
+        "secondary structure prediction methods",
+        "First",
+        "second and third generation methods",
+        "Tertiary structure prediction-Homology modeling",
+        "Fold Recognition:1D-3D Profile-based methods"
+      ],
+      "raw_text": "Overview of Structural Bioinformatics- Prediction of protein structure, secondary structure prediction methods, First, second and third generation methods, Tertiary structure prediction-Homology modeling, Fold Recognition:1D-3D Profile-based methods."
+    },
+    {
+      "unit_number": 4,
+      "title": "PCR and Micro Arrays",
+      "hours": 6,
+      "topics": [
+        "PCR and Micro Arrays",
+        "Software for Biological Data analysis: BLAST",
+        "Primer designing software",
+        "EMBOSS",
+        "ExPasy",
+        "Swiss PDBviewer",
+        "Rasmol",
+        "Gene prediction Software",
+        "Galaxy (for big data analysis)"
+      ],
+      "raw_text": "PCR and Micro Arrays, Software for Biological Data analysis: BLAST, Primer designing software, EMBOSS, ExPasy, Swiss PDBviewer, Rasmol, Gene prediction Software, Galaxy (for big data analysis)."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

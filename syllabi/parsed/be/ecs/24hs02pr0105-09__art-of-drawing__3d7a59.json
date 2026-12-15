@@ -1,0 +1,54 @@
+{
+  "course_slug": "art-of-drawing",
+  "course_code": "24HS02PR0105-09",
+  "course_name": "Art of Drawing",
+  "source_file": "RBU_ECS_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Orientation in drawing tools & basics of lines, shapes, light, shadows",
+      "hours": null,
+      "topics": [
+        "Orientation in drawing tools & basics of lines, shapes, light, shadows, and textures 2",
+        "The art of observation \u2013 how to see shapes in drawing 3"
+      ],
+      "raw_text": "1. Orientation in drawing tools & basics of lines, shapes, light, shadows, and textures 2. The art of observation \u2013 how to see shapes in drawing 3."
+    },
+    {
+      "unit_number": 2,
+      "title": "One/two-point basic linear perspective",
+      "hours": null,
+      "topics": [
+        "One/two-point basic linear perspective"
+      ],
+      "raw_text": "4."
+    },
+    {
+      "unit_number": 3,
+      "title": "Nature drawing and landscapes",
+      "hours": null,
+      "topics": [
+        "Nature drawing and landscapes"
+      ],
+      "raw_text": "5."
+    },
+    {
+      "unit_number": 4,
+      "title": "Gestalt principles of visual composition",
+      "hours": null,
+      "topics": [
+        "Figure drawing: Structure and proportions of the human body 7",
+        "Gesture drawing: Expression and compositions of human figures 8",
+        "Memory drawing: An exercise to combine the techniques learnt"
+      ],
+      "raw_text": "6. Figure drawing: Structure and proportions of the human body 7. Gesture drawing: Expression and compositions of human figures 8. Memory drawing: An exercise to combine the techniques learnt"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250718,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

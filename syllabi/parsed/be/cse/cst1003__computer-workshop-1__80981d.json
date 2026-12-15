@@ -1,0 +1,42 @@
+{
+  "course_slug": "computer-workshop-1",
+  "course_code": "CST1003",
+  "course_name": "Computer Workshop-1",
+  "source_file": "B.-Tech-CSE-NEP-2023-24-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "UI/UX Overview: Introduction to UI/UX, Principles of UI/UX, UI Components, Design Thinking",
+      "hours": null,
+      "topics": [
+        "Interaction Design, Usability"
+      ],
+      "raw_text": "Interaction Design, Usability."
+    },
+    {
+      "unit_number": 2,
+      "title": "UI Programming:Basic of HTML5, Elements of HTML5, Background of CSS",
+      "hours": null,
+      "topics": [
+        "Bootstrap CSS, Fundamentals of JavaScript, HTML DOM Manipulations"
+      ],
+      "raw_text": "Bootstrap CSS, Fundamentals of JavaScript, HTML DOM Manipulations."
+    },
+    {
+      "unit_number": 3,
+      "title": "UX Programming:Figma Basics, How to identify user needs, Wireframe and Prototype, Digital",
+      "hours": null,
+      "topics": [
+        "Storytelling"
+      ],
+      "raw_text": "Storytelling."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,107 @@
+{
+  "course_slug": "biological-data-and-databases-lab",
+  "course_code": "24EE03TH0603-2",
+  "course_name": "Biological Data and Databases (TH+LAB)",
+  "source_file": "RBU_Biomedical_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Organization of Prokaryotic and Eukaryotic cells: Cell types",
+      "hours": 7,
+      "topics": [
+        "Organization of Prokaryotic and Eukaryotic cells: Cell types",
+        "Cell theory",
+        "Structure and function of organelles",
+        "Cell motility and shape: Cytoskeletal elements, structure, organization and function",
+        "Cell cycle: mitosis and meiosis"
+      ],
+      "raw_text": "Organization of Prokaryotic and Eukaryotic cells: Cell types; Cell theory; Structure and function of organelles. Cell motility and shape: Cytoskeletal elements, structure, organization and function; Cell cycle: mitosis and meiosis"
+    },
+    {
+      "unit_number": 2,
+      "title": "Genome organization: Prokaryotic and eukaryotic genomes \u2013 C value para",
+      "hours": 9,
+      "topics": [
+        "Genome organization: Prokaryotic and eukaryotic genomes \u2013 C value paradox",
+        "repetitive and non-repetitive DNA",
+        "transposons and retroposons",
+        "Exons and introns \u2013 organization of interrupted genes, one gene-many proteins concept",
+        "Gene numbers \u2013 essential genes and total gene number, gene clusters, pseudogenes",
+        "Gene families \u2013 globin and rDNA gene families",
+        "DNA replication, Transcription, Translation, DNA cloning and small RNAs"
+      ],
+      "raw_text": "Genome organization: Prokaryotic and eukaryotic genomes \u2013 C value paradox, repetitive and non-repetitive DNA., transposons and retroposons; Exons and introns \u2013 organization of interrupted genes, one gene-many proteins concept; Gene numbers \u2013 essential genes and total gene number, gene clusters, pseudogenes; Gene families \u2013 globin and rDNA gene families; DNA replication, Transcription, Translation, DNA cloning and small RNAs."
+    },
+    {
+      "unit_number": 3,
+      "title": "Genome projects \u2013 importance",
+      "hours": 8,
+      "topics": [
+        "Genome projects \u2013 importance",
+        "objectives and strategies Genome markers and mapping: STS",
+        "EST",
+        "RFLP",
+        "SNP",
+        "Genome sequencing \u2013 First",
+        "Second and Next generation sequencing platforms Genome sequence assembly",
+        "Output file formats",
+        "Quality assessment of sequence reads",
+        "Removal of adapter contamination",
+        "Reference-guided and de novo Assembly"
+      ],
+      "raw_text": "Genome projects \u2013 importance, objectives and strategies Genome markers and mapping: STS, EST, RFLP, SNP. Genome sequencing \u2013 First, Second and Next generation sequencing platforms Genome sequence assembly, Output file formats, Quality assessment of sequence reads, Removal of adapter contamination, Reference-guided and de novo Assembly"
+    },
+    {
+      "unit_number": 4,
+      "title": "Overview of Bioinformatics resources on the web-NCBI/EBI/EXPASY etc",
+      "hours": 9,
+      "topics": [
+        "Overview of Bioinformatics resources on the web-NCBI/EBI/EXPASY etc",
+        "Nature of biological data and formats",
+        "Biological literature databases",
+        "PubMed",
+        "Nucleic acid sequence databases ,GenBank",
+        "EMBL",
+        "DDBJ",
+        "RefSeq",
+        "dbSTS",
+        "dbEST",
+        "Protein sequence databases",
+        "UniProtKB",
+        "Proteomes",
+        "NextProt",
+        "Derived databases",
+        "InterPro and constituent databases",
+        "RNA sequence databases",
+        "miRBase",
+        "lncRNAdb",
+        "MIT/ICBP siRNA database",
+        "Species and Biodiversity databases / resources",
+        "NCBI Taxonomy database"
+      ],
+      "raw_text": "Overview of Bioinformatics resources on the web-NCBI/EBI/EXPASY etc., Nature of biological data and formats, Biological literature databases , PubMed, Nucleic acid sequence databases ,GenBank, EMBL, DDBJ , RefSeq, dbSTS, dbEST , Protein sequence databases, UniProtKB, Proteomes, NextProt , Derived databases, InterPro and constituent databases, derived databases. RNA sequence databases, miRBase, lncRNAdb, MIT/ICBP siRNA database, Species and Biodiversity databases / resources, NCBI Taxonomy database"
+    },
+    {
+      "unit_number": 5,
+      "title": "Cloning",
+      "hours": 6,
+      "topics": [
+        "Cloning",
+        "gene cloning",
+        "rDNA technology",
+        "Vectors",
+        "plasmid",
+        "adapter sequences",
+        "gene therapy and different techniques"
+      ],
+      "raw_text": "Cloning, gene cloning, rDNA technology, Vectors, plasmid, adapter sequences, gene therapy and different techniques."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

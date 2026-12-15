@@ -1,0 +1,30 @@
+{
+  "course_slug": "community-engagement",
+  "course_code": "26SM50PR1277",
+  "course_name": "Community Engagement*",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Concept and importance of community engagement",
+      "hours": null,
+      "topics": [
+        "Concept and importance of community engagement",
+        "understanding community needs and social issues",
+        "principles of service-learning and active citizenship",
+        "communication and teamwork in community work",
+        "planning and participation in community-based activities",
+        "ethics, empathy, leadership, and social responsibility",
+        "reflection and reporting of community engagement experiences"
+      ],
+      "raw_text": "Concept and importance of community engagement; understanding community needs and social issues; principles of service-learning and active citizenship; communication and teamwork in community work; planning and participation in community-based activities; ethics, empathy, leadership, and social responsibility; reflection and reporting of community engagement experiences"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

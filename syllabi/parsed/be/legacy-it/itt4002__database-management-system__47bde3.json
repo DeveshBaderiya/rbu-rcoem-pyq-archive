@@ -1,0 +1,94 @@
+{
+  "course_slug": "database-management-system",
+  "course_code": "ITT4002",
+  "course_name": "Database Management System",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to database systems: Overview, File systems Vs DBMS, Various data models, Levels",
+      "hours": null,
+      "topics": [
+        "of abstraction",
+        "Structures of DBMS",
+        "Relational model",
+        "Relations and Integrity constraints",
+        "Relational algebra",
+        "SQL"
+      ],
+      "raw_text": "of abstraction, Structures of DBMS, Relational model, Relations and Integrity constraints, Relational algebra, SQL"
+    },
+    {
+      "unit_number": 2,
+      "title": "Database design: Overview of database design, ER model, Features of ER model, Conceptual",
+      "hours": null,
+      "topics": [
+        "design using ER model",
+        "Scheme refinement and normal forms",
+        "Scheme refinement",
+        "Use of decompositions",
+        "Functional dependencies",
+        "Multi-valued dependencies"
+      ],
+      "raw_text": "design using ER model, Scheme refinement and normal forms, Scheme refinement, Use of decompositions, Functional dependencies, Multi-valued dependencies"
+    },
+    {
+      "unit_number": 3,
+      "title": "Query optimization and evaluation: Introduction to query processing, Selection operation",
+      "hours": null,
+      "topics": [
+        "Projection operation",
+        "Join operation",
+        "Set operation and Aggregate operation",
+        "Relational query optimization",
+        "Translating SQL queries",
+        "estimating the cost",
+        "Relational algebra equivalence"
+      ],
+      "raw_text": "Projection operation, Join operation, Set operation and Aggregate operation, Relational query optimization, Translating SQL queries, estimating the cost, Relational algebra equivalence"
+    },
+    {
+      "unit_number": 4,
+      "title": "Concurrency control and recovery: Concepts of transaction, Transactions and schedules, Lock",
+      "hours": null,
+      "topics": [
+        "based concurrency control",
+        "Lock management",
+        "specialized locking techniques",
+        "Concurrency control without locking",
+        "Crash recovery",
+        "Introduction to crash recovery",
+        "Log recovery",
+        "Check pointing"
+      ],
+      "raw_text": "based concurrency control, Lock management, specialized locking techniques, Concurrency control without locking, Crash recovery, Introduction to crash recovery, Log recovery, Check pointing."
+    },
+    {
+      "unit_number": 5,
+      "title": "NoSQL Databases: Introduction, Differences from Relational Databases, Basic Schema and data",
+      "hours": null,
+      "topics": [
+        "types,Types of NoSQL Databases",
+        "Use of NoSQL in Industry",
+        "An Overview of Big Data"
+      ],
+      "raw_text": "types,Types of NoSQL Databases. Use of NoSQL in Industry. An Overview of Big Data"
+    },
+    {
+      "unit_number": 6,
+      "title": "Data Storage for Modern High-Performance Business Applications: Implementing a Document",
+      "hours": null,
+      "topics": [
+        "Database, Column Family Database, and Graph Database"
+      ],
+      "raw_text": "Database, Column Family Database, and Graph Database"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

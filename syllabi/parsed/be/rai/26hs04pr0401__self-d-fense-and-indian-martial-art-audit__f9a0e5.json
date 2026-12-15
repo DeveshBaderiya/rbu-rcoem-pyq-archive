@@ -1,0 +1,79 @@
+{
+  "course_slug": "self-d-fense-and-indian-martial-art-audit",
+  "course_code": "26HS04PR0401",
+  "course_name": "Self-D\u00e9fense & Indian Martial Art Audit",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Overview of self-defense",
+        "importance",
+        "mindset training",
+        "and history of Indian martial arts",
+        "Basics of situational awareness and psychological preparedness"
+      ],
+      "raw_text": "\uf0b7 Overview of self-defense, importance, mindset training, and history of Indian martial arts. \uf0b7 Basics of situational awareness and psychological preparedness."
+    },
+    {
+      "unit_number": 2,
+      "title": "Targeting Weak Points",
+      "hours": null,
+      "topics": [
+        "Anatomical knowledge for self-defense: eyes, nose, throat, groin, knees",
+        "Practice and roleplay scenarios"
+      ],
+      "raw_text": "\uf0b7 Anatomical knowledge for self-defense: eyes, nose, throat, groin, knees. \uf0b7 Practice and roleplay scenarios."
+    },
+    {
+      "unit_number": 3,
+      "title": "Ground D\u00e9fense",
+      "hours": null,
+      "topics": [
+        "Techniques to defend and escape when on the ground",
+        "Partner practice and resistance drills"
+      ],
+      "raw_text": "\uf0b7 Techniques to defend and escape when on the ground. \uf0b7 Partner practice and resistance drills."
+    },
+    {
+      "unit_number": 4,
+      "title": "20 Escape Techniques Through Indian Culture",
+      "hours": null,
+      "topics": [
+        "Practical escape methods inspired by traditional Indian martial forms",
+        "Application in staged confrontation settings"
+      ],
+      "raw_text": "\uf0b7 Practical escape methods inspired by traditional Indian martial forms. \uf0b7 Application in staged confrontation settings."
+    },
+    {
+      "unit_number": 5,
+      "title": "Weapon of Opportunity",
+      "hours": null,
+      "topics": [
+        "Training with improvised weapons: pen, keys, dupatta, bags, etc",
+        "Engineering, Teaching and Evaluation Scheme Session: 2026-27",
+        "Timing, precision, and legal considerations"
+      ],
+      "raw_text": "\uf0b7 Training with improvised weapons: pen, keys, dupatta, bags, etc. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 \uf0b7 Timing, precision, and legal considerations."
+    },
+    {
+      "unit_number": 6,
+      "title": "Stick Rotation",
+      "hours": null,
+      "topics": [
+        "Basics of stick (lathi/danda) handling and defence",
+        "Practice with focus on flow, blocking, and disarming"
+      ],
+      "raw_text": "\uf0b7 Basics of stick (lathi/danda) handling and defence. \uf0b7 Practice with focus on flow, blocking, and disarming."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

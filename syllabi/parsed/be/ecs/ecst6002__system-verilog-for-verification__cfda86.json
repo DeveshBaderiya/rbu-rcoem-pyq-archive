@@ -1,0 +1,89 @@
+{
+  "course_slug": "system-verilog-for-verification",
+  "course_code": "ECST6002",
+  "course_name": "System Verilog for Verification",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "(08 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Verification Guidelines: Introduction",
+        "Verification Process",
+        "Verification Plan",
+        "Verification Methodology Manual",
+        "Basic Testbench Functionality",
+        "Directed Testing",
+        "Methodology Basics",
+        "Constrained-Random Stimulus",
+        "Functional Coverage",
+        "Testbench Components",
+        "Layered Testbench"
+      ],
+      "raw_text": "Verification Guidelines: Introduction, Verification Process, Verification Plan, Verification Methodology Manual, Basic Testbench Functionality, Directed Testing, Methodology Basics, Constrained-Random Stimulus, Functional Coverage, Testbench Components, Layered Testbench,"
+    },
+    {
+      "unit_number": 2,
+      "title": "(10 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Data Types and Procedural Statements: Built-in Data Types",
+        "Fixed-Size Arrays",
+        "Dynamic Arrays",
+        "Queues",
+        "Creating New Types with typedef",
+        "Creating User-Defined Structures",
+        "Enumerated Types",
+        "Constants",
+        "Strings",
+        "Procedural Statements",
+        "Tasks",
+        "Functions",
+        "and Void Functions"
+      ],
+      "raw_text": "Data Types and Procedural Statements: Built-in Data Types, Fixed-Size Arrays, Dynamic Arrays, Queues, Creating New Types with typedef, Creating User-Defined Structures, Enumerated Types, Constants, Strings, Procedural Statements, Tasks, Functions, and Void Functions"
+    },
+    {
+      "unit_number": 3,
+      "title": "(08 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Basic Object-Oriented Programming: Where to Define a Class",
+        "OOP Terminology",
+        "Understanding Dynamic Objects"
+      ],
+      "raw_text": "Basic Object-Oriented Programming: Where to Define a Class, OOP Terminology, Understanding Dynamic Objects"
+    },
+    {
+      "unit_number": 4,
+      "title": "(06 Hrs.)",
+      "hours": null,
+      "topics": [
+        "System Verilog Assertions: Types of Assertions and examples"
+      ],
+      "raw_text": "System Verilog Assertions: Types of Assertions and examples"
+    },
+    {
+      "unit_number": 5,
+      "title": "(08 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Inter-process Communication and Functional Coverage: Working with Threads",
+        "Inter-process Communication",
+        "Coverage Types",
+        "Functional Coverage Strategies",
+        "Simple Functional Coverage Example",
+        "Measuring Coverage Statistics During Simulation"
+      ],
+      "raw_text": "Inter-process Communication and Functional Coverage: Working with Threads, Inter-process Communication, Coverage Types, Functional Coverage Strategies, Simple Functional Coverage Example, Measuring Coverage Statistics During Simulation"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

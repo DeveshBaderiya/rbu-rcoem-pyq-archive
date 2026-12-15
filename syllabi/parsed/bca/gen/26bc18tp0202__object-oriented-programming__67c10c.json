@@ -1,0 +1,84 @@
+{
+  "course_slug": "object-oriented-programming",
+  "course_code": "26BC18TP0202",
+  "course_name": "Object Oriented Programming",
+  "source_file": "BCA-2026-2030.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Features of Object-Oriented Programming languages, Abstraction, Encapsulation, Inheritance",
+      "hours": null,
+      "topics": [
+        "polymorphism, and late binding",
+        "Programming paradigms, Bytecode, JDK, JRE, JVM",
+        "Concept of a class and object",
+        "ways of representing objects",
+        "access specifiers",
+        "constructors and functions"
+      ],
+      "raw_text": "polymorphism, and late binding. Programming paradigms, Bytecode, JDK, JRE, JVM. Concept of a class and object, ways of representing objects, access specifiers, constructors and functions."
+    },
+    {
+      "unit_number": 2,
+      "title": "Concept of overloading: Constructor Overloading, Function Overloading",
+      "hours": null,
+      "topics": [
+        "Arrays and Array of objects",
+        "Wrapper classes (Integer, Double etc.)",
+        "String Class",
+        "creating packages",
+        "importing packages"
+      ],
+      "raw_text": "Arrays and Array of objects, Wrapper classes (Integer, Double etc.), String Class, creating packages, importing packages."
+    },
+    {
+      "unit_number": 3,
+      "title": "Concept of inheritance, methods of derivation, use of super keyword and final keyword in",
+      "hours": null,
+      "topics": [
+        "inheritance",
+        "overriding",
+        "run time polymorphism",
+        "abstract classes and methods",
+        "Interface",
+        "implementation of interface",
+        "static and non-static members"
+      ],
+      "raw_text": "inheritance, overriding, run time polymorphism, abstract classes and methods, Interface, implementation of interface, static and non-static members."
+    },
+    {
+      "unit_number": 4,
+      "title": "Exceptions: Types of exception, use of try-catch block, handling multiple exceptions, using finally",
+      "hours": null,
+      "topics": [
+        "throw and throws clause, user-defined exceptions",
+        "Introduction to streams, byte streams, character streams, file handling in Java"
+      ],
+      "raw_text": "throw and throws clause, user-defined exceptions. Introduction to streams, byte streams, character streams, file handling in Java."
+    },
+    {
+      "unit_number": 5,
+      "title": "Generics: type-safety, generic class with two type parameters, bounded generics, wildcard, and",
+      "hours": null,
+      "topics": [
+        "generic method",
+        "Collection classes: ArrayList",
+        "TreeSet",
+        "HashMap",
+        "Iterator",
+        "ListIterator",
+        "Collections class",
+        "Comparator",
+        "Comparable"
+      ],
+      "raw_text": "generic method. Collection classes: ArrayList, TreeSet, HashMap, Iterator, ListIterator, Collections class, Comparator, Comparable."
+    }
+  ],
+  "scheme_year": 2030,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

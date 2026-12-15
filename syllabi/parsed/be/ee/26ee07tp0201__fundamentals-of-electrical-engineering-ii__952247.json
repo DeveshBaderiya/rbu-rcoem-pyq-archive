@@ -1,0 +1,96 @@
+{
+  "course_slug": "fundamentals-of-electrical-engineering-ii",
+  "course_code": "26EE07TP0201",
+  "course_name": "Fundamentals of Electrical Engineering-II",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-B.Tech-Electrical-Engineering-Specialization-AI-and-Applications-2026-27-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "DC Machines",
+      "hours": 10,
+      "topics": [
+        "Basic principle & operation of DC generators and DC motors (separately excited, shunt and series)",
+        "Induced EMF equation",
+        "Back emf and it\u2019s significance",
+        "Torque and power",
+        "Characteristics of DC motors",
+        "speed control of DC motors",
+        "Losses & Efficiency",
+        "Three point starter",
+        "Application of DC motor"
+      ],
+      "raw_text": "Basic principle & operation of DC generators and DC motors (separately excited, shunt and series), Induced EMF equation, Back emf and it\u2019s significance, Torque and power, Characteristics of DC motors, speed control of DC motors, Losses & Efficiency, Three point starter, Application of DC motor."
+    },
+    {
+      "unit_number": 2,
+      "title": "Single Phase Transformer",
+      "hours": 10,
+      "topics": [
+        "Basic principle",
+        "types of single-phase transformer",
+        "Ideal and practical transformer",
+        "Operation under no load and load condition",
+        "equivalent circuit and parameters",
+        "open circuit and short circuit test",
+        "direct loading test",
+        "voltage regulation",
+        "losses and efficiency"
+      ],
+      "raw_text": "Basic principle, types of single-phase transformer, Ideal and practical transformer, Operation under no load and load condition, equivalent circuit and parameters, open circuit and short circuit test, direct loading test, voltage regulation, losses and efficiency."
+    },
+    {
+      "unit_number": 3,
+      "title": "Three phase Induction Motor",
+      "hours": 6,
+      "topics": [
+        "Three phase induction motor: Construction",
+        "working principle",
+        "rotating magnetic field",
+        "types",
+        "synchronous speed",
+        "slip",
+        "torque equation and torque-speed characteristics",
+        "applications"
+      ],
+      "raw_text": "Three phase induction motor: Construction, working principle, , rotating magnetic field, types, synchronous speed, slip, torque equation and torque-speed characteristics, applications."
+    },
+    {
+      "unit_number": 4,
+      "title": "Single phase Induction Motor",
+      "hours": 3,
+      "topics": [
+        "Single phase Induction motors: Construction",
+        "double revolving magnetic field",
+        "working principle",
+        "types of single-phase induction motors and",
+        "applications"
+      ],
+      "raw_text": "Single phase Induction motors: Construction, double revolving magnetic field, working principle, types of single-phase induction motors and, applications. Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech Electrical Engineering Specialization Artificial Intelligence and Applications"
+    },
+    {
+      "unit_number": 5,
+      "title": "Illumination",
+      "hours": 7,
+      "topics": [
+        "Basic requirement of lighting scheme",
+        "important terms related with illumination: Lux",
+        "Lumens",
+        "solid angle",
+        "Illuminance",
+        "Laws of illumination",
+        "LED driver circuits and types",
+        "Design of LED driver circuits",
+        "Types of lamps",
+        "Introduction to Domestic wiring"
+      ],
+      "raw_text": "Basic requirement of lighting scheme, important terms related with illumination: Lux, Lumens, solid angle, Illuminance, Laws of illumination, LED driver circuits and types, Design of LED driver circuits, Types of lamps. Introduction to Domestic wiring."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260723,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

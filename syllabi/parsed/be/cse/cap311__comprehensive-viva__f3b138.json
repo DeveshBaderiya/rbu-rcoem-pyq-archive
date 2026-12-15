@@ -1,0 +1,25 @@
+{
+  "course_slug": "comprehensive-viva",
+  "course_code": "CAP311",
+  "course_name": "Comprehensive Viva",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "The Comprehensive Viva will cover the contents from the courses",
+      "hours": null,
+      "topics": [
+        "The Comprehensive Viva will cover the contents from the courses",
+        "both the theory and the lab practice which the student learnt during third thru sixth semester of the undergraduate programme"
+      ],
+      "raw_text": "The Comprehensive Viva will cover the contents from the courses, both the theory and the lab practice which the student learnt during third thru sixth semester of the undergraduate programme."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250107,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

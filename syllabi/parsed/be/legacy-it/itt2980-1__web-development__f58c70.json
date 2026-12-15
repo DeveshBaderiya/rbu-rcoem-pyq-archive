@@ -1,0 +1,86 @@
+{
+  "course_slug": "web-development",
+  "course_code": "ITT2980-1",
+  "course_name": "Web Development",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction, Network hardware, LAN, MAN, WAN, Network topologies: Bus, Star and Ring. Basictools of",
+      "hours": null,
+      "topics": [
+        "Internet access: Email",
+        "FTP",
+        "WWW etc",
+        "Internet Protocol- HTTP",
+        "SNMP",
+        "Emailprotocols\u2013SMTP",
+        "POP3",
+        "IMAP",
+        "MIME HTML Programming: Tags",
+        "Special Characters",
+        "Heading",
+        "Paragraph",
+        "creation of List"
+      ],
+      "raw_text": "Internet access: Email, FTP, WWW etc, Internet Protocol- HTTP, FTP, SNMP, Emailprotocols\u2013SMTP, POP3, IMAP, MIME HTML Programming: Tags, Special Characters, Heading, Paragraph, creation of List."
+    },
+    {
+      "unit_number": 2,
+      "title": "Tables in HTML: Creation of tables, Including Images in Web Pages: Image Tag, Image mapping, Frames in",
+      "hours": null,
+      "topics": [
+        "HTML, creation of Forms, Introduction to Cascading style sheet (CSS)"
+      ],
+      "raw_text": "HTML, creation of Forms, Introduction to Cascading style sheet (CSS)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introducing PHP and MySQL: History, Features, and Architecture. Learning PHP: Using variables",
+      "hours": null,
+      "topics": [
+        "Statements, and Operators",
+        "Using conditional statements"
+      ],
+      "raw_text": "Statements, and Operators. Using conditional statements."
+    },
+    {
+      "unit_number": 4,
+      "title": "Understanding and using different loops- for, while, do while. Understanding and using Arrays: Using Arrays",
+      "hours": null,
+      "topics": [
+        "to Group Related Values"
+      ],
+      "raw_text": "to Group Related Values."
+    },
+    {
+      "unit_number": 5,
+      "title": "User defined function: Defining and Invoking Functions, Using arguments and return values, Defining global",
+      "hours": null,
+      "topics": [
+        "and local variables, and Importing function definitions",
+        "String and regular expression: Determining length",
+        "Comparing strings Manipulating string case",
+        "Padding and striping a string",
+        "Counting characters and words"
+      ],
+      "raw_text": "and local variables, and Importing function definitions. String and regular expression: Determining length, Comparing strings Manipulating string case, Padding and striping a string. Counting characters and words."
+    },
+    {
+      "unit_number": 6,
+      "title": "Using Files, Sessions, cookies: Reading and Writing Files, Managing sessions and Using session variables",
+      "hours": null,
+      "topics": [
+        "Storing data in Cookies"
+      ],
+      "raw_text": "Storing data in Cookies"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

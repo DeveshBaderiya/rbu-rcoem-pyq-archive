@@ -1,0 +1,86 @@
+{
+  "course_slug": "robotic-process-automation",
+  "course_code": "24ES04TH0601",
+  "course_name": "Robotic Process Automation",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Robotic Process Automation (RPA) Foundation",
+      "hours": null,
+      "topics": [
+        "Overview of RPA",
+        "Development of RPA",
+        "Evolution of RPA",
+        "Differentiating RPA from Automation",
+        "Assisted and unassisted automation",
+        "Defining Robotic Process Automation & its benefits",
+        "comparison to other automation technology"
+      ],
+      "raw_text": "8Hrs. Overview of RPA, Development of RPA, Evolution of RPA, Differentiating RPA from Automation, Assisted and unassisted automation, Defining Robotic Process Automation & its benefits, comparison to other automation technology."
+    },
+    {
+      "unit_number": 2,
+      "title": "RPA Skills",
+      "hours": null,
+      "topics": [
+        "SEMESTER - VI Teaching and Evaluation Scheme Session: 2024-25 88 of 151 On premise Vs. the cloud",
+        "Web Technology",
+        "Programming Languages and low code",
+        "OCR",
+        "APIs",
+        "Cognitive automation",
+        "flowchart"
+      ],
+      "raw_text": "SEMESTER - VI Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 88 of 151 On premise Vs. the cloud, Web Technology, Programming Languages and low code, OCR, APIs, Cognitive automation, flowchart."
+    },
+    {
+      "unit_number": 3,
+      "title": "Process Methodologies",
+      "hours": null,
+      "topics": [
+        "Lean, Six Sigma, Applying lean and Six Sigma to RPA"
+      ],
+      "raw_text": "8Hrs. Lean, Six Sigma, Applying lean and Six Sigma to RPA."
+    },
+    {
+      "unit_number": 4,
+      "title": "Planning and BOT Development",
+      "hours": null,
+      "topics": [
+        "How Robotic Process Automation works",
+        "RPA development methodology and key considerations",
+        "Robotic Process Automation Tools",
+        "Sequence flowchart and control flow",
+        "various types of loops and decision making",
+        "Introduction to UiPath platform and its components",
+        "Types of Templates",
+        "User Interface Domains in Activities Workflow",
+        "Files in UiPath"
+      ],
+      "raw_text": "8Hrs. How Robotic Process Automation works, RPA development methodology and key considerations, Robotic Process Automation Tools. Sequence flowchart and control flow, various types of loops and decision making, Introduction to UiPath platform and its components, Types of Templates, User Interface Domains in Activities Workflow, Files in UiPath."
+    },
+    {
+      "unit_number": 5,
+      "title": "8Hrs",
+      "hours": null,
+      "topics": [
+        "Automate login to your (web)Email account Recording mouse and keyboard actions to perform an operation Scraping data from website and writing to CSV/Excel Programming",
+        "Debugging and Logging Deployment and Monitoring",
+        "Data Preparation",
+        "RPA Vendors",
+        "Blue Prism",
+        "UiPath platform etc",
+        "Open Source RPA, Future of RPA"
+      ],
+      "raw_text": "Automate login to your (web)Email account Recording mouse and keyboard actions to perform an operation Scraping data from website and writing to CSV/Excel Programming, Debugging and Logging Deployment and Monitoring, Data Preparation, RPA Vendors, Blue Prism, UiPath platform etc. Open Source RPA, Future of RPA."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

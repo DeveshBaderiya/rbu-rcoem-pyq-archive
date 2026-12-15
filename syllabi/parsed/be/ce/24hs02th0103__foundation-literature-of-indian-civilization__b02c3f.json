@@ -1,0 +1,41 @@
+{
+  "course_slug": "foundation-literature-of-indian-civilization",
+  "course_code": "24HS02TH0103",
+  "course_name": "Foundation Literature of Indian Civilization",
+  "source_file": "RBU-Civil-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "1. Unit 1",
+      "hours": null,
+      "topics": [
+        "Unit 1: Overview of Indian Knowledge System: Importance ofancientknowledge,definingIKS,IKSclassificationframework,HistoricityofIK S,SomeuniqueaspectsofIKS. 2",
+        "Unit2:TheVediccorpus:IntroductionofVedas,fourVedas,divisionsoffour Vedas,sixVedangas,DistinctfeaturesofVediclife. 3",
+        "Unit 3: Indian Philosophical systems: Development and unique features,Vedic schools of philosophy",
+        "Samkhya and Yoga School of philosophy"
+      ],
+      "raw_text": "1. Unit 1: Overview of Indian Knowledge System: Importance ofancientknowledge,definingIKS,IKSclassificationframework,HistoricityofIK S,SomeuniqueaspectsofIKS. 2. Unit2:TheVediccorpus:IntroductionofVedas,fourVedas,divisionsoffour Vedas,sixVedangas,DistinctfeaturesofVediclife. 3. Unit 3: Indian Philosophical systems: Development and unique features,Vedic schools of philosophy, Samkhya and Yoga School of philosophy,"
+    },
+    {
+      "unit_number": 2,
+      "title": "NayayandVaisesika",
+      "hours": null,
+      "topics": [
+        "philosophy",
+        "Purva- mimamsaandVedantaschools ofPhilosophy,Non- vedicphilosophies:Jainism,Buddhism,andotherapproaches 4",
+        "Unit4:Indianwisdomthroughages:Panchtantras,Purans:contentsandissuesof interests",
+        "Itihasa: uniqueness of the two epics (Ramayan and Mahabharata),Key issues and messages from Ramayana",
+        "Mahabharata \u2013 a source of worldlywisdom",
+        "Indian ancient Sanskrit literature: Kalidas, Vishakadutta, Bhavbhuti,Shudraka*"
+      ],
+      "raw_text": "philosophy, Purva- mimamsaandVedantaschools ofPhilosophy,Non- vedicphilosophies:Jainism,Buddhism,andotherapproaches 4. Unit4:Indianwisdomthroughages:Panchtantras,Purans:contentsandissuesof interests, Itihasa: uniqueness of the two epics (Ramayan and Mahabharata),Key issues and messages from Ramayana, Mahabharata \u2013 a source of worldlywisdom; Indian ancient Sanskrit literature: Kalidas, Vishakadutta, Bhavbhuti,Shudraka*"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

@@ -1,0 +1,33 @@
+{
+  "course_slug": "communication-skills",
+  "course_code": "26HS02PR1175",
+  "course_name": "Communication Skills",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "4. Formal Presentations",
+      "hours": null,
+      "topics": [
+        "List of Practical (2 hours each for each batch) 1",
+        "Speaking Skills 2",
+        "Listening Skills 3",
+        "Correspondence for Employment 4",
+        "Formal Presentations: Orientation 5",
+        "Formal Presentations: Practice Session 6",
+        "Group Discussion- Orientation 7",
+        "Group Discussion- Practice Session 8",
+        "Personal Interview: Orientation 9",
+        "Personal Interviews: Practice Session"
+      ],
+      "raw_text": "List of Practical (2 hours each for each batch) 1. Speaking Skills 2. Listening Skills 3. Correspondence for Employment 4. Formal Presentations: Orientation 5. Formal Presentations: Practice Session 6. Group Discussion- Orientation 7. Group Discussion- Practice Session 8. Personal Interview: Orientation 9. Personal Interviews: Practice Session"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

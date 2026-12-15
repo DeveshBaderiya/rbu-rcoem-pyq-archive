@@ -1,0 +1,95 @@
+{
+  "course_slug": "microcontroller-and-interfacing",
+  "course_code": "26ES03TP0303",
+  "course_name": "Microcontroller and Interfacing",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals",
+      "hours": null,
+      "topics": [
+        "of Microprocessors and Microcontrollers (8086 & 8051) 08 Hrs",
+        "Introduction to embedded systems and their role in robotics and automation",
+        "comparison of microprocessors and microcontrollers",
+        "architecture of 8086 microprocessor\u2014register organization",
+        "addressing modes",
+        "instruction set overview",
+        "architecture of 8051 microcontroller\u2014memory organization, I/O ports, timers, interrupts",
+        "comparison and suitability for control-oriented applications"
+      ],
+      "raw_text": "of Microprocessors and Microcontrollers (8086 & 8051) 08 Hrs. Introduction to embedded systems and their role in robotics and automation; comparison of microprocessors and microcontrollers; architecture of 8086 microprocessor\u2014register organization, addressing modes, instruction set overview; architecture of 8051 microcontroller\u2014memory organization, I/O ports, timers, interrupts; comparison and suitability for control-oriented applications."
+    },
+    {
+      "unit_number": 2,
+      "title": "ARM Cortex Architecture and Programming",
+      "hours": null,
+      "topics": [
+        "Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27 Limitations of traditional controllers and need for 32-bit systems",
+        "architecture of ARM Cortex-M series core registers, Embedded C programming",
+        "register-level configuration",
+        "timers, interrupts, and PWM generation"
+      ],
+      "raw_text": "08 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 Limitations of traditional controllers and need for 32-bit systems; architecture of ARM Cortex-M series core registers, Embedded C programming; register-level configuration; timers, interrupts, and PWM generation."
+    },
+    {
+      "unit_number": 3,
+      "title": "GPIO Interfacing and Communication",
+      "hours": null,
+      "topics": [
+        "Protocols 08 Hrs",
+        "GPIO interfacing concepts\u2014pin configuration",
+        "input/output modes",
+        "pull-up/pull-down resistors",
+        "interfacing of LEDs, switches, and digital devices",
+        "serial communication fundamentals",
+        "communication protocol interfacing (data formats, timing, configuration)",
+        "interfacing sensors and peripherals using these protocols"
+      ],
+      "raw_text": "Protocols 08 Hrs. GPIO interfacing concepts\u2014pin configuration, input/output modes, pull-up/pull-down resistors; interfacing of LEDs, switches, and digital devices; serial communication fundamentals; communication protocol interfacing (data formats, timing, configuration); interfacing sensors and peripherals using these protocols"
+    },
+    {
+      "unit_number": 4,
+      "title": "Wireless Communication and Sensor\u2013Actuator",
+      "hours": null,
+      "topics": [
+        "Interfacing 07 Hrs",
+        "Wireless communication fundamentals",
+        "interfacing of wireless protocols (Bluetooth, Wi-Fi, and Zigbee in embedded systems",
+        "integration with microcontrollers using UART/SPI",
+        "sensor interfacing (ultrasonic, IR, temperature, IMU)",
+        "actuator interfacing (DC motors, servo, stepper motors)",
+        "motor drivers",
+        "PWM-based control"
+      ],
+      "raw_text": "Interfacing 07 Hrs. Wireless communication fundamentals; interfacing of wireless protocols (Bluetooth, Wi-Fi, and Zigbee in embedded systems; integration with microcontrollers using UART/SPI); sensor interfacing (ultrasonic, IR, temperature, IMU); actuator interfacing (DC motors, servo, stepper motors); motor drivers; PWM-based control."
+    },
+    {
+      "unit_number": 5,
+      "title": "Real-Time Embedded Systems and AI-Based Robotics",
+      "hours": null,
+      "topics": [
+        "Applications 07 Hrs",
+        "Introduction to real-time systems",
+        "task scheduling and synchronization",
+        "RTOS fundamentals using FreeRTOS",
+        "embedded system design methodology",
+        "IoT-based robotic systems",
+        "edge AI concepts",
+        "deployment using TensorFlow Lite",
+        "applications such as autonomous robots",
+        "smart automation",
+        "and remote-controlled robotic systems"
+      ],
+      "raw_text": "Applications 07 Hrs. Introduction to real-time systems; task scheduling and synchronization; RTOS fundamentals using FreeRTOS; embedded system design methodology; IoT-based robotic systems; edge AI concepts; deployment using TensorFlow Lite; applications such as autonomous robots, smart automation, and remote-controlled robotic systems"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

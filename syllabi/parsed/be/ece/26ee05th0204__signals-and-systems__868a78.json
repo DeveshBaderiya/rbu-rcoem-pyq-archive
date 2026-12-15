@@ -1,0 +1,86 @@
+{
+  "course_slug": "signals-and-systems",
+  "course_code": "26EE05TH0204",
+  "course_name": "Signals and Systems",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Signals and systems as seen in everyday life, in various branches of engineering and science, Types of",
+      "hours": null,
+      "topics": [
+        "Signals",
+        "Types of Systems",
+        "System properties: linearity \u2013additivity and homogeneity",
+        "Time-invariance",
+        "causality",
+        "stability",
+        "Operations on Signals \u2013 Time Shifting",
+        "Time Scaling and Time Inversion",
+        "Elementary Signals"
+      ],
+      "raw_text": "Signals, Types of Systems, System properties: linearity \u2013additivity and homogeneity, Time-invariance, causality, stability, Operations on Signals \u2013 Time Shifting, Time Scaling and Time Inversion, Elementary Signals."
+    },
+    {
+      "unit_number": 2,
+      "title": "Linear Time \u2013 Invariant (LTI) systems, Representation of discrete time signals using shifted and",
+      "hours": null,
+      "topics": [
+        "weighted impulses",
+        "impulse response analysis \u2013 The Convolution",
+        "input- output behavior with aperiodic & periodic convergent inputs",
+        "Characterization of causality and stability of linear time-invariant systems based on impulse response analysis"
+      ],
+      "raw_text": "weighted impulses, impulse response analysis \u2013 The Convolution, input- output behavior with aperiodic & periodic convergent inputs, Characterization of causality and stability of linear time-invariant systems based on impulse response analysis."
+    },
+    {
+      "unit_number": 3,
+      "title": "Analysis of Continuous Time Systems: Laplace domain analysis, region of convergence, poles and zeros",
+      "hours": null,
+      "topics": [
+        "of system",
+        "Properties of Laplace Transform",
+        "Properties of Region of Convergence",
+        "Inverse Laplace Transform",
+        "Transfer Function",
+        "Impulse and Step Response",
+        "Stability and Causality of the Continuous Time LTI system based on region of convergence in S-plane"
+      ],
+      "raw_text": "of system, Properties of Laplace Transform, Properties of Region of Convergence, Inverse Laplace Transform, Transfer Function, Impulse and Step Response, Stability and Causality of the Continuous Time LTI system based on region of convergence in S-plane."
+    },
+    {
+      "unit_number": 4,
+      "title": "Analysis of Discrete Time Systems: z-domain analysis, The z-Transform for discrete time signals and",
+      "hours": null,
+      "topics": [
+        "systems",
+        "region of convergence",
+        "Properties of z-transform",
+        "Properties of Region of Convergence",
+        "Inverse z-transform",
+        "Transfer Function",
+        "Impulse and Step Response",
+        "Stability and Causality of the Discrete Time LTI systems based on region of convergence in z-plane. 53"
+      ],
+      "raw_text": "systems, region of convergence, Properties of z-transform, Properties of Region of Convergence, Inverse z-transform, Transfer Function, Impulse and Step Response, Stability and Causality of the Discrete Time LTI systems based on region of convergence in z-plane. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 53"
+    },
+    {
+      "unit_number": 5,
+      "title": "Representation of Continuous Time systems using Differential Equations, solution to Linear constant",
+      "hours": null,
+      "topics": [
+        "coefficient differential equations using Laplace Transform",
+        "Representation of Discrete Time systems using Difference Equations",
+        "solution to Linear constant coefficient Difference equations using z- transform"
+      ],
+      "raw_text": "coefficient differential equations using Laplace Transform, Representation of Discrete Time systems using Difference Equations, solution to Linear constant coefficient Difference equations using z- transform."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

@@ -1,0 +1,58 @@
+{
+  "course_slug": "artificial-intelligence",
+  "course_code": "24ES03TH0201",
+  "course_name": "Artificial Intelligence",
+  "source_file": "RAI-2024-25_scheme-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "History and Foundations of AI, Rational Intelligent Agents, Agents and Environments, Nature",
+      "hours": null,
+      "topics": [
+        "of Environments, Structure of Agents"
+      ],
+      "raw_text": "of Environments, Structure of Agents."
+    },
+    {
+      "unit_number": 2,
+      "title": "Problem Solving by Search: Uninformed and Informed Search Strategies, Heuristic Functions",
+      "hours": null,
+      "topics": [
+        "Adversarial Search: Games, Optimal Decisions in Games, Alpha-Beta Pruning"
+      ],
+      "raw_text": "Adversarial Search: Games, Optimal Decisions in Games, Alpha-Beta Pruning"
+    },
+    {
+      "unit_number": 3,
+      "title": "Constraint Satisfaction Problems, Inference in CSPs, Backtracking Search; Knowledge-Based",
+      "hours": null,
+      "topics": [
+        "Agents",
+        "Propositional and First-Order Logic",
+        "Resolution Theorem Proving",
+        "Unification Forward and Backward Chaining"
+      ],
+      "raw_text": "Agents, Propositional and First-Order Logic, Resolution Theorem Proving, Unification Forward and Backward Chaining"
+    },
+    {
+      "unit_number": 4,
+      "title": "Classical Planning: Algorithms for Planning, Planning Graphs, Hierarchical Planning",
+      "hours": null,
+      "topics": [
+        "Planning and Acting in Nondeterministic Domain, Multi-Agent Planning",
+        "Knowledge Representation: Ontological Engineering",
+        "Categories and Objects",
+        "Events",
+        "Reasoning with Default Information"
+      ],
+      "raw_text": "Planning and Acting in Nondeterministic Domain, Multi-Agent Planning; Knowledge Representation: Ontological Engineering, Categories and Objects, Events, Reasoning with Default Information."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

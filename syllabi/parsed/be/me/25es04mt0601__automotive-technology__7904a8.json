@@ -1,0 +1,121 @@
+{
+  "course_slug": "automotive-technology",
+  "course_code": "25ES04MT0601",
+  "course_name": "Automotive Technology",
+  "source_file": "Mech-Engg_MDM-Honor-Minor-Scheme-Syllabus-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Industrial robotics",
+      "hours": null,
+      "topics": [
+        "History and evolution of robotics",
+        "laws of robotics",
+        "robots",
+        "robot subsystems",
+        "robot configurations",
+        "classification of robots",
+        "Typical applications- welding",
+        "assembly",
+        "painting",
+        "automated material transfer",
+        "machining",
+        "human-robot cooperation for handling tasks",
+        "Introduction to parallel manipulators",
+        "structure classification of parallel manipulators",
+        "applications"
+      ],
+      "raw_text": "History and evolution of robotics, laws of robotics, robots, robot subsystems, robot configurations, classification of robots, Typical applications- welding, assembly, painting, automated material transfer, machining, human-robot cooperation for handling tasks. Introduction to parallel manipulators, structure classification of parallel manipulators, applications."
+    },
+    {
+      "unit_number": 2,
+      "title": "Underwater, Aerial and Space Robotics",
+      "hours": null,
+      "topics": [
+        "Introduction to underwater robotics",
+        "historical background",
+        "sensor systems",
+        "actuating systems",
+        "applications",
+        "Introduction to aerial robotics",
+        "unmanned aerial vehicles",
+        "quadrotors",
+        "components of autonomous flight",
+        "applications and challenges of aerial robotics",
+        "Introduction to space robotics",
+        "orbital robotics systems",
+        "surface robotic systems",
+        "applications and examples"
+      ],
+      "raw_text": "Introduction to underwater robotics, historical background, sensor systems, actuating systems, applications. Introduction to aerial robotics, historical background, unmanned aerial vehicles, quadrotors, components of autonomous flight, applications and challenges of aerial robotics. Introduction to space robotics, historical background, orbital robotics systems, surface robotic systems, applications and examples."
+    },
+    {
+      "unit_number": 3,
+      "title": "Agriculture, Construction and Mining Robotics",
+      "hours": null,
+      "topics": [
+        "Introduction to agricultural robotics",
+        "overview of the agricultural robots",
+        "typical applications",
+        "challenges of the field",
+        "Introduction to robotics in construction",
+        "system overview",
+        "basic types of construction robots",
+        "economic aspects",
+        "applications",
+        "Introduction to robotics in mining",
+        "historical background",
+        "applications in mining process"
+      ],
+      "raw_text": "Introduction to agricultural robotics, overview of the agricultural robots, typical applications, challenges of the field. Introduction to robotics in construction, system overview, basic types of construction robots, economic aspects, applications. Introduction to robotics in mining, historical background, applications in mining process."
+    },
+    {
+      "unit_number": 4,
+      "title": "Domestic and Medical Robotics",
+      "hours": null,
+      "topics": [
+        "Introduction to home automation",
+        "domestic robotics",
+        "cleaning robots",
+        "lawn moving robots",
+        "challenges and applications",
+        "Introduction to medical robotics",
+        "historical background",
+        "surgical robots",
+        "rehabilitation robots",
+        "exoskeletons",
+        "issues related to safety and ethics",
+        "applications and challenges in medical robotics. 14 of 45"
+      ],
+      "raw_text": "Introduction to home automation, domestic robotics, cleaning robots, lawn moving robots, challenges and applications. Introduction to medical robotics, historical background, surgical robots, rehabilitation robots, exoskeletons, issues related to safety and ethics, applications and challenges in medical robotics. 14 of 45"
+    },
+    {
+      "unit_number": 5,
+      "title": "Humanoids and Intelligent Vehicles",
+      "hours": null,
+      "topics": [
+        "Introduction to humanoids",
+        "historical background",
+        "locomotion and manipulation of humanoids",
+        "whole body activities",
+        "teaching methodologies",
+        "applications",
+        "Concept of intelligence",
+        "need and necessity of intelligent vehicles",
+        "driver assistance systems",
+        "driver monitoring systems",
+        "road scene interpretation",
+        "automated vehicles",
+        "applications and challenges"
+      ],
+      "raw_text": "Introduction to humanoids, historical background, locomotion and manipulation of humanoids, whole body activities, teaching methodologies, applications. Concept of intelligence, need and necessity of intelligent vehicles, driver assistance systems, driver monitoring systems, road scene interpretation, automated vehicles, applications and challenges."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250703,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,77 @@
+{
+  "course_slug": "warfare-system-03-00-02",
+  "course_code": "25ES03TH0407",
+  "course_name": "Warfare System 03-00-02",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "FUNDAMENTALS OF MODERN WARFARE",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2025-26 145 of 148 Evolution of warfare doctrines",
+        "overview of principles of war",
+        "basic concept of conventional and unconventional warfare",
+        "levels of warfare: strategic",
+        "operational and tactical"
+      ],
+      "raw_text": "06 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 145 of 148 Evolution of warfare doctrines, overview of principles of war, basic concept of conventional and unconventional warfare, levels of warfare: strategic, operational and tactical."
+    },
+    {
+      "unit_number": 2,
+      "title": "COMMAND, CONTROL, COMMUNICATION AND INTELLIGENCE (C3I) SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Concept and components of C3I systems",
+        "role of communication systems in warfare",
+        "basic concept of intelligence",
+        "surveillance and reconnaissance (ISR)",
+        "overview of decision-making processes in military command structures"
+      ],
+      "raw_text": "08 Hrs. Concept and components of C3I systems, role of communication systems in warfare, basic concept of intelligence, surveillance and reconnaissance (ISR), overview of decision-making processes in military command structures."
+    },
+    {
+      "unit_number": 3,
+      "title": "NETWORK-CENTRIC AND INFORMATION WARFARE",
+      "hours": null,
+      "topics": [
+        "Concept of network-centric warfare",
+        "basic concept and components of information warfare",
+        "role of data and connectivity in modern military operations",
+        "overview of psychological operations"
+      ],
+      "raw_text": "08 Hrs. Concept of network-centric warfare, basic concept and components of information warfare, role of data and connectivity in modern military operations, overview of psychological operations."
+    },
+    {
+      "unit_number": 4,
+      "title": "ELECTRONIC WARFARE SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Basic concept of electronic warfare: electronic attack",
+        "electronic protection and electronic support",
+        "basic concept of radar and communication jamming",
+        "role of electronic warfare in modern combat scenarios"
+      ],
+      "raw_text": "09 Hrs. Basic concept of electronic warfare: electronic attack, electronic protection and electronic support, basic concept of radar and communication jamming, role of electronic warfare in modern combat scenarios."
+    },
+    {
+      "unit_number": 5,
+      "title": "CYBER WARFARE AND EMERGING TECHNOLOGIES",
+      "hours": null,
+      "topics": [
+        "Basic concept of cyber warfare and its role in national security",
+        "overview of artificial intelligence applications in warfare systems",
+        "basic concept of autonomous systems in warfare",
+        "ethical and policy considerations in modern warfare technology"
+      ],
+      "raw_text": "08 Hrs. Basic concept of cyber warfare and its role in national security, overview of artificial intelligence applications in warfare systems, basic concept of autonomous systems in warfare, ethical and policy considerations in modern warfare technology."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

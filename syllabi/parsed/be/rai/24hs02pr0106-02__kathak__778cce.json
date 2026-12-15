@@ -1,0 +1,46 @@
+{
+  "course_slug": "kathak",
+  "course_code": "24HS02PR0106-02",
+  "course_name": "Kathak",
+  "source_file": "RAI-2024-25_scheme-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical -1",
+      "hours": null,
+      "topics": [
+        "Practical -1: Orientation in Kathak",
+        "Correct posture of kathak",
+        "Basic Movements and exercise Stepping,Chakkarof 5counts (Bhramari)",
+        "Practical-2:practicesessionsofpractical1 Practical-3:Hastaks",
+        "HastaksandSteppings,RecitingasamyuktaMudrashloka,Hastakandsteppings Practical-4:practicesessionsofpractical3 Practical -5: Todas and Asamyukta hasta mudra shlok",
+        "Vandana of Shlok",
+        "2 Todas and Vandana",
+        "GhanteKiTihai",
+        "Practical-6:practicesessionsofpractical5 Practical -7:2 1ChakkardarToda and GinntiKiTihai",
+        "2Todasand 1ChakkardarToda",
+        "practicesessions Practical-8:Finalperformances"
+      ],
+      "raw_text": "Practical -1: Orientation in Kathak. Correct posture of kathak, Basic Movements and exercise Stepping,Chakkarof 5counts (Bhramari), Practical-2:practicesessionsofpractical1 Practical-3:Hastaks, HastaksandSteppings,RecitingasamyuktaMudrashloka,Hastakandsteppings Practical-4:practicesessionsofpractical3 Practical -5: Todas and Asamyukta hasta mudra shlok, Vandana of Shlok, 2 Todas and Vandana, GhanteKiTihai, Practical-6:practicesessionsofpractical5 Practical -7:2 1ChakkardarToda and GinntiKiTihai, 2Todasand 1ChakkardarToda, practicesessions Practical-8:Finalperformances."
+    },
+    {
+      "unit_number": 2,
+      "title": "Recommendedreading",
+      "hours": null,
+      "topics": [
+        "Kathak Volume1 A \"Theoretical & Practical Guide\" (Kathak Dance Book)",
+        "MaramiMedhi&DebasishTalukdar,2022",
+        "AnshikaPublication (13 September 2022) 47 RBU",
+        "Nagpur ("
+      ],
+      "raw_text": "1. Kathak Volume1 A \"Theoretical & Practical Guide\" (Kathak Dance Book), MaramiMedhi&DebasishTalukdar,2022, AnshikaPublication (13 September 2022) 47 RBU, Nagpur ("
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

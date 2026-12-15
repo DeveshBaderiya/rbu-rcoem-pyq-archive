@@ -1,0 +1,27 @@
+{
+  "course_slug": "project-based-learning",
+  "course_code": "24CS18PR0304",
+  "course_name": "Project based Learning",
+  "source_file": "BCA-2024-2028.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Developing a software in a given technology and achieving the expected",
+      "hours": null,
+      "topics": [
+        "Developing a software in a given technology and achieving the expected results by using the Object oriented principles and other standard practices",
+        "Writing test cases and validating the programming of the project for its correctness",
+        "Understanding version control systems and their usages",
+        "Knowing the techniques that normally practiced in the software industry"
+      ],
+      "raw_text": "\uf0b7 Developing a software in a given technology and achieving the expected results by using the Object oriented principles and other standard practices. \uf0b7 Writing test cases and validating the programming of the project for its correctness. \uf0b7 Understanding version control systems and their usages. \uf0b7 Knowing the techniques that normally practiced in the software industry."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

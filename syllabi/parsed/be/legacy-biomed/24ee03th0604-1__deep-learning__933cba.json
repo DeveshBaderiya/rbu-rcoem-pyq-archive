@@ -1,0 +1,96 @@
+{
+  "course_slug": "deep-learning",
+  "course_code": "24EE03TH0604-1",
+  "course_name": "Deep Learning",
+  "source_file": "RBU_Biomedical_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Deep Learning: Limitations of traditional machine lear",
+      "hours": 7,
+      "topics": [
+        "Introduction to Deep Learning: Limitations of traditional machine learning in biomedical applications",
+        "Deep learning pipeline",
+        "Brief review of neural networks",
+        "Activation functions",
+        "Loss functions (cross-entropy, Dice loss)",
+        "Optimization techniques (Adam)",
+        "Regularization methods (Dropout, Batch Normalization)"
+      ],
+      "raw_text": "Introduction to Deep Learning: Limitations of traditional machine learning in biomedical applications, Deep learning pipeline, Brief review of neural networks, Activation functions, Loss functions (cross-entropy, Dice loss), Optimization techniques (Adam), Regularization methods (Dropout, Batch Normalization)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Convolutional Neural Networks for Medical Imaging: CNN architecture an",
+      "hours": 7,
+      "topics": [
+        "Convolutional Neural Networks for Medical Imaging: CNN architecture and working",
+        "Image preprocessing techniques",
+        "Medical imaging modalities (MRI, CT, X-ray)",
+        "Transfer learning",
+        "Image classification",
+        "Introduction to segmentation (U-Net)",
+        "Applications in tumor detection"
+      ],
+      "raw_text": "Convolutional Neural Networks for Medical Imaging: CNN architecture and working, Image preprocessing techniques, Medical imaging modalities (MRI, CT, X-ray), Transfer learning, Image classification, Introduction to segmentation (U-Net), Applications in tumor detection."
+    },
+    {
+      "unit_number": 3,
+      "title": "Deep Learning for Biomedical Signals: Time-series biomedical signals (",
+      "hours": 6,
+      "topics": [
+        "Deep Learning for Biomedical Signals: Time-series biomedical signals (ECG, EEG)",
+        "Recurrent Neural Networks (RNN)",
+        "Long Short-Term Memory (LSTM)",
+        "Gated Recurrent Unit (GRU)",
+        "Sequence modeling",
+        "Applications in disease prediction and monitoring"
+      ],
+      "raw_text": "Deep Learning for Biomedical Signals: Time-series biomedical signals (ECG, EEG), Recurrent Neural Networks (RNN), Long Short-Term Memory (LSTM), Gated Recurrent Unit (GRU), Sequence modeling, Applications in disease prediction and monitoring."
+    },
+    {
+      "unit_number": 4,
+      "title": "Advanced Deep Learning Models: Autoencoders",
+      "hours": 6,
+      "topics": [
+        "Advanced Deep Learning Models: Autoencoders",
+        "Variational Autoencoders (VAE)",
+        "Introduction to Generative Adversarial Networks (GANs)",
+        "Basic idea of Transformers",
+        "Multimodal learning (integration of imaging and clinical data)"
+      ],
+      "raw_text": "Advanced Deep Learning Models: Autoencoders, Variational Autoencoders (VAE), Introduction to Generative Adversarial Networks (GANs), Basic idea of Transformers, Multimodal learning (integration of imaging and clinical data)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Model Evaluation and Interpretability: Performance metrics (Accuracy, ",
+      "hours": 5,
+      "topics": [
+        "Model Evaluation and Interpretability: Performance metrics (Accuracy, Sensitivity, Specificity, ROC-AUC, Dice coefficient)",
+        "Confusion matrix",
+        "Introduction to Explainable AI techniques (Grad-CAM, LIME)"
+      ],
+      "raw_text": "Model Evaluation and Interpretability: Performance metrics (Accuracy, Sensitivity, Specificity, ROC-AUC, Dice coefficient), Confusion matrix, Introduction to Explainable AI techniques (Grad-CAM, LIME)."
+    },
+    {
+      "unit_number": 6,
+      "title": "Deployment and Ethical Considerations: Deployment challenges in health",
+      "hours": 5,
+      "topics": [
+        "Deployment and Ethical Considerations: Deployment challenges in healthcare systems",
+        "Data privacy and security",
+        "Ethical issues in AI-based diagnosis",
+        "Regulatory overview",
+        "Case studies in radiology and wearable health monitoring systems"
+      ],
+      "raw_text": "Deployment and Ethical Considerations: Deployment challenges in healthcare systems, Data privacy and security, Ethical issues in AI-based diagnosis, Regulatory overview, Case studies in radiology and wearable health monitoring systems."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

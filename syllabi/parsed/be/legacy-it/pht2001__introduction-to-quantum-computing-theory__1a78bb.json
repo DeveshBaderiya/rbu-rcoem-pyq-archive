@@ -1,0 +1,63 @@
+{
+  "course_slug": "introduction-to-quantum-computing-theory",
+  "course_code": "PHT2001",
+  "course_name": "Introduction to Quantum Computing (Theory)",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 5,
+      "title": "Quantum representation of systems",
+      "hours": null,
+      "topics": [
+        "Dirac notations",
+        "Stern-Gerlach experiment",
+        "transition amplitude",
+        "norm of the ket",
+        "Bloch Sphere",
+        "Observables",
+        "Spin matrices",
+        "commutator operator",
+        "expectation values",
+        "variance",
+        "standard deviation",
+        "Heisenberg\u2019s uncertainty principle in matrix mechanics",
+        "measuring",
+        "dynamics",
+        "observations"
+      ],
+      "raw_text": "Dirac notations, Stern-Gerlach experiment, transition amplitude, norm of the ket, Bloch Sphere, Observables, Spin matrices, commutator operator, expectation values, variance, standard deviation, Heisenberg\u2019s uncertainty principle in matrix mechanics, measuring, dynamics, observations."
+    },
+    {
+      "unit_number": 6,
+      "title": "Architecture and Algorithms",
+      "hours": null,
+      "topics": [
+        "Bits and Qubits",
+        "Classical Gates and their equivalent quantum representation",
+        "Reversible Gates: CNOT",
+        "Toffoli",
+        "Fredkin",
+        "gates",
+        "outline of Pauli X",
+        "Z gates",
+        "Hadamard gates",
+        "Deutsch Gate",
+        "Quantum Algorithms: Deutsch\u2019s algorithm, Grover\u2019s search algorithm",
+        "Applications of quantum computing in Cryptography",
+        "Quantum teleportation",
+        "Cybersecurity",
+        "banking",
+        "finance",
+        "advance manufacturing and artificial intelligence"
+      ],
+      "raw_text": "Bits and Qubits, Classical Gates and their equivalent quantum representation, Reversible Gates: CNOT, Toffoli, Fredkin, gates, outline of Pauli X, Y, Z gates, Hadamard gates, Deutsch Gate. Quantum Algorithms: Deutsch\u2019s algorithm, Grover\u2019s search algorithm. Applications of quantum computing in Cryptography, Quantum teleportation, Cybersecurity, banking, finance, advance manufacturing and artificial intelligence."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

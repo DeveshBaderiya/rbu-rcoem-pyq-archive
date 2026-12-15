@@ -1,0 +1,74 @@
+{
+  "course_slug": "front-end-development",
+  "course_code": "24CS01TH0407",
+  "course_name": "Front End Development",
+  "source_file": "CSE_Track_-Web-development.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to React: ReactJS Introduction, Advantages of React JS, Introduction",
+      "hours": null,
+      "topics": [
+        "to JSX",
+        "Difference between JS and JSX",
+        "Templating using JSX",
+        "Working with React",
+        "create Element",
+        "Expressions",
+        "logical operators",
+        "specifying attributes",
+        "children and Fragments"
+      ],
+      "raw_text": "to JSX, Difference between JS and JSX, Templating using JSX, Working with React, create Element, Expressions, logical operators, specifying attributes, children and Fragments."
+    },
+    {
+      "unit_number": 2,
+      "title": "React Components overview: Types of components, Controlled, Split Up",
+      "hours": null,
+      "topics": [
+        "Composable",
+        "Reusable",
+        "Component Declarations and Styling Components",
+        "Conditional Rendering",
+        "List Rendering"
+      ],
+      "raw_text": "Composable, Reusable, Component Declarations and Styling Components, Conditional Rendering, List Rendering."
+    },
+    {
+      "unit_number": 3,
+      "title": "Props and State: State and its significance, Read state and setState, Passing data",
+      "hours": null,
+      "topics": [
+        "to components using props",
+        "Validating props using prop Types",
+        "Supplying default values to props using default Props"
+      ],
+      "raw_text": "to components using props, Validating props using prop Types, Supplying default values to props using default Props."
+    },
+    {
+      "unit_number": 4,
+      "title": "Event Handling: Lifecycle Methods, Handling events in React Components",
+      "hours": null,
+      "topics": [
+        "React Forms, Controlled Components, Uncontrolled components"
+      ],
+      "raw_text": "React Forms, Controlled Components, Uncontrolled components."
+    },
+    {
+      "unit_number": 5,
+      "title": "Routing with React Router: Need of react Router, React Router Installation",
+      "hours": null,
+      "topics": [
+        "Components in React Router, Adding Navigation using Link component"
+      ],
+      "raw_text": "Components in React Router, Adding Navigation using Link component."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

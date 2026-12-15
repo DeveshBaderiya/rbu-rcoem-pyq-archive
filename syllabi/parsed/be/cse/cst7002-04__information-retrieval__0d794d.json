@@ -1,0 +1,32 @@
+{
+  "course_slug": "information-retrieval",
+  "course_code": "CST7002-04",
+  "course_name": "Information Retrieval",
+  "source_file": "B.-Tech-CSE-NEP-2023-24-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Boolean retrieval, term vocabulary and postings lists, dictionaries and tolerant retrieval, index",
+      "hours": null,
+      "topics": [
+        "construction, index compression",
+        "UNIT \u2013 II: Scoring",
+        "term weighting and the vector space model computing scores in a complete search system",
+        "UNIT \u2013 III: Evaluation in information retrieval, relevance feedback and query expansion",
+        "UNIT \u2013 IV: Probabilistic information retrieval, language models for information retrieval",
+        "UNIT \u2013 V: Text classification and Naive Bayes",
+        "Vector space classification",
+        "Support vector machines and machine learning on documents",
+        "Web search basics, Web crawling and indexes, Link analysis"
+      ],
+      "raw_text": "construction, index compression. UNIT \u2013 II: Scoring, term weighting and the vector space model computing scores in a complete search system. UNIT \u2013 III: Evaluation in information retrieval, relevance feedback and query expansion. UNIT \u2013 IV: Probabilistic information retrieval, language models for information retrieval. UNIT \u2013 V: Text classification and Naive Bayes, Vector space classification, Support vector machines and machine learning on documents. Web search basics, Web crawling and indexes, Link analysis."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

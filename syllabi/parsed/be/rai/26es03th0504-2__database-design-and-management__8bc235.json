@@ -1,0 +1,117 @@
+{
+  "course_slug": "database-design-and-management",
+  "course_code": "26ES03TH0504-2",
+  "course_name": "Database Design and Management",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "DATABASE SYSTEM FUNDAMENTALS",
+      "hours": null,
+      "topics": [
+        "Purpose and advantages of database systems",
+        "limitations of file systems",
+        "views of data",
+        "data abstraction",
+        "data models (hierarchical, network, relational, object-based)",
+        "database architecture",
+        "database languages",
+        "storage management",
+        "transaction management overview",
+        "roles of database administrator and database users",
+        "overall database system structure",
+        "and types of database systems"
+      ],
+      "raw_text": "08 Hrs. Purpose and advantages of database systems, limitations of file systems, views of data, data abstraction, data models (hierarchical, network, relational, object-based), database architecture, database languages, storage management, transaction management overview, roles of database administrator and database users, overall database system structure, and types of database systems."
+    },
+    {
+      "unit_number": 2,
+      "title": "ENTITY\u2013RELATIONSHIP (E\u2013R) MODELING",
+      "hours": null,
+      "topics": [
+        "Basic concepts of E\u2013R model",
+        "entities and attributes",
+        "relationship types",
+        "constraints and mapping cardinalities",
+        "keys",
+        "weak entity sets",
+        "extended E\u2013R features (specialization, generalization, aggregation)",
+        "design issues",
+        "E\u2013R diagrams",
+        "design of E\u2013R database schema",
+        "and reduction of E\u2013R schema to relational tables"
+      ],
+      "raw_text": "08 Hrs. Basic concepts of E\u2013R model, entities and attributes, relationship types, constraints and mapping cardinalities, keys, weak entity sets, extended E\u2013R features (specialization, generalization, aggregation), design issues, E\u2013R diagrams, design of E\u2013R database schema, and reduction of E\u2013R schema to relational tables."
+    },
+    {
+      "unit_number": 3,
+      "title": "RELATIONAL MODEL AND SQL",
+      "hours": null,
+      "topics": [
+        "Structure of relational databases",
+        "relational algebra operations",
+        "tuple and domain relational calculus",
+        "SQL overview",
+        "DDL and DML",
+        "set operations",
+        "aggregate functions",
+        "null values",
+        "nested and correlated sub- queries",
+        "derived relations",
+        "views",
+        "joins",
+        "constraints",
+        "and modification of database using SQL"
+      ],
+      "raw_text": "08 Hrs. Structure of relational databases, relational algebra operations, tuple and domain relational calculus, SQL overview, DDL and DML, set operations, aggregate functions, null values, nested and correlated sub- queries, derived relations, views, joins, constraints, and modification of database using SQL."
+    },
+    {
+      "unit_number": 4,
+      "title": "TRANSACTION MANAGEMENT AND CONCURRENCY CONTROL",
+      "hours": null,
+      "topics": [
+        "Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27 Transaction concepts and states",
+        "ACID properties",
+        "atomicity and durability implementation",
+        "concurrent executions",
+        "serializability and recoverability",
+        "transaction definition in SQL",
+        "lock-based protocols",
+        "timestamp-based protocols",
+        "validation-based protocols",
+        "multiple granularity locking",
+        "multi-version concurrency control",
+        "deadlock handling",
+        "insert and delete operations",
+        "and concurrency in index structures"
+      ],
+      "raw_text": "08 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 Transaction concepts and states, ACID properties, atomicity and durability implementation, concurrent executions, serializability and recoverability, transaction definition in SQL, lock-based protocols, timestamp-based protocols, validation-based protocols, multiple granularity locking, multi-version concurrency control, deadlock handling, insert and delete operations, and concurrency in index structures."
+    },
+    {
+      "unit_number": 5,
+      "title": "RELATIONAL DATABASE DESIGN AND OPTIMIZATION",
+      "hours": null,
+      "topics": [
+        "Pitfalls in relational database design",
+        "functional dependencies",
+        "normalization (1NF to BCNF)",
+        "multivalued dependencies and 4NF",
+        "join dependencies and 5NF",
+        "domain-key normal form",
+        "decomposition techniques",
+        "lossless and dependency-preserving decomposition",
+        "query optimization basics",
+        "and overview of advanced database topics and applications"
+      ],
+      "raw_text": "08 Hrs. Pitfalls in relational database design, functional dependencies, normalization (1NF to BCNF), multivalued dependencies and 4NF, join dependencies and 5NF, domain-key normal form, decomposition techniques, lossless and dependency-preserving decomposition, query optimization basics, and overview of advanced database topics and applications."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

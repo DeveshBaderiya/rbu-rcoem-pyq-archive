@@ -1,0 +1,98 @@
+{
+  "course_slug": "advanced-sensors-and-actuators",
+  "course_code": "26ES03HT0401",
+  "course_name": "Advanced Sensors and Actuators",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Sensors and Energy Transformation",
+      "hours": null,
+      "topics": [
+        "Introduction to sensors",
+        "transducers",
+        "and actuators",
+        "Classification of sensors (active/passive, analog/digital),Energy transformation principles in sensing systems ,Static and dynamic characteristics of sensors,Performance parameters: sensitivity",
+        "accuracy",
+        "precision",
+        "hysteresis ,Introduction to microsensors and MEMS technology ,applications in industrial",
+        "biomedical",
+        "and environmental systems"
+      ],
+      "raw_text": "08 Hrs. Introduction to sensors, transducers, and actuators, Classification of sensors (active/passive, analog/digital),Energy transformation principles in sensing systems ,Static and dynamic characteristics of sensors,Performance parameters: sensitivity, accuracy, precision, hysteresis ,Introduction to microsensors and MEMS technology ,applications in industrial, biomedical, and environmental systems"
+    },
+    {
+      "unit_number": 2,
+      "title": "Microfabrication Techniques and Thin Film Technology",
+      "hours": null,
+      "topics": [
+        "Basics of thin film physics and material properties",
+        "Overview of MOSFET and its relevance in sensing",
+        "Chemical Vapor Deposition (CVD): APCVD",
+        "LPCVD",
+        "PECVD",
+        "MOCVD",
+        "Physical Vapor Deposition (PVD): evaporation",
+        "sputtering",
+        "PLD ,Photolithography process and mask design",
+        "Etching techniques: wet etching and dry etching,Cleanroom practices and fabrication challenges"
+      ],
+      "raw_text": "08 Hrs. Basics of thin film physics and material properties, Overview of MOSFET and its relevance in sensing , Chemical Vapor Deposition (CVD): APCVD, LPCVD, PECVD, MOCVD , Physical Vapor Deposition (PVD): evaporation, sputtering, PLD ,Photolithography process and mask design, Etching techniques: wet etching and dry etching,Cleanroom practices and fabrication challenges"
+    },
+    {
+      "unit_number": 3,
+      "title": "Advanced Microsensors",
+      "hours": null,
+      "topics": [
+        "Gas sensors: MOS",
+        "optical",
+        "polymer-based",
+        "nanostructured sensors,Electrochemical sensors: principles and applications",
+        "Mechanical sensors: pressure",
+        "force",
+        "strain gauges",
+        "Thermal and optical sensors",
+        "Biosensors and biomedical applications ,Case studies of modern sensor technologies",
+        "Engineering, Teaching and Evaluation Scheme Session: 2026-27"
+      ],
+      "raw_text": "8 Hrs. Gas sensors: MOS, optical, polymer-based, nanostructured sensors,Electrochemical sensors: principles and applications, Mechanical sensors: pressure, force, strain gauges , Thermal and optical sensors , Biosensors and biomedical applications ,Case studies of modern sensor technologies. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27"
+    },
+    {
+      "unit_number": 4,
+      "title": "Microactuators and Microfluidic Systems",
+      "hours": null,
+      "topics": [
+        "Fundamentals of actuators and actuation mechanisms,Piezoelectric and piezoresistive actuators",
+        "Electrostatic and thermal actuators",
+        "Micropumps and microfluidic devices",
+        "PDMS fabrication",
+        "moulding",
+        "and bonding techniques,Applications in lab-on-chip and biomedical systems"
+      ],
+      "raw_text": "8 Hrs. Fundamentals of actuators and actuation mechanisms,Piezoelectric and piezoresistive actuators, Electrostatic and thermal actuators, Micropumps and microfluidic devices, PDMS fabrication, moulding, and bonding techniques,Applications in lab-on-chip and biomedical systems"
+    },
+    {
+      "unit_number": 5,
+      "title": "Sensor Interfacing, Simulation and Characterization",
+      "hours": null,
+      "topics": [
+        "Signal conditioning circuits: amplification",
+        "filtering",
+        "Sensor interfacing with microcontrollers and processors",
+        "Data acquisition systems",
+        "Simulation tools: Introduction to COMSOL Multiphysics",
+        "Modeling and optimization of sensors",
+        "Calibration techniques",
+        "Static and dynamic performance evaluation"
+      ],
+      "raw_text": "8 Hrs. Signal conditioning circuits: amplification, filtering, Sensor interfacing with microcontrollers and processors , Data acquisition systems, Simulation tools: Introduction to COMSOL Multiphysics , Modeling and optimization of sensors, Calibration techniques, Static and dynamic performance evaluation"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

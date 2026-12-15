@@ -1,0 +1,89 @@
+{
+  "course_slug": "programming-for-environmental-iot",
+  "course_code": "24EE01TH0405-02",
+  "course_name": "Programming for Environmental IoT",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Sensors for Environmental Monitoring",
+      "hours": null,
+      "topics": [
+        "Classification of Sensors",
+        "Sensitivity",
+        "Specificity",
+        "Range",
+        "Precision",
+        "Accuracy and Resolution",
+        "Threshold and Linearity/non-Linearity"
+      ],
+      "raw_text": "Classification of Sensors, Sensitivity, Specificity, Range, Precision, Accuracy and Resolution, Threshold and Linearity/non-Linearity"
+    },
+    {
+      "unit_number": 2,
+      "title": "Actuators for Environmental Monitoring",
+      "hours": null,
+      "topics": [
+        "Definition and role of actuators in IoT",
+        "Types of actuators: electrical",
+        "mechanical",
+        "hydraulic",
+        "pneumatic",
+        "Actuators vs sensors: complementary functions"
+      ],
+      "raw_text": "Definition and role of actuators in IoT, Types of actuators: electrical, mechanical, hydraulic, pneumatic, Actuators vs sensors: complementary functions"
+    },
+    {
+      "unit_number": 3,
+      "title": "Interfacing with Raspberry Pi",
+      "hours": null,
+      "topics": [
+        "Understanding GPIO pins",
+        "Input/Output configuration",
+        "push-button interface",
+        "Debouncing and edge detection",
+        "Interfacing digital and analog sensors",
+        "actuators",
+        "display",
+        "camera for environmental applications"
+      ],
+      "raw_text": "Understanding GPIO pins, Input/Output configuration, push-button interface, Debouncing and edge detection, Interfacing digital and analog sensors, actuators, display, camera for environmental applications"
+    },
+    {
+      "unit_number": 4,
+      "title": "Interfacing with ESP8266",
+      "hours": null,
+      "topics": [
+        "Understanding GPIO pins",
+        "Input/Output configuration",
+        "push-button interface",
+        "Debouncing and edge detection",
+        "Interfacing digital and analog sensors",
+        "actuators",
+        "display",
+        "camera for environmental applications"
+      ],
+      "raw_text": "Understanding GPIO pins, Input/Output configuration, push-button interface, Debouncing and edge detection, Interfacing digital and analog sensors, actuators, display, camera for environmental applications"
+    },
+    {
+      "unit_number": 5,
+      "title": "Displaying Sensor Data Remotely",
+      "hours": null,
+      "topics": [
+        "Creating real-time dashboards on IoT platform",
+        "Triggering alerts or event",
+        "Error Handling and Optimization: Reconnecting on failure",
+        "Minimizing power and data usage",
+        "Data transmission intervals and timing"
+      ],
+      "raw_text": "Creating real-time dashboards on IoT platform, Triggering alerts or event, Error Handling and Optimization: Reconnecting on failure, Minimizing power and data usage, Data transmission intervals and timing."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

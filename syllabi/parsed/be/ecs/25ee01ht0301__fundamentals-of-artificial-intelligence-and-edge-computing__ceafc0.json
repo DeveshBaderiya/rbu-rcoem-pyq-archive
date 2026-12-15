@@ -1,0 +1,110 @@
+{
+  "course_slug": "fundamentals-of-artificial-intelligence-and-edge-computing",
+  "course_code": "25EE01HT0301",
+  "course_name": "Fundamentals of Artificial intelligence and Edge Computing",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-.docx.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Artificial Intelligence",
+      "hours": 5,
+      "topics": [
+        "Introduction to Artificial Intelligence (AI)",
+        "history",
+        "and evolution of AI",
+        "basic concepts including machine learning",
+        "deep learning",
+        "and neural networks"
+      ],
+      "raw_text": "Introduction to Artificial Intelligence (AI), history, and evolution of AI, basic concepts including machine learning, deep learning, and neural networks."
+    },
+    {
+      "unit_number": 2,
+      "title": "Machine Learning Algorithms",
+      "hours": 7,
+      "topics": [
+        "Overview of machine learning algorithms",
+        "supervised and unsupervised learning",
+        "regression",
+        "classification",
+        "clustering",
+        "and reinforcement learning"
+      ],
+      "raw_text": "Overview of machine learning algorithms, supervised and unsupervised learning, regression, classification, clustering, and reinforcement learning."
+    },
+    {
+      "unit_number": 3,
+      "title": "Deep Learning and Neural Networks",
+      "hours": 7,
+      "topics": [
+        "Introduction to deep learning",
+        "neural network architectures",
+        "convolutional neural networks (CNNs)",
+        "recurrent neural networks (RNNs)",
+        "and their applications"
+      ],
+      "raw_text": "Introduction to deep learning, neural network architectures, convolutional neural networks (CNNs), recurrent neural networks (RNNs), and their applications."
+    },
+    {
+      "unit_number": 4,
+      "title": "Edge Computing and IoT",
+      "hours": 7,
+      "topics": [
+        "Introduction to edge computing",
+        "Systems Paradigms of Edge computing",
+        "Edge Computing Frameworks",
+        "Value Scenarios for Edge Computing",
+        "Edge computing system architectures",
+        "Industrial Applications of Edge Computing",
+        "Intelligent Edge and Edge Intelligence",
+        "Challenges and opportunities in Edge Computing. its importance in IoT (Internet of Things)"
+      ],
+      "raw_text": "Introduction to edge computing, Systems Paradigms of Edge computing, Edge Computing Frameworks, Value Scenarios for Edge Computing. Edge computing system architectures. Industrial Applications of Edge Computing, Intelligent Edge and Edge Intelligence, Challenges and opportunities in Edge Computing. its importance in IoT (Internet of Things)."
+    },
+    {
+      "unit_number": 5,
+      "title": "AI at the Edge",
+      "hours": 7,
+      "topics": [
+        "Artificial Intelligence Training at Edge : Distributed Training at Edge",
+        "Federated Learning(FL) at Edge",
+        "Communication-Efficient FL",
+        "Resource-Optimized FL",
+        "Security-Enhanced FL Case studies based on training at edge Artificial Intelligence Inference in Edge : Optimization of AI Models in Edge: General methods",
+        "Edge device Segmentations of AI models",
+        "Early Exit of Inference (EEoI)",
+        "Sharing of AI Computation"
+      ],
+      "raw_text": "Artificial Intelligence Training at Edge : Distributed Training at Edge, Federated Learning(FL) at Edge, Communication-Efficient FL, Resource-Optimized FL, Security-Enhanced FL Case studies based on training at edge Artificial Intelligence Inference in Edge : Optimization of AI Models in Edge: General methods, Edge device Segmentations of AI models, Early Exit of Inference (EEoI) , Sharing of AI Computation"
+    },
+    {
+      "unit_number": 6,
+      "title": "Applications and Future Trends & Challenges",
+      "hours": 7,
+      "topics": [
+        "Applications of artificial intelligence at the edge: Real-time Video Analytic",
+        "Autonomous Internet of Vehicles (IoVs)",
+        "Intelligent Manufacturing",
+        "Smart Home and City",
+        "Urban Healthcare",
+        "Urban Energy Management",
+        "Manufacturing",
+        "Transportation and traffic. real-world use cases",
+        "edge AI frameworks",
+        "and edge AI deployment strategies",
+        "Emerging trends in AI and edge computing",
+        "ethical considerations",
+        "privacy concerns",
+        "and future challenges and opportunities"
+      ],
+      "raw_text": "Applications of artificial intelligence at the edge: Real-time Video Analytic, Autonomous Internet of Vehicles (IoVs), Intelligent Manufacturing, Smart Home and City, Urban Healthcare, Urban Energy Management, Manufacturing, Transportation and traffic. real-world use cases, edge AI frameworks, and edge AI deployment strategies. Emerging trends in AI and edge computing, ethical considerations, privacy concerns, and future challenges and opportunities."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20261203,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

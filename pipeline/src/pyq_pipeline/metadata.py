@@ -53,7 +53,7 @@ _DURATION_RE = re.compile(
     re.IGNORECASE,
 )
 _YEAR_IN_TEXT_RE = re.compile(r"\b(SUMMER|WINTER)\s*[-/]?\s*(20\d{2})\b", re.IGNORECASE)
-_NUMERIC_NAME_RE = re.compile(r"^\d+[A-Za-z\-]*$")
+_NUMERIC_NAME_RE = re.compile(r"^(?:\d+[A-Za-z]{0,2}|\d+[-/]\d+[A-Za-z0-9\-]*)$")
 _SKIP_HEADER_LINE_RE = re.compile(
     r"^(?:Course\s*Code|Sub(?:ject)?\s*Code|Time\s*[:\[]|\[?\s*Max\.?\s*Marks|Total\s*Marks|"
     r"\(?\s*(?:CBCS|AICTE|NEP|New|Old|Revised|Autonomous|Self\s+Financed|University\s+Grant)[^)]*\)?$|"
@@ -79,7 +79,9 @@ _ELECTIVE_SUFFIX_RE = re.compile(
 )
 _TIME_TAIL_RE = re.compile(
     r"\s*(?:[\{\[\(]\s*Max\.?\s*(?:Marks|Ime|Time)\b|"
-    r"\b(?:Time|Lime|Ime|Teme)\s*[’'':;>\+\-\[]*\s*(?:\[?\s*Max\.?\s*(?:Marks|Ime)|\d+(?:\.\d+)?\s*(?:Hrs?|Hours?|Minutes?|H\b))).*$",
+    r"\b(?:Time|Lime|Ime|Teme|Tine|Yime)[.\s’'':;>+\-\[]*(?:\d\s+)?(?:\[?\s*Max\.?\s*(?:Marks|Ime)|\d+(?:\.\d+)?\s*(?:Hrs?|Hours?|Minutes?|H\b)|[J\]]\s*$)|"
+    r"\b\d+(?:\.\d+)?\s*(?:Hours?|Hrs?)\.?\s*[\]\|J]*$|"
+    r"(?:^|\s)\bHours?\s*[J\]]*$).*$",
     re.IGNORECASE,
 )
 _LTP_SCHEDULE_TAIL_RE = re.compile(
@@ -126,7 +128,9 @@ _TITLE_TYPO_FIXES: tuple[tuple[re.Pattern[str], str], ...] = (
     (re.compile(r"\bManufactrueing\b", re.IGNORECASE), "Manufacturing"),
     (re.compile(r"\bBusiiness\b", re.IGNORECASE), "Business"),
     (re.compile(r"\bProffessional\b", re.IGNORECASE), "Professional"),
-    (re.compile(r"\bEquepments\b", re.IGNORECASE), "Equipments"),
+    (re.compile(r"\bEquepments\b|\bEqupments\b", re.IGNORECASE), "Equipments"),
+    (re.compile(r"\bMehodology\b", re.IGNORECASE), "Methodology"),
+    (re.compile(r"\bTechnolgy\b", re.IGNORECASE), "Technology"),
     (re.compile(r"\bRespberry\b", re.IGNORECASE), "Raspberry"),
     (re.compile(r"\bStrengh\b", re.IGNORECASE), "Strength"),
     (re.compile(r"\bIntrepreneurship\b|\bEntreprenuership\b", re.IGNORECASE), "Entrepreneurship"),
@@ -141,7 +145,7 @@ _GENERIC_FOLDER_RE = re.compile(
     r"^(?:B\.?\s*E\.?|M\.?\s*TECH|M\.?\s*B\.?\s*A|M\.?\s*C\.?\s*A|B\.?\s*C\.?\s*A|B\.?\s*B\.?\s*A|"
     r"RBU\s+M[BC]A|MBA(?:\s*\(?\s*INTEGRATED\s*\)?)?|REGULAR|MAKE\s*-?\s*UP|GENERAL|FIRST\s+YEAR|UNKNOWN|"
     r"CSE|ECS|ECE|EE|CE|ME|RAI|AIML|AIDS|IT|IND|ENT|EDT|BIOMEDICAL|STRUCTURAL|GEOTECHNICAL|ENVIRONMENTAL|"
-    r"(?:COMPUTER|ELECTRICAL|ELECTRONICS|MECHANICAL|CIVIL|INDUSTRIAL|ROBOTICS|POWER)\b.*|"
+    r"(?:COMPUTER|ELECTRICAL|ELECTRONICS|MECHANICAL|CIVIL|INDUSTRIAL|ROBOTICS|POWER|HEAT\s+POWER|VLSI\s+DESIGN)\b.*|"
     r"(?:SUMMER|WINTER)(?:\s*[-_]?\s*\d{2,4})?|"
     r".*(?:\b(?:SEM|SEMESTER|YEAR|ENGG|ENGINEERING|BRANCHES|ELECTIVE|HONORS|MINORS|DISCIPLINARY)\b).*)$",
     re.IGNORECASE,
@@ -238,6 +242,11 @@ def clean_subject_fragment(raw_name: str) -> str:
         if s == prev:
             break
 
+    # Normalize OCR curly single quotes and strip leading OCR-corrupted "Time" headers ("Ime Design" -> "Design")
+    s = re.sub(r"(^|\s)[‘’](?=[A-Za-z]{3,})", r"\1", s)
+    s = re.sub(r"^(?:Ime|Tine|Yime|Teme|Lime)\b[\s.:;\-]*", "", s, flags=re.IGNORECASE).strip()
+    # Strip trailing standalone lecture column marker " L"
+    s = re.sub(r"\s+L$", "", s).strip()
     # Balance stray trailing closers early so trailing tags like "(Open Elective))" match cleanly
     for opener, closer in (("(", ")"), ("[", "]"), ("{", "}")):
         while s.endswith(closer) and s.count(closer) > s.count(opener):
@@ -279,6 +288,7 @@ def clean_subject_fragment(raw_name: str) -> str:
         if last_open >= 0 and len(s) - last_open <= 32 and ")" not in s[last_open:]:
             s = s + ")"
 
+    s = re.sub(r"\s*\(\s*\)\s*", " ", s).strip()
     s = re.sub(r"\s+", " ", s).strip()
     return s
 
@@ -286,6 +296,8 @@ def clean_subject_fragment(raw_name: str) -> str:
 _STUB_WORDS = frozenset({
     "CODE", "TO", "OF", "AND", "IN", "FOR", "THE", "OR", "BY", "WITH", "ON", "AT",
     "FROM", "NA", "NONE", "NULL", "UNKNOWN", "SYLLABUS", "COURSE", "SUBJECT",
+    "PROGRAM", "PROGRAMME", "PCC", "PSE", "PEC", "ESC", "BSC", "HSMC", "OEC",
+    "MDM", "VSEC", "AEC", "IKS", "VAC", "HSSM", "BCC", "REGULAR",
 })
 
 
@@ -306,10 +318,12 @@ def is_placeholder_subject(name: str, course_code: str | None = None) -> bool:
         return True
     if re.fullmatch(r"SCAN[\s_-]*\d+(?:[\s_-]*\d+)*", upper):
         return True
-    if re.fullmatch(r"(?:\d{2}[A-Z]{2}\d{2}[A-Z]{2}\d{3,4}(?:-\d+)?|[A-Z]{2,5}[- ]?\d{2,4}(?:-\d{1,2})?)", upper):
+    if re.fullmatch(r"(?:\d{2}[A-Z]{2,6}\d{2}[A-Z]{2,4}\d{3,5}(?:-\d+)?|[A-Z]{2,6}[- ]?\d{2,4}(?:-\d{1,2})?)", upper):
         return True
     if re.match(
-        r"^(?:COURSE(?:\s+(?:TITLE|NAME|OBJECTIVES?|OUTCOMES?|CODE))?|CREDITS?|SYLLABUS|SUBJECT|"
+        r"^(?:COURSE(?:\s+(?:TITLE|NAME|OBJECTIVES?|OUTCOMES?|CODE|TYPE))?|TYPE|CATEGORY|HOURS?|CREDITS?|SYLLABUS|SUBJECT|"
+        r"OUTCOMES?|OBJECTIVES?|TEACHING\s+AND\s+EVALUATION\s+SCHEME|WEEK|"
+        r"CONTACT\s+HOURS(?:\s+PER\s+WEEK)?|CODE\s*[:\-].*|\d+/[A-Z0-9\-]+|"
         r"ADVANCED|APPLIED|BASIC|BASICS|FUNDAMENTALS|INTRODUCTION|PRINCIPLES|CONCEPTS|MODERN|DIGITAL|"
         r"\(?\s*MDM\s+COURSE\s*\)?|OPEN\s+ELECTIVE(?:\s*[-:]\s*[IVX\d]+)?|ELECTIVE(?:\s*[-:]\s*[IVX\d]+)?)$",
         upper,
@@ -322,7 +336,7 @@ def is_placeholder_subject(name: str, course_code: str | None = None) -> bool:
         upper,
     ):
         return True
-    if re.search(r"\b(?:FUNDAMENTALS|PRINCIPLES|CONCEPTS|BASICS|SENSORS)\s+(?:OF|FOR|IN)$", upper):
+    if re.search(r"\s+(?:FOR|OF|IN|TO|WITH|AND)\s*$", upper):
         return True
 
     # Detect semester/degree/scheme/schedule placeholders ("A13920202 Mba -Int Sem-VIII", "M2792020 Sem-VI Open Elective")
@@ -391,11 +405,11 @@ def normalize_subject_slug(name: str) -> str:
 
 def _is_valid_course_code(raw: str) -> bool:
     compact = re.sub(r"[^A-Z0-9]", "", (raw or "").upper())
-    if len(compact) < 4 or len(compact) > 16:
+    if len(compact) < 4 or len(compact) > 20:
         return False
     if not (any(ch.isdigit() for ch in compact) and any(ch.isalpha() for ch in compact)):
         return False
-    if not re.match(r"^(?:\d{2}[A-Z]{2}\d{2}[A-Z]{2}\d{3,4}[A-Z]?|[A-Z]{2,5}\d{2,4}[A-Z]{0,2})$", compact):
+    if not re.match(r"^(?:\d{2}[A-Z]{2,6}\d{2}[A-Z]{2,4}\d{3,5}[A-Z]?|[A-Z]{2,6}\d{2,4}[A-Z]{0,2})$", compact):
         return False
     alpha_prefix = re.match(r"^[A-Z]+", compact)
     return not (alpha_prefix and alpha_prefix.group(0) in _FALSE_CODE_PREFIXES)
@@ -437,12 +451,15 @@ def extract_subject_title_from_header(page_texts: list[str]) -> str | None:
         parts: list[str] = []
 
         for idx, line in enumerate(lines[:35]):
+            window_3 = " ".join(lines[idx : idx + 3])
             is_time_or_marks = bool(
                 re.search(
-                    r"^(?:(?:Time|Lime|Ime|Teme)\s*[:>;+\-\[]|[\[\{“\"*]?\s*Max\.?\s*(?:Marks|Ime)|Instructions\s+to|\(1\)\s+All\s+questions)",
+                    r"^(?:(?:Time|Lime|Ime|Teme|Tine|Yime)(?:[.\s:>;+\-\[]|\b\s*\d)|[\[\{“\"*]?\s*Max\.?\s*(?:Marks|Ime)|"
+                    r"Instructions\s+to|\(1\)\s+All\s+questions|All\s+questions\s+carry\b)",
                     line,
                     re.IGNORECASE,
                 )
+                or re.match(r"^All\s+questions\s+carry\b", window_3, re.IGNORECASE)
             )
             if is_time_or_marks:
                 if exam_idx is not None:
@@ -454,19 +471,24 @@ def extract_subject_title_from_header(page_texts: list[str]) -> str | None:
                         and any(ch.isalpha() for ch in ln)
                         for ln in lines[exam_idx + 1 : idx]
                     )
-                    if has_candidate or not re.match(r"^(?:Time|Lime|Ime|Teme)\s*[:>;+\-\[]", line, re.IGNORECASE):
+                    if has_candidate or not re.match(r"^(?:Time|Lime|Ime|Teme|Tine|Yime)(?:[.\s:>;+\-\[]|\b)", line, re.IGNORECASE):
                         end_idx = idx
                         break
                 continue
             if re.search(r"\b(?:Exam(?:ination)?|Bachelor\s+of|Master\s+(?:of|in)|M\.?\s*Tech|B\.?\s*E\.?|M\.?\s*B\.?\s*A|M\.?\s*C\.?\s*A)\b", line, re.IGNORECASE):
                 exam_idx = idx
+                end_idx = None  # Reset if 2-column OCR placed Time/Instructions above Examination
 
         if exam_idx is not None and end_idx is not None and end_idx > exam_idx + 1:
             for line in lines[exam_idx + 1 : end_idx]:
                 if (
                     _SKIP_HEADER_LINE_RE.match(line)
                     or _PAPER_CODE_BANNER_RE.match(line)
-                    or re.match(r"^(?:Time|Lime|Ime|Teme)\s*[:>;+\-\[]", line, re.IGNORECASE)
+                    or re.match(
+                        r"^(?:(?:Time|Lime|Ime|Teme|Tine|Yime)\b|(?:\d+(?:\.\d+)?\s*)?(?:Hrs?|Hours?)\b[\]|]*$)",
+                        line,
+                        re.IGNORECASE,
+                    )
                 ):
                     continue
                 alpha_cnt = sum(ch.isalpha() for ch in line)

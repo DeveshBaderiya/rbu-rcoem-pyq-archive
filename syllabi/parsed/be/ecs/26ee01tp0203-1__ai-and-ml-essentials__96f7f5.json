@@ -1,0 +1,102 @@
+{
+  "course_slug": "ai-and-ml-essentials",
+  "course_code": "26EE01TP0203-1",
+  "course_name": "AI and ML Essentials",
+  "source_file": "ECS-Scheme-and-Syllabus_RBU_2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of Artificial Intelligence (AI): Definition and core concepts",
+      "hours": 5,
+      "topics": [
+        "Overview of Artificial Intelligence (AI): Definition and core concepts of Artificial Intelligence",
+        "AI vs Machine Learning vs Deep Learning",
+        "Types of AI: Narrow AI",
+        "General AI and Super AI",
+        "Key components of AI: data",
+        "algorithms and computing power",
+        "Evolution and milestones in Artificial Intelligence",
+        "Applications of AI in everyday life",
+        "Basics of machine learning paradigms and NLP",
+        "AI ethics",
+        "bias and future trends"
+      ],
+      "raw_text": "Overview of Artificial Intelligence (AI): Definition and core concepts of Artificial Intelligence, AI vs Machine Learning vs Deep Learning, Types of AI: Narrow AI, General AI and Super AI, Key components of AI: data, algorithms and computing power, Evolution and milestones in Artificial Intelligence, Applications of AI in everyday life, Basics of machine learning paradigms and NLP, AI ethics, bias and future trends"
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Machine Learning (ML): Fundamentals of machine learnin",
+      "hours": 9,
+      "topics": [
+        "Introduction to Machine Learning (ML): Fundamentals of machine learning",
+        "Supervised learning: regression and classification",
+        "Unsupervised learning",
+        "Reinforcement learning concepts and applications",
+        "Machine learning terminologies: features",
+        "labels and datasets",
+        "Overview of machine learning algorithms- linear regression",
+        "multiple linear regression",
+        "Decision Tree",
+        "K means clustering and their Applications"
+      ],
+      "raw_text": "Introduction to Machine Learning (ML): Fundamentals of machine learning, Supervised learning: regression and classification, Unsupervised learning, Reinforcement learning concepts and applications, Machine learning terminologies: features, labels and datasets, Overview of machine learning algorithms- linear regression, multiple linear regression, Decision Tree , K means clustering and their Applications"
+    },
+    {
+      "unit_number": 3,
+      "title": "Key Concepts in AI and ML: Importance of data in AI and ML",
+      "hours": 7,
+      "topics": [
+        "Key Concepts in AI and ML: Importance of data in AI and ML",
+        "Types of data: structured",
+        "unstructured and semi- structured",
+        "Data preprocessing and feature engineering",
+        "Machine learning algorithms and learning mechanisms",
+        "Model training and optimization techniques",
+        "Overfitting",
+        "underfitting and evaluation metrics",
+        "ML development lifecycle"
+      ],
+      "raw_text": "Key Concepts in AI and ML: Importance of data in AI and ML, Types of data: structured, unstructured and semi- structured, Data preprocessing and feature engineering, Machine learning algorithms and learning mechanisms, Model training and optimization techniques, Overfitting, underfitting and evaluation metrics, ML development lifecycle"
+    },
+    {
+      "unit_number": 4,
+      "title": "Tools and Platforms for AI and ML: Python programming for AI and ML",
+      "hours": 6,
+      "topics": [
+        "Tools and Platforms for AI and ML: Python programming for AI and ML",
+        "NumPy and Pandas for data handling",
+        "Data visualization using Matplotlib and Seaborn",
+        "Scikit-learn for machine learning models",
+        "TensorFlow and Keras for deep learning",
+        "Data preprocessing techniques in machine learning"
+      ],
+      "raw_text": "Tools and Platforms for AI and ML: Python programming for AI and ML, NumPy and Pandas for data handling, Data visualization using Matplotlib and Seaborn, Scikit-learn for machine learning models, TensorFlow and Keras for deep learning, Data preprocessing techniques in machine learning"
+    },
+    {
+      "unit_number": 5,
+      "title": "Deep learning basics and Future Trends: Fundamentals of neural network",
+      "hours": 8,
+      "topics": [
+        "Deep learning basics and Future Trends: Fundamentals of neural networks and deep learning",
+        "Artificial Neuron model",
+        "Components of a neural network: Input layer",
+        "Hidden layers",
+        "Output layer",
+        "Weights",
+        "bias",
+        "and activation function",
+        "Concept of forward and backward propagation",
+        "applications",
+        "emerging Trends in AI and Deep Learning"
+      ],
+      "raw_text": "Deep learning basics and Future Trends: Fundamentals of neural networks and deep learning, Artificial Neuron model, Components of a neural network: Input layer, Hidden layers, Output layer, Weights, bias, and activation function, Concept of forward and backward propagation, applications, emerging Trends in AI and Deep Learning"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

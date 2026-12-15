@@ -1,0 +1,33 @@
+{
+  "course_slug": "communication-skills-for-employability",
+  "course_code": "25HS02PR1275",
+  "course_name": "Communication Skills for Employability",
+  "source_file": "MCAAIML-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "4. Formal Presentations",
+      "hours": null,
+      "topics": [
+        "List of Practical (2 hours each for each batch) 1",
+        "Speaking Skills 2",
+        "Listening Skills 3",
+        "Correspondence for Employment 4",
+        "Formal Presentations: Orientation 5",
+        "Formal Presentations: Practice Session 6",
+        "Group Discussion- Orientation 7",
+        "Group Discussion- Practice Session 8",
+        "Personal Interview: Orientation 9",
+        "Personal Interviews: Practice Session"
+      ],
+      "raw_text": "List of Practical (2 hours each for each batch) 1. Speaking Skills 2. Listening Skills 3. Correspondence for Employment 4. Formal Presentations: Orientation 5. Formal Presentations: Practice Session 6. Group Discussion- Orientation 7. Group Discussion- Practice Session 8. Personal Interview: Orientation 9. Personal Interviews: Practice Session"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

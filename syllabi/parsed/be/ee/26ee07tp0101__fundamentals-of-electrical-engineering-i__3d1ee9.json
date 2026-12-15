@@ -1,0 +1,102 @@
+{
+  "course_slug": "fundamentals-of-electrical-engineering-i",
+  "course_code": "26EE07TP0101",
+  "course_name": "Fundamentals of Electrical Engineering I",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-B.Tech-Electrical-Engineering-Specialization-AI-and-Applications-2026-27-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "DC Circuits",
+      "hours": 8,
+      "topics": [
+        "Circuit elements resistor, inductor and capacitor, Ohm's Law and Kirchhoff\u2019s Laws",
+        "Analysis of series, parallel circuits excited by independent voltage sources",
+        "energy sources, source transformation, star- delta transformation"
+      ],
+      "raw_text": "Circuit elements resistor, inductor and capacitor, Ohm's Law and Kirchhoff\u2019s Laws; Analysis of series, parallel circuits excited by independent voltage sources; energy sources, source transformation, star- delta transformation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Magnetic Circuits",
+      "hours": 4,
+      "topics": [
+        "Magnetic circuits: Basic terminologies of magnetic circuits",
+        "Analogy between magnetic and Electric circuits",
+        "Kirchoff\u2019s Laws for magnetic circuits",
+        "Types of magnetic circuits : series and parallel",
+        "B-H characteristics",
+        "leakage flux and fringing"
+      ],
+      "raw_text": "Magnetic circuits: Basic terminologies of magnetic circuits, Analogy between magnetic and Electric circuits, Kirchoff\u2019s Laws for magnetic circuits, Types of magnetic circuits : series and parallel, B-H characteristics, leakage flux and fringing."
+    },
+    {
+      "unit_number": 3,
+      "title": "Fundamentals of A.C. Circuits",
+      "hours": 10,
+      "topics": [
+        "Generation of sinusoidal voltage",
+        "basic terminologies associated with AC quantity",
+        "phasor representation of alternating quantities",
+        "Analysis of basic series and parallel AC circuit",
+        "Resonance in series and parallel circuits",
+        "Real power",
+        "reactive power",
+        "apparent power",
+        "Power factor",
+        "nature of power factor and it\u2019s improvement techniques"
+      ],
+      "raw_text": "Generation of sinusoidal voltage, basic terminologies associated with AC quantity, phasor representation of alternating quantities, Analysis of basic series and parallel AC circuit, Resonance in series and parallel circuits, Real power, reactive power, apparent power, Power factor, nature of power factor and it\u2019s improvement techniques,"
+    },
+    {
+      "unit_number": 6,
+      "title": "Three Phase A.C. Circuits",
+      "hours": 5,
+      "topics": [
+        "Basic concepts",
+        "Generation of three phase sinusoidal voltages",
+        "basic terminologies associated with three phase circuit",
+        "Relationship between line and phase values of balanced star and delta connections",
+        "Real power, reactive power, apparent power in balanced three phase circuits"
+      ],
+      "raw_text": "Basic concepts; Generation of three phase sinusoidal voltages, basic terminologies associated with three phase circuit, Relationship between line and phase values of balanced star and delta connections; Real power, reactive power, apparent power in balanced three phase circuits."
+    },
+    {
+      "unit_number": 5,
+      "title": "Basics of Electrical Power Systems",
+      "hours": 4,
+      "topics": [
+        "Sources of Electrical Energy: conventional and non-conventional",
+        "Block schematic of : Hydro-electric",
+        "Thermal",
+        "Nuclear",
+        "Wind and Solar Power Plant with their advantages and disadvantages",
+        "Single line diagram for generation",
+        "transmission and distribution through different voltage levels"
+      ],
+      "raw_text": "Sources of Electrical Energy: conventional and non-conventional, Block schematic of : Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech Electrical Engineering (Specialization Artificial Intelligence and Applications) Hydro-electric, Thermal, Nuclear, Wind and Solar Power Plant with their advantages and disadvantages. Single line diagram for generation, transmission and distribution through different voltage levels."
+    },
+    {
+      "unit_number": 6,
+      "title": "Introduction to Electrical Installations",
+      "hours": 5,
+      "topics": [
+        "Components of LT Switchgear: Fuses: AC and DC types of fuses",
+        "Switch Fuse Unit (SFU)",
+        "MCB",
+        "MCCB",
+        "Leakage current",
+        "Electrocution Current Formula",
+        "ELCB /RCCB",
+        "earthing and it\u2019s types"
+      ],
+      "raw_text": "Components of LT Switchgear: Fuses: AC and DC types of fuses, Switch Fuse Unit (SFU), MCB, MCCB, Leakage current, Electrocution Current Formula, ELCB /RCCB, earthing and it\u2019s types."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260723,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

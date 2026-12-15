@@ -1,0 +1,115 @@
+{
+  "course_slug": "deep-learning-i",
+  "course_code": "ECST309-3",
+  "course_name": "Deep Learning-I",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Deep Learning: Introduction to Neural Networks",
+      "hours": 4,
+      "topics": [
+        "Introduction to Deep Learning: Introduction to Neural Networks",
+        "Perceptron",
+        "McCulloch Pitts Neuron",
+        "Multilayer Perceptrons (MLPs)",
+        "Representation Power of MLPs",
+        "Sigmoid Neurons",
+        "Supervised Learning with Neural Networks",
+        "Binary Classification using Neural Network",
+        "Computation Graph",
+        "Vectorization"
+      ],
+      "raw_text": "Introduction to Deep Learning: Introduction to Neural Networks, Perceptron, McCulloch Pitts Neuron, Multilayer Perceptrons (MLPs), Representation Power of MLPs, Sigmoid Neurons, Supervised Learning with Neural Networks, Binary Classification using Neural Network, Computation Graph, Vectorization."
+    },
+    {
+      "unit_number": 2,
+      "title": "Shallow Neural Networks: Neural Network Representation",
+      "hours": 6,
+      "topics": [
+        "Shallow Neural Networks: Neural Network Representation",
+        "Activation Functions",
+        "Feedforward Neural Networks",
+        "Representation Power of Feedforward Neural Networks",
+        "Gradient Descent for Neural Networks",
+        "Backpropagation algorithm"
+      ],
+      "raw_text": "Shallow Neural Networks: Neural Network Representation, Activation Functions, Feedforward Neural Networks, Representation Power of Feedforward Neural Networks, Gradient Descent for Neural Networks, Backpropagation algorithm."
+    },
+    {
+      "unit_number": 3,
+      "title": "Optimization Algorithms for Deep Learning: Gradient Descent (GD)",
+      "hours": 6,
+      "topics": [
+        "Optimization Algorithms for Deep Learning: Gradient Descent (GD)",
+        "Momentum Based GD",
+        "Nesterov Accelerated GD",
+        "Stochastic GD",
+        "AdaGrad",
+        "RMSProp",
+        "Adam",
+        "Eigenvalues and eigenvectors",
+        "Eigenvalue Decomposition"
+      ],
+      "raw_text": "Optimization Algorithms for Deep Learning: Gradient Descent (GD), Momentum Based GD, Nesterov Accelerated GD, Stochastic GD, AdaGrad, RMSProp, Adam, Eigenvalues and eigenvectors, Eigenvalue Decomposition."
+    },
+    {
+      "unit_number": 4,
+      "title": "Autoencoders and relation to PCA",
+      "hours": 5,
+      "topics": [
+        "Autoencoders and relation to PCA",
+        "Regularization in Autoencoders",
+        "Denoising Autoencoders",
+        "Sparse Autoencoders",
+        "Contractive Autoencoders"
+      ],
+      "raw_text": "Autoencoders and relation to PCA, Regularization in Autoencoders, Denoising Autoencoders, Sparse Autoencoders, Contractive Autoencoders."
+    },
+    {
+      "unit_number": 5,
+      "title": "Convolutional Neural Networks",
+      "hours": 7,
+      "topics": [
+        "Convolutional Neural Networks",
+        "LeNet",
+        "AlexNet",
+        "ZF-Net",
+        "VGGNet",
+        "GoogLeNet",
+        "ResNet",
+        "Visualizing Convolutional Neural Networks",
+        "Guided Backpropagation",
+        "Deep Dream",
+        "Deep Art",
+        "Fooling Convolutional Neural Networks",
+        "Image classification"
+      ],
+      "raw_text": "Convolutional Neural Networks, LeNet, AlexNet, ZF-Net, VGGNet, GoogLeNet, ResNet, Visualizing Convolutional Neural Networks, Guided Backpropagation, Deep Dream, Deep Art, Fooling Convolutional Neural Networks. Image classification."
+    },
+    {
+      "unit_number": 6,
+      "title": "Regularization: Bias Variance Tradeoff",
+      "hours": 7,
+      "topics": [
+        "Regularization: Bias Variance Tradeoff",
+        "L2 regularization",
+        "early stopping",
+        "Dataset augmentation",
+        "Parameter sharing and tying",
+        "Injecting noise at input",
+        "Ensemble methods",
+        "Dropout",
+        "Greedy Layer wise Pre-training, Better activation functions, Hyper parameters Tuning"
+      ],
+      "raw_text": "Regularization: Bias Variance Tradeoff, L2 regularization, early stopping, Dataset augmentation, Parameter sharing and tying, Injecting noise at input, Ensemble methods, Dropout. Greedy Layer wise Pre-training, Better activation functions, Hyper parameters Tuning."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

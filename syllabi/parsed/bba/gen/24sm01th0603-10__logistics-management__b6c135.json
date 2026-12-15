@@ -1,0 +1,60 @@
+{
+  "course_slug": "logistics-management",
+  "course_code": "24SM01TH0603-10",
+  "course_name": "Logistics Management",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Elements of Logistics Management: Underlying philosophy, supply chain and competitive",
+      "hours": null,
+      "topics": [
+        "performance, Marketing and logistics interface, work of logistics"
+      ],
+      "raw_text": "performance, Marketing and logistics interface, work of logistics."
+    },
+    {
+      "unit_number": 2,
+      "title": "Integrated logistics: Operational objectives, barriers to integration, logistical performance",
+      "hours": null,
+      "topics": [
+        "cycles"
+      ],
+      "raw_text": "cycles,"
+    },
+    {
+      "unit_number": 3,
+      "title": "Information & Forecasting: Designing LIS applications, information architecture",
+      "hours": null,
+      "topics": [
+        "application of IT, forecasting process, characteristics, approaches"
+      ],
+      "raw_text": "application of IT, forecasting process, characteristics, approaches."
+    },
+    {
+      "unit_number": 4,
+      "title": "Transportation & Warehousing: Principles, Participants, modal characteristics, transport",
+      "hours": null,
+      "topics": [
+        "economics, Role of warehousing, warehouse design, types and strategies"
+      ],
+      "raw_text": "economics, Role of warehousing, warehouse design, types and strategies."
+    },
+    {
+      "unit_number": 5,
+      "title": "Storehouse operations & Control: Organizing, store location & layout, store keeping",
+      "hours": null,
+      "topics": [
+        "physical verification, Security & Safety"
+      ],
+      "raw_text": "physical verification, Security & Safety."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

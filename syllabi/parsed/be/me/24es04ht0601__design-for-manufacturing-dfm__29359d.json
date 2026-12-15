@@ -1,0 +1,78 @@
+{
+  "course_slug": "design-for-manufacturing-dfm",
+  "course_code": "24ES04HT0601",
+  "course_name": "Design for Manufacturing (DFM)",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to DFM",
+      "hours": null,
+      "topics": [
+        "Importance and scope of Design for Manufacturing",
+        "Product life cycle and concurrent engineering",
+        "General principles of DFM and DFA (Design for Assembly)",
+        "Cost estimation and value engineering in product design",
+        "Case studies of successful DFM applications"
+      ],
+      "raw_text": "09 Hrs. \u2022 Importance and scope of Design for Manufacturing. \u2022 Product life cycle and concurrent engineering. \u2022 General principles of DFM and DFA (Design for Assembly). \u2022 Cost estimation and value engineering in product design. \u2022 Case studies of successful DFM applications"
+    },
+    {
+      "unit_number": 2,
+      "title": "Tolerances and Fits",
+      "hours": null,
+      "topics": [
+        "Dimensional and geometric tolerances",
+        "Impact of tolerances on manufacturability and cost",
+        "Selective assembly and statistical tolerancing",
+        "Design considerations for interchangeable parts",
+        "Use of GD&T (Geometric Dimensioning and Tolerancing)"
+      ],
+      "raw_text": "09 Hrs. \u2022 Dimensional and geometric tolerances. \u2022 Impact of tolerances on manufacturability and cost. \u2022 Selective assembly and statistical tolerancing. \u2022 Design considerations for interchangeable parts. \u2022 Use of GD&T (Geometric Dimensioning and Tolerancing)."
+    },
+    {
+      "unit_number": 3,
+      "title": "DFM for Machining Processes",
+      "hours": null,
+      "topics": [
+        "Design recommendations for turning, milling, drilling, and grinding",
+        "Influence of design on tool life, surface finish, and machining time",
+        "Design features to avoid machining problems (undercuts, sharp corners, etc.)",
+        "Material selection and machinability considerations"
+      ],
+      "raw_text": "09 Hrs. \u2022 Design recommendations for turning, milling, drilling, and grinding. \u2022 Influence of design on tool life, surface finish, and machining time. \u2022 Design features to avoid machining problems (undercuts, sharp corners, etc.). \u2022 Material selection and machinability considerations."
+    },
+    {
+      "unit_number": 4,
+      "title": "DFM for Casting, Forging, and Welding",
+      "hours": null,
+      "topics": [
+        "Design guidelines for cast components: wall thickness, draft angles, risers",
+        "Design considerations for forgings: grain flow, flash, die parting line",
+        "Welding design: joint types, distortions, residual stresses, accessibility",
+        "Defect minimization through better design"
+      ],
+      "raw_text": "09 Hrs. \u2022 Design guidelines for cast components: wall thickness, draft angles, risers. \u2022 Design considerations for forgings: grain flow, flash, die parting line. \u2022 Welding design: joint types, distortions, residual stresses, accessibility. \u2022 Defect minimization through better design."
+    },
+    {
+      "unit_number": 5,
+      "title": "DFM for Sheet Metal and Plastic Parts",
+      "hours": null,
+      "topics": [
+        "Design principles for shearing, bending, deep drawing",
+        "Design for press working tools",
+        "Design for injection molding, blow molding, and extrusion",
+        "Minimizing defects like warping, shrinkage, sink marks",
+        "Assembly considerations for plastic parts (snap fits, welding, adhesives)"
+      ],
+      "raw_text": "09 Hrs. \u2022 Design principles for shearing, bending, deep drawing. \u2022 Design for press working tools. \u2022 Design for injection molding, blow molding, and extrusion. \u2022 Minimizing defects like warping, shrinkage, sink marks. \u2022 Assembly considerations for plastic parts (snap fits, welding, adhesives)."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

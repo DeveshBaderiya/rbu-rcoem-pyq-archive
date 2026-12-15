@@ -1,0 +1,46 @@
+{
+  "course_slug": "advanced-competitive-coding",
+  "course_code": "24CS18PR0607",
+  "course_name": "Advanced Competitive Coding",
+  "source_file": "BCA-2024-2028.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Minimum 7-8 practical\u2019s and assignments based on but not limited to th",
+      "hours": null,
+      "topics": [
+        "Minimum 7-8 practical\u2019s and assignments based on but not limited to the following topics: 1",
+        "Time & Space Complexity Analysis (Advanced) 2",
+        "Sorting Techniques and Binary Search 3",
+        "Recursion and Backtracking 4",
+        "Greedy Algorithms and Divide & Conquer 5",
+        "Tree Problems \u2013 BST Insertion, Views (Top, Left, Right, Bottom), Path-Based"
+      ],
+      "raw_text": "Minimum 7-8 practical\u2019s and assignments based on but not limited to the following topics: 1. Time & Space Complexity Analysis (Advanced) 2. Sorting Techniques and Binary Search 3. Recursion and Backtracking 4. Greedy Algorithms and Divide & Conquer 5. Tree Problems \u2013 BST Insertion, Views (Top, Left, Right, Bottom), Path-Based"
+    },
+    {
+      "unit_number": 2,
+      "title": "Problems",
+      "hours": null,
+      "topics": [
+        "Sliding Window, Subarrays, Two Pointer Technique 7",
+        "Dynamic Programming \u2013 Memoization vs Tabulation 8",
+        "One-Dimensional and Two-Dimensional DP 9",
+        "Graph Traversal Algorithms \u2013 BFS, DFS 10",
+        "MST, Dijkstra\u2019s Algorithm, Bellman-Ford Algorithm 11",
+        "Stack/Queue-Based Problem Solving Note : Platforms Used: Codeforces",
+        "AtCoder",
+        "Code Chef (Intermediate)",
+        "LeetCode (Medium"
+      ],
+      "raw_text": "6. Sliding Window, Subarrays, Two Pointer Technique 7. Dynamic Programming \u2013 Memoization vs Tabulation 8. One-Dimensional and Two-Dimensional DP 9. Graph Traversal Algorithms \u2013 BFS, DFS 10. MST, Dijkstra\u2019s Algorithm, Bellman-Ford Algorithm 11. Stack/Queue-Based Problem Solving Note : Platforms Used: Codeforces, AtCoder, Code Chef (Intermediate), LeetCode (Medium"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

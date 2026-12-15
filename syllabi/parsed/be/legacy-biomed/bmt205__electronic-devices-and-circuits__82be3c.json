@@ -1,0 +1,102 @@
+{
+  "course_slug": "electronic-devices-and-circuits",
+  "course_code": "BMT205",
+  "course_name": "Electronic Devices and Circuits",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Module \u2013 1 Bipolar Junction Transistors",
+      "hours": null,
+      "topics": [
+        "Device structure and Physical Operation",
+        "Current Components in BJT",
+        "Input- Output and Transfer characteristics in CB,CC and CE configuration",
+        "Load line concept",
+        "Biasing techniques",
+        "Bias Stability",
+        "The Ebers-Moll Model and small signal model of BJT",
+        "Applications of BJT"
+      ],
+      "raw_text": "Device structure and Physical Operation, Current Components in BJT, Input- Output and Transfer characteristics in CB,CC and CE configuration, Load line concept, Biasing techniques, Bias Stability, The Ebers-Moll Model and small signal model of BJT, Applications of BJT."
+    },
+    {
+      "unit_number": 2,
+      "title": "Module \u2013 2 Field-effect Transistors",
+      "hours": null,
+      "topics": [
+        "FET",
+        "MOSFET \u2013 Classification",
+        "Construction",
+        "Physical Operation",
+        "Volt-Ampere Characteristics",
+        "DC operating point",
+        "biasing the MOSFET",
+        "small signal model of the MOSFET",
+        "small signal analysis",
+        "Applications of MOSFET: Switch",
+        "Amplifier",
+        "Digital Logic Inverter"
+      ],
+      "raw_text": "FET, MOSFET \u2013 Classification, Construction, Physical Operation, Volt-Ampere Characteristics, DC operating point, biasing the MOSFET; small signal model of the MOSFET, small signal analysis, Applications of MOSFET: Switch, Amplifier, Digital Logic Inverter."
+    },
+    {
+      "unit_number": 3,
+      "title": "Module \u2013 3 Basic BJT & MOSFET Amplifiers",
+      "hours": null,
+      "topics": [
+        "Classification of amplifiers",
+        "distortions in amplifiers",
+        "basic configurations of MOSFET amplifier",
+        "low frequency and high frequency response",
+        "effect of emitter (or source) bypass capacitor on the frequency response of amplifier",
+        "High frequency model of the MOSFET",
+        "Miller's theorem"
+      ],
+      "raw_text": "Classification of amplifiers, distortions in amplifiers, basic configurations of MOSFET amplifier, low frequency and high frequency response, effect of emitter (or source) bypass capacitor on the frequency response of amplifier, High frequency model of the MOSFET, Miller's theorem."
+    },
+    {
+      "unit_number": 4,
+      "title": "Module \u2013 4 Feedback amplifier & Stability",
+      "hours": null,
+      "topics": [
+        "General Feedback amplifier Structure",
+        "Properties of Negative Feedback",
+        "Basic Feedback Topologies",
+        "The Stability of Amplifier"
+      ],
+      "raw_text": "General Feedback amplifier Structure, Properties of Negative Feedback, Basic Feedback Topologies, The Stability of Amplifier. |"
+    },
+    {
+      "unit_number": 5,
+      "title": "Module \u2013 5 Power Amplifiers",
+      "hours": null,
+      "topics": [
+        "Class-A/class-B/class-C",
+        "push-pull amplifier, class-AB power amplifier"
+      ],
+      "raw_text": "Class-A/class-B/class-C; push-pull amplifier, class-AB power amplifier."
+    },
+    {
+      "unit_number": 6,
+      "title": "Module \u2013 6 Differential Amplifier",
+      "hours": null,
+      "topics": [
+        "Basic differential amplifier and its operation using MOS transistor",
+        "dc characteristics",
+        "operation with common mode and differential mode input voltage",
+        "common mode gain",
+        "differential mode gain and CMRR",
+        "Constant current source and current mirror circuits"
+      ],
+      "raw_text": "Basic differential amplifier and its operation using MOS transistor, dc characteristics, operation with common mode and differential mode input voltage, common mode gain, differential mode gain and CMRR, Constant current source and current mirror circuits."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

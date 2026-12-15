@@ -1,0 +1,98 @@
+{
+  "course_slug": "fundamentals-of-ai-and-machine-learning",
+  "course_code": "24EE01TH0404",
+  "course_name": "Fundamentals of AI and Machine Learning",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of AI: Overview of AI and its applications",
+      "hours": 5,
+      "topics": [
+        "Foundations of AI: Overview of AI and its applications",
+        "Intelligent Agents",
+        "Problem Solving: Uninformed and Informed Search",
+        "Local search",
+        "Constraint Satisfaction Problems",
+        "Game Trees: Minimax and Alpha-Beta Pruning"
+      ],
+      "raw_text": "Foundations of AI: Overview of AI and its applications, Intelligent Agents, Problem Solving: Uninformed and Informed Search, Local search, Constraint Satisfaction Problems, Game Trees: Minimax and Alpha-Beta Pruning."
+    },
+    {
+      "unit_number": 2,
+      "title": "Knowledge Representation and Reasoning: Propositional and first-order ",
+      "hours": 6,
+      "topics": [
+        "Knowledge Representation and Reasoning: Propositional and first-order logic",
+        "Inference methods and rule-based systems",
+        "Probabilistic Reasoning: Probability theory",
+        "Bayesian networks",
+        "and decision theory",
+        "Naive Bayes classifier",
+        "Bayes optimal classifiers, Maximum Likelihood Estimation, MAP"
+      ],
+      "raw_text": "Knowledge Representation and Reasoning: Propositional and first-order logic, Inference methods and rule-based systems, Probabilistic Reasoning: Probability theory, Bayesian networks, and decision theory, Naive Bayes classifier; Bayes optimal classifiers, Maximum Likelihood Estimation, MAP;"
+    },
+    {
+      "unit_number": 3,
+      "title": "Foundations for ML and EDA: Introduction to machine learning and its t",
+      "hours": 7,
+      "topics": [
+        "Foundations for ML and EDA: Introduction to machine learning and its types",
+        "parametric vs non- parametric models",
+        "machine Learning pipeline",
+        "Exploratory Data Analysis- Data Cleaning",
+        "Handling Missing Values",
+        "Outlier Detection",
+        "Feature Selection Techniques",
+        "Feature Scaling and Transformation",
+        "Handling Imbalanced Data",
+        "Dimensionality Reduction (PCA)"
+      ],
+      "raw_text": "Foundations for ML and EDA: Introduction to machine learning and its types, parametric vs non- parametric models, machine Learning pipeline. Exploratory Data Analysis- Data Cleaning, Handling Missing Values, Outlier Detection, Feature Selection Techniques, Feature Scaling and Transformation, Handling Imbalanced Data, Dimensionality Reduction (PCA)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Supervised learning algorithms: Gradient Descent",
+      "hours": 9,
+      "topics": [
+        "Supervised learning algorithms: Gradient Descent",
+        "Linear and Logistic Regression",
+        "Multivariate and Polynomial Regression \u2013 Bias/Variance Trade-off",
+        "overfitting and under fitting",
+        "Regularization",
+        "Decision Trees and Random Forests",
+        "Support Vector Machines, K-Nearest Neighbors"
+      ],
+      "raw_text": "Supervised learning algorithms: Gradient Descent, Linear and Logistic Regression, Multivariate and Polynomial Regression \u2013 Bias/Variance Trade-off, overfitting and under fitting, Regularization. Decision Trees and Random Forests. Support Vector Machines, K-Nearest Neighbors."
+    },
+    {
+      "unit_number": 5,
+      "title": "Unsupervised learning & Model Evaluation: K-means clustering",
+      "hours": 8,
+      "topics": [
+        "Unsupervised learning & Model Evaluation: K-means clustering",
+        "Hierarchical Clustering",
+        "DBSCAN",
+        "Anomaly Detection: Isolation Forests",
+        "One-Class SVM",
+        "Evaluation and Model Selection: Performance Metrics: Accuracy",
+        "Precision",
+        "Recall",
+        "F1-score",
+        "Confusion Matrix",
+        "ROC & AUC Curves",
+        "Evaluation Measures",
+        "Cross-Validation techniques"
+      ],
+      "raw_text": "Unsupervised learning & Model Evaluation: K-means clustering, Hierarchical Clustering, DBSCAN, Anomaly Detection: Isolation Forests, One-Class SVM. Evaluation and Model Selection: Performance Metrics: Accuracy, Precision, Recall, F1-score, Confusion Matrix, ROC & AUC Curves, Evaluation Measures, Cross-Validation techniques."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

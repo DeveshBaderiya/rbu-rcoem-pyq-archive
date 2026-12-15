@@ -1,0 +1,123 @@
+{
+  "course_slug": "software-engineering",
+  "course_code": "24EE01TH0602",
+  "course_name": "Software Engineering",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Software Engineering, Exploratory style versus Software Engineering",
+      "hours": null,
+      "topics": [
+        "Shortcoming of exploratory style",
+        "Basic principles to hadle complexity",
+        "Some basic issues: Types of software projects",
+        "software services",
+        "Emergence of software engineering principles",
+        "Evolution of design techniques"
+      ],
+      "raw_text": "Shortcoming of exploratory style, Basic principles to hadle complexity, Some basic issues: Types of software projects, software services, Emergence of software engineering principles, Evolution of design techniques."
+    },
+    {
+      "unit_number": 2,
+      "title": "Software Process Models, Basic concepts of classical Waterfall Model, Stages of Waterfall",
+      "hours": null,
+      "topics": [
+        "Model",
+        "Iterative Waterfall Model",
+        "V-Model and Prototyping Model",
+        "Incremental Model",
+        "Evolutionary Model",
+        "Agile Model",
+        "Extreme Programming and Scrum",
+        "Scrum Life Cycle Model",
+        "Case Study on software development life cycle (SDLC)"
+      ],
+      "raw_text": "Model, Iterative Waterfall Model, V-Model and Prototyping Model, Incremental Model, Evolutionary Model, Agile Model, Extreme Programming and Scrum, Scrum Life Cycle Model, Case Study on software development life cycle (SDLC)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Basic testing concepts, levels of testing, Errors, Faults and Failure, Unit, Integration and",
+      "hours": null,
+      "topics": [
+        "System Testing",
+        "Test data",
+        "Test cases",
+        "and Test Suite",
+        "Pesticide effect",
+        "Validation Testing",
+        "Debugging",
+        "Software Testing fundamentals",
+        "Black Box Testing",
+        "White Box Testing",
+        "Web Testing",
+        "Test case design",
+        "building",
+        "execution",
+        "Automated Testing",
+        "Path Testing, Case Study on Software Testing Life Cycle (STLC)"
+      ],
+      "raw_text": "System Testing, Test data, Test cases, and Test Suite, Pesticide effect, Validation Testing, System Testing, Debugging. Software Testing fundamentals, Black Box Testing, White Box Testing, Web Testing, Test case design, building, execution, Automated Testing. Path Testing, Case Study on Software Testing Life Cycle (STLC)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Software Project management- Plans, Methods and Methodology, The Business Case, Project",
+      "hours": null,
+      "topics": [
+        "Success and Failure",
+        "Project Evaluation",
+        "Cost-benefit evaluation technique",
+        "Project Planning- stepwise project Planning",
+        "Software Effort Estimation- Albrecht Function Point Analysis",
+        "COSMIC Function Point",
+        "Cost Estimation",
+        "Project Scheduling"
+      ],
+      "raw_text": "Success and Failure, Project Evaluation, Cost-benefit evaluation technique, Project Planning- stepwise project Planning, Software Effort Estimation- Albrecht Function Point Analysis, COSMIC Function Point, Cost Estimation, Project Scheduling."
+    },
+    {
+      "unit_number": 5,
+      "title": "Resource allocation: Introduction, Nature of Resources, Identifying Resource Requirement",
+      "hours": null,
+      "topics": [
+        "scheduling Resourses",
+        "Project Monitoring and Control",
+        "Project Control Cycle",
+        "Configuration Management",
+        "Process",
+        "Configuration Management Tool",
+        "Project Management Tools",
+        "Contract Management: Managing Contracts",
+        "Types of Contracts",
+        "stages in contract placement",
+        "contract checklist",
+        "Project Close out, Reasons of Project Closure, Project Closure process and report"
+      ],
+      "raw_text": "scheduling Resourses, Project Monitoring and Control, Project Control Cycle, Configuration Management, Process, Configuration Management Tool, Project Management Tools. Contract Management: Managing Contracts, Types of Contracts, stages in contract placement, contract checklist. Project Close out, Reasons of Project Closure, Project Closure process and report."
+    },
+    {
+      "unit_number": 6,
+      "title": "Software Quality Management: Introduction to Software Quality, Evolution of quality systems",
+      "hours": null,
+      "topics": [
+        "Quality Control",
+        "Quality Assurance",
+        "Total Quality Management",
+        "Process Improvement",
+        "Process and Product Quality",
+        "CMM (Capability Maturity Model)",
+        "Personal Software Process (PSP) Software Reliability",
+        "Software Testing",
+        "Risk management"
+      ],
+      "raw_text": "Quality Control, Quality Assurance, Total Quality Management, Process Improvement, Process and Product Quality, CMM (Capability Maturity Model), Personal Software Process (PSP) Software Reliability, Software Testing. Risk management"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

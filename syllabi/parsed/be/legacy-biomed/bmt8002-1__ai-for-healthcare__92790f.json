@@ -1,0 +1,97 @@
+{
+  "course_slug": "ai-for-healthcare",
+  "course_code": "BMT8002-1",
+  "course_name": "AI for Healthcare",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Advanced AI in Healthcare : Evolution from machine learning to advance",
+      "hours": 7,
+      "topics": [
+        "Advanced AI in Healthcare : Evolution from machine learning to advanced AI in healthcare",
+        "limitations of traditional ML models in clinical settings",
+        "introduction to deep learning in healthcare",
+        "overview of AI-driven healthcare systems",
+        "role of AI in precision medicine and personalized healthcare"
+      ],
+      "raw_text": "Advanced AI in Healthcare : Evolution from machine learning to advanced AI in healthcare, limitations of traditional ML models in clinical settings, introduction to deep learning in healthcare, overview of AI-driven healthcare systems, role of AI in precision medicine and personalized healthcare."
+    },
+    {
+      "unit_number": 2,
+      "title": "Deep Learning for Medical Imaging : Advanced convolutional neural netw",
+      "hours": 6,
+      "topics": [
+        "Deep Learning for Medical Imaging : Advanced convolutional neural networks (CNNs)",
+        "image classification and segmentation",
+        "U-Net architecture",
+        "transfer learning in medical imaging",
+        "applications in radiology and pathology"
+      ],
+      "raw_text": "Deep Learning for Medical Imaging : Advanced convolutional neural networks (CNNs), image classification and segmentation, U-Net architecture, transfer learning in medical imaging, applications in radiology and pathology."
+    },
+    {
+      "unit_number": 3,
+      "title": "AI for Multimodal Healthcare Data : Integration of imaging",
+      "hours": 6,
+      "topics": [
+        "AI for Multimodal Healthcare Data : Integration of imaging",
+        "biosignals (ECG/EEG)",
+        "and electronic health records (EHR)",
+        "sequence models (LSTM/GRU)",
+        "multimodal learning",
+        "AI- based clinical decision support systems"
+      ],
+      "raw_text": "AI for Multimodal Healthcare Data : Integration of imaging, biosignals (ECG/EEG), and electronic health records (EHR), sequence models (LSTM/GRU), multimodal learning, AI- based clinical decision support systems."
+    },
+    {
+      "unit_number": 4,
+      "title": "Generative AI and Emerging Techniques: Autoencoders",
+      "hours": 6,
+      "topics": [
+        "Generative AI and Emerging Techniques: Autoencoders",
+        "Generative Adversarial Networks (GANs)",
+        "synthetic medical data generation",
+        "introduction to transformer models",
+        "applications in medical report generation and NLP in healthcare"
+      ],
+      "raw_text": "Generative AI and Emerging Techniques: Autoencoders, Generative Adversarial Networks (GANs), synthetic medical data generation, introduction to transformer models, applications in medical report generation and NLP in healthcare."
+    },
+    {
+      "unit_number": 5,
+      "title": "Explainable and Trustworthy AI : Explainability in healthcare AI",
+      "hours": 5,
+      "topics": [
+        "Explainable and Trustworthy AI : Explainability in healthcare AI",
+        "interpretability techniques (Grad-CAM, LIME)",
+        "fairness and bias in datasets",
+        "robustness and validation of AI models in clinical settings"
+      ],
+      "raw_text": "Explainable and Trustworthy AI : Explainability in healthcare AI, interpretability techniques (Grad-CAM, LIME), fairness and bias in datasets, robustness and validation of AI models in clinical settings."
+    },
+    {
+      "unit_number": 6,
+      "title": "Deployment",
+      "hours": 5,
+      "topics": [
+        "Deployment",
+        "Regulation and Ethics : Deployment of AI systems in healthcare environments",
+        "integration with hospital systems",
+        "real-time and edge AI applications",
+        "regulatory frameworks (overview)",
+        "ethical",
+        "legal",
+        "and societal implications",
+        "case studies"
+      ],
+      "raw_text": "Deployment, Regulation and Ethics : Deployment of AI systems in healthcare environments, integration with hospital systems, real-time and edge AI applications, regulatory frameworks (overview), ethical, legal, and societal implications, case studies."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

@@ -1,0 +1,78 @@
+{
+  "course_slug": "operation-research",
+  "course_code": "26ES03TH0705-4",
+  "course_name": "Operation Research",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Definition Characteristics and limitations of OR",
+        "linear programming",
+        "solutions of LPP by graphical method and simplex method",
+        "Duality theory",
+        "Sensitivity analysis",
+        "use of software to solve LPP"
+      ],
+      "raw_text": "08 Hrs. Definition Characteristics and limitations of OR, linear programming, solutions of LPP by graphical method and simplex method, Duality theory, Sensitivity analysis, use of software to solve LPP."
+    },
+    {
+      "unit_number": 2,
+      "title": "08 Hrs",
+      "hours": null,
+      "topics": [
+        "Assignment Model",
+        "Travelling Salesman Problem by branch and bound method",
+        "Transshipment model",
+        "Transportation Model"
+      ],
+      "raw_text": "Assignment Model, Travelling Salesman Problem by branch and bound method, Transshipment model, Transportation Model"
+    },
+    {
+      "unit_number": 3,
+      "title": "08 Hrs",
+      "hours": null,
+      "topics": [
+        "Dynamic programming structure and characteristics of Dynamic programming application of Dynamic programming to resource allocation"
+      ],
+      "raw_text": "Dynamic programming structure and characteristics of Dynamic programming application of Dynamic programming to resource allocation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Project Management",
+      "hours": null,
+      "topics": [
+        "Drawing of Network",
+        "CPM & PERT",
+        "probability of completion of project",
+        "cost analysis",
+        "Allocation and updating of Networks",
+        "Project Management Software"
+      ],
+      "raw_text": "08 Hrs. Drawing of Network, CPM & PERT, probability of completion of project, cost analysis, Allocation and updating of Networks, Project Management Software."
+    },
+    {
+      "unit_number": 5,
+      "title": "Replacement Models",
+      "hours": null,
+      "topics": [
+        "Concept of equivalence",
+        "Interest Rate",
+        "Present worth",
+        "economic evaluations of Alternatives",
+        "Group replacement models",
+        "Use of spreadsheet tool to solve replacement problem"
+      ],
+      "raw_text": "08 Hrs. Concept of equivalence, Interest Rate, Present worth, economic evaluations of Alternatives, Group replacement models. Use of spreadsheet tool to solve replacement problem"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

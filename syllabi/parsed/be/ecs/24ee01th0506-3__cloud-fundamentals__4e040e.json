@@ -1,0 +1,117 @@
+{
+  "course_slug": "cloud-fundamentals",
+  "course_code": "24EE01TH0506-3",
+  "course_name": "Cloud Fundamentals",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cloud Computing (5\u20136 Hours)",
+      "hours": null,
+      "topics": [
+        "Evolution of computing: Distributed \u2192 Grid \u2192 Cloud",
+        "Basic concepts: Utility computing",
+        "on- demand services Cloud characteristics: elasticity",
+        "scalability",
+        "multi-tenancy",
+        "Basics of networking for cloud (datacentres, servers, storage)",
+        "Role of data centres and edge computing Industry Focus: Hyperscale data centers",
+        "CDN",
+        "edge-cloud trends"
+      ],
+      "raw_text": "Evolution of computing: Distributed \u2192 Grid \u2192 Cloud , Basic concepts: Utility computing, on- demand services Cloud characteristics: elasticity, scalability, multi-tenancy , Basics of networking for cloud (datacentres, servers, storage), Role of data centres and edge computing Industry Focus: Hyperscale data centers, CDN, edge-cloud trends"
+    },
+    {
+      "unit_number": 2,
+      "title": "Cloud Architecture & Service Models (5\u20136 Hours)",
+      "hours": null,
+      "topics": [
+        "Cloud architecture (front-end & back-end)",
+        "Service Models",
+        "IaaS",
+        "PaaS",
+        "SaaS",
+        "Deployment Models",
+        "Public",
+        "Private",
+        "Hybrid",
+        "Multi-cloud",
+        "Case studies: AWS",
+        "Azure",
+        "Google Cloud Industry Focus: Multi-cloud strategies",
+        "vendor lock-in issues"
+      ],
+      "raw_text": "Cloud architecture (front-end & back-end) , Service Models: , IaaS, PaaS, SaaS , Deployment Models: , Public, Private, Hybrid, Multi-cloud, Case studies: AWS, Azure, Google Cloud Industry Focus: Multi-cloud strategies, vendor lock-in issues"
+    },
+    {
+      "unit_number": 3,
+      "title": "Virtualization and Containerization",
+      "hours": 6,
+      "topics": [
+        "Virtualization concepts (Hypervisors: Type 1 & Type 2)",
+        "VM provisioning and management",
+        "Containerization: Docker basics",
+        "Containers vs VMs",
+        "Introduction to orchestration (Kubernetes basics) Industry Focus: Microservices",
+        "container-based deployment"
+      ],
+      "raw_text": "Virtualization concepts (Hypervisors: Type 1 & Type 2) , VM provisioning and management, Containerization: Docker basics , Containers vs VMs , Introduction to orchestration (Kubernetes basics) Industry Focus: Microservices, container-based deployment"
+    },
+    {
+      "unit_number": 4,
+      "title": "Cloud Storage, Networking & Resource Management (5\u20136 Hours)",
+      "hours": null,
+      "topics": [
+        "Cloud storage types: Object",
+        "Block",
+        "File storage",
+        "Virtual networking: VPC",
+        "Subnets",
+        "Load balancing",
+        "Resource provisioning and scheduling",
+        "Auto-scaling and elasticity Industry Focus: Cost optimization",
+        "autoscaling policies"
+      ],
+      "raw_text": "Cloud storage types: Object, Block, File storage, Virtual networking: VPC, Subnets, Load balancing, Resource provisioning and scheduling, Auto-scaling and elasticity Industry Focus: Cost optimization, autoscaling policies"
+    },
+    {
+      "unit_number": 5,
+      "title": "Cloud Security and Fault Tolerance (5\u20136 Hours)",
+      "hours": null,
+      "topics": [
+        "Cloud security fundamentals: CIA triad (Confidentiality, Integrity, Availability)",
+        "Identity & Access Management (IAM)",
+        "Data security and encryption",
+        "Fault tolerance: Backup",
+        "Pag replication",
+        "disaster recovery ,Compliance and governance Industry Focus: Zero Trust security",
+        "shared responsibility model"
+      ],
+      "raw_text": "Cloud security fundamentals: CIA triad (Confidentiality, Integrity, Availability), Identity & Access Management (IAM), Data security and encryption, Fault tolerance: Backup, 124|Pag replication, disaster recovery ,Compliance and governance Industry Focus: Zero Trust security, shared responsibility model"
+    },
+    {
+      "unit_number": 6,
+      "title": "Cloud Platforms and Use Cases (5\u20136 Hours)",
+      "hours": null,
+      "topics": [
+        "Overview of major platforms: AWS",
+        "Microsoft Azure",
+        "Google Cloud",
+        "Cloud application deployment lifecycle",
+        "DevOps basics in cloud",
+        "Use cases: Smart healthcare",
+        "IoT cloud integration",
+        "Industry 4.0 applications Industry Focus: Serverless computing",
+        "CI/CD pipelines"
+      ],
+      "raw_text": "Overview of major platforms: AWS, Microsoft Azure, Google Cloud , Cloud application deployment lifecycle, DevOps basics in cloud, Use cases: Smart healthcare , IoT cloud integration , Industry 4.0 applications Industry Focus: Serverless computing, CI/CD pipelines"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

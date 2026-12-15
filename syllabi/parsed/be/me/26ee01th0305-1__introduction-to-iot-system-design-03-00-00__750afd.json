@@ -1,0 +1,74 @@
+{
+  "course_slug": "introduction-to-iot-system-design-03-00-00",
+  "course_code": "26EE01TH0305-1",
+  "course_name": "Introduction to IoT System Design 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO IOT SYSTEMS",
+      "hours": null,
+      "topics": [
+        "0 Definition and characteristics of IoT",
+        "basic concept of IoT architecture: layers and components",
+        "overview of IoT system design considerations",
+        "applications of IoT in environmental sustainability"
+      ],
+      "raw_text": "0 Definition and characteristics of IoT, basic concept of IoT architecture: layers and components, overview of IoT system design considerations, applications of IoT in environmental sustainability."
+    },
+    {
+      "unit_number": 2,
+      "title": "IOT SYSTEM DESIGN METHODOLOGY",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of IoT design methodology: requirement analysis",
+        "system design and implementation",
+        "overview of design constraints for IoT systems",
+        "basic concept of IoT design tools"
+      ],
+      "raw_text": "0 Basic concept of IoT design methodology: requirement analysis, system design and implementation, overview of design constraints for IoT systems, basic concept of IoT design tools."
+    },
+    {
+      "unit_number": 3,
+      "title": "SENSORS, ACTUATORS AND COMMUNICATION MODULES",
+      "hours": null,
+      "topics": [
+        "0 Overview of sensors and actuators used in IoT system design",
+        "basic concept of communication modules: Wi-Fi",
+        "Bluetooth and Zigbee",
+        "overview of module selection criteria"
+      ],
+      "raw_text": "0 Overview of sensors and actuators used in IoT system design, basic concept of communication modules: Wi-Fi, Bluetooth and Zigbee, overview of module selection criteria."
+    },
+    {
+      "unit_number": 4,
+      "title": "HARDWARE AND SOFTWARE COMPONENTS OF IOT SYSTEMS",
+      "hours": null,
+      "topics": [
+        "0 Overview of IoT hardware platforms: microcontrollers and development boards",
+        "basic concept of IoT software components: firmware and middleware",
+        "basic concept of IoT operating systems"
+      ],
+      "raw_text": "0 Overview of IoT hardware platforms: microcontrollers and development boards, basic concept of IoT software components: firmware and middleware, basic concept of IoT operating systems."
+    },
+    {
+      "unit_number": 5,
+      "title": "DESIGNING AN END-TO-END IOT SYSTEM",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of designing a basic end-to-end IoT system",
+        "integration of hardware and software components",
+        "overview of testing and validation of IoT system design",
+        "case studies of IoT system design"
+      ],
+      "raw_text": "0 Basic concept of designing a basic end-to-end IoT system, integration of hardware and software components, overview of testing and validation of IoT system design, case studies of IoT system design."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

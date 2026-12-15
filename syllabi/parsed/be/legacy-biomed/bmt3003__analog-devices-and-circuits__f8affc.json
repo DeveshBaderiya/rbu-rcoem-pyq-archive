@@ -1,0 +1,51 @@
+{
+  "course_slug": "analog-devices-and-circuits",
+  "course_code": "BMT3003",
+  "course_name": "Analog Devices and Circuits",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 3,
+      "title": "Fundamental of Amplifier",
+      "hours": null,
+      "topics": [
+        "Frequency response of amplifier",
+        "Feedback amplifier",
+        "Power Amplifiers",
+        "Basic differential amplifier and its operation. dc characteristics",
+        "operation with common mode and differential mode input voltage",
+        "common mode gain",
+        "differential mode gain and CMRR Module \u2013 4 Op-amp fundamentals Block schematic",
+        "Ideal and practical operational amplifier characteristics",
+        "open loop Op-amp circuits",
+        "concept of virtual ground and negative feedback in Op_amp circuits",
+        "Module \u2013 5 Op_amp basic circuits Inverting and Non inverting Op-amp circuits with negative feedback",
+        "Voltage gain",
+        "input resistance",
+        "output resistance",
+        "Bandwidth of Op_amp with negative feedback",
+        "Op-amp parameters: Offset voltage",
+        "bias and offset current",
+        "CMRR",
+        "Slew rate",
+        "Module \u2013 6 Opamp applications Summing amplifiers",
+        "integrators and differentiators",
+        "difference amplifiers",
+        "instrumentation amplifiers",
+        "Op-amp based sinusoidal oscillators",
+        "Op-amp based filters ,Clipper",
+        "Clamper",
+        "Comparators",
+        "Schmitt trigger circuits"
+      ],
+      "raw_text": "Frequency response of amplifier, Feedback amplifier, Power Amplifiers, Basic differential amplifier and its operation. dc characteristics, operation with common mode and differential mode input voltage, common mode gain, differential mode gain and CMRR Module \u2013 4 Op-amp fundamentals Block schematic, Ideal and practical operational amplifier characteristics, open loop Op-amp circuits, concept of virtual ground and negative feedback in Op_amp circuits. Module \u2013 5 Op_amp basic circuits Inverting and Non inverting Op-amp circuits with negative feedback, Voltage gain, input resistance, output resistance, Bandwidth of Op_amp with negative feedback, Op-amp parameters: Offset voltage, bias and offset current, CMRR, Slew rate. Module \u2013 6 Opamp applications Summing amplifiers, integrators and differentiators, difference amplifiers, instrumentation amplifiers, Op-amp based sinusoidal oscillators, Op-amp based filters ,Clipper, Clamper, Comparators, Schmitt trigger circuits."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

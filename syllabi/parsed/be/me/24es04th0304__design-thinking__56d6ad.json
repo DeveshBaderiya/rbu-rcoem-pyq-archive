@@ -1,0 +1,99 @@
+{
+  "course_slug": "design-thinking",
+  "course_code": "24ES04TH0304",
+  "course_name": "Design Thinking",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION",
+      "hours": null,
+      "topics": [
+        "Making a case for creativity",
+        "Creative thinking as a skill",
+        "valuing diversity in thinking: Thinking preferences",
+        "Creativity styles",
+        "Creativity in problem solving"
+      ],
+      "raw_text": "9 Hrs. Making a case for creativity, Creative thinking as a skill, valuing diversity in thinking: Thinking preferences, Creativity styles, Creativity in problem solving"
+    },
+    {
+      "unit_number": 2,
+      "title": "Pattern Breaking",
+      "hours": null,
+      "topics": [
+        "Thinking differently",
+        "Lateral thinking",
+        "Mind stimulation: games",
+        "brain- twisters and puzzles",
+        "Idea- collection processes",
+        "Brainstorming/Brain writing",
+        "The SCAMPER methods",
+        "Metaphoric thinking",
+        "Outrageous thinking",
+        "Mapping thoughts",
+        "other (new approaches)"
+      ],
+      "raw_text": "9 Hrs. Thinking differently, Lateral thinking, Mind stimulation: games, brain- twisters and puzzles, Idea- collection processes, Brainstorming/Brain writing, The SCAMPER methods, Metaphoric thinking, Outrageous thinking, Mapping thoughts, other (new approaches)"
+    },
+    {
+      "unit_number": 3,
+      "title": "9 Hrs",
+      "hours": null,
+      "topics": [
+        "Using Math and Science",
+        "Systematic logical thinking",
+        "Using math concepts",
+        "Eight- Dimensional (8D) Approach to Ideation: Uniqueness",
+        "Dimensionality",
+        "Directionality",
+        "Consolidation",
+        "Segmentation",
+        "Modification",
+        "Similarity",
+        "and Experimentation"
+      ],
+      "raw_text": "Using Math and Science, Systematic logical thinking, Using math concepts, Eight- Dimensional (8D) Approach to Ideation: Uniqueness, Dimensionality, Directionality, Consolidation, Segmentation, Modification, Similarity, and Experimentation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Systematic Inventive Thinking",
+      "hours": null,
+      "topics": [
+        "Systematic inventive thinking: The TRIZ methodology",
+        "Decision and Evaluation: Focused thinking framework",
+        "six thinking hats",
+        "and Ethical considerations"
+      ],
+      "raw_text": "9 Hrs. Systematic inventive thinking: The TRIZ methodology, Decision and Evaluation: Focused thinking framework, six thinking hats, and Ethical considerations."
+    },
+    {
+      "unit_number": 5,
+      "title": "Design for Innovation",
+      "hours": null,
+      "topics": [
+        "Introduction to design for interaction",
+        "nine lessons for innovation",
+        "difference in creativity and innovation",
+        "Building blocks for innovation"
+      ],
+      "raw_text": "9 Hrs. Introduction to design for interaction, nine lessons for innovation, difference in creativity and innovation, Building blocks for innovation"
+    },
+    {
+      "unit_number": 6,
+      "title": "IntellectualProperty: Introduction to intellectual property: Patents, Trademarks 9Hrs",
+      "hours": null,
+      "topics": [
+        "Trade Secret, Unfair Competition"
+      ],
+      "raw_text": ", Trade Secret, Unfair Competition"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

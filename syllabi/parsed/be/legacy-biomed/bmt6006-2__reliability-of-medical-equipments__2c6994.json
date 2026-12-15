@@ -1,0 +1,80 @@
+{
+  "course_slug": "reliability-of-medical-equipments",
+  "course_code": "BMT6006-2",
+  "course_name": "Reliability of Medical Equipments",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to the concept of reliability related to biomedical devic",
+      "hours": 8,
+      "topics": [
+        "Introduction to the concept of reliability related to biomedical devices",
+        "Reliability and Regulation, Elements of Probability theory, Bays Theorem",
+        "Causes of failures",
+        "Failure data analysis technique",
+        "Mean failure rate",
+        "MTTF (Mean Time To Failure)",
+        "MTBF (Mean Time Between Failure)",
+        "MTTF in terms of failure density",
+        "Reliability in terms of hazard rate and failure density"
+      ],
+      "raw_text": "Introduction to the concept of reliability related to biomedical devices. Reliability and Regulation, Elements of Probability theory, Bays Theorem. Causes of failures, Failure data analysis technique, Mean failure rate, MTTF (Mean Time To Failure), MTBF (Mean Time Between Failure), MTTF in terms of failure density, Reliability in terms of hazard rate and failure density."
+    },
+    {
+      "unit_number": 2,
+      "title": "Reliability modeling, Hazard Models",
+      "hours": 10,
+      "topics": [
+        "Reliability modeling, Hazard Models",
+        "System Reliability",
+        "Mixed configuration",
+        "r-out-of-n structure",
+        "system not reducible to mix configuration",
+        "Logic diagrams",
+        "Fault tree analysis",
+        "Tie-set and Cut-Set method",
+        "Availability and maintainability",
+        "reparable system",
+        "Instantaneous repair rate",
+        "MTTR (Mean Time to Repair)"
+      ],
+      "raw_text": "Reliability modeling, Hazard Models. System Reliability, Mixed configuration, r-out-of-n structure, system not reducible to mix configuration, Logic diagrams. Fault tree analysis, Tie-set and Cut-Set method, Availability and maintainability, reparable system, Instantaneous repair rate, MTTR (Mean Time to Repair)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Designing for Reliability",
+      "hours": 8,
+      "topics": [
+        "Designing for Reliability",
+        "Reliability allocation for a series system",
+        "Worst case design consideration",
+        "Reliability improvement techniques",
+        "Optimization",
+        "Reliability-Cost-trade-off",
+        "Failure mode and effects analysis (FMEA)",
+        "Types of testing in reliability, Safety and Risk Management in biomedical instruments"
+      ],
+      "raw_text": "Designing for Reliability, Reliability allocation for a series system, Worst case design consideration. Reliability improvement techniques, Optimization, Reliability-Cost-trade-off, Failure mode and effects analysis (FMEA). Types of testing in reliability, Safety and Risk Management in biomedical instruments."
+    },
+    {
+      "unit_number": 4,
+      "title": "Electromagnetic Compatibility for healthcare equipment, designing for Electromagnetic",
+      "hours": 9,
+      "topics": [
+        "Compatibility",
+        "Sources of Electromagnetic Interface, Noise and Methods of Noise Coupling",
+        "Electrostatic Discharge, EMC regulations for healthcare equipment",
+        "Medical Device Standards"
+      ],
+      "raw_text": "Compatibility. Sources of Electromagnetic Interface, Noise and Methods of Noise Coupling. Electrostatic Discharge, EMC regulations for healthcare equipment. Medical Device Standards."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

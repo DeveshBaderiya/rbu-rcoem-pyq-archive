@@ -1,0 +1,94 @@
+{
+  "course_slug": "time-series-analysis",
+  "course_code": "24CS02TH0604-3",
+  "course_name": "Time Series Analysis",
+  "source_file": "RBU-CSE-AIDS-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "TIME SERIES DATA",
+      "hours": null,
+      "topics": [
+        "Introduction to Time Series Data",
+        "Real-world Examples (Finance, IoT, Healthcare, E- commerce)",
+        "Components of Time Series (Trend, Seasonality, Cyclic, Irregular)",
+        "Understanding Autocorrelation (ACF) and Partial Autocorrelation (PACF)",
+        "White Noise and Wold Decomposition Concept",
+        "Impulse Response Function",
+        "Superposition Principle",
+        "Parsimonious Models",
+        "Data Preprocessing (Handling Missing Values, Smoothing, Noise Reduction)",
+        "Introduction to Python libraries such as Pandas and NumPy"
+      ],
+      "raw_text": "Introduction to Time Series Data, Real-world Examples (Finance, IoT, Healthcare, E- commerce), Components of Time Series (Trend, Seasonality, Cyclic, Irregular), Understanding Autocorrelation (ACF) and Partial Autocorrelation (PACF), White Noise and Wold Decomposition Concept, Impulse Response Function, Superposition Principle, Parsimonious Models, Data Preprocessing (Handling Missing Values, Smoothing, Noise Reduction), Introduction to Python libraries such as Pandas and NumPy."
+    },
+    {
+      "unit_number": 2,
+      "title": "VISUALIZING TIME SERIES DATA STRUCTURES",
+      "hours": null,
+      "topics": [
+        "Introduction to Data Visualization",
+        "Graphical Analysis of Time Series",
+        "Graph Terminology and Perception",
+        "Principles of Graph Construction and Aspect Ratio",
+        "Time Series Plots",
+        "Moving Averages and Smoothing Techniques",
+        "Identification of Trends",
+        "Seasonality and Outliers",
+        "Good vs Bad Graphics",
+        "Visualization using tools like Matplotlib and Seaborn",
+        "Introduction to dashboards using Power BI/Tableau"
+      ],
+      "raw_text": "Introduction to Data Visualization, Graphical Analysis of Time Series, Graph Terminology and Perception, Principles of Graph Construction and Aspect Ratio, Time Series Plots, Moving Averages and Smoothing Techniques, Identification of Trends, Seasonality and Outliers, Good vs Bad Graphics, Visualization using tools like Matplotlib and Seaborn, Introduction to dashboards using Power BI/Tableau."
+    },
+    {
+      "unit_number": 3,
+      "title": "STATIONARY MODELS",
+      "hours": null,
+      "topics": [
+        "Basics of Stationary Time Series Models (Strict and Weak Stationarity)",
+        "Autoregressive (AR)",
+        "Moving Average (MA)",
+        "and Autoregressive Moving Average (ARMA) Models",
+        "Stationarity and Invertibility Conditions",
+        "Model Identification using ACF and PACF",
+        "Checking for Stationarity using Variogram",
+        "Transformation of Data (Log Transformation, Differencing)",
+        "Model Estimation and Evaluation",
+        "Unit \u2013 IV: NONSTATIONARY AND ADVANCED MODELS Introduction to Nonstationarity",
+        "Detecting Nonstationarity",
+        "Autoregressive Integrated Moving Average (ARIMA) Models",
+        "Forecasting using ARIMA Models",
+        "Seasonal ARIMA (SARIMA) Models",
+        "Exponential Smoothing Techniques (EWMA, Holt-Winters)",
+        "Introduction to Machine Learning approaches for Time Series using Machine Learning",
+        "Implementation basics using Scikit-learn and TensorFlow"
+      ],
+      "raw_text": "Basics of Stationary Time Series Models (Strict and Weak Stationarity), Autoregressive (AR), Moving Average (MA), and Autoregressive Moving Average (ARMA) Models, Stationarity and Invertibility Conditions, Model Identification using ACF and PACF, Checking for Stationarity using Variogram, Transformation of Data (Log Transformation, Differencing), Model Estimation and Evaluation. Unit \u2013 IV: NONSTATIONARY AND ADVANCED MODELS Introduction to Nonstationarity, Detecting Nonstationarity, Autoregressive Integrated Moving Average (ARIMA) Models, Forecasting using ARIMA Models, Seasonal ARIMA (SARIMA) Models, Exponential Smoothing Techniques (EWMA, Holt-Winters), Introduction to Machine Learning approaches for Time Series using Machine Learning, Implementation basics using Scikit-learn and TensorFlow."
+    },
+    {
+      "unit_number": 5,
+      "title": "TIME SERIES MODEL SELECTION AND APPLICATIONS",
+      "hours": null,
+      "topics": [
+        "Introduction to Model Selection",
+        "Finding the \u201cBest\u201d Model",
+        "Model Selection Criteria (AIC, BIC, RMSE, MAE)",
+        "Cross-validation Techniques for Time Series",
+        "Impulse Response Function for Model Comparison",
+        "Comparing Competing Models",
+        "Case Studies (Stock Market Forecasting, Sales Forecasting, IoT Data Analysis)",
+        "Deployment Basics and Dashboard Integration",
+        "Mini Project for Real-world Time Series Forecasting"
+      ],
+      "raw_text": "Introduction to Model Selection, Finding the \u201cBest\u201d Model, Model Selection Criteria (AIC, BIC, RMSE, MAE), Cross-validation Techniques for Time Series, Impulse Response Function for Model Comparison, Comparing Competing Models, Case Studies (Stock Market Forecasting, Sales Forecasting, IoT Data Analysis), Deployment Basics and Dashboard Integration, Mini Project for Real-world Time Series Forecasting."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

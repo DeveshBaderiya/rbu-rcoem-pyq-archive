@@ -1,0 +1,105 @@
+{
+  "course_slug": "industrial-hydraulics-and-pneumatics",
+  "course_code": "24ES55PR1288",
+  "course_name": "Industrial Hydraulics and Pneumatics",
+  "source_file": "M.-Tech.Ind-Automation-Robotics-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fluid Power Principles And Fundamentals (08)",
+      "hours": null,
+      "topics": [
+        "Introduction to Fluid power- Advantages and Applications- Fluid power systems-Hydraulic power pack and compressor system layout- Comparison of Pneumatics with Hydraulic system \u2013 Types of fluids- Properties of fluids Basics of Hydraulics \u2013 Hydrostatic Law- Principles of flow \u2013 Work",
+        "Power and Torque",
+        "Properties of air\u2013 Perfect Gas Laws"
+      ],
+      "raw_text": "Introduction to Fluid power- Advantages and Applications- Fluid power systems-Hydraulic power pack and compressor system layout- Comparison of Pneumatics with Hydraulic system \u2013 Types of fluids- Properties of fluids Basics of Hydraulics \u2013 Hydrostatic Law- Principles of flow \u2013 Work, Power and Torque. Properties of air\u2013 Perfect Gas Laws."
+    },
+    {
+      "unit_number": 2,
+      "title": "Hydraulic and Pneumatic system symbols And Components (10)",
+      "hours": null,
+      "topics": [
+        "Fluid Power ISO Symbol for Hydraulics and Pneumatics",
+        "Hydraulic Actuators: Cylinders \u2013 Types and construction",
+        "Hydraulic motors Control Components: Direction control",
+        "Flow control and Pressure control valves",
+        "Introduction to servo and proportional valves - Applications -Types of actuation",
+        "Introduction to seals and leakages in Hydraulic system-Cushioning of double acting cylinders"
+      ],
+      "raw_text": "Fluid Power ISO Symbol for Hydraulics and Pneumatics, Hydraulic Actuators: Cylinders \u2013 Types and construction, Hydraulic motors Control Components: Direction control, Flow control and Pressure control valves, Introduction to servo and proportional valves - Applications -Types of actuation. Introduction to seals and leakages in Hydraulic system-Cushioning of double acting cylinders"
+    },
+    {
+      "unit_number": 3,
+      "title": "Hydraulic Systems (09)",
+      "hours": null,
+      "topics": [
+        "Pumps: Types",
+        "classification",
+        "principle of working and constructional details of vane pumps",
+        "gear pumps",
+        "radial and axial plunger pumps",
+        "screw pumps",
+        "power and efficiency calculations",
+        "characteristics curves",
+        "selection of pumps for hydraulic Power transmission",
+        "Industrial hydraulic circuits-Operation of single acting and double acting cylinders",
+        "Speed control circuits",
+        "Regenerative",
+        "Pump Unloading",
+        "Double pump",
+        "Sequence",
+        "Reciprocation",
+        "Synchronization",
+        "Fail-safe",
+        "Speed control",
+        "Electro hydraulic circuits",
+        "Mechanical Hydraulic servo systems"
+      ],
+      "raw_text": "Pumps: Types, classification, principle of working and constructional details of vane pumps, gear pumps, radial and axial plunger pumps, screw pumps, power and efficiency calculations, characteristics curves, selection of pumps for hydraulic Power transmission. Industrial hydraulic circuits-Operation of single acting and double acting cylinders, Speed control circuits, Regenerative, Pump Unloading, Double pump, Sequence, Reciprocation, Synchronization, Fail-safe, Speed control, Electro hydraulic circuits, Mechanical Hydraulic servo systems."
+    },
+    {
+      "unit_number": 4,
+      "title": "Pneumatic Systems (09)",
+      "hours": null,
+      "topics": [
+        "Working principal of compressors-Filter",
+        "Regulator",
+        "Lubricator",
+        "Muffler -Air control Valves",
+        "Pressure regulating valves-Direction control valves",
+        "two way",
+        "three way",
+        "four way valves",
+        "Solenoid operated valves, push button, lever control valves",
+        "Speed regulating - Methods used in Pneumatics",
+        "Pneumatic actuatorsrotary, reciprocating",
+        "Air motors- radial piston, vane and axial piston",
+        "Basic pneumatic circuit, selection of components",
+        "Application of pneumatics in low cost automation and in industrial automation"
+      ],
+      "raw_text": "Working principal of compressors-Filter, Regulator, Lubricator, Muffler -Air control Valves, Pressure regulating valves-Direction control valves, two way, three way, four way valves. Solenoid operated valves, push button, lever control valves. Speed regulating - Methods used in Pneumatics. Pneumatic actuatorsrotary, reciprocating. Air motors- radial piston, vane and axial piston. Basic pneumatic circuit, selection of components. Application of pneumatics in low cost automation and in industrial automation."
+    },
+    {
+      "unit_number": 5,
+      "title": "Circuit design for industrial application (09)",
+      "hours": null,
+      "topics": [
+        "Design of circuits using the components of hydraulic system for Drilling",
+        "Planning",
+        "Shaping",
+        "Punching",
+        "and Press. \u2013 Selection",
+        "Installation fault finding and maintenance of hydraulic and pneumatic components"
+      ],
+      "raw_text": "Design of circuits using the components of hydraulic system for Drilling, Planning, Shaping, Punching, and Press. \u2013 Selection, Installation fault finding and maintenance of hydraulic and pneumatic components."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

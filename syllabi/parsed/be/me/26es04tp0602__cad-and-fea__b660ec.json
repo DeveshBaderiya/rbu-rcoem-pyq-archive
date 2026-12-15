@@ -1,0 +1,102 @@
+{
+  "course_slug": "cad-and-fea",
+  "course_code": "26ES04TP0602",
+  "course_name": "CAD & FEA",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "CAD & Computer Graphics",
+      "hours": null,
+      "topics": [
+        "Computer graphics fundamentals: Raster Scan Graphics",
+        "Coordinate systems",
+        "Transformations of Geometries",
+        "Translation",
+        "rotation",
+        "scaling",
+        "Reflection and shear",
+        "Homogeneous coordinate system",
+        "Composite transformations",
+        "Matrix representation of transformations",
+        "3D transformation matrices",
+        "Windowing and clipping concepts",
+        "Geometric modeling",
+        "Wireframe modeling"
+      ],
+      "raw_text": "Computer graphics fundamentals: Raster Scan Graphics, Coordinate systems, Transformations of Geometries, Translation, rotation, scaling, Reflection and shear, Homogeneous coordinate system, Composite transformations, Matrix representation of transformations, 3D transformation matrices, Windowing and clipping concepts, Geometric modeling, Wireframe modeling,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Parametric Curves and Surfaces",
+      "hours": null,
+      "topics": [
+        "Parametric curves: Mathematical representation of curves",
+        "Parametric form of curves",
+        "Differential geometry of curves Bezier and B-Spline curves",
+        "Parametric surfaces",
+        "Surface continuity and smoothness",
+        "Practical relevance in CAD modeling"
+      ],
+      "raw_text": "Parametric curves: Mathematical representation of curves, Parametric form of curves, Differential geometry of curves Bezier and B-Spline curves; Parametric surfaces, Surface continuity and smoothness, Practical relevance in CAD modeling"
+    },
+    {
+      "unit_number": 3,
+      "title": "Weighted Residuals & 1D FEM",
+      "hours": null,
+      "topics": [
+        "Approximate solution of differential equations, Weighted residual concept",
+        "Methods: Point Collocation Method",
+        "Sub-domain Method",
+        "Least Squares Method",
+        "Galerkin Method Application to 1D second-order differential equations",
+        "Imposition of boundary conditions Solution of 1D problems using polynomial approximations",
+        "Error estimation and convergence basics Axial bar element: EME",
+        "Assembly-GME",
+        "Stepped and composite bars",
+        "Multi-material bar systems",
+        "Solution for: Nodal displacements",
+        "Element stresses",
+        "Support reaction"
+      ],
+      "raw_text": "Approximate solution of differential equations, Weighted residual concept. Methods: Point Collocation Method, Sub-domain Method, Least Squares Method, Galerkin Method Application to 1D second-order differential equations, Imposition of boundary conditions Solution of 1D problems using polynomial approximations, Error estimation and convergence basics Axial bar element: EME, Assembly-GME, Stepped and composite bars, Multi-material bar systems, Solution for: Nodal displacements, Element stresses, Support reaction"
+    },
+    {
+      "unit_number": 4,
+      "title": "Trusses & Shape Functions",
+      "hours": null,
+      "topics": [
+        "Truss elements: Two-force members",
+        "Direction cosines",
+        "Global stiffness formulation",
+        "Deflection analysis in truss elements Properties of shape functions",
+        "Lagrange\u2018s shape functions",
+        "Linear and quadratic shape functions"
+      ],
+      "raw_text": "Truss elements: Two-force members, Direction cosines, Global stiffness formulation, Deflection analysis in truss elements Properties of shape functions, Lagrange\u2018s shape functions, Linear and quadratic shape functions"
+    },
+    {
+      "unit_number": 5,
+      "title": "Thermal & Fluid Flow FEM",
+      "hours": null,
+      "topics": [
+        "1-D steady-state heat conduction",
+        "Composite walls",
+        "Temperature distribution using FEM",
+        "Fluid Flow: FEM formulation for fluid flow networks",
+        "Primary variables (pressure, flow rate)",
+        "Element matrix equation (EME)",
+        "Assembly of global flow matrix",
+        "Solution of flow networks with specified boundary conditions"
+      ],
+      "raw_text": "1-D steady-state heat conduction, Composite walls, Temperature distribution using FEM, Fluid Flow: FEM formulation for fluid flow networks, Primary variables (pressure, flow rate), Element matrix equation (EME), Assembly of global flow matrix, Solution of flow networks with specified boundary conditions"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

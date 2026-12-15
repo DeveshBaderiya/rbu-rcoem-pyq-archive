@@ -1,0 +1,52 @@
+{
+  "course_slug": "ev-chargers-and-charging-infrastructures",
+  "course_code": "24EE52TH1278-1",
+  "course_name": "EV Chargers and Charging Infrastructures",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_M.Tech-Electrical-Vehicle-Technology-2024-25-onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Types of Electric Vehicle Chargers",
+      "hours": null,
+      "topics": [
+        "Introduction to Electric Vehicle Chargers and Charging Infrastructures: Overview of electric vehicle (EV) charging technologies and infrastructure",
+        "importance of charging infrastructure in the adoption of electric vehicles",
+        "evolution of EV charging standards and protocols",
+        "Types of Electric Vehicle Chargers: Classification of EV chargers: AC chargers",
+        "DC chargers",
+        "wireless chargers",
+        "charging power levels: Level 1",
+        "Level 2",
+        "Level 3 (DC fast charging)",
+        "charging connector types: SAE J1772",
+        "CCS Combo",
+        "CHAdeMO",
+        "Tesla Supercharger",
+        "etc",
+        "AC and DC Charging Infrastructure: Principles of AC and DC charging technology",
+        "Types of AC and DC chargers",
+        "High-power charging (HPC) and ultra-fast charging (UFC) technologies",
+        "Charging Station Components and Operation: Components of EV charging stations: power modules",
+        "connectors",
+        "communication interfaces",
+        "Charging station architecture: AC/DC conversion",
+        "power distribution",
+        "safety features",
+        "Operation of charging stations: user authentication",
+        "payment systems",
+        "remote monitoring and management",
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025 Charging Station Installation and Grid Integration: Site selection and planning for EV charging station deployment",
+        "Electrical infrastructure requirements for charging station installation",
+        "Grid impact and load management strategies for large-scale charging deployments"
+      ],
+      "raw_text": "Introduction to Electric Vehicle Chargers and Charging Infrastructures: Overview of electric vehicle (EV) charging technologies and infrastructure, importance of charging infrastructure in the adoption of electric vehicles, evolution of EV charging standards and protocols. Types of Electric Vehicle Chargers: Classification of EV chargers: AC chargers, DC chargers, wireless chargers, charging power levels: Level 1, Level 2, Level 3 (DC fast charging), charging connector types: SAE J1772, CCS Combo, CHAdeMO, Tesla Supercharger, etc. AC and DC Charging Infrastructure: Principles of AC and DC charging technology, Types of AC and DC chargers, High-power charging (HPC) and ultra-fast charging (UFC) technologies. Charging Station Components and Operation: Components of EV charging stations: power modules, connectors, communication interfaces, Charging station architecture: AC/DC conversion, power distribution, safety features, Operation of charging stations: user authentication, payment systems, remote monitoring and management. M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025 Charging Station Installation and Grid Integration: Site selection and planning for EV charging station deployment, Electrical infrastructure requirements for charging station installation, Grid impact and load management strategies for large-scale charging deployments."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250711,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "Electric Vehicle Tech",
+  "dept_slug": "evt"
+}

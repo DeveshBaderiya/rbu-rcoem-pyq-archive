@@ -13,14 +13,21 @@ const VALID_OCR_ENGINES = new Set(["existing-text", "ocrmypdf"]);
 
 const PURE_INSTRUCTION_Q_RE = new RegExp(
   [
-    "\\ball\\s+questions\\s+(?:are\\s+compulsory|carry\\s+(?:equal\\s+)?marks)\\b",
-    "\\b(?:due\\s+)?credit\\s+will\\s+be\\s+given\\s+to\\s+neatness\\b",
-    "\\bassume\\s+suitable\\s+data\\b",
+    "\\b(?:(?:all|each)\\s+(?:the\\s+)?)?questions?\\s+(?:(?:are\\s+)?compulsory|carry\\s+(?:equal\\s+)?marks|(?:has|have)\\s+(?:the\\s+)?marks)\\b",
+    "\\b(?:(?:due\\s+)?credits?|(?:more\\s+)?weightage)\\s+(?:will|shall)\\s+be\\s+(?:given|awarded)\\s+(?:to|for)\\s+(?:neatness|necessary\\s+and\\s+adequate\\s+dimensions|explanation\\s+with\\s+neat\\s+diagram|the\\s+point\\s+correct\\s+answers|clear\\s+labeled\\s+diagrams)\\b",
+    "\\bclear\\s+labeled\\s+diagrams\\s+will\\s+be\\s+given\\s+due\\s+credit\\b",
+    "\\b(?:read\\s+all\\s+questions\\s+thoroughly|indicate\\s+assumed\\s+data\\s+properly)\\b",
+    "\\b(?:assume|make)\\s+(?:suitable|appropriate)\\s+(?:[a-z]+\\s+){0,4}(?:data|assumptions)\\b",
+    "\\b(?:give\\s+(?:suitable\\s+illustrations\\s+and\\s+)?examples|support\\s+your\\s+answers?\\s+with\\s+examples(?:\\s+and\\s+cases)?)\\b[^.\\n]{0,40}\\.?$",
+    "\\bwrite\\s+answers?\\s+to\\s+the\\s+point\\b[^.\\n]{0,40}(?:diagrams|sketches|examples)\\b",
+    "\\bfor\\s+programming\\s+questions?\\s+flowchart\\s+is\\s+mandatory\\b",
+    "^explain\\s+(?:your\\s+answers?\\s+)?with\\s+(?:a\\s+)?diagrams?\\s+if\\s+required\\b",
     "\\bdraw\\s+neat\\s+(?:sketches|diagrams|figures|arduino\\s+sketches)\\b",
-    "\\b(?:illustrate|tilustrate)\\s+(?:your\\s+)?answers\\b",
+    "\\b(?:(?:i|ti|ml|ub|hl|fl|u|h|il)?l+ustrate)\\s+(?:your\\s+)?answers?\\b",
+    "\\b(?:diagrams\\s+and\\s+chemical\\s+equations\\s+should\\s+be\\s+given|write\\s+chemical\\s+reactions?)\\b[^.\\n]{0,40}\\b(?:wherev?er|when(?:ev)?er)\\s+(?:necessary|necc?essary|required|applicable)\\b",
     "\\bfigures\\s+to\\s+the\\s+right\\s+indicate\\b",
     "\\bquestions?\\s+carry\\s+marks\\s+as\\s+indicated\\b",
-    "\\buse\\s+of\\s+(?:non-?programmable\\s+)?(?:scientific\\s+)?calculator\\s+is\\s+permitted\\b",
+    "\\b(?:use\\s+of\\s+)?(?:(?:non\\s*-?\\s*)?(?:programmable\\s+)?(?:electronic\\s+|scientific\\s+)?calculators?(?:\\s+and\\s+(?:statistical\\s+tables?|drawing\\s+instruments))?|(?:heat\\s+transfer\\s+|design\\s+|steel\\s+|machine\\s+design\\s+)?data\\s+books?(?:\\s*/\\s*booklets?)?|(?:steam|normal(?:\\s+distribution)?|area\\s+under\\s+normal\\s+curve|logarithmic|psychrometric|statistical|interest|present\\s+value\\s+and\\s+future\\s+value)[^.\\n]{0,45}\\s+(?:tables?|charts?)|is\\s+codes?)\\s+(?:is|are)(?:\\s+not)?\\s+(?:permitted|allowed|permissible)\\b",
     "\\bmobile\\s+phones?\\s+(?:is|are)\\s+(?:strictly\\s+)?prohibited\\b",
     "\\binstructions\\s+to\\s+candidates\\b",
     "\\bgive\\s+proper\\s+justification\\s+citing\\s+examples\\b",
@@ -31,7 +38,7 @@ const PURE_INSTRUCTION_Q_RE = new RegExp(
 );
 
 const STEM_ONLY_HEADER_RE =
-  /^(?:\(?\d{1,2}[.)]?\)?\s*)?(?:(?:[a-h]\s*\)|\([a-h]\))\s*)?(?:(?:attempt|answer|solve)\s+(?:any\s+)?(?:one|two|three|four|five|six|seven|eight|\d+)?\s*(?:of\s+the\s+following\s+)?(?:questions?|of\s+the\s+following)?|write\s+short\s+notes?\s+on(?:\s+(?:any\s+)?(?:one|two|three|\d+|the\s+following))?)\s*(?:\(\s*any\s+(?:one|two|three|four|\d+)\s*\))?\s*[.:;\-\s]*\d*\s*$/i;
+  /^(?:\(?\d{1,2}[.)]?\)?\s*)?(?:(?:[a-h]\s*\)|\([a-h]\))\s*)?(?:(?:attempt|answer|solve|explain|define)\s+(?:any\s+)?(?:one|two|three|four|five|six|seven|eight|\d+)?\s*(?:(?:of\s+)?the\s+following\s+)?(?:questions?(?:\s+in\s+short)?|terms?|(?:of\s+)?the\s+following|in\s+short)?|(?:solve\s+)?\(\s*[a-h]\s*\)\s+or\s+\(\s*[a-h]\s*\)|do\s+as\s+directed|write\s+(?:(?:a\s+)?short\s+)?notes?\s+on(?:\s+(?:any\s+)?(?:one|two|three|\d+|the\s+following))?)\s*(?:\(\s*any\s+(?:one|two|three|four|\d+)\s*\))?(?:\s*[.:;\-\s]*(?:-z|\d{1,2}))*\s*[.:;\-\s]*$/i;
 
 export function isBoilerplateQuestionText(text: string): boolean {
   const clean = (text || "")
@@ -254,7 +261,7 @@ export function tokenizeSearchQuery(query: string): string[] {
   return query.trim().toLowerCase().split(/\s+/).filter(Boolean);
 }
 
-export function matchesAllTokens(haystack: string, tokens: string[]): boolean {
+function matchesAllTokens(haystack: string, tokens: string[]): boolean {
   if (tokens.length === 0) return true;
   const lower = haystack.toLowerCase();
   return tokens.every((tok) => lower.includes(tok));
@@ -293,7 +300,7 @@ export function isCourseIdentifierQuery(
   );
 }
 
-export interface ExcerptSegment {
+interface ExcerptSegment {
   text: string;
   mark: boolean;
 }
@@ -337,7 +344,7 @@ export function parsePagefindExcerpt(excerpt: string): ExcerptSegment[] {
   return segments;
 }
 
-export interface CourseFilterInput {
+interface CourseFilterInput {
   courses: CatalogCourseSummary[];
   query: string;
   program: string;
@@ -494,7 +501,7 @@ export function filterCoursePapers(
   });
 }
 
-export interface QuestionFilterInput {
+interface QuestionFilterInput {
   questions: ExtractedQuestion[];
   unit: string;
   topic: string;

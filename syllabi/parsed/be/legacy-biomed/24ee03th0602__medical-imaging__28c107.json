@@ -1,0 +1,98 @@
+{
+  "course_slug": "medical-imaging",
+  "course_code": "24EE03TH0602",
+  "course_name": "Medical Imaging",
+  "source_file": "RBU_Biomedical_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "X-Ray Properties",
+      "hours": 6,
+      "topics": [
+        "X-Ray Properties",
+        "types",
+        "generation",
+        "medical use",
+        "interaction with matter",
+        "physical parameters of X-Ray imaging: spatial resolution",
+        "contrast",
+        "noise",
+        "modulation transfer function (MTF) etc"
+      ],
+      "raw_text": "X-Ray Properties, types, generation, medical use, interaction with matter, physical parameters of X-Ray imaging: spatial resolution, contrast, noise, modulation transfer function (MTF) etc."
+    },
+    {
+      "unit_number": 2,
+      "title": "Computed Tomography (CT) and Positron Emission Tomography (PET): CT sc",
+      "hours": 6,
+      "topics": [
+        "Computed Tomography (CT) and Positron Emission Tomography (PET): CT scan: Image formation",
+        "Radon Transform & Fourier Slice Theorem",
+        "CT instrumentation",
+        "Image reconstruction PET scan: definition",
+        "purpose",
+        "procedure and results"
+      ],
+      "raw_text": "Computed Tomography (CT) and Positron Emission Tomography (PET): CT scan: Image formation, Radon Transform & Fourier Slice Theorem, CT instrumentation, Image reconstruction PET scan: definition, purpose, procedure and results"
+    },
+    {
+      "unit_number": 3,
+      "title": "Magnetic Resonance Imaging (MRI): Basic principle",
+      "hours": 6,
+      "topics": [
+        "Magnetic Resonance Imaging (MRI): Basic principle",
+        "imaging methods",
+        "MRI instrumentation",
+        "slice section- plain &contrast studies",
+        "image contrast",
+        "factors affecting image quality"
+      ],
+      "raw_text": "Magnetic Resonance Imaging (MRI): Basic principle, imaging methods, MRI instrumentation, slice section- plain &contrast studies, image contrast, factors affecting image quality"
+    },
+    {
+      "unit_number": 4,
+      "title": "Ultrasound Imaging: Basic acoustics",
+      "hours": 6,
+      "topics": [
+        "Ultrasound Imaging: Basic acoustics",
+        "ultrasound terminologies",
+        "interaction of ultrasound with matter",
+        "ultrasound transducers and instrumentation",
+        "ultrasound display modes etc"
+      ],
+      "raw_text": "Ultrasound Imaging: Basic acoustics, ultrasound terminologies, interaction of ultrasound with matter, ultrasound transducers and instrumentation, ultrasound display modes etc"
+    },
+    {
+      "unit_number": 5,
+      "title": "Optical Coherence Tomography: Basic Principle",
+      "hours": 5,
+      "topics": [
+        "Optical Coherence Tomography: Basic Principle",
+        "Types of OCT Systems",
+        "Components of OCT System",
+        "instrumental designs and biomedical applications"
+      ],
+      "raw_text": "Optical Coherence Tomography: Basic Principle, Types of OCT Systems, Components of OCT System, instrumental designs and biomedical applications"
+    },
+    {
+      "unit_number": 6,
+      "title": "Photoacoustic Imaging: Fundamentals",
+      "hours": 6,
+      "topics": [
+        "Photoacoustic Imaging: Fundamentals",
+        "photoacoustic image contrast",
+        "penetration depth and spatial resolution",
+        "photoacoustic imaging configurations (Photoacoustic Tomography, Photoacoustic Microscopy etc.) photoacoustic sensing techniques (Photoacoustic spectroscopy, Photoacoustic Doppler flowmetry, Photoacoustic thermometry)",
+        "applications"
+      ],
+      "raw_text": "Photoacoustic Imaging: Fundamentals, photoacoustic image contrast, penetration depth and spatial resolution, photoacoustic imaging configurations (Photoacoustic Tomography, Photoacoustic Microscopy etc.) photoacoustic sensing techniques (Photoacoustic spectroscopy, Photoacoustic Doppler flowmetry, Photoacoustic thermometry), applications"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

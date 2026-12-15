@@ -1,0 +1,129 @@
+{
+  "course_slug": "deep-learning",
+  "course_code": "25EE01TP0401",
+  "course_name": "Deep Learning",
+  "source_file": "RBU_ECS_2025_26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Deep Learning: Evolution from Machine Learning to Deep",
+      "hours": 6,
+      "topics": [
+        "Introduction to Deep Learning: Evolution from Machine Learning to Deep Learning",
+        "Perceptron",
+        "Multi-Layer Perceptron (MLP)",
+        "Sigmoid Neurons",
+        "Supervised Learning with Neural Networks",
+        "Activation Functions (ReLU, Sigmoid, Tanh)",
+        "Loss functions (MSE, Cross- Entropy)",
+        "Feedforward Neural Networks",
+        "Computation Graph",
+        "Vectorization",
+        "Gradient Descent (GD) for Neural Networks",
+        "Backpropagation algorithm"
+      ],
+      "raw_text": "Introduction to Deep Learning: Evolution from Machine Learning to Deep Learning, Perceptron, Multi-Layer Perceptron (MLP), Sigmoid Neurons, Supervised Learning with Neural Networks, Activation Functions (ReLU, Sigmoid, Tanh), Loss functions (MSE, Cross- Entropy), Feedforward Neural Networks, Computation Graph, Vectorization, Gradient Descent (GD) for Neural Networks, Backpropagation algorithm."
+    },
+    {
+      "unit_number": 2,
+      "title": "Training Deep Neural Networks: Challenges in training deep networks",
+      "hours": 6,
+      "topics": [
+        "Training Deep Neural Networks: Challenges in training deep networks",
+        "Weight initialization (Xavier, He)",
+        "Learning rate selection and its impact",
+        "Optimization Algorithms: Batch vs Mini- batch vs Stochastic Gradient Descent",
+        "Momentum Based GD",
+        "Nesterov Accelerated GD",
+        "AdaGrad",
+        "RMSProp",
+        "Adam",
+        "Regularization: L2 regularization",
+        "Dropout",
+        "Early stopping",
+        "Bias- variance tradeoff",
+        "Overfitting/Underfitting"
+      ],
+      "raw_text": "Training Deep Neural Networks: Challenges in training deep networks, Weight initialization (Xavier, He), Learning rate selection and its impact, Optimization Algorithms: Batch vs Mini- batch vs Stochastic Gradient Descent, Momentum Based GD, Nesterov Accelerated GD, AdaGrad, RMSProp, Adam. Regularization: L2 regularization, Dropout, Early stopping, Bias- variance tradeoff, Overfitting/Underfitting."
+    },
+    {
+      "unit_number": 3,
+      "title": "Fundamentals of Convolutional Neural Networks: Convolution operation",
+      "hours": 7,
+      "topics": [
+        "Fundamentals of Convolutional Neural Networks: Convolution operation",
+        "feature maps",
+        "Padding",
+        "stride",
+        "Pooling layers",
+        "Convolutional Neural Networks",
+        "LeNet",
+        "AlexNet",
+        "VGGNet",
+        "GoogLeNet",
+        "ResNet",
+        "Image classification",
+        "Batch Normalization",
+        "Layer Normalization",
+        "and Transfer learning: feature extraction vs fine-tuning",
+        "Pre-trained models and their applications"
+      ],
+      "raw_text": "Fundamentals of Convolutional Neural Networks: Convolution operation, feature maps, Padding, stride, Pooling layers, Convolutional Neural Networks, LeNet, AlexNet, VGGNet, GoogLeNet, ResNet, Image classification. Batch Normalization, Layer Normalization, and Transfer learning: feature extraction vs fine-tuning, Pre-trained models and their applications."
+    },
+    {
+      "unit_number": 4,
+      "title": "Advanced Applications of CNN: Object localization vs object detection",
+      "hours": 6,
+      "topics": [
+        "Advanced Applications of CNN: Object localization vs object detection",
+        "Two-stage detectors: R-CNN",
+        "Fast R-CNN",
+        "Faster R-CNN (evolution overview only)",
+        "One-stage detectors: YOLO",
+        "Evaluation metrics: Intersection over Union (IoU)",
+        "mean Average Precision (mAP)",
+        "Applications in real-world systems",
+        "Introduction to Image segmentation",
+        "Applications in medical imaging and autonomous systems"
+      ],
+      "raw_text": "Advanced Applications of CNN: Object localization vs object detection, Two-stage detectors: R-CNN, Fast R-CNN, Faster R-CNN (evolution overview only), One-stage detectors: YOLO, Evaluation metrics: Intersection over Union (IoU), mean Average Precision (mAP), Applications in real-world systems. Introduction to Image segmentation, Applications in medical imaging and autonomous systems."
+    },
+    {
+      "unit_number": 5,
+      "title": "Sequence Models: Sequential data and time dependencies",
+      "hours": 7,
+      "topics": [
+        "Sequence Models: Sequential data and time dependencies",
+        "Recurrent Neural Networks (RNN)",
+        "Backpropagation Through Time (BPTT)",
+        "Vanishing and Exploding Gradient problem",
+        "LSTM, GRU (concept + working)",
+        "Applications: Text classification",
+        "Introduction to Attention & Transformers: Basic Attention Mechanism",
+        "Transformer architecture (high-level only)",
+        "Self-attention concept",
+        "Applications in NLP"
+      ],
+      "raw_text": "Sequence Models: Sequential data and time dependencies, Recurrent Neural Networks (RNN), Backpropagation Through Time (BPTT), Vanishing and Exploding Gradient problem. LSTM, GRU (concept + working). Applications: Text classification. Introduction to Attention & Transformers: Basic Attention Mechanism, Transformer architecture (high-level only), Self-attention concept, Applications in NLP."
+    },
+    {
+      "unit_number": 6,
+      "title": "Introduction to Deep Learning Applications: Overview of DL application",
+      "hours": 3,
+      "topics": [
+        "Introduction to Deep Learning Applications: Overview of DL applications (CV, NLP, Speech)",
+        "End-to-end Deep Learning pipeline: Data \u2192 Model \u2192 Training \u2192 Evaluation \u2192 Deployment",
+        "One case study example",
+        "Ethical considerations in AI"
+      ],
+      "raw_text": "Introduction to Deep Learning Applications: Overview of DL applications (CV, NLP, Speech), End-to-end Deep Learning pipeline: Data \u2192 Model \u2192 Training \u2192 Evaluation \u2192 Deployment. One case study example. Ethical considerations in AI."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

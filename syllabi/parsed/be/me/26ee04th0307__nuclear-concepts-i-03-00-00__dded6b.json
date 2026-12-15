@@ -1,0 +1,91 @@
+{
+  "course_slug": "nuclear-concepts-i-03-00-00",
+  "course_code": "26EE04TH0307",
+  "course_name": "Nuclear Concepts-I 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "ATOMIC AND NUCLEAR STRUCTURE",
+      "hours": null,
+      "topics": [
+        "Atomic models",
+        "structure of the nucleus",
+        "nuclear binding energy",
+        "mass defect",
+        "nuclear stability",
+        "isotopes",
+        "isobars and isotones",
+        "basic concept of nuclear forces"
+      ],
+      "raw_text": "Atomic models, structure of the nucleus, nuclear binding energy, mass defect, nuclear stability, isotopes, isobars and isotones, basic concept of nuclear forces."
+    },
+    {
+      "unit_number": 2,
+      "title": "RADIOACTIVITY",
+      "hours": null,
+      "topics": [
+        "Radioactivity: alpha",
+        "beta and gamma decay",
+        "decay law",
+        "half-life",
+        "mean life",
+        "activity",
+        "radioactive equilibrium",
+        "natural and artificial radioactivity",
+        "units of radioactivity"
+      ],
+      "raw_text": "Radioactivity: alpha, beta and gamma decay, decay law, half-life, mean life, activity, radioactive equilibrium, natural and artificial radioactivity, units of radioactivity."
+    },
+    {
+      "unit_number": 3,
+      "title": "NUCLEAR REACTIONS",
+      "hours": null,
+      "topics": [
+        "Types of nuclear reactions",
+        "Q-value of nuclear reactions",
+        "concept of cross-section",
+        "neutron interactions: scattering",
+        "absorption and fission",
+        "overview of interaction of gamma rays and charged particles with matter"
+      ],
+      "raw_text": "Types of nuclear reactions, Q-value of nuclear reactions, concept of cross-section, neutron interactions: scattering, absorption and fission, overview of interaction of gamma rays and charged particles with matter."
+    },
+    {
+      "unit_number": 4,
+      "title": "NUCLEAR FISSION AND FUSION",
+      "hours": null,
+      "topics": [
+        "Fission process: mechanism",
+        "energy release and fission products",
+        "chain reaction",
+        "concept of criticality",
+        "fusion process: basic concept and conditions",
+        "comparison of fission and fusion",
+        "applications of nuclear fission and fusion"
+      ],
+      "raw_text": "Fission process: mechanism, energy release and fission products, chain reaction, concept of criticality, fusion process: basic concept and conditions, comparison of fission and fusion, applications of nuclear fission and fusion."
+    },
+    {
+      "unit_number": 5,
+      "title": "INTRODUCTION TO NUCLEAR REACTORS",
+      "hours": null,
+      "topics": [
+        "Basic principle of a nuclear reactor",
+        "classification of reactors based on moderator",
+        "coolant and fuel",
+        "overview of Teaching and Evaluation Scheme Session: 2026-27 198 of 257 PWR",
+        "BWR and PHWR",
+        "applications of nuclear reactors for power and non-power purposes"
+      ],
+      "raw_text": "Basic principle of a nuclear reactor, classification of reactors based on moderator, coolant and fuel, overview of Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 198 of 257 PWR, BWR and PHWR, applications of nuclear reactors for power and non-power purposes."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

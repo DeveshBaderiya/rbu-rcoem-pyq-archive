@@ -1,0 +1,92 @@
+{
+  "course_slug": "bio-inspired-robotics",
+  "course_code": "26ES03TH0504-1",
+  "course_name": "Bio-Inspired Robotics",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Fundamentals of Traditional Robots",
+        "Biologically-inspired Robots",
+        "Introduction",
+        "Bio-inspired morphologies",
+        "Bio-inspired sensors",
+        "Vision",
+        "Audition",
+        "Touch",
+        "Smell",
+        "taste",
+        "Idiothetic sensors"
+      ],
+      "raw_text": "08 Hrs. Fundamentals of Traditional Robots, Biologically-inspired Robots, Introduction, Bio-inspired morphologies, Bio-inspired sensors, Vision, Audition, Touch, Smell, taste, Idiothetic sensors."
+    },
+    {
+      "unit_number": 2,
+      "title": "Fundamentals of Biologically Inspired Robots",
+      "hours": null,
+      "topics": [
+        "Bio-inspired actuators",
+        "locomotion",
+        "crawling",
+        "walking",
+        "wall climbing",
+        "jumping",
+        "swimming",
+        "flying",
+        "grasping",
+        "drilling"
+      ],
+      "raw_text": "08 Hrs. Bio-inspired actuators, locomotion, crawling, walking, wall climbing, jumping, swimming, flying, grasping, drilling"
+    },
+    {
+      "unit_number": 3,
+      "title": "Soft Robotics",
+      "hours": null,
+      "topics": [
+        "Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27 Structural Difference between Hard and Soft Robots",
+        "Bio-inspiration in Soft Robotics",
+        "Hydrostatic Skeletons",
+        "Soft Robots",
+        "Actuators",
+        "Pneumatic Artificial Muscles",
+        "Electroactive Polymers",
+        "Shape Memory Alloys"
+      ],
+      "raw_text": "08 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 Structural Difference between Hard and Soft Robots, Bio-inspiration in Soft Robotics, Hydrostatic Skeletons, Soft Robots, Actuators, Pneumatic Artificial Muscles, Electroactive Polymers, Shape Memory Alloys"
+    },
+    {
+      "unit_number": 4,
+      "title": "Control architectures of Bio-inspired Robotics",
+      "hours": null,
+      "topics": [
+        "Behaviour-based robotics",
+        "learning robots",
+        "evolving robots",
+        "developing robots",
+        "Bio-inspired Robot Design Considering Load-bearing and Kinematic Ontogeny of Sea Turtles"
+      ],
+      "raw_text": "08 Hrs. Behaviour-based robotics, learning robots, evolving robots, developing robots, Bio-inspired Robot Design Considering Load-bearing and Kinematic Ontogeny of Sea Turtles"
+    },
+    {
+      "unit_number": 5,
+      "title": "Case studies",
+      "hours": null,
+      "topics": [
+        "Biohybrid robots",
+        "Case studies and Mini projects in Design and Fabrication of Biologically Inspired Robots"
+      ],
+      "raw_text": "08 Hrs. Biohybrid robots. Case studies and Mini projects in Design and Fabrication of Biologically Inspired Robots"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

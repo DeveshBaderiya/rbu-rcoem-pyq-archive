@@ -1,0 +1,122 @@
+{
+  "course_slug": "drone-technology",
+  "course_code": "ECST498-1",
+  "course_name": "Drone Technology",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Understanding quad science",
+      "hours": 5,
+      "topics": [
+        "Understanding quad science",
+        "drone terminology",
+        "current generation of drones based on their methods of propulsion",
+        "airspace classification",
+        "Levels of autonomy",
+        "miniaturization of drones",
+        "critical technologies and requirements",
+        "Success stories"
+      ],
+      "raw_text": "Understanding quad science, drone terminology, current generation of drones based on their methods of propulsion, airspace classification, Levels of autonomy, miniaturization of drones, critical technologies and requirements, Success stories."
+    },
+    {
+      "unit_number": 2,
+      "title": "Sensors principle and typical characteristics",
+      "hours": 6,
+      "topics": [
+        "Sensors principle and typical characteristics",
+        "scalar and vector data type sensors",
+        "inertial measurement unit",
+        "magnetometer",
+        "barometer and GPS",
+        "thermal sensors",
+        "image Sensors",
+        "instrumentation systems",
+        "data conversion and processing",
+        "BLDC motor",
+        "servo motors",
+        "and its drives",
+        "energy sources",
+        "battery deployment and charging mechanisms"
+      ],
+      "raw_text": "Sensors principle and typical characteristics, scalar and vector data type sensors, inertial measurement unit, magnetometer, barometer and GPS, thermal sensors, image Sensors, instrumentation systems, data conversion and processing, BLDC motor, servo motors, and its drives, energy sources, battery deployment and charging mechanisms."
+    },
+    {
+      "unit_number": 3,
+      "title": "Overview of the main drone parts",
+      "hours": 6,
+      "topics": [
+        "Overview of the main drone parts",
+        "technical specifications of the parts",
+        "drone dynamics",
+        "propellers design",
+        "payload calculations",
+        "modelling of drone prototype",
+        "3D Printing technology for drone parts design"
+      ],
+      "raw_text": "Overview of the main drone parts, technical specifications of the parts, drone dynamics, propellers design, payload calculations, modelling of drone prototype, 3D Printing technology for drone parts design."
+    },
+    {
+      "unit_number": 4,
+      "title": "Arduino \\ Raspberry-Pi based flight and speed Controller",
+      "hours": 6,
+      "topics": [
+        "Arduino \\ Raspberry-Pi based flight and speed Controller",
+        "controller architecture",
+        "programming fundamentals",
+        "standard library functions",
+        "drone control basics",
+        "lift generation method",
+        "PID Implementation and tuning",
+        "flight modes of a drone",
+        "safety features",
+        "calibration and settings",
+        "Exercise based on different flight controller platforms"
+      ],
+      "raw_text": "Arduino \\ Raspberry-Pi based flight and speed Controller, controller architecture, programming fundamentals, standard library functions, drone control basics, lift generation method, PID Implementation and tuning, flight modes of a drone, safety features, calibration and settings, Exercise based on different flight controller platforms"
+    },
+    {
+      "unit_number": 5,
+      "title": "Networking basics",
+      "hours": 6,
+      "topics": [
+        "Networking basics",
+        "airborn networks and protocols",
+        "IOT architecture",
+        "physical design of IoT",
+        "communication models & APIs",
+        "air-to-ground and air-to-air communication",
+        "RC and telemetry transmitter and receiver",
+        "Aerial Wi-Fi Networks",
+        "networks security",
+        "and privacy aspects",
+        "Introduction to 5G technology"
+      ],
+      "raw_text": "Networking basics, airborn networks and protocols, IOT architecture, physical design of IoT, communication models & APIs, air-to-ground and air-to-air communication, RC and telemetry transmitter and receiver, Aerial Wi-Fi Networks, networks security, and privacy aspects, Introduction to 5G technology."
+    },
+    {
+      "unit_number": 6,
+      "title": "Drone inspection",
+      "hours": 6,
+      "topics": [
+        "Drone inspection",
+        "maintenance resources and standards",
+        "opportunities and threats from ethical and legal perspectives",
+        "frequency spectrum issues Drone applications: agriculture",
+        "defence",
+        "product delivery",
+        "aerial photography",
+        "and futuristic drone applications"
+      ],
+      "raw_text": "Drone inspection, maintenance resources and standards, opportunities and threats from ethical and legal perspectives, frequency spectrum issues Drone applications: agriculture, defence, product delivery, aerial photography, and futuristic drone applications."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

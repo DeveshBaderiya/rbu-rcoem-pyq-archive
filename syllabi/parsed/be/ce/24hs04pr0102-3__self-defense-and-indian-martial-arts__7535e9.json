@@ -1,0 +1,78 @@
+{
+  "course_slug": "self-defense-and-indian-martial-arts",
+  "course_code": "24HS04PR0102-3",
+  "course_name": "Self Defense & Indian Martial Arts",
+  "source_file": "RBU-Civil-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "MentalAwareness",
+      "hours": null,
+      "topics": [
+        "ImportanceofSelfDefense"
+      ],
+      "raw_text": "\uf0b7 ImportanceofSelfDefense \uf0b7"
+    },
+    {
+      "unit_number": 3,
+      "title": "TypesofSelfDefense",
+      "hours": null,
+      "topics": [
+        "RulesofSelfDefense 2"
+      ],
+      "raw_text": "\uf0b7 RulesofSelfDefense 2."
+    },
+    {
+      "unit_number": 4,
+      "title": "PhysicalSession",
+      "hours": null,
+      "topics": [
+        "VariousSelfDefenseTechniques"
+      ],
+      "raw_text": "\uf0b7 VariousSelfDefenseTechniques \uf0b7"
+    },
+    {
+      "unit_number": 5,
+      "title": "DifferentSituationalDefenseTechniques",
+      "hours": null,
+      "topics": [
+        "DifferentSituationalDefenseTechniques"
+      ],
+      "raw_text": "3."
+    },
+    {
+      "unit_number": 6,
+      "title": "ImproviseWeapon",
+      "hours": null,
+      "topics": [
+        "Knowledgeandpracticeofdifferentequipment\u2019swhichcanbeusedforselfdefense 4"
+      ],
+      "raw_text": "\uf0b7 Knowledgeandpracticeofdifferentequipment\u2019swhichcanbeusedforselfdefense 4."
+    },
+    {
+      "unit_number": 7,
+      "title": "MartialArts",
+      "hours": null,
+      "topics": [
+        "Introduction of IndianMartialArts"
+      ],
+      "raw_text": "\uf0b7 Introduction of IndianMartialArts \uf0b7"
+    },
+    {
+      "unit_number": 8,
+      "title": "DemonstrationofIndianMartialArts",
+      "hours": null,
+      "topics": [
+        "TrainingofIndianMartialArts(LathiKathi) PatternofClasses:Training/ClassesatCampus"
+      ],
+      "raw_text": "\uf0b7 TrainingofIndianMartialArts(LathiKathi) PatternofClasses:Training/ClassesatCampus"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

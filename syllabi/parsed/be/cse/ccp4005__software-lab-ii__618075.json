@@ -1,0 +1,31 @@
+{
+  "course_slug": "software-lab-ii",
+  "course_code": "CCP4005",
+  "course_name": "Software Lab - II",
+  "source_file": "CSE-CYSE-PROGRAMME-SCHEME-SYLLABI-2023-24-NEP-1_6.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Network Scanning and Enumeration (Wireshark, Nmap, Zenmap, Netcat etc.",
+      "hours": null,
+      "topics": [
+        "Network Scanning and Enumeration (Wireshark, Nmap, Zenmap, Netcat etc.)",
+        "Vulnerability Assessment (OpenVAS, Nikto, etc.)",
+        "Lynis",
+        "Threat Detection using snort",
+        "Firewalls (pfSense: Exploring pfSense for configuring network security and firewalls) and UFW (Uncomplicated Firewall)",
+        "Creating virtual environments for secure testing and practice",
+        "Web application security tools",
+        "Case Studies and Real-World"
+      ],
+      "raw_text": "Network Scanning and Enumeration (Wireshark, Nmap, Zenmap, Netcat etc.), Vulnerability Assessment (OpenVAS, Nikto, etc.), Lynis, Threat Detection using snort, Firewalls (pfSense: Exploring pfSense for configuring network security and firewalls) and UFW (Uncomplicated Firewall), Creating virtual environments for secure testing and practice. Web application security tools. Case Studies and Real-World"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250702,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

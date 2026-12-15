@@ -1,0 +1,96 @@
+{
+  "course_slug": "mips-processor-design-and-testing",
+  "course_code": "25EE01TH0405-1",
+  "course_name": "MIPS Processor Design and Testing",
+  "source_file": "RBU_ECS_2025_26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to MIPS Processor and Design Flow",
+      "hours": 7,
+      "topics": [
+        "Introduction to computer system and its sub modules",
+        "Calculate Processor performance metrics",
+        "Introduction to RISC and CISC paradigm",
+        "overview of the MIPS Instruction Set Architecture (ISA)",
+        "registers",
+        "instruction formats",
+        "and addressing modes",
+        "single-cycle",
+        "breakdown of the MIPS data path into instruction fetch",
+        "decode",
+        "execute",
+        "memory",
+        "and writeback stages",
+        "Code Conversion C to MIPS"
+      ],
+      "raw_text": "Introduction to computer system and its sub modules, Calculate Processor performance metrics, Introduction to RISC and CISC paradigm, overview of the MIPS Instruction Set Architecture (ISA), registers, instruction formats, and addressing modes, single-cycle, breakdown of the MIPS data path into instruction fetch, decode, execute, memory, and writeback stages. Code Conversion C to MIPS"
+    },
+    {
+      "unit_number": 2,
+      "title": "Designing the MIPS ALU and Register File",
+      "hours": 7,
+      "topics": [
+        "Hardware modeling for Arithmetic and logical operations performed by the MIPS ALU",
+        "implementation of a register file",
+        "testbench creation for verifying the ALU and register file operations"
+      ],
+      "raw_text": "Hardware modeling for Arithmetic and logical operations performed by the MIPS ALU, implementation of a register file, testbench creation for verifying the ALU and register file operations."
+    },
+    {
+      "unit_number": 3,
+      "title": "Instruction Fetch and Decode Stage Implementation",
+      "hours": 7,
+      "topics": [
+        "The instruction fetch stage",
+        "design of program counter (PC) and instruction memory components",
+        "instruction decode stage",
+        "generation of control signals",
+        "Integration of the instruction memory with the register file"
+      ],
+      "raw_text": "The instruction fetch stage, design of program counter (PC) and instruction memory components, instruction decode stage, generation of control signals, Integration of the instruction memory with the register file."
+    },
+    {
+      "unit_number": 4,
+      "title": "Execution, Memory, and Writeback Stages",
+      "hours": 7,
+      "topics": [
+        "Implementation of the execution stage",
+        "ALU operation and branching logic",
+        "memory access stage",
+        "design of control logic for load store instructions",
+        "implementation of write back stage",
+        "testing of R-type",
+        "I-type",
+        "and J-type instructions using data and control path"
+      ],
+      "raw_text": "Implementation of the execution stage, ALU operation and branching logic, memory access stage, design of control logic for load store instructions, implementation of write back stage, testing of R-type, I-type, and J-type instructions using data and control path."
+    },
+    {
+      "unit_number": 5,
+      "title": "Integration and Testing of Single-Cycle MIPS Processor, Multiprocessor",
+      "hours": null,
+      "topics": [
+        "Architectures (07 Hrs) Assembling the complete single-cycle MIPS processor",
+        "develop a complete Verilog testbench for the entire processor",
+        "run test programs",
+        "and debug issues that arise during simulation",
+        "analyze timing diagrams and waveforms using simulation tools",
+        "Overview of Pipelining and Parallel processing concepts",
+        "multiprocessors and its characteristics",
+        "Input/Output Subsystem:- Interfaces and buses",
+        "I/O Operations",
+        "Designing I/O Systems",
+        "Overview of Domain-Specific Architectures"
+      ],
+      "raw_text": "Architectures (07 Hrs) Assembling the complete single-cycle MIPS processor, develop a complete Verilog testbench for the entire processor, run test programs, and debug issues that arise during simulation, analyze timing diagrams and waveforms using simulation tools. Overview of Pipelining and Parallel processing concepts, multiprocessors and its characteristics, Input/Output Subsystem:- Interfaces and buses, I/O Operations, Designing I/O Systems, Overview of Domain-Specific Architectures"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

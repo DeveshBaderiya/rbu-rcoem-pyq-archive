@@ -1,0 +1,76 @@
+{
+  "course_slug": "marketing-management",
+  "course_code": "26SM50TH1177",
+  "course_name": "Marketing Management",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Meaning, nature, scope, and evolution of marketing, Marketing philosophies and emerging marketing",
+      "hours": null,
+      "topics": [
+        "orientations",
+        "Customer value",
+        "satisfaction",
+        "Marketing environment: Micro environment and Macro environment"
+      ],
+      "raw_text": "orientations, Customer value, satisfaction, Marketing environment: Micro environment and Macro environment"
+    },
+    {
+      "unit_number": 2,
+      "title": "Understanding consumer behaviour and buying decision process, Factors influencing consumer behaviour",
+      "hours": null,
+      "topics": [
+        "Introduction to business buying behaviour",
+        "Market segmentation",
+        "Target market selection strategies",
+        "Positioning concepts and perceptual mapping",
+        "Customer journey and digital consumer behaviour"
+      ],
+      "raw_text": "Introduction to business buying behaviour, Market segmentation, Target market selection strategies, Positioning concepts and perceptual mapping, Customer journey and digital consumer behaviour."
+    },
+    {
+      "unit_number": 3,
+      "title": "Product Decisions- Product concepts and classifications, Product life cycle, New product development",
+      "hours": null,
+      "topics": [
+        "Pricing Decisions - Pricing objectives and methods",
+        "Pricing strategies in competitive markets Distribution Decisions - Marketing channels and intermediaries",
+        "Channel design and management Promotion Decisions- Advertising",
+        "sales promotion",
+        "public relations",
+        "Personal selling and direct marketing Digital Promotion - Social media marketing",
+        "Influencer marketing",
+        "Content marketing"
+      ],
+      "raw_text": "Pricing Decisions - Pricing objectives and methods, Pricing strategies in competitive markets Distribution Decisions - Marketing channels and intermediaries, Channel design and management Promotion Decisions- Advertising, sales promotion, public relations, Personal selling and direct marketing Digital Promotion - Social media marketing, Influencer marketing, Content marketing"
+    },
+    {
+      "unit_number": 4,
+      "title": "Marketing planning process, Setting SMART marketing objectives, Strategic marketing frameworks",
+      "hours": null,
+      "topics": [
+        "SWOT Analysis, BCG Matrix, Ansoff Matrix, Porter\u2019s Generic Strategies"
+      ],
+      "raw_text": "SWOT Analysis, BCG Matrix, Ansoff Matrix, Porter\u2019s Generic Strategies"
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to marketing metrics and analytics, Key Performance Indicators (KPIs), Basics of marketing",
+      "hours": null,
+      "topics": [
+        "dashboards and data interpretation",
+        "Social media analytics and engagement metrics",
+        "Ethical issues in digital marketing"
+      ],
+      "raw_text": "dashboards and data interpretation, Social media analytics and engagement metrics, Ethical issues in digital marketing."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

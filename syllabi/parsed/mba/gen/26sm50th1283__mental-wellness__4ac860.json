@@ -1,0 +1,88 @@
+{
+  "course_slug": "mental-wellness",
+  "course_code": "26SM50TH1283",
+  "course_name": "Mental Wellness",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Stress, Eustress & Wellbeing",
+      "hours": null,
+      "topics": [
+        "Topics to be covered: Understanding Stress, Eustress vs",
+        "Distress",
+        "Stress and Wellbeing",
+        "Stress in the MBA/Corporate Context",
+        "Stress Management Techniques",
+        "Understanding the Mind Under Pressure",
+        "Activity: Personal Stress Audit \u2014 students map their stress triggers and current coping strategies"
+      ],
+      "raw_text": "\u2022 Topics to be covered: Understanding Stress, Eustress vs. Distress, Stress and Wellbeing, Stress in the MBA/Corporate Context, Stress Management Techniques, Understanding the Mind Under Pressure \u2022 Activity: Personal Stress Audit \u2014 students map their stress triggers and current coping strategies"
+    },
+    {
+      "unit_number": 2,
+      "title": "Rational Emotive Behavioral Therapy (REBT) & Emotions",
+      "hours": null,
+      "topics": [
+        "Topics to be covered: Introduction to REBT",
+        "Irrational Beliefs in Business",
+        "Challenging Cognitive Distortions",
+        "Understanding Emotions",
+        "Emotional Regulation",
+        "Activity: REBT journal \u2014 apply the ABC model to a recent stressful event",
+        "group discussion on irrational beliefs common in MBA culture"
+      ],
+      "raw_text": "\u2022 Topics to be covered: Introduction to REBT, Irrational Beliefs in Business, Challenging Cognitive Distortions, Understanding Emotions, Emotional Regulation \u2022 Activity: REBT journal \u2014 apply the ABC model to a recent stressful event; group discussion on irrational beliefs common in MBA culture"
+    },
+    {
+      "unit_number": 3,
+      "title": "Emotional Intelligence, Displacement & Maladaptive Patterns",
+      "hours": null,
+      "topics": [
+        "Emotional Intelligence (EI)",
+        "EI in Leadership",
+        "Emotional Displacement",
+        "Scapegoating in Organizations",
+        "Displaced Attraction",
+        "Toxic Positivity",
+        "FOMO (Fear of Missing Out)",
+        "Activity: EI self-assessment (EQ-i lite) + case analysis: identifying displacement and toxic positivity in organizational scenarios"
+      ],
+      "raw_text": "\u2022 Emotional Intelligence (EI), EI in Leadership, Emotional Displacement, Scapegoating in Organizations, Displaced Attraction, Toxic Positivity, FOMO (Fear of Missing Out) \u2022 Activity: EI self-assessment (EQ-i lite) + case analysis: identifying displacement and toxic positivity in organizational scenarios"
+    },
+    {
+      "unit_number": 4,
+      "title": "Self-Esteem, the Dark Triad & Resilience Building",
+      "hours": null,
+      "topics": [
+        "Self-Esteem: Definitions, formation, Self-Esteem and Performance",
+        "The Dark Triad \u2014 Narcissism, Machiavellianism, Psychopathy",
+        "Recognizing and Responding to Dark Triad Traits"
+      ],
+      "raw_text": "\u2022 Self-Esteem: Definitions, formation, Self-Esteem and Performance \u2022 The Dark Triad \u2014 Narcissism, Machiavellianism, Psychopathy; Recognizing and Responding to Dark Triad Traits"
+    },
+    {
+      "unit_number": 5,
+      "title": "Your Personal Wellbeing Manifesto",
+      "hours": null,
+      "topics": [
+        "Resilience Building",
+        "Post-Traumatic Growth",
+        "Help-Seeking and Stigma Reduction",
+        "Values Clarification and Purpose",
+        "Designing a Sustainable Wellbeing System",
+        "Personal Wellbeing Manifesto",
+        "Activity: Final Manifesto Presentation \u2014 each student presents their Personal Wellbeing Manifesto to peers",
+        "incorporating learnings from all units"
+      ],
+      "raw_text": "\u2022 Resilience Building, Post-Traumatic Growth, Help-Seeking and Stigma Reduction, Values Clarification and Purpose, Designing a Sustainable Wellbeing System, Personal Wellbeing Manifesto \u2022 Activity: Final Manifesto Presentation \u2014 each student presents their Personal Wellbeing Manifesto to peers, incorporating learnings from all units"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

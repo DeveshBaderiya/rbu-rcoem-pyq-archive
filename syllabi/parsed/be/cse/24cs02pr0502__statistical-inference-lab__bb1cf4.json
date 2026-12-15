@@ -1,0 +1,38 @@
+{
+  "course_slug": "statistical-inference-lab",
+  "course_code": "24CS02PR0502",
+  "course_name": "Statistical Inference Lab",
+  "source_file": "RBU-CSE-AIDS-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical\u2019s based on this as well as beyond this syllabus",
+      "hours": null,
+      "topics": [
+        "Practical\u2019s based on this as well as beyond this syllabus"
+      ],
+      "raw_text": "Practical\u2019s based on this as well as beyond this syllabus."
+    },
+    {
+      "unit_number": 2,
+      "title": "\u2022 Introduction to different statistical tools and packages",
+      "hours": null,
+      "topics": [
+        "Reading and writing diverse data formats",
+        "including structured",
+        "semi-structured",
+        "and unstructured datasets",
+        "along with data acquisition through web scraping techniques",
+        "Descriptive statistics: Measures of central tendency and Measures of Variability"
+      ],
+      "raw_text": "\u2022 Reading and writing diverse data formats, including structured, semi-structured, and unstructured datasets, along with data acquisition through web scraping techniques. \u2022 Descriptive statistics: Measures of central tendency and Measures of Variability"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

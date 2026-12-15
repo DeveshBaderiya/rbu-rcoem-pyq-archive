@@ -1,0 +1,85 @@
+{
+  "course_slug": "english-for-professional-communication",
+  "course_code": "24HS02TH0201",
+  "course_name": "English for Professional Communication",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Vocabulary Building",
+      "hours": null,
+      "topics": [
+        "5 Hrs 1",
+        "Importance of using appropriate vocabulary. 2",
+        "Techniques of vocabulary development. 3",
+        "Commonly used power verbs, power adjectives and power adverbs. 4",
+        "Synonyms, antonyms, phrases & idioms, one-word substitutions and standard abbreviations",
+        "Teaching and Evaluation Scheme Session: 2024-25 42 of 151"
+      ],
+      "raw_text": "5 Hrs 1. Importance of using appropriate vocabulary. 2. Techniques of vocabulary development. 3. Commonly used power verbs, power adjectives and power adverbs. 4. Synonyms, antonyms, phrases & idioms, one-word substitutions and standard abbreviations. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 42 of 151"
+    },
+    {
+      "unit_number": 2,
+      "title": "Listening and Reading Comprehension",
+      "hours": null,
+      "topics": [
+        "5 Hrs 1",
+        "Listening Comprehension: active listening",
+        "reasons for poor listening",
+        "traits of a good listener",
+        "and barriers to effective listening. 2",
+        "Reading Comprehension: types and strategies"
+      ],
+      "raw_text": "5 Hrs 1. Listening Comprehension: active listening, reasons for poor listening, traits of a good listener, and barriers to effective listening. 2. Reading Comprehension: types and strategies."
+    },
+    {
+      "unit_number": 3,
+      "title": "Functional Grammar and Usage",
+      "hours": null,
+      "topics": [
+        "6 Hrs 1",
+        "Identifying Common Errors in use of: articles",
+        "prepositions",
+        "modifiers",
+        "modal auxiliaries",
+        "redundancies",
+        "and clich\u00e9s. 2",
+        "Tenses 3",
+        "Subject-verb agreement, noun-pronoun agreement 4",
+        "Voice"
+      ],
+      "raw_text": "6 Hrs 1. Identifying Common Errors in use of: articles, prepositions, modifiers, modal auxiliaries, redundancies, and clich\u00e9s. 2. Tenses 3. Subject-verb agreement, noun-pronoun agreement 4. Voice"
+    },
+    {
+      "unit_number": 4,
+      "title": "Writing Skills",
+      "hours": null,
+      "topics": [
+        "5 Hrs 1",
+        "Sentence Structures 2",
+        "Sentence Types 3",
+        "Paragraph Writing: Principles, Techniques, and Styles"
+      ],
+      "raw_text": "5 Hrs 1. Sentence Structures 2. Sentence Types 3. Paragraph Writing: Principles, Techniques, and Styles"
+    },
+    {
+      "unit_number": 5,
+      "title": "Unit-5: Writing Practices",
+      "hours": null,
+      "topics": [
+        "5 Hrs 1",
+        "Art of Condensation: Pr\u00e9cis, Summary, and Note Making 2",
+        "Correspondence writing techniques and etiquettes \u2013 academic writing 3",
+        "Essay Writing"
+      ],
+      "raw_text": "5 Hrs 1. Art of Condensation: Pr\u00e9cis, Summary, and Note Making 2. Correspondence writing techniques and etiquettes \u2013 academic writing 3. Essay Writing"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

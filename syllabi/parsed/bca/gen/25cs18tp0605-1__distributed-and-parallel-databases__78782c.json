@@ -1,0 +1,62 @@
+{
+  "course_slug": "distributed-and-parallel-databases",
+  "course_code": "25CS18TP0605-1",
+  "course_name": "Distributed and Parallel Databases",
+  "source_file": "BCA-2025-2029.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Distributed Databases- Features and needs- Distributed DBMS architecture",
+      "hours": null,
+      "topics": [
+        "Data independence, system architecture"
+      ],
+      "raw_text": "Data independence, system architecture"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Fragmentation and Replication- Horizontal and vertical fragmentation- Data allocation",
+      "hours": null,
+      "topics": [
+        "and replication strategies- Transparency issues"
+      ],
+      "raw_text": "and replication strategies- Transparency issues"
+    },
+    {
+      "unit_number": 3,
+      "title": "Distributed Query Processing and Optimization- Query decomposition- Query optimization",
+      "hours": null,
+      "topics": [
+        "strategies- Cost-based optimization"
+      ],
+      "raw_text": "strategies- Cost-based optimization"
+    },
+    {
+      "unit_number": 4,
+      "title": "Distributed Transactions and Concurrency Control- Transaction management- Two-phase",
+      "hours": null,
+      "topics": [
+        "commit- Locking protocols and deadlocks"
+      ],
+      "raw_text": "commit- Locking protocols and deadlocks"
+    },
+    {
+      "unit_number": 5,
+      "title": "Distributed Database Recovery- Distributed recovery techniques- Log management",
+      "hours": null,
+      "topics": [
+        "Checkpoints and recovery protocols Parallel Database Systems- Architecture and models (shared-nothing, shared-disk)- Intra-query and inter-query parallelism- Parallel join",
+        "partitioning",
+        "load balancing"
+      ],
+      "raw_text": "Checkpoints and recovery protocols Parallel Database Systems- Architecture and models (shared-nothing, shared-disk)- Intra-query and inter-query parallelism- Parallel join, partitioning, load balancing"
+    }
+  ],
+  "scheme_year": 2029,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

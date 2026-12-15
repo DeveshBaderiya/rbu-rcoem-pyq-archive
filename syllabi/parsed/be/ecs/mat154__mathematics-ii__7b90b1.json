@@ -1,0 +1,89 @@
+{
+  "course_slug": "mathematics-ii",
+  "course_code": "MAT154",
+  "course_name": "Mathematics-II",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Differential Calculus",
+      "hours": 12,
+      "topics": [
+        "Taylor\u2019s and Maclaurin\u2019s series expansions",
+        "Radius of curvature (Cartesian form), evolutes and involutes",
+        "Limit and continuity of functions of several variables and their partial derivatives",
+        "Euler\u2019s Theorem, Chain rule, Total derivative, Jacobians",
+        "Maxima, minima, and saddle points",
+        "Method of Lagrange multipliers"
+      ],
+      "raw_text": "\uf0b7 Taylor\u2019s and Maclaurin\u2019s series expansions \uf0b7 Radius of curvature (Cartesian form), evolutes and involutes \uf0b7 Limit and continuity of functions of several variables and their partial derivatives \uf0b7 Euler\u2019s Theorem, Chain rule, Total derivative, Jacobians \uf0b7 Maxima, minima, and saddle points \uf0b7 Method of Lagrange multipliers"
+    },
+    {
+      "unit_number": 2,
+      "title": "Integral Calculus",
+      "hours": 6,
+      "topics": [
+        "Evaluation of definite and improper integrals",
+        "Beta and Gamma functions and their properties",
+        "Curve tracing (Cartesian form)"
+      ],
+      "raw_text": "\uf0b7 Evaluation of definite and improper integrals \uf0b7 Beta and Gamma functions and their properties \uf0b7 Curve tracing (Cartesian form)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Sequences and Series",
+      "hours": 7,
+      "topics": [
+        "Convergence of sequences and series",
+        "Tests for convergence",
+        "Power series",
+        "Fourier series: Half-range sine and cosine series",
+        "Parseval\u2019s theorem"
+      ],
+      "raw_text": "\uf0b7 Convergence of sequences and series \uf0b7 Tests for convergence \uf0b7 Power series \uf0b7 Fourier series: Half-range sine and cosine series \uf0b7 Parseval\u2019s theorem"
+    },
+    {
+      "unit_number": 4,
+      "title": "Multiple Integrals",
+      "hours": 10,
+      "topics": [
+        "Double and triple integrals (Cartesian and polar coordinates)",
+        "Change of order of integration in double integrals",
+        "Change of variables (Cartesian to polar)",
+        "Applications: area, mass, and volume by double integration",
+        "Center of mass and gravity (basic concepts)"
+      ],
+      "raw_text": "\uf0b7 Double and triple integrals (Cartesian and polar coordinates) \uf0b7 Change of order of integration in double integrals \uf0b7 Change of variables (Cartesian to polar) \uf0b7 Applications: area, mass, and volume by double integration \uf0b7 Center of mass and gravity (basic concepts)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Vector Calculus",
+      "hours": 10,
+      "topics": [
+        "Vector differentiation: directional derivatives",
+        "total derivative",
+        "gradient",
+        "curl",
+        "divergence",
+        "Vector integration",
+        "Theorems of Green, Gauss, and Stokes and their applications Topics for Self-Learning",
+        "Rolle\u2019s theorem, Mean value theorems",
+        "Indeterminate forms",
+        "Maxima and minima for functions of one variable",
+        "Geometrical interpretation of partial differentiation (tangent plane and normal line)",
+        "Applications of definite integrals to evaluate perimeter",
+        "area",
+        "surface areas",
+        "and volumes of revolution"
+      ],
+      "raw_text": "\uf0b7 Vector differentiation: directional derivatives, total derivative, gradient, curl, divergence \uf0b7 Vector integration \uf0b7 Theorems of Green, Gauss, and Stokes and their applications Topics for Self-Learning: \uf0b7 Rolle\u2019s theorem, Mean value theorems \uf0b7 Indeterminate forms \uf0b7 Maxima and minima for functions of one variable \uf0b7 Geometrical interpretation of partial differentiation (tangent plane and normal line) \uf0b7 Applications of definite integrals to evaluate perimeter, area, surface areas, and volumes of revolution"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

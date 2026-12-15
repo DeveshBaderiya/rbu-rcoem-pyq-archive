@@ -1,0 +1,76 @@
+{
+  "course_slug": "contract-account-and-work-managment",
+  "course_code": "25ES01TH0802",
+  "course_name": "Contract Account and Work Managment",
+  "source_file": "RBU-B.Tech-2-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Accountancy : Double entry system, ledger and journal, cash book",
+      "hours": null,
+      "topics": [
+        "Trial balance"
+      ],
+      "raw_text": "Trial balance"
+    },
+    {
+      "unit_number": 2,
+      "title": "Depreciation : straight line, reducing balance, sinking fund, Contract Accounts",
+      "hours": null,
+      "topics": [
+        "Work certify and payments",
+        "work in progress uncertified",
+        "profit on incomplete contract",
+        "balance sheet"
+      ],
+      "raw_text": "Work certify and payments, work in progress uncertified, profit on incomplete contract, balance sheet."
+    },
+    {
+      "unit_number": 3,
+      "title": "Branch and department accounts, Inventory Management - Economic Order",
+      "hours": null,
+      "topics": [
+        "quantity, Investment appraisal - payback period method, NPV method and IRR method"
+      ],
+      "raw_text": "quantity, Investment appraisal - payback period method, NPV method and IRR method"
+    },
+    {
+      "unit_number": 4,
+      "title": "Types of cost, Standard cost and budgeting, different types of budgets, advantages",
+      "hours": null,
+      "topics": [
+        "and problem Variance analysis - labour, material, overheads"
+      ],
+      "raw_text": "and problem Variance analysis - labour, material, overheads"
+    },
+    {
+      "unit_number": 5,
+      "title": "Taxation applicable to construction industry, Introduction to Construction Contract",
+      "hours": null,
+      "topics": [
+        "Management and Administration(Different Types of Construction Contracts, Construction Condition of contracts, Contractual documents, Record keeping and Essentials Quality Control)"
+      ],
+      "raw_text": "Management and Administration(Different Types of Construction Contracts, Construction Condition of contracts, Contractual documents, Record keeping and Essentials Quality Control)."
+    },
+    {
+      "unit_number": 6,
+      "title": "Project financing : Capital costs, working capital, operating costs, Product revenues",
+      "hours": null,
+      "topics": [
+        "Joint venture formation agreement",
+        "and Raw materials supply contract",
+        "Plants operation / management contract",
+        "Loan agreement and project loan structure",
+        "Money availability"
+      ],
+      "raw_text": "Joint venture formation agreement, and Raw materials supply contract, Plants operation / management contract, Loan agreement and project loan structure, Money availability."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

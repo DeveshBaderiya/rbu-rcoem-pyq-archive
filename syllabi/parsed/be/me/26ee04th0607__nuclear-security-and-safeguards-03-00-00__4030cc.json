@@ -1,0 +1,78 @@
+{
+  "course_slug": "nuclear-security-and-safeguards-03-00-00",
+  "course_code": "26EE04TH0607",
+  "course_name": "Nuclear Security and Safeguards 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO NUCLEAR SECURITY",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2026-27 201 of 257 Concept and objectives of nuclear security",
+        "difference between nuclear safety",
+        "security and safeguards",
+        "threats to nuclear materials and facilities",
+        "overview of the design basis threat concept"
+      ],
+      "raw_text": "Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 201 of 257 Concept and objectives of nuclear security, difference between nuclear safety, security and safeguards, threats to nuclear materials and facilities, overview of the design basis threat concept."
+    },
+    {
+      "unit_number": 2,
+      "title": "PHYSICAL PROTECTION SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Elements of physical protection systems: detection",
+        "delay and response",
+        "physical barriers and access control systems",
+        "overview of surveillance and alarm systems",
+        "physical protection of nuclear facilities"
+      ],
+      "raw_text": "Elements of physical protection systems: detection, delay and response, physical barriers and access control systems, overview of surveillance and alarm systems, physical protection of nuclear facilities."
+    },
+    {
+      "unit_number": 3,
+      "title": "NUCLEAR MATERIAL ACCOUNTING AND CONTROL",
+      "hours": null,
+      "topics": [
+        "Concept of material balance area",
+        "nuclear material accounting principles",
+        "basic concept of inventory verification methods",
+        "containment and surveillance measures",
+        "overview of material control and accounting systems"
+      ],
+      "raw_text": "Concept of material balance area, nuclear material accounting principles, basic concept of inventory verification methods, containment and surveillance measures, overview of material control and accounting systems."
+    },
+    {
+      "unit_number": 4,
+      "title": "NON-PROLIFERATION AND SAFEGUARDS AGREEMENTS",
+      "hours": null,
+      "topics": [
+        "Overview of the Nuclear Non-Proliferation Treaty (NPT)",
+        "role of the International Atomic Energy Agency (IAEA)",
+        "basic concept of safeguards agreements and the additional protocol",
+        "overview of export control regimes"
+      ],
+      "raw_text": "Overview of the Nuclear Non-Proliferation Treaty (NPT), role of the International Atomic Energy Agency (IAEA), basic concept of safeguards agreements and the additional protocol, overview of export control regimes."
+    },
+    {
+      "unit_number": 5,
+      "title": "REGULATORY FRAMEWORK AND EMERGENCY PREPAREDNESS",
+      "hours": null,
+      "topics": [
+        "Role of the Atomic Energy Regulatory Board (AERB) in India",
+        "regulatory framework for nuclear security",
+        "basic concept of radiological emergency preparedness and response",
+        "overview of transport security of nuclear and radioactive materials"
+      ],
+      "raw_text": "Role of the Atomic Energy Regulatory Board (AERB) in India, regulatory framework for nuclear security, basic concept of radiological emergency preparedness and response, overview of transport security of nuclear and radioactive materials."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

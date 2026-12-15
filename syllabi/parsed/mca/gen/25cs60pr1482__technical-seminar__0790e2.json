@@ -1,0 +1,52 @@
+{
+  "course_slug": "technical-seminar",
+  "course_code": "25CS60PR1482",
+  "course_name": "Technical Seminar",
+  "source_file": "MCAAIML-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "The technical Seminar will be based on the following topics but not li",
+      "hours": null,
+      "topics": [
+        "The technical Seminar will be based on the following topics but not limited to: \ue12c"
+      ],
+      "raw_text": "The technical Seminar will be based on the following topics but not limited to: \ue12c"
+    },
+    {
+      "unit_number": 2,
+      "title": "Prompt Engineering",
+      "hours": null,
+      "topics": [
+        "\ue12c Agentic AI \ue12c"
+      ],
+      "raw_text": "\ue12c Agentic AI \ue12c"
+    },
+    {
+      "unit_number": 3,
+      "title": "ML Ops",
+      "hours": null,
+      "topics": [
+        "\ue12c AI Ops \ue12c"
+      ],
+      "raw_text": "\ue12c AI Ops \ue12c"
+    },
+    {
+      "unit_number": 4,
+      "title": "LLMs",
+      "hours": null,
+      "topics": [
+        "SYLLABUS OF SEMESTER - IV",
+        "MCA (MASTER OF COMPUTER APPLICATIONS) (Artificial Intelligence and Machine Learning)"
+      ],
+      "raw_text": "SYLLABUS OF SEMESTER - IV, MCA (MASTER OF COMPUTER APPLICATIONS) (Artificial Intelligence and Machine Learning)"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,87 @@
+{
+  "course_slug": "art-of-poetry",
+  "course_code": "24HS02PR0106-12",
+  "course_name": "Art of Poetry",
+  "source_file": "0.-Latest.RAI-Scheme-Syllabus-2024-25.4-July.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical 1",
+      "hours": null,
+      "topics": [
+        "Practical 1"
+      ],
+      "raw_text": "Practical 1."
+    },
+    {
+      "unit_number": 2,
+      "title": "Art of poetry \u2013 orientation",
+      "hours": null,
+      "topics": [
+        "Practical 2"
+      ],
+      "raw_text": "Practical 2."
+    },
+    {
+      "unit_number": 3,
+      "title": "Forms of poetry \u2013 orientation",
+      "hours": null,
+      "topics": [
+        "Practical 3"
+      ],
+      "raw_text": "Practical 3."
+    },
+    {
+      "unit_number": 4,
+      "title": "Forms of poetry \u2013 recitation",
+      "hours": null,
+      "topics": [
+        "Practical 4"
+      ],
+      "raw_text": "Practical 4."
+    },
+    {
+      "unit_number": 5,
+      "title": "Application of poetry \u2013 orientation",
+      "hours": null,
+      "topics": [
+        "Practical 5"
+      ],
+      "raw_text": "Practical 5."
+    },
+    {
+      "unit_number": 6,
+      "title": "Application of poetry \u2013 practical session",
+      "hours": null,
+      "topics": [
+        "Practical 6"
+      ],
+      "raw_text": "Practical 6."
+    },
+    {
+      "unit_number": 7,
+      "title": "Poetry and aesthetics",
+      "hours": null,
+      "topics": [
+        "Practical 7"
+      ],
+      "raw_text": "Practical 7."
+    },
+    {
+      "unit_number": 8,
+      "title": "Writing poetry \u2013 orientation",
+      "hours": null,
+      "topics": [
+        "Practical 8"
+      ],
+      "raw_text": "Practical 8."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20240704,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

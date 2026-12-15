@@ -1,0 +1,98 @@
+{
+  "course_slug": "cloud-computing-using-raspberry-pi",
+  "course_code": "24EE01MT0501",
+  "course_name": "Cloud Computing Using Raspberry Pi",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Principles of Parallel and Distributed Computing, Introduction to cloud computing, Cloud computing",
+      "hours": null,
+      "topics": [
+        "Architecture",
+        "cloud concepts and technologies",
+        "cloud services and platforms",
+        "Cloud models",
+        "cloud as a service",
+        "cloud solutions",
+        "cloud offerings",
+        "introduction to Hadoop and Map Reduce"
+      ],
+      "raw_text": "Architecture, cloud concepts and technologies, cloud services and platforms, Cloud models, cloud as a service, cloud solutions, cloud offerings, introduction to Hadoop and Map Reduce."
+    },
+    {
+      "unit_number": 2,
+      "title": "Cloud Platforms for Industry, Healthcare and education, Cloud Platforms in the Industry, cloud",
+      "hours": null,
+      "topics": [
+        "applications",
+        "Virtualization",
+        "cloud virtualization technology",
+        "deep dive: cloud virtualization",
+        "migrating in to cloud computing",
+        "Virtual Machines Provisioning and Virtual Machine Migration Services",
+        "On the Management of Virtual Machines for cloud Infrastructure",
+        "Comet cloud",
+        "T-Systems"
+      ],
+      "raw_text": "applications. Virtualization, cloud virtualization technology, deep dive: cloud virtualization, migrating in to cloud computing, Virtual Machines Provisioning and Virtual Machine Migration Services, On the Management of Virtual Machines for cloud Infrastructure, Comet cloud, T-Systems"
+    },
+    {
+      "unit_number": 3,
+      "title": "Cloud computing Applications: Industry, Health, Education, Scientific Applications, Business",
+      "hours": null,
+      "topics": [
+        "and Consumer Applications",
+        "Understanding Scientific Applications for Cloud Environments",
+        "Impact of Cloud computing on the role of corporate IT",
+        "Enterprise cloud computing Paradigm",
+        "Federated cloud computing Architecture",
+        "SLA Management in Cloud Computing",
+        "Developing the cloud: cloud application Design"
+      ],
+      "raw_text": "and Consumer Applications, Understanding Scientific Applications for Cloud Environments, Impact of Cloud computing on the role of corporate IT. Enterprise cloud computing Paradigm, Federated cloud computing Architecture, SLA Management in Cloud Computing, Developing the cloud: cloud application Design."
+    },
+    {
+      "unit_number": 4,
+      "title": "Python Basics, Python for cloud, cloud application development in python, Cloud Application",
+      "hours": null,
+      "topics": [
+        "Development in Python",
+        "Programming Google App Engine with Python: A first real cloud Application",
+        "Managing Data in the cloud",
+        "Google app engine Services for Login Authentication",
+        "Optimizing UI and Logic",
+        "Making the UI Pretty: Templates and CSS",
+        "Getting Interactive",
+        "Map Reduce Programming Model and Implementations",
+        "Raspberry Pi Introduction: Basic functionality",
+        "setting and configuration of board",
+        "Overlocking",
+        "Differentiating from other platforms"
+      ],
+      "raw_text": "Development in Python. Programming Google App Engine with Python: A first real cloud Application, Managing Data in the cloud, Google app engine Services for Login Authentication, Optimizing UI and Logic, Making the UI Pretty: Templates and CSS, Getting Interactive. Map Reduce Programming Model and Implementations. Raspberry Pi Introduction: Basic functionality, setting and configuration of board, Overlocking, Differentiating from other platforms."
+    },
+    {
+      "unit_number": 5,
+      "title": "Cloud management",
+      "hours": 6,
+      "topics": [
+        "Cloud management",
+        "Organizational Readiness and change management in the cloud age",
+        "Cloud Security",
+        "Data security in the cloud",
+        "Legal Issues in the Cloud",
+        "Achieving Production Readiness for the cloud Services",
+        "Implementation using Raspberry Pi"
+      ],
+      "raw_text": "Cloud management, Organizational Readiness and change management in the cloud age, Cloud Security, Data security in the cloud, Legal Issues in the Cloud , Achieving Production Readiness for the cloud Services, Implementation using Raspberry Pi"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

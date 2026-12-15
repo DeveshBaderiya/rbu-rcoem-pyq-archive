@@ -1,0 +1,93 @@
+{
+  "course_slug": "object-oriented-programming",
+  "course_code": "ITT2001",
+  "course_name": "Object Oriented Programming",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Object Oriented Programming: Features of object-oriented programming languages like data",
+      "hours": null,
+      "topics": [
+        "encapsulation, inheritance, polymorphism, and late binding"
+      ],
+      "raw_text": "encapsulation, inheritance, polymorphism, and late binding"
+    },
+    {
+      "unit_number": 2,
+      "title": "Basic Concept of OOP: Concept of a class, Access control of members of a class, instantiating a class, static",
+      "hours": null,
+      "topics": [
+        "and non-static members",
+        "overloading a method",
+        "Constructors",
+        "Garbage Collection",
+        "finalize () Method"
+      ],
+      "raw_text": "and non-static members, overloading a method, Constructors, Garbage Collection, finalize () Method."
+    },
+    {
+      "unit_number": 3,
+      "title": "Building the classes: Deriving a class from another class, access control of members under derivation, different",
+      "hours": null,
+      "topics": [
+        "ways of class derivation",
+        "overriding of a method",
+        "run time polymorphism",
+        "Use of super keyword and final keyword in inheritance",
+        "Abstract classes and methods",
+        "interface",
+        "implementation of interface",
+        "creating packages",
+        "importing packages"
+      ],
+      "raw_text": "ways of class derivation, overriding of a method, run time polymorphism, Use of super keyword and final keyword in inheritance, run time polymorphism. Abstract classes and methods, interface, implementation of interface, creating packages, importing packages"
+    },
+    {
+      "unit_number": 4,
+      "title": "Exceptions, types of exception, use of try-catch block, handling multiple exceptions, using finally, throw and",
+      "hours": null,
+      "topics": [
+        "throws clause",
+        "user-defined exceptions",
+        "Generics",
+        "the generic class with two type parameter",
+        "bounded generics",
+        "Collection classes: Arrays",
+        "Vectors",
+        "Array list",
+        "Linked list",
+        "Hash set",
+        "Queues",
+        "Trees"
+      ],
+      "raw_text": "throws clause, user-defined exceptions, Generics, the generic class with two type parameter, bounded generics, Collection classes: Arrays, Vectors, Array list, Linked list, Hash set, Queues, Trees."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to streams, byte streams, character streams, linked lists, stacks, queues, trees, graphs, hash table",
+      "hours": null,
+      "topics": [
+        "Set, Tree Set, File handling in Java, Serialization"
+      ],
+      "raw_text": "Set, Tree Set, File handling in Java, Serialization."
+    },
+    {
+      "unit_number": 6,
+      "title": "Multithreading: Java Thread models, creating thread using runnable interface and extending Thread, thread",
+      "hours": null,
+      "topics": [
+        "priorities, Thread Synchronization, Inter-thread communications",
+        "Networking, Applet and Servlet"
+      ],
+      "raw_text": "priorities, Thread Synchronization, Inter-thread communications. Networking, Applet and Servlet."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

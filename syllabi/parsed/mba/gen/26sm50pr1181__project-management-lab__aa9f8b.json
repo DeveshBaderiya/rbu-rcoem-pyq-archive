@@ -1,0 +1,116 @@
+{
+  "course_slug": "project-management-lab",
+  "course_code": "26SM50PR1181",
+  "course_name": "Project Management Lab",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Project Management Tools",
+      "hours": null,
+      "topics": [
+        "Explore the concepts",
+        "features",
+        "and benefits of project management software",
+        "with hands-on practice using any project management tool"
+      ],
+      "raw_text": "Explore the concepts, features, and benefits of project management software, with hands-on practice using any project management tool."
+    },
+    {
+      "unit_number": 2,
+      "title": "AI Copilots for Project Management",
+      "hours": null,
+      "topics": [
+        "Explore the use of AI copilots to support project management activities",
+        "enhance decision-making",
+        "improve productivity",
+        "and automate routine project tasks"
+      ],
+      "raw_text": "Explore the use of AI copilots to support project management activities, enhance decision-making, improve productivity, and automate routine project tasks."
+    },
+    {
+      "unit_number": 3,
+      "title": "Project Management Methodologies",
+      "hours": null,
+      "topics": [
+        "Explore traditional and modern project management methodologies (such as Waterfall and Agile) and evaluate their application through case-based comparisons"
+      ],
+      "raw_text": "Explore traditional and modern project management methodologies (such as Waterfall and Agile) and evaluate their application through case-based comparisons."
+    },
+    {
+      "unit_number": 4,
+      "title": "Work Breakdown Structure (WBS) and Project Charter Development using Project",
+      "hours": null,
+      "topics": [
+        "Management Tools Develop Work Breakdown Structures (WBS) and Project Charters to define project scope",
+        "objectives",
+        "deliverables",
+        "stakeholders",
+        "roles",
+        "and key project requirements"
+      ],
+      "raw_text": "Management Tools Develop Work Breakdown Structures (WBS) and Project Charters to define project scope, objectives, deliverables, stakeholders, roles, and key project requirements."
+    },
+    {
+      "unit_number": 5,
+      "title": "CPM & PERT Analysis",
+      "hours": null,
+      "topics": [
+        "Apply Critical Path Method (CPM) and Program Evaluation and Review Technique (PERT) to analyze project schedules",
+        "identify critical activities",
+        "and estimate project completion time through case-based applications"
+      ],
+      "raw_text": "Apply Critical Path Method (CPM) and Program Evaluation and Review Technique (PERT) to analyze project schedules, identify critical activities, and estimate project completion time through case-based applications."
+    },
+    {
+      "unit_number": 6,
+      "title": "Risk Register, FMEA & AI-based Risk Analysis",
+      "hours": null,
+      "topics": [
+        "Identify project risks",
+        "prepare a risk register",
+        "perform Failure Mode and Effects Analysis (FMEA) by evaluating Severity",
+        "Occurrence",
+        "Detection",
+        "and Risk Priority Number (RPN)",
+        "conduct qualitative risk assessment",
+        "and use AI tools to recommend risk response and mitigation strategies"
+      ],
+      "raw_text": "Identify project risks, prepare a risk register, perform Failure Mode and Effects Analysis (FMEA) by evaluating Severity, Occurrence, Detection, and Risk Priority Number (RPN), conduct qualitative risk assessment, and use AI tools to recommend risk response and mitigation strategies."
+    },
+    {
+      "unit_number": 7,
+      "title": "Cost Estimation (Top-Down and Bottom-Up) & Earned Value Management (EVM)",
+      "hours": null,
+      "topics": [
+        "Apply top-down and bottom-up cost estimation techniques and use Earned Value Management (EVM) to monitor and evaluate project performance"
+      ],
+      "raw_text": "Apply top-down and bottom-up cost estimation techniques and use Earned Value Management (EVM) to monitor and evaluate project performance."
+    },
+    {
+      "unit_number": 8,
+      "title": "Project Quality Management",
+      "hours": null,
+      "topics": [
+        "Develop a Quality Management Plan",
+        "prepare quality checklists",
+        "perform a root cause analysis (Fishbone Diagram/5 Whys)",
+        "and document lessons learned from a project case study. 32 Module 9 \u2013 Agile Scrum Simulation Conduct Sprint Planning",
+        "Daily Scrum (Stand-up)",
+        "Sprint Review",
+        "and Retrospective using a sample product backlog",
+        "Module 10 \u2013 Gantt Chart and Project Closure Prepare a Gantt Chart",
+        "identify the appropriate type of project closure",
+        "and develop project closure documentation"
+      ],
+      "raw_text": "Develop a Quality Management Plan, prepare quality checklists, perform a root cause analysis (Fishbone Diagram/5 Whys), and document lessons learned from a project case study. 32 Module 9 \u2013 Agile Scrum Simulation Conduct Sprint Planning, Daily Scrum (Stand-up), Sprint Review, and Retrospective using a sample product backlog. Module 10 \u2013 Gantt Chart and Project Closure Prepare a Gantt Chart, identify the appropriate type of project closure, and develop project closure documentation."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

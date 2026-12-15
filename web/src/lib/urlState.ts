@@ -20,21 +20,6 @@ export interface UrlAppState {
 const VALID_TABS = new Set<StudyTab>(["prep", "papers", "syllabus", "bank"]);
 const VALID_SORTS = new Set<SortMode>(["relevance", "papers", "repeats", "recent", "az"]);
 
-export const DEFAULT_URL_STATE: UrlAppState = {
-  courseId: "",
-  tab: "prep",
-  program: "all",
-  branch: "all",
-  semester: "all",
-  year: "all",
-  query: "",
-  unit: "all",
-  onlyHighWeightage: false,
-  onlyRepeated: false,
-  onlyWithSyllabus: false,
-  onlyPinned: false,
-};
-
 export function parseUrlState(search: string): UrlAppState {
   const params = new URLSearchParams(search.startsWith("?") ? search.slice(1) : search);
   const rawTab = params.get("tab") || "prep";

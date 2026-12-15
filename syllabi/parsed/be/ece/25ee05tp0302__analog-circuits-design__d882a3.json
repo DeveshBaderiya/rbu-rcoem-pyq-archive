@@ -1,0 +1,63 @@
+{
+  "course_slug": "analog-circuits-design",
+  "course_code": "25EE05TP0302",
+  "course_name": "Analog Circuits Design",
+  "source_file": "EC_RBU_2025-26_SchemeSyllabus_16-July-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Differential amplifiers, Current Mirrors and Biasing Techniques",
+      "hours": null,
+      "topics": [
+        "Characteristics of an operational amplifier"
+      ],
+      "raw_text": "Characteristics of an operational amplifier."
+    },
+    {
+      "unit_number": 2,
+      "title": "Simple Op-amp Circuits: inverting, non-inverting amplifiers, summers, integrators and",
+      "hours": null,
+      "topics": [
+        "differentiators, log, antilog circuits, instrumentation amplifiers"
+      ],
+      "raw_text": "differentiators, log, antilog circuits, instrumentation amplifiers."
+    },
+    {
+      "unit_number": 3,
+      "title": "Precision rectifiers, sinusoidal oscillators with frequency and amplitude stabilization",
+      "hours": null,
+      "topics": [
+        "elementary idea of active filter",
+        "First /second order Low pass and High pass Butterworth filters"
+      ],
+      "raw_text": "elementary idea of active filter, First /second order Low pass and High pass Butterworth filters."
+    },
+    {
+      "unit_number": 4,
+      "title": "Op-amp\u2018s non-Linear applications: Clipper, clamper, comparator, Schmitt trigger circuits",
+      "hours": null,
+      "topics": [
+        "sample and hold circuits",
+        "Introduction to IC 555"
+      ],
+      "raw_text": "sample and hold circuits. Introduction to IC 555"
+    },
+    {
+      "unit_number": 5,
+      "title": "D/A converter: Binary weighted resistor type and R-2R ladder, A/D converter: The parallel",
+      "hours": null,
+      "topics": [
+        "comparator (Flash) type, Successive approximation converter",
+        "Introduction Two Stage Op- 90 Amp, Feedback and Opamp Compensation"
+      ],
+      "raw_text": "comparator (Flash) type, Successive approximation converter. Introduction Two Stage Op- Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 90 Amp, Feedback and Opamp Compensation"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260716,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

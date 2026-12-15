@@ -1,0 +1,25 @@
+{
+  "course_slug": "business-analytics-and-intelligence-lab",
+  "course_code": "24CS60PR1377",
+  "course_name": "Business Analytics and Intelligence Lab",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Minimum 8 practicals based on theory topics",
+      "hours": null,
+      "topics": [
+        "Minimum 8 practicals based on theory topics",
+        "SYLLABUS OF SEMESTER - III, MCA (MASTER OF COMPUTER APPLICATIONS)"
+      ],
+      "raw_text": "Minimum 8 practicals based on theory topics. SYLLABUS OF SEMESTER - III, MCA (MASTER OF COMPUTER APPLICATIONS)"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

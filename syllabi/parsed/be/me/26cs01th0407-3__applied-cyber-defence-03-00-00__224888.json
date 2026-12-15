@@ -1,0 +1,71 @@
+{
+  "course_slug": "applied-cyber-defence-03-00-00",
+  "course_code": "26CS01TH0407-3",
+  "course_name": "Applied Cyber Defence 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "FUNDAMENTALS OF CYBER DEFENCE",
+      "hours": null,
+      "topics": [
+        "Concept of cyber defence",
+        "overview of cyber defence frameworks",
+        "basic concept of the defence-in-depth strategy",
+        "basic concept of cyber security governance"
+      ],
+      "raw_text": "Concept of cyber defence, overview of cyber defence frameworks, basic concept of the defence-in-depth strategy, basic concept of cyber security governance."
+    },
+    {
+      "unit_number": 2,
+      "title": "SECURITY OPERATIONS AND INCIDENT RESPONSE",
+      "hours": null,
+      "topics": [
+        "Basic concept of a security operations center (SOC)",
+        "overview of the incident response lifecycle",
+        "basic concept of incident handling procedures"
+      ],
+      "raw_text": "Basic concept of a security operations center (SOC), overview of the incident response lifecycle, basic concept of incident handling procedures."
+    },
+    {
+      "unit_number": 3,
+      "title": "VULNERABILITY ASSESSMENT AND RISK MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "Basic concept of vulnerability assessment",
+        "overview of risk assessment and management frameworks",
+        "basic concept of patch management"
+      ],
+      "raw_text": "Basic concept of vulnerability assessment, overview of risk assessment and management frameworks, basic concept of patch management."
+    },
+    {
+      "unit_number": 4,
+      "title": "SECURITY MONITORING AND THREAT INTELLIGENCE",
+      "hours": null,
+      "topics": [
+        "Basic concept of security information and event management (SIEM)",
+        "overview of log analysis",
+        "basic concept of threat intelligence"
+      ],
+      "raw_text": "Basic concept of security information and event management (SIEM), overview of log analysis, basic concept of threat intelligence."
+    },
+    {
+      "unit_number": 5,
+      "title": "DEFENSIVE SECURITY TOOLS AND BEST PRACTICES",
+      "hours": null,
+      "topics": [
+        "Overview of defensive security tools (antivirus, basic concept of endpoint detection and response)",
+        "security awareness and best practices",
+        "case studies of cyber defence implementation"
+      ],
+      "raw_text": "Overview of defensive security tools (antivirus, basic concept of endpoint detection and response), security awareness and best practices, case studies of cyber defence implementation."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

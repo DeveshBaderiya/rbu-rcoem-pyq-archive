@@ -1,0 +1,66 @@
+{
+  "course_slug": "bio-inspired-robotics",
+  "course_code": "24ES55PR1289-1",
+  "course_name": "Bio-Inspired Robotics",
+  "source_file": "M.-Tech.Ind-Automation-Robotics-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Traditional Robots, Biologically-inspired Robots, Introduction, Bio-inspired morphologies, Bio-inspired sensors, Vision, Audition",
+      "hours": null,
+      "topics": [
+        "Touch, Smell, taste, Idiothetic sensors"
+      ],
+      "raw_text": "Touch, Smell, taste, Idiothetic sensors."
+    },
+    {
+      "unit_number": 2,
+      "title": "Fundamentals of Biologically Inspired Robots, Bio-inspired actuators, locomotion, crawling, walking, wall climbing, jumping, swimming, flying",
+      "hours": null,
+      "topics": [
+        "grasping, drilling"
+      ],
+      "raw_text": "grasping, drilling"
+    },
+    {
+      "unit_number": 3,
+      "title": "Soft Robotics, Structural Difference between Hard and Soft Robots, Bio-inspiration in Soft Robotics, Hydrostatic Skeletons, Muscular Hydrostats, Soft",
+      "hours": null,
+      "topics": [
+        "Active Plant Structure",
+        "Soft Robots",
+        "Actuators",
+        "Pneumatic Artificial Muscles",
+        "Electroactive Polymers",
+        "Shape Memory Alloys"
+      ],
+      "raw_text": "Active Plant Structure, Soft Robots, Actuators, Pneumatic Artificial Muscles, Electroactive Polymers, Shape Memory Alloys"
+    },
+    {
+      "unit_number": 4,
+      "title": "Bio-inspired control architectures, Behavior-based robotics, learning robots, Evolving robots, Developing robots, Bio-inspired Robot Design Considering",
+      "hours": null,
+      "topics": [
+        "Load-bearing and Kinematic Ontogeny of Sea Turtles"
+      ],
+      "raw_text": "Load-bearing and Kinematic Ontogeny of Sea Turtles"
+    },
+    {
+      "unit_number": 5,
+      "title": "Energetic anatomy, Collective robotics, Biohybrid robots. Case studies and mini projects in Design and Fabrication of Biologically Inspired Robots",
+      "hours": null,
+      "topics": [
+        "Energetic anatomy, Collective robotics, Biohybrid robots",
+        "Case studies and mini projects in Design and Fabrication of Biologically Inspired Robots"
+      ],
+      "raw_text": ""
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

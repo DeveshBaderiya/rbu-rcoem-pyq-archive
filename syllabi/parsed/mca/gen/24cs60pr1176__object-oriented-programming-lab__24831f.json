@@ -1,0 +1,33 @@
+{
+  "course_slug": "object-oriented-programming-lab",
+  "course_code": "24CS60PR1176",
+  "course_name": "Object Oriented Programming Lab",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Minimum 8 practicals based on but not limited to the following topics:",
+      "hours": null,
+      "topics": [
+        "Minimum 8 practicals based on but not limited to the following topics: Classes and Objects",
+        "Inheritance",
+        "Overloading",
+        "Polymorphism",
+        "Collections",
+        "Generics",
+        "File Handling",
+        "Database connectivity",
+        "JSP and Servlets",
+        "SYLLABUS OF SEMESTER - I, MCA (MASTER OF COMPUTER APPLICATIONS)"
+      ],
+      "raw_text": "Minimum 8 practicals based on but not limited to the following topics: Classes and Objects, Inheritance, Overloading, Polymorphism, Collections, Generics, File Handling, Database connectivity, JSP and Servlets. SYLLABUS OF SEMESTER - I, MCA (MASTER OF COMPUTER APPLICATIONS)"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

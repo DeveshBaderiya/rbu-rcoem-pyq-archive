@@ -1,0 +1,47 @@
+{
+  "course_slug": "python-programming-lab",
+  "course_code": "CCP202",
+  "course_name": "Python Programming Lab",
+  "source_file": "B.-Tech-Cyber-Security_Syllabus_2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Arithmetic",
+      "hours": null,
+      "topics": [
+        "Arithmetic",
+        "logical operations",
+        "Control statements",
+        "Functions",
+        "Class and OOM - String",
+        "List",
+        "Array",
+        "Tuples",
+        "Dictionary",
+        "Set - Collections",
+        "Files",
+        "Exception Handling - Module",
+        "Packages",
+        "Library - Plotting",
+        "Web scrapping",
+        "Multimedia services - Matplotlib",
+        "Pandas",
+        "Request",
+        "Numpy - Beautifil soup",
+        "Pyglet",
+        "Scrapy",
+        "PyGame - Pywin32",
+        "PyGTK",
+        "Geopy"
+      ],
+      "raw_text": "- Arithmetic, logical operations, Control statements, Functions, Class and OOM - String, List, Array, Tuples, Dictionary, Set - Collections, Files, Exception Handling - Module, Packages, Library - Plotting, Web scrapping, Multimedia services - Matplotlib, Pandas, Request, Numpy - Beautifil soup, Pyglet, Scrapy, PyGame - Pywin32, PyGTK, Geopy"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221102,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

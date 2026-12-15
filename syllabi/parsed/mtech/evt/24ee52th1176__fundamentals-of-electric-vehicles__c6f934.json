@@ -1,0 +1,59 @@
+{
+  "course_slug": "fundamentals-of-electric-vehicles",
+  "course_code": "24EE52TH1176",
+  "course_name": "Fundamentals of Electric Vehicles",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_M.Tech-Electrical-Vehicle-Technology-2024-25-onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Environmental impact and history of modern transportation",
+      "hours": null,
+      "topics": [
+        "Environmental impact and history of modern transportation: Air Pollution",
+        "Global Warming",
+        "Petroleum resources etc",
+        "Comparison of internal combustion engine and electric vehicles",
+        "Electric vehicle Market",
+        "Vehicle Dynamics: Tractive efforts",
+        "forces acting when a vehicle move-aerodynamic drag",
+        "rolling resistance and uphill resistance",
+        "Power and torque to accelerate",
+        "Drive cycle and Energy used per km",
+        "Drive train of HEVs and EVs: Basic concept of HEV and EVs",
+        "classification of hybrid electric vehicles",
+        "Introduction to electric drive-train topologies",
+        "power flow control in electric drive- train topologies",
+        "Configurations and performance of EVs",
+        "Social and environmental importance of EV and HEV",
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025 Energy Storage Devices: Battery",
+        "introduction to BMS",
+        "Fuel Cell",
+        "Super Capacitor and"
+      ],
+      "raw_text": "Environmental impact and history of modern transportation: Air Pollution, Global Warming, Petroleum resources etc., Comparison of internal combustion engine and electric vehicles. Electric vehicle Market. Vehicle Dynamics: Tractive efforts, forces acting when a vehicle move-aerodynamic drag, rolling resistance and uphill resistance, Power and torque to accelerate, Drive cycle and Energy used per km. Drive train of HEVs and EVs: Basic concept of HEV and EVs, classification of hybrid electric vehicles, Introduction to electric drive-train topologies, power flow control in electric drive- train topologies, Configurations and performance of EVs. Social and environmental importance of EV and HEV. M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025 Energy Storage Devices: Battery, introduction to BMS, Fuel Cell, Super Capacitor and"
+    },
+    {
+      "unit_number": 2,
+      "title": "Flywheel",
+      "hours": null,
+      "topics": [
+        "Advanced Motor Drives for Vehicular Applications: Induction Motor",
+        "Brushless dc motor drives",
+        "and switched reluctance motor drives",
+        "Automotive power electronic converter: DC-DC converter",
+        "rectifier",
+        "Inverter",
+        "Case Study on HEV",
+        "BEV"
+      ],
+      "raw_text": "Advanced Motor Drives for Vehicular Applications: Induction Motor, Brushless dc motor drives, and switched reluctance motor drives. Automotive power electronic converter: DC-DC converter, rectifier, Inverter, Case Study on HEV, BEV"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250711,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "Electric Vehicle Tech",
+  "dept_slug": "evt"
+}

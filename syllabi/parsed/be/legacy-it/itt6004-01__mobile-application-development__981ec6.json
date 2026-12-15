@@ -1,0 +1,83 @@
+{
+  "course_slug": "mobile-application-development",
+  "course_code": "ITT6004-01",
+  "course_name": "Mobile Application Development",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Getting started with Mobility: Mobility landscape, Mobile platforms, Mobile apps",
+      "hours": null,
+      "topics": [
+        "development",
+        "Overview of Android platform",
+        "setting up the mobile app development environment along with an emulator",
+        "acase study on Mobile app development"
+      ],
+      "raw_text": "development, Overview of Android platform, setting up the mobile app development environment along with an emulator, acase study on Mobile app development."
+    },
+    {
+      "unit_number": 2,
+      "title": "Building blocks of mobiles apps: App user interface designing \u2013mobile UI resources (Layout",
+      "hours": null,
+      "topics": [
+        "UI elements, Draw-able, Menu",
+        "Activity-state and life cycle",
+        "interaction amongst activities",
+        "App functionality beyond user interface \u2013 Threads",
+        "Async task",
+        "Services \u2013 States and life cycle",
+        "Notification",
+        "Broadcast receivers",
+        "Telephony and SMS APIs"
+      ],
+      "raw_text": "UI elements, Draw-able, Menu), Activity-state and life cycle, interaction amongst activities. App functionality beyond user interface \u2013 Threads, Async task, Services \u2013 States and life cycle, Notification, Broadcast receivers, Telephony and SMS APIs."
+    },
+    {
+      "unit_number": 3,
+      "title": "Native data handling: On device file I/O, shared preferences, Mobile databases such as SQLite",
+      "hours": null,
+      "topics": [
+        "and enterprise data access (via Internet /Internet)"
+      ],
+      "raw_text": "and enterprise data access (via Internet /Internet)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Sprucing up mobile apps: Graphics and animation \u2013 custom views, canvas, animation APIs",
+      "hours": null,
+      "topics": [
+        "multimedia \u2013 audio/video playback and record",
+        "location awareness and native hardware access (sensors such as accelerometer and gyroscope)"
+      ],
+      "raw_text": "multimedia \u2013 audio/video playback and record, location awareness and native hardware access (sensors such as accelerometer and gyroscope)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Testing of Mobile App: Different levels of testing, different types of testing, Static Testing",
+      "hours": null,
+      "topics": [
+        "types",
+        "Dynamic Testing types",
+        "Debugging mobile apps",
+        "Test automation of mobile apps",
+        "JUnit for Android",
+        "Publishing Mobile Apps: Robotium",
+        "Monkey Talk ,Taking apps to market",
+        "Versioning",
+        "signing and packaging mobile apps",
+        "distributing apps on mobile market place",
+        "PROGRAM Localization",
+        "Prework for publishing app"
+      ],
+      "raw_text": "types, Dynamic Testing types, Debugging mobile apps , Test automation of mobile apps, JUnit for Android, Publishing Mobile Apps: Robotium, Monkey Talk ,Taking apps to market, Versioning, signing and packaging mobile apps, distributing apps on mobile market place, PROGRAM SCHEME & SYLLABUS B. TECH. (INFORMATION TECHNOLOGY) 2023-27 (NEP) Localization, Prework for publishing app"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

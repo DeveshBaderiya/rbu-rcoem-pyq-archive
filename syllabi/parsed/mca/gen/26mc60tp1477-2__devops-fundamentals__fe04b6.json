@@ -1,0 +1,90 @@
+{
+  "course_slug": "devops-fundamentals",
+  "course_code": "26MC60TP1477-2",
+  "course_name": "DevOps Fundamentals",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of DevOps & Culture",
+      "hours": null,
+      "topics": [
+        "The DevOps Evolution: History, the \"Wall of Confusion,\" and the shift-left philosophy",
+        "Methodologies: Comparing Waterfall, Agile, and DevOps",
+        "The CAMS Model (Culture, Automation, Measurement, Sharing)",
+        "Architecture Evolution: From Monoliths to Microservices",
+        "Introduction to 12-Factor Apps",
+        "Value Stream Mapping: Identifying bottlenecks in the delivery pipeline"
+      ],
+      "raw_text": "\uf0b7 The DevOps Evolution: History, the \"Wall of Confusion,\" and the shift-left philosophy. \uf0b7 Methodologies: Comparing Waterfall, Agile, and DevOps; The CAMS Model (Culture, Automation, Measurement, Sharing). \uf0b7 Architecture Evolution: From Monoliths to Microservices; Introduction to 12-Factor Apps. \uf0b7 Value Stream Mapping: Identifying bottlenecks in the delivery pipeline."
+    },
+    {
+      "unit_number": 2,
+      "title": "Source Code Management & Continuous Integration (CI)",
+      "hours": null,
+      "topics": [
+        "Advanced Git: Branching strategies (GitFlow, Trunk-based development)",
+        "Rebasing",
+        "and Merge Conflict resolution",
+        "The Build Process: Automation of builds using tools like Maven, Gradle, or NPM",
+        "Continuous Integration: Setting up CI servers (Jenkins, GitHub Actions, or GitLab CI)",
+        "Static Analysis: Integrating code quality gates (SonarQube) and automated unit testing"
+      ],
+      "raw_text": "\uf0b7 Advanced Git: Branching strategies (GitFlow, Trunk-based development), Rebasing, and Merge Conflict resolution. \uf0b7 The Build Process: Automation of builds using tools like Maven, Gradle, or NPM. \uf0b7 Continuous Integration: Setting up CI servers (Jenkins, GitHub Actions, or GitLab CI). \uf0b7 Static Analysis: Integrating code quality gates (SonarQube) and automated unit testing."
+    },
+    {
+      "unit_number": 3,
+      "title": "Continuous Delivery & Deployment (CD)",
+      "hours": null,
+      "topics": [
+        "Artifact Management: Storing and versioning binaries using Nexus or JFrog Artifactory",
+        "Deployment Strategies: Blue-Green deployments, Canary releases, and Rolling updates",
+        "Automated Testing in CD: Integration testing",
+        "Smoke testing",
+        "and User Acceptance Testing (UAT) automation",
+        "Secret Management: Handling credentials securely using Vault or Environment variables. 46"
+      ],
+      "raw_text": "\uf0b7 Artifact Management: Storing and versioning binaries using Nexus or JFrog Artifactory. \uf0b7 Deployment Strategies: Blue-Green deployments, Canary releases, and Rolling updates. \uf0b7 Automated Testing in CD: Integration testing, Smoke testing, and User Acceptance Testing (UAT) automation. \uf0b7 Secret Management: Handling credentials securely using Vault or Environment variables. 46"
+    },
+    {
+      "unit_number": 4,
+      "title": "Infrastructure as Code (IaC) & Containerization",
+      "hours": null,
+      "topics": [
+        "Containerization with Docker: Creating Dockerfiles",
+        "managing images",
+        "and container networking",
+        "Orchestration with Kubernetes: Pods",
+        "Services",
+        "Deployments",
+        "and Scaling in a K8s cluster",
+        "Provisioning with Terraform: Declarative infrastructure, providers, and state management",
+        "Configuration Management: Using Ansible or Chef for automated server setup and consistency"
+      ],
+      "raw_text": "Containerization with Docker: Creating Dockerfiles, managing images, and container networking, Orchestration with Kubernetes: Pods, Services, Deployments, and Scaling in a K8s cluster. Provisioning with Terraform: Declarative infrastructure, providers, and state management. Configuration Management: Using Ansible or Chef for automated server setup and consistency."
+    },
+    {
+      "unit_number": 5,
+      "title": "Observability, Feedback, & SRE",
+      "hours": null,
+      "topics": [
+        "Continuous Monitoring: Setting up dashboards with Prometheus and Grafana",
+        "Log Aggregation: Centralized logging using the ELK Stack (Elasticsearch, Logstash, Kibana) or Splunk",
+        "Site Reliability Engineering (SRE): Understanding SLIs (Indicators)",
+        "SLOs (Objectives)",
+        "and Error Budgets",
+        "Incident Management: Automated alerting",
+        "root cause analysis (RCA)",
+        "and blameless post-mortems"
+      ],
+      "raw_text": "Continuous Monitoring: Setting up dashboards with Prometheus and Grafana., Log Aggregation: Centralized logging using the ELK Stack (Elasticsearch, Logstash, Kibana) or Splunk. Site Reliability Engineering (SRE): Understanding SLIs (Indicators), SLOs (Objectives), and Error Budgets. Incident Management: Automated alerting, root cause analysis (RCA), and blameless post-mortems."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

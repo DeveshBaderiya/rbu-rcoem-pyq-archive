@@ -1,0 +1,25 @@
+{
+  "course_slug": "technical-seminar",
+  "course_code": "24CS60PR1479",
+  "course_name": "Technical Seminar",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "The technical Seminar will be based on the following topics but not li",
+      "hours": null,
+      "topics": [
+        "The technical Seminar will be based on the following topics but not limited to",
+        "Prompt Engineering"
+      ],
+      "raw_text": "The technical Seminar will be based on the following topics but not limited to: \u2022 Prompt Engineering"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

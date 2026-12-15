@@ -1,0 +1,79 @@
+{
+  "course_slug": "robot-safety-maintenance-and-standards-professional-core",
+  "course_code": "26ES03TH0601",
+  "course_name": "Robot safety, maintenance and standards Professional Core",
+  "source_file": "RAI_-2025-26_Schemes-and-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Robot Safety Fundamentals and Risk Assessment",
+      "hours": null,
+      "topics": [
+        "Importance of safety in robotics and automation",
+        "Types of hazards: mechanical",
+        "electrical",
+        "thermal",
+        "environmental",
+        "Risk assessment techniques and hazard identification",
+        "Safety in human-robot interaction (HRI)",
+        "Workspace design: safety zones",
+        "guarding",
+        "interlocks"
+      ],
+      "raw_text": "07 Hrs. Importance of safety in robotics and automation, Types of hazards: mechanical, electrical, thermal, environmental, Risk assessment techniques and hazard identification, Safety in human-robot interaction (HRI), Workspace design: safety zones, guarding, interlocks."
+    },
+    {
+      "unit_number": 2,
+      "title": "Safety Standards and Regulatory Compliance",
+      "hours": null,
+      "topics": [
+        "Overview of international standards (ISO, ANSI, IEC)",
+        "Key standards: ISO 10218 (industrial robot safety)",
+        "ISO/TS 15066 (collaborative robots)",
+        "Machine safety directives and compliance procedures",
+        "Certification",
+        "documentation",
+        "and legal considerations"
+      ],
+      "raw_text": "07 Hrs. Overview of international standards (ISO, ANSI, IEC), Key standards: ISO 10218 (industrial robot safety), ISO/TS 15066 (collaborative robots), Machine safety directives and compliance procedures, Certification, documentation, and legal considerations."
+    },
+    {
+      "unit_number": 3,
+      "title": "Maintenance and Diagnostics of Robotic Systems",
+      "hours": null,
+      "topics": [
+        "Types of maintenance: preventive",
+        "predictive",
+        "corrective",
+        "Maintenance planning and scheduling",
+        "Inspection",
+        "lubrication",
+        "and calibration",
+        "Condition monitoring and fault diagnostics",
+        "Troubleshooting techniques"
+      ],
+      "raw_text": "07 Hrs. Types of maintenance: preventive, predictive, corrective, Maintenance planning and scheduling, Inspection, lubrication, and calibration, Condition monitoring and fault diagnostics, Troubleshooting techniques"
+    },
+    {
+      "unit_number": 4,
+      "title": "Reliability, Failure Analysis and Safety Integration",
+      "hours": null,
+      "topics": [
+        "Reliability concepts (MTBF, MTTR)",
+        "Failure modes and effects analysis (FMEA)",
+        "Root cause analysis and risk mitigation",
+        "Fail-safe design and emergency systems",
+        "Safety integration in robotic cells and lifecycle management",
+        "Case studies of industrial robot safety"
+      ],
+      "raw_text": "07 Hrs. Reliability concepts (MTBF, MTTR), Failure modes and effects analysis (FMEA), Root cause analysis and risk mitigation, Fail-safe design and emergency systems, Safety integration in robotic cells and lifecycle management, Case studies of industrial robot safety"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

@@ -1,0 +1,74 @@
+{
+  "course_slug": "electronics-and-computer-workshop",
+  "course_code": "ECST1003",
+  "course_name": "Electronics and Computer Workshop",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic Electronic Components Testing and Measurement",
+      "hours": null,
+      "topics": [
+        "Basic electronic components",
+        "data sheets",
+        "electronic test and measurement equipments: multi meter",
+        "Cathode Ray Oscilloscope (CRO)",
+        "Digital storage oscilloscope (DSO)",
+        "function generator",
+        "power supply",
+        "spectrum analyzer etc"
+      ],
+      "raw_text": "Basic electronic components, data sheets, electronic test and measurement equipments: multi meter, Cathode Ray Oscilloscope (CRO), Digital storage oscilloscope (DSO), function generator, power supply, spectrum analyzer etc."
+    },
+    {
+      "unit_number": 2,
+      "title": "Switches (Electronic and Network)",
+      "hours": null,
+      "topics": [
+        "Types of Switches \u2013 Construction, Working, Characteristics & Applications"
+      ],
+      "raw_text": "Types of Switches \u2013 Construction, Working, Characteristics & Applications"
+    },
+    {
+      "unit_number": 3,
+      "title": "Internet of Things (IoT) Sensors and Actuators",
+      "hours": null,
+      "topics": [
+        "Types, Characteristics & Applications"
+      ],
+      "raw_text": "Types, Characteristics & Applications"
+    },
+    {
+      "unit_number": 4,
+      "title": "Computer Hardware and Software",
+      "hours": null,
+      "topics": [
+        "Assembling and disassembling CPU and identification of peripherals",
+        "Processor mounting and troubleshooting practices",
+        "USB",
+        "Ethernet",
+        "HDMI",
+        "thunderbolt port variants (peripherals)",
+        "Types of OS and OS installation",
+        "OS imaging"
+      ],
+      "raw_text": "Assembling and disassembling CPU and identification of peripherals, Processor mounting and troubleshooting practices, USB, Ethernet, HDMI, thunderbolt port variants (peripherals), Types of OS and OS installation, OS imaging."
+    },
+    {
+      "unit_number": 5,
+      "title": "Data visualization and business intelligence tools: Power BI and Tableau",
+      "hours": null,
+      "topics": [
+        "Features, Architecture, Data Modeling, Dashboard Design, Data Sources"
+      ],
+      "raw_text": "Features, Architecture, Data Modeling, Dashboard Design, Data Sources"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

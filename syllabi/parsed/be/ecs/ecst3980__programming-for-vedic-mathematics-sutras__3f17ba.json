@@ -1,0 +1,67 @@
+{
+  "course_slug": "programming-for-vedic-mathematics-sutras",
+  "course_code": "ECST3980",
+  "course_name": "Programming for Vedic Mathematics Sutras",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "History of Vedic maths",
+      "hours": 8,
+      "topics": [
+        "History of Vedic maths",
+        "why Vedic maths",
+        "salient features of Vedic maths",
+        "Vedic maths formulas",
+        "16 sutras",
+        "13 sub sutras",
+        "terms and operations",
+        "High speed addition by using the concept of computing the whole and from left to right",
+        "super fast subtraction by Nikhilam Sutram from basis 100,1000,10,000"
+      ],
+      "raw_text": "History of Vedic maths, why Vedic maths, salient features of Vedic maths, Vedic maths formulas, 16 sutras, 13 sub sutras, terms and operations. High speed addition by using the concept of computing the whole and from left to right , super fast subtraction by Nikhilam Sutram from basis 100,1000,10,000."
+    },
+    {
+      "unit_number": 2,
+      "title": "Multiplication by Urdhavtrighbhyam sutram",
+      "hours": 7,
+      "topics": [
+        "Multiplication by Urdhavtrighbhyam sutram",
+        "multiplication by Vinculum sutram",
+        "multiplication by Nikhilam sutram",
+        "fast multiplication by 11",
+        "multiplication of numbers consisting of all 9s",
+        "multiplication of numbers nearest to the base 10",
+        "and multiplication of numbers with sub base 50,500,5000"
+      ],
+      "raw_text": "Multiplication by Urdhavtrighbhyam sutram, multiplication by Vinculum sutram, multiplication by Nikhilam sutram, fast multiplication by 11, multiplication of numbers consisting of all 9s, multiplication of numbers nearest to the base 10, and multiplication of numbers with sub base 50,500,5000."
+    },
+    {
+      "unit_number": 3,
+      "title": "Vedic Mathematics in Cryptography",
+      "hours": 8,
+      "topics": [
+        "Vedic Mathematics in Cryptography",
+        "Implementation of RSA Cryptosystem Using Ancient Indian Vedic mathematics and Analysis of cryptographic algorithms based on Vedic mathematics"
+      ],
+      "raw_text": "Vedic Mathematics in Cryptography; Implementation of RSA Cryptosystem Using Ancient Indian Vedic mathematics and Analysis of cryptographic algorithms based on Vedic mathematics,"
+    },
+    {
+      "unit_number": 4,
+      "title": "Vedic Mathematics in Miscellaneous Application: VLSI implementation",
+      "hours": 7,
+      "topics": [
+        "Vedic Mathematics in Miscellaneous Application: VLSI implementation",
+        "Discrete Fourier Transform and digital signal processing"
+      ],
+      "raw_text": "Vedic Mathematics in Miscellaneous Application: VLSI implementation, Discrete Fourier Transform and digital signal processing"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

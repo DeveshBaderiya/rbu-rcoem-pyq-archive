@@ -1,0 +1,96 @@
+{
+  "course_slug": "block-chain-and-security-in-ai-pe-iii",
+  "course_code": "24CS03TH0604-1",
+  "course_name": "Block chain and Security in AI (PE-III)",
+  "source_file": "RBU-CSE-AIML-2024-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Blockchain Fundamentals for AI",
+      "hours": null,
+      "topics": [
+        "Distributed Ledger Technology (DLT), Decentralization vs",
+        "Centralization",
+        "Cryptographic Hash Functions",
+        "Merkle Trees",
+        "Public and Private Keys",
+        "Digital Signatures",
+        "Consensus Mechanisms (PoW, PoS, PBFT)",
+        "Blocks and Chain Structure",
+        "Immutability",
+        "Transparency in Data Management",
+        "Node Architecture"
+      ],
+      "raw_text": "Distributed Ledger Technology (DLT), Decentralization vs. Centralization, Cryptographic Hash Functions, Merkle Trees, Public and Private Keys, Digital Signatures, Consensus Mechanisms (PoW, PoS, PBFT), Blocks and Chain Structure, Immutability, Transparency in Data Management, Node Architecture."
+    },
+    {
+      "unit_number": 2,
+      "title": "Decentralized Identity and Access Control",
+      "hours": null,
+      "topics": [
+        "Decentralized Identifiers (DIDs)",
+        "Self-Sovereign Identity (SSI)",
+        "Verifiable Credentials",
+        "Zero- Knowledge Proofs (ZKP) in AI",
+        "Role-Based Access Control (RBAC) via Blockchain",
+        "Securing AI Model Access",
+        "Multi-Signature Authorization for Model Updates",
+        "Sybil Attack Mitigation"
+      ],
+      "raw_text": "Decentralized Identifiers (DIDs), Self-Sovereign Identity (SSI), Verifiable Credentials, Zero- Knowledge Proofs (ZKP) in AI, Role-Based Access Control (RBAC) via Blockchain, Securing AI Model Access, Multi-Signature Authorization for Model Updates, Sybil Attack Mitigation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Smart Contracts for AI Governance",
+      "hours": null,
+      "topics": [
+        "Self-Executing Contracts",
+        "Solidity Programming Basics",
+        "Automated Security Enforcement",
+        "Smart Contracts for Data Sharing Agreements",
+        "Oracle Networks (Bringing off-chain AI data on-chain)",
+        "Verification of AI Model Outputs",
+        "Governance Tokens for AI DAOs (Decentralized Autonomous Organizations)"
+      ],
+      "raw_text": "Self-Executing Contracts, Solidity Programming Basics, Automated Security Enforcement, Smart Contracts for Data Sharing Agreements, Oracle Networks (Bringing off-chain AI data on-chain), Verification of AI Model Outputs, Governance Tokens for AI DAOs (Decentralized Autonomous Organizations)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Blockchain for AI Data Integrity and Privacy",
+      "hours": null,
+      "topics": [
+        "Secure Data Provenance",
+        "Audit Trails for Training Data",
+        "Tamper-Proof Model Versioning",
+        "Federated Learning with Blockchain",
+        "Incentivized Data Sharing",
+        "Differential Privacy Integration",
+        "Secure Multi-Party Computation (SMPC) via Blockchain",
+        "Preventing Data Poisoning through Ledger Verification"
+      ],
+      "raw_text": "Secure Data Provenance, Audit Trails for Training Data, Tamper-Proof Model Versioning, Federated Learning with Blockchain, Incentivized Data Sharing, Differential Privacy Integration, Secure Multi-Party Computation (SMPC) via Blockchain, Preventing Data Poisoning through Ledger Verification."
+    },
+    {
+      "unit_number": 5,
+      "title": "Use Cases and Future Trends",
+      "hours": null,
+      "topics": [
+        "Decentralized AI Marketplaces",
+        "Blockchain in Healthcare AI",
+        "Supply Chain Transparency with AI/Blockchain",
+        "Secure IoT-AI Ecosystems",
+        "Regulatory Compliance and Auditing (GDPR/EU AI Act)",
+        "Scalability Challenges (Layer 2 Solutions)",
+        "Quantum-Resistant Cryptography for Blockchain"
+      ],
+      "raw_text": "Decentralized AI Marketplaces, Blockchain in Healthcare AI, Supply Chain Transparency with AI/Blockchain, Secure IoT-AI Ecosystems, Regulatory Compliance and Auditing (GDPR/EU AI Act), Scalability Challenges (Layer 2 Solutions), Quantum-Resistant Cryptography for Blockchain."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260507,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,88 @@
+{
+  "course_slug": "environmental-science-lab",
+  "course_code": "24HS01PR0401",
+  "course_name": "Environmental Science Lab",
+  "source_file": "RAI-2024-25_scheme-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Fluid Power Systems",
+      "hours": null,
+      "topics": [
+        "Introduction to fluid power systems, advantages, limitations and industrial applications",
+        "Comparison of hydraulic and pneumatic systems",
+        "Types of fluids: hydraulic oils and compressed air",
+        "Properties of fluids: viscosity, density, compressibility, lubrication and contamination",
+        "Basic principles of hydraulics",
+        "Bernoulli\u2018s applications and Pascal\u2018s Law and its applications"
+      ],
+      "raw_text": "8Hrs. Introduction to fluid power systems, advantages, limitations and industrial applications. Comparison of hydraulic and pneumatic systems. Types of fluids: hydraulic oils and compressed air. Properties of fluids: viscosity, density, compressibility, lubrication and contamination. Basic principles of hydraulics, Bernoulli\u2018s applications and Pascal\u2018s Law and its applications."
+    },
+    {
+      "unit_number": 2,
+      "title": "Hydraulic Pumps and Actuators",
+      "hours": null,
+      "topics": [
+        "Sources of hydraulic power: Pumps and compressors",
+        "Types of pumps",
+        "construction, working principle, advantages, disadvantages, and industrial applications",
+        "Hydraulic actuators: hydraulic cylinders- types (single-acting, double-acting, etc.)",
+        "construction",
+        "working and applications"
+      ],
+      "raw_text": "8Hrs. Sources of hydraulic power: Pumps and compressors. Types of pumps; construction, working principle, advantages, disadvantages, and industrial applications. Hydraulic actuators: hydraulic cylinders- types (single-acting, double-acting, etc.), construction, working and applications."
+    },
+    {
+      "unit_number": 3,
+      "title": "Hydraulic Valves and Circuits",
+      "hours": null,
+      "topics": [
+        "Control valves: Direction control valves (types and operation)",
+        "flow control valves and pressure control valves",
+        "Hydraulic circuits: Basic and industrial circuits such as regenerative",
+        "pressure intensifier and speed control",
+        "Hydraulic accumulators and their applications",
+        "Pipes and hoses: types, materials and piping connections"
+      ],
+      "raw_text": "8Hrs. Control valves: Direction control valves (types and operation), flow control valves and pressure control valves. Hydraulic circuits: Basic and industrial circuits such as regenerative, pressure intensifier and speed control. Hydraulic accumulators and their applications. Pipes and hoses: types, materials and piping connections."
+    },
+    {
+      "unit_number": 4,
+      "title": "Pneumatic Systems",
+      "hours": null,
+      "topics": [
+        "Properties of compressed air",
+        "perfect gas laws and their applications in pneumatics",
+        "air generation and distribution",
+        "Air compressors and air receivers",
+        "air preparation units: Filter",
+        "regulator and lubricator",
+        "Pneumatic control valves: Directional control valves",
+        "flow control valves and pressure control valves",
+        "Special valves: quick exhaust valve and shuttle valve, pneumatic actuators"
+      ],
+      "raw_text": "8Hrs. Properties of compressed air, perfect gas laws and their applications in pneumatics, air generation and distribution. Air compressors and air receivers, air preparation units: Filter, regulator and lubricator. Pneumatic control valves: Directional control valves, flow control valves and pressure control valves. Special valves: quick exhaust valve and shuttle valve, pneumatic actuators."
+    },
+    {
+      "unit_number": 5,
+      "title": "Industrial Applications",
+      "hours": null,
+      "topics": [
+        "Hydraulic and pneumatic circuits for industrial applications: Hydraulic press",
+        "drilling machine",
+        "surface grinding machine",
+        "fork-lift system",
+        "pick-and-place operations",
+        "tool handling in CNC machines and safety considerations in industrial fluid power systems"
+      ],
+      "raw_text": "8Hrs. Hydraulic and pneumatic circuits for industrial applications: Hydraulic press, drilling machine, surface grinding machine, fork-lift system, pick-and-place operations, tool handling in CNC machines and safety considerations in industrial fluid power systems."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

@@ -1,0 +1,160 @@
+{
+  "course_slug": "applied-thermal-engineering",
+  "course_code": "25ES04TP0603",
+  "course_name": "Applied Thermal Engineering",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "UNIT \u2013 I",
+      "hours": null,
+      "topics": [
+        "UNIT \u2013 I: Positive Displacement Compressors (07 Hrs) Classification of compressors",
+        "Reciprocating Compressors: Construction",
+        "Working principle",
+        "Work done during Isothermal",
+        "Polytropic compression",
+        "Adiabatic compression processes",
+        "Isothermal efficiency",
+        "Effect of clearance volume",
+        "Volumetric efficiency",
+        "Mechanical efficiency",
+        "Multistage compressors: Advantages",
+        "Condition for minimum work input",
+        "Capacity control methods",
+        "Actual indicator diagram UNIT \u2013 II: Rotary and Dynamic Compressors"
+      ],
+      "raw_text": "UNIT \u2013 I: Positive Displacement Compressors (07 Hrs) Classification of compressors. Reciprocating Compressors: Construction, Working principle, Work done during Isothermal, Polytropic compression, Adiabatic compression processes, Isothermal efficiency, Effect of clearance volume, Volumetric efficiency, Mechanical efficiency. Multistage compressors: Advantages, Condition for minimum work input, Capacity control methods, Actual indicator diagram UNIT \u2013 II: Rotary and Dynamic Compressors"
+    },
+    {
+      "unit_number": 2,
+      "title": "(07Hrs)",
+      "hours": null,
+      "topics": [
+        "Rotary Compressors: Roots blower",
+        "Rotary vane compressor",
+        "Screw compressor Principle",
+        "construction",
+        "working",
+        "Indicator diagram",
+        "Work done",
+        "Roots efficiency and vane efficiency Dynamic Compressors: Centrifugal Compressor Principle and construction",
+        "Velocity diagrams",
+        "Static and total head",
+        "Work done by impeller",
+        "Isentropic efficiency",
+        "Slip factor",
+        "Pressure coefficient",
+        "Power input factor Axial Flow Compressor Principle and construction",
+        "Velocity diagram",
+        "Degree of reaction",
+        "Stage efficiency",
+        "Compressor characteristics",
+        "Surging and choking",
+        "Polytropic efficiency UNIT \u2013 III: Internal Combustion Engines"
+      ],
+      "raw_text": "Rotary Compressors: Roots blower, Rotary vane compressor, Screw compressor Principle, construction, working, Indicator diagram, Work done, Roots efficiency and vane efficiency Dynamic Compressors: Centrifugal Compressor Principle and construction, Velocity diagrams, Static and total head, Work done by impeller, Isentropic efficiency, Slip factor, Pressure coefficient, Power input factor Axial Flow Compressor Principle and construction, Velocity diagram, Work done, Degree of reaction, Stage efficiency, Compressor characteristics, Surging and choking, Polytropic efficiency UNIT \u2013 III: Internal Combustion Engines"
+    },
+    {
+      "unit_number": 3,
+      "title": "(07 Hrs)",
+      "hours": null,
+      "topics": [
+        "Classification of I.C. engines",
+        "Parts and working of I.C. engines",
+        "Two-stroke and four-stroke engines",
+        "SI and CI engines",
+        "Air-standard and fuel-air cycles Introduction to combustion: SI engine combustion",
+        "CI engine combustion"
+      ],
+      "raw_text": "Classification of I.C. engines, Parts and working of I.C. engines, Two-stroke and four-stroke engines, SI and CI engines, Air-standard and fuel-air cycles Introduction to combustion: SI engine combustion, CI engine combustion"
+    },
+    {
+      "unit_number": 4,
+      "title": "Carburetion and fuel injection systems",
+      "hours": null,
+      "topics": [
+        "I.C",
+        "Engine Testing Measurement: Indicated power",
+        "Brake power Friction power",
+        "Speed",
+        "Fuel consumption",
+        "Air consumption Performance parameters: Indicated thermal efficiency",
+        "Brake thermal efficiency",
+        "Mechanical"
+      ],
+      "raw_text": "I.C. Engine Testing Measurement: Indicated power, Brake power Friction power, Speed, Fuel consumption, Air consumption Performance parameters: Indicated thermal efficiency, Brake thermal efficiency, Mechanical"
+    },
+    {
+      "unit_number": 5,
+      "title": "Teaching and Evaluation Scheme",
+      "hours": null,
+      "topics": [
+        "Session: 2026-27 122 of 257 efficiency",
+        "Volumetric efficiency",
+        "Percentage of excess air",
+        "Heat balance sheet UNIT \u2013 IV: Refrigeration and Air Conditioning"
+      ],
+      "raw_text": "Session: 2026-27 122 of 257 efficiency, Volumetric efficiency, Percentage of excess air, Heat balance sheet UNIT \u2013 IV: Refrigeration and Air Conditioning"
+    },
+    {
+      "unit_number": 6,
+      "title": "(08Hrs)",
+      "hours": null,
+      "topics": [
+        "Refrigeration: Unit of refrigeration",
+        "Simple vapour compression refrigeration system",
+        "Alternative refrigerants",
+        "Introduction to cryogenics and applications Air Conditioning: Psychrometric properties",
+        "Psychrometric processes",
+        "Human comfort and factors affecting comfort",
+        "Bypass factor",
+        "Application of psychrometrics to simple air-conditioning systems UNIT \u2013 V: Gas Turbines and Jet Propulsion"
+      ],
+      "raw_text": "Refrigeration: Unit of refrigeration, Simple vapour compression refrigeration system, Alternative refrigerants, Introduction to cryogenics and applications Air Conditioning: Psychrometric properties, Psychrometric processes, Human comfort and factors affecting comfort, Bypass factor, Application of psychrometrics to simple air-conditioning systems UNIT \u2013 V: Gas Turbines and Jet Propulsion"
+    },
+    {
+      "unit_number": 7,
+      "title": "(08Hrs)",
+      "hours": null,
+      "topics": [
+        "Gas Turbines: Ideal gas turbine cycles",
+        "Isentropic efficiency and small stage efficiency",
+        "Applications of gas turbines",
+        "Pressure losses",
+        "Effect of: Intercooling",
+        "Reheating",
+        "Regeneration",
+        "Fuel\u2013air ratio",
+        "Combustion efficiency",
+        "Performance calculations",
+        "Open cycle and closed cycle gas turbine plants"
+      ],
+      "raw_text": "Gas Turbines: Ideal gas turbine cycles, Isentropic efficiency and small stage efficiency, Applications of gas turbines, Pressure losses, Effect of: Intercooling, Reheating, Regeneration, Fuel\u2013air ratio, Combustion efficiency, Performance calculations, Open cycle and closed cycle gas turbine plants,"
+    },
+    {
+      "unit_number": 8,
+      "title": "Cogeneration and combined power cycles",
+      "hours": null,
+      "topics": [
+        "Jet Propulsion: Principles and working of: Turbojet",
+        "Turboprop",
+        "Ramjet",
+        "Pulse jet",
+        "Simple turbojet cycle",
+        "Thrust power and propulsive power",
+        "Thermal efficiency",
+        "Propulsive efficiency",
+        "Overall efficiency"
+      ],
+      "raw_text": "Jet Propulsion: Principles and working of: Turbojet, Turboprop, Ramjet, Pulse jet, Simple turbojet cycle, Thrust power and propulsive power, Thermal efficiency, Propulsive efficiency, Overall efficiency"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

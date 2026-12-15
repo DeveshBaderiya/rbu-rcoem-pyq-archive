@@ -1,0 +1,106 @@
+{
+  "course_slug": "artificial-intelligence-on-cloud",
+  "course_code": "CDT6005-4",
+  "course_name": "Artificial Intelligence on Cloud",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "AI Workloads, Responsible AI & Basics",
+      "hours": null,
+      "topics": [
+        "What is Artificial Intelligence \u2014 definition, importance, use cases",
+        "Overview of common AI workloads: computer vision",
+        "NLP",
+        "document processing",
+        "generative AI",
+        "Introduction to Responsible AI \u2014 guiding principles: fairness",
+        "reliability/safety",
+        "privacy & security",
+        "inclusiveness",
+        "transparency",
+        "accountability",
+        "Basics of cloud computing & why AI on cloud",
+        "introduction \u2014 Concept of Subscription",
+        "Resource Group",
+        "Resource Deployment Models",
+        "Different methods of creating resources"
+      ],
+      "raw_text": "What is Artificial Intelligence \u2014 definition, importance, use cases; Overview of common AI workloads: computer vision, NLP, document processing, generative AI. Introduction to Responsible AI \u2014 guiding principles: fairness, reliability/safety, privacy & security, inclusiveness, transparency, accountability. Basics of cloud computing & why AI on cloud; introduction \u2014 Concept of Subscription, Resource Group, Resource Deployment Models, Different methods of creating resources."
+    },
+    {
+      "unit_number": 2,
+      "title": "Machine Learning Fundamentals on the cloud",
+      "hours": null,
+      "topics": [
+        "Core ML techniques: regression, classification, clustering",
+        "Basics of deep learning & awareness of modern architectures (e.g. when deep learning might be used)",
+        "Understanding datasets: features vs labels",
+        "training / validation (and test) datasets",
+        "what it means to train and evaluate a model",
+        "Overview of capabilities: automated ML (AutoML)",
+        "data and compute services for data science / ML",
+        "model management & deployment features"
+      ],
+      "raw_text": "Core ML techniques: regression, classification, clustering; Basics of deep learning & awareness of modern architectures (e.g. when deep learning might be used). Understanding datasets: features vs labels; training / validation (and test) datasets; what it means to train and evaluate a model. Overview of capabilities: automated ML (AutoML), data and compute services for data science / ML, model management & deployment features."
+    },
+    {
+      "unit_number": 3,
+      "title": "Computer Vision Workloads on the cloud",
+      "hours": null,
+      "topics": [
+        "Overview of vision-based AI workloads: image classification",
+        "object detection",
+        "optical character recognition (OCR)",
+        "facial detection / analysis",
+        "Mapping vision workloads to cloud services: e.g",
+        "AI Vision service for image analysis",
+        "AI Face (or Face detection/analysis service) for face detection/analysis",
+        "Use-case discussion: when to use vision APIs vs custom ML/Deep learning",
+        "strengths/limitations",
+        "sample scenarios (image tagging, OCR for scanned documents, face recognition, object detection)",
+        "Core NLP workloads: key-phrase extraction",
+        "entity recognition",
+        "sentiment analysis",
+        "language modeling",
+        "Speech and language related workloads: speech-to-text (speech recognition)",
+        "text-to-speech (speech synthesis)",
+        "translation",
+        "conversational AI / chatbots / question-answering or document processing / document intelligence",
+        "Cloud services for NLP / language / speech",
+        "Cognitive Services for language and speech tasks",
+        "Scenario-based mapping: selecting appropriate service depending on workload (e.g. sentiment analysis, translation, speech recognition, Q&A, document processing)"
+      ],
+      "raw_text": "Overview of vision-based AI workloads: image classification, object detection, optical character recognition (OCR), facial detection / analysis. Mapping vision workloads to cloud services: e.g. AI Vision service for image analysis; AI Face (or Face detection/analysis service) for face detection/analysis. Use-case discussion: when to use vision APIs vs custom ML/Deep learning, strengths/limitations, sample scenarios (image tagging, OCR for scanned documents, face recognition, object detection). Core NLP workloads: key-phrase extraction, entity recognition, sentiment analysis, language modeling. Speech and language related workloads: speech-to-text (speech recognition), text-to-speech (speech synthesis), translation, conversational AI / chatbots / question-answering or document processing / document intelligence. Cloud services for NLP / language / speech, Cognitive Services for language and speech tasks. Scenario-based mapping: selecting appropriate service depending on workload (e.g. sentiment analysis, translation, speech recognition, Q&A, document processing)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Generative AI Workloads & Responsible AI Practice",
+      "hours": null,
+      "topics": [
+        "Understanding generative AI: what it is",
+        "what generative AI models enable (e.g. text generation, image generation, content synthesis, summarization, chatbots)",
+        "typical workloads",
+        "Generative AI services and capabilities: what they offer, when to use them",
+        "Responsible AI in generative AI context: applying fairness",
+        "reliability",
+        "privacy & security",
+        "transparency",
+        "accountability when you use powerful generative models \u2014 discussion of ethics",
+        "biases",
+        "safeguards",
+        "Decision-making scenario: given a problem (e.g. generate text, summarize documents, translate, answer questions)",
+        "how to decide which cloud AI service / model / architecture to use",
+        "and what ethical/legal/AI-governance considerations to keep in mind"
+      ],
+      "raw_text": "Understanding generative AI: what it is, what generative AI models enable (e.g. text generation, image generation, content synthesis, summarization, chatbots), typical workloads. Generative AI services and capabilities: what they offer, when to use them. Responsible AI in generative AI context: applying fairness, reliability, privacy & security, transparency, accountability when you use powerful generative models \u2014 discussion of ethics, biases, safeguards. Decision-making scenario: given a problem (e.g. generate text, summarize documents, translate, answer questions), how to decide which cloud AI service / model / architecture to use, and what ethical/legal/AI-governance considerations to keep in mind."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

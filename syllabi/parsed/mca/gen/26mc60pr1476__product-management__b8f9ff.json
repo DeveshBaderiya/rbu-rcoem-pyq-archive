@@ -1,0 +1,69 @@
+{
+  "course_slug": "product-management",
+  "course_code": "26MC60PR1476",
+  "course_name": "Product Management",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Product Management",
+      "hours": null,
+      "topics": [
+        "Fundamentals of Product Management",
+        "Product Lifecycle",
+        "Types of Products",
+        "Product Strategy"
+      ],
+      "raw_text": "Fundamentals of Product Management, Product Lifecycle, Types of Products, Product Strategy"
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Project Management",
+      "hours": null,
+      "topics": [
+        "Basics of Project Management",
+        "Project Constraints",
+        "Project Management Methodologie Waterfall model",
+        "Agile methodology",
+        "Scrum basics (roles, ceremonies, artefacts) Tools & Software: Introduction to tools like Microsoft Project",
+        "Jira",
+        "Trello"
+      ],
+      "raw_text": "Basics of Project Management, Project Constraints, Project Management Methodologie Waterfall model , Agile methodology , Scrum basics (roles, ceremonies, artefacts) Tools & Software: Introduction to tools like Microsoft Project, Jira, Trello"
+    },
+    {
+      "unit_number": 3,
+      "title": "Market Research, Competitor Analysis, Red Ocean & Blue Ocean, SWOT Analysis, Segment",
+      "hours": null,
+      "topics": [
+        "Target, Position, Pricing Strategy"
+      ],
+      "raw_text": "Target, Position, Pricing Strategy"
+    },
+    {
+      "unit_number": 4,
+      "title": "User Persona & Experience, Interview your Users, Persona Builder, Wireframes",
+      "hours": null,
+      "topics": [
+        "User Persona & Experience, Interview your Users, Persona Builder, Wireframes"
+      ],
+      "raw_text": "54"
+    },
+    {
+      "unit_number": 5,
+      "title": "Case Study for Product and Project Management, Practical Case Study x 3, Mobile App, SaaS",
+      "hours": null,
+      "topics": [
+        "App, Consumer Goods & Services, Investors Deck, Product Deck, Project Tracker"
+      ],
+      "raw_text": "App, Consumer Goods & Services, Investors Deck, Product Deck, Project Tracker"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

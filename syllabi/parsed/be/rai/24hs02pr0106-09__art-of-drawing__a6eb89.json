@@ -1,0 +1,27 @@
+{
+  "course_slug": "art-of-drawing",
+  "course_code": "24HS02PR0106-09",
+  "course_name": "Art of Drawing",
+  "source_file": "RAI-2024-25_scheme-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical 1",
+      "hours": null,
+      "topics": [
+        "Practical 1: Orientation in Drawing tools & basics of lines",
+        "shapes",
+        "light",
+        "shadows and textures Practical2:Theartofobservationhowtoseeshapesindrawing Practical 3: One/two-point basic linear perspective Practical 4: Nature drawing and landscapes Practical5:Gestaltprinciplesofvisualcomposition Practical 6: Figure drawing: structure and proportions of human body Practical7:Gesturedrawing:expressionandcompositionsofhumanfigures Practical8: Memorydrawing:anexercisetocombinethetechniqueslearnt"
+      ],
+      "raw_text": "Practical 1: Orientation in Drawing tools & basics of lines, shapes, light, shadows and textures Practical2:Theartofobservationhowtoseeshapesindrawing Practical 3: One/two-point basic linear perspective Practical 4: Nature drawing and landscapes Practical5:Gestaltprinciplesofvisualcomposition Practical 6: Figure drawing: structure and proportions of human body Practical7:Gesturedrawing:expressionandcompositionsofhumanfigures Practical8: Memorydrawing:anexercisetocombinethetechniqueslearnt"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

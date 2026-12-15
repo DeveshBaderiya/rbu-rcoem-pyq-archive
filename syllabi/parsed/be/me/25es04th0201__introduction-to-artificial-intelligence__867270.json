@@ -1,0 +1,74 @@
+{
+  "course_slug": "introduction-to-artificial-intelligence",
+  "course_code": "25ES04TH0201",
+  "course_name": "Introduction to Artificial Intelligence",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to AI 6 Hours",
+      "hours": null,
+      "topics": [
+        "History and foundations of AI",
+        "intelligent agents",
+        "agent environments",
+        "applications of AI in engineering"
+      ],
+      "raw_text": "History and foundations of AI, intelligent agents, agent environments, applications of AI in engineering."
+    },
+    {
+      "unit_number": 2,
+      "title": "Problem Solving by Search 7 Hours",
+      "hours": null,
+      "topics": [
+        "State space representation",
+        "uninformed search (BFS, DFS)",
+        "informed search (A*, greedy)",
+        "heuristics"
+      ],
+      "raw_text": "State space representation, uninformed search (BFS, DFS), informed search (A*, greedy), heuristics."
+    },
+    {
+      "unit_number": 3,
+      "title": "Knowledge Representation and Reasoning 7 Hours",
+      "hours": null,
+      "topics": [
+        "Propositional and predicate logic",
+        "rule-based systems",
+        "semantic networks",
+        "production systems"
+      ],
+      "raw_text": "Propositional and predicate logic, rule-based systems, semantic networks, production systems."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Machine Learning 7 Hours",
+      "hours": null,
+      "topics": [
+        "Supervised vs unsupervised learning",
+        "basic regression and classification concepts",
+        "overview of neural networks"
+      ],
+      "raw_text": "Supervised vs unsupervised learning, basic regression and classification concepts, overview of neural networks."
+    },
+    {
+      "unit_number": 5,
+      "title": "AI Applications in Engineering 5 Hours",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2025-26 44 of 148 AI in robotics",
+        "manufacturing",
+        "predictive maintenance",
+        "introduction to AI toolkits"
+      ],
+      "raw_text": "Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 44 of 148 AI in robotics, manufacturing, predictive maintenance; introduction to AI toolkits."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

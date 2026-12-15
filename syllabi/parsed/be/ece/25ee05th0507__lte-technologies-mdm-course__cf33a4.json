@@ -1,0 +1,78 @@
+{
+  "course_slug": "lte-technologies-mdm-course",
+  "course_code": "25EE05TH0507",
+  "course_name": "LTE Technologies (MDM Course)",
+  "source_file": "EC_RBU_2025-26_SchemeSyllabus_16-July-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Evolution of Wireless Communication",
+      "hours": null,
+      "topics": [
+        "Evolution of mobile communication systems from 1G to 5G",
+        "key technological advancements and performance improvements across generations",
+        "limitations of 2G and 3G systems leading to the need for LTE",
+        "key features of LTE such as high data rate and low latency",
+        "basic introduction to 5G and its applications",
+        "and overview of spectrum bands including low",
+        "mid",
+        "and high frequency ranges"
+      ],
+      "raw_text": "Evolution of mobile communication systems from 1G to 5G, key technological advancements and performance improvements across generations, limitations of 2G and 3G systems leading to the need for LTE, key features of LTE such as high data rate and low latency, basic introduction to 5G and its applications, and overview of spectrum bands including low, mid, and high frequency ranges."
+    },
+    {
+      "unit_number": 2,
+      "title": "OFDM \u2013 Foundation of Modern Wireless Systems",
+      "hours": null,
+      "topics": [
+        "Single-carrier and multi-carrier modulation techniques",
+        "introduction to Orthogonal Frequency Division Multiplexing (OFDM)",
+        "role of FFT/IFFT in OFDM systems (conceptual understanding)",
+        "advantages and limitations of OFDM",
+        "and importance of cyclic prefix in mitigating multipath effects"
+      ],
+      "raw_text": "Single-carrier and multi-carrier modulation techniques, introduction to Orthogonal Frequency Division Multiplexing (OFDM), role of FFT/IFFT in OFDM systems (conceptual understanding), advantages and limitations of OFDM, and importance of cyclic prefix in mitigating multipath effects."
+    },
+    {
+      "unit_number": 3,
+      "title": "OFDM in Wireless Channels: Multipath fading and its effects on OFDM signals, inter",
+      "hours": null,
+      "topics": [
+        "195 symbol interference and its impact on communication",
+        "role and importance of cyclic prefix",
+        "basic concept of channel estimation in OFDM systems",
+        "and use of pilot symbols for channel estimation"
+      ],
+      "raw_text": "Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 195 symbol interference and its impact on communication, role and importance of cyclic prefix, basic concept of channel estimation in OFDM systems, and use of pilot symbols for channel estimation."
+    },
+    {
+      "unit_number": 4,
+      "title": "LTE Architecture & Interface: LTE overview and objectives,LTE architecture: E-UTRAN",
+      "hours": null,
+      "topics": [
+        "EPC",
+        "LTE frame structure",
+        "Types of LTE channels (logical, transport, physical \u2013 overview) ,FDD vs TDD (simple comparison)"
+      ],
+      "raw_text": "EPC, LTE frame structure, Types of LTE channels (logical, transport, physical \u2013 overview) ,FDD vs TDD (simple comparison)"
+    },
+    {
+      "unit_number": 5,
+      "title": "LTE Procedures:Basic resource allocation in LTE (time-frequency grid concept), LTE",
+      "hours": null,
+      "topics": [
+        "initial access procedure (cell search)",
+        "Random Access Channel (RACH) and its steps (high- level)",
+        "and introduction to scheduling and HARQ mechanisms"
+      ],
+      "raw_text": "initial access procedure (cell search), Random Access Channel (RACH) and its steps (high- level), and introduction to scheduling and HARQ mechanisms."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260716,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

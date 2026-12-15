@@ -1,0 +1,40 @@
+{
+  "course_slug": "information-retrieval",
+  "course_code": "24CS08TH0506-2",
+  "course_name": "Information Retrieval",
+  "source_file": "RBU-CSE-CS-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Boolean retrieval, term vocabulary and postings lists, dictionaries and tolerant retrieval",
+      "hours": null,
+      "topics": [
+        "index construction, index compression",
+        "UNIT \u2013 II: Scoring",
+        "term weighting and the vector space model computing scores in a complete search system",
+        "UNIT \u2013 III: Evaluation in information retrieval",
+        "relevance feedback and query expansion"
+      ],
+      "raw_text": "index construction, index compression. UNIT \u2013 II: Scoring, term weighting and the vector space model computing scores in a complete search system. UNIT \u2013 III: Evaluation in information retrieval, relevance feedback and query expansion."
+    },
+    {
+      "unit_number": 4,
+      "title": "Probabilistic information retrieval, language models for information retrieval",
+      "hours": null,
+      "topics": [
+        "UNIT \u2013 V: Text classification and Naive Bayes",
+        "Vector space classification",
+        "Support vector machines and machine learning on documents",
+        "Web search basics, Web crawling and indexes, Link analysis"
+      ],
+      "raw_text": "UNIT \u2013 V: Text classification and Naive Bayes, Vector space classification, Support vector machines and machine learning on documents. Web search basics, Web crawling and indexes, Link analysis."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

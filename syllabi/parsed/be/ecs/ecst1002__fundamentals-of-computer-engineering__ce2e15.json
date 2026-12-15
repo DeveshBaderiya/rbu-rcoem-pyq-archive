@@ -1,0 +1,54 @@
+{
+  "course_slug": "fundamentals-of-computer-engineering",
+  "course_code": "ECST1002",
+  "course_name": "Fundamentals of Computer Engineering",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Computer Science: Role of Algorithms, History of Computing, Science of",
+      "hours": null,
+      "topics": [
+        "Algorithms, Abstractions",
+        "Basics of data encoding and storage: Bits and their storage",
+        "Number system",
+        "Main memory",
+        "Mass Storage",
+        "Representing Information as Bit Patterns",
+        "Machine Architecture: CPU Basics",
+        "Stored Program concepts",
+        "Machine Language Introduction with example",
+        "Program Execution with illustrative example"
+      ],
+      "raw_text": "Algorithms, Abstractions. Basics of data encoding and storage: Bits and their storage, Number system, Main memory, Mass Storage, Representing Information as Bit Patterns. Machine Architecture: CPU Basics, Stored Program concepts, Machine Language Introduction with example, Program Execution with illustrative example."
+    },
+    {
+      "unit_number": 2,
+      "title": "Operating Systems: History of OS, OS Architecture, Coordinating Machine Activities. Networking",
+      "hours": null,
+      "topics": [
+        "and the Internet: Network Fundamentals, the Internet, the World Wide Web",
+        "Software Engineering: Introduction, Software Life Cycle",
+        "Database Systems: Database Fundamentals, Relational Model"
+      ],
+      "raw_text": "and the Internet: Network Fundamentals, the Internet, the World Wide Web. Software Engineering: Introduction, Software Life Cycle. Database Systems: Database Fundamentals, Relational Model."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to Artificial Intelligence: Intelligence and Machines, Perception, Reasoning, Machine",
+      "hours": null,
+      "topics": [
+        "Learning, Artificial Neural Networks, Deep Learning",
+        "Computer Graphics: Scope of Computer Graphics"
+      ],
+      "raw_text": "Learning, Artificial Neural Networks, Deep Learning. Computer Graphics: Scope of Computer Graphics."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

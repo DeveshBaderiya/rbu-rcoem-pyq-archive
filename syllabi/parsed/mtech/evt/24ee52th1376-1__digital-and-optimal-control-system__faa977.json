@@ -1,0 +1,41 @@
+{
+  "course_slug": "digital-and-optimal-control-system",
+  "course_code": "24EE52TH1376-1",
+  "course_name": "Digital and Optimal Control System",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_M.Tech-Electrical-Vehicle-Technology-2024-25-onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Digital Control System",
+      "hours": null,
+      "topics": [
+        "Digital Control System: Representation of SDCS",
+        "Sample & Hold Circuit",
+        "Z- Transform",
+        "Inverse Z-transform & solution of difference equation",
+        "Z & S domain relationship",
+        "Comparison of time response of continuous and digital control systems",
+        "Effect of sampling period on transient response characteristic Discretization of continuous time state equation",
+        "Solution of Discrete time state equations",
+        "Controllability & Obervability of discrete time systems State Feedback Control Design: State Feedback Control - Pole Placement Design",
+        "State Feedback with Integral Control",
+        "Observer-based State Feedback Control",
+        "Digital Control Design using State Feedback",
+        "Stability Analysis : Stability by bilinear transformation & Jury's test",
+        "Stability of Equilibrium State in the Sense of Liapunov",
+        "Liapunov's Stability Test, Second Method of Liapunov",
+        "Liapunov Function Based on Aizerman's Method",
+        "Optimal Control System: Calculus of Variation",
+        "the Lagrangian and Hamilton Functions"
+      ],
+      "raw_text": "Digital Control System: Representation of SDCS. Sample & Hold Circuit. Z- Transform. Inverse Z-transform & solution of difference equation. Z & S domain relationship. Comparison of time response of continuous and digital control systems, Effect of sampling period on transient response characteristic Discretization of continuous time state equation. Solution of Discrete time state equations. Controllability & Obervability of discrete time systems State Feedback Control Design: State Feedback Control - Pole Placement Design, State Feedback with Integral Control, Observer-based State Feedback Control, Digital Control Design using State Feedback. Stability Analysis : Stability by bilinear transformation & Jury's test, Stability of Equilibrium State in the Sense of Liapunov; Liapunov's Stability Test, Second Method of Liapunov; Liapunov Function Based on Aizerman's Method, Optimal Control System: Calculus of Variation, the Lagrangian and Hamilton Functions."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250711,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "Electric Vehicle Tech",
+  "dept_slug": "evt"
+}

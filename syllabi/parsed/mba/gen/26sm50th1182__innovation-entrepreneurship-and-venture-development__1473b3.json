@@ -1,0 +1,79 @@
+{
+  "course_slug": "innovation-entrepreneurship-and-venture-development",
+  "course_code": "26SM50TH1182",
+  "course_name": "Innovation, Entrepreneurship and Venture Development",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Innovation and Entrepreneurship Fundamentals",
+      "hours": null,
+      "topics": [
+        "Meaning and significance of innovation",
+        "Types of innovation (product, process, business model),Innovation Diffusion Theory",
+        "Drivers of innovation",
+        "Bottom-up vs. top-down innovation",
+        "Horizontal vs. vertical innovation",
+        "Meaning and concept of entrepreneurship",
+        "Role of entrepreneurship in economic development",
+        "Types of entrepreneurs",
+        "Entrepreneurial mind-set",
+        "Start-up life cycle"
+      ],
+      "raw_text": "Meaning and significance of innovation, Types of innovation (product, process, business model),Innovation Diffusion Theory, Drivers of innovation, Bottom-up vs. top-down innovation, Horizontal vs. vertical innovation, Meaning and concept of entrepreneurship, Role of entrepreneurship in economic development, Types of entrepreneurs, Entrepreneurial mind-set, Start-up life cycle"
+    },
+    {
+      "unit_number": 2,
+      "title": "Problem Identification and Opportunity Analysis",
+      "hours": null,
+      "topics": [
+        "Understanding customer problems and pain points",
+        "Customer discovery process",
+        "Market analysis and segmentation",
+        "Opportunity identification techniques",
+        "Problem definition methods",
+        "Introduction to value Proposition design"
+      ],
+      "raw_text": "Understanding customer problems and pain points, Customer discovery process, Market analysis and segmentation, Opportunity identification techniques, Problem definition methods, Introduction to value Proposition design"
+    },
+    {
+      "unit_number": 3,
+      "title": "Idea Development, Validation and Prototyping",
+      "hours": null,
+      "topics": [
+        "Idea generation techniques (brainstorming, design thinking)",
+        "Problem-solution fit",
+        "Idea validation methods",
+        "Market feasibility analysis",
+        "Prototyping techniques",
+        "Iterative development",
+        "Demand validation strategies"
+      ],
+      "raw_text": "Idea generation techniques (brainstorming, design thinking), Problem-solution fit, Idea validation methods, Market feasibility analysis, Prototyping techniques, Iterative development, Demand validation strategies"
+    },
+    {
+      "unit_number": 4,
+      "title": "Business Model, Go-to-Market and Venture Financing",
+      "hours": null,
+      "topics": [
+        "Business Model Canvas (BMC)",
+        "Lean start up methodology",
+        "Business model innovation",
+        "Intellectual property basics (patents, trademarks, copyrights)",
+        "Go-to-market strategies",
+        "Marketing and sales strategies for start-ups",
+        "Venture financing options (bootstrapping, angel investors, venture capital)",
+        "Pitching to investors",
+        "Financial projections and investor relations"
+      ],
+      "raw_text": "Business Model Canvas (BMC), Lean start up methodology, Business model innovation, Intellectual property basics (patents, trademarks, copyrights), Go-to-market strategies, Marketing and sales strategies for start-ups, Venture financing options (bootstrapping, angel investors, venture capital), Pitching to investors, Financial projections and investor relations"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,72 @@
+{
+  "course_slug": "building-construction-methods-and-management",
+  "course_code": "26ES01TH0607",
+  "course_name": "Building Construction Methods and Management",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "MODERN CONSTRUCTION METHODS",
+      "hours": null,
+      "topics": [
+        "Conventional versus modern construction methods",
+        "basic concept of prefabricated construction",
+        "overview of formwork systems",
+        "basic concept of construction methods for high-rise buildings"
+      ],
+      "raw_text": "Conventional versus modern construction methods, basic concept of prefabricated construction, overview of formwork systems, basic concept of construction methods for high-rise buildings."
+    },
+    {
+      "unit_number": 2,
+      "title": "FORMWORK, SCAFFOLDING AND EQUIPMENT",
+      "hours": null,
+      "topics": [
+        "Basic concept of types of formwork",
+        "overview of scaffolding systems",
+        "basic concept of construction equipment: earthmoving",
+        "concreting and lifting equipment"
+      ],
+      "raw_text": "Basic concept of types of formwork, overview of scaffolding systems, basic concept of construction equipment: earthmoving, concreting and lifting equipment."
+    },
+    {
+      "unit_number": 3,
+      "title": "CONSTRUCTION PLANNING AND SCHEDULING",
+      "hours": null,
+      "topics": [
+        "Basic concept of the construction planning process",
+        "overview of scheduling techniques: bar charts and CPM/PERT",
+        "basic concept of resource planning for construction projects"
+      ],
+      "raw_text": "Basic concept of the construction planning process, overview of scheduling techniques: bar charts and CPM/PERT, basic concept of resource planning for construction projects."
+    },
+    {
+      "unit_number": 4,
+      "title": "CONSTRUCTION COST ESTIMATION AND BUDGETING",
+      "hours": null,
+      "topics": [
+        "Basic concept of construction cost estimation",
+        "overview of methods of estimation",
+        "basic concept of budgeting and cost control in construction projects"
+      ],
+      "raw_text": "Basic concept of construction cost estimation, overview of methods of estimation, basic concept of budgeting and cost control in construction projects."
+    },
+    {
+      "unit_number": 5,
+      "title": "CONSTRUCTION SAFETY AND QUALITY MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "Basic concept of construction safety practices and regulations",
+        "overview of quality management in construction",
+        "case studies of construction project management"
+      ],
+      "raw_text": "Basic concept of construction safety practices and regulations, overview of quality management in construction, case studies of construction project management."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

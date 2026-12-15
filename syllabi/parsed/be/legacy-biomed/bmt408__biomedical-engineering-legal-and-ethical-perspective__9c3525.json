@@ -1,0 +1,65 @@
+{
+  "course_slug": "biomedical-engineering-legal-and-ethical-perspective",
+  "course_code": "BMT408",
+  "course_name": "Biomedical Engineering: Legal & Ethical Perspective",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Biomedical Engineers vis-\u00e0-vis Intellectual Property",
+      "hours": null,
+      "topics": [
+        "Role of Biomedical Engineers as a device developer 2",
+        "Intellectual Property Rights And Their Significance in Biomedical Research 3",
+        "Types of Intellectual Property Rights"
+      ],
+      "raw_text": "1. Role of Biomedical Engineers as a device developer 2. Intellectual Property Rights And Their Significance in Biomedical Research 3. Types of Intellectual Property Rights"
+    },
+    {
+      "unit_number": 2,
+      "title": "Medical Negligence \u2013 Laws in India",
+      "hours": null,
+      "topics": [
+        "1.Criminal negligence 2.Civil negligence 3.Negligence under consumer protection Act"
+      ],
+      "raw_text": "1.Criminal negligence 2.Civil negligence 3.Negligence under consumer protection Act"
+    },
+    {
+      "unit_number": 3,
+      "title": "The Medical Devices Rules, 2017",
+      "hours": null,
+      "topics": [
+        "1.Short title",
+        "Commencement and Application of the rules 2.Licensing authorities and their power of delegation",
+        "3.National Accreditation bodies and their functions"
+      ],
+      "raw_text": "1.Short title, Commencement and Application of the rules 2.Licensing authorities and their power of delegation | 3.National Accreditation bodies and their functions"
+    },
+    {
+      "unit_number": 4,
+      "title": "Import of Medical Devices",
+      "hours": null,
+      "topics": [
+        "1.Application for grant of import licence 2.Grant of import licence 3.Conditions to be complied with by licence holder 4.Suspension and cancellation of licence References: 1",
+        "Law Relating to Intellectual Property Rights by Dr",
+        "Bhandari (Central Law Publications) 2",
+        "Intellectual Property For The Medical Professional by Joseph S",
+        "Heino, Booklocker.Com Inc 3",
+        "Medical Negligence & Legal Remedies by Anoop K Kaushal",
+        "Universal Law Publishing an imprint of LexisNexis 4",
+        "Y.V",
+        "Rao\u2019s Law relating to Medical Negligence by Asia Law House. 5",
+        "The Medical Devices Rules, 2017",
+        "Syllabus for"
+      ],
+      "raw_text": "1.Application for grant of import licence 2.Grant of import licence 3.Conditions to be complied with by licence holder 4.Suspension and cancellation of licence References: 1. Law Relating to Intellectual Property Rights by Dr. M. K. Bhandari (Central Law Publications) 2. Intellectual Property For The Medical Professional by Joseph S. Heino, Booklocker.Com Inc 3. Medical Negligence & Legal Remedies by Anoop K Kaushal, Universal Law Publishing an imprint of LexisNexis 4. Y.V. Rao\u2019s Law relating to Medical Negligence by Asia Law House. 5. The Medical Devices Rules, 2017. | Syllabus for B. Tech. VIII Semester Department of Biomedical Engineering"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

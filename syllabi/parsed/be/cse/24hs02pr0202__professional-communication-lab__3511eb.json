@@ -1,0 +1,64 @@
+{
+  "course_slug": "professional-communication-lab",
+  "course_code": "24HS02PR0202",
+  "course_name": "Professional Communication Lab",
+  "source_file": "RBU-CSE-AIDS-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Professional Communication-1",
+      "hours": null,
+      "topics": [
+        "Practical 1: Speaking Skills :This practical will cover the following topics: Effective communication techniques",
+        "Role of paralinguistic features viz. pronunciation",
+        "stress",
+        "intonation and rhythm",
+        "Meeting people",
+        "Asking questions",
+        "types of barriers and techniques to overcome them Practical 2: Listening Skills:This practical will cover the following topics: Listening Comprehension",
+        "active listening",
+        "reasons for poor listening",
+        "traits of a good listener",
+        "and barriers to effective listening Practical 3: Reading:This practical will cover the following topics: Reading Comprehension: types and strategies"
+      ],
+      "raw_text": "Practical 1: Speaking Skills :This practical will cover the following topics: Effective communication techniques, Role of paralinguistic features viz. pronunciation, stress, intonation and rhythm, Meeting people, Asking questions, types of barriers and techniques to overcome them Practical 2: Listening Skills:This practical will cover the following topics: Listening Comprehension, active listening, reasons for poor listening, traits of a good listener, and barriers to effective listening Practical 3: Reading:This practical will cover the following topics: Reading Comprehension: types and strategies"
+    },
+    {
+      "unit_number": 2,
+      "title": "Professional Communication-2",
+      "hours": null,
+      "topics": [
+        "Practical 4: Presentation Skills: Orientation & Mock Session:This practical will cover the following topics: Introduction to professional presentation skills",
+        "planning the content",
+        "effective delivery",
+        "aspects of non-verbal communication",
+        "visual designing",
+        "tips for effective presentations Practical 5: Presentation Skills: Practice Practical 6: Group Discussions and Personal Interview: Orientation & Mock Session This practical will cover the following topics: types of group discussion",
+        "strategies for effective group discussion",
+        "types of questions in an interview",
+        "resume making",
+        "use of power words",
+        "tips for a successful interview Practical 7: Group Discussions and Personal Interview: Practice"
+      ],
+      "raw_text": "Practical 4: Presentation Skills: Orientation & Mock Session:This practical will cover the following topics: Introduction to professional presentation skills, planning the content, effective delivery, aspects of non-verbal communication, visual designing, tips for effective presentations Practical 5: Presentation Skills: Practice Practical 6: Group Discussions and Personal Interview: Orientation & Mock Session This practical will cover the following topics: types of group discussion, strategies for effective group discussion, types of questions in an interview, resume making, use of power words, tips for a successful interview Practical 7: Group Discussions and Personal Interview: Practice"
+    },
+    {
+      "unit_number": 3,
+      "title": "Professional Communication-3",
+      "hours": null,
+      "topics": [
+        "Practical 8: Writing Practices:This practical will cover the following topics: Vocabulary building",
+        "Grammar and mechanics Practical 9: Writing Practices:This practical will cover the following topics: Sentence and paragraph structures",
+        "Note-making Practical 10: Writing Practices: This practical will cover the following topics: Academic Correspondence"
+      ],
+      "raw_text": "Practical 8: Writing Practices:This practical will cover the following topics: Vocabulary building, Grammar and mechanics Practical 9: Writing Practices:This practical will cover the following topics: Sentence and paragraph structures, Note-making Practical 10: Writing Practices: This practical will cover the following topics: Academic Correspondence"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

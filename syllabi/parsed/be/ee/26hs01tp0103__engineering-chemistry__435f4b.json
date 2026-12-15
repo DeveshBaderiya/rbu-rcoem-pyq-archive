@@ -1,0 +1,84 @@
+{
+  "course_slug": "engineering-chemistry",
+  "course_code": "26HS01TP0103",
+  "course_name": "Engineering Chemistry",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-B.Tech-Electrical-Engineering-Specialization-AI-and-Applications-2026-27-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Boiler chemistry",
+      "hours": 7,
+      "topics": [
+        "Introduction to Boiler Chemistry Importance of boilers in power generation",
+        "Types of boilers (fire-tube, water-tube)",
+        "Role of chemistry in boiler performance",
+        "Sources of impurities in feed water",
+        "Hardness, alkalinity, dissolved oxygen, silica and TDS",
+        "Numerical on Lime Soda process",
+        "Effects of impurities: scaling",
+        "corrosion",
+        "foaming",
+        "priming and chemical reactions involved in scale formation and corrosion"
+      ],
+      "raw_text": "Introduction to Boiler Chemistry Importance of boilers in power generation, Types of boilers (fire-tube, water-tube). Role of chemistry in boiler performance. Sources of impurities in feed water. Hardness, alkalinity, dissolved oxygen, silica and TDS. Numerical on Lime Soda process, Effects of impurities: scaling, corrosion, foaming, priming and chemical reactions involved in scale formation and corrosion."
+    },
+    {
+      "unit_number": 2,
+      "title": "Material Characterization & Spectroscopic Techniques",
+      "hours": 7,
+      "topics": [
+        "Spectroscopy: Fundamentals of spectroscopy",
+        "Interaction of light with matter",
+        "Beer- Lambert\u2019s Laws of absorption",
+        "Electronic Spectroscopy: Types of transitions",
+        "Chromophores",
+        "auxochrome",
+        "different type of absorption shifts",
+        "Woodward-Fieser Rule",
+        "X-ray Spectroscopy: Principles of X-ray diffraction (XRD) for crystal structure determination",
+        "Applications in materials science and semiconductor industry"
+      ],
+      "raw_text": "Spectroscopy: Fundamentals of spectroscopy, Interaction of light with matter, Beer- Lambert\u2019s Laws of absorption. Electronic Spectroscopy: Types of transitions, Chromophores, auxochrome, different type of absorption shifts, Woodward-Fieser Rule. X-ray Spectroscopy: Principles of X-ray diffraction (XRD) for crystal structure determination. Applications in materials science and semiconductor industry."
+    },
+    {
+      "unit_number": 3,
+      "title": "Energy Storage and conversion devices",
+      "hours": 8,
+      "topics": [
+        "Battery: Fundamentals of electrochemistry",
+        "Introduction to battery",
+        "types",
+        "characteristics",
+        "components/materials",
+        "working and applications of Lead acid battery and Lithium-ion",
+        "Battery Waste management",
+        "Energy conversion devices: Introduction",
+        "materials",
+        "working and applications of H2-O2 fuel cells",
+        "Supercapacitors"
+      ],
+      "raw_text": "Battery: Fundamentals of electrochemistry, Introduction to battery, types, characteristics, components/materials, working and applications of Lead acid battery and Lithium-ion. Battery Waste management. Energy conversion devices: Introduction, characteristics, materials, working and applications of H2-O2 fuel cells, Supercapacitors. Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech Electrical Engineering (Specialization Artificial Intelligence and Applications)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Chemical Thermodynamics and Corrosion Science",
+      "hours": 7,
+      "topics": [
+        "Thermodynamic functions: Energy",
+        "work",
+        "entropy",
+        "enthalpy and free energy Corrosion: Introduction",
+        "mechanisms of corrosion",
+        "types of corrosion and its prevention"
+      ],
+      "raw_text": "Thermodynamic functions: Energy, work, entropy, enthalpy and free energy Corrosion: Introduction, mechanisms of corrosion, types of corrosion and its prevention."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260723,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

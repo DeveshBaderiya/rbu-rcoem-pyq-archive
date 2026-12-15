@@ -1,0 +1,77 @@
+{
+  "course_slug": "liberal-performing-art-courses-art-of-poetry",
+  "course_code": "26HS02PR0105-12",
+  "course_name": "Liberal/Performing Art Courses Art of Poetry",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical 1",
+      "hours": null,
+      "topics": [
+        "Practical 1: The Power of Handwriting (Handwriting is Brainwriting) Practical 2: Know yourself through handwriting Practical 3: The Role of Signature in your life Practical 4: Graphotherapy to enhance yourself in all ways Practical 5: Neurolinguistic Programming",
+        "S.M.A.R.T Goal Practical 6: Effective Communication Model",
+        "Rapport Building and Anchor Practical 7: Brain Directives & Linguistic Presuppositions Practical 8: Neurobics"
+      ],
+      "raw_text": "Practical 1: The Power of Handwriting (Handwriting is Brainwriting) Practical 2: Know yourself through handwriting Practical 3: The Role of Signature in your life Practical 4: Graphotherapy to enhance yourself in all ways Practical 5: Neurolinguistic Programming , S.M.A.R.T Goal Practical 6: Effective Communication Model, Rapport Building and Anchor Practical 7: Brain Directives & Linguistic Presuppositions Practical 8: Neurobics"
+    },
+    {
+      "unit_number": 2,
+      "title": "Reading material",
+      "hours": null,
+      "topics": [
+        "The Art of Poetry 1",
+        "Fry, S. (2005)",
+        "The ode less travelled: Unlocking the poetic mind",
+        "HarperCollins. 2",
+        "Addonizio, K., & Laux, D. (1997)",
+        "The poet's companion: A guide to the pleasures of writing poetry",
+        "W.W",
+        "Norton & Company. 3",
+        "Lucy, J. (Ed.). (2001)",
+        "The art of poetry",
+        "Penguin Books",
+        "Understanding and Interpretation of Poetry 1",
+        "Hirsch, E. (1999)",
+        "How to read a poem: And fall in love with poetry",
+        "Harcourt Brace & Company. 2",
+        "Pinsky, R. (1998)",
+        "The sounds of poetry: A brief history",
+        "Farrar, Straus and Giroux. 3",
+        "Meyer, M. (2005)",
+        "Poetry: An introduction",
+        "Bedford/St",
+        "Martin's",
+        "Engineering"
+      ],
+      "raw_text": "I. The Art of Poetry 1. Fry, S. (2005). The ode less travelled: Unlocking the poetic mind. HarperCollins. 2. Addonizio, K., & Laux, D. (1997). The poet's companion: A guide to the pleasures of writing poetry. W.W. Norton & Company. 3. Lucy, J. (Ed.). (2001). The art of poetry. Penguin Books. II. Understanding and Interpretation of Poetry 1. Hirsch, E. (1999). How to read a poem: And fall in love with poetry. Harcourt Brace & Company. 2. Pinsky, R. (1998). The sounds of poetry: A brief history. Farrar, Straus and Giroux. 3. Meyer, M. (2005). Poetry: An introduction. Bedford/St. Martin's. Engineering,"
+    },
+    {
+      "unit_number": 3,
+      "title": "Teaching and Evaluation Scheme",
+      "hours": null,
+      "topics": [
+        "Session: 2026-27 III",
+        "Writing Poetry 1",
+        "Hugo, R. (1979)",
+        "The triggering town: Lectures and essays on poetry and writing",
+        "W.W",
+        "Norton & Company. 2",
+        "Bradbury, R. (1990)",
+        "Zen in the art of writing: Releasing the creative genius within you",
+        "Bantam Books. 3",
+        "Behn, R., & Twichell, C. (Eds.). (1992)",
+        "The practice of poetry: Writing exercises from poets who teach",
+        "HarperCollins"
+      ],
+      "raw_text": "Session: 2026-27 III. Writing Poetry 1. Hugo, R. (1979). The triggering town: Lectures and essays on poetry and writing. W.W. Norton & Company. 2. Bradbury, R. (1990). Zen in the art of writing: Releasing the creative genius within you. Bantam Books. 3. Behn, R., & Twichell, C. (Eds.). (1992). The practice of poetry: Writing exercises from poets who teach. HarperCollins."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

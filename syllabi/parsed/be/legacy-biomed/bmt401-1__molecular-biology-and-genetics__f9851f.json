@@ -1,0 +1,94 @@
+{
+  "course_slug": "molecular-biology-and-genetics",
+  "course_code": "BMT401-1",
+  "course_name": "Molecular Biology and Genetics",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "General introduction and concept of Biosafety guidelines and containme",
+      "hours": 6,
+      "topics": [
+        "General introduction and concept of Biosafety guidelines and containment strategies DNA modifying enzymes and restriction enzymes",
+        "satellite DNA",
+        "DNA melting and buoyant density"
+      ],
+      "raw_text": "General introduction and concept of Biosafety guidelines and containment strategies DNA modifying enzymes and restriction enzymes, satellite DNA, DNA melting and buoyant density"
+    },
+    {
+      "unit_number": 2,
+      "title": "Gene families",
+      "hours": 5,
+      "topics": [
+        "Gene families",
+        "clusters",
+        "packaging of chromatins and evolutionary advantage",
+        "Organelle genomes",
+        "Rearrangement and amplification of DNA in the genome",
+        "Genomics and proteomics"
+      ],
+      "raw_text": "Gene families, clusters, packaging of chromatins and evolutionary advantage, Organelle genomes, Rearrangement and amplification of DNA in the genome, Genomics and proteomics."
+    },
+    {
+      "unit_number": 3,
+      "title": "DNA Replication",
+      "hours": 8,
+      "topics": [
+        "DNA Replication",
+        "Transcription and Protein Synthesis",
+        "Genetic Code",
+        "Regulation of Protein Synthesis",
+        "Post translational Modification"
+      ],
+      "raw_text": "DNA Replication, Transcription and Protein Synthesis, Genetic Code, Regulation of Protein Synthesis, Post translational Modification"
+    },
+    {
+      "unit_number": 4,
+      "title": "Cloning strategies: Genomic libraries, cDNA libraries, single gene clo",
+      "hours": 6,
+      "topics": [
+        "Cloning strategies: Genomic libraries, cDNA libraries, single gene cloning",
+        "Vectors in gene cloning: Types of vectors and choice of vectors- Plasmids",
+        "cosmids",
+        "lamda phage vectors",
+        "shuttle vectors",
+        "BACs and YACs Choice of hosts",
+        "Methods for transferring recombinant DNA to host cells (Transformation and Transfection)"
+      ],
+      "raw_text": "Cloning strategies: Genomic libraries, cDNA libraries, single gene cloning. Vectors in gene cloning: Types of vectors and choice of vectors- Plasmids, cosmids, lamda phage vectors, shuttle vectors, BACs and YACs Choice of hosts, Methods for transferring recombinant DNA to host cells (Transformation and Transfection)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Detection and Characterization of Transformants Screening and selectio",
+      "hours": 8,
+      "topics": [
+        "Detection and Characterization of Transformants Screening and selection for transformants: Hybridizations- colony",
+        "Southern",
+        "Northern",
+        "Western",
+        "Detection (radioactive and non-radioactive procedures)",
+        "DNA sequencing techniques including automated DNA sequencing",
+        "Site-directed mutagenesis"
+      ],
+      "raw_text": "Detection and Characterization of Transformants Screening and selection for transformants: Hybridizations- colony, Southern, Northern, Western, Detection (radioactive and non-radioactive procedures). DNA sequencing techniques including automated DNA sequencing. Site-directed mutagenesis."
+    },
+    {
+      "unit_number": 6,
+      "title": "Various expression vectors in bacteria and eukaryotes",
+      "hours": 7,
+      "topics": [
+        "Various expression vectors in bacteria and eukaryotes",
+        "Choice of appropriate hosts, Induced expression",
+        "Chimeric constructs, Expression of industrially important products"
+      ],
+      "raw_text": "| Various expression vectors in bacteria and eukaryotes. Choice of appropriate hosts, Induced expression. Chimeric constructs, Expression of industrially important products."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

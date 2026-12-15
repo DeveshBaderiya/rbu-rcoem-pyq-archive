@@ -1,0 +1,88 @@
+{
+  "course_slug": "auditing-it-infrastructure-for-compliance",
+  "course_code": "CCT7004",
+  "course_name": "Auditing IT Infrastructure for Compliance",
+  "source_file": "RBU-CSE-CS-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to COBIT, Using COBIT to Assess Internal Controls, COBIT Assurance Framework",
+      "hours": null,
+      "topics": [
+        "Guidance",
+        "ISACA IT Auditing Standards Overview",
+        "Risk Management Fundamentals",
+        "Quantitative Risk Analysis Techniques",
+        "IT Audit Risk and COSO ERM",
+        "Performing Effective IT Audits"
+      ],
+      "raw_text": "Guidance, ISACA IT Auditing Standards Overview, Risk Management Fundamentals, Quantitative Risk Analysis Techniques, IT Audit Risk and COSO ERM, Performing Effective IT Audits"
+    },
+    {
+      "unit_number": 2,
+      "title": "General Controls in Today\u2019s IT Environments, ITIL Service Management Best Practices, Systems",
+      "hours": null,
+      "topics": [
+        "Software and IT Operations General Controls",
+        "Evolving Control Issues: Wireless Networks",
+        "Cloud Computing",
+        "and Virtualization"
+      ],
+      "raw_text": "Software and IT Operations General Controls, Evolving Control Issues: Wireless Networks, Cloud Computing, and Virtualization"
+    },
+    {
+      "unit_number": 3,
+      "title": "IT Application Control Elements, Selecting Applications for IT Audit Reviews, Auditing Applications",
+      "hours": null,
+      "topics": [
+        "under Development",
+        "Application Review Case Study: Client-Server Budgeting System",
+        "Importance of Reviewing IT Application Controls",
+        "Micro Project - IT Application Auditing"
+      ],
+      "raw_text": "under Development, Application Review Case Study: Client-Server Budgeting System, Importance of Reviewing IT Application Controls, Micro Project - IT Application Auditing"
+    },
+    {
+      "unit_number": 4,
+      "title": "Software Engineering Concepts, CMMI: Capability Maturity Model for Integration, IT Audit, Internal",
+      "hours": null,
+      "topics": [
+        "Control",
+        "and CMMI",
+        "IT Auditing in SOA Environments",
+        "Computer-Assisted Audit Tools and Techniques (CAATTs)"
+      ],
+      "raw_text": "Control, and CMMI, IT Auditing in SOA Environments, Computer-Assisted Audit Tools and Techniques (CAATTs)"
+    },
+    {
+      "unit_number": 5,
+      "title": "IT Controls and the Audit Committee, Role of the Audit Committee for IT Auditors, Audit Committee",
+      "hours": null,
+      "topics": [
+        "Review and Action on Significant IT Audit Findings",
+        "Compliance with IT-Related Laws and Regulations",
+        "Understanding and Reviewing Compliance with ISO Standards",
+        "Controls to Establish an Effective IT Security Environment"
+      ],
+      "raw_text": "Review and Action on Significant IT Audit Findings, Compliance with IT-Related Laws and Regulations, Understanding and Reviewing Compliance with ISO Standards, Controls to Establish an Effective IT Security Environment"
+    },
+    {
+      "unit_number": 6,
+      "title": "Auditing Telecommunications and IT Communications Networks, Building an Effective IT Internal",
+      "hours": null,
+      "topics": [
+        "Audit Function",
+        "Quality Assurance Auditing and ASQ Standards",
+        "Live Project - IT Security Auditing"
+      ],
+      "raw_text": "Audit Function, Quality Assurance Auditing and ASQ Standards, Live Project - IT Security Auditing"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

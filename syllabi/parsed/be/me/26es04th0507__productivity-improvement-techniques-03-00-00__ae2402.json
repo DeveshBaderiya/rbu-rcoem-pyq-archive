@@ -1,0 +1,86 @@
+{
+  "course_slug": "productivity-improvement-techniques-03-00-00",
+  "course_code": "26ES04TH0507",
+  "course_name": "Productivity Improvement Techniques 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO PRODUCTIVITY",
+      "hours": null,
+      "topics": [
+        "Concept and definition of productivity",
+        "productivity indices",
+        "factors affecting productivity",
+        "overview of productivity improvement techniques",
+        "work study: definition",
+        "scope and objectives"
+      ],
+      "raw_text": "Concept and definition of productivity, productivity indices, factors affecting productivity, overview of productivity improvement techniques, work study: definition, scope and objectives."
+    },
+    {
+      "unit_number": 2,
+      "title": "METHOD STUDY",
+      "hours": null,
+      "topics": [
+        "Method study procedure",
+        "recording techniques: process charts",
+        "flow diagrams and string diagrams",
+        "motion study",
+        "principles of motion economy",
+        "basic concept of micro-motion study",
+        "developing and installing improved method"
+      ],
+      "raw_text": "Method study procedure, recording techniques: process charts, flow diagrams and string diagrams, motion study, principles of motion economy, basic concept of micro-motion study, developing and installing improved method."
+    },
+    {
+      "unit_number": 3,
+      "title": "WORK MEASUREMENT",
+      "hours": null,
+      "topics": [
+        "Work measurement techniques: time study",
+        "standard time determination",
+        "rating and allowances",
+        "work sampling",
+        "overview of predetermined motion time systems (PMTS)",
+        "applications of work measurement in industry"
+      ],
+      "raw_text": "Work measurement techniques: time study, standard time determination, rating and allowances, work sampling, overview of predetermined motion time systems (PMTS), applications of work measurement in industry."
+    },
+    {
+      "unit_number": 4,
+      "title": "STATISTICAL QUALITY CONTROL",
+      "hours": null,
+      "topics": [
+        "Concept of quality control",
+        "control charts for variables and attributes",
+        "basic concept of process capability analysis",
+        "overview of acceptance sampling: single and double sampling plans",
+        "basic concepts of Total Quality Management (TQM)"
+      ],
+      "raw_text": "Concept of quality control, control charts for variables and attributes, basic concept of process capability analysis, overview of acceptance sampling: single and double sampling plans, basic concepts of Total Quality Management (TQM)."
+    },
+    {
+      "unit_number": 5,
+      "title": "LEAN MANUFACTURING AND VALUE ENGINEERING",
+      "hours": null,
+      "topics": [
+        "Lean manufacturing principles",
+        "types of waste (Muda)",
+        "overview of 5S",
+        "Kaizen and Just-In-Time (JIT)",
+        "value engineering: concept and function analysis",
+        "applications of value engineering",
+        "case studies in productivity improvement"
+      ],
+      "raw_text": "Lean manufacturing principles, types of waste (Muda), overview of 5S, Kaizen and Just-In-Time (JIT), value engineering: concept and function analysis, applications of value engineering, case studies in productivity improvement."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

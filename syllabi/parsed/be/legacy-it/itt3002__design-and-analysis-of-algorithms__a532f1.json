@@ -1,0 +1,81 @@
+{
+  "course_slug": "design-and-analysis-of-algorithms",
+  "course_code": "ITT3002",
+  "course_name": "Design and Analysis of Algorithms",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Mathematical foundations, Summation of arithmetic and geometric series, asymptotic notations for",
+      "hours": null,
+      "topics": [
+        "analysis of algorithms, Recurrence relations, Amortized analysis and application",
+        "Review of Basic Tree and Graph Traversals and Search Techniques"
+      ],
+      "raw_text": "analysis of algorithms, Recurrence relations, Amortized analysis and application. Review of Basic Tree and Graph Traversals and Search Techniques"
+    },
+    {
+      "unit_number": 2,
+      "title": "Divide and Conquer: Basic strategy. Case studies of Binary Search, Quick sort, Merge sort and Matrix",
+      "hours": null,
+      "topics": [
+        "operations",
+        "Other applications",
+        "Greedy Method: Basic strategy",
+        "Case studies of Job Sequencing problem",
+        "Minimum Cost Spanning Trees and Single Source Shortest path"
+      ],
+      "raw_text": "operations. Other applications. Greedy Method: Basic strategy, Case studies of Job Sequencing problem, Minimum Cost Spanning Trees and Single Source Shortest path"
+    },
+    {
+      "unit_number": 3,
+      "title": "Dynamic Programming: Basic strategy. Concept of Multistage Graphs. Case studies of Al Pairs Shortest",
+      "hours": null,
+      "topics": [
+        "Path Algorithm",
+        "Optimal Binary Search Trees",
+        "Traveling Salesman Problem",
+        "Longest Common Subsequence Problem and its variations",
+        "Other applications"
+      ],
+      "raw_text": "Path Algorithm, Optimal Binary Search Trees, Traveling Salesman Problem, Longest Common Subsequence Problem and its variations. Other applications"
+    },
+    {
+      "unit_number": 4,
+      "title": "Backtracking: Basic strategy. Case studies of n-Queen's problem, Graph Coloring Problem",
+      "hours": null,
+      "topics": [
+        "Hamiltonian Cycles",
+        "Other applications"
+      ],
+      "raw_text": "Hamiltonian Cycles. Other applications"
+    },
+    {
+      "unit_number": 5,
+      "title": "Branch and Bound: basic strategy. Implementations of some of the above problems using Branch and",
+      "hours": null,
+      "topics": [
+        "Bound Technique",
+        "Other applications"
+      ],
+      "raw_text": "Bound Technique. Other applications"
+    },
+    {
+      "unit_number": 6,
+      "title": "Non-deterministic algorithms, NP-hard and NP-complete problems, Decision and Optimization",
+      "hours": null,
+      "topics": [
+        "problems, Graph based problems on NP Principle",
+        "Introduction to Approximation algorithms"
+      ],
+      "raw_text": "problems, Graph based problems on NP Principle. Introduction to Approximation algorithms."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

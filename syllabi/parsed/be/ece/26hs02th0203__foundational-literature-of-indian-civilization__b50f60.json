@@ -1,0 +1,69 @@
+{
+  "course_slug": "foundational-literature-of-indian-civilization",
+  "course_code": "26HS02TH0203",
+  "course_name": "Foundational Literature of Indian Civilization",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of Indian Knowledge System: Importance of ancient knowledge, defining IKS, Historicity of",
+      "hours": null,
+      "topics": [
+        "IKS, Some unique aspects of IKS"
+      ],
+      "raw_text": "IKS, Some unique aspects of IKS."
+    },
+    {
+      "unit_number": 2,
+      "title": "The Vedic corpus: Introduction of Vedas, four Vedas, divisions of four Vedas, six Vedangas, Distinct",
+      "hours": null,
+      "topics": [
+        "features of Vedic life"
+      ],
+      "raw_text": "features of Vedic life."
+    },
+    {
+      "unit_number": 3,
+      "title": "Indian Philosophical systems: Development and unique features, Vedic schools of philosophy, Samkhya",
+      "hours": null,
+      "topics": [
+        "and Yoga School of philosophy",
+        "Nayay and Vaisesika school of philosophy",
+        "Purva-mimamsa and Vedanta schools of Philosophy",
+        "Non-vedic philosophies: Jainism",
+        "Buddhism",
+        "and other approaches"
+      ],
+      "raw_text": "and Yoga School of philosophy, Nayay and Vaisesika school of philosophy, Purva-mimamsa and Vedanta schools of Philosophy, Non-vedic philosophies: Jainism, Buddhism, and other approaches"
+    },
+    {
+      "unit_number": 4,
+      "title": "Vedic Maths\u2013 1: Introduction of Vedic Mathematics, Bodhyan geometry, circular functions, inverse",
+      "hours": null,
+      "topics": [
+        "circular functions"
+      ],
+      "raw_text": "circular functions."
+    },
+    {
+      "unit_number": 5,
+      "title": "Vedic Maths \u2013 2: Multiplication of polynomials by nikhila\u1e43 and \u016brdhvatiryagbhy\u0101m sutra. Verification",
+      "hours": null,
+      "topics": [
+        "by Gunitasamuccaya\u1e25",
+        "Division of two polynomials using par\u0101vartyayojayet.HCF and LCM of two polynomials using \u0101dyam\u0101dyen\u0101ntyamantyenaand\u0101nur\u016bpye\u1e47a",
+        "Factorization of polynomials up-to degree 3 using \u0101nur\u016bpye\u1e47a",
+        "Lopanasth\u0101pan\u0101bhy\u0101m",
+        "\u0101dyam\u0101dyen\u0101ntyamantyena"
+      ],
+      "raw_text": "by Gunitasamuccaya\u1e25. Division of two polynomials using par\u0101vartyayojayet.HCF and LCM of two polynomials using \u0101dyam\u0101dyen\u0101ntyamantyenaand\u0101nur\u016bpye\u1e47a. Factorization of polynomials up-to degree 3 using \u0101nur\u016bpye\u1e47a, Lopanasth\u0101pan\u0101bhy\u0101m, \u0101dyam\u0101dyen\u0101ntyamantyena."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

@@ -1,0 +1,85 @@
+{
+  "course_slug": "non-destructive-testing",
+  "course_code": "24ESPSE04TP0704-9",
+  "course_name": "Non-Destructive Testing",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Non-Destructive Testing",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2024-25 120 of 151 Overview of NDT",
+        "need and importance",
+        "comparison with destructive testing",
+        "classification of NDT methods",
+        "defect types",
+        "selection of methods"
+      ],
+      "raw_text": "09 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 120 of 151 Overview of NDT, need and importance; comparison with destructive testing; classification of NDT methods; defect types; selection of methods."
+    },
+    {
+      "unit_number": 2,
+      "title": "Visual Inspection and Liquid Penetrant Testing",
+      "hours": null,
+      "topics": [
+        "Visual testing tools and techniques",
+        "direct and indirect methods",
+        "surface defect detection using LPT",
+        "penetrant types",
+        "developer application",
+        "sensitivity and limitations"
+      ],
+      "raw_text": "09 Hrs. Visual testing tools and techniques; direct and indirect methods; surface defect detection using LPT; penetrant types; developer application; sensitivity and limitations."
+    },
+    {
+      "unit_number": 3,
+      "title": "Magnetic Particle Testing and Eddy Current Testing",
+      "hours": null,
+      "topics": [
+        "Principles of magnetic testing",
+        "magnetization methods",
+        "particles application and detection",
+        "demagnetization",
+        "eddy current testing \u2013 principles, coil configurations, applications"
+      ],
+      "raw_text": "9 Hrs. Principles of magnetic testing; magnetization methods; particles application and detection; demagnetization; eddy current testing \u2013 principles, coil configurations, applications."
+    },
+    {
+      "unit_number": 4,
+      "title": "Ultrasonic Testing and Radiographic Testing",
+      "hours": null,
+      "topics": [
+        "Ultrasonic wave generation",
+        "pulse-echo systems",
+        "A-scan, B-scan, C-scan techniques",
+        "Radiography \u2013 X-ray and Gamma ray sources, detectors, safety",
+        "image interpretation"
+      ],
+      "raw_text": "9 Hrs. Ultrasonic wave generation; pulse-echo systems; A-scan, B-scan, C-scan techniques; Radiography \u2013 X-ray and Gamma ray sources, detectors, safety; image interpretation."
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced and Emerging NDT Techniques",
+      "hours": null,
+      "topics": [
+        "Acoustic emission",
+        "thermography",
+        "digital radiography",
+        "phased array",
+        "TOFD (Time of Flight Diffraction)",
+        "industrial applications",
+        "safety standards",
+        "and NDT certifications"
+      ],
+      "raw_text": "9 Hrs. Acoustic emission, thermography, digital radiography, phased array, TOFD (Time of Flight Diffraction), industrial applications, safety standards, and NDT certifications."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

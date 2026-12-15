@@ -1,0 +1,74 @@
+{
+  "course_slug": "armament-technology-in-defence",
+  "course_code": "24ESPSE04TH0703-4",
+  "course_name": "Armament Technology in Defence",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Armament Technology 09 Hrs",
+      "hours": null,
+      "topics": [
+        "History of weapons",
+        "Classification: small arms, artillery, tanks, missiles",
+        "Basic weapon functions: launching, guiding, hitting, warhead types"
+      ],
+      "raw_text": "History of weapons; Classification: small arms, artillery, tanks, missiles; Basic weapon functions: launching, guiding, hitting, warhead types."
+    },
+    {
+      "unit_number": 2,
+      "title": "Ballistics and Propulsion Systems 09 Hrs",
+      "hours": null,
+      "topics": [
+        "Internal ballistics \u2013 chamber design, pressure curves",
+        "External ballistics \u2013 projectile motion, trajectory, air resistance",
+        "Propulsion: conventional explosives, propellants, rocket motors"
+      ],
+      "raw_text": "Internal ballistics \u2013 chamber design, pressure curves; External ballistics \u2013 projectile motion, trajectory, air resistance; Propulsion: conventional explosives, propellants, rocket motors."
+    },
+    {
+      "unit_number": 3,
+      "title": "Weapons Design and Materials 09 Hrs",
+      "hours": null,
+      "topics": [
+        "Barrel design, recoil systems, gun mounts",
+        "Armour and protection",
+        "Smart materials and composites",
+        "Heat and fatigue in gun barrels",
+        "Teaching and Evaluation Scheme Session: 2024-25 108 of 151"
+      ],
+      "raw_text": "Barrel design, recoil systems, gun mounts; Armour and protection; Smart materials and composites; Heat and fatigue in gun barrels. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 108 of 151"
+    },
+    {
+      "unit_number": 4,
+      "title": "Guidance, Control, and Launching Systems 09 Hrs",
+      "hours": null,
+      "topics": [
+        "Guided weapons \u2013 inertial, GPS, laser, radar",
+        "Launching mechanisms \u2013 rails, canisters, tubes",
+        "Target acquisition and tracking",
+        "Control surfaces and stability"
+      ],
+      "raw_text": "Guided weapons \u2013 inertial, GPS, laser, radar; Launching mechanisms \u2013 rails, canisters, tubes; Target acquisition and tracking; Control surfaces and stability."
+    },
+    {
+      "unit_number": 4,
+      "title": "Safety, Maintenance, and Future Technologies 09",
+      "hours": null,
+      "topics": [
+        "Arming and safety mechanisms",
+        "Fail-safe design",
+        "Handling and storage protocols",
+        "Trends: AI in weapons, autonomous systems, directed energy weapons"
+      ],
+      "raw_text": "Hrs. Arming and safety mechanisms; Fail-safe design; Handling and storage protocols; Trends: AI in weapons, autonomous systems, directed energy weapons."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

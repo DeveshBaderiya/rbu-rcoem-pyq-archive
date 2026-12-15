@@ -1,0 +1,70 @@
+{
+  "course_slug": "data-engineering",
+  "course_code": "CDTH5100",
+  "course_name": "Data Engineering",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Data Engineering: What is Data Engineering, Roles and responsibilities of a Data",
+      "hours": null,
+      "topics": [
+        "Engineer, Data Engineering vs",
+        "Data Science, Overview of the data lifecycle"
+      ],
+      "raw_text": "Engineer, Data Engineering vs. Data Science, Overview of the data lifecycle"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Storage Technologies: Relational databases (SQL, PostgreSQL), NoSQL databases (MongoDB)",
+      "hours": null,
+      "topics": [
+        "Introduction to data lakes and data warehouses"
+      ],
+      "raw_text": "Introduction to data lakes and data warehouses"
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Processing: Introduction to batch and stream processing, Python for data processing, Basic data",
+      "hours": null,
+      "topics": [
+        "transformation and cleaning"
+      ],
+      "raw_text": "transformation and cleaning"
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Ingestion: Data sources (files, databases, APIs), Data ingestion tools (Python libraries, Apache",
+      "hours": null,
+      "topics": [
+        "Kafka), Introduction to data pipelines"
+      ],
+      "raw_text": "Kafka), Introduction to data pipelines"
+    },
+    {
+      "unit_number": 5,
+      "title": "Data Pipelines and Orchestration: Components of a data pipeline, Introduction to Apache Airflow",
+      "hours": null,
+      "topics": [
+        "Scheduling and monitoring data pipelines"
+      ],
+      "raw_text": "Scheduling and monitoring data pipelines"
+    },
+    {
+      "unit_number": 6,
+      "title": "Data Engineering Tools and Practices: Introduction to cloud data platforms (AWS, GCP), Data",
+      "hours": null,
+      "topics": [
+        "governance and security basics, Best practices in data engineering"
+      ],
+      "raw_text": "governance and security basics, Best practices in data engineering"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

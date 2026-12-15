@@ -1,0 +1,53 @@
+{
+  "course_slug": "ai-techniques-for-power-converter",
+  "course_code": "24EE52TH1375-2",
+  "course_name": "AI Techniques for Power Converter",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_M.Tech-Electrical-Vehicle-Technology-2024-25-onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations for ML",
+      "hours": null,
+      "topics": [
+        "Foundations for ML: ML Techniques overview",
+        "Validation Techniques (Cross-Validations)",
+        "Over-fitting and under-fitting",
+        "Data Normalization",
+        "Hypothesis Evaluation",
+        "Feature Reduction/Dimensionality reduction",
+        "Linear and Logistic regression Discriminative Methods: K-nearest neighbour",
+        "Linear Discriminant Functions",
+        "Decision Tree",
+        "Random Forest algorithm",
+        "Bagging and Boosting Feature extraction",
+        "Feature selection techniques: Filter Method",
+        "Wrapper Method",
+        "Curse of Dimensionality",
+        "Dimensionality Reduction techniques: Introduction to PCA",
+        "LDA",
+        "Linear and Logistic regression"
+      ],
+      "raw_text": "Foundations for ML: ML Techniques overview, Validation Techniques (Cross-Validations), Over-fitting and under-fitting, Data Normalization, Hypothesis Evaluation, Feature Reduction/Dimensionality reduction, Linear and Logistic regression Discriminative Methods: K-nearest neighbour, Linear Discriminant Functions, Decision Tree, Random Forest algorithm, Bagging and Boosting Feature extraction, Feature selection techniques: Filter Method, Wrapper Method, Curse of Dimensionality, Dimensionality Reduction techniques: Introduction to PCA, LDA. Foundations for ML: ML Techniques overview, Validation Techniques (Cross-Validations), Over-fitting and under-fitting, Data Normalization, Hypothesis Evaluation, Feature Reduction/Dimensionality reduction, Linear and Logistic regression"
+    },
+    {
+      "unit_number": 2,
+      "title": "\uf0b7 Power converter control",
+      "hours": null,
+      "topics": [
+        "Battery management system, M",
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025",
+        "Vehicle efficiency improvement",
+        "Predictive Maintenance of electric vehicle",
+        "Charging Infrastructure"
+      ],
+      "raw_text": "\uf0b7 Battery management system, M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025 \uf0b7 Vehicle efficiency improvement, \uf0b7 Predictive Maintenance of electric vehicle, \uf0b7 Charging Infrastructure,"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250711,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "Electric Vehicle Tech",
+  "dept_slug": "evt"
+}

@@ -1,0 +1,25 @@
+{
+  "course_slug": "data-analysis-and-visualization-lab",
+  "course_code": "CDP6003",
+  "course_name": "Data Analysis and Visualization Lab",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Experiments based on Data Visualization and Analytics Theory Syllabus ",
+      "hours": null,
+      "topics": [
+        "Experiments based on Data Visualization and Analytics Theory Syllabus preferably using R",
+        "Python"
+      ],
+      "raw_text": "Experiments based on Data Visualization and Analytics Theory Syllabus preferably using R, Python."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

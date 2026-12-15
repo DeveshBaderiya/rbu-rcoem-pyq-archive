@@ -1,0 +1,94 @@
+{
+  "course_slug": "ai-tools-for-data-science",
+  "course_code": "CDTM6100",
+  "course_name": "AI Tools for Data Science",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Data Science Fundamentals, Languages of Data Science, Introduction to",
+      "hours": null,
+      "topics": [
+        "Python",
+        "Introduction to R Language",
+        "Categories of Data Science Tools",
+        "Open source Tools for Data Science (GitHub, Jupyter Notebooks, and RStudio IDE.)",
+        "Commercial Tools for Data Science",
+        "Cloud Based Tools for Data Science",
+        "Libraries for Data Science",
+        "Application Programming Interfaces (API)",
+        "Data Sets - Powering Data Science",
+        "Sharing Enterprise Data - Data Asset eXchange",
+        "Machine Learning Models",
+        "The Model Asset Exchange"
+      ],
+      "raw_text": "Python, Introduction to R Language, Categories of Data Science Tools, Open source Tools for Data Science (GitHub, Jupyter Notebooks, and RStudio IDE.), Commercial Tools for Data Science, Cloud Based Tools for Data Science, Libraries for Data Science, Application Programming Interfaces (API), Data Sets - Powering Data Science, Sharing Enterprise Data - Data Asset eXchange, Machine Learning Models, The Model Asset Exchange"
+    },
+    {
+      "unit_number": 2,
+      "title": "Getting started with raw data, basic data structures in Python \u2013 lists, dictionary",
+      "hours": null,
+      "topics": [
+        "tuples",
+        "set",
+        "the worlds of arrays with Numpy",
+        "creating an array",
+        "mathematical operation",
+        "indexing and slicing",
+        "the data structure of pandas series data frame",
+        "Data structures in R : vectors",
+        "lists",
+        "data frames",
+        "matrices",
+        "arrays",
+        "factors"
+      ],
+      "raw_text": "tuples, set, the worlds of arrays with Numpy, creating an array, mathematical operation, indexing and slicing, the data structure of pandas series data frame, Data structures in R : vectors, lists, data frames, matrices, arrays, factors."
+    },
+    {
+      "unit_number": 3,
+      "title": "Overview of Git, branching and merging, Git Workflow, Contributing to",
+      "hours": null,
+      "topics": [
+        "repositories via pull request"
+      ],
+      "raw_text": "repositories via pull request."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to IBM Watson, Creating an Account on IBM Watson Studio",
+      "hours": null,
+      "topics": [
+        "Jupyter Notebook in Watson Studio",
+        "Linking GitHub to Watson Studio",
+        "Other IBM Tools for Data Science"
+      ],
+      "raw_text": "Jupyter Notebook in Watson Studio, Linking GitHub to Watson Studio, Other IBM Tools for Data Science"
+    },
+    {
+      "unit_number": 5,
+      "title": "IBM Watson Knowledge Catalog, Data Refinery, SPSS Modeler Flows in",
+      "hours": null,
+      "topics": [
+        "Watson Studio, IBM SPSS Modeler, SPSS Statistics, Model Deployment with Watson"
+      ],
+      "raw_text": "Watson Studio, IBM SPSS Modeler, SPSS Statistics, Model Deployment with Watson"
+    },
+    {
+      "unit_number": 6,
+      "title": "Machine Learning, Auto AI in Watson Studio, IBM Watson OpenScale, R",
+      "hours": null,
+      "topics": [
+        "Markdown, Scientific Thinking, Experimental Design, Introduction to Big Data"
+      ],
+      "raw_text": "Markdown, Scientific Thinking, Experimental Design, Introduction to Big Data"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

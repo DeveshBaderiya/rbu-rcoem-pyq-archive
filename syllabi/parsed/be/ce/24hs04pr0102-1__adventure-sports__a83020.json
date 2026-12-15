@@ -1,0 +1,42 @@
+{
+  "course_slug": "adventure-sports",
+  "course_code": "24HS04PR0102-1",
+  "course_name": "Adventure Sports",
+  "source_file": "RBU-Civil-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Tentpitching,knotpracticesessionandTentallotment",
+      "hours": null,
+      "topics": [
+        "Tentpitching,knotpracticesessionandTentallotment"
+      ],
+      "raw_text": "\uf0b7 Tentpitching,knotpracticesessionandTentallotment \uf0b7"
+    },
+    {
+      "unit_number": 2,
+      "title": "ActivitieslikeJumaringandClimbing",
+      "hours": null,
+      "topics": [
+        "IndividualchallengelikeBurmabridge,ladderbridge,multivine"
+      ],
+      "raw_text": "\uf0b7 IndividualchallengelikeBurmabridge,ladderbridge,multivine \uf0b7"
+    },
+    {
+      "unit_number": 3,
+      "title": "GroupTasklikeimproviseraftmakingandKayaking",
+      "hours": null,
+      "topics": [
+        "activitieslikeArcheryrifleshooting,cycleride PatternofClasses: 2Daysand1NightCamp"
+      ],
+      "raw_text": "\uf0b7 activitieslikeArcheryrifleshooting,cycleride PatternofClasses: 2Daysand1NightCamp"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

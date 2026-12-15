@@ -1,0 +1,28 @@
+{
+  "course_slug": "parallel-computing-lab",
+  "course_code": "CSP423-4",
+  "course_name": "Parallel Computing Lab",
+  "source_file": "RCOEM-Non-NEP-2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practicals based on topics covered in the theory syllabus",
+      "hours": null,
+      "topics": [
+        "Practicals based on topics covered in the theory syllabus",
+        "including implementation and performance evaluation of parallel and distributed algorithms using OpenMP",
+        "MPI",
+        "CUDA",
+        "and Spark"
+      ],
+      "raw_text": "Practicals based on topics covered in the theory syllabus, including implementation and performance evaluation of parallel and distributed algorithms using OpenMP, MPI, CUDA, and Spark."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,25 @@
+{
+  "course_slug": "data-analytics-and-visualization-lab",
+  "course_code": "24CS03PR0504",
+  "course_name": "Data Analytics & Visualization Lab",
+  "source_file": "RBU-CSE-AIML-2024-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Experiments based on Data Visualization and Analytics Theory Syllabus ",
+      "hours": null,
+      "topics": [
+        "Experiments based on Data Visualization and Analytics Theory Syllabus preferably using R",
+        "Python"
+      ],
+      "raw_text": "Experiments based on Data Visualization and Analytics Theory Syllabus preferably using R, Python."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260507,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

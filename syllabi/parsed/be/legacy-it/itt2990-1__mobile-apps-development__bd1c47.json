@@ -1,0 +1,100 @@
+{
+  "course_slug": "mobile-apps-development",
+  "course_code": "ITT2990-1",
+  "course_name": "Mobile Apps Development",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Getting Started with Mobility: Mobility landscape, Mobile platforms, Mobile apps",
+      "hours": null,
+      "topics": [
+        "development",
+        "Overview of Android platform",
+        "setting up the mobile app development environment along with an emulator",
+        "a case study on Mobile app development"
+      ],
+      "raw_text": "development, Overview of Android platform, setting up the mobile app development environment along with an emulator, a case study on Mobile app development"
+    },
+    {
+      "unit_number": 2,
+      "title": "Building blocks of mobile apps: App user interface designing \u2013mobile UI resources",
+      "hours": null,
+      "topics": [
+        "(Layout, UI elements, Draw-able, Menu)",
+        "Activity-state and life cycle",
+        "interaction amongst activities",
+        "App functionality beyond user interface \u2013 Threads",
+        "Async task",
+        "Services \u2013 States and life cycle",
+        "Notification",
+        "Broadcast receivers",
+        "Telephony and SMS APIs"
+      ],
+      "raw_text": "(Layout, UI elements, Draw-able, Menu), Activity-state and life cycle, interaction amongst activities. App functionality beyond user interface \u2013 Threads, Async task, Services \u2013 States and life cycle, Notification, Broadcast receivers, Telephony and SMS APIs"
+    },
+    {
+      "unit_number": 3,
+      "title": "Working with View Groups, Building data with the AdapterView Class, Designing",
+      "hours": null,
+      "topics": [
+        "AutoText CompleteView",
+        "Implementing Screen Orientation",
+        "Designing the views programmatically",
+        "Handling UI events",
+        "Creating Menus"
+      ],
+      "raw_text": "AutoText CompleteView, Implementing Screen Orientation, Designing the views programmatically, Handling UI events, Creating Menus"
+    },
+    {
+      "unit_number": 4,
+      "title": "Intents: Explicit Intents, Implicit intents, Fragments, Webview, ListView, Spinner, Alert",
+      "hours": null,
+      "topics": [
+        "Dialog, Rating Bar, Seek Bar, Progress Bar"
+      ],
+      "raw_text": "Dialog, Rating Bar, Seek Bar, Progress Bar"
+    },
+    {
+      "unit_number": 5,
+      "title": "Sprucing up mobile apps: Graphics and animation \u2013 custom views, canvas, animation",
+      "hours": null,
+      "topics": [
+        "APIs",
+        "multimedia \u2013 audio/video playback and record",
+        "location awareness and native hardware access (sensors such as accelerometer and gyroscope)",
+        "Native data handling: On device file I/O",
+        "shared preferences",
+        "Mobile databases such as SQLite",
+        "and enterprise data access (via Internet /Internet)"
+      ],
+      "raw_text": "APIs, multimedia \u2013 audio/video playback and record, location awareness and native hardware access (sensors such as accelerometer and gyroscope), Native data handling: On device file I/O, shared preferences, Mobile databases such as SQLite, and enterprise data access (via Internet /Internet)"
+    },
+    {
+      "unit_number": 6,
+      "title": "Testing of Mobile App: Different levels of testing, different types of testing, Static",
+      "hours": null,
+      "topics": [
+        "Testing types",
+        "Dynamic Testing types",
+        "Debugging mobile apps",
+        "Test automation of mobile apps",
+        "Taking apps to market",
+        "Versioning",
+        "signing",
+        "and packaging mobile apps",
+        "distributing apps on mobile market place",
+        "Localization",
+        "Prework for publishing app"
+      ],
+      "raw_text": "Testing types, Dynamic Testing types, Debugging mobile apps, Test automation of mobile apps, Taking apps to market, Versioning, signing, and packaging mobile apps, distributing apps on mobile market place, Localization, Prework for publishing app"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

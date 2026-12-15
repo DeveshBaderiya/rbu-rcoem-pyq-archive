@@ -1,0 +1,110 @@
+{
+  "course_slug": "digital-technologies-for-civil-engineerings",
+  "course_code": "CET7004-5",
+  "course_name": "Digital Technologies for Civil Engineerings",
+  "source_file": "RCOEM-B.Tech-NEP-4-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Digital Transformation in Civil Engineering",
+      "hours": 6,
+      "topics": [
+        "Evolution from CAD to BIM and Digital Engineering",
+        "Industry 4.0 in construction",
+        "Digital lifecycle of infrastructure projects",
+        "Overview of digital platforms and workflows",
+        "Case studies of digital construction projects"
+      ],
+      "raw_text": "\u25cf Evolution from CAD to BIM and Digital Engineering \u25cf Industry 4.0 in construction \u25cf Digital lifecycle of infrastructure projects \u25cf Overview of digital platforms and workflows \u25cf Case studies of digital construction projects"
+    },
+    {
+      "unit_number": 2,
+      "title": "Building Information Modelling (BIM) \u2013 Advanced Concepts",
+      "hours": 10,
+      "topics": [
+        "BIM levels and maturity (Level 0\u20133)",
+        "3D, 4D (time), 5D (cost), and 6D (sustainability) BIM",
+        "Model coordination and clash detection",
+        "Interoperability and data exchange (IFC format)",
+        "Common Data Environment (CDE)",
+        "BIM execution planning"
+      ],
+      "raw_text": "\u25cf BIM levels and maturity (Level 0\u20133) \u25cf 3D, 4D (time), 5D (cost), and 6D (sustainability) BIM \u25cf Model coordination and clash detection \u25cf Interoperability and data exchange (IFC format) \u25cf Common Data Environment (CDE) \u25cf BIM execution planning"
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Analytics and Computational Tools",
+      "hours": 8,
+      "topics": [
+        "Role of data in civil engineering",
+        "Data collection, cleaning, and visualization",
+        "Introduction to tools like Excel, Python basics",
+        "Predictive analysis for construction and infrastructure",
+        "Use of dashboards for decision-making"
+      ],
+      "raw_text": "\u25cf Role of data in civil engineering \u25cf Data collection, cleaning, and visualization \u25cf Introduction to tools like Excel, Python basics \u25cf Predictive analysis for construction and infrastructure \u25cf Use of dashboards for decision-making"
+    },
+    {
+      "unit_number": 4,
+      "title": "Automation and Parametric Design",
+      "hours": 8,
+      "topics": [
+        "Concepts of automation in civil engineering",
+        "Visual programming tools (e.g., Dynamo for Revit)",
+        "Parametric modelling concepts",
+        "Workflow automation in drafting and modelling",
+        "Introduction to APIs and scripting basics"
+      ],
+      "raw_text": "\u25cf Concepts of automation in civil engineering \u25cf Visual programming tools (e.g., Dynamo for Revit) \u25cf Parametric modelling concepts \u25cf Workflow automation in drafting and modelling \u25cf Introduction to APIs and scripting basics"
+    },
+    {
+      "unit_number": 5,
+      "title": "Emerging Digital Technologies",
+      "hours": 8,
+      "topics": [
+        "Artificial Intelligence (AI) in civil engineering",
+        "Internet of Things (IoT) for smart infrastructure",
+        "Digital Twin concept and applications",
+        "Use of drones (UAV) in surveying and monitoring",
+        "3D printing in construction"
+      ],
+      "raw_text": "\u25cf Artificial Intelligence (AI) in civil engineering \u25cf Internet of Things (IoT) for smart infrastructure \u25cf Digital Twin concept and applications \u25cf Use of drones (UAV) in surveying and monitoring \u25cf 3D printing in construction"
+    },
+    {
+      "unit_number": 6,
+      "title": "Project Management and Digital Collaboration",
+      "hours": 6,
+      "topics": [
+        "Digital project management tools",
+        "Scheduling integration (4D BIM)",
+        "Cost estimation integration (5D BIM)",
+        "Cloud-based collaboration platforms",
+        "Version control and document management"
+      ],
+      "raw_text": "\u25cf Digital project management tools \u25cf Scheduling integration (4D BIM) \u25cf Cost estimation integration (5D BIM) \u25cf Cloud-based collaboration platforms \u25cf Version control and document management"
+    },
+    {
+      "unit_number": 7,
+      "title": "Smart Cities and Sustainable Infrastructure",
+      "hours": 4,
+      "topics": [
+        "Role of digital technologies in smart cities",
+        "Sustainable infrastructure planning",
+        "Case studies (Indian and global context) Practical / Laboratory Component (2 Hours/Week) 1",
+        "Advanced modelling using Revit (multi-disciplinary model) 2",
+        "Clash detection using BIM tools (e.g., Navisworks) 3",
+        "Basic scripting using Dynamo 4",
+        "Data analysis using Excel/Python 5. 4D simulation (linking schedule with model) 6",
+        "Mini-project: Digital workflow for a small civil project"
+      ],
+      "raw_text": "\u25cf Role of digital technologies in smart cities \u25cf Sustainable infrastructure planning \u25cf Case studies (Indian and global context) Practical / Laboratory Component (2 Hours/Week) 1. Advanced modelling using Revit (multi-disciplinary model) 2. Clash detection using BIM tools (e.g., Navisworks) 3. Basic scripting using Dynamo 4. Data analysis using Excel/Python 5. 4D simulation (linking schedule with model) 6. Mini-project: Digital workflow for a small civil project"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

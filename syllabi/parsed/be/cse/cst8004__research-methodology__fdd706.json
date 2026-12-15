@@ -1,0 +1,101 @@
+{
+  "course_slug": "research-methodology",
+  "course_code": "CST8004",
+  "course_name": "Research Methodology",
+  "source_file": "B.-Tech-CSE-NEP-2023-24-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Research",
+      "hours": null,
+      "topics": [
+        "Meaning",
+        "objectives",
+        "and motivation for research",
+        "Types of research: basic",
+        "applied",
+        "descriptive",
+        "analytical",
+        "quantitative",
+        "qualitative",
+        "Research process and its stages",
+        "Criteria of good research",
+        "Defining and formulating a research problem",
+        "Literature survey and identification of research gaps"
+      ],
+      "raw_text": "Meaning, objectives, and motivation for research, Types of research: basic, applied, descriptive, analytical, quantitative, qualitative, Research process and its stages, Criteria of good research, Defining and formulating a research problem, Literature survey and identification of research gaps."
+    },
+    {
+      "unit_number": 2,
+      "title": "Research Design",
+      "hours": null,
+      "topics": [
+        "Meaning and need for research design",
+        "Features of a good research design",
+        "Types of research design: exploratory",
+        "descriptive",
+        "experimental",
+        "Sampling design and techniques: probability and non- probability sampling",
+        "Sample size determination",
+        "Measurement and scaling techniques"
+      ],
+      "raw_text": "Meaning and need for research design, Features of a good research design, Types of research design: exploratory, descriptive, experimental, Sampling design and techniques: probability and non- probability sampling, Sample size determination, Measurement and scaling techniques."
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Collection Methods",
+      "hours": null,
+      "topics": [
+        "Primary and secondary data sources",
+        "Methods of data collection: questionnaire",
+        "interview",
+        "observation",
+        "case study",
+        "Design of questionnaire and schedules",
+        "Validity and reliability of measurement instruments",
+        "Pilot study and pre-testing"
+      ],
+      "raw_text": "Primary and secondary data sources, Methods of data collection: questionnaire, interview, observation, case study, Design of questionnaire and schedules, Validity and reliability of measurement instruments, Pilot study and pre-testing."
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Analysis and Interpretation",
+      "hours": null,
+      "topics": [
+        "Processing and analysis of data",
+        "Hypothesis formulation and testing",
+        "Statistical techniques: t-test",
+        "Chi- square test",
+        "ANOVA",
+        "correlation and regression",
+        "Use of statistical software tools for data analysis",
+        "Interpretation of results and drawing conclusions"
+      ],
+      "raw_text": "Processing and analysis of data, Hypothesis formulation and testing, Statistical techniques: t-test, Chi- square test, ANOVA, correlation and regression, Use of statistical software tools for data analysis, Interpretation of results and drawing conclusions."
+    },
+    {
+      "unit_number": 5,
+      "title": "Report Writing, Ethics, and IPR",
+      "hours": null,
+      "topics": [
+        "Technical writing and structure of a research report/thesis",
+        "Citation and referencing styles: IEEE",
+        "APA",
+        "Layout and presentation of a research paper",
+        "Plagiarism and research ethics",
+        "Intellectual Property Rights (IPR): patents",
+        "copyrights",
+        "trademarks",
+        "Patent filing process and IPR in research and innovation"
+      ],
+      "raw_text": "Technical writing and structure of a research report/thesis, Citation and referencing styles: IEEE, APA, Layout and presentation of a research paper, Plagiarism and research ethics, Intellectual Property Rights (IPR): patents, copyrights, trademarks, Patent filing process and IPR in research and innovation."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

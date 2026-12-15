@@ -1,0 +1,37 @@
+{
+  "course_slug": "adventure-sports",
+  "course_code": "25HS02PR0102-19",
+  "course_name": "Adventure Sports",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-B.Tech-Electrical-Engineering-Specialization-AI-and-Applications-2025-26-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Tent pitching",
+      "hours": null,
+      "topics": [
+        "Tent pitching",
+        "knot practice session and Tent allotment Activities like Jumarring and Climbing Individual challenge like Burma bridge",
+        "ladder bridge",
+        "multi vine"
+      ],
+      "raw_text": "Tent pitching, knot practice session and Tent allotment Activities like Jumarring and Climbing Individual challenge like Burma bridge, ladder bridge, multi vine"
+    },
+    {
+      "unit_number": 2,
+      "title": "Group Task like improvise raft making and Kayaking",
+      "hours": null,
+      "topics": [
+        "Activities like Archery rifle shooting, cycle ride Pattern of Classes: 30 Hrs",
+        "Camp (2 Days and 1 Night)"
+      ],
+      "raw_text": "Activities like Archery rifle shooting, cycle ride Pattern of Classes: 30 Hrs. Camp (2 Days and 1 Night)"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260724,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

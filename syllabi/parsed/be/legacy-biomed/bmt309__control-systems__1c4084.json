@@ -1,0 +1,94 @@
+{
+  "course_slug": "control-systems",
+  "course_code": "BMT309",
+  "course_name": "Control Systems",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction Control Systems: Open and Closed loop Systems",
+      "hours": 8,
+      "topics": [
+        "Introduction Control Systems: Open and Closed loop Systems",
+        "Modeling and Block Diagrams",
+        "Block diagram and signal flow graph representation of systems",
+        "reduction of block diagram and signal flow graph",
+        "Introduction to Physiological control systems- Illustration",
+        "Linear models of physiological systems",
+        "Difference Between engineering and physiological control system"
+      ],
+      "raw_text": "Introduction Control Systems: Open and Closed loop Systems, Modeling and Block Diagrams, Block diagram and signal flow graph representation of systems, reduction of block diagram and signal flow graph, Introduction to Physiological control systems- Illustration, Linear models of physiological systems, Difference Between engineering and physiological control system."
+    },
+    {
+      "unit_number": 2,
+      "title": "TimeResponse:Analysis Step and impulse responses of first order and se",
+      "hours": 9,
+      "topics": [
+        "TimeResponse:Analysis Step and impulse responses of first order and second order systems",
+        "time domain specifications of first and second order systems",
+        "steady state error constants",
+        "Definition of stability",
+        "Routh- Hurwitz criteria of stability",
+        "root locus technique",
+        "construction of root locus and study of stability.Analytical design for PD",
+        "PI,PID control systems"
+      ],
+      "raw_text": "TimeResponse:Analysis Step and impulse responses of first order and second order systems, time domain specifications of first and second order systems, steady state error constants, Definition of stability, Routh- Hurwitz criteria of stability, root locus technique, construction of root locus and study of stability.Analytical design for PD, PI,PID control systems."
+    },
+    {
+      "unit_number": 3,
+      "title": "Frequency ResponseAnalysis: Frequency domain specifications - Polar pl",
+      "hours": 7,
+      "topics": [
+        "Frequency ResponseAnalysis: Frequency domain specifications - Polar plots",
+        "Bode plots",
+        "Nyquist plot",
+        "Nyquist stability criterion",
+        "closed loop stability",
+        "Constant M and N circles",
+        "Nichol\u2018s chart"
+      ],
+      "raw_text": "Frequency ResponseAnalysis: Frequency domain specifications - Polar plots, Bode plots, Nyquist plot, Nyquist stability criterion, closed loop stability, Constant M and N circles, Nichol\u2018s chart."
+    },
+    {
+      "unit_number": 4,
+      "title": "State variable Analysis- Concepts of state",
+      "hours": 7,
+      "topics": [
+        "State variable Analysis- Concepts of state",
+        "state variable",
+        "state model",
+        "state models for linear continuous time functions",
+        "diagonalization of transfer function",
+        "solution of state equations",
+        "concept of controllability & observability",
+        "Introduction to Optimal control system"
+      ],
+      "raw_text": "State variable Analysis- Concepts of state, state variable, state model, state models for linear continuous time functions, diagonalization of transfer function, solution of state equations, concept of controllability & observability, Introduction to Optimal control system."
+    },
+    {
+      "unit_number": 5,
+      "title": "Biological System Models: Distributed parameter versus lumped paramete",
+      "hours": 9,
+      "topics": [
+        "Biological System Models: Distributed parameter versus lumped parameter models",
+        "Model development of Cardiovascular system- Heart model-circulatory model",
+        "Pulmonary mechanics- Lung tissue visco-elastance",
+        "chest wall- airways",
+        "Interaction of Pulmonary and Cardiovascular models",
+        "Simple models of muscle stretch reflex action",
+        "Study of steady state analysis of muscle stretch reflex action",
+        "Study of transient response analysis of neuromuscular reflex model action",
+        "Study of frequency response of circulatory control model"
+      ],
+      "raw_text": "Biological System Models: Distributed parameter versus lumped parameter models, Model development of Cardiovascular system- Heart model-circulatory model, Pulmonary mechanics- Lung tissue visco-elastance- | chest wall- airways, Interaction of Pulmonary and Cardiovascular models, Simple models of muscle stretch reflex action, Study of steady state analysis of muscle stretch reflex action, Study of transient response analysis of neuromuscular reflex model action, Study of frequency response of circulatory control model"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

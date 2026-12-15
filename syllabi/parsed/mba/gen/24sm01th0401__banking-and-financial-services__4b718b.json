@@ -1,0 +1,81 @@
+{
+  "course_slug": "banking-and-financial-services",
+  "course_code": "24SM01TH0401",
+  "course_name": "Banking and Financial Services",
+  "source_file": "8-MBA_-track1_Banking-Financial-Services-and-Insurance-BFSI.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Meaning and Definition of Banking",
+      "hours": null,
+      "topics": [
+        "Evolution and History of Banking in India",
+        "The Role of Banks in the Financial System",
+        "Financial Intermediation by the Banks",
+        "The Indian Banking Structure-Types of Banks in India",
+        "Concepts of Banking-Unit Banking, Branch Banking, Narrow Banking, Universal Banking",
+        "Channels of Banking- Branch Banking-Online Banking",
+        "Mobile Banking",
+        "Digital Wallets",
+        "Neo-banks",
+        "Green banking",
+        "Emerging Technologies in Banking \u2013 AI, Blockchain, IoT in Banking, Embedded Finance"
+      ],
+      "raw_text": "Evolution and History of Banking in India; The Role of Banks in the Financial System; Financial Intermediation by the Banks; The Indian Banking Structure-Types of Banks in India; Concepts of Banking-Unit Banking, Branch Banking, Narrow Banking, Universal Banking; Channels of Banking- Branch Banking-Online Banking, Mobile Banking, Digital Wallets, Neo-banks, Green banking. Emerging Technologies in Banking \u2013 AI, Blockchain, IoT in Banking, Embedded Finance"
+    },
+    {
+      "unit_number": 2,
+      "title": "The Regulatory Structure of Banking",
+      "hours": null,
+      "topics": [
+        "The Banking Regulation Act 1949 and amendments",
+        "The Central Bank- Functions of a central Bank",
+        "The Reserve Bank of India Functions and powers of RBI",
+        "RBI-the Monetary Policy and Reserve Ratio Requirements",
+        "RBI Guidelines for Digital Banking and FinTech"
+      ],
+      "raw_text": "The Banking Regulation Act 1949 and amendments, The Central Bank- Functions of a central Bank; The Reserve Bank of India Functions and powers of RBI; RBI-the Monetary Policy and Reserve Ratio Requirements. RBI Guidelines for Digital Banking and FinTech."
+    },
+    {
+      "unit_number": 3,
+      "title": "Lending of Loans and Advances",
+      "hours": null,
+      "topics": [
+        "Concept of Credit \u2013 Credit Policy \u2013 Credit Monitoring \u2013 Production Vs Consumption credit - Credit Instruments/ Products \u2013 Credit Facilities \u2013 Fund and Non Fund \u2013 Priority Sector lending \u2013 Sectoral financing \u2013 Retail",
+        "Consumer",
+        "Agriculture",
+        "SMEs",
+        "SHGs",
+        "SSI",
+        "Tiny - Consortium Financing \u2013 Credit rating and CIBIL Procedures",
+        "RBI's Guidelines to Banks for advances and NPAs"
+      ],
+      "raw_text": "Concept of Credit \u2013 Credit Policy \u2013 Credit Monitoring \u2013 Production Vs Consumption credit - Credit Instruments/ Products \u2013 Credit Facilities \u2013 Fund and Non Fund \u2013 Priority Sector lending \u2013 Sectoral financing \u2013 Retail, Consumer, Agriculture, SMEs, SHGs, SSI, Tiny - Consortium Financing \u2013 Credit rating and CIBIL Procedures. RBI's Guidelines to Banks for advances and NPAs"
+    },
+    {
+      "unit_number": 4,
+      "title": "Payment , Settlement and Remittance Systems",
+      "hours": null,
+      "topics": [
+        "Payment Systems Interbank Payment Systems \u2013 INFINET and NPCINet - Interface with Payment system Network\u2013 SWIFT- Structured Financial Messaging system (SFMS) - NEFT \u2013 RTGS",
+        "National Payments Corporation of India (NPCI) \u2013 Functions & Products \u2013 NFS - UPI \u2013 BHIM \u2013 NACH \u2013 IMPS - 99# \u2013 NETC \u2013 AEPS \u2013 BBPS \u2013 Bharat QR Code - Card technologies (RuPay)",
+        "e-RUPI",
+        "CTS",
+        "and Settlement Process",
+        "Unit \u2013 V Financial Products and Services Overview of Financial Services Sector in India",
+        "Major Financial Institutions and Regulators",
+        "Key Financial Products",
+        "Technology and Innovation in Financial Services",
+        "Current Trends and Challenges"
+      ],
+      "raw_text": "Payment Systems Interbank Payment Systems \u2013 INFINET and NPCINet - Interface with Payment system Network\u2013 SWIFT- Structured Financial Messaging system (SFMS) - NEFT \u2013 RTGS; National Payments Corporation of India (NPCI) \u2013 Functions & Products \u2013 NFS - UPI \u2013 BHIM \u2013 NACH \u2013 IMPS - 99# \u2013 NETC \u2013 AEPS \u2013 BBPS \u2013 Bharat QR Code - Card technologies (RuPay), e-RUPI, CTS, and Settlement Process. Unit \u2013 V Financial Products and Services Overview of Financial Services Sector in India, Major Financial Institutions and Regulators, Key Financial Products, Technology and Innovation in Financial Services, Current Trends and Challenges"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250707,
+  "is_latest": false,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

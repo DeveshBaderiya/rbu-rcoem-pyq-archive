@@ -1,0 +1,76 @@
+{
+  "course_slug": "linear-algebra",
+  "course_code": "MAT4001",
+  "course_name": "Linear Algebra",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Row echelon form",
+      "hours": 6,
+      "topics": [
+        "Row echelon form",
+        "Reduced row echelon form of Matrix",
+        "rank of matrix",
+        "system of Linear Equations"
+      ],
+      "raw_text": "Row echelon form, Reduced row echelon form of Matrix, rank of matrix, system of Linear Equations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Vector space",
+      "hours": 8,
+      "topics": [
+        "Vector space",
+        "subspace",
+        "properties of subspaces",
+        "spanning set",
+        "Linearly independent and dependent vectors",
+        "Basis and dimensions of vector space"
+      ],
+      "raw_text": "Vector space, subspace, properties of subspaces, spanning set, Linearly independent and dependent vectors, Basis and dimensions of vector space."
+    },
+    {
+      "unit_number": 3,
+      "title": "Linear Transformation",
+      "hours": 6,
+      "topics": [
+        "Linear Transformation",
+        "range space and null space of Linear Transformation",
+        "Rank-Nullity Theorem",
+        "matrix representation of linear transformation"
+      ],
+      "raw_text": "Linear Transformation, range space and null space of Linear Transformation, Rank-Nullity Theorem, matrix representation of linear transformation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Inner Product Spaces, Norm",
+      "hours": 8,
+      "topics": [
+        "Inner Product Spaces, Norm",
+        "Orthonormal Sets",
+        "Gram Schmidt orthogonalisation process",
+        "projections",
+        "positive definite matrices",
+        "QR decomposition"
+      ],
+      "raw_text": "Inner Product Spaces, Norm; Orthonormal Sets, Gram Schmidt orthogonalisation process, projections, positive definite matrices, QR decomposition."
+    },
+    {
+      "unit_number": 5,
+      "title": "Eigen values and eigenvectors, diagonalization, spectral theorem of Matrix",
+      "hours": 8,
+      "topics": [
+        "Singular value decomposition, Least square method and introduction to PCA"
+      ],
+      "raw_text": "Singular value decomposition, Least square method and introduction to PCA."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

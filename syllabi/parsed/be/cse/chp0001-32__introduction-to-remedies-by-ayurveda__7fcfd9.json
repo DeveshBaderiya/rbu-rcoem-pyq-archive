@@ -1,0 +1,40 @@
+{
+  "course_slug": "introduction-to-remedies-by-ayurveda",
+  "course_code": "CHP0001-32",
+  "course_name": "Introduction to Remedies by Ayurveda",
+  "source_file": "RBU-CSE-CS-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Ayurveda",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Different types of Ayurvedic formulations: Churn, Bhasma, Vati, Tailum Module",
+      "hours": null,
+      "topics": [
+        "3- Introduction to Methods of preparation"
+      ],
+      "raw_text": "3- Introduction to Methods of preparation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Characterization, applications Practicals",
+      "hours": null,
+      "topics": [
+        "based on above syllabus 1) Preparations of some medicinal oils like Bramhi tel, Bramhi Awala, Vatnashak Tel, Bhurngraj Tel etc. 2) Preparation of Churn, like Trifala Churn, Hingastak Churn, Trikut Churn etc. 3) Preparation of some Bhasmas and vati"
+      ],
+      "raw_text": "based on above syllabus 1) Preparations of some medicinal oils like Bramhi tel, Bramhi Awala, Vatnashak Tel, Bhurngraj Tel etc. 2) Preparation of Churn, like Trifala Churn, Hingastak Churn, Trikut Churn etc. 3) Preparation of some Bhasmas and vati"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

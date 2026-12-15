@@ -1,0 +1,29 @@
+{
+  "course_slug": "adventure-sports",
+  "course_code": "26HS02PR0102-19",
+  "course_name": "Adventure Sports",
+  "source_file": "ECS-Scheme-and-Syllabus_RBU_2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Pattern of Classes",
+      "hours": null,
+      "topics": [
+        "Tent pitching, knot practice session and Tent allotment",
+        "Activities like Jumarring and Climbing",
+        "Individual challenge like Burma bridge, ladder bridge, multi vine",
+        "Group Task like improvise raft making and Kayaking",
+        "Activities like Archery rifle shooting, cycle ride Pattern of Classes: 30 Hrs",
+        "Camp (2 Days and 1 Night)"
+      ],
+      "raw_text": "\u25cf Tent pitching, knot practice session and Tent allotment \u25cf Activities like Jumarring and Climbing \u25cf Individual challenge like Burma bridge, ladder bridge, multi vine \u25cf Group Task like improvise raft making and Kayaking \u25cf Activities like Archery rifle shooting, cycle ride Pattern of Classes: 30 Hrs. Camp (2 Days and 1 Night)"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

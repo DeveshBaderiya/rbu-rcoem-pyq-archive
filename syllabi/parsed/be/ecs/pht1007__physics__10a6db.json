@@ -1,0 +1,30 @@
+{
+  "course_slug": "physics",
+  "course_code": "PHT1007",
+  "course_name": "Physics",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 6,
+      "title": "Optoelectronic Devices",
+      "hours": null,
+      "topics": [
+        "Optical absorption in semiconductors",
+        "Light emitting diodes",
+        "Laser diode",
+        "Stimulated emission and photon amplification",
+        "Einstein Coefficients",
+        "Solar Energy Spectrum",
+        "Solar cells"
+      ],
+      "raw_text": "Optical absorption in semiconductors, Light emitting diodes, Laser diode, Stimulated emission and photon amplification, Einstein Coefficients, Solar Energy Spectrum, Solar cells."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

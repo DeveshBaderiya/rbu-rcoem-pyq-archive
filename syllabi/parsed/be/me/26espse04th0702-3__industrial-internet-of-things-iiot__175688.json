@@ -1,0 +1,101 @@
+{
+  "course_slug": "industrial-internet-of-things-iiot",
+  "course_code": "26ESPSE04TH0702-3",
+  "course_name": "Industrial Internet of Things (IIoT)",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "The Industrial Edge (Hardware & Sensing)",
+      "hours": null,
+      "topics": [
+        "IIoT Fundamentals: Definitions",
+        "evolution from M2M",
+        "and the 4-layer architecture (Perception, Network, Middleware, Application)",
+        "The Physical Layer: Sensors: Theory and application of Temperature",
+        "Pressure",
+        "Vibration",
+        "Flow",
+        "Proximity",
+        "and LVDT",
+        "Actuators: Solenoids",
+        "Servo drives",
+        "VFDs",
+        "and Pneumatic systems",
+        "Signal conditioning (Amplifiers, Filters), ADC/DAC, and Data Acquisition Systems (DAQ)"
+      ],
+      "raw_text": "IIoT Fundamentals: Definitions, evolution from M2M, and the 4-layer architecture (Perception, Network, Middleware, Application). The Physical Layer: Sensors: Theory and application of Temperature, Pressure, Vibration, Flow, Proximity, and LVDT, Actuators: Solenoids, Servo drives, VFDs, and Pneumatic systems. Signal conditioning (Amplifiers, Filters), ADC/DAC, and Data Acquisition Systems (DAQ)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Embedded Intelligence & Local Connectivity",
+      "hours": null,
+      "topics": [
+        "Controller Platforms: Microprocessors vs",
+        "Microcontrollers",
+        "hands-on overview of Arduino, ESP32, and Raspberry Pi",
+        "Edge Programming: GPIO programming with Python (Digital I/O, PWM) on Raspberry Pi",
+        "Wired Bus Protocols: Principles and wiring for UART, SPI, and I2C",
+        "Industrial Networking: Modbus (RTU/TCP): Architecture and frame structure",
+        "OPC-UA: The modern standard for industrial interoperability",
+        "Teaching and Evaluation Scheme Session: 2025-26 122 of 148"
+      ],
+      "raw_text": "Controller Platforms: Microprocessors vs. Microcontrollers; hands-on overview of Arduino, ESP32, and Raspberry Pi. Edge Programming: GPIO programming with Python (Digital I/O, PWM) on Raspberry Pi. Wired Bus Protocols: Principles and wiring for UART, SPI, and I2C. Industrial Networking: Modbus (RTU/TCP): Architecture and frame structure, OPC-UA: The modern standard for industrial interoperability. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 122 of 148"
+    },
+    {
+      "unit_number": 3,
+      "title": "IIoT Communication & Cloud Integration",
+      "hours": null,
+      "topics": [
+        "Wireless Stack: Comparison of Wi-Fi, Zigbee, LoRaWAN, and NB-IoT (Range vs",
+        "Power vs",
+        "Reliability",
+        "Messaging Protocols: MQTT: Deep dive into Broker",
+        "Pub/Sub model",
+        "and QoS levels",
+        "Web Protocols: HTTP/REST for IoT",
+        "Cloud Ecosystems: Integration with AWS IoT Core",
+        "Microsoft Azure IoT Hub",
+        "and ThingSpeak",
+        "Middleware: Hands-on with HiveMQ or Mosquitto brokers"
+      ],
+      "raw_text": "Wireless Stack: Comparison of Wi-Fi, Zigbee, LoRaWAN, and NB-IoT (Range vs. Power vs. Reliability). Messaging Protocols: MQTT: Deep dive into Broker, Pub/Sub model, and QoS levels, Web Protocols: HTTP/REST for IoT. Cloud Ecosystems: Integration with AWS IoT Core, Microsoft Azure IoT Hub, and ThingSpeak, Middleware: Hands-on with HiveMQ or Mosquitto brokers."
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Engineering & Industrial Analytics",
+      "hours": null,
+      "topics": [
+        "Data Management: Time-series databases (InfluxDB)",
+        "Data logging",
+        "and visualization with Grafana",
+        "Preprocessing Pipeline: Using Python (Pandas, NumPy) for cleaning",
+        "normalization",
+        "and feature extraction",
+        "Machine Learning for IIoT: Supervised/Unsupervised: Regression and Classification basics via scikit-learn",
+        "Anomaly Detection: Isolation Forest and One-class SVM for sensor health",
+        "Predictive Maintenance: Random Forest for Remaining Useful Life (RUL) prediction"
+      ],
+      "raw_text": "Data Management: Time-series databases (InfluxDB), Data logging, and visualization with Grafana. Preprocessing Pipeline: Using Python (Pandas, NumPy) for cleaning, normalization, and feature extraction. Machine Learning for IIoT: Supervised/Unsupervised: Regression and Classification basics via scikit-learn, Anomaly Detection: Isolation Forest and One-class SVM for sensor health. Predictive Maintenance: Random Forest for Remaining Useful Life (RUL) prediction."
+    },
+    {
+      "unit_number": 5,
+      "title": "Industry 4.0 Applications & Security",
+      "hours": null,
+      "topics": [
+        "The Digital Twin: Concepts, architecture, and applications in manufacturing",
+        "Smart Factory Operations: Condition monitoring and OEE (Overall Equipment Effectiveness) calculation",
+        "IIoT in Energy Management: Smart metering and demand response",
+        "Capstone Case Study: End-to-end pipeline (Sensor - MQTT - Cloud - ML Model - Alert)"
+      ],
+      "raw_text": "The Digital Twin: Concepts, architecture, and applications in manufacturing. Smart Factory Operations: Condition monitoring and OEE (Overall Equipment Effectiveness) calculation, IIoT in Energy Management: Smart metering and demand response. Capstone Case Study: End-to-end pipeline (Sensor - MQTT - Cloud - ML Model - Alert)."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

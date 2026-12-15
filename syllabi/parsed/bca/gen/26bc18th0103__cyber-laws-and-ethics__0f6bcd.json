@@ -1,0 +1,69 @@
+{
+  "course_slug": "cyber-laws-and-ethics",
+  "course_code": "26BC18TH0103",
+  "course_name": "Cyber Laws & Ethics",
+  "source_file": "BCA-2026-2030.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Ethics in the business world & IT professional malpractices, Introduction to firewalls, IDS",
+      "hours": null,
+      "topics": [
+        "System, Distortion and fabrication of information"
+      ],
+      "raw_text": "System, Distortion and fabrication of information"
+    },
+    {
+      "unit_number": 2,
+      "title": "Ethics of IT Organisation: Contingent Workers, H- IB Workers, Whistle-blowing, Protection for",
+      "hours": null,
+      "topics": [
+        "Whistle-blowers, Handling Whistle- blowing situation, Digital divide"
+      ],
+      "raw_text": "Whistle-blowers, Handling Whistle- blowing situation, Digital divide."
+    },
+    {
+      "unit_number": 3,
+      "title": "Intellectual Property: Copyrights, Patents, Trade Secret Laws, Key Intellectual Property Issues",
+      "hours": null,
+      "topics": [
+        "Plagiarism"
+      ],
+      "raw_text": "Plagiarism,"
+    },
+    {
+      "unit_number": 4,
+      "title": "Privacy: The right of Privacy, Protection, Key Privacy and K- Anonymity issues, Identity Theft",
+      "hours": null,
+      "topics": [
+        "Consumer Profiling"
+      ],
+      "raw_text": "Consumer Profiling."
+    },
+    {
+      "unit_number": 5,
+      "title": "Cyber laws and rights in today's digital age, Emergence of Cyberspace, Cyber Jurisprudence",
+      "hours": null,
+      "topics": [
+        "Cyber Crimes against Individuals",
+        "Institution and State",
+        "Hacking",
+        "Digital Forgery",
+        "Cyber Stalking/Harassment",
+        "Cyber terrorism",
+        "cyber tort",
+        "Cyber Defamation & hate speech",
+        "Cybersquatting",
+        "The Indian information technology act 2000 /2008 IT Act"
+      ],
+      "raw_text": "Cyber Crimes against Individuals, Institution and State, Hacking, Digital Forgery, Cyber Stalking/Harassment, Cyber terrorism, cyber tort, Cyber Defamation & hate speech, Cybersquatting, The Indian information technology act 2000 /2008 IT Act."
+    }
+  ],
+  "scheme_year": 2030,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

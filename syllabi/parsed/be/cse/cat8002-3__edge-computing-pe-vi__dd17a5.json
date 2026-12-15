@@ -1,0 +1,84 @@
+{
+  "course_slug": "edge-computing-pe-vi",
+  "course_code": "CAT8002-3",
+  "course_name": "Edge Computing (PE-VI)",
+  "source_file": "RBU-CSE-AIML-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Edge Computing",
+      "hours": null,
+      "topics": [
+        "Overview of cloud vs edge computing",
+        "need and benefits (low latency, bandwidth efficiency)",
+        "edge\u2013fog\u2013cloud architecture",
+        "5G/MEC integration",
+        "workload partitioning (edge vs cloud)"
+      ],
+      "raw_text": "Overview of cloud vs edge computing; need and benefits (low latency, bandwidth efficiency); edge\u2013fog\u2013cloud architecture; 5G/MEC integration; workload partitioning (edge vs cloud)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Edge Devices and Platforms",
+      "hours": null,
+      "topics": [
+        "Characteristics of edge environments (compute, memory, power, real-time constraints)",
+        "edge accelerators",
+        "sensor data acquisition",
+        "edge OS/RTOS and runtime environments",
+        "containerization (Docker) and basic data flow in edge systems"
+      ],
+      "raw_text": "Characteristics of edge environments (compute, memory, power, real-time constraints); edge accelerators; sensor data acquisition; edge OS/RTOS and runtime environments; containerization (Docker) and basic data flow in edge systems."
+    },
+    {
+      "unit_number": 3,
+      "title": "AI/ML at the Edge",
+      "hours": null,
+      "topics": [
+        "Need for AI at the edge",
+        "machine learning deployment pipeline",
+        "model optimization techniques (quantization, pruning)",
+        "TinyML: Machine Learning on Microcontrollers (ESP32, ARM Cortex-M",
+        "edge AI frameworks (TensorFlow Lite)",
+        "On-device inference",
+        "Applications in vision and sensor- based systems"
+      ],
+      "raw_text": "Need for AI at the edge; machine learning deployment pipeline; model optimization techniques (quantization, pruning); TinyML: Machine Learning on Microcontrollers (ESP32, ARM Cortex-M; edge AI frameworks (TensorFlow Lite); On-device inference; Applications in vision and sensor- based systems."
+    },
+    {
+      "unit_number": 4,
+      "title": "Edge Communication and System Design",
+      "hours": null,
+      "topics": [
+        "Communication models\u2014device-to-edge, edge-to-cloud",
+        "lightweight protocols (MQTT, CoAP, gRPC)",
+        "edge analytics and data filtering",
+        "real-time constraints (latency, throughput)",
+        "system design pipeline",
+        "scalability",
+        "resource constraints (CPU, memory, power) and trade-offs"
+      ],
+      "raw_text": "Communication models\u2014device-to-edge, edge-to-cloud; lightweight protocols (MQTT, CoAP, gRPC)); edge analytics and data filtering; real-time constraints (latency, throughput); system design pipeline; scalability; resource constraints (CPU, memory, power) and trade-offs."
+    },
+    {
+      "unit_number": 5,
+      "title": "Security, Applications and Case Studies",
+      "hours": null,
+      "topics": [
+        "Security challenges in edge computing (privacy, authentication, device security)",
+        "basic security mechanisms",
+        "device management (monitoring, OTA updates)",
+        "Real-world edge AI use cases",
+        "future trends in edge computing"
+      ],
+      "raw_text": "Security challenges in edge computing (privacy, authentication, device security); basic security mechanisms; device management (monitoring, OTA updates); Real-world edge AI use cases; future trends in edge computing."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260729,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

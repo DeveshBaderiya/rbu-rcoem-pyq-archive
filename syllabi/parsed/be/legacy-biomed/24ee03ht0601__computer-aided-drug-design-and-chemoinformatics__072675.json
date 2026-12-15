@@ -1,0 +1,122 @@
+{
+  "course_slug": "computer-aided-drug-design-and-chemoinformatics",
+  "course_code": "24EE03HT0601",
+  "course_name": "Computer Aided Drug design and Chemoinformatics",
+  "source_file": "RBU_Biomedical_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Representation of chemical compounds: 1D",
+      "hours": 7,
+      "topics": [
+        "Representation of chemical compounds: 1D",
+        "SMILES",
+        "InChI",
+        "Fingerprints (Daylight)",
+        "Matrices",
+        "Connection Tables",
+        "mol & sdf files",
+        "Markush structures",
+        "Rotatable bonds and conformers",
+        "Molecular surfaces",
+        "Representation of reactions",
+        "Searching chemical structures- Exact (Canonicalizing SMILES: Morgan, CANGEN)",
+        "Substructure",
+        "Superstructure and Similarity search (Tanimoto, Euclidean and Tversky index)"
+      ],
+      "raw_text": "Representation of chemical compounds: 1D, 2D, 3D, SMILES, InChI, Fingerprints (Daylight), Matrices, Connection Tables, mol & sdf files, Markush structures, Rotatable bonds and conformers, Molecular surfaces, Representation of reactions, Searching chemical structures- Exact (Canonicalizing SMILES: Morgan, CANGEN), Substructure, Superstructure and Similarity search (Tanimoto, Euclidean and Tversky index)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Clustering small molecules: Hierarchical and non-hierarchical methods",
+      "hours": 7,
+      "topics": [
+        "Clustering small molecules: Hierarchical and non-hierarchical methods",
+        "3D pharmacophore-based searching: Common Pharmacophore features",
+        "building hypotheses and searching database",
+        "Chemical Databases: CSD",
+        "Pubchem",
+        "other relevant databases",
+        "Quantitative Structure Activity Relationship (QSAR)",
+        "Structure descriptors: topological and shape indices",
+        "Training and test data set",
+        "Applicability domain",
+        "2D QSAR"
+      ],
+      "raw_text": "Clustering small molecules: Hierarchical and non-hierarchical methods, 3D pharmacophore-based searching: Common Pharmacophore features, building hypotheses and searching database, Chemical Databases: CSD, Pubchem, other relevant databases, Quantitative Structure Activity Relationship (QSAR), Structure descriptors: topological and shape indices, Training and test data set, Applicability domain, 2D QSAR."
+    },
+    {
+      "unit_number": 3,
+      "title": "(Hours)",
+      "hours": null,
+      "topics": [
+        "Combinatorial chemistry and Library Design",
+        "Historical methods: Mix and Split library design and Iterative deconvolution",
+        "Computer based methods",
+        "Diversity analysis",
+        "Lipinski Rules",
+        "Tools for cheminformatics algorithm development"
+      ],
+      "raw_text": "Combinatorial chemistry and Library Design, Historical methods: Mix and Split library design and Iterative deconvolution, Computer based methods, Diversity analysis, Lipinski Rules, Tools for cheminformatics algorithm development."
+    },
+    {
+      "unit_number": 4,
+      "title": "Overview of molecular modeling- Potential energy surfaces",
+      "hours": 6,
+      "topics": [
+        "Overview of molecular modeling- Potential energy surfaces",
+        "Molecular mechanics",
+        "Force fields",
+        "Molecular Docking",
+        "Flexible and Rigid Docking",
+        "Concept of free energy",
+        "Virtual screening"
+      ],
+      "raw_text": "Overview of molecular modeling- Potential energy surfaces, Molecular mechanics, Force fields, Molecular Docking, Flexible and Rigid Docking, Concept of free energy, Virtual screening."
+    },
+    {
+      "unit_number": 5,
+      "title": "History of drug discovery & modern discovery process",
+      "hours": 8,
+      "topics": [
+        "History of drug discovery & modern discovery process",
+        "Drug vs inhibitor (kinds of inhibitors: competitive, uncompetitive etc)",
+        "Inhibition constants: IC50",
+        "LD50",
+        "Target identification and Validation",
+        "Polypharmacology",
+        "Sources of small molecules: High throughput screening and molecular libraries initiative",
+        "natural and synthetic products",
+        "commercial libraries"
+      ],
+      "raw_text": "History of drug discovery & modern discovery process, Drug vs inhibitor (kinds of inhibitors: competitive, uncompetitive etc), Inhibition constants: IC50, Ki, LD50 , Target identification and Validation, Polypharmacology, Sources of small molecules: High throughput screening and molecular libraries initiative, natural and synthetic products, commercial libraries."
+    },
+    {
+      "unit_number": 6,
+      "title": "Ligand based: 3D QSAR \u2013 Alignment & Non-alignment based",
+      "hours": 7,
+      "topics": [
+        "Ligand based: 3D QSAR \u2013 Alignment & Non-alignment based",
+        "Pharmacophore modeling",
+        "Shape based screening",
+        "Bioisosteres",
+        "Structure based: Virtual screening",
+        "Ensemble based screening",
+        "De novo methods",
+        "Pharmacophores",
+        "ADMET & predictions",
+        "Pharmacogenomics: pharmacokinetics",
+        "pharmacodynamics and case studies of variations in drug response",
+        "Success stories of rational design"
+      ],
+      "raw_text": "Ligand based: 3D QSAR \u2013 Alignment & Non-alignment based, Pharmacophore modeling, Shape based screening, Bioisosteres, Structure based: Virtual screening, Ensemble based screening, De novo methods, Pharmacophores, ADMET & predictions, Pharmacogenomics: pharmacokinetics, pharmacodynamics and case studies of variations in drug response, Success stories of rational design"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

@@ -1,0 +1,73 @@
+{
+  "course_slug": "weapon-systems-03-00-02",
+  "course_code": "25ES03TH0507",
+  "course_name": "Weapon Systems 03-00-02",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "CLASSIFICATION OF WEAPON SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Classification of conventional weapon systems: small arms",
+        "artillery",
+        "missiles and precision-guided munitions - overview",
+        "basic terminology used in weapon systems engineering"
+      ],
+      "raw_text": "06 Hrs. Classification of conventional weapon systems: small arms, artillery, missiles and precision-guided munitions - overview, basic terminology used in weapon systems engineering."
+    },
+    {
+      "unit_number": 2,
+      "title": "SMALL ARMS AND INFANTRY WEAPONS - OVERVIEW",
+      "hours": null,
+      "topics": [
+        "General classification and historical evolution of small arms",
+        "overview of broad design considerations at a conceptual level",
+        "basic concept of safety features and standards in small arms"
+      ],
+      "raw_text": "08 Hrs. General classification and historical evolution of small arms, overview of broad design considerations at a conceptual level, basic concept of safety features and standards in small arms."
+    },
+    {
+      "unit_number": 3,
+      "title": "FUNDAMENTALS OF BALLISTICS",
+      "hours": null,
+      "topics": [
+        "Basic concept of internal",
+        "external and terminal ballistics",
+        "projectile motion from a basic physics standpoint",
+        "conceptual overview of factors affecting range and accuracy"
+      ],
+      "raw_text": "08 Hrs. Basic concept of internal, external and terminal ballistics, projectile motion from a basic physics standpoint, conceptual overview of factors affecting range and accuracy."
+    },
+    {
+      "unit_number": 4,
+      "title": "ARTILLERY AND MISSILE SYSTEMS - OVERVIEW",
+      "hours": null,
+      "topics": [
+        "General classification and configuration of artillery systems",
+        "general classification of missile systems: guided and unguided",
+        "conceptual overview of guidance and control in missile systems"
+      ],
+      "raw_text": "09 Hrs. General classification and configuration of artillery systems, general classification of missile systems: guided and unguided, conceptual overview of guidance and control in missile systems."
+    },
+    {
+      "unit_number": 5,
+      "title": "WEAPON SYSTEM INTEGRATION, SAFETY AND REGULATION",
+      "hours": null,
+      "topics": [
+        "Basic concept of weapon system integration with platforms",
+        "overview of safety and reliability considerations",
+        "international regulatory frameworks and treaties related to conventional weapons",
+        "ethical considerations in weapon system development"
+      ],
+      "raw_text": "08 Hrs. Basic concept of weapon system integration with platforms, overview of safety and reliability considerations, international regulatory frameworks and treaties related to conventional weapons, ethical considerations in weapon system development."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

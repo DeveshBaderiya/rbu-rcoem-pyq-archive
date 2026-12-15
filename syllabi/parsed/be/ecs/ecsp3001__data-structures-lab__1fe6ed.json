@@ -1,0 +1,94 @@
+{
+  "course_slug": "data-structures-lab",
+  "course_code": "ECSP3001",
+  "course_name": "Data Structures Lab",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Diode Models and Circuits: Terminal Characteristics of Junction Diodes, Models of P-N Junction",
+      "hours": null,
+      "topics": [
+        "Diode, Small Signal Model",
+        "Operation in the Reverse Breakdown Region\u2014Zener Diodes",
+        "Zener as a Shunt Regulator",
+        "Applications of PN junction diode \u2500 Rectifier",
+        "Clipper",
+        "Clamper",
+        "DC power supply",
+        "Diode Logic Gates"
+      ],
+      "raw_text": "Diode, Small Signal Model. Operation in the Reverse Breakdown Region\u2014Zener Diodes, Zener as a Shunt Regulator, Applications of PN junction diode \u2500 Rectifier, Clipper, Clamper, DC power supply, Diode Logic Gates"
+    },
+    {
+      "unit_number": 2,
+      "title": "Bipolar junction Transistor: Device structure and Physical Operation, Current Components in BJT",
+      "hours": null,
+      "topics": [
+        "Transistor configurations and Input",
+        "Output characteristics",
+        "Load line concept",
+        "Biasing of BJT",
+        "Applications of BJT as a switch and single stage voltage amplifier"
+      ],
+      "raw_text": "Transistor configurations and Input, Output characteristics, Load line concept, Biasing of BJT, Applications of BJT as a switch and single stage voltage amplifier."
+    },
+    {
+      "unit_number": 3,
+      "title": "MOS Field Effect Transistor: Device structure and physical operation, Current\u2013Voltage",
+      "hours": null,
+      "topics": [
+        "Characteristics",
+        "MOSFET circuits at DC",
+        "MOSFET in Amplifier Design: The Voltage-Transfer Characteristic (VTC)",
+        "biasing the MOSFET to Obtain Linear Amplification",
+        "Small-Signal Voltage Gain",
+        "Small-Signal Operation and Model"
+      ],
+      "raw_text": "Characteristics, MOSFET circuits at DC, MOSFET in Amplifier Design: The Voltage-Transfer Characteristic (VTC), biasing the MOSFET to Obtain Linear Amplification, Small-Signal Voltage Gain, Small-Signal Operation and Model."
+    },
+    {
+      "unit_number": 4,
+      "title": "Feedback amplifier and Op-amp fundamentals: General Feedback amplifier Structure, Properties of",
+      "hours": null,
+      "topics": [
+        "Negative Feedback",
+        "Characteristics of operational amplifier",
+        "open loop Op-amp",
+        "basic Inverting and Non-inverting Op-amp amplifiers with negative feedback",
+        "Op-amp parameters & their analysis"
+      ],
+      "raw_text": "Negative Feedback, Characteristics of operational amplifier, open loop Op-amp, basic Inverting and Non-inverting Op-amp amplifiers with negative feedback, Op-amp parameters & their analysis."
+    },
+    {
+      "unit_number": 5,
+      "title": "Op-amp linear and nonlinear applications: Voltage follower, summing amplifiers, integrators and",
+      "hours": null,
+      "topics": [
+        "differentiators",
+        "difference amplifiers & instrumentation amplifiers",
+        "Comparators",
+        "Schmitt trigger circuits",
+        "Sample/Hold circuits"
+      ],
+      "raw_text": "differentiators, difference amplifiers & instrumentation amplifiers, Comparators, Schmitt trigger circuits, Sample/Hold circuits"
+    },
+    {
+      "unit_number": 6,
+      "title": "Oscillators and Active filters design: Precision rectifiers, oscillators: basic concept, Op-amp based",
+      "hours": null,
+      "topics": [
+        "sinusoidal oscillators, design of Active filters",
+        "Digital to analog converters, Analog to digital converters"
+      ],
+      "raw_text": "sinusoidal oscillators, design of Active filters. Digital to analog converters, Analog to digital converters."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

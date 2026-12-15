@@ -1,0 +1,31 @@
+{
+  "course_slug": "art-of-painting",
+  "course_code": "HUP0001-8",
+  "course_name": "Art of Painting",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "2. The art of observation",
+      "hours": null,
+      "topics": [
+        "Orientation in Painting tools & basics of lines, shapes, light, shadows, and textures 2",
+        "The art of observation: how to see shapes in drawing 3",
+        "Introduction to Watercolor: how to handle water paints 4",
+        "Introduction to acrylic color: how to handle acrylic paints 5",
+        "Explore layering paint and capturing the quality of light with paint 6",
+        "Create landscape painting 7",
+        "Create abstract painting 8",
+        "Paint on canvas (try to recreate any famous painting)"
+      ],
+      "raw_text": "1. Orientation in Painting tools & basics of lines, shapes, light, shadows, and textures 2. The art of observation: how to see shapes in drawing 3. Introduction to Watercolor: how to handle water paints 4. Introduction to acrylic color: how to handle acrylic paints 5. Explore layering paint and capturing the quality of light with paint 6. Create landscape painting 7. Create abstract painting 8. Paint on canvas (try to recreate any famous painting)"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

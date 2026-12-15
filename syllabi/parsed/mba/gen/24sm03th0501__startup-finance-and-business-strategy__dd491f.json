@@ -1,0 +1,102 @@
+{
+  "course_slug": "startup-finance-and-business-strategy",
+  "course_code": "24SM03TH0501",
+  "course_name": "Startup Finance & Business Strategy",
+  "source_file": "9-MBA_Track2__Entrepreneurship-and-Venture-Development.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Startup Finance & Business Strategy: Importance of",
+      "hours": null,
+      "topics": [
+        "Financial Planning in Startups",
+        "Understanding Financial Statements: Income Statement",
+        "Balance Sheet",
+        "Cash Flow",
+        "Key Financial Metrics & Ratios for Startups",
+        "Strategic Thinking & Decision-Making for Entrepreneurs Case Study: How financial planning impacts startup survival Activity: Analyse the financial health of a real startup using financial statements"
+      ],
+      "raw_text": "Financial Planning in Startups, Understanding Financial Statements: Income Statement, Balance Sheet, Cash Flow, Key Financial Metrics & Ratios for Startups, Strategic Thinking & Decision-Making for Entrepreneurs Case Study: How financial planning impacts startup survival Activity: Analyse the financial health of a real startup using financial statements"
+    },
+    {
+      "unit_number": 2,
+      "title": "Budgeting, Forecasting, and Financial Modelling: Creating a Startup",
+      "hours": null,
+      "topics": [
+        "Budget & Financial Plan",
+        "Revenue Projections & Cost Estimation",
+        "Break-even Analysis & Unit Economics",
+        "Building a Financial Model for a Startup",
+        "Sensitivity Analysis: Testing Different Scenarios Activity: Develop a basic financial model for a startup idea"
+      ],
+      "raw_text": "Budget & Financial Plan, Revenue Projections & Cost Estimation, Break-even Analysis & Unit Economics, Building a Financial Model for a Startup, Sensitivity Analysis: Testing Different Scenarios Activity: Develop a basic financial model for a startup idea"
+    },
+    {
+      "unit_number": 3,
+      "title": "Branding & Positioning Strategy: What is Branding & Why Does it Matter?",
+      "hours": null,
+      "topics": [
+        "Crafting a Unique Value Proposition (UVP)",
+        "Building a Brand Identity: Name",
+        "Logo",
+        "Colors",
+        "Messaging",
+        "Emotional Branding & Customer Loyalty Case Study: How top brands position themselves for success Activity: Develop a brand identity & positioning statement for a startup"
+      ],
+      "raw_text": "Crafting a Unique Value Proposition (UVP), Building a Brand Identity: Name, Logo, Colors, Messaging, Emotional Branding & Customer Loyalty Case Study: How top brands position themselves for success Activity: Develop a brand identity & positioning statement for a startup"
+    },
+    {
+      "unit_number": 4,
+      "title": "Digital Marketing & Customer Acquisition: Key Digital Marketing",
+      "hours": null,
+      "topics": [
+        "Channels: SEO",
+        "PPC",
+        "Social Media",
+        "Email",
+        "Content Marketing & Storytelling for Brand Awareness",
+        "Performance Marketing: Facebook",
+        "Instagram",
+        "LinkedIn",
+        "Google Ads",
+        "Influencer & Affiliate Marketing Strategies",
+        "Growth Hacking Techniques for Rapid Traction Activity: Create a digital marketing strategy & ad campaign for a startup"
+      ],
+      "raw_text": "Channels: SEO, PPC, Social Media, Email, Content Marketing & Storytelling for Brand Awareness, Performance Marketing: Facebook, Instagram, LinkedIn, Google Ads, Influencer & Affiliate Marketing Strategies, Growth Hacking Techniques for Rapid Traction Activity: Create a digital marketing strategy & ad campaign for a startup"
+    },
+    {
+      "unit_number": 5,
+      "title": "Sales & Distribution Channels: Choosing the Right Sales Model: B2B, B2C",
+      "hours": null,
+      "topics": [
+        "D2C, Marketplace, Direct vs",
+        "Indirect Sales Strategies",
+        "Online & Offline Sales Channels Customer Relationship Management (CRM) & Sales Funnels",
+        "Partnerships & Strategic Alliances for Market Penetration Activity: Design a sales & distribution strategy for a startup Recommended Books & Readings: 1",
+        "Financial Management, Khan & Jain, Tata McGraw Hill 2",
+        "Project Planning Analysis",
+        "Selection",
+        "Implementation and Review",
+        "Prasanna Chandra",
+        "Tata McGraw-Hill 3",
+        "Management Accounting, M.N",
+        "Arora, Vikas Publications 4",
+        "Financial, Cost and Management Accounting, Dr",
+        "Periasamy, Himalaya Publishing House. 5",
+        "Financial Management, R P Rustagi, Taxman Publication 6",
+        "Strategic Brand Management by Kevin Keller, Pearson Publication 7",
+        "Digital Marketing by Seema Gupta, McGraw Hill Publication 8",
+        "This is Marketing by Seth Godin, Penguin Publications",
+        "Minor in Entrepreneurship and Venture Development SYLLABUS"
+      ],
+      "raw_text": "D2C, Marketplace, Direct vs. Indirect Sales Strategies, Online & Offline Sales Channels Customer Relationship Management (CRM) & Sales Funnels, Partnerships & Strategic Alliances for Market Penetration Activity: Design a sales & distribution strategy for a startup Recommended Books & Readings: 1. Financial Management, Khan & Jain, Tata McGraw Hill 2. Project Planning Analysis, Selection, Implementation and Review, Prasanna Chandra, Tata McGraw-Hill 3. Management Accounting, M.N. Arora, Vikas Publications 4. Financial, Cost and Management Accounting, Dr. P. Periasamy, Himalaya Publishing House. 5. Financial Management, R P Rustagi, Taxman Publication 6. Strategic Brand Management by Kevin Keller, Pearson Publication 7. Digital Marketing by Seema Gupta, McGraw Hill Publication 8. This is Marketing by Seth Godin, Penguin Publications BTech Semester VII | Minor in Entrepreneurship and Venture Development SYLLABUS"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250707,
+  "is_latest": false,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

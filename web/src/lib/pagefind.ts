@@ -7,19 +7,19 @@ export interface PagefindHit {
   rank: number;
 }
 
-export interface PagefindSearchFilters {
+interface PagefindSearchFilters {
   program?: string;
   branch?: string;
   semester?: string;
 }
 
-export interface PagefindSearchResult {
+interface PagefindSearchResult {
   hits: PagefindHit[];
   totalCount: number;
   query: string;
 }
 
-export interface PagefindResultItemData {
+interface PagefindResultItemData {
   url: string;
   excerpt: string;
   meta?: { title?: string; course_id?: string };

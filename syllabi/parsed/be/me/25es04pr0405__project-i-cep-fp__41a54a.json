@@ -1,0 +1,36 @@
+{
+  "course_slug": "project-i-cep-fp",
+  "course_code": "25ES04PR0405",
+  "course_name": "PROJECT - I CEP/FP",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to project-based learning",
+      "hours": null,
+      "topics": [
+        "Introduction to project-based learning",
+        "identification of problem domains",
+        "literature survey and review of research papers",
+        "formulation of problem statement and objectives",
+        "feasibility analysis",
+        "selection of methodology and tools",
+        "basic design or model development",
+        "data collection and preliminary analysis",
+        "use of computational or experimental techniques",
+        "project planning and scheduling",
+        "documentation practices",
+        "report writing",
+        "and presentation of progress work"
+      ],
+      "raw_text": "25 Hrs. Introduction to project-based learning, identification of problem domains, literature survey and review of research papers, formulation of problem statement and objectives, feasibility analysis, selection of methodology and tools, basic design or model development, data collection and preliminary analysis, use of computational or experimental techniques, project planning and scheduling, documentation practices, report writing, and presentation of progress work."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

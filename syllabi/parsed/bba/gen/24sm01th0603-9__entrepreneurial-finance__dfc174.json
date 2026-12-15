@@ -1,0 +1,72 @@
+{
+  "course_slug": "entrepreneurial-finance",
+  "course_code": "24SM01TH0603-9",
+  "course_name": "Entrepreneurial Finance",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Sources of Finance: Bank Finance \u2013 Term Loan, CC Limit, OD Limit, Loan against pledge",
+      "hours": null,
+      "topics": [
+        "Unsecured Loan",
+        "Venture Capital Funding",
+        "Crowd Funding",
+        "Debentures",
+        "Equity Shares",
+        "PE Funding"
+      ],
+      "raw_text": "Unsecured Loan, Venture Capital Funding, Crowd Funding, Debentures, Equity Shares, PE Funding."
+    },
+    {
+      "unit_number": 2,
+      "title": "Small Scale Industries: Meaning, importance, growth of SSIs, Regulatory requirements",
+      "hours": null,
+      "topics": [
+        "Special financing needs, issues & implications",
+        "IPO platform for SMEs"
+      ],
+      "raw_text": "Special financing needs, issues & implications. IPO platform for SMEs."
+    },
+    {
+      "unit_number": 3,
+      "title": "Loan Documentation: Documents for processing of loan \u2013 project report, constitution",
+      "hours": null,
+      "topics": [
+        "details",
+        "promoters",
+        "fixed assets",
+        "material and various sanctions",
+        "approvals and clearances"
+      ],
+      "raw_text": "details, promoters, fixed assets, material and various sanctions, approvals and clearances."
+    },
+    {
+      "unit_number": 4,
+      "title": "Project Financing: Preparation of Project Financing Report \u2013 Components of Report",
+      "hours": null,
+      "topics": [
+        "Market",
+        "Technical and Financial Feasibility",
+        "Appraisal of term loans by Financial Institutions"
+      ],
+      "raw_text": "Market, Technical and Financial Feasibility, Appraisal of term loans by Financial Institutions."
+    },
+    {
+      "unit_number": 5,
+      "title": "Business Plan: Preparation of Business Plan \u2013 Feasibility studies, Appraisal of Business",
+      "hours": null,
+      "topics": [
+        "Plan by Venture capital and PE Funds"
+      ],
+      "raw_text": "Plan by Venture capital and PE Funds."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,85 @@
+{
+  "course_slug": "intrusion-detection-and-prevention-system",
+  "course_code": "24CS01TH0506-02",
+  "course_name": "Intrusion Detection and Prevention System",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "HISTORY OF INTRUSION DETECTION",
+      "hours": null,
+      "topics": [
+        "History of Intrusion detection",
+        "Audit",
+        "Concept and definition",
+        "Internal and external threats to data",
+        "attacks",
+        "Need and types of IDS",
+        "Information sources Host based information sources",
+        "Network based information sources"
+      ],
+      "raw_text": "History of Intrusion detection, Audit, Concept and definition , Internal and external threats to data, attacks, Need and types of IDS, Information sources Host based information sources, Network based information sources."
+    },
+    {
+      "unit_number": 2,
+      "title": "COMPONENTS OF IDS",
+      "hours": null,
+      "topics": [
+        "Components of IDS",
+        "Steps of implementation and monitoring",
+        "Host- and network-based IDS",
+        "Implementing and evaluating IDS",
+        "intrusion detection versus intrusion prevention",
+        "Signature analysis",
+        "Detecting traffic signatures",
+        "Identifying suspicious events",
+        "Creating custom traffic signatures",
+        "Common Vulnerability and Exposures (CVE) standards"
+      ],
+      "raw_text": "Components of IDS, Steps of implementation and monitoring, Host- and network-based IDS, Implementing and evaluating IDS, intrusion detection versus intrusion prevention, Signature analysis, Detecting traffic signatures, Identifying suspicious events, Creating custom traffic signatures, Common Vulnerability and Exposures (CVE) standards"
+    },
+    {
+      "unit_number": 3,
+      "title": "HOST-BASED INTRUSION DETECTION SYSTEM (IDS)",
+      "hours": null,
+      "topics": [
+        "Host-based intrusion detection system (IDS) / intrusion prevention system (IPS)",
+        "network based IDS/IPS",
+        "Data collection for IDS/IPS",
+        "Intrusion detection techniques",
+        "misuse detection: pattern matching",
+        "rule- based and state-based",
+        "anomaly detection: statistical based, machine learning based, cloud based",
+        "hybrid detection"
+      ],
+      "raw_text": "Host-based intrusion detection system (IDS) / intrusion prevention system (IPS), network based IDS/IPS. Data collection for IDS/IPS. Intrusion detection techniques, misuse detection: pattern matching, rule- based and state-based; anomaly detection: statistical based, machine learning based, cloud based; hybrid detection."
+    },
+    {
+      "unit_number": 4,
+      "title": "TIERED ARCHITECTURES",
+      "hours": null,
+      "topics": [
+        "Tiered architectures, single-tiered, multi-tiered, peer-to-peer",
+        "Sensor: sensor functions, sensor deployment and security",
+        "Agents: agent functions, agent deployment and security",
+        "Manager component: manager functions, manager deployment and security",
+        "Information flow in IDS and IPS",
+        "defending IDS/IPS UNIT \u2013 V INTRODUCTION TO SNORT Introduction to Snort",
+        "Snort Installation Scenarios",
+        "Installing Snort",
+        "Running Snort on Multiple Network Interfaces",
+        "Snort Command Line Options",
+        "Step-By-Step Procedure to Compile and Install Snort Location of Snort Files",
+        "Snort Modes Snort Alert Modes"
+      ],
+      "raw_text": "Tiered architectures, single-tiered, multi-tiered, peer-to-peer. Sensor: sensor functions, sensor deployment and security. Agents: agent functions, agent deployment and security. Manager component: manager functions, manager deployment and security. Information flow in IDS and IPS, defending IDS/IPS UNIT \u2013 V INTRODUCTION TO SNORT Introduction to Snort, Snort Installation Scenarios, Installing Snort, Running Snort on Multiple Network Interfaces, Snort Command Line Options. Step-By-Step Procedure to Compile and Install Snort Location of Snort Files, Snort Modes Snort Alert Modes."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

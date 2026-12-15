@@ -1,0 +1,59 @@
+{
+  "course_slug": "principles-of-management",
+  "course_code": "26SM50TH1281",
+  "course_name": "Principles of Management",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Management and Planning",
+      "hours": null,
+      "topics": [
+        "Meaning",
+        "nature and significance of management",
+        "Evolution of management thought (classical, behavioral, modern approaches)",
+        "Functions of management",
+        "Managerial roles and skills",
+        "Planning: meaning",
+        "importance and types",
+        "Planning process",
+        "Decision-making: process and techniques",
+        "Environmental analysis (SWOT, PESTLE)",
+        "Objectives and Management by Objectives (MBO) Hands-on: Case study on management practices",
+        "SWOT analysis exercise",
+        "Decision-making simulation"
+      ],
+      "raw_text": "Meaning, nature and significance of management, Evolution of management thought (classical, behavioral, modern approaches), Functions of management, Managerial roles and skills, Planning: meaning, importance and types, Planning process, Decision-making: process and techniques, Environmental analysis (SWOT, PESTLE), Objectives and Management by Objectives (MBO) Hands-on: Case study on management practices, SWOT analysis exercise, Decision-making simulation"
+    },
+    {
+      "unit_number": 2,
+      "title": "Organizing, Leading and Controlling",
+      "hours": null,
+      "topics": [
+        "Organizing: meaning",
+        "process and structure",
+        "Departmentation and span of control",
+        "Authority",
+        "responsibility and delegation",
+        "Leadership: meaning",
+        "styles and theories",
+        "Motivation: theories (Maslow, Herzberg, McGregor)",
+        "Communication process and barriers",
+        "Controlling: meaning",
+        "process and techniques",
+        "Performance measurement and control systems Hands-on: Organization structure design exercise",
+        "Leadership role-play",
+        "Motivation case analysis",
+        "Performance evaluation exercise"
+      ],
+      "raw_text": "Organizing: meaning, process and structure, Departmentation and span of control, Authority, responsibility and delegation, Leadership: meaning, styles and theories, Motivation: theories (Maslow, Herzberg, McGregor), Communication process and barriers, Controlling: meaning, process and techniques, Performance measurement and control systems Hands-on: Organization structure design exercise, Leadership role-play, Motivation case analysis, Performance evaluation exercise"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

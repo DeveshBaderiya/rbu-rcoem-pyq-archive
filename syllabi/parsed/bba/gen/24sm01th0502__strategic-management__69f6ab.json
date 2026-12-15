@@ -1,0 +1,90 @@
+{
+  "course_slug": "strategic-management",
+  "course_code": "24SM01TH0502",
+  "course_name": "Strategic Management",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Strategic Management: Creating Competitive Advantages, what is strategic management?",
+      "hours": null,
+      "topics": [
+        "The strategic management processes",
+        "The strategic management perspective: an imperative throughout the organization",
+        "Ensuring coherence in strategic direction",
+        "The role of corporate governance and stakeholder management"
+      ],
+      "raw_text": "The strategic management processes. The strategic management perspective: an imperative throughout the organization. Ensuring coherence in strategic direction. The role of corporate governance and stakeholder management."
+    },
+    {
+      "unit_number": 2,
+      "title": "Assessing the Internal Environment of the Firm: Value-chain analysis, resource-based",
+      "hours": null,
+      "topics": [
+        "view of the firm, evaluating firm performance",
+        "Recognizing a Firm\u2019s Intellectual Assets: Moving beyond a Firm\u2019s Tangible Resources",
+        "Enhancing awareness of the external environment",
+        "the general environment",
+        "the competitive environment"
+      ],
+      "raw_text": "view of the firm, evaluating firm performance. Recognizing a Firm\u2019s Intellectual Assets: Moving beyond a Firm\u2019s Tangible Resources. Enhancing awareness of the external environment, the general environment, the competitive environment."
+    },
+    {
+      "unit_number": 3,
+      "title": "Business-Level Strategy: Creating and Sustaining Competitive Advantages Types of",
+      "hours": null,
+      "topics": [
+        "competitive advantage and sustainability",
+        "industry life-cycle stages: strategic implications",
+        "Digital Business Strategy: Leveraging Capabilities in a Disruptive Environment Competitive Disruption",
+        "strategic management",
+        "and the digital economy",
+        "how internet and digital technologies are affecting five competitive forces",
+        "competitive strategies and adding value"
+      ],
+      "raw_text": "competitive advantage and sustainability, industry life-cycle stages: strategic implications. Digital Business Strategy: Leveraging Capabilities in a Disruptive Environment Competitive Disruption, strategic management, and the digital economy, how internet and digital technologies are affecting five competitive forces, competitive strategies and adding value."
+    },
+    {
+      "unit_number": 4,
+      "title": "Corporate-Level Strategy: Creating Value Making diversification work: an overview",
+      "hours": null,
+      "topics": [
+        "related diversification: economies of scope and revenue enhancement",
+        "related diversification: market power",
+        "unrelated diversification: financial synergies and parenting",
+        "the means to achieve diversification",
+        "International Strategy: Creating Value in Global Markets International expansion: a company\u2019s motivations and risks",
+        "achieving competitive advantage in global markets",
+        "entry modes of international expansion"
+      ],
+      "raw_text": "related diversification: economies of scope and revenue enhancement, related diversification: market power, unrelated diversification: financial synergies and parenting, the means to achieve diversification. International Strategy: Creating Value in Global Markets International expansion: a company\u2019s motivations and risks, achieving competitive advantage in global markets, entry modes of international expansion."
+    },
+    {
+      "unit_number": 5,
+      "title": "Strategic Control: Ensuring informational control: responding effectively to environmental",
+      "hours": null,
+      "topics": [
+        "change",
+        "attaining behavioural control: balancing culture",
+        "rewards",
+        "and boundaries",
+        "the role of corporate governance",
+        "Creating Effective Organizational Designs",
+        "Traditional forms of organizational structure",
+        "linking strategies rewards and evaluation system to business level and corporate level strategies",
+        "boundaryless organizational designs",
+        "creating ambidextrous organizations",
+        "Strategic Leadership: Creating a Learning Organization and an Ethical Organization",
+        "Managing Innovation and Fostering Corporate Entrepreneurship *Note: underlined topics are for self-study"
+      ],
+      "raw_text": "change, attaining behavioural control: balancing culture, rewards, and boundaries, the role of corporate governance. Creating Effective Organizational Designs, Traditional forms of organizational structure, linking strategies rewards and evaluation system to business level and corporate level strategies, boundaryless organizational designs, creating ambidextrous organizations. Strategic Leadership: Creating a Learning Organization and an Ethical Organization, Managing Innovation and Fostering Corporate Entrepreneurship *Note: underlined topics are for self-study"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

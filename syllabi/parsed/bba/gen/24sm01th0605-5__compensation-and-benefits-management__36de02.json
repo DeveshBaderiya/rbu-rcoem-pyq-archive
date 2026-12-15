@@ -1,0 +1,76 @@
+{
+  "course_slug": "compensation-and-benefits-management",
+  "course_code": "24SM01TH0605-5",
+  "course_name": "Compensation and Benefits Management",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Compensation Management: Meaning, Definition, Objectives, Principles",
+      "hours": null,
+      "topics": [
+        "Importance, Economic and Behavioural Theories of Compensation"
+      ],
+      "raw_text": "Importance, Economic and Behavioural Theories of Compensation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Foundation of Compensation Management: Compensation Strategies, Major Factors",
+      "hours": null,
+      "topics": [
+        "Influencing Compensation Management, Process of Compensation Management",
+        "Equity in Compensation Management"
+      ],
+      "raw_text": "Influencing Compensation Management, Process of Compensation Management. Equity in Compensation Management."
+    },
+    {
+      "unit_number": 3,
+      "title": "Compensation Management and Job Design: Job Design, Strategies and Techniques of",
+      "hours": null,
+      "topics": [
+        "Job Design",
+        "Job Analysis",
+        "Job Evaluation",
+        "Job Assessment",
+        "Alternate Method of Job Assessment",
+        "Work Measurement",
+        "Ergonomics and Work study"
+      ],
+      "raw_text": "Job Design, Job Analysis, Job Evaluation, Job Assessment, Alternate Method of Job Assessment, Work Measurement, Ergonomics and Work study."
+    },
+    {
+      "unit_number": 4,
+      "title": "Behavioural Dimensions of Compensation Management: Factors influencing effective",
+      "hours": null,
+      "topics": [
+        "compensation management",
+        "Motivational issues in compensation",
+        "Organizational Justice and compensation",
+        "Impact of compensation on employee behaviours",
+        "Executive compensation, Models of Executive Compensation, Compensation in India"
+      ],
+      "raw_text": "compensation management, Motivational issues in compensation, Organizational Justice and compensation. Impact of compensation on employee behaviours. Executive compensation, Models of Executive Compensation, Compensation in India."
+    },
+    {
+      "unit_number": 5,
+      "title": "Quantitative Tools and Innovation in Compensation: Variable compensation, retirement",
+      "hours": null,
+      "topics": [
+        "plans, employee benefits - gratuity, PF, DA",
+        "Incentive determination",
+        "overtime wages",
+        "merit practices",
+        "economic value added",
+        "meaning and types of incentive plans"
+      ],
+      "raw_text": "plans, employee benefits - gratuity, PF, DA; Incentive determination, overtime wages, merit practices, economic value added, meaning and types of incentive plans."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

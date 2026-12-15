@@ -1,0 +1,92 @@
+{
+  "course_slug": "career-management-ii",
+  "course_code": "26SM50PR1276",
+  "course_name": "Career Management II",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Assertive Communication",
+      "hours": null,
+      "topics": [
+        "Passive vs aggressive vs assertive role play, Reflection Journal on Communication style"
+      ],
+      "raw_text": "Passive vs aggressive vs assertive role play, Reflection Journal on Communication style"
+    },
+    {
+      "unit_number": 2,
+      "title": "Workplace Communication in conflict",
+      "hours": null,
+      "topics": [
+        "Conflict handling role plays",
+        "Difficult conversation simulation",
+        "Scenario response write-up"
+      ],
+      "raw_text": "Conflict handling role plays, Difficult conversation simulation, Scenario response write-up"
+    },
+    {
+      "unit_number": 3,
+      "title": "Advanced Resume Refinement",
+      "hours": null,
+      "topics": [
+        "Resume critique (peer + faculty), Achievement framing, Creation of Updated resume"
+      ],
+      "raw_text": "Resume critique (peer + faculty), Achievement framing, Creation of Updated resume"
+    },
+    {
+      "unit_number": 4,
+      "title": "LinkedIn Profile Building",
+      "hours": null,
+      "topics": [
+        "Profile creation, Headline & summary writing"
+      ],
+      "raw_text": "Profile creation, Headline & summary writing"
+    },
+    {
+      "unit_number": 5,
+      "title": "Personal Branding & Networking",
+      "hours": null,
+      "topics": [
+        "Networking simulation, Personal brand statement, Branding pitch"
+      ],
+      "raw_text": "Networking simulation, Personal brand statement, Branding pitch"
+    },
+    {
+      "unit_number": 6,
+      "title": "Case-based Advanced GD (Case-Based)",
+      "hours": null,
+      "topics": [
+        "Case GD practice, Analytical discussion"
+      ],
+      "raw_text": "Case GD practice, Analytical discussion"
+    },
+    {
+      "unit_number": 7,
+      "title": "Abstract & Stress GD",
+      "hours": null,
+      "topics": [
+        "Abstract GD, Stress GD simulation"
+      ],
+      "raw_text": "Abstract GD, Stress GD simulation"
+    },
+    {
+      "unit_number": 8,
+      "title": "Interview Techniques (STAR Method)",
+      "hours": null,
+      "topics": [
+        "STAR response building",
+        "Behavioral question practice Module 9: Mock Interviews (Panel) Panel interview simulation",
+        "Feedback loops Module 10: Final Placement Simulation Full process: GD + Interview",
+        "Placement readiness report 50"
+      ],
+      "raw_text": "STAR response building, Behavioral question practice Module 9: Mock Interviews (Panel) Panel interview simulation, Feedback loops Module 10: Final Placement Simulation Full process: GD + Interview, Placement readiness report 50 Syllabus for Semester II (MBA) Master of Business Administration"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

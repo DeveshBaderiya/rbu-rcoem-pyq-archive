@@ -1,0 +1,44 @@
+{
+  "course_slug": "digital-image-processing",
+  "course_code": "24EE01TH0502",
+  "course_name": "Digital Image Processing",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 5,
+      "title": "Image Segmentation: Detection of Discontinuities",
+      "hours": 6,
+      "topics": [
+        "Image Segmentation: Detection of Discontinuities",
+        "Edge and Corner Detection",
+        "Edge linking and Boundary Detection",
+        "Hough Transform,Thresholding",
+        "Region-Based Segmentation",
+        "Graph-based segmentation",
+        "Segmentation by clustering",
+        "and normalized cuts"
+      ],
+      "raw_text": "Image Segmentation: Detection of Discontinuities, Edge and Corner Detection, Edge linking and Boundary Detection, Hough Transform,Thresholding, Region-Based Segmentation, Graph-based segmentation, Segmentation by clustering, and normalized cuts."
+    },
+    {
+      "unit_number": 6,
+      "title": "Feature Extraction and Applications of Image Processing: Boundary and ",
+      "hours": 6,
+      "topics": [
+        "Feature Extraction and Applications of Image Processing: Boundary and region feature descriptors",
+        "SIFT",
+        "HOG feature descriptors",
+        "Face Recognition",
+        "and Image Pattern Classification etc"
+      ],
+      "raw_text": "Feature Extraction and Applications of Image Processing: Boundary and region feature descriptors, SIFT, HOG feature descriptors, Face Recognition, and Image Pattern Classification etc."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

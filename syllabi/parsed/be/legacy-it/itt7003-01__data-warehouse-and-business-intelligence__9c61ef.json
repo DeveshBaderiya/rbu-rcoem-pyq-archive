@@ -1,0 +1,84 @@
+{
+  "course_slug": "data-warehouse-and-business-intelligence",
+  "course_code": "ITT7003-01",
+  "course_name": "Data Warehouse and Business Intelligence",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundation: Introduction to DATA Warehousing. Client/Server Computing model & Data",
+      "hours": null,
+      "topics": [
+        "Warehousing",
+        "Parallel processors & Cluster Systems",
+        "Distributed DBMS implementations",
+        "Client/Server RDBMS Solutions",
+        "Data Warehousing: Data Warehousing Components",
+        "Building a Data Warehouse",
+        "Mapping the Data Warehousing to a Multiprocessor Architecture"
+      ],
+      "raw_text": "Warehousing. Parallel processors & Cluster Systems. Distributed DBMS implementations. Client/Server RDBMS Solutions. Data Warehousing: Data Warehousing Components. Building a Data Warehouse. Mapping the Data Warehousing to a Multiprocessor Architecture."
+    },
+    {
+      "unit_number": 2,
+      "title": "DBMS Schemas for Decision Support. Data Extraction, Cleanup and Transformation Tools",
+      "hours": null,
+      "topics": [
+        "Metadata",
+        "Business Analysis: Reporting & Query Tools & Applications",
+        "On line Analytical Processing (OLAP)",
+        "Introduction to Common Data Integration Approaches",
+        "Introduction to ETL",
+        "Introduction to Data Quality",
+        "Data Profiling Concepts",
+        "Introduction to Data and Dimension Modeling, Multidimensional Data Model, ER Modeling Vs",
+        "Multi-Dimensional Modeling",
+        "Concepts of Dimensions",
+        "Facts",
+        "Cubes",
+        "Attribute",
+        "Hierarchies",
+        "Star and Snowflake Schema"
+      ],
+      "raw_text": "Metadata. Business Analysis: Reporting & Query Tools & Applications. On line Analytical Processing (OLAP), Introduction to Common Data Integration Approaches, Introduction to ETL, Introduction to Data Quality, Data Profiling Concepts. Introduction to Data and Dimension Modeling, Multidimensional Data Model, ER Modeling Vs. Multi-Dimensional Modeling, Concepts of Dimensions, Facts, Cubes, Attribute, Hierarchies, Star and Snowflake Schema"
+    },
+    {
+      "unit_number": 3,
+      "title": "BI Definitions & Concepts, Business Applications of BI, BI Framework, Role of Data Warehousing",
+      "hours": null,
+      "topics": [
+        "in BI",
+        "BI Infrastructure Components \u2013 BI Process",
+        "BI Technology",
+        "BI Roles & Responsibilities"
+      ],
+      "raw_text": "in BI, BI Infrastructure Components \u2013 BI Process, BI Technology, BI Roles & Responsibilities"
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Business Metrics and KPIS, Creating Cubes Using SSAS, Introduction to Enterprise",
+      "hours": null,
+      "topics": [
+        "Reporting, Concepts of Dashboards, Balanced Scorecards, and Overall Architecture"
+      ],
+      "raw_text": "Reporting, Concepts of Dashboards, Balanced Scorecards, and Overall Architecture"
+    },
+    {
+      "unit_number": 5,
+      "title": "Association rules mining, Mining Association Rules from Single Level, Multilevel Transaction",
+      "hours": null,
+      "topics": [
+        "Databases",
+        "PROGRAM"
+      ],
+      "raw_text": "Databases. PROGRAM SCHEME & SYLLABUS B. TECH. (INFORMATION TECHNOLOGY) 2023-2027 (NEP)"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

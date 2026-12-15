@@ -1,0 +1,97 @@
+{
+  "course_slug": "applied-physics",
+  "course_code": "26HS05TP0201",
+  "course_name": "Applied Physics",
+  "source_file": "RBU-B.Tech-1-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Oscillations 6 L",
+      "hours": null,
+      "topics": [
+        "Forces in Nature, fundamental and derived forces",
+        "Newton's Laws of Motion",
+        "Particle Dynamics in One Dimension: Velocity Dependent Force",
+        "Position Dependent Force",
+        "One-dimensional harmonic oscillator",
+        "damped oscillator",
+        "over",
+        "critical and under damping",
+        "Forced oscillator, undamped and damped cases",
+        "Examples, resonance and Q factor",
+        "zones of earthquakes, seismograph, structural stability during earthquakes"
+      ],
+      "raw_text": "Forces in Nature, fundamental and derived forces; Newton's Laws of Motion, Particle Dynamics in One Dimension: Velocity Dependent Force, Position Dependent Force, One-dimensional harmonic oscillator, damped oscillator, over, critical and under damping; Forced oscillator, undamped and damped cases; Examples, resonance and Q factor; zones of earthquakes, seismograph, structural stability during earthquakes."
+    },
+    {
+      "unit_number": 2,
+      "title": "Architectural Acoustics 7L",
+      "hours": null,
+      "topics": [
+        "Fundamentals of vibrations",
+        "Sound waves and their characteristics",
+        "Sound intensity level-Decibel",
+        "Reverberation time",
+        "Sound absorption",
+        "Reverberation theory",
+        "Determination of sound absorption coefficients",
+        "Materials used for sound absorption",
+        "Factors affecting acoustics of building and their remedies",
+        "acoustic design of hall",
+        "Thermal conductivity methods and materials"
+      ],
+      "raw_text": "Fundamentals of vibrations, Sound waves and their characteristics, Sound intensity level-Decibel, Reverberation time, Sound absorption, Reverberation theory, Determination of sound absorption coefficients, Materials used for sound absorption, Factors affecting acoustics of building and their remedies, acoustic design of hall. Thermal conductivity methods and materials."
+    },
+    {
+      "unit_number": 3,
+      "title": "Laser and Sensors 7L",
+      "hours": null,
+      "topics": [
+        "Interaction of matter and radiation",
+        "spontaneous and stimulated emission",
+        "metastable state",
+        "population inversion",
+        "Pumping Methods",
+        "three level and four level laser",
+        "Components of Laser",
+        "Modes of the Laser Beam",
+        "Types of laser: Ruby laser",
+        "He-Neon laser",
+        "Nd:YAG laser",
+        "Laser Beam Characteristics",
+        "Applications of laser in 3D Laser Survey in Construction",
+        "Surveying and highways engineering Sensors: Stress",
+        "Strain and Temperature Sensors",
+        "Applications of Fibre Optic Sensors in Crack Monitoring",
+        "Cable and FRP Monitoring",
+        "Bridge Monitoring",
+        "Moisture Monitoring"
+      ],
+      "raw_text": "Interaction of matter and radiation, spontaneous and stimulated emission, metastable state, population inversion, Pumping Methods; three level and four level laser, Components of Laser, Modes of the Laser Beam, Types of laser: Ruby laser, He-Neon laser, Nd:YAG laser, Laser Beam Characteristics , Applications of laser in 3D Laser Survey in Construction, Surveying and highways engineering Sensors: Stress, Strain and Temperature Sensors, Applications of Fibre Optic Sensors in Crack Monitoring, Cable and FRP Monitoring, Bridge Monitoring, Moisture Monitoring"
+    },
+    {
+      "unit_number": 4,
+      "title": "Characterization Techniques 8L",
+      "hours": null,
+      "topics": [
+        "X-ray Diffraction (XRD), Elements of electron microscopy",
+        "Scanning Electron Microscope (SEM)",
+        "Transmission Electron Microscope (TEM) Atomic force microscope (AFM)",
+        "Thermal Gravimetric Analysis (TGA)",
+        "Applications of nanomaterials in construction materials concrete",
+        "steel",
+        "coating",
+        "glass",
+        "insulating materials etc"
+      ],
+      "raw_text": "X-ray Diffraction (XRD), Elements of electron microscopy; Scanning Electron Microscope (SEM), Transmission Electron Microscope (TEM) Atomic force microscope (AFM), Thermal Gravimetric Analysis (TGA), Applications of nanomaterials in construction materials concrete, steel, coating, glass, insulating materials etc."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

@@ -1,0 +1,77 @@
+{
+  "course_slug": "introduction-to-cloud-computing",
+  "course_code": "26CS01TH0307-2",
+  "course_name": "Introduction to Cloud Computing +",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO CLOUD COMPUTING",
+      "hours": null,
+      "topics": [
+        "Definition and characteristics of cloud computing",
+        "evolution of cloud computing",
+        "basic concept of cloud service models: IaaS",
+        "PaaS and SaaS",
+        "benefits and challenges of cloud computing"
+      ],
+      "raw_text": "Definition and characteristics of cloud computing, evolution of cloud computing, basic concept of cloud service models: IaaS, PaaS and SaaS, benefits and challenges of cloud computing."
+    },
+    {
+      "unit_number": 2,
+      "title": "CLOUD DEPLOYMENT MODELS AND ARCHITECTURE",
+      "hours": null,
+      "topics": [
+        "Basic concept of cloud deployment models: public",
+        "private",
+        "hybrid and multi-cloud",
+        "overview of cloud computing architecture",
+        "basic concept of virtualization"
+      ],
+      "raw_text": "Basic concept of cloud deployment models: public, private, hybrid and multi-cloud, overview of cloud computing architecture, basic concept of virtualization."
+    },
+    {
+      "unit_number": 3,
+      "title": "OVERVIEW OF GOOGLE CLOUD PLATFORM",
+      "hours": null,
+      "topics": [
+        "Introduction to Google Cloud Platform (GCP)",
+        "basic concept of the GCP resource hierarchy: projects",
+        "folders and organizations",
+        "overview of core GCP services: compute",
+        "storage and networking"
+      ],
+      "raw_text": "Introduction to Google Cloud Platform (GCP), basic concept of the GCP resource hierarchy: projects, folders and organizations, overview of core GCP services: compute, storage and networking."
+    },
+    {
+      "unit_number": 4,
+      "title": "CLOUD PRICING AND RESOURCE MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "Basic concept of cloud pricing models",
+        "overview of billing and cost management on GCP",
+        "basic concept of resource management and IAM basics"
+      ],
+      "raw_text": "Basic concept of cloud pricing models, overview of billing and cost management on GCP, basic concept of resource management and IAM basics."
+    },
+    {
+      "unit_number": 5,
+      "title": "FOUNDATIONS FOR CLOUD CERTIFICATION",
+      "hours": null,
+      "topics": [
+        "Overview of the Google Cloud Foundation-level certification domains",
+        "basic concept of hands-on use of the GCP console",
+        "case studies of cloud adoption",
+        "overview of certification preparation guidance"
+      ],
+      "raw_text": "Overview of the Google Cloud Foundation-level certification domains, basic concept of hands-on use of the GCP console, case studies of cloud adoption, overview of certification preparation guidance."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,101 @@
+{
+  "course_slug": "battery-technology-and-energy-storage-systems",
+  "course_code": "26ESPSE04TH0606-2",
+  "course_name": "Battery Technology and Energy Storage Systems",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Battery Technology 7 Hours",
+      "hours": null,
+      "topics": [
+        "Introduction to energy storage systems",
+        "Need for energy storage",
+        "Electrochemical principles",
+        "Cell, battery, and battery pack",
+        "Battery terminology and performance parameters",
+        "Voltage, capacity, energy density, power density, efficiency",
+        "Battery classifications and applications",
+        "Role of batteries in renewable energy and electric vehicles",
+        "Teaching and Evaluation Scheme Session: 2025-26 116 of 148"
+      ],
+      "raw_text": "Introduction to energy storage systems. Need for energy storage. Electrochemical principles. Cell, battery, and battery pack. Battery terminology and performance parameters. Voltage, capacity, energy density, power density, efficiency. Battery classifications and applications. Role of batteries in renewable energy and electric vehicles. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 116 of 148"
+    },
+    {
+      "unit_number": 2,
+      "title": "Battery Technologies 8 Hours",
+      "hours": null,
+      "topics": [
+        "Lead-acid batteries",
+        "Nickel-Cadmium batteries",
+        "Nickel-Metal Hydride batteries",
+        "Lithium-ion batteries",
+        "Lithium Polymer batteries",
+        "Solid-state batteries",
+        "Sodium-ion batteries",
+        "Construction, operation, advantages, limitations, and applications",
+        "Comparison of battery technologies"
+      ],
+      "raw_text": "Lead-acid batteries. Nickel-Cadmium batteries. Nickel-Metal Hydride batteries. Lithium-ion batteries. Lithium Polymer batteries. Solid-state batteries. Sodium-ion batteries. Construction, operation, advantages, limitations, and applications. Comparison of battery technologies."
+    },
+    {
+      "unit_number": 3,
+      "title": "Battery Management Systems (BMS) and Charging Technologies 8 Hours",
+      "hours": null,
+      "topics": [
+        "Battery monitoring systems",
+        "State of Charge (SOC)",
+        "State of Health (SOH)",
+        "Cell balancing techniques",
+        "Battery thermal management systems",
+        "Battery protection systems",
+        "Charging methods and charging standards",
+        "Fast charging technologies",
+        "Wireless charging",
+        "Battery pack design considerations"
+      ],
+      "raw_text": "Battery monitoring systems. State of Charge (SOC). State of Health (SOH). Cell balancing techniques. Battery thermal management systems. Battery protection systems. Charging methods and charging standards. Fast charging technologies. Wireless charging. Battery pack design considerations."
+    },
+    {
+      "unit_number": 4,
+      "title": "Energy Storage Technologies 7 Hours",
+      "hours": null,
+      "topics": [
+        "Supercapacitors",
+        "Flywheel energy storage systems",
+        "Compressed Air Energy Storage (CAES)",
+        "Pumped Hydro Energy Storage (PHES)",
+        "Hydrogen storage systems",
+        "Fuel cells",
+        "Hybrid energy storage systems",
+        "Applications in renewable energy integration and smart grids"
+      ],
+      "raw_text": "Supercapacitors. Flywheel energy storage systems. Compressed Air Energy Storage (CAES). Pumped Hydro Energy Storage (PHES). Hydrogen storage systems. Fuel cells. Hybrid energy storage systems. Applications in renewable energy integration and smart grids."
+    },
+    {
+      "unit_number": 5,
+      "title": "Battery Safety, Sustainability and Applications 8 Hours",
+      "hours": null,
+      "topics": [
+        "Battery degradation mechanisms",
+        "Failure modes and safety considerations",
+        "Thermal runaway",
+        "Battery recycling technologies",
+        "Environmental impacts",
+        "Second-life applications",
+        "Battery economics and lifecycle costing",
+        "Energy storage for renewable energy systems",
+        "Energy storage in electric vehicles and smart grids",
+        "Future trends in battery technology"
+      ],
+      "raw_text": "Battery degradation mechanisms. Failure modes and safety considerations. Thermal runaway. Battery recycling technologies. Environmental impacts. Second-life applications. Battery economics and lifecycle costing. Energy storage for renewable energy systems. Energy storage in electric vehicles and smart grids. Future trends in battery technology."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,73 @@
+{
+  "course_slug": "research-methodology-lab",
+  "course_code": "26SM50PR1280",
+  "course_name": "Research Methodology Lab",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to R and RStudio & Data import/export",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Graphs & Charts",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Descriptive statistics",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Correlation & regression",
+      "hours": null,
+      "topics": [
+        "Statistical Analysis using R"
+      ],
+      "raw_text": "Statistical Analysis using R"
+    },
+    {
+      "unit_number": 5,
+      "title": "Hypothesis testing in R",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "ANOVA",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 7,
+      "title": "Factor analysis",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 8,
+      "title": "Cluster analysis",
+      "hours": null,
+      "topics": [],
+      "raw_text": "46 Syllabus for Semester II (MBA) Master of Business Administration"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

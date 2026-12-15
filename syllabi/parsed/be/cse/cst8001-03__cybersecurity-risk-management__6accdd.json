@@ -1,0 +1,98 @@
+{
+  "course_slug": "cybersecurity-risk-management",
+  "course_code": "CST8001-03",
+  "course_name": "Cybersecurity: Risk Management",
+  "source_file": "B.-Tech-CSE-NEP-2023-24-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of Cybersecurity Risk Management",
+      "hours": null,
+      "topics": [
+        "Introduction to information security and risk",
+        "Threats",
+        "vulnerabilities",
+        "and assets",
+        "Risk management terminology",
+        "CIA Triad",
+        "Risk management lifecycle",
+        "Organizational roles and responsibilities",
+        "Overview of standards: ISO 27001",
+        "NIST RMF",
+        "COBIT"
+      ],
+      "raw_text": "Introduction to information security and risk, Threats, vulnerabilities, and assets, Risk management terminology, CIA Triad, Risk management lifecycle, Organizational roles and responsibilities, Overview of standards: ISO 27001, NIST RMF, COBIT."
+    },
+    {
+      "unit_number": 2,
+      "title": "Risk Identification and Assessment",
+      "hours": null,
+      "topics": [
+        "Asset identification and classification",
+        "Threat modeling techniques (STRIDE, DREAD)",
+        "Vulnerability assessment methods",
+        "Qualitative vs quantitative risk analysis",
+        "Risk matrices and heat maps",
+        "Business Impact Analysis (BIA)"
+      ],
+      "raw_text": "Asset identification and classification, Threat modeling techniques (STRIDE, DREAD), Vulnerability assessment methods, Qualitative vs quantitative risk analysis, Risk matrices and heat maps, Business Impact Analysis (BIA)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Risk Evaluation and Treatment",
+      "hours": null,
+      "topics": [
+        "Risk evaluation criteria",
+        "Risk treatment options: avoidance",
+        "mitigation",
+        "transfer",
+        "acceptance",
+        "Security controls: administrative",
+        "technical",
+        "physical",
+        "Cost-benefit analysis of controls",
+        "Residual risk and risk appetite",
+        "Insurance and risk transfer mechanisms"
+      ],
+      "raw_text": "Risk evaluation criteria, Risk treatment options: avoidance, mitigation, transfer, acceptance, Security controls: administrative, technical, physical, Cost-benefit analysis of controls, Residual risk and risk appetite, Insurance and risk transfer mechanisms."
+    },
+    {
+      "unit_number": 4,
+      "title": "Governance, Compliance, and Frameworks",
+      "hours": null,
+      "topics": [
+        "Regulatory and compliance requirements: GDPR",
+        "HIPAA",
+        "PCI-DSS",
+        "IT Act",
+        "Security policies and procedures",
+        "NIST Cybersecurity Framework",
+        "ISO/IEC 27005 risk management standard",
+        "Third-party and supply chain risk management"
+      ],
+      "raw_text": "Regulatory and compliance requirements: GDPR, HIPAA, PCI-DSS, IT Act, Security policies and procedures, NIST Cybersecurity Framework, ISO/IEC 27005 risk management standard, Third-party and supply chain risk management."
+    },
+    {
+      "unit_number": 5,
+      "title": "Incident Response and Continuous Risk Monitoring",
+      "hours": null,
+      "topics": [
+        "Incident response planning and management",
+        "Business continuity and disaster recovery planning",
+        "Security metrics and Key Risk Indicators (KRIs)",
+        "Continuous monitoring and risk reporting",
+        "Emerging risks: cloud",
+        "IoT",
+        "AI-related risks"
+      ],
+      "raw_text": "Incident response planning and management, Business continuity and disaster recovery planning, Security metrics and Key Risk Indicators (KRIs), Continuous monitoring and risk reporting, Emerging risks: cloud, IoT, AI-related risks."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

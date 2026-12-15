@@ -1,0 +1,99 @@
+{
+  "course_slug": "computer-aided-design",
+  "course_code": "26ES03TH0504-3",
+  "course_name": "Computer Aided Design",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "CAD FUNDAMENTALS",
+      "hours": null,
+      "topics": [
+        "Computer graphics fundamentals: Raster Scan Graphics",
+        "Coordinate systems",
+        "Transformations of Geometries",
+        "Homogeneous coordinate system",
+        "Composite transformations",
+        "Matrix representation of transformations",
+        "3D transformation matrices",
+        "Product design cycle",
+        "CAD system components",
+        "transformations"
+      ],
+      "raw_text": "08 Hrs. Computer graphics fundamentals: Raster Scan Graphics, Coordinate systems, Transformations of Geometries, Homogeneous coordinate system, Composite transformations, Matrix representation of transformations, 3D transformation matrices, Product design cycle; CAD system components; coordinate systems; transformations,"
+    },
+    {
+      "unit_number": 2,
+      "title": "GEOMETRIC MODELLING and PART DRAWING",
+      "hours": null,
+      "topics": [
+        "Wireframe, surface, and solid modeling",
+        "parametric and feature-based modeling",
+        "Parametric Curves and Surfaces and their application in CAD",
+        "Introduction",
+        "Study and selection of machine component for part drawing based on actual machine components",
+        "Part Drawing from Assembly by incorporating manufacturing considerations: machining allowances",
+        "tolerances",
+        "and surface finish"
+      ],
+      "raw_text": "08 Hrs. Wireframe, surface, and solid modeling; parametric and feature-based modeling; Parametric Curves and Surfaces and their application in CAD, Introduction, Study and selection of machine component for part drawing based on actual machine components. Part Drawing from Assembly by incorporating manufacturing considerations: machining allowances, tolerances, and surface finish."
+    },
+    {
+      "unit_number": 3,
+      "title": "MODELLING AND ASSEMBLY",
+      "hours": null,
+      "topics": [
+        "Part modeling",
+        "assembly constraints",
+        "interference checking",
+        "mass properties",
+        "Introduction",
+        "Study of some Standard Assemblies based on actual machine components",
+        "Selection of machine component for assembly drawing",
+        "Subassembly Drawing, Full Assembly Drawing, Preparation of Bill of material",
+        "Production drawing preparation"
+      ],
+      "raw_text": "08 Hrs. Part modeling; assembly constraints; interference checking; mass properties, Introduction, Study of some Standard Assemblies based on actual machine components. Selection of machine component for assembly drawing. Subassembly Drawing, Full Assembly Drawing, Preparation of Bill of material. Production drawing preparation."
+    },
+    {
+      "unit_number": 4,
+      "title": "DRAFTING AND STANDARDS",
+      "hours": null,
+      "topics": [
+        "Engineering drawings",
+        "dimensioning",
+        "introduction to GD&T",
+        "data exchange formats (STEP, IGES), Types and Applications of fits",
+        "Dimensional Tolerance, Geometrical Tolerance",
+        "Tolerance Grades and Tolerance Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27 Charts",
+        "calculations of dimensional tolerance"
+      ],
+      "raw_text": "08 Hrs. Engineering drawings; dimensioning; introduction to GD&T; data exchange formats (STEP, IGES), Types and Applications of fits. Dimensional Tolerance, Geometrical Tolerance. Tolerance Grades and Tolerance Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 Charts, calculations of dimensional tolerance"
+    },
+    {
+      "unit_number": 5,
+      "title": "CAD APPLICATIONS",
+      "hours": null,
+      "topics": [
+        "CAD tools like AutoCAD, CATIA, etc",
+        "Creating orthographic projections and part models",
+        "Dimensioning and tolerance application in CAD",
+        "Layers, blocks, hatching and annotations",
+        "Importing and exporting technical drawings",
+        "Printing and plotting drawings",
+        "Reading of blue print drawing, Design for manufacturability",
+        "CAD-CAE integration",
+        "industrial case studies"
+      ],
+      "raw_text": "08 Hrs. CAD tools like AutoCAD, CATIA, etc. Creating orthographic projections and part models. Dimensioning and tolerance application in CAD. Layers, blocks, hatching and annotations. Importing and exporting technical drawings. Printing and plotting drawings. Reading of blue print drawing, Design for manufacturability; CAD-CAE integration; industrial case studies"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

@@ -1,0 +1,89 @@
+{
+  "course_slug": "cloud-computing",
+  "course_code": "25CS60TP1278-4",
+  "course_name": "Cloud Computing",
+  "source_file": "MCAAIML-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Traditional server concept",
+      "hours": null,
+      "topics": [
+        "pros and cons",
+        "Need of Virtualized Technology, Benefits of Virtualization",
+        "Hypervisors",
+        "Types of Hypervisors",
+        "Types of virtualizations: Various forms of virtualization: Desktop",
+        "Application",
+        "Server",
+        "Hardware",
+        "Storage",
+        "Memory and I/O virtualization",
+        "Virtualization Vs Containerization, Concept of Containers, Container Orchestration",
+        "Virtualization Technologies",
+        "Accomplishing Virtualization",
+        "Migration: Migration consideration",
+        "Things to do before migration of servers- Discovery",
+        "Assessment and Migration"
+      ],
+      "raw_text": "pros and cons. Need of Virtualized Technology, Benefits of Virtualization. Hypervisors, Types of Hypervisors, Types of virtualizations: Various forms of virtualization: Desktop, Application, Server, Hardware, Storage, Memory and I/O virtualization. Virtualization Vs Containerization, Concept of Containers, Container Orchestration. Virtualization Technologies. Accomplishing Virtualization. Migration: Migration consideration, Things to do before migration of servers- Discovery, Assessment and Migration."
+    },
+    {
+      "unit_number": 2,
+      "title": "Cloud Computing Fundamentals: Cloud deployment models, Cloud service models. Benefits",
+      "hours": null,
+      "topics": [
+        "and challenges of cloud computing",
+        "Regions, Availability zones, Edge locations",
+        "Fundamentals of pricing: Total cost of ownership (TCO) and monthly calculator"
+      ],
+      "raw_text": "and challenges of cloud computing. Regions, Availability zones, Edge locations. Fundamentals of pricing: Total cost of ownership (TCO) and monthly calculator."
+    },
+    {
+      "unit_number": 3,
+      "title": "Compute Services in AWS: Elastic Compute Cloud (EC2) in AWS, Virtual Machine creation",
+      "hours": null,
+      "topics": [
+        "in Windows and Linux platforms",
+        "Remote Desktop Protocol (RDP)",
+        "Secure Shell (SSH) protocol",
+        "Security Groups",
+        "Elastic Beanstalk",
+        "AWS Lambda"
+      ],
+      "raw_text": "in Windows and Linux platforms, Remote Desktop Protocol (RDP), Secure Shell (SSH) protocol, Security Groups, Elastic Beanstalk, AWS Lambda."
+    },
+    {
+      "unit_number": 4,
+      "title": "Concepts of Networking: CIDR Blocks, Subnet Mask, Designing a network. VPC, Subnets",
+      "hours": null,
+      "topics": [
+        "Internet Gateway, Route Table, NAT Gateway, NAT instance",
+        "Load balancer, Autoscaling"
+      ],
+      "raw_text": "Internet Gateway, Route Table, NAT Gateway, NAT instance. Load balancer, Autoscaling."
+    },
+    {
+      "unit_number": 5,
+      "title": "Amazon Web services (AWS): AWS core services: Storage: Simple Storage Service (S3)",
+      "hours": null,
+      "topics": [
+        "Elastic Block Store (EBS)",
+        "Elastic File Store (EFS)",
+        "Content Delivery Network (CDN)",
+        "Cloudfront",
+        "Snowball",
+        "Snowmobile",
+        "Route53"
+      ],
+      "raw_text": "Elastic Block Store (EBS), Elastic File Store (EFS), Content Delivery Network (CDN), Cloudfront, Snowball, Snowmobile, Route53."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

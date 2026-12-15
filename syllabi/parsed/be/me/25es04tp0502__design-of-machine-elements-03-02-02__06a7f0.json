@@ -1,0 +1,78 @@
+{
+  "course_slug": "design-of-machine-elements-03-02-02",
+  "course_code": "25ES04TP0502",
+  "course_name": "Design of Machine Elements 03-02-02",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "FUNDAMENTALS OF MACHINE DESIGN",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2025-26 96 of 148 Design process",
+        "factor of safety",
+        "design standards and codes",
+        "material selection for machine elements",
+        "preferred numbers",
+        "manufacturing considerations in design"
+      ],
+      "raw_text": "06 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 96 of 148 Design process, factor of safety, design standards and codes, material selection for machine elements, preferred numbers, manufacturing considerations in design."
+    },
+    {
+      "unit_number": 2,
+      "title": "DESIGN FOR STATIC AND VARIABLE LOADING",
+      "hours": null,
+      "topics": [
+        "Design for static loading: theories of failure",
+        "design for variable loading: fatigue",
+        "endurance limit and the S-N curve",
+        "factors affecting endurance strength",
+        "basic concept of stress concentration"
+      ],
+      "raw_text": "08 Hrs. Design for static loading: theories of failure, design for variable loading: fatigue, endurance limit and the S-N curve, factors affecting endurance strength, basic concept of stress concentration."
+    },
+    {
+      "unit_number": 3,
+      "title": "DESIGN OF SHAFTS, KEYS AND COUPLINGS",
+      "hours": null,
+      "topics": [
+        "Design of shafts subjected to combined bending and torsion",
+        "ASME code for shaft design",
+        "design of keys",
+        "design of rigid and flexible couplings"
+      ],
+      "raw_text": "08 Hrs. Design of shafts subjected to combined bending and torsion, ASME code for shaft design, design of keys, design of rigid and flexible couplings."
+    },
+    {
+      "unit_number": 4,
+      "title": "DESIGN OF JOINTS",
+      "hours": null,
+      "topics": [
+        "Design of riveted joints",
+        "design of welded joints",
+        "design of threaded fasteners and bolted joints",
+        "basic concept of eccentrically loaded joints"
+      ],
+      "raw_text": "09 Hrs. Design of riveted joints, design of welded joints, design of threaded fasteners and bolted joints, basic concept of eccentrically loaded joints."
+    },
+    {
+      "unit_number": 5,
+      "title": "DESIGN OF SPRINGS AND POWER TRANSMISSION ELEMENTS",
+      "hours": null,
+      "topics": [
+        "Design of helical compression and tension springs",
+        "basic concept of leaf spring design",
+        "design of belt drives",
+        "overview of chain drive design"
+      ],
+      "raw_text": "08 Hrs. Design of helical compression and tension springs, basic concept of leaf spring design, design of belt drives, overview of chain drive design."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

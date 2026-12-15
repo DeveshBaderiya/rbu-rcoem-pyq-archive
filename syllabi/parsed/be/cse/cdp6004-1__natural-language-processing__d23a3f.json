@@ -1,0 +1,30 @@
+{
+  "course_slug": "natural-language-processing",
+  "course_code": "CDP6004-1",
+  "course_name": "Natural Language Processing",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "1.Experiments based on the above syllabus of CDT6004 . 2.Few lab sessi",
+      "hours": null,
+      "topics": [
+        "1.Experiments based on the above syllabus of CDT6004 . 2.Few lab sessions shall be conducted using virtual lab platforms to enhance learning experiences and accessibility. 3.Utilise Hugging Face",
+        "Stanford",
+        "Kaggle",
+        "MIT OpenCourseWare",
+        "OpenAI Learning",
+        "Fast.ai",
+        "AllenNLP like repositories and platforms"
+      ],
+      "raw_text": "1.Experiments based on the above syllabus of CDT6004 . 2.Few lab sessions shall be conducted using virtual lab platforms to enhance learning experiences and accessibility. 3.Utilise Hugging Face, Stanford, Kaggle, MIT OpenCourseWare, OpenAI Learning, Fast.ai, AllenNLP like repositories and platforms."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250618,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

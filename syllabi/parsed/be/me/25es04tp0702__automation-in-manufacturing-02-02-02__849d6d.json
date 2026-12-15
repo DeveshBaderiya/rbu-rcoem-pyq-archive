@@ -1,0 +1,77 @@
+{
+  "course_slug": "automation-in-manufacturing-02-02-02",
+  "course_code": "25ES04TP0702",
+  "course_name": "Automation in Manufacturing 02-02-02",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO AUTOMATION",
+      "hours": null,
+      "topics": [
+        "Definition",
+        "need and types of automation",
+        "levels of automation",
+        "automation strategies",
+        "basic elements of an automated system",
+        "advantages and limitations of automation in manufacturing"
+      ],
+      "raw_text": "06 Hrs. Definition, need and types of automation, levels of automation, automation strategies, basic elements of an automated system, advantages and limitations of automation in manufacturing."
+    },
+    {
+      "unit_number": 2,
+      "title": "HYDRAULIC AND PNEUMATIC SYSTEMS FOR AUTOMATION",
+      "hours": null,
+      "topics": [
+        "Basics of hydraulic and pneumatic systems used in automation",
+        "overview of actuators and valves",
+        "design of simple automation circuits",
+        "applications in manufacturing automation"
+      ],
+      "raw_text": "08 Hrs. Basics of hydraulic and pneumatic systems used in automation, overview of actuators and valves, design of simple automation circuits, applications in manufacturing automation."
+    },
+    {
+      "unit_number": 3,
+      "title": "PROGRAMMABLE LOGIC CONTROLLERS",
+      "hours": null,
+      "topics": [
+        "Introduction to PLC",
+        "architecture of a PLC",
+        "basic concept of ladder logic programming",
+        "PLC input/output devices",
+        "applications of PLC in manufacturing automation"
+      ],
+      "raw_text": "08 Hrs. Introduction to PLC, architecture of a PLC, basic concept of ladder logic programming, PLC input/output devices, applications of PLC in manufacturing automation."
+    },
+    {
+      "unit_number": 4,
+      "title": "ROBOTICS AND MATERIAL HANDLING IN AUTOMATION",
+      "hours": null,
+      "topics": [
+        "Role of industrial robots in automation",
+        "overview of automated material handling systems: conveyors",
+        "AGVs and ASRS",
+        "basic concept of robotic work cell design"
+      ],
+      "raw_text": "09 Hrs. Role of industrial robots in automation, overview of automated material handling systems: conveyors, AGVs and ASRS, basic concept of robotic work cell design."
+    },
+    {
+      "unit_number": 5,
+      "title": "FLEXIBLE MANUFACTURING AND COMPUTER INTEGRATED MANUFACTURING",
+      "hours": null,
+      "topics": [
+        "Flexible manufacturing systems: concept and components",
+        "computer integrated manufacturing (CIM): concept and architecture",
+        "benefits and challenges of CIM implementation"
+      ],
+      "raw_text": "08 Hrs. Flexible manufacturing systems: concept and components, computer integrated manufacturing (CIM): concept and architecture, benefits and challenges of CIM implementation."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

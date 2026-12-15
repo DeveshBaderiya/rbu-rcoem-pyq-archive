@@ -1,0 +1,94 @@
+{
+  "course_slug": "business-analytics-lab",
+  "course_code": "26SM50PR1176",
+  "course_name": "Business Analytics Lab",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Data Cleaning and Preparation",
+      "hours": null,
+      "topics": [
+        "Import an open-source dataset and clean missing values",
+        "duplicates",
+        "and outliers using spreadsheet functions",
+        "validate AI-assisted cleaning logic"
+      ],
+      "raw_text": "Import an open-source dataset and clean missing values, duplicates, and outliers using spreadsheet functions; validate AI-assisted cleaning logic."
+    },
+    {
+      "unit_number": 2,
+      "title": "Management Dashboard Development",
+      "hours": null,
+      "topics": [
+        "Create Pivot Tables and interactive charts to build a business dashboard with descriptive statistical insights"
+      ],
+      "raw_text": "Create Pivot Tables and interactive charts to build a business dashboard with descriptive statistical insights."
+    },
+    {
+      "unit_number": 3,
+      "title": "Monte Carlo Simulation",
+      "hours": null,
+      "topics": [
+        "Develop a spreadsheet-based Monte Carlo simulation using probability distributions to forecast project completion time or sales outcomes"
+      ],
+      "raw_text": "Develop a spreadsheet-based Monte Carlo simulation using probability distributions to forecast project completion time or sales outcomes."
+    },
+    {
+      "unit_number": 4,
+      "title": "A/B Testing Lab",
+      "hours": null,
+      "topics": [
+        "Perform independent-sample t-tests and one-way ANOVA on business datasets to evaluate statistical significance"
+      ],
+      "raw_text": "Perform independent-sample t-tests and one-way ANOVA on business datasets to evaluate statistical significance."
+    },
+    {
+      "unit_number": 5,
+      "title": "AI-Assisted Interpretation Lab",
+      "hours": null,
+      "topics": [
+        "Conduct Chi-Square tests on categorical business data and critically evaluate AI-generated interpretations"
+      ],
+      "raw_text": "Conduct Chi-Square tests on categorical business data and critically evaluate AI-generated interpretations."
+    },
+    {
+      "unit_number": 6,
+      "title": "Simple and Multiple Linear Regression",
+      "hours": null,
+      "topics": [
+        "Perform simple and multiple linear regression to identify significant predictors and interpret regression statistics"
+      ],
+      "raw_text": "Perform simple and multiple linear regression to identify significant predictors and interpret regression statistics."
+    },
+    {
+      "unit_number": 7,
+      "title": "Time Series Decomposition",
+      "hours": null,
+      "topics": [
+        "Decompose a time series into trend",
+        "seasonal",
+        "and irregular components and forecast future demand"
+      ],
+      "raw_text": "Decompose a time series into trend, seasonal, and irregular components and forecast future demand."
+    },
+    {
+      "unit_number": 8,
+      "title": "Product Mix Optimization",
+      "hours": null,
+      "topics": [
+        "Formulate and solve a product mix optimization problem using Excel Solver and interpret the solution. 24 Module 9 Strategic Decision Trees Construct decision trees",
+        "calculate EMV",
+        "and recommend the optimal business decision"
+      ],
+      "raw_text": "Formulate and solve a product mix optimization problem using Excel Solver and interpret the solution. 24 Module 9 Strategic Decision Trees Construct decision trees, calculate EMV, and recommend the optimal business decision."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

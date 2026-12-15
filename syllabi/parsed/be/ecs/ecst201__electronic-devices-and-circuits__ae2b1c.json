@@ -1,0 +1,109 @@
+{
+  "course_slug": "electronic-devices-and-circuits",
+  "course_code": "ECST201",
+  "course_name": "Electronic Devices and Circuits",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Diode Models and Circuits: Terminal Characteristics of Junction Diodes",
+      "hours": 7,
+      "topics": [
+        "Diode Models and Circuits: Terminal Characteristics of Junction Diodes",
+        "Models of P-N Junction Diode",
+        "Small-Signal Model",
+        "Operation in the Reverse Breakdown Region\u2014Zener Diodes",
+        "Zener as a Shunt Regulator",
+        "Applications of PN junction diode \u2500 Rectifier",
+        "Clipper",
+        "Clamper",
+        "DC power supply",
+        "Diode Logic Gates"
+      ],
+      "raw_text": "Diode Models and Circuits: Terminal Characteristics of Junction Diodes, Models of P-N Junction Diode, Small-Signal Model. Operation in the Reverse Breakdown Region\u2014Zener Diodes, Zener as a Shunt Regulator, Applications of PN junction diode \u2500 Rectifier, Clipper, Clamper, DC power supply, Diode Logic Gates."
+    },
+    {
+      "unit_number": 2,
+      "title": "Two Terminal MOS Capacitor: MOS capacitor",
+      "hours": 8,
+      "topics": [
+        "Two Terminal MOS Capacitor: MOS capacitor",
+        "Accumulation",
+        "Depletion and Inversion region of operation",
+        "Charge Distribution",
+        "Depletion Layer Thickness",
+        "Flat-Band Voltage",
+        "Threshold Voltage",
+        "Capacitance-Voltage characteristics: Ideal C-V Characteristics",
+        "Frequency Effects",
+        "Fixed Oxide and Interface Charge Effects"
+      ],
+      "raw_text": "Two Terminal MOS Capacitor: MOS capacitor, Accumulation, Depletion and Inversion region of operation, Charge Distribution, Depletion Layer Thickness, Flat-Band Voltage, Threshold Voltage. Capacitance-Voltage characteristics: Ideal C-V Characteristics, Frequency Effects, Fixed Oxide and Interface Charge Effects."
+    },
+    {
+      "unit_number": 3,
+      "title": "MOS Field Effect Transistor: Device structure and physical operation",
+      "hours": 8,
+      "topics": [
+        "MOS Field Effect Transistor: Device structure and physical operation",
+        "Current\u2013Voltage Characteristics",
+        "MOSFET circuits at DC",
+        "MOSFET in Amplifier Design: The Voltage-Transfer Characteristic (VTC)",
+        "biasing the MOSFET to obtain linear amplification",
+        "Small-Signal Voltage Gain",
+        "Small-Signal Operation and Model"
+      ],
+      "raw_text": "MOS Field Effect Transistor: Device structure and physical operation, Current\u2013Voltage Characteristics, MOSFET circuits at DC, MOSFET in Amplifier Design: The Voltage-Transfer Characteristic (VTC), biasing the MOSFET to obtain linear amplification, Small-Signal Voltage Gain, Small-Signal Operation and Model."
+    },
+    {
+      "unit_number": 4,
+      "title": "Feedback Amplifier and Op-Amp Fundamentals: General Feedback Amplifier",
+      "hours": 8,
+      "topics": [
+        "Feedback Amplifier and Op-Amp Fundamentals: General Feedback Amplifier Structure",
+        "Properties of Negative Feedback",
+        "Characteristics of Operational Amplifier",
+        "Open Loop Op-Amp",
+        "Basic Inverting and Non-Inverting Op-Amp Amplifiers with Negative Feedback",
+        "Op-Amp Parameters & Their Analysis"
+      ],
+      "raw_text": "Feedback Amplifier and Op-Amp Fundamentals: General Feedback Amplifier Structure, Properties of Negative Feedback, Characteristics of Operational Amplifier, Open Loop Op-Amp, Basic Inverting and Non-Inverting Op-Amp Amplifiers with Negative Feedback, Op-Amp Parameters & Their Analysis."
+    },
+    {
+      "unit_number": 5,
+      "title": "Op-Amp Linear and Nonlinear Applications: Voltage Follower",
+      "hours": 7,
+      "topics": [
+        "Op-Amp Linear and Nonlinear Applications: Voltage Follower",
+        "Summing Amplifiers",
+        "Integrators and Differentiators",
+        "Difference Amplifiers & Instrumentation Amplifiers",
+        "Comparators",
+        "Schmitt Trigger Circuits",
+        "Sample/Hold Circuits",
+        "Digital to Analog Converters",
+        "Analog to Digital Converters"
+      ],
+      "raw_text": "Op-Amp Linear and Nonlinear Applications: Voltage Follower, Summing Amplifiers, Integrators and Differentiators, Difference Amplifiers & Instrumentation Amplifiers, Comparators, Schmitt Trigger Circuits, Sample/Hold Circuits, Digital to Analog Converters, Analog to Digital Converters."
+    },
+    {
+      "unit_number": 6,
+      "title": "Oscillators and Active Filters Design: Precision Rectifiers",
+      "hours": 7,
+      "topics": [
+        "Oscillators and Active Filters Design: Precision Rectifiers",
+        "Oscillators: Basic Concept",
+        "Op-Amp Based Sinusoidal Oscillators",
+        "Design of Active Filters"
+      ],
+      "raw_text": "Oscillators and Active Filters Design: Precision Rectifiers, Oscillators: Basic Concept, Op-Amp Based Sinusoidal Oscillators, Design of Active Filters."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

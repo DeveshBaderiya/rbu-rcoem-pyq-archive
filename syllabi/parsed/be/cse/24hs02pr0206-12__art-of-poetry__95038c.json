@@ -1,0 +1,24 @@
+{
+  "course_slug": "art-of-poetry",
+  "course_code": "24HS02PR0206-12",
+  "course_name": "Art of Poetry",
+  "source_file": "RBU-CSE-AIML-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical 1",
+      "hours": null,
+      "topics": [
+        "Practical 1: Art of poetry \u2013 orientation Practical 2: Forms of poetry \u2013 orientation Practical 3: Forms of poetry \u2013 recitation Practical 4: Application of poetry \u2013 orientation Practical 5: Application of poetry \u2013 practical session Practical 6: Poetry and aesthetics Practical 7: Writing poetry \u2013 orientation Practical 8: Writing poetry \u2013 writing sessions"
+      ],
+      "raw_text": "Practical 1: Art of poetry \u2013 orientation Practical 2: Forms of poetry \u2013 orientation Practical 3: Forms of poetry \u2013 recitation Practical 4: Application of poetry \u2013 orientation Practical 5: Application of poetry \u2013 practical session Practical 6: Poetry and aesthetics Practical 7: Writing poetry \u2013 orientation Practical 8: Writing poetry \u2013 writing sessions"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

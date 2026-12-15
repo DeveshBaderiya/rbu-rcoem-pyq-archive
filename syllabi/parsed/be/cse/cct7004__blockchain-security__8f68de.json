@@ -1,0 +1,98 @@
+{
+  "course_slug": "blockchain-security",
+  "course_code": "CCT7004",
+  "course_name": "Blockchain Security",
+  "source_file": "RBU-CSE-CS-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Blockchain Introduction: Blockchain Technology Mechanisms & Networks, Blockchain Origins",
+      "hours": null,
+      "topics": [
+        "Blockchain Objectives",
+        "Blockchain Users & Adoption",
+        "Blockchain Challenges",
+        "P2P Systems",
+        "Hash Pointers and Data Structures",
+        "Blockchain Transactions"
+      ],
+      "raw_text": "Blockchain Objectives, Blockchain Users & Adoption, Blockchain Challenges, P2P Systems, Hash Pointers and Data Structures, Blockchain Transactions"
+    },
+    {
+      "unit_number": 2,
+      "title": "Consensus Mechanism: ermissioned Blockchain, Permisionless Blockchain, Different Consensus",
+      "hours": null,
+      "topics": [
+        "Mechanism- Proof of Work",
+        "Proof of Stake",
+        "Proof of Activity",
+        "Proof of Burn",
+        "Proof of Elapsed Time",
+        "Proof of Authority",
+        "Proof of Importance"
+      ],
+      "raw_text": "Mechanism- Proof of Work, Proof of Stake, Proof of Activity, Proof of Burn, Proof of Elapsed Time, Proof of Authority, Proof of Importance."
+    },
+    {
+      "unit_number": 3,
+      "title": "Cryptography Fundamentals: Encryption, Digital Signatures, Public-Key Cryptography, Private Key",
+      "hours": null,
+      "topics": [
+        "Cryptography",
+        "Distributed Denial-of-Service (DDoS) Attack",
+        "51% Attack",
+        "Double spending problem",
+        "Merkel Tree",
+        "Security Threats to Blockchain Technology"
+      ],
+      "raw_text": "Cryptography, Distributed Denial-of-Service (DDoS) Attack, 51% Attack, Double spending problem, Merkel Tree, Security Threats to Blockchain Technology"
+    },
+    {
+      "unit_number": 4,
+      "title": "Crypto currency and Wallet: Types of Wallet, Desktop Wallet, App based Wallet, Browser based",
+      "hours": null,
+      "topics": [
+        "wallet",
+        "Metamask",
+        "Creating a account in Metamask",
+        "Use of faucet to fund wallet",
+        "transfer of cryptocurrency in metamask"
+      ],
+      "raw_text": "wallet, Metamask, Creating a account in Metamask, Use of faucet to fund wallet, transfer of cryptocurrency in metamask."
+    },
+    {
+      "unit_number": 5,
+      "title": "Smart contract and Ethereum Overview of Ethereum, Writing Smart Contract in Solidity, Remix IDE",
+      "hours": null,
+      "topics": [
+        "Different networks of ethereum",
+        "understanding blocks in blockchain",
+        "compilation and deployment of smart contracts in Remix"
+      ],
+      "raw_text": ", Different networks of ethereum, understanding blocks in blockchain, compilation and deployment of smart contracts in Remix"
+    },
+    {
+      "unit_number": 6,
+      "title": "Use Cases: Enterprise application of Block chain: Cross border payments, Know Your Customer",
+      "hours": null,
+      "topics": [
+        "(KYC)",
+        "Food Security",
+        "Block chain enabled Trade",
+        "We Trade \u2013 Trade Finance Network",
+        "Supply Chain Financing",
+        "Identity on Block chain",
+        "Blockchain in energy sector",
+        "Blockchain in governance"
+      ],
+      "raw_text": "(KYC), Food Security, Block chain enabled Trade, We Trade \u2013 Trade Finance Network, Supply Chain Financing, Identity on Block chain, Blockchain in energy sector, Blockchain in governance"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,111 @@
+{
+  "course_slug": "software-engineering",
+  "course_code": "ITT4003",
+  "course_name": "Software Engineering",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Software Engineering, Software Myths, Software Engineering-A Layered",
+      "hours": null,
+      "topics": [
+        "Technology",
+        "Software Process Framework",
+        "Software Process Models",
+        "The Waterfall Model",
+        "Incremental Process Models",
+        "Evolutionary Process Models",
+        "Specialized Process Models",
+        "The Unified Process Model",
+        "Agile Process Model: Extreme Programming (XP)",
+        "Adaptive Software Development (ASD)",
+        "Scrum",
+        "Dynamic System Development Method (DSDM)",
+        "Case Studies"
+      ],
+      "raw_text": "Technology, Software Process Framework, Software Process Models, The Waterfall Model, Incremental Process Models, Evolutionary Process Models, Specialized Process Models, The Unified Process Model, Agile Process Model: Extreme Programming (XP), Adaptive Software Development (ASD), Scrum, Dynamic System Development Method (DSDM), Case Studies"
+    },
+    {
+      "unit_number": 2,
+      "title": "Requirement Analysis, Software Requirements Specification: Functional, Non-Functional",
+      "hours": null,
+      "topics": [
+        "Requirements, User requirement, System requirements",
+        "Software Project Management- Process Metrics",
+        "Software Measurement",
+        "Project Evaluation and Estimation Techniques: Decomposition Techniques",
+        "LOC -based Estimation",
+        "Function Point based Estimation",
+        "Cost Estimation",
+        "Project Scheduling",
+        "Risk Management -Risk Strategies",
+        "Software Risks",
+        "Risk Identification",
+        "Risk Refinement",
+        "Risk Mitigation",
+        "Monitoring and Management",
+        "RMMM plan"
+      ],
+      "raw_text": "Requirements, User requirement, System requirements. Software Project Management- Process Metrics, Software Measurement, Project Evaluation and Estimation Techniques: Decomposition Techniques, LOC -based Estimation, Function Point based Estimation, Cost Estimation, Project Scheduling. Risk Management -Risk Strategies, Software Risks, Risk Identification, Risk Refinement, Risk Mitigation, Monitoring and Management, RMMM plan"
+    },
+    {
+      "unit_number": 3,
+      "title": "Unified Modelling Language diagrams for designing using StarUML: Use Case Diagram, Activity",
+      "hours": null,
+      "topics": [
+        "diagram",
+        "Data Flow Diagram",
+        "Entity Relationship (ER) Diagram",
+        "Class Diagram and their usage",
+        "Case studies"
+      ],
+      "raw_text": "diagram, Data Flow Diagram, Entity Relationship (ER) Diagram, Class Diagram and their usage, Case studies"
+    },
+    {
+      "unit_number": 4,
+      "title": "Quality Management - Quality Concepts, Software Quality Assurance, Software Reviews, Formal",
+      "hours": null,
+      "topics": [
+        "Technical Review",
+        "Statistical Software Quality Assurance",
+        "Software Reliability",
+        "Change Management - Software Configuration Management",
+        "SCM Repository",
+        "SCM Process"
+      ],
+      "raw_text": "Technical Review, Statistical Software Quality Assurance, Software Reliability, Change Management - Software Configuration Management, SCM Repository, SCM Process"
+    },
+    {
+      "unit_number": 5,
+      "title": "Software Design Fundamentals- Design Concepts, Effective Modular Design, User Interface Design",
+      "hours": null,
+      "topics": [
+        "Dashboard designing, guidelines and standards, Case Studies"
+      ],
+      "raw_text": "Dashboard designing, guidelines and standards, Case Studies"
+    },
+    {
+      "unit_number": 6,
+      "title": "Software Testing Techniques- Testing Life Cycle, Unit Testing, Integration Testing, Validation",
+      "hours": null,
+      "topics": [
+        "Testing, System Testing, Debugging",
+        "Software Testing fundamentals",
+        "Black Box Testing",
+        "White Box Testing",
+        "Automated Testing using Selenium",
+        "Software Re-engineering",
+        "Reverse Engineering",
+        "Restructuring"
+      ],
+      "raw_text": "Testing, System Testing, Debugging. Software Testing fundamentals, Black Box Testing, White Box Testing, Automated Testing using Selenium, Software Re-engineering, Reverse Engineering, Restructuring"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

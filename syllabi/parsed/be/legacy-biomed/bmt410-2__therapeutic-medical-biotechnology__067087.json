@@ -1,0 +1,76 @@
+{
+  "course_slug": "therapeutic-medical-biotechnology",
+  "course_code": "BMT410-2",
+  "course_name": "Therapeutic Medical Biotechnology",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Gene therapy; Intracellular barriers to gene delivery; Overview of inherited and acquired diseases for gene",
+      "hours": null,
+      "topics": [
+        "therapy",
+        "Retro and adeno virus mediated gene transfer",
+        "Liposome and nanoparticles mediated gene delivery",
+        "Gene silencing technology",
+        "siRNA- Concept, delivery and therapeutic applications in treatment of influenza and",
+        "HIV/AIDS",
+        "Tissue and organ transplantation",
+        "Transgenics and their uses",
+        "Cloning",
+        "Ethical issues"
+      ],
+      "raw_text": "therapy; Retro and adeno virus mediated gene transfer; Liposome and nanoparticles mediated gene delivery. Gene silencing technology; siRNA- Concept, delivery and therapeutic applications in treatment of influenza and | HIV/AIDS; Tissue and organ transplantation; Transgenics and their uses; Cloning; Ethical issues"
+    },
+    {
+      "unit_number": 2,
+      "title": "Proteomics and drug discovery: High throughput screening for drug discovery; Identification of drug targets",
+      "hours": null,
+      "topics": [
+        "Pharmacogenomics and pharamacogenetics and drug development",
+        "Toxicogenomics",
+        "Metagenomics"
+      ],
+      "raw_text": "Pharmacogenomics and pharamacogenetics and drug development; Toxicogenomics; Metagenomics."
+    },
+    {
+      "unit_number": 3,
+      "title": "Nanobiotechnology for drug discovery, protein and peptide based compounds for cancer and diabetes, drug",
+      "hours": null,
+      "topics": [
+        "delivery - nanoparticle based drug delivery",
+        "lipid nanoparticles",
+        "vaccination",
+        "cell therapy",
+        "Gene therapy",
+        "Ethical, safety and regulatory issues of nanomedicine",
+        "Physicochemical characteristics of nanomaterials",
+        "Nanoparticle interaction with biological membrane",
+        "Neurotoxicology"
+      ],
+      "raw_text": "delivery - nanoparticle based drug delivery, lipid nanoparticles, vaccination, cell therapy, Gene therapy. Ethical, safety and regulatory issues of nanomedicine. Physicochemical characteristics of nanomaterials, Nanoparticle interaction with biological membrane, Neurotoxicology."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction and importance of clinical research, Drug Development and phases of Clinical trials, Designing",
+      "hours": null,
+      "topics": [
+        "clinical Trials",
+        "Protocol designing",
+        "Ethical issues in clinical research",
+        "ICH-GCP Guidelines",
+        "Informed consent process",
+        "Role of CRC and CRA in clinical trials",
+        "Pharmacovigilance"
+      ],
+      "raw_text": "clinical Trials, Protocol designing, Ethical issues in clinical research, ICH-GCP Guidelines, Informed consent process, Role of CRC and CRA in clinical trials, Pharmacovigilance."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

@@ -1,0 +1,79 @@
+{
+  "course_slug": "computer-aided-engineering-03-02-02",
+  "course_code": "25ES04TP0602",
+  "course_name": "Computer Aided Engineering 03-02-02",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO FINITE ELEMENT ANALYSIS",
+      "hours": null,
+      "topics": [
+        "Basic concept of the finite element method",
+        "general steps in FEA",
+        "discretization of a domain",
+        "types of elements",
+        "basic concept of shape functions",
+        "applications of FEA in mechanical engineering"
+      ],
+      "raw_text": "06 Hrs. Basic concept of the finite element method, general steps in FEA, discretization of a domain, types of elements, basic concept of shape functions, applications of FEA in mechanical engineering."
+    },
+    {
+      "unit_number": 2,
+      "title": "FINITE ELEMENT FORMULATION",
+      "hours": null,
+      "topics": [
+        "Stiffness matrix formulation for bar and truss elements",
+        "basic concept of beam elements",
+        "overview of formulation for two-dimensional elements (CST)",
+        "assembly of element equations",
+        "boundary conditions"
+      ],
+      "raw_text": "08 Hrs. Stiffness matrix formulation for bar and truss elements, basic concept of beam elements, overview of formulation for two-dimensional elements (CST), assembly of element equations, boundary conditions."
+    },
+    {
+      "unit_number": 3,
+      "title": "STRUCTURAL ANALYSIS USING CAE SOFTWARE",
+      "hours": null,
+      "topics": [
+        "Pre-processing: geometry cleanup",
+        "meshing techniques and mesh quality",
+        "material properties and boundary conditions",
+        "static structural analysis of simple components using CAE software",
+        "post- processing of results"
+      ],
+      "raw_text": "08 Hrs. Pre-processing: geometry cleanup, meshing techniques and mesh quality, material properties and boundary conditions, static structural analysis of simple components using CAE software, post- processing of results."
+    },
+    {
+      "unit_number": 4,
+      "title": "THERMAL AND MODAL ANALYSIS USING CAE SOFTWARE",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2025-26 103 of 148 Basics of steady state and transient thermal analysis using CAE software",
+        "basics of modal analysis: natural frequencies and mode shapes",
+        "basic concept of coupled thermal-structural analysis"
+      ],
+      "raw_text": "09 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 103 of 148 Basics of steady state and transient thermal analysis using CAE software, basics of modal analysis: natural frequencies and mode shapes, basic concept of coupled thermal-structural analysis."
+    },
+    {
+      "unit_number": 5,
+      "title": "RESULT INTERPRETATION AND VALIDATION",
+      "hours": null,
+      "topics": [
+        "Convergence study",
+        "mesh sensitivity analysis",
+        "validation of FEA results with analytical/experimental data",
+        "basic concept of error estimation",
+        "case studies of CAE application in mechanical component design"
+      ],
+      "raw_text": "08 Hrs. Convergence study, mesh sensitivity analysis, validation of FEA results with analytical/experimental data, basic concept of error estimation, case studies of CAE application in mechanical component design."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

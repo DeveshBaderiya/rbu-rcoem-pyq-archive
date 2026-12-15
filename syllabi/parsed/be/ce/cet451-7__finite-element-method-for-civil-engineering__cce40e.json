@@ -1,0 +1,50 @@
+{
+  "course_slug": "finite-element-method-for-civil-engineering",
+  "course_code": "CET451-7",
+  "course_name": "Finite Element Method for Civil Engineering",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Introduction : Principles of Finite Element Method",
+        "Classification of elements",
+        "Element shapes",
+        "Nodes",
+        "Nodal unknowns",
+        "Discretization",
+        "Coordinate systems,Advantages of FEA",
+        "steps involved in FEA",
+        "Principles of Elasticity : Equilibrium equation",
+        "Stress-Strain relationship",
+        "Strain-Displacement matrix",
+        "Rayleigh Ritz Method : Principal of minimum potential energy",
+        "Analysis of simple axially loaded members and beams",
+        "One dimensional Problem : Shape function",
+        "formulation of bar element",
+        "Assembly of stiffness matrix",
+        "analysis of truss",
+        "Lagrange Interpolation Technique",
+        "three nodded bar elements",
+        "Formulation of beam element",
+        "Analysis of continuous beams",
+        "Two dimensional problems : Formulation of CST element",
+        "Analysis of Plain Strain",
+        "Plane Stress and Axisymmetric problems",
+        "Computer Application : Introduction to commercial package",
+        "preprocessor",
+        "solver and post processor"
+      ],
+      "raw_text": "Introduction : Principles of Finite Element Method, Classification of elements, Element shapes, Nodes, Nodal unknowns, Discretization, Coordinate systems,Advantages of FEA, steps involved in FEA. Principles of Elasticity : Equilibrium equation, Stress-Strain relationship, Strain-Displacement matrix. Rayleigh Ritz Method : Principal of minimum potential energy, Analysis of simple axially loaded members and beams. One dimensional Problem : Shape function, formulation of bar element, Assembly of stiffness matrix, analysis of truss, Lagrange Interpolation Technique, three nodded bar elements, Formulation of beam element, Analysis of continuous beams. Two dimensional problems : Formulation of CST element, Analysis of Plain Strain, Plane Stress and Axisymmetric problems. Computer Application : Introduction to commercial package, preprocessor, solver and post processor."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

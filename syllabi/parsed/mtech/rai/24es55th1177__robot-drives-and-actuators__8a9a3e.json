@@ -1,0 +1,108 @@
+{
+  "course_slug": "robot-drives-and-actuators",
+  "course_code": "24ES55TH1177",
+  "course_name": "Robot Drives and Actuators",
+  "source_file": "M.-Tech.Ind-Automation-Robotics-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Drives and Actuation Systems",
+      "hours": null,
+      "topics": [
+        "Overview of robotic drive systems: electric",
+        "hydraulic",
+        "pneumatic",
+        "Comparison of drive systems: efficiency",
+        "precision",
+        "speed",
+        "torque",
+        "cost",
+        "Performance requirements of robot actuators",
+        "Torque-speed characteristics and actuator selection criteria"
+      ],
+      "raw_text": "Overview of robotic drive systems: electric, hydraulic, pneumatic, Comparison of drive systems: efficiency, precision, speed, torque, cost. Performance requirements of robot actuators, Torque-speed characteristics and actuator selection criteria"
+    },
+    {
+      "unit_number": 2,
+      "title": "Electric Drives and Actuators",
+      "hours": null,
+      "topics": [
+        "DC motors: brushed",
+        "brushless",
+        "Stepper motors: types",
+        "working principles",
+        "drive techniques",
+        "Servo motors: characteristics",
+        "feedback control",
+        "encoders",
+        "Motor drivers and control circuits",
+        "Torque and velocity control using PWM and current regulation",
+        "Inverter-based drives and motion controllers"
+      ],
+      "raw_text": "DC motors: brushed, brushless, Stepper motors: types, working principles, drive techniques, Servo motors: characteristics, feedback control, encoders, Motor drivers and control circuits, Torque and velocity control using PWM and current regulation, Inverter-based drives and motion controllers"
+    },
+    {
+      "unit_number": 3,
+      "title": "Hydraulic and Pneumatic Drives",
+      "hours": null,
+      "topics": [
+        "Principles of fluid power systems",
+        "Components: pumps",
+        "compressors",
+        "valves",
+        "cylinders",
+        "actuators",
+        "Hydraulic actuators: linear and rotary",
+        "modeling and control",
+        "Pneumatic actuators and control logic",
+        "Directional control valves and electro-pneumatic systems",
+        "Energy efficiency and response time comparison"
+      ],
+      "raw_text": "Principles of fluid power systems, Components: pumps, compressors, valves, cylinders, actuators, Hydraulic actuators: linear and rotary, modeling and control, Pneumatic actuators and control logic, Directional control valves and electro-pneumatic systems, Energy efficiency and response time comparison"
+    },
+    {
+      "unit_number": 4,
+      "title": "Modeling and Dynamics of Actuators",
+      "hours": null,
+      "topics": [
+        "Modeling of electrical",
+        "hydraulic",
+        "and pneumatic actuators",
+        "Transfer functions and state-space models",
+        "Dynamic response",
+        "steady-state and transient analysis",
+        "Friction",
+        "backlash",
+        "compliance",
+        "and other non-ideal effects",
+        "Force/torque generation and motion equations"
+      ],
+      "raw_text": "Modeling of electrical, hydraulic, and pneumatic actuators, Transfer functions and state-space models, Dynamic response, steady-state and transient analysis, Friction, backlash, compliance, and other non-ideal effects, Force/torque generation and motion equations"
+    },
+    {
+      "unit_number": 5,
+      "title": "Drive System Integration and Control",
+      "hours": null,
+      "topics": [
+        "Motor sizing and selection for robotic joints",
+        "Drive architecture in industrial robots",
+        "Closed-loop control of actuators: PID",
+        "feedforward",
+        "cascade control",
+        "Sensor feedback and encoder interfacing",
+        "Safety and protection systems for drive units",
+        "Case studies: industrial robot arms",
+        "AGVs",
+        "collaborative robots"
+      ],
+      "raw_text": "Motor sizing and selection for robotic joints, Drive architecture in industrial robots, Closed-loop control of actuators: PID, feedforward, cascade control, Sensor feedback and encoder interfacing, Safety and protection systems for drive units, Case studies: industrial robot arms, AGVs, collaborative robots"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

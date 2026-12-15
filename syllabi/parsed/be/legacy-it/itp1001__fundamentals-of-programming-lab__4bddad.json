@@ -1,0 +1,69 @@
+{
+  "course_slug": "fundamentals-of-programming-lab",
+  "course_code": "ITP1001",
+  "course_name": "Fundamentals of Programming Lab",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Number Systems, Logic and Boolean algebra, Logic Gates & Truth Tables, DE Morgan\u2019s law",
+      "hours": null,
+      "topics": [
+        "Digital Logic Family, Karnaugh maps, Quine McCluskey minimization technique"
+      ],
+      "raw_text": "Digital Logic Family, Karnaugh maps, Quine McCluskey minimization technique."
+    },
+    {
+      "unit_number": 2,
+      "title": "Code Converters, Multiplexers, Demultiplexers, Encoders, Decoders, Adder, Subtractors",
+      "hours": null,
+      "topics": [
+        "Minimization of combinational circuits"
+      ],
+      "raw_text": "Minimization of combinational circuits."
+    },
+    {
+      "unit_number": 3,
+      "title": "Flip-flops and latches: D, T, S/R, J/K & J/K Master Slave flip-flops, Excitation table, Conversion",
+      "hours": null,
+      "topics": [
+        "of one type of F/F to another"
+      ],
+      "raw_text": "of one type of F/F to another."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Memory, ROM, RAM, Array of RAM ICs, Read only PLA, PAL Memory",
+      "hours": null,
+      "topics": [
+        "Introduction to Memory, ROM, RAM, Array of RAM ICs, Read only PLA, PAL Memory"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Registers, Sequential circuit Analysis-Input equations, state table, analysis, and design, Moore",
+      "hours": null,
+      "topics": [
+        "& Mealy Circuits"
+      ],
+      "raw_text": "& Mealy Circuits."
+    },
+    {
+      "unit_number": 6,
+      "title": "Counters, asynchronous and synchronous design using state and excitation tables",
+      "hours": null,
+      "topics": [
+        "Counters, asynchronous and synchronous design using state and excitation tables"
+      ],
+      "raw_text": ""
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

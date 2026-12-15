@@ -1,0 +1,106 @@
+{
+  "course_slug": "generative-ai",
+  "course_code": "26EE05TH0704",
+  "course_name": "Generative AI",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Generative AI Generative AI, Overview, history, applications",
+      "hours": null,
+      "topics": [
+        "Generative vs",
+        "Discriminative models",
+        "Latent variables and representation learning",
+        "Types of generative models",
+        "challenges in Generative AI",
+        "Generative Model Lifecycle",
+        "Evaluation metrics: FID",
+        "BLEU",
+        "Perplexity"
+      ],
+      "raw_text": "Generative vs. Discriminative models, Latent variables and representation learning, Types of generative models, challenges in Generative AI, Generative Model Lifecycle, Evaluation metrics: FID, IS, BLEU, Perplexity"
+    },
+    {
+      "unit_number": 2,
+      "title": "Autoencoders and GANs. Autoencoders (AE): basic, denoising, and variational",
+      "hours": null,
+      "topics": [
+        "(VAE)",
+        "Latent space interpretation and reconstruction loss",
+        "GANs: Generator-Discriminator framework",
+        "adversarial training",
+        "Variants: DCGAN",
+        "WGAN",
+        "Conditional GAN",
+        "CycleGAN",
+        "StyleGAN",
+        "Training challenges and stabilization techniques"
+      ],
+      "raw_text": "(VAE), Latent space interpretation and reconstruction loss, GANs: Generator-Discriminator framework, adversarial training, Variants: DCGAN, WGAN, Conditional GAN, CycleGAN, StyleGAN, Training challenges and stabilization techniques."
+    },
+    {
+      "unit_number": 3,
+      "title": "Large Language Models and Transformer Architectures",
+      "hours": null,
+      "topics": [
+        "Introduction to LLMs",
+        "Evolution",
+        "Transformer architecture: self-attention",
+        "encoder-decoder structure",
+        "GPT",
+        "BERT",
+        "LLaMA",
+        "DALL\u00b7E",
+        "fine-tuning paradigms",
+        "Applications: summarization",
+        "translation",
+        "code generation",
+        "chatbots",
+        "challenges and limitations"
+      ],
+      "raw_text": "Introduction to LLMs, Evolution, Transformer architecture: self-attention, encoder-decoder structure, GPT, BERT, T5, LLaMA, DALL\u00b7E, fine-tuning paradigms, Applications: summarization, translation, code generation, chatbots, challenges and limitations."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Prompt Engineering",
+      "hours": null,
+      "topics": [
+        "Prompt Engineering basics",
+        "Prompting strategies: zero-shot",
+        "few-shot",
+        "chain-of-thought Self- consistency Meta-prompting",
+        "Key Elements of Effective Prompts",
+        "Prompting in multimodal models: CLIP",
+        "DALL\u00b7E",
+        "Stable Diffusion",
+        "Evaluation of prompts and prompt optimization"
+      ],
+      "raw_text": "Prompt Engineering basics, Prompting strategies: zero-shot, few-shot, chain-of-thought Self- consistency Meta-prompting, Key Elements of Effective Prompts, Prompting in multimodal models: CLIP, DALL\u00b7E, Stable Diffusion, Evaluation of prompts and prompt optimization"
+    },
+    {
+      "unit_number": 5,
+      "title": "Explainable and Responsible Generative AI",
+      "hours": null,
+      "topics": [
+        "Explainable AI basics",
+        "XAI techniques: SHAP",
+        "LIME",
+        "Integrated Gradients",
+        "attention visualization",
+        "Explainability in LLMs and GANs",
+        "Responsible AI: principles",
+        "bias and 159 fairness in generative models",
+        "Regulatory frameworks and ethical guidelines (EU AI Act, OECD AI Principles, NIST AI Risk Framework)"
+      ],
+      "raw_text": "Explainable AI basics, XAI techniques: SHAP, LIME, Integrated Gradients, attention visualization, Explainability in LLMs and GANs. Responsible AI: principles, bias and Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 159 fairness in generative models, Regulatory frameworks and ethical guidelines (EU AI Act, OECD AI Principles, NIST AI Risk Framework)"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

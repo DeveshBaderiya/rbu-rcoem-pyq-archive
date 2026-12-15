@@ -1,0 +1,49 @@
+{
+  "course_slug": "digital-system-design",
+  "course_code": "25EE51TP0102",
+  "course_name": "Digital System Design",
+  "source_file": "Scheme-M.-Tech.-VLSI-RBU-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Hardware Description Languages",
+      "hours": null,
+      "topics": [
+        "Introduction to HDL: Basic Language Elements",
+        "Syntax and Semantics HDL",
+        "Modeling Styles for building blocks",
+        "use of Procedures \u2013functions / Task \u2013function in designs",
+        "Attributes",
+        "Writing Test Benches",
+        "Handling Text files",
+        "Combinational & Sequential Design examples :Adders",
+        "Multipliers",
+        "ALU",
+        "Memories",
+        "FSM",
+        "FIFO System Design Flow: Top-Down and Bottom-Up methodology",
+        "Word Length Determination",
+        "Data Path Control Path",
+        "Implementation of DSP algorithm Synthesis- Analysis and Introduction to Optimization Techniques: Methodology",
+        "Logic Synthesis of HDL",
+        "Critical Path analysis",
+        "Speed",
+        "Area and Power optimizations at Architectural level",
+        "Timing and Signal Integrity: Timing Basics and Signal integrity",
+        "Dealing with Clock Skew and Jitter",
+        "Synchronizers Programmable ASICs: Technology Overview",
+        "CLBs",
+        "Architecture",
+        "Realization of functions in FPGA"
+      ],
+      "raw_text": "Introduction to HDL: Basic Language Elements, Syntax and Semantics HDL, Modeling Styles for building blocks, use of Procedures \u2013functions / Task \u2013function in designs, Attributes, Writing Test Benches, Handling Text files, Combinational & Sequential Design examples :Adders, Multipliers, ALU, Memories, FSM, FIFO System Design Flow: Top-Down and Bottom-Up methodology, Word Length Determination, Data Path Control Path, Implementation of DSP algorithm Synthesis- Analysis and Introduction to Optimization Techniques: Methodology, Logic Synthesis of HDL, Critical Path analysis, Speed, Area and Power optimizations at Architectural level, Timing and Signal Integrity: Timing Basics and Signal integrity, Dealing with Clock Skew and Jitter, Synchronizers Programmable ASICs: Technology Overview, CLBs, Architecture, Realization of functions in FPGA"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "VLSI Design",
+  "dept_slug": "vlsi"
+}

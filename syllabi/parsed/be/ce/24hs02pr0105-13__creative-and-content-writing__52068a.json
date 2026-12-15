@@ -1,0 +1,42 @@
+{
+  "course_slug": "creative-and-content-writing",
+  "course_code": "24HS02PR0105-13",
+  "course_name": "Creative and content writing",
+  "source_file": "RBU-Civil-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "CreativeWriting",
+      "hours": null,
+      "topics": [
+        "Practical1:IntroductiontoCreativeandContentWriting Practical2: CharacterandStoryDevelopment Practical3:CraftingCompellingNarratives"
+      ],
+      "raw_text": "Practical1:IntroductiontoCreativeandContentWriting Practical2: CharacterandStoryDevelopment Practical3:CraftingCompellingNarratives"
+    },
+    {
+      "unit_number": 2,
+      "title": "ContentWriting",
+      "hours": null,
+      "topics": [
+        "Practical4:SEOandDigitalContentStrategies Practical5:WritingforMedia Practical6:Tools"
+      ],
+      "raw_text": "Practical4:SEOandDigitalContentStrategies Practical5:WritingforMedia Practical6:Tools"
+    },
+    {
+      "unit_number": 3,
+      "title": "ContentCreation",
+      "hours": null,
+      "topics": [
+        "Practical7:DigitalStorytelling Practical8:CreativePortfolioLaunch"
+      ],
+      "raw_text": "Practical7:DigitalStorytelling Practical8:CreativePortfolioLaunch"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

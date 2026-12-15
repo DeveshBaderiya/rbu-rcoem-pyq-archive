@@ -1,0 +1,28 @@
+{
+  "course_slug": "adventure-sports",
+  "course_code": "24HS04PR0102-1",
+  "course_name": "Adventure Sports",
+  "source_file": "BCA-2024-2028.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Pattern of Classes",
+      "hours": null,
+      "topics": [
+        "Tent pitching, knot practice session and Tent allotment 2",
+        "Activities like Jumaring and Climbing 3",
+        "Individual challenge like Burma bridge, ladder bridge, multi vine 4",
+        "Group Task like improvise raft making and Kayaking 5. activities like Archery rifle shooting",
+        "cycle ride Pattern of Classes: 2 Days and 1 Night Camp"
+      ],
+      "raw_text": "1. Tent pitching, knot practice session and Tent allotment 2. Activities like Jumaring and Climbing 3. Individual challenge like Burma bridge, ladder bridge, multi vine 4. Group Task like improvise raft making and Kayaking 5. activities like Archery rifle shooting, cycle ride Pattern of Classes: 2 Days and 1 Night Camp"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

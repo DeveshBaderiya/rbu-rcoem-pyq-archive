@@ -1,0 +1,54 @@
+{
+  "course_slug": "spreadsheet-lab",
+  "course_code": "26SM50PR1175",
+  "course_name": "Spreadsheet Lab",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to spreadsheets and business applications; Spreadsheet interface (Workbook, worksheet, rows",
+      "hours": null,
+      "topics": [
+        "columns, cells",
+        "Data entry and formatting",
+        "Sorting and filtering",
+        "Basic formulas: SUM, AVERAGE, COUNT"
+      ],
+      "raw_text": "columns, cells); Data entry and formatting; Sorting and filtering; Basic formulas: SUM, AVERAGE, COUNT."
+    },
+    {
+      "unit_number": 2,
+      "title": "Logical functions: IF, AND, OR; Lookup functions: VLOOKUP, HLOOKUP; Text functions: LEFT",
+      "hours": null,
+      "topics": [
+        "RIGHT, CONCAT"
+      ],
+      "raw_text": "RIGHT, CONCAT."
+    },
+    {
+      "unit_number": 3,
+      "title": "Pivot Tables and Pivot Charts; Conditional formatting; Data validation; What-if analysis (Goal Seek",
+      "hours": null,
+      "topics": [
+        "Scenario Manager"
+      ],
+      "raw_text": "Scenario Manager)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Charts: Bar, Line, Pie; Designing simple dashboards; Introduction to business reporting; Case study using",
+      "hours": null,
+      "topics": [
+        "sales/marketing dataset"
+      ],
+      "raw_text": "sales/marketing dataset."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

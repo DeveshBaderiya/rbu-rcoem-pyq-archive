@@ -1,0 +1,56 @@
+{
+  "course_slug": "fundamentals-of-indian-classical-dance-bharatnatyam",
+  "course_code": "HUP0001-1",
+  "course_name": "Fundamentals of Indian Classical Dance: Bharatnatyam",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Orientation in Bharatnatyam 2",
+      "hours": null,
+      "topics": [
+        "Orientation in Bharatnatyam 2",
+        "Tattu Adavu till 8, Naatta Adavu 4 Steps, Pakka Adavu 1 step, Metta Adavu 1 Step, Kuditta"
+      ],
+      "raw_text": "1. Orientation in Bharatnatyam 2. Tattu Adavu till 8, Naatta Adavu 4 Steps, Pakka Adavu 1 step, Metta Adavu 1 Step, Kuditta"
+    },
+    {
+      "unit_number": 2,
+      "title": "Metta Adavu 4 Steps",
+      "hours": null,
+      "topics": [
+        "Practice sessions 4",
+        "Tatta Kuditta Adavu (Metta)",
+        "Tatta Kuditta Adavu (Metta) 2 Steps",
+        "Tirmanam Adavu 3 Steps",
+        "Kattu Adav-3 Steps",
+        "Kattu Adav-3 Steps 5",
+        "Practice sessions 6",
+        "Tiramanam (front) 3 Steps, Repeat of Tiramanam (Overhead) 3 Steps 7",
+        "Practice sessions 8",
+        "Final practice sessions and performances"
+      ],
+      "raw_text": "3. Practice sessions 4. Tatta Kuditta Adavu (Metta), Tatta Kuditta Adavu (Metta) 2 Steps, Tirmanam Adavu 3 Steps, Kattu Adav-3 Steps, Kattu Adav-3 Steps 5. Practice sessions 6. Tiramanam (front) 3 Steps, Repeat of Tiramanam (Overhead) 3 Steps 7. Practice sessions 8. Final practice sessions and performances."
+    },
+    {
+      "unit_number": 3,
+      "title": "Recommended Reading",
+      "hours": null,
+      "topics": [
+        "Introduction to Bharata's Natyasastra, Adya Rangacharya, 2011 2",
+        "The Natyasastra and the Body in Performance: Essays on the Ancient Text",
+        "edited by Sreenath Nair",
+        "Bharatanatyam How to ... : A Step-by-step Approach to Learn the Classical Form",
+        "Eshwar Jayalakshmi"
+      ],
+      "raw_text": "1. Introduction to Bharata's Natyasastra, Adya Rangacharya, 2011 2. The Natyasastra and the Body in Performance: Essays on the Ancient Text, edited by Sreenath Nair, 2015 3. Bharatanatyam How to ... : A Step-by-step Approach to Learn the Classical Form, Eshwar Jayalakshmi, 2011"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -1,0 +1,98 @@
+{
+  "course_slug": "foundational-literature-of-indian-civilization",
+  "course_code": "26HS02TH0205",
+  "course_name": "Foundational Literature of Indian Civilization",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "LITERARY AND KNOWLEDGE TRADITIONS OF EARLY INDIA",
+      "hours": null,
+      "topics": [
+        "Oral and textual traditions",
+        "Vedic corpus: Rigveda and later texts",
+        "Development of Sanskrit and Prakrit",
+        "Transition from ritual to philosophy",
+        "Early Indian cosmology and nature inquiry",
+        "Concepts of knowledge (Vidya)",
+        "Logic and debate culture",
+        "Linguistic heritage and grammar (Panini)"
+      ],
+      "raw_text": "06 Hrs. Oral and textual traditions, Vedic corpus: Rigveda and later texts, Development of Sanskrit and Prakrit, Transition from ritual to philosophy, Early Indian cosmology and nature inquiry, Concepts of knowledge (Vidya), Logic and debate culture, Linguistic heritage and grammar (Panini)"
+    },
+    {
+      "unit_number": 2,
+      "title": "THE EPICS AS CULTURAL NARRATIVES",
+      "hours": null,
+      "topics": [
+        "Mahabharata and Ramayana as cultural and ethical texts",
+        "Narrative complexity and character dilemmas",
+        "Ideas of duty",
+        "leadership",
+        "justice",
+        "and statecraft",
+        "Dialogue as a method of moral reflection",
+        "Gender and family structures",
+        "Representation of conflict and resolution",
+        "Literary significance and performance traditions"
+      ],
+      "raw_text": "06 Hrs. Mahabharata and Ramayana as cultural and ethical texts, Narrative complexity and character dilemmas, Ideas of duty, leadership, justice, and statecraft, Dialogue as a method of moral reflection, Gender and family structures, Representation of conflict and resolution, Literary significance and performance traditions"
+    },
+    {
+      "unit_number": 3,
+      "title": "CLASSICAL DRAMA, POETRY, AND PROSE",
+      "hours": null,
+      "topics": [
+        "Kalidasa\u2019s Abhijnanasakuntalam and Meghadutam: aesthetics",
+        "language",
+        "nature",
+        "and emotions",
+        "Natyashastra: theory of aesthetics and dramatic structure",
+        "Panchatantra and fables as educational tools",
+        "Kavya literature and courtly culture",
+        "Rasa theory and literary criticism",
+        "Role of art and Teaching and Evaluation Scheme Session: 2026-27 130 of 257 imagination in public life"
+      ],
+      "raw_text": "06 Hrs. Kalidasa\u2019s Abhijnanasakuntalam and Meghadutam: aesthetics, language, nature, and emotions, Natyashastra: theory of aesthetics and dramatic structure, Panchatantra and fables as educational tools, Kavya literature and courtly culture, Rasa theory and literary criticism, Role of art and Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 130 of 257 imagination in public life"
+    },
+    {
+      "unit_number": 4,
+      "title": "ETHICAL AND POLITICAL THOUGHT IN TREATISES",
+      "hours": null,
+      "topics": [
+        "Kautilya\u2019s Arthashastra: governance",
+        "economy",
+        "social policy",
+        "Manusmriti: legal codes",
+        "civil order (analyzed critically)",
+        "Thirukkural: virtue",
+        "wealth",
+        "and conduct",
+        "Early legal and political systems",
+        "Comparative analysis of normative ethics in classical India"
+      ],
+      "raw_text": "06 Hrs. Kautilya\u2019s Arthashastra: governance, economy, social policy, Manusmriti: legal codes, civil order (analyzed critically), Thirukkural: virtue, wealth, and conduct, Early legal and political systems, Comparative analysis of normative ethics in classical India"
+    },
+    {
+      "unit_number": 5,
+      "title": "HUMAN VALUES, EDUCATION, AND KNOWLEDGE SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Concepts of education and learning in ancient institutions (Nalanda, Takshashila)",
+        "Teacher-student relationships",
+        "Multilingual literary cultures",
+        "Knowledge dissemination methods",
+        "Dialogues from classical literature reflecting moral dilemmas",
+        "Relevance to modern human values and intercultural dialogue"
+      ],
+      "raw_text": "06 Hrs. Concepts of education and learning in ancient institutions (Nalanda, Takshashila), Teacher-student relationships, Multilingual literary cultures, Knowledge dissemination methods, Dialogues from classical literature reflecting moral dilemmas, Relevance to modern human values and intercultural dialogue"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

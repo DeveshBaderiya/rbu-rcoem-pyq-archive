@@ -1,0 +1,77 @@
+{
+  "course_slug": "digital-logic-design",
+  "course_code": "26EE01TP0102",
+  "course_name": "Digital Logic Design",
+  "source_file": "ECS-Scheme-and-Syllabus_RBU_2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": 9,
+      "topics": [
+        "Introduction",
+        "Number System",
+        "Boolean Algebra",
+        "Combinational function minimization \u2013 K Map",
+        "Boolean identities",
+        "Logic Gates",
+        "Logic families and Timing issues in digital circuits"
+      ],
+      "raw_text": "Introduction, Number System, Boolean Algebra, Combinational function minimization \u2013 K Map, Boolean identities, Logic Gates, Logic families and Timing issues in digital circuits."
+    },
+    {
+      "unit_number": 2,
+      "title": "Combinational Circuits: Arithmetic circuits",
+      "hours": 6,
+      "topics": [
+        "Combinational Circuits: Arithmetic circuits",
+        "Code converters",
+        "Multiplexers",
+        "Demultiplexers",
+        "Decoders",
+        "Encoders",
+        "Comparators"
+      ],
+      "raw_text": "Combinational Circuits: Arithmetic circuits, Code converters, Multiplexers, Demultiplexers, Decoders, Encoders, Comparators"
+    },
+    {
+      "unit_number": 3,
+      "title": "Sequential Circuits - Latches and Flip-flops: JK",
+      "hours": 6,
+      "topics": [
+        "Sequential Circuits - Latches and Flip-flops: JK",
+        "T Flip-flops",
+        "level triggered and edge triggered",
+        "Master Slave Flip-flop",
+        "Flip-flop conversion",
+        "timing analysis"
+      ],
+      "raw_text": "Sequential Circuits - Latches and Flip-flops: JK, SR, D, T Flip-flops, level triggered and edge triggered, Master Slave Flip-flop, Flip-flop conversion, timing analysis."
+    },
+    {
+      "unit_number": 4,
+      "title": "Counters: Asynchronous and Synchronous Design, Shift Registers",
+      "hours": 8,
+      "topics": [
+        "Counters: Asynchronous and Synchronous Design, Shift Registers"
+      ],
+      "raw_text": "Counters: Asynchronous and Synchronous Design, Shift Registers"
+    },
+    {
+      "unit_number": 5,
+      "title": "Finite State Machines: Moore and Mealy machine",
+      "hours": 6,
+      "topics": [
+        "Finite State Machines: Moore and Mealy machine"
+      ],
+      "raw_text": "Finite State Machines: Moore and Mealy machine."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

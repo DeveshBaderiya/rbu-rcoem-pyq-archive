@@ -1,0 +1,86 @@
+{
+  "course_slug": "manufacturing-engineering-03-00-00",
+  "course_code": "26ES04TH0407",
+  "course_name": "Manufacturing Engineering 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO MANUFACTURING",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2026-27 194 of 257 Classification of manufacturing processes",
+        "manufacturing process selection criteria",
+        "overview of manufacturing systems",
+        "role of manufacturing engineering in product development",
+        "introduction to manufacturing economics"
+      ],
+      "raw_text": "Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 194 of 257 Classification of manufacturing processes, manufacturing process selection criteria, overview of manufacturing systems, role of manufacturing engineering in product development, introduction to manufacturing economics."
+    },
+    {
+      "unit_number": 2,
+      "title": "CASTING PROCESSES",
+      "hours": null,
+      "topics": [
+        "Sand casting: pattern making",
+        "mould making",
+        "gating and risering system",
+        "special casting processes: die casting",
+        "investment casting and centrifugal casting - overview",
+        "casting defects and remedies"
+      ],
+      "raw_text": "Sand casting: pattern making, mould making, gating and risering system, special casting processes: die casting, investment casting and centrifugal casting - overview, casting defects and remedies."
+    },
+    {
+      "unit_number": 3,
+      "title": "METAL FORMING PROCESSES",
+      "hours": null,
+      "topics": [
+        "Classification of forming processes",
+        "basic principles of forging",
+        "rolling",
+        "extrusion and drawing",
+        "sheet metal forming operations: shearing",
+        "bending and deep drawing - overview",
+        "applications of forming processes"
+      ],
+      "raw_text": "Classification of forming processes, basic principles of forging, rolling, extrusion and drawing, sheet metal forming operations: shearing, bending and deep drawing - overview, applications of forming processes."
+    },
+    {
+      "unit_number": 4,
+      "title": "MACHINING PROCESSES",
+      "hours": null,
+      "topics": [
+        "Basic principles of metal cutting",
+        "cutting tools and tool geometry",
+        "overview of machine tools: lathe",
+        "milling",
+        "drilling and grinding",
+        "introduction to CNC machining",
+        "basic concepts of machining economics"
+      ],
+      "raw_text": "Basic principles of metal cutting, cutting tools and tool geometry, overview of machine tools: lathe, milling, drilling and grinding, introduction to CNC machining, basic concepts of machining economics."
+    },
+    {
+      "unit_number": 5,
+      "title": "WELDING AND JOINING PROCESSES",
+      "hours": null,
+      "topics": [
+        "Classification of welding processes",
+        "basic principles of arc welding and gas welding",
+        "overview of resistance welding",
+        "brazing and soldering",
+        "welding defects and quality control",
+        "introduction to modern joining techniques"
+      ],
+      "raw_text": "Classification of welding processes, basic principles of arc welding and gas welding, overview of resistance welding, brazing and soldering, welding defects and quality control, introduction to modern joining techniques."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

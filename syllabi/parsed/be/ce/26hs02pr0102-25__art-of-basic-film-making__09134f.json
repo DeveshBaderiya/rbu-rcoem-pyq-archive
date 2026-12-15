@@ -1,0 +1,34 @@
+{
+  "course_slug": "art-of-basic-film-making",
+  "course_code": "26HS02PR0102-25",
+  "course_name": "Art of Basic Film Making",
+  "source_file": "RBU-B.Tech-1-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical 1 Introduction and Orientation to Film Making",
+      "hours": null,
+      "topics": [
+        "Practical 1 Introduction and Orientation to Film Making",
+        "Practical 2 Basics of Visual Storytelling and Cinematic Language"
+      ],
+      "raw_text": "\u2022 Practical 1 Introduction and Orientation to Film Making \u2022 Practical 2 Basics of Visual Storytelling and Cinematic Language"
+    },
+    {
+      "unit_number": 2,
+      "title": "\u2022 Practical 7 Basics of Editing and Post-Production",
+      "hours": null,
+      "topics": [
+        "Practical 8 Final Short Film Project and Screening Syllabus for Semester"
+      ],
+      "raw_text": "\u2022 Practical 8 Final Short Film Project and Screening Syllabus for Semester"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

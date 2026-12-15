@@ -1,0 +1,78 @@
+{
+  "course_slug": "research-methodology",
+  "course_code": "26SM50TH1280",
+  "course_name": "Research Methodology",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Business Research",
+      "hours": null,
+      "topics": [
+        "Definition",
+        "Nature and Scope of Business Research",
+        "The Research Process",
+        "Types of research, Types of Research Design, Basic principles of experimental Design",
+        "Questionnaire Designing - Criteria for questionnaire design",
+        "types of questionnaires",
+        "design procedure",
+        "types of questions",
+        "structure of questionnaire",
+        "reliability and validity of questionnaire"
+      ],
+      "raw_text": "Definition; Nature and Scope of Business Research; The Research Process; Types of research, Types of Research Design, Basic principles of experimental Design. Questionnaire Designing - Criteria for questionnaire design, types of questionnaires, design procedure, types of questions, structure of questionnaire, reliability and validity of questionnaire."
+    },
+    {
+      "unit_number": 2,
+      "title": "Sampling Techniques",
+      "hours": null,
+      "topics": [
+        "Sample Design & Sampling Defining the Universe and Sampling Unit",
+        "Sampling Frame",
+        "Probability and Non-probability Sampling Methods",
+        "Sample Size Determination, Sources of Errors"
+      ],
+      "raw_text": "Sample Design & Sampling Defining the Universe and Sampling Unit; Sampling Frame; Probability and Non-probability Sampling Methods; Sample Size Determination, Sources of Errors."
+    },
+    {
+      "unit_number": 3,
+      "title": "Measurement & Scaling Techniques",
+      "hours": null,
+      "topics": [
+        "Types of measurement scales",
+        "classification of scales",
+        "Scaling and scale construction technique",
+        "Measurement error criteria for good measurement Formulation of The Null and Alternative Hypotheses",
+        "Components of Hypothesis",
+        "Procedure",
+        "Limitations of Hypothesis testing",
+        "Decision-Making Risks Type: I Error",
+        "Type II Error",
+        "The p-Value Approach to Hypothesis Testing"
+      ],
+      "raw_text": "Types of measurement scales, classification of scales, Scaling and scale construction technique. Measurement error criteria for good measurement Formulation of The Null and Alternative Hypotheses, Components of Hypothesis, Procedure, Limitations of Hypothesis testing, Decision-Making Risks Type: I Error, Type II Error, The p-Value Approach to Hypothesis Testing"
+    },
+    {
+      "unit_number": 4,
+      "title": "Emerging Trends in Research",
+      "hours": null,
+      "topics": [
+        "Digital research",
+        "social media analytics",
+        "AI & ML in research",
+        "text analytics",
+        "sentiment analysis",
+        "ethical AI",
+        "data privacy"
+      ],
+      "raw_text": "Digital research, social media analytics, AI & ML in research, text analytics, sentiment analysis, ethical AI, data privacy."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

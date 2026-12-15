@@ -1,0 +1,49 @@
+{
+  "course_slug": "constitution-of-india",
+  "course_code": "HUT152",
+  "course_name": "Constitution of India",
+  "source_file": "B.-Tech-Cyber-Security_Syllabus_2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Meaning of the constitution law and constitutionalism 2",
+      "hours": null,
+      "topics": [
+        "Meaning of the constitution law and constitutionalism 2",
+        "Historical perspective of the Constitution of India 3",
+        "Salient features and characteristics of the Constitution of India 4",
+        "Scheme of the Fundamental Rights 5",
+        "The scheme of the Fundamental Duties and its legal status 6",
+        "The Directive Principles of State Policy \u2013 Its importance and implementation 7",
+        "Federal structure and distribution of legislative and financial powers between the Union and the States 8",
+        "Parliamentary Form of Government in India \u2013 The constitution powers and status of the"
+      ],
+      "raw_text": "1. Meaning of the constitution law and constitutionalism 2. Historical perspective of the Constitution of India 3. Salient features and characteristics of the Constitution of India 4. Scheme of the Fundamental Rights 5. The scheme of the Fundamental Duties and its legal status 6. The Directive Principles of State Policy \u2013 Its importance and implementation 7. Federal structure and distribution of legislative and financial powers between the Union and the States 8. Parliamentary Form of Government in India \u2013 The constitution powers and status of the"
+    },
+    {
+      "unit_number": 2,
+      "title": "President of India",
+      "hours": null,
+      "topics": [
+        "Union Executive: structure, functions 10",
+        "Judiciary: Structure",
+        "role with special reference to PIL",
+        "writ petitions",
+        "strengthening of democracy & social justice 11",
+        "Amendment of the Constitutional Powers and Procedure 12",
+        "Emergency Provisions: National Emergency, President Rule, Financial Emergency 13",
+        "Local Self Government \u2013 Constitutional Scheme in India 14",
+        "Provisions of civil services: Characteristics, functions, merits and demerits 15",
+        "Democratic principles in industry"
+      ],
+      "raw_text": "9. Union Executive: structure, functions 10. Judiciary: Structure, role with special reference to PIL, writ petitions, strengthening of democracy & social justice 11. Amendment of the Constitutional Powers and Procedure 12. Emergency Provisions: National Emergency, President Rule, Financial Emergency 13. Local Self Government \u2013 Constitutional Scheme in India 14. Provisions of civil services: Characteristics, functions, merits and demerits 15. Democratic principles in industry"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221102,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

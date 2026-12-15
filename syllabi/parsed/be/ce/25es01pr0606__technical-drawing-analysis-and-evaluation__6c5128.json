@@ -1,0 +1,98 @@
+{
+  "course_slug": "technical-drawing-analysis-and-evaluation",
+  "course_code": "25ES01PR0606",
+  "course_name": "Technical Drawing Analysis & Evaluation",
+  "source_file": "RBU-B.Tech-CIVIL-INFRA-3-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Technical Drawing Interpretation",
+      "hours": 6,
+      "topics": [
+        "Types of construction drawings: \u25cb Architectural, structural, service drawings",
+        "Drawing scales, units, and dimensioning systems",
+        "Symbols, legends, and notations",
+        "Reading title blocks and revision history",
+        "Introduction to drawing standards and conventions"
+      ],
+      "raw_text": "\u25cf Types of construction drawings: \u25cb Architectural, structural, service drawings \u25cf Drawing scales, units, and dimensioning systems \u25cf Symbols, legends, and notations \u25cf Reading title blocks and revision history \u25cf Introduction to drawing standards and conventions"
+    },
+    {
+      "unit_number": 2,
+      "title": "Architectural Drawing Analysis",
+      "hours": 8,
+      "topics": [
+        "Detailed study of: \u25cb Site plan, floor plans, elevations, sections",
+        "Functional analysis of space planning",
+        "Circulation and accessibility evaluation",
+        "Identification of inconsistencies in architectural drawings",
+        "Case-based analysis of residential and commercial buildings"
+      ],
+      "raw_text": "\u25cf Detailed study of: \u25cb Site plan, floor plans, elevations, sections \u25cf Functional analysis of space planning \u25cf Circulation and accessibility evaluation \u25cf Identification of inconsistencies in architectural drawings \u25cf Case-based analysis of residential and commercial buildings"
+    },
+    {
+      "unit_number": 3,
+      "title": "Structural Drawing Evaluation",
+      "hours": 8,
+      "topics": [
+        "Structural components in drawings: \u25cb Footings, columns, beams, slabs",
+        "Reinforcement detailing basics (RCC drawings)",
+        "Bar bending schedule (BBS) interpretation",
+        "Checking structural drawings with architectural plans",
+        "Identification of design and detailing discrepancies"
+      ],
+      "raw_text": "\u25cf Structural components in drawings: \u25cb Footings, columns, beams, slabs \u25cf Reinforcement detailing basics (RCC drawings) \u25cf Bar bending schedule (BBS) interpretation \u25cf Checking structural drawings with architectural plans \u25cf Identification of design and detailing discrepancies"
+    },
+    {
+      "unit_number": 4,
+      "title": "Services Drawing Coordination",
+      "hours": 8,
+      "topics": [
+        "Plumbing drawings: water supply and drainage layouts",
+        "Electrical drawings: wiring, lighting, and power layouts",
+        "HVAC basics in building drawings",
+        "Clash detection between services and structure",
+        "Coordination between different disciplines"
+      ],
+      "raw_text": "\u25cf Plumbing drawings: water supply and drainage layouts \u25cf Electrical drawings: wiring, lighting, and power layouts \u25cf HVAC basics in building drawings \u25cf Clash detection between services and structure \u25cf Coordination between different disciplines"
+    },
+    {
+      "unit_number": 5,
+      "title": "Drawing Errors, Quality Checks & Evaluation",
+      "hours": 6,
+      "topics": [
+        "Types of drawing errors: \u25cb Dimensional errors \u25cb Missing details \u25cb Inconsistencies between drawings",
+        "Checklist for drawing approval",
+        "Constructability review concepts",
+        "Industry practices in drawing validation"
+      ],
+      "raw_text": "\u25cf Types of drawing errors: \u25cb Dimensional errors \u25cb Missing details \u25cb Inconsistencies between drawings \u25cf Checklist for drawing approval \u25cf Constructability review concepts \u25cf Industry practices in drawing validation"
+    },
+    {
+      "unit_number": 6,
+      "title": "Codes, Standards, and Industry Practices",
+      "hours": 6,
+      "topics": [
+        "Overview of Bureau of Indian Standards (BIS) and National Building Code of India (NBC)",
+        "Introduction to drawing approval process in projects",
+        "Quality assurance in construction documentation",
+        "Exposure to digital tools (AutoCAD, BIM-based checking)",
+        "Introduction to shop drawings and as-built drawings Tutorial / Practical Component (Suggested) (Essential for skill development) 1",
+        "Interpretation of a complete set of residential building drawings 2",
+        "Cross-checking architectural and structural drawings 3",
+        "Identification of errors in given drawing sheets 4",
+        "Preparation of drawing review checklist 5",
+        "Basic clash detection exercise using CAD/BIM 6",
+        "Case study: Real project drawing evaluation Syllabus for Semester"
+      ],
+      "raw_text": "\u25cf Overview of Bureau of Indian Standards (BIS) and National Building Code of India (NBC) \u25cf Introduction to drawing approval process in projects \u25cf Quality assurance in construction documentation \u25cf Exposure to digital tools (AutoCAD, BIM-based checking) \u25cf Introduction to shop drawings and as-built drawings Tutorial / Practical Component (Suggested) (Essential for skill development) 1. Interpretation of a complete set of residential building drawings 2. Cross-checking architectural and structural drawings 3. Identification of errors in given drawing sheets 4. Preparation of drawing review checklist 5. Basic clash detection exercise using CAD/BIM 6. Case study: Real project drawing evaluation Ramdeobaba University, Nagpur Department of Civil Engineering Syllabus for Semester B.Tech VI"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

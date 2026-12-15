@@ -1,0 +1,83 @@
+{
+  "course_slug": "engineering-chemistry",
+  "course_code": "26HS01TP0101",
+  "course_name": "Engineering Chemistry",
+  "source_file": "RBU-B.Tech-1-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Water Technology",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Impurities in Natural water",
+        "Process for Potable water",
+        "Softening of Water for Boiler Feed Water using Ion-Exchange Resin Technique",
+        "Membrane Techniques"
+      ],
+      "raw_text": "Introduction, Impurities in Natural water, Process for Potable water, Softening of Water for Boiler Feed Water using Ion-Exchange Resin Technique. Membrane Techniques."
+    },
+    {
+      "unit_number": 2,
+      "title": "Construction Materials and Additives",
+      "hours": null,
+      "topics": [
+        "Manufacturing of Cement",
+        "(raw materials, process parameters) Dry Process and Wet Process",
+        "Chemistry of Concrete: Setting and Hardening of Cement",
+        "Types of Cement - (OPC, Rapid hardening, low heat, Portland Pozzolana, etc.)",
+        "Grades of cement as per IS specifications Mineral admixture",
+        "their functions and dosage- Fly ash",
+        "silica fume",
+        "blast furnace slag",
+        "and other pozzolanic materials",
+        "Chemical admixtures",
+        "their functions and dosage - Accelerator",
+        "Retarder",
+        "Plasticizer and Super-plasticizer"
+      ],
+      "raw_text": "Manufacturing of Cement, (raw materials, process parameters) Dry Process and Wet Process, Chemistry of Concrete: Setting and Hardening of Cement, Types of Cement - (OPC, Rapid hardening, low heat, Portland Pozzolana, etc.). Grades of cement as per IS specifications Mineral admixture, their functions and dosage- Fly ash, silica fume, blast furnace slag, and other pozzolanic materials. Chemical admixtures, their functions and dosage - Accelerator, Retarder, Plasticizer and Super-plasticizer."
+    },
+    {
+      "unit_number": 3,
+      "title": "Advanced Engineering Materials",
+      "hours": null,
+      "topics": [
+        "Size-dependent properties of nanomaterials",
+        "classification of nanomaterials",
+        "Applications of Nanosilica and CNTs in Construction Industries",
+        "Photocatalytic materials (TiO\u2082 coatings for self-cleaning surfaces)",
+        "Smart materials: self-healing concrete",
+        "shape-memory alloys",
+        "Sustainability in construction: eco-friendly binders",
+        "geopolymer concrete"
+      ],
+      "raw_text": "Size-dependent properties of nanomaterials, classification of nanomaterials, Applications of Nanosilica and CNTs in Construction Industries, Photocatalytic materials (TiO\u2082 coatings for self-cleaning surfaces), Smart materials: self-healing concrete, shape-memory alloys, Sustainability in construction: eco-friendly binders, geopolymer concrete."
+    },
+    {
+      "unit_number": 4,
+      "title": "Corrosion Science",
+      "hours": null,
+      "topics": [
+        "Corrosion: theories of corrosion- Dry and Wet corrosion",
+        "Pilling-Bedworth Rule",
+        "Types of Corrosion- Pitting",
+        "Galvanic",
+        "Differential aeration",
+        "Water-line and stress corrosion",
+        "Prevention of Corrosion: Selection of materials",
+        "Proper designing and cathodic protection",
+        "Protective Coatings",
+        "Effect of corrosion on steel and concrete"
+      ],
+      "raw_text": "Corrosion: theories of corrosion- Dry and Wet corrosion, Pilling-Bedworth Rule, Types of Corrosion- Pitting, Galvanic, Differential aeration, Water-line and stress corrosion, Prevention of Corrosion: Selection of materials, Proper designing and cathodic protection, Protective Coatings, Effect of corrosion on steel and concrete."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

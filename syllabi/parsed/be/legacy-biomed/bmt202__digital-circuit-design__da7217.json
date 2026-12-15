@@ -1,0 +1,85 @@
+{
+  "course_slug": "digital-circuit-design",
+  "course_code": "BMT202",
+  "course_name": "Digital Circuit Design",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Module \u2013 1 Logic Simplification",
+      "hours": null,
+      "topics": [
+        "Binary Arithmetic",
+        "Boolean Algebra and De Morgan's Theorem",
+        "SOP & POS forms",
+        "Logic Gates",
+        "combinational Logic Optimization Techniques"
+      ],
+      "raw_text": "Binary Arithmetic, Boolean Algebra and De Morgan's Theorem, SOP & POS forms, Logic Gates, combinational Logic Optimization Techniques."
+    },
+    {
+      "unit_number": 2,
+      "title": "Module \u2013 2 Combinational logic Design",
+      "hours": null,
+      "topics": [
+        "Comparators",
+        "Multiplexers",
+        "Demultiplexer",
+        "Encoder",
+        "Decoder",
+        "Arithmetic Circuit Design",
+        "Barrel Shifter",
+        "ALU"
+      ],
+      "raw_text": "Comparators, Multiplexers, Demultiplexer, Encoder, Decoder, Arithmetic Circuit Design, Barrel Shifter, ALU."
+    },
+    {
+      "unit_number": 3,
+      "title": "Module \u2013 3 Sequential Logic Design",
+      "hours": null,
+      "topics": [
+        "Latches",
+        "Flip flop \u2013 S-R,JK",
+        "T and Master-Slave JK FF",
+        "counters",
+        "Shift registers",
+        "Finite state machines & their implementation with respect to biomedical application"
+      ],
+      "raw_text": "Latches, Flip flop \u2013 S-R,JK, D, T and Master-Slave JK FF, counters, Shift registers, Finite state machines & their implementation with respect to biomedical application."
+    },
+    {
+      "unit_number": 4,
+      "title": "Module \u2013 4 Logic Families and Programmable Devices",
+      "hours": null,
+      "topics": [
+        "Introduction to logic families",
+        "comparison and interfacing",
+        "Concept of PLDs like ROM",
+        "PAL",
+        "PLA",
+        "CPLDs",
+        "FPGA etc",
+        "Logic implementation using Programmable devices, Memories & their architecture",
+        "Module \u2013 5 Overview of Digital Design with HDL Different methodologies and its implementation process",
+        "Introduction to Verilog HDL for Digital Circuit implementation, language constructs"
+      ],
+      "raw_text": "Introduction to logic families, comparison and interfacing, Concept of PLDs like ROM, PAL, PLA, CPLDs, FPGA etc. Logic implementation using Programmable devices, Memories & their architecture. Module \u2013 5 Overview of Digital Design with HDL Different methodologies and its implementation process. Introduction to Verilog HDL for Digital Circuit implementation, language constructs"
+    },
+    {
+      "unit_number": 5,
+      "title": "Module \u2013 6 Modeling Styles",
+      "hours": null,
+      "topics": [
+        "Structural, sequential behavioral constructs, test bench, synthesis of HDL"
+      ],
+      "raw_text": "Structural, sequential behavioral constructs, test bench, synthesis of HDL. |"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

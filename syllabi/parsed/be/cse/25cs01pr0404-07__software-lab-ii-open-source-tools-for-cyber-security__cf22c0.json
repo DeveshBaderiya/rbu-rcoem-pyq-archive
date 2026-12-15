@@ -1,0 +1,37 @@
+{
+  "course_slug": "software-lab-ii-open-source-tools-for-cyber-security",
+  "course_code": "25CS01PR0404-07",
+  "course_name": "Software Lab-II Open-Source Tools for Cyber Security",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "\u2022 Firewalls (pfSense",
+      "hours": null,
+      "topics": [
+        "Network Scanning and Enumeration (Wireshark, Nmap, Zenmap, Netcat etc.)",
+        "Vulnerability Assessment (OpenVAS, Nikto, etc.)",
+        "Lynis, Threat Detection using snort",
+        "Firewalls (pfSense: Exploring pfSense for configuring network security and firewalls) and UFW (Uncomplicated Firewall)",
+        "Creating virtual environments for secure testing and practice"
+      ],
+      "raw_text": "\u2022 Network Scanning and Enumeration (Wireshark, Nmap, Zenmap, Netcat etc.) \u2022 Vulnerability Assessment (OpenVAS, Nikto, etc.) \u2022 Lynis, Threat Detection using snort \u2022 Firewalls (pfSense: Exploring pfSense for configuring network security and firewalls) and UFW (Uncomplicated Firewall) \u2022 Creating virtual environments for secure testing and practice"
+    },
+    {
+      "unit_number": 2,
+      "title": "\u2022 Web application security tools",
+      "hours": null,
+      "topics": [
+        "Case Studies and Real-World Scenarios (Security incidents analysis and best practices)"
+      ],
+      "raw_text": "\u2022 Case Studies and Real-World Scenarios (Security incidents analysis and best practices)"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

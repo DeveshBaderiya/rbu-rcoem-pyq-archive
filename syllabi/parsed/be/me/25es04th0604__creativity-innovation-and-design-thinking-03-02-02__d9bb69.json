@@ -1,0 +1,80 @@
+{
+  "course_slug": "creativity-innovation-and-design-thinking-03-02-02",
+  "course_code": "25ES04TH0604",
+  "course_name": "Creativity Innovation and Design Thinking 03-02-02",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "FOUNDATIONS OF CREATIVITY AND INNOVATION",
+      "hours": null,
+      "topics": [
+        "Concept of creativity and innovation",
+        "types of innovation",
+        "myths about creativity",
+        "the creative thinking process",
+        "barriers to creativity",
+        "importance of creativity and innovation in engineering"
+      ],
+      "raw_text": "06 Hrs. Concept of creativity and innovation, types of innovation, myths about creativity, the creative thinking process, barriers to creativity, importance of creativity and innovation in engineering."
+    },
+    {
+      "unit_number": 2,
+      "title": "CREATIVE THINKING TECHNIQUES",
+      "hours": null,
+      "topics": [
+        "Divergent and convergent thinking",
+        "brainstorming and its variants",
+        "mind mapping",
+        "the SCAMPER technique",
+        "basic concept of lateral thinking",
+        "overview of TRIZ"
+      ],
+      "raw_text": "08 Hrs. Divergent and convergent thinking, brainstorming and its variants, mind mapping, the SCAMPER technique, basic concept of lateral thinking, overview of TRIZ."
+    },
+    {
+      "unit_number": 3,
+      "title": "DESIGN THINKING - EMPATHIZE, DEFINE AND IDEATE",
+      "hours": null,
+      "topics": [
+        "Introduction to design thinking",
+        "empathy mapping and user research techniques",
+        "problem definition and point-of-view statements",
+        "ideation techniques for design thinking"
+      ],
+      "raw_text": "08 Hrs. Introduction to design thinking, empathy mapping and user research techniques, problem definition and point-of-view statements, ideation techniques for design thinking."
+    },
+    {
+      "unit_number": 4,
+      "title": "DESIGN THINKING - PROTOTYPE AND TEST",
+      "hours": null,
+      "topics": [
+        "Prototyping methods: low-fidelity and high-fidelity prototypes",
+        "basic concept of rapid prototyping tools",
+        "user testing and feedback",
+        "iteration in the design thinking process"
+      ],
+      "raw_text": "09 Hrs. Prototyping methods: low-fidelity and high-fidelity prototypes, basic concept of rapid prototyping tools, user testing and feedback, iteration in the design thinking process."
+    },
+    {
+      "unit_number": 5,
+      "title": "INNOVATION PROJECT APPLICATION",
+      "hours": null,
+      "topics": [
+        "Application of design thinking to a real-life engineering problem",
+        "team-based innovation project",
+        "pitching and presenting innovative solutions",
+        "case studies of successful design-thinking-driven innovations",
+        "Teaching and Evaluation Scheme Session: 2025-26 106 of 148"
+      ],
+      "raw_text": "08 Hrs. Application of design thinking to a real-life engineering problem, team-based innovation project, pitching and presenting innovative solutions, case studies of successful design-thinking-driven innovations. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 106 of 148"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

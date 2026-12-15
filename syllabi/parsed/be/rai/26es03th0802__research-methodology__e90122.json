@@ -1,0 +1,97 @@
+{
+  "course_slug": "research-methodology",
+  "course_code": "26ES03TH0802",
+  "course_name": "Research Methodology",
+  "source_file": "RAI_-2025-26_Schemes-and-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO RESEARCH METHODOLOGY",
+      "hours": null,
+      "topics": [
+        "08 hours Meaning of Research",
+        "How to do Research",
+        "Objective of Research",
+        "Motivation in Research",
+        "Types of Research",
+        "Various Research Approaches and Significance of Research",
+        "Research Methods and Research Methodology"
+      ],
+      "raw_text": "08 hours Meaning of Research, How to do Research, Objective of Research, Motivation in Research, Types of Research, Various Research Approaches and Significance of Research. Research Methods and Research Methodology."
+    },
+    {
+      "unit_number": 2,
+      "title": "RESEARCH PROBLEM AND LITERATURE REVIEW",
+      "hours": null,
+      "topics": [
+        "07 hours Research Problem",
+        "Various Components of Research Problem",
+        "How to Identify the Research Problem",
+        "Necessity and Techniques involved in Defining Research Problem",
+        "Feasibility Check",
+        "Meaning and Importance of Literature Review",
+        "Sources of literature",
+        "Role in identifying Research Gaps and Framing Research Problem"
+      ],
+      "raw_text": "07 hours Research Problem, Various Components of Research Problem, How to Identify the Research Problem, Necessity and Techniques involved in Defining Research Problem, Feasibility Check. Meaning and Importance of Literature Review, Sources of literature, Role in identifying Research Gaps and Framing Research Problem."
+    },
+    {
+      "unit_number": 3,
+      "title": "DATA COLLECTION AND ANALYSIS",
+      "hours": null,
+      "topics": [
+        "07 hours Hypothesis",
+        "its Characteristics",
+        "Examples",
+        "Types",
+        "Hypothesis Testing",
+        "Concepts and Procedure of Hypothesis Testing",
+        "Data Collection",
+        "Methods of data collection",
+        "Primary Data",
+        "Secondary Data",
+        "Analysis of data",
+        "Simple regression",
+        "Multiple regression",
+        "linear and non-linear correlation and regression"
+      ],
+      "raw_text": "07 hours Hypothesis, its Characteristics, Examples, Types, Hypothesis Testing, Concepts and Procedure of Hypothesis Testing. Data Collection, Methods of data collection, Primary Data, Secondary Data, Analysis of data, Simple regression, Multiple regression, linear and non-linear correlation and regression."
+    },
+    {
+      "unit_number": 4,
+      "title": "Ethics in Research",
+      "hours": null,
+      "topics": [
+        "07 hours Research Paper and its contents",
+        "Choice on topic",
+        "Method of writing research paper",
+        "Ethics in Research",
+        "Plagiarism including rules of Plagiarism",
+        "Citation and Referencing Styles, Structure of a Research Report/Paper",
+        "Case studies of Research Papers in Science and Engineering",
+        "Presentation of Research Work"
+      ],
+      "raw_text": "07 hours Research Paper and its contents, Choice on topic, Method of writing research paper, Ethics in Research, Plagiarism including rules of Plagiarism. Citation and Referencing Styles, Structure of a Research Report/Paper. Case studies of Research Papers in Science and Engineering. Presentation of Research Work."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to Intellectual Property Rights (IPR)",
+      "hours": null,
+      "topics": [
+        "07 hours Introduction to IPR",
+        "Types of IPR",
+        "Common rules of IPR Practices",
+        "Patent Filing Procedure and Licensing Process",
+        "Case studies of Patents in Science and Engineering"
+      ],
+      "raw_text": "07 hours Introduction to IPR, Types of IPR, Common rules of IPR Practices, Patent Filing Procedure and Licensing Process. Case studies of Patents in Science and Engineering."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

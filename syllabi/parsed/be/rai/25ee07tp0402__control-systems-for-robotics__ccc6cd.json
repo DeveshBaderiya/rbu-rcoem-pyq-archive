@@ -1,0 +1,83 @@
+{
+  "course_slug": "control-systems-for-robotics",
+  "course_code": "25EE07TP0402",
+  "course_name": "Control Systems for Robotics",
+  "source_file": "RAI_-2025-26_Schemes-and-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Control Systems",
+      "hours": null,
+      "topics": [
+        "8 Hours Basic concepts of control systems",
+        "open-loop and closed-loop systems",
+        "examples from robotics",
+        "mathematical modeling of physical systems (mechanical and electrical)",
+        "transfer function representation",
+        "block diagrams and signal flow graphs"
+      ],
+      "raw_text": "8 Hours Basic concepts of control systems, open-loop and closed-loop systems, examples from robotics, mathematical modeling of physical systems (mechanical and electrical), transfer function representation, block diagrams and signal flow graphs."
+    },
+    {
+      "unit_number": 2,
+      "title": "Time Response Analysis",
+      "hours": null,
+      "topics": [
+        "7 Hours Standard test signals",
+        "time response of first and second order systems",
+        "transient and steady-state response",
+        "time domain specifications",
+        "error analysis and steady-state error constants"
+      ],
+      "raw_text": "7 Hours Standard test signals, time response of first and second order systems, transient and steady-state response, time domain specifications, error analysis and steady-state error constants."
+    },
+    {
+      "unit_number": 3,
+      "title": "Stability Analysis",
+      "hours": null,
+      "topics": [
+        "7 Hours Concept of stability",
+        "Routh-Hurwitz stability criterion",
+        "root locus technique",
+        "construction of root locus",
+        "effects of poles and zeros on system behaviour"
+      ],
+      "raw_text": "7 Hours Concept of stability, Routh-Hurwitz stability criterion, root locus technique, construction of root locus, effects of poles and zeros on system behaviour."
+    },
+    {
+      "unit_number": 4,
+      "title": "Frequency Response Analysis",
+      "hours": null,
+      "topics": [
+        "7 Hours Frequency response concepts",
+        "Bode plots",
+        "Polar plots",
+        "gain margin and phase margin",
+        "stability analysis using frequency response methods"
+      ],
+      "raw_text": "7 Hours Frequency response concepts, Bode plots, Polar plots, gain margin and phase margin, stability analysis using frequency response methods."
+    },
+    {
+      "unit_number": 5,
+      "title": "Controllers and its Applications",
+      "hours": null,
+      "topics": [
+        "7 Hours Introduction to controllers",
+        "types of controllers",
+        "working of controllers",
+        "controller tuning methods",
+        "applications of controllers",
+        "introduction to modern controllers",
+        "case studies and examples"
+      ],
+      "raw_text": "7 Hours Introduction to controllers, types of controllers, working of controllers, controller tuning methods, applications of controllers, introduction to modern controllers, case studies and examples."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

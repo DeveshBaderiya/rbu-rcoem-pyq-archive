@@ -1,0 +1,96 @@
+{
+  "course_slug": "design-and-analysis-of-algorithms",
+  "course_code": "24EE01TH0403",
+  "course_name": "Design and Analysis of Algorithms",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Mathematical foundations for arithmetic and geometric series",
+      "hours": 6,
+      "topics": [
+        "Mathematical foundations for arithmetic and geometric series",
+        "Principles of designing algorithms and complexity calculation",
+        "Asymptotic notations for analysis of algorithms",
+        "worst case and average case analysis",
+        "amortized analysis and it's applications"
+      ],
+      "raw_text": "Mathematical foundations for arithmetic and geometric series, Principles of designing algorithms and complexity calculation, Asymptotic notations for analysis of algorithms, worst case and average case analysis, amortized analysis and it's applications."
+    },
+    {
+      "unit_number": 2,
+      "title": "Divide and Conquer- Introduction to Divide and Conquer",
+      "hours": 6,
+      "topics": [
+        "Divide and Conquer- Introduction to Divide and Conquer",
+        "Min Max Problem",
+        "Maximum sub-array problem",
+        "Closest pair of points problems",
+        "convex hull problem"
+      ],
+      "raw_text": "Divide and Conquer- Introduction to Divide and Conquer, Min Max Problem, Maximum sub-array problem, Closest pair of points problems, convex hull problem."
+    },
+    {
+      "unit_number": 3,
+      "title": "Greedy method \u2013 basic strategy",
+      "hours": 6,
+      "topics": [
+        "Greedy method \u2013 basic strategy",
+        "fractional knapsack problem",
+        "Minimum cost spanning trees",
+        "activity selection problem",
+        "find maximum sum possible equal to sum of three stacks"
+      ],
+      "raw_text": "Greedy method \u2013 basic strategy, fractional knapsack problem, Minimum cost spanning trees, activity selection problem, find maximum sum possible equal to sum of three stacks."
+    },
+    {
+      "unit_number": 4,
+      "title": "Dynamic Programming -basic strategy",
+      "hours": 6,
+      "topics": [
+        "Dynamic Programming -basic strategy",
+        "Bellmen ford algorithm",
+        "all pairs shortest path",
+        "multistage graphs",
+        "optimal binary search trees",
+        "traveling salesman problem",
+        "Longest Common Subsequence problem"
+      ],
+      "raw_text": "Dynamic Programming -basic strategy, Bellmen ford algorithm, all pairs shortest path, multistage graphs, optimal binary search trees, traveling salesman problem, Longest Common Subsequence problem."
+    },
+    {
+      "unit_number": 5,
+      "title": "Basic Traversal and Search Techniques",
+      "hours": 6,
+      "topics": [
+        "Basic Traversal and Search Techniques",
+        "connected components",
+        "backtracking basic strategy",
+        "8- Queen's problem",
+        "sum of subset problem",
+        "Introduction to Approximation algorithm"
+      ],
+      "raw_text": "Basic Traversal and Search Techniques, connected components, backtracking basic strategy, 8- Queen's problem, sum of subset problem, Introduction to Approximation algorithm."
+    },
+    {
+      "unit_number": 6,
+      "title": "NP-hard and NP-complete - basic concepts",
+      "hours": 5,
+      "topics": [
+        "NP-hard and NP-complete - basic concepts",
+        "non-deterministic algorithms",
+        "NPhard and NP complete decision and optimization problems",
+        "polynomial reduction,vertex cover problem",
+        "clique cover problem"
+      ],
+      "raw_text": "NP-hard and NP-complete - basic concepts, non-deterministic algorithms, NPhard and NP complete decision and optimization problems, polynomial reduction,vertex cover problem, clique cover problem."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

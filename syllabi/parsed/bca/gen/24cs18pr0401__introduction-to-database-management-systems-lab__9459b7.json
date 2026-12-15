@@ -1,0 +1,25 @@
+{
+  "course_slug": "introduction-to-database-management-systems-lab",
+  "course_code": "24CS18PR0401",
+  "course_name": "Introduction to Database Management Systems Lab",
+  "source_file": "2024-2028-BCA-Course-Book_07.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Minimum 8 practicals and assignments based on the theory syllabus",
+      "hours": null,
+      "topics": [
+        "Minimum 8 practicals and assignments based on the theory syllabus",
+        "SYLLABUS OF SEMESTER - IV, BCA (BACHELOR OF COMPUTER"
+      ],
+      "raw_text": "Minimum 8 practicals and assignments based on the theory syllabus. SYLLABUS OF SEMESTER - IV, BCA (BACHELOR OF COMPUTER"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20250707,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

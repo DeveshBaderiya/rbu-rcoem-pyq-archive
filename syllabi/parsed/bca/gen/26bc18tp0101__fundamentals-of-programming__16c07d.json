@@ -1,0 +1,61 @@
+{
+  "course_slug": "fundamentals-of-programming",
+  "course_code": "26BC18TP0101",
+  "course_name": "Fundamentals of Programming",
+  "source_file": "BCA-2026-2030.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to components of a computer system, Algorithm and Flowchart for",
+      "hours": null,
+      "topics": [
+        "problem-solving",
+        "Introduction to C language: Keywords, Constant, Variable, Data types, Operators"
+      ],
+      "raw_text": "problem-solving. Introduction to C language: Keywords, Constant, Variable, Data types, Operators."
+    },
+    {
+      "unit_number": 2,
+      "title": "Types of Statements, Decision Control Statement- if and Conditional operators",
+      "hours": null,
+      "topics": [
+        "Switch case statement, Loops, Pre-processor Directives"
+      ],
+      "raw_text": "Switch case statement, Loops, Pre-processor Directives."
+    },
+    {
+      "unit_number": 3,
+      "title": "Concept of functions, User defined and Library Functions, parameter passing",
+      "hours": null,
+      "topics": [
+        "Recursion, Storage class, Pointers, Arrays: 1-D, 2-D"
+      ],
+      "raw_text": "Recursion, Storage class, Pointers, Arrays: 1-D, 2-D."
+    },
+    {
+      "unit_number": 4,
+      "title": "Searching, Basic Sorting Algorithms (Bubble, Insertion and Selection), Pointers to the",
+      "hours": null,
+      "topics": [
+        "array, Command line arguments , Structures, Simple structures, Array of Structures"
+      ],
+      "raw_text": "array, Command line arguments , Structures, Simple structures, Array of Structures"
+    },
+    {
+      "unit_number": 5,
+      "title": "File handling Streams in C, Types of Files, File Input/ Output Operations: Modes of",
+      "hours": null,
+      "topics": [
+        "file opening, Reading and writing the file, Closing the files, using fflush ()"
+      ],
+      "raw_text": "file opening, Reading and writing the file, Closing the files, using fflush ()."
+    }
+  ],
+  "scheme_year": 2030,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

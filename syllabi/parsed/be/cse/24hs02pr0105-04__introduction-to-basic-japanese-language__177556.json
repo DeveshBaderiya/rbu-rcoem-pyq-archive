@@ -1,0 +1,51 @@
+{
+  "course_slug": "introduction-to-basic-japanese-language",
+  "course_code": "24HS02PR0105-04",
+  "course_name": "Introduction to Basic Japanese Language",
+  "source_file": "RBU-CSE-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical-1",
+      "hours": null,
+      "topics": [
+        "Practical-1: Orientation about Japan",
+        "its language",
+        "and its culture Practical-2: Communication Skills 1: Vocabulary for basic Japanese language Practical -3: Practice sessions Practical-4: Basic day to day greetings in Japanese language and their usage through role-play Practical-5: Practice sessions Practical- 6: Communication Skills 2: framing sentences Practical- 7: Practice sessions Practical- 8: Introduction of Japanese Culture",
+        "Arts",
+        "Traditions",
+        "Etiquettes and Manners etc"
+      ],
+      "raw_text": "Practical-1: Orientation about Japan, its language, and its culture Practical-2: Communication Skills 1: Vocabulary for basic Japanese language Practical -3: Practice sessions Practical-4: Basic day to day greetings in Japanese language and their usage through role-play Practical-5: Practice sessions Practical- 6: Communication Skills 2: framing sentences Practical- 7: Practice sessions Practical- 8: Introduction of Japanese Culture, Arts, Traditions, Etiquettes and Manners etc."
+    },
+    {
+      "unit_number": 2,
+      "title": "Recommended reading",
+      "hours": null,
+      "topics": [
+        "Marugoto Starter (A1) Rikai - Course Book for Communicative Language Competences",
+        "by The Japan Foundation",
+        "Goyal Publishers & Distributors Pvt",
+        "Ltd (ISBN: 9788183078047) 2",
+        "Japanese Kana Script Practice Book \u2013 Vol. 1 Hiragana, by Ameya Patki, Daiichi Japanese"
+      ],
+      "raw_text": "1. Marugoto Starter (A1) Rikai - Course Book for Communicative Language Competences, by The Japan Foundation, Goyal Publishers & Distributors Pvt. Ltd (ISBN: 9788183078047) 2. Japanese Kana Script Practice Book \u2013 Vol. 1 Hiragana, by Ameya Patki, Daiichi Japanese"
+    },
+    {
+      "unit_number": 3,
+      "title": "Language",
+      "hours": null,
+      "topics": [
+        "Solutions (ISBN: 9788194562900)"
+      ],
+      "raw_text": "Solutions (ISBN: 9788194562900)"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250617,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

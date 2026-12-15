@@ -1,0 +1,72 @@
+{
+  "course_slug": "data-handling-and-visualization",
+  "course_code": "CST5004",
+  "course_name": "Data Handling and Visualization",
+  "source_file": "B.-Tech-CSE-NEP-2023-24-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Importance of data analytics and visualization, data preprocessing, Variables and Types of data",
+      "hours": null,
+      "topics": [
+        "Data collection and sampling techniques",
+        "Understanding different data types and sources",
+        "Ethics",
+        "privacy",
+        "and responsible data handling"
+      ],
+      "raw_text": "Data collection and sampling techniques, Understanding different data types and sources, Ethics, privacy, and responsible data handling"
+    },
+    {
+      "unit_number": 2,
+      "title": "Measures of central tendency, measures of variation, measures of position, five-number",
+      "hours": null,
+      "topics": [
+        "summary, boxplots, correlation analysis"
+      ],
+      "raw_text": "summary, boxplots, correlation analysis."
+    },
+    {
+      "unit_number": 3,
+      "title": "Probability distributions, normal distributions, binomial distribution, other types of",
+      "hours": null,
+      "topics": [
+        "distributions, central limit theorem"
+      ],
+      "raw_text": "distributions, central limit theorem."
+    },
+    {
+      "unit_number": 4,
+      "title": "Understanding Data Visualization Principles, Mapping Data onto Aesthetics, Visualizing",
+      "hours": null,
+      "topics": [
+        "Distributions, Proportions, Time Series, Trends and Uncertainty",
+        "Commonly used File Formats and Software"
+      ],
+      "raw_text": "Distributions, Proportions, Time Series, Trends and Uncertainty; Commonly used File Formats and Software."
+    },
+    {
+      "unit_number": 5,
+      "title": "Creating Stories with Data",
+      "hours": null,
+      "topics": [
+        "Why Planning?",
+        "Creating Interesting Stories with Data \u2013 Reader-driven Narratives",
+        "Author- driven Narratives",
+        "Perceptions and Presentation Methods",
+        "Best Practices in Visualization",
+        "Interactive Visualization",
+        "Event Listeners and Layouts",
+        "Case Studies for Visualization"
+      ],
+      "raw_text": "Why Planning?, Creating Interesting Stories with Data \u2013 Reader-driven Narratives, Author- driven Narratives; Perceptions and Presentation Methods, Best Practices in Visualization, Interactive Visualization, Event Listeners and Layouts, Case Studies for Visualization."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

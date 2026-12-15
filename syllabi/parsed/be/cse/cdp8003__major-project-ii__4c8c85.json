@@ -1,0 +1,87 @@
+{
+  "course_slug": "major-project-ii",
+  "course_code": "CDP8003",
+  "course_name": "Major Project - II",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Scheme of Honors in Data Science",
+      "hours": null,
+      "topics": [
+        "Se m"
+      ],
+      "raw_text": "Sr. No. Se m"
+    },
+    {
+      "unit_number": 2,
+      "title": "Name",
+      "hours": null,
+      "topics": [
+        "of Course"
+      ],
+      "raw_text": "of Course"
+    },
+    {
+      "unit_number": 3,
+      "title": "Hours",
+      "hours": null,
+      "topics": [
+        "per wee k"
+      ],
+      "raw_text": "per wee k"
+    },
+    {
+      "unit_number": 4,
+      "title": "Cred",
+      "hours": null,
+      "topics": [
+        "its Maximum Marks"
+      ],
+      "raw_text": "its Maximum Marks"
+    },
+    {
+      "unit_number": 5,
+      "title": "Durat",
+      "hours": null,
+      "topics": [
+        "ion Hrs L P"
+      ],
+      "raw_text": "ion Hrs L P"
+    },
+    {
+      "unit_number": 6,
+      "title": "Contin",
+      "hours": null,
+      "topics": [
+        "uous Evaluat ion"
+      ],
+      "raw_text": "uous Evaluat ion"
+    },
+    {
+      "unit_number": 7,
+      "title": "Total",
+      "hours": null,
+      "topics": [
+        "1 III"
+      ],
+      "raw_text": "1 III"
+    },
+    {
+      "unit_number": 8,
+      "title": "Essentials",
+      "hours": null,
+      "topics": [
+        "Essentials"
+      ],
+      "raw_text": "3 0 3"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

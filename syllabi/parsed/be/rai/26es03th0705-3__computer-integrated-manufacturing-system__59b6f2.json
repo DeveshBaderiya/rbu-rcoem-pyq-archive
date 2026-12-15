@@ -1,0 +1,96 @@
+{
+  "course_slug": "computer-integrated-manufacturing-system",
+  "course_code": "26ES03TH0705-3",
+  "course_name": "Computer Integrated Manufacturing System",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Evolution of manufacturing systems",
+        "Concept",
+        "scope",
+        "and objectives of CIM",
+        "Components and architecture of CIM",
+        "Types of production systems (job, batch, mass, flexible)",
+        "Automation strategies and levels of automation",
+        "Transfer mechanisms",
+        "Production line terminology and analysis"
+      ],
+      "raw_text": "08 Hrs. Evolution of manufacturing systems, Concept, scope, and objectives of CIM, Components and architecture of CIM, Types of production systems (job, batch, mass, flexible), Automation strategies and levels of automation, Transfer mechanisms, Production line terminology and analysis"
+    },
+    {
+      "unit_number": 2,
+      "title": "Analysis of Automated flow lines",
+      "hours": null,
+      "topics": [
+        "Analysis of Automated flow lines- Analysis of transfer lines without storage",
+        "Storage buffer effectiveness",
+        "automated flow lines with storage buffers",
+        "Line Balancing: methods of line balancing and algorithms"
+      ],
+      "raw_text": "08 Hrs. Analysis of Automated flow lines- Analysis of transfer lines without storage, Storage buffer effectiveness, automated flow lines with storage buffers, Line Balancing: methods of line balancing and algorithms"
+    },
+    {
+      "unit_number": 3,
+      "title": "CNC & CAM Integration",
+      "hours": null,
+      "topics": [
+        "Fundamentals of CNC machines and control systems",
+        "Machine control unit and NC components",
+        "Coordinate systems",
+        "interpolation methods",
+        "Basics of part programming (G-code, M-code)",
+        "Introduction to CAM and toolpath generation",
+        "tool motion",
+        "NC part programming features",
+        "applications of NC",
+        "CAD\u2013CAM integration workflow"
+      ],
+      "raw_text": "08 Hrs. Fundamentals of CNC machines and control systems, Machine control unit and NC components, Coordinate systems, interpolation methods, Basics of part programming (G-code, M-code), Introduction to CAM and toolpath generation, tool motion, NC part programming features, applications of NC, CAD\u2013CAM integration workflow."
+    },
+    {
+      "unit_number": 4,
+      "title": "Industrial Automation",
+      "hours": null,
+      "topics": [
+        "Basics of industrial robotics (configuration, applications)",
+        "Robot integration in manufacturing lines",
+        "PLC\u2013Robot coordination (conceptual)",
+        "Introduction to Flexible Manufacturing Systems (FMS)",
+        "Automated material handling",
+        "AGVS",
+        "AS/RS"
+      ],
+      "raw_text": "08 Hrs. Basics of industrial robotics (configuration, applications), Robot integration in manufacturing lines, PLC\u2013Robot coordination (conceptual), Introduction to Flexible Manufacturing Systems (FMS), Automated material handling, AGVS, AS/RS"
+    },
+    {
+      "unit_number": 5,
+      "title": "Production Planning, Data Systems & Industry 4.0",
+      "hours": null,
+      "topics": [
+        "Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27 Industry 4.0: Globalization and Emerging Issues",
+        "The Fourth Revolution",
+        "Production Planning and Control (PPC)",
+        "MRP and ERP overview",
+        "Shop-floor control",
+        "Introduction to CAPP and types",
+        "Quality Function Deployment",
+        "Industry 4.0: IoT",
+        "smart manufacturing",
+        "digital twin"
+      ],
+      "raw_text": "08 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 Industry 4.0: Globalization and Emerging Issues, The Fourth Revolution, Production Planning and Control (PPC), MRP and ERP overview, Shop-floor control, Introduction to CAPP and types, Quality Function Deployment, Industry 4.0: IoT, smart manufacturing, digital twin"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

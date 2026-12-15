@@ -1,0 +1,97 @@
+{
+  "course_slug": "soc-design",
+  "course_code": "ECST7002",
+  "course_name": "SoC Design",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to the Systems Approach System Architecture: An Overview",
+      "hours": 6,
+      "topics": [
+        "Hardware and Software: Programmability Versus Performance",
+        "Product Economics and Implications for SoC",
+        "Dealing with Design Complexity",
+        "Chip Basics: Time",
+        "Area",
+        "Power",
+        "Reliability and Configurability"
+      ],
+      "raw_text": "Hardware and Software: Programmability Versus Performance, Product Economics and Implications for SoC, Dealing with Design Complexity, Chip Basics: Time, Area, Power, Reliability and Configurability."
+    },
+    {
+      "unit_number": 2,
+      "title": "RISC-V Core Architecture and Microarchitecture Review of RISC-V ISA",
+      "hours": 8,
+      "topics": [
+        "(RV32I)",
+        "RISC-V core pipeline",
+        "Memory hierarchy in SoCs: Cache design",
+        "Tightly Coupled Memories (TCM)",
+        "and Memory Management Units (MMU)",
+        "Exception and Interrupt handling mechanisms"
+      ],
+      "raw_text": "(RV32I). RISC-V core pipeline. Memory hierarchy in SoCs: Cache design, Tightly Coupled Memories (TCM), and Memory Management Units (MMU). Exception and Interrupt handling mechanisms."
+    },
+    {
+      "unit_number": 3,
+      "title": "On-Chip Interconnection Networks The need for standardized on-chip",
+      "hours": 7,
+      "topics": [
+        "communication",
+        "Bus topologies and arbitration",
+        "Detailed study of Advanced Microcontroller Bus Architecture (AMBA): AHB",
+        "APB",
+        "and AXI protocols",
+        "Introduction to TileLink",
+        "Memory-mapped I/O and bridging between different bus domains"
+      ],
+      "raw_text": "communication. Bus topologies and arbitration. Detailed study of Advanced Microcontroller Bus Architecture (AMBA): AHB, APB, and AXI protocols. Introduction to TileLink. Memory-mapped I/O and bridging between different bus domains."
+    },
+    {
+      "unit_number": 4,
+      "title": "Peripheral Integration and IP Design Designing and wrapping custom IP",
+      "hours": 6,
+      "topics": [
+        "blocks for standard buses",
+        "Interfacing standard I/O peripherals: GPIO, Timers, UART, SPI, and I2C",
+        "Direct Memory Access (DMA) controllers and offloading data transfers from the main CPU"
+      ],
+      "raw_text": "blocks for standard buses. Interfacing standard I/O peripherals: GPIO, Timers, UART, SPI, and I2C. Direct Memory Access (DMA) controllers and offloading data transfers from the main CPU."
+    },
+    {
+      "unit_number": 5,
+      "title": "Network on Chip",
+      "hours": 5,
+      "topics": [
+        "Network on Chip: Architecture",
+        "Topologies",
+        "Switching strategies",
+        "Routing Algorithm",
+        "flow control techniques",
+        "Router Microarchitecture",
+        "Layered Architecture and Network Interface Unit",
+        "Performance Metrics"
+      ],
+      "raw_text": "Network on Chip: Architecture, Topologies, Switching strategies, Routing Algorithm, flow control techniques, Router Microarchitecture, Layered Architecture and Network Interface Unit, Performance Metrics."
+    },
+    {
+      "unit_number": 6,
+      "title": "MPSoCs and AI Integration Requirements and Concepts of Embedded",
+      "hours": 7,
+      "topics": [
+        "MPSoCs",
+        "MPSoC Design Techniques: Performance and Flexibility Considerations",
+        "AI and Machine Learning in SoCs"
+      ],
+      "raw_text": "MPSoCs, MPSoC Design Techniques: Performance and Flexibility Considerations, AI and Machine Learning in SoCs."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

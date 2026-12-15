@@ -1,0 +1,164 @@
+{
+  "course_slug": "sports-yoga-recreation-lab",
+  "course_code": "PEP2001",
+  "course_name": "Sports-Yoga-Recreation Lab",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical \u2013 Exercises for Health and Wellness",
+      "hours": null,
+      "topics": [
+        "Warm-Up and Cool Down \u2013 General & Specific Exercises",
+        "Physical Fitness Activities",
+        "Stretching Exercises",
+        "General & Specific Exercises for Strength",
+        "Speed",
+        "Agility",
+        "Flexibility",
+        "coordinative abilities",
+        "Cardiovascular Exercises",
+        "Assessment of BMI",
+        "Relaxation techniques",
+        "Physical Efficiency Tests"
+      ],
+      "raw_text": "\u2022 Warm-Up and Cool Down \u2013 General & Specific Exercises \u2022 Physical Fitness Activities \u2022 Stretching Exercises \u2022 General & Specific Exercises for Strength, Speed, Agility, Flexibility, coordinative abilities \u2022 Cardiovascular Exercises \u2022 Assessment of BMI \u2022 Relaxation techniques \u2022 Physical Efficiency Tests"
+    },
+    {
+      "unit_number": 2,
+      "title": "Yoga",
+      "hours": null,
+      "topics": [
+        "Shukshma Vyayam",
+        "Suryanamaskar",
+        "Basic Set of Yogasanas \u2013 Sitting, standing, supine and prone position",
+        "Basic Set of Pranayama & Meditation References: 1",
+        "Russell, R.P. (1994)",
+        "Health and Fitness Through Physical Education",
+        "USA: Human Kinetics. 2",
+        "Uppal, A.K. (1992)",
+        "Physical Fitness",
+        "New Delhi: Friends Publication. 3",
+        "AAPHERD",
+        "Health related Physical Fitness Test Manual. 1980",
+        "Published by Association Drive, Reston, Virginia. 4",
+        "Kumar, Ajith. (1984)",
+        "Yoga Pravesha",
+        "Bengaluru: Rashtrothanna Prakashana. 5",
+        "Devinder K",
+        "Kansal",
+        "A Textbook of Test Evaluation",
+        "Accreditation",
+        "Measurements and Standards (TEAMS \u2018Science)"
+      ],
+      "raw_text": "\u2022 Shukshma Vyayam \u2022 Suryanamaskar \u2022 Basic Set of Yogasanas \u2013 Sitting, standing, supine and prone position \u2022 Basic Set of Pranayama & Meditation References: 1. Russell, R.P. (1994). Health and Fitness Through Physical Education. USA: Human Kinetics. 2. Uppal, A.K. (1992). Physical Fitness. New Delhi: Friends Publication. 3. AAPHERD. Health related Physical Fitness Test Manual. 1980. Published by Association Drive, Reston, Virginia. 4. Kumar, Ajith. (1984). Yoga Pravesha. Bengaluru: Rashtrothanna Prakashana. 5. Dr. Devinder K. Kansal. A Textbook of Test Evaluation, Accreditation, Measurements and Standards (TEAMS \u2018Science)."
+    },
+    {
+      "unit_number": 1,
+      "title": "Understanding data structures and algorithms",
+      "hours": 5,
+      "topics": [
+        "Understanding data structures and algorithms",
+        "Python for data",
+        "Variables and expressions",
+        "Flow control and iteration",
+        "Overview of data types",
+        "objects and Python modules",
+        "Types of Data Structures \u2013 User defined",
+        "Built-in data types: List",
+        "Set",
+        "Dictionary",
+        "Tuple"
+      ],
+      "raw_text": "Understanding data structures and algorithms, Python for data, Variables and expressions, Flow control and iteration, Overview of data types, objects and Python modules, Types of Data Structures \u2013 User defined, Built-in data types: List, Set, Dictionary, Tuple."
+    },
+    {
+      "unit_number": 2,
+      "title": "Linear Data Structure \u2013 Arrays",
+      "hours": 5,
+      "topics": [
+        "Linear Data Structure \u2013 Arrays",
+        "Pointer structures",
+        "Nodes",
+        "Representation of arrays",
+        "Applications of arrays",
+        "Sparse matrix and its representation"
+      ],
+      "raw_text": "Linear Data Structure \u2013 Arrays, Pointer structures, Nodes, Representation of arrays, Applications of arrays, Sparse matrix and its representation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Stack: Stack \u2013 Definitions & Concepts",
+      "hours": 4,
+      "topics": [
+        "Stack: Stack \u2013 Definitions & Concepts",
+        "Operations on Stacks",
+        "Applications of Stacks Queue: Representation of Queue",
+        "Operations on Queue",
+        "Applications of Queue Linked List: Singly Linked List",
+        "Doubly Linked List",
+        "Circular Linked List",
+        "Linked implementation of Stack",
+        "Linked implementation of Queue",
+        "Applications of Linked List"
+      ],
+      "raw_text": "Stack: Stack \u2013 Definitions & Concepts, Operations on Stacks, Applications of Stacks Queue: Representation of Queue, Operations on Queue, Applications of Queue Linked List: Singly Linked List, Doubly Linked List, Circular Linked List, Linked implementation of Stack, Linked implementation of Queue, Applications of Linked List"
+    },
+    {
+      "unit_number": 4,
+      "title": "Nonlinear Data Structure: Tree \u2013 Definitions and Concepts",
+      "hours": 6,
+      "topics": [
+        "Nonlinear Data Structure: Tree \u2013 Definitions and Concepts",
+        "Representation of binary tree",
+        "Binary tree traversal (Inorder, Postorder, Preorder)",
+        "Binary search trees Graph \u2013 Representation of Graphs",
+        "Elementary Graph operations",
+        "Breadth First Search",
+        "Depth First Search",
+        "Spanning Trees",
+        "Shortest path",
+        "Minimal spanning tree"
+      ],
+      "raw_text": "Nonlinear Data Structure: Tree \u2013 Definitions and Concepts, Representation of binary tree, Binary tree traversal (Inorder, Postorder, Preorder), Binary search trees Graph \u2013 Representation of Graphs, Elementary Graph operations, Breadth First Search, Depth First Search, Spanning Trees, Shortest path, Minimal spanning tree"
+    },
+    {
+      "unit_number": 5,
+      "title": "Sorting and Searching \u2013 Insertion Sort",
+      "hours": 5,
+      "topics": [
+        "Sorting and Searching \u2013 Insertion Sort",
+        "Quick Sort",
+        "Merge Sort",
+        "Heap Sort",
+        "Sorting on several keys",
+        "List and Table Sort",
+        "Linear Search",
+        "Binary Search"
+      ],
+      "raw_text": "Sorting and Searching \u2013 Insertion Sort, Quick Sort, Merge Sort, Heap Sort, Sorting on several keys, List and Table Sort, Linear Search, Binary Search"
+    },
+    {
+      "unit_number": 6,
+      "title": "Hashing and Symbol Tables \u2013 Perfect hashing functions",
+      "hours": 5,
+      "topics": [
+        "Hashing and Symbol Tables \u2013 Perfect hashing functions",
+        "Putting elements",
+        "Getting elements",
+        "Testing the hash table",
+        "Non-string keys",
+        "Growing a hash table",
+        "Open addressing"
+      ],
+      "raw_text": "Hashing and Symbol Tables \u2013 Perfect hashing functions, Putting elements, Getting elements, Testing the hash table, Non-string keys, Growing a hash table, Open addressing"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

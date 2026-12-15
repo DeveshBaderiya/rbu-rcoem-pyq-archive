@@ -1,0 +1,90 @@
+{
+  "course_slug": "career-management-lab",
+  "course_code": "26SM50PR1177",
+  "course_name": "Career Management Lab",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Self-Awareness & Career Identity",
+      "hours": null,
+      "topics": [
+        "Career timeline exercise, Personal SWOT"
+      ],
+      "raw_text": "Career timeline exercise, Personal SWOT"
+    },
+    {
+      "unit_number": 2,
+      "title": "Values, Strengths & Career Anchors",
+      "hours": null,
+      "topics": [
+        "Values ranking exercise, Strengths mapping"
+      ],
+      "raw_text": "Values ranking exercise, Strengths mapping"
+    },
+    {
+      "unit_number": 3,
+      "title": "Goal Setting & Career Planning",
+      "hours": null,
+      "topics": [
+        "SMART goals workshop, MBA outcome mapping"
+      ],
+      "raw_text": "SMART goals workshop, MBA outcome mapping"
+    },
+    {
+      "unit_number": 4,
+      "title": "Verbal Communication Skills",
+      "hours": null,
+      "topics": [
+        "Structured speaking drills, Clarity & brevity exercises"
+      ],
+      "raw_text": "Structured speaking drills, Clarity & brevity exercises"
+    },
+    {
+      "unit_number": 5,
+      "title": "Non-Verbal Communication",
+      "hours": null,
+      "topics": [
+        "Body language observation, and feedback"
+      ],
+      "raw_text": "Body language observation, and feedback"
+    },
+    {
+      "unit_number": 6,
+      "title": "Elevator Pitch",
+      "hours": null,
+      "topics": [
+        "Pitch drafting, Peer feedback rounds"
+      ],
+      "raw_text": "Pitch drafting, Peer feedback rounds"
+    },
+    {
+      "unit_number": 7,
+      "title": "Resume Fundamentals",
+      "hours": null,
+      "topics": [
+        "Resume structure breakdown, Sample evaluation"
+      ],
+      "raw_text": "Resume structure breakdown, Sample evaluation"
+    },
+    {
+      "unit_number": 8,
+      "title": "Resume Writing Lab",
+      "hours": null,
+      "topics": [
+        "Bullet writing (action verbs)",
+        "Role-based customization Module 9 Introduction to Group Discussions GD rules & evaluation",
+        "Mini GD practice Module 10 Basic Interview Readiness Common questions practice",
+        "Mock interview (basic) 26"
+      ],
+      "raw_text": "Bullet writing (action verbs), Role-based customization Module 9 Introduction to Group Discussions GD rules & evaluation, Mini GD practice Module 10 Basic Interview Readiness Common questions practice, Mock interview (basic) 26 Syllabus for Semester I (MBA) Master of Business Administration"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

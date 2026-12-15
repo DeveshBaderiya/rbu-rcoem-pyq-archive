@@ -1,0 +1,91 @@
+{
+  "course_slug": "mechatronics",
+  "course_code": "26ES03TP0302",
+  "course_name": "Mechatronics",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Mechatronics",
+      "hours": null,
+      "topics": [
+        "Introduction: Mechatronics key elements",
+        "Design process and issues",
+        "Mechatronics in manufacturing",
+        "measurement system",
+        "microprocessor-based controllers",
+        "Products",
+        "and design",
+        "Comparison between Traditional and Mechatronics approach"
+      ],
+      "raw_text": "06 Hrs. Introduction: Mechatronics key elements, Design process and issues, Mechatronics in manufacturing, measurement system, microprocessor-based controllers, Products, and design. Comparison between Traditional and Mechatronics approach."
+    },
+    {
+      "unit_number": 2,
+      "title": "Sensors and Actuators in Mechatronic Systems",
+      "hours": null,
+      "topics": [
+        "Sensors: Classification",
+        "selection criteria",
+        "characteristics",
+        "Signal conditioning",
+        "Working principles of displacement",
+        "position",
+        "proximity",
+        "force",
+        "pressure",
+        "temperature",
+        "speed",
+        "optical sensors and Limit Switches",
+        "Actuators: Types",
+        "and applications of electrical actuators",
+        "pneumatic actuators",
+        "and actuator driver circuits"
+      ],
+      "raw_text": "07 Hrs. Sensors: Classification, selection criteria, characteristics, Signal conditioning, Working principles of displacement, position, proximity, force, pressure, temperature, speed, optical sensors and Limit Switches. Actuators: Types, selection criteria, characteristics, and applications of electrical actuators, pneumatic actuators, and actuator driver circuits."
+    },
+    {
+      "unit_number": 3,
+      "title": "Programmable Logic Controllers (PLC)",
+      "hours": null,
+      "topics": [
+        "Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27 Introduction to embedded systems",
+        "PLC architecture and components",
+        "PLC programming concepts",
+        "I/o Processing",
+        "Sequencing",
+        "Logical operations",
+        "Timers and counters",
+        "shift registers",
+        "PLC-based system control",
+        "PLC applications in industrial automation and robotics"
+      ],
+      "raw_text": "07 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 Introduction to embedded systems, PLC architecture and components, PLC programming concepts, I/o Processing, Sequencing, Logical operations, Timers and counters, shift registers, PLC-based system control, PLC applications in industrial automation and robotics."
+    },
+    {
+      "unit_number": 4,
+      "title": "System Modelling and Mechatronic System Design",
+      "hours": null,
+      "topics": [
+        "Introduction to system modeling and simulation",
+        "Mechatronic system design methodology",
+        "Integration of sensors",
+        "actuators",
+        "controllers",
+        "and control logic",
+        "Case studies: Washing machine",
+        "ABS",
+        "pick-and-place robots"
+      ],
+      "raw_text": "07Hrs. Introduction to system modeling and simulation, Mechatronic system design methodology, Integration of sensors, actuators, controllers, and control logic, Case studies: Washing machine, ABS, pick-and-place robots"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

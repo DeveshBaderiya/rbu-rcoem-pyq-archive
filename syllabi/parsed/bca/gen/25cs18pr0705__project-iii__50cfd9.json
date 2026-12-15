@@ -1,0 +1,25 @@
+{
+  "course_slug": "project-iii",
+  "course_code": "25CS18PR0705",
+  "course_name": "Project \u2013 III",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Develop a demonstrable project based on the industry needs",
+      "hours": null,
+      "topics": [
+        "Develop a demonstrable project based on the industry needs",
+        "Use latest software development tools and open-source tools to developing the project"
+      ],
+      "raw_text": "Develop a demonstrable project based on the industry needs. Use latest software development tools and open-source tools to developing the project."
+    }
+  ],
+  "scheme_year": 2029,
+  "source_date": 20251108,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

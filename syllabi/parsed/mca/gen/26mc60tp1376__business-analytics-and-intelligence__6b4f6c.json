@@ -1,0 +1,98 @@
+{
+  "course_slug": "business-analytics-and-intelligence",
+  "course_code": "26MC60TP1376",
+  "course_name": "Business Analytics and Intelligence",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Business Analytics & Intelligence : Business analytics overview, data vs",
+      "hours": null,
+      "topics": [
+        "information",
+        "role of analytics in business decision-making",
+        "types of analytics (descriptive, predictive, prescriptive)",
+        "business intelligence",
+        "BI architecture",
+        "BI lifecycle",
+        "analytics challenges"
+      ],
+      "raw_text": "information, role of analytics in business decision-making, types of analytics (descriptive, predictive, prescriptive), business intelligence, BI architecture, BI lifecycle, analytics challenges."
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Warehousing and OLAP",
+      "hours": null,
+      "topics": [
+        "Data warehousing concepts",
+        "characteristics",
+        "data marts",
+        "metadata",
+        "ETL process",
+        "data warehouse architecture",
+        "OLAP vs OLTP",
+        "OLAP operations",
+        "multidimensional models",
+        "schemas (star, snowflake)"
+      ],
+      "raw_text": "Data warehousing concepts, characteristics, data marts, metadata, ETL process, data warehouse architecture, OLAP vs OLTP, OLAP operations, multidimensional models, schemas (star, snowflake)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Mining and Statistical Analysis",
+      "hours": null,
+      "topics": [
+        "Data mining concepts",
+        "classification",
+        "clustering",
+        "association rules",
+        "regression",
+        "correlation",
+        "hypothesis testing",
+        "business applications"
+      ],
+      "raw_text": "Data mining concepts, classification, clustering, association rules, regression, correlation, hypothesis testing, business applications."
+    },
+    {
+      "unit_number": 4,
+      "title": "Predictive Analytics & Visualization",
+      "hours": null,
+      "topics": [
+        "Predictive analytics",
+        "forecasting",
+        "time series analysis",
+        "machine learning basics",
+        "data visualization",
+        "dashboards",
+        "reporting tools (Tableau/Power BI)",
+        "storytelling"
+      ],
+      "raw_text": "Predictive analytics, forecasting, time series analysis, machine learning basics, data visualization, dashboards, reporting tools (Tableau/Power BI), storytelling."
+    },
+    {
+      "unit_number": 5,
+      "title": "Business Intelligence Applications & Tools",
+      "hours": null,
+      "topics": [
+        "Decision support systems",
+        "BI tools",
+        "big data analytics",
+        "text/web mining",
+        "real-time analytics",
+        "applications in finance",
+        "marketing",
+        "healthcare",
+        "supply chain",
+        "e-commerce. 38"
+      ],
+      "raw_text": "Decision support systems, BI tools, big data analytics, text/web mining, real-time analytics, applications in finance, marketing, healthcare, supply chain, e-commerce. 38"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

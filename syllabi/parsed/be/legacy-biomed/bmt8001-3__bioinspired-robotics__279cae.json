@@ -1,0 +1,71 @@
+{
+  "course_slug": "bioinspired-robotics",
+  "course_code": "BMT8001-3",
+  "course_name": "Bioinspired Robotics",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Bioinspired Robotics",
+      "hours": 6,
+      "topics": [
+        "Introduction to bio inspiration and biomimetic",
+        "Difference between bioinspired robotics and traditional robotics",
+        "Biological principles in engineering design",
+        "Evolution of bioinspired robots",
+        "Interdisciplinary approach: biology + robotics + AI",
+        "Case studies of successful bioinspired robots"
+      ],
+      "raw_text": "Introduction to bio inspiration and biomimetic, Difference between bioinspired robotics and traditional robotics, Biological principles in engineering design, Evolution of bioinspired robots, Interdisciplinary approach: biology + robotics + AI, Case studies of successful bioinspired robots"
+    },
+    {
+      "unit_number": 2,
+      "title": "Bioinspired Locomotion Systems",
+      "hours": 6,
+      "topics": [
+        "Legged locomotion: insect-inspired and animal-inspired robots ,Snake robots and crawling mechanisms",
+        "Fish-inspired underwater robots ,Bird-inspired and insect-inspired flying robots",
+        "Soft robotics inspired by octopus and worms ,Comparative study of natural vs robotic locomotion"
+      ],
+      "raw_text": "Legged locomotion: insect-inspired and animal-inspired robots ,Snake robots and crawling mechanisms, Fish-inspired underwater robots ,Bird-inspired and insect-inspired flying robots, Soft robotics inspired by octopus and worms ,Comparative study of natural vs robotic locomotion"
+    },
+    {
+      "unit_number": 3,
+      "title": "Bioinspired Sensing and Perception",
+      "hours": 6,
+      "topics": [
+        "Vision systems inspired by human and insect eyes ,Tactile sensing inspired by skin and whiskers ,Echolocation inspired by bats and dolphins ,Chemical sensing inspired by insects ,Neural sensing and biological feedback systems ,Sensor fusion in bioinspired robotics"
+      ],
+      "raw_text": "Vision systems inspired by human and insect eyes ,Tactile sensing inspired by skin and whiskers ,Echolocation inspired by bats and dolphins ,Chemical sensing inspired by insects ,Neural sensing and biological feedback systems ,Sensor fusion in bioinspired robotics."
+    },
+    {
+      "unit_number": 4,
+      "title": "Control, Intelligence, and Adaptation",
+      "hours": 6,
+      "topics": [
+        "Neural networks inspired by the brain ,Swarm intelligence inspired by ants and bees ,Reinforcement learning in adaptive robotics ,Central Pattern Generators (CPG) ,Self-healing and self-reconfigurable robots ,Evolutionary robotics and learning mechanisms"
+      ],
+      "raw_text": "Neural networks inspired by the brain ,Swarm intelligence inspired by ants and bees ,Reinforcement learning in adaptive robotics ,Central Pattern Generators (CPG) ,Self-healing and self-reconfigurable robots ,Evolutionary robotics and learning mechanisms"
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications",
+      "hours": 6,
+      "topics": [
+        "Medical and surgical bioinspired robots",
+        "Search and rescue robots",
+        "Defense and surveillance applications",
+        "Agricultural and industrial robots",
+        "Space and underwater exploration robots"
+      ],
+      "raw_text": "Medical and surgical bioinspired robots , Search and rescue robots , Defense and surveillance applications , Agricultural and industrial robots , Space and underwater exploration robots"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

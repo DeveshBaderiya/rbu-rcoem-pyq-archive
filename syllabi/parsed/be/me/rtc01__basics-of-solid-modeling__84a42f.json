@@ -1,0 +1,56 @@
+{
+  "course_slug": "basics-of-solid-modeling",
+  "course_code": "RTC01",
+  "course_name": "Basics of Solid Modeling",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "\ue12c Introduction to DesignTools - CAD (CATIAv6/Delmia V5) \ue12c",
+      "hours": null,
+      "topics": [
+        "\ue12c Introduction to DesignTools - CAD (CATIAv6/Delmia V5) \ue12c"
+      ],
+      "raw_text": "\ue12c Introduction to DesignTools - CAD (CATIAv6/Delmia V5) \ue12c"
+    },
+    {
+      "unit_number": 2,
+      "title": "Concept Creation and 3D Modelling",
+      "hours": null,
+      "topics": [
+        "\ue12c Detail Design & Engineering \ue12c"
+      ],
+      "raw_text": "\ue12c Detail Design & Engineering \ue12c"
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to GUI& Getting Startedwith CATIA",
+      "hours": null,
+      "topics": [
+        "\ue12c Sketcher,Workbench Pad",
+        "Shaft",
+        "pocket & RP \ue12c Drawing Shapes",
+        "Modifying sketch and constraints \ue12c"
+      ],
+      "raw_text": "\ue12c Sketcher,Workbench Pad, Shaft, pocket & RP \ue12c Drawing Shapes, Modifying sketch and constraints \ue12c"
+    },
+    {
+      "unit_number": 4,
+      "title": "Part DesignWorkbench Practice example",
+      "hours": null,
+      "topics": [
+        "\ue12c Sketch based and dress-up features",
+        "Holes & Fillet \ue12c Transformation features",
+        "Practice example \ue12c Design forAssembly and Design for Manufacturing"
+      ],
+      "raw_text": "\ue12c Sketch based and dress-up features, Holes & Fillet \ue12c Transformation features, Practice example \ue12c Design forAssembly and Design for Manufacturing."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,87 @@
+{
+  "course_slug": "building-components-and-construction",
+  "course_code": "26ES01TH0103",
+  "course_name": "Building Components & Construction",
+  "source_file": "RBU-B.Tech-1-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Infrastructure: Classification of infrastructure. Types of building as per National",
+      "hours": null,
+      "topics": [
+        "Building Code (NBC)",
+        "Role of Government",
+        "Municipality",
+        "Architect",
+        "Civil Engineers",
+        "Contractors etc. in infrastructure development",
+        "Types of Civil Engineering structures, Types of building with functions of each"
+      ],
+      "raw_text": "Building Code (NBC). Role of Government, Municipality, Architect, Civil Engineers, Contractors etc. in infrastructure development. Types of Civil Engineering structures, Types of building with functions of each."
+    },
+    {
+      "unit_number": 2,
+      "title": "Building elements: Introduction and functions of Foundations, Sub Structure and Super Structural",
+      "hours": null,
+      "topics": [
+        "element such as Plinth",
+        "Column",
+        "Beam",
+        "Lintel",
+        "Chajja",
+        "Type of structure and its functions"
+      ],
+      "raw_text": "element such as Plinth, Column, Beam, Lintel, Chajja, Type of structure and its functions"
+    },
+    {
+      "unit_number": 3,
+      "title": "Non-structural elements: Types of Walls. Masonry construction building units such as Mud blocks",
+      "hours": null,
+      "topics": [
+        "bricks",
+        "Stone",
+        "Red bricks",
+        "Fly bricks",
+        "AAC",
+        "and hollow concrete blocks with suitability and constraints",
+        "Construction Materials Introduction to Construction materials like Tiles",
+        "Timber",
+        "plywood",
+        "facade",
+        "paints",
+        "and their Application"
+      ],
+      "raw_text": "bricks, Stone, Red bricks, Fly bricks, AAC, and hollow concrete blocks with suitability and constraints. Construction Materials Introduction to Construction materials like Tiles, Timber, plywood, facade, paints, and their Application."
+    },
+    {
+      "unit_number": 4,
+      "title": "Openings in a Building",
+      "hours": null,
+      "topics": [
+        "Doors: Purpose",
+        "location",
+        "definition of technical terms",
+        "Size of doors",
+        "and various materials of construction and types",
+        "Windows and ventilators: Necessity and types of windows"
+      ],
+      "raw_text": "Doors: Purpose, location, definition of technical terms, Size of doors, and various materials of construction and types. Windows and ventilators: Necessity and types of windows."
+    },
+    {
+      "unit_number": 4,
+      "title": "Stairs: functions and terminologies used suitability and types of stairs",
+      "hours": null,
+      "topics": [
+        "Roof: Types and functions of Roof Flooring: Types and utility of Flooring"
+      ],
+      "raw_text": "Roof: Types and functions of Roof Flooring: Types and utility of Flooring"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

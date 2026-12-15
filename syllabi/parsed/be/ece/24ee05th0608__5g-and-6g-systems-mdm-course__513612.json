@@ -1,0 +1,81 @@
+{
+  "course_slug": "5g-and-6g-systems-mdm-course",
+  "course_code": "24EE05TH0608",
+  "course_name": "5G and 6G Systems (MDM Course)",
+  "source_file": "EC_RBU_2024-25_SchemeSyllabus_20-July-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to 5G Technology: Key features of 5G: high speed, low latency, and large",
+      "hours": null,
+      "topics": [
+        "capacity",
+        "5G network architecture: core and radio access network",
+        "Concepts of Massive MIMO and Beamforming",
+        "5G system parameters and performance goals"
+      ],
+      "raw_text": "capacity, 5G network architecture: core and radio access network, Concepts of Massive MIMO and Beamforming, 5G system parameters and performance goals"
+    },
+    {
+      "unit_number": 2,
+      "title": "5G Architecture: Basics about RAN architecture, 5G New Radio Access Technology; 5G",
+      "hours": null,
+      "topics": [
+        "NR Global view",
+        "NR- Physical Layer: Radio Protocol Architecture",
+        "Functional architecture",
+        "5G flexibility",
+        "Physical architecture and 5G deployment"
+      ],
+      "raw_text": "NR Global view; NR- Physical Layer: Radio Protocol Architecture, Functional architecture, 5G flexibility, Physical architecture and 5G deployment"
+    },
+    {
+      "unit_number": 3,
+      "title": "5G Applications and Use Cases: 5G in IoT and smart devices, Use of 5G in autonomous",
+      "hours": null,
+      "topics": [
+        "vehicles",
+        "Smart cities and connected infrastructure",
+        "Role of 5G in Industry 4.0 (factories, automation, robotics)",
+        "Real-world case studies of 5G deployment 202"
+      ],
+      "raw_text": "vehicles, Smart cities and connected infrastructure, Role of 5G in Industry 4.0 (factories, automation, robotics), Real-world case studies of 5G deployment Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 202"
+    },
+    {
+      "unit_number": 4,
+      "title": "5G Deployment and Challenges: Spectrum management in 5G (low-band, mid-band",
+      "hours": null,
+      "topics": [
+        "mmWave",
+        "Security issues and solutions in 5G networks",
+        "Interoperability and standardization (3GPP, ITU)",
+        "5G access techniques: OFDMA",
+        "NOMA",
+        "5G channel coding (LDPC, Polar codes) and modulation"
+      ],
+      "raw_text": "mmWave), Security issues and solutions in 5G networks, Interoperability and standardization (3GPP, ITU), 5G access techniques: OFDMA, NOMA, 5G channel coding (LDPC, Polar codes) and modulation"
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to 6G and Future Trends: Vision and goals of 6G: higher speeds, lower",
+      "hours": null,
+      "topics": [
+        "latency",
+        "more intelligence",
+        "Use of AI and Machine Learning in future wireless networks",
+        "Role of Edge Computing in 6G",
+        "Emerging technologies: Reconfigurable Intelligent Surfaces (RIS)",
+        "THz communication",
+        "Research trends in 5G and 6G"
+      ],
+      "raw_text": "latency, more intelligence, Use of AI and Machine Learning in future wireless networks, Role of Edge Computing in 6G, Emerging technologies: Reconfigurable Intelligent Surfaces (RIS), THz communication, Research trends in 5G and 6G"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260720,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

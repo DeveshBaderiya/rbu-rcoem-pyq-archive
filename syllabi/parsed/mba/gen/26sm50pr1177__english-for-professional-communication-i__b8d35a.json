@@ -1,0 +1,42 @@
+{
+  "course_slug": "english-for-professional-communication-i",
+  "course_code": "26SM50PR1177",
+  "course_name": "English for Professional Communication I",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "English for Professional Communication I focuses on developing foundat",
+      "hours": null,
+      "topics": [
+        "English for Professional Communication I focuses on developing foundational English language and workplace communication skills required for MBA students in academic and professional settings",
+        "The course emphasizes pronunciation",
+        "clarity",
+        "vocabulary development",
+        "listening skills",
+        "spoken fluency",
+        "professional speaking",
+        "workplace conversations",
+        "email writing",
+        "sentence construction",
+        "presentation skills",
+        "and interpersonal communication through performance-based language activities and expert feedback",
+        "Students will improve their confidence",
+        "accuracy",
+        "articulation",
+        "and ability to communicate effectively in professional environments through continuous speaking",
+        "reading",
+        "writing",
+        "and interactive communication practice"
+      ],
+      "raw_text": "English for Professional Communication I focuses on developing foundational English language and workplace communication skills required for MBA students in academic and professional settings. The course emphasizes pronunciation, clarity, vocabulary development, listening skills, spoken fluency, professional speaking, workplace conversations, email writing, sentence construction, presentation skills, and interpersonal communication through performance-based language activities and expert feedback. Students will improve their confidence, accuracy, articulation, and ability to communicate effectively in professional environments through continuous speaking, reading, writing, and interactive communication practice."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

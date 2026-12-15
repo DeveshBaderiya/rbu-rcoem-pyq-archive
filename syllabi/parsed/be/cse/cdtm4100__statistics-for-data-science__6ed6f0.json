@@ -1,0 +1,74 @@
+{
+  "course_slug": "statistics-for-data-science",
+  "course_code": "CDTM4100",
+  "course_name": "Statistics for Data Science",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction, Variables and Types of data, Data collection and sampling techniques, uses and",
+      "hours": null,
+      "topics": [
+        "misuses of statistics",
+        "Organizing data",
+        "histograms",
+        "frequency polygons",
+        "ogives",
+        "other types of graphs"
+      ],
+      "raw_text": "misuses of statistics, Organizing data, histograms, frequency polygons, ogives, other types of graphs."
+    },
+    {
+      "unit_number": 2,
+      "title": "Measures of central tendency, measures of variation, measures of position, five-number summary",
+      "hours": null,
+      "topics": [
+        "boxplots, etc"
+      ],
+      "raw_text": "boxplots, etc."
+    },
+    {
+      "unit_number": 3,
+      "title": "Probability distributions, normal distributions, binomial distribution, other types of distributions",
+      "hours": null,
+      "topics": [
+        "central limit theorem"
+      ],
+      "raw_text": "central limit theorem."
+    },
+    {
+      "unit_number": 4,
+      "title": "Confidence interval and sample size, Hypothesis testing",
+      "hours": null,
+      "topics": [
+        "Confidence interval and sample size, Hypothesis testing"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Testing the Difference Between Two Means, Two Proportions, and Two Variances, Correlation and",
+      "hours": null,
+      "topics": [
+        "Covariance"
+      ],
+      "raw_text": "Covariance."
+    },
+    {
+      "unit_number": 6,
+      "title": "Simple linear regression, multiple linear regression, logistic regression",
+      "hours": null,
+      "topics": [
+        "Simple linear regression, multiple linear regression, logistic regression"
+      ],
+      "raw_text": ""
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

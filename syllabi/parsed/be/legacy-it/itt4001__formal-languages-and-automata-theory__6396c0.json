@@ -1,0 +1,104 @@
+{
+  "course_slug": "formal-languages-and-automata-theory",
+  "course_code": "ITT4001",
+  "course_name": "Formal Languages and Automata Theory",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Strings, Alphabet, Language, Operations, Finite state machine, Definitions, Finite",
+      "hours": null,
+      "topics": [
+        "automation model (FA)",
+        "Acceptance of strings and languages",
+        "Non-deterministic finite automation",
+        "Deterministic finite automation",
+        "Equivalence between NFA & DFA",
+        "Conversion of NFA into DFA",
+        "Minimization of FSM",
+        "Equivalence between two FSM's",
+        "Two Way finite automata",
+        "Myhill-Nerode Minimization theorem",
+        "Moore & Mealy machines"
+      ],
+      "raw_text": "automation model (FA), Acceptance of strings and languages, Non-deterministic finite automation, Deterministic finite automation, Equivalence between NFA & DFA, Conversion of NFA into DFA, Minimization of FSM, Equivalence between two FSM's, Two Way finite automata, Myhill-Nerode Minimization theorem, Moore & Mealy machines"
+    },
+    {
+      "unit_number": 2,
+      "title": "Regular Expressions: Regular sets, Regular expressions (RE), Identity rules, Manipulation of",
+      "hours": null,
+      "topics": [
+        "regular expressions",
+        "Equivalence between RE and FA",
+        "Pumping lemma",
+        "Closure properties of regular sets",
+        "Regular grammars (RG)",
+        "Right linear and Left linear grammars",
+        "Equivalence between regular linear grammar and FA",
+        "Interconversion between RE and RG"
+      ],
+      "raw_text": "regular expressions, Equivalence between RE and FA, Pumping lemma, Closure properties of regular sets, Regular grammars (RG), Right linear and Left linear grammars, Equivalence between regular linear grammar and FA, Interconversion between RE and RG"
+    },
+    {
+      "unit_number": 3,
+      "title": "Grammars: Context-free grammar, Derivation trees, Chomsky normal form, Greibach normal",
+      "hours": null,
+      "topics": [
+        "form",
+        "Push down Automata",
+        "Definition",
+        "Model",
+        "Acceptance of CFL",
+        "Equivalence of CFL & PDA",
+        "Interconversion",
+        "Enumeration of properties of CFL"
+      ],
+      "raw_text": "form, Push down Automata, Definition, Model, Acceptance of CFL, Equivalence of CFL & PDA, Interconversion, Enumeration of properties of CFL"
+    },
+    {
+      "unit_number": 4,
+      "title": "Push down automata (PDA): Non-determinism, acceptance by two methods and their",
+      "hours": null,
+      "topics": [
+        "equivalence between PDA and CFG, closure and decision properties of CFLs"
+      ],
+      "raw_text": "equivalence between PDA and CFG, closure and decision properties of CFLs"
+    },
+    {
+      "unit_number": 5,
+      "title": "Turing machine: variants, recursively enumerable set; recursive sets TM as a computer function",
+      "hours": null,
+      "topics": [
+        "decidability and solvability",
+        "Halting Problem",
+        "Post correspondence Problems (PCP) and unsolvability of ambiguity problem of CFGs",
+        "Church's hypothesis"
+      ],
+      "raw_text": "decidability and solvability, Halting Problem, Post correspondence Problems (PCP) and unsolvability of ambiguity problem of CFGs, Church's hypothesis"
+    },
+    {
+      "unit_number": 6,
+      "title": "Computable Functions: Partial, total, constant functions, Primitive Recursive Functions",
+      "hours": null,
+      "topics": [
+        "Bounded Mineralization",
+        "Regular function",
+        "Recursive Functions",
+        "The Class P",
+        "Examples of problems in P",
+        "The Class NP",
+        "Examples of problems in NP",
+        "P Problem Versus NP Problem",
+        "NP-completeness and NP- hard Problems"
+      ],
+      "raw_text": "Bounded Mineralization, Regular function, Recursive Functions, The Class P, Examples of problems in P, The Class NP, Examples of problems in NP, P Problem Versus NP Problem, NP-completeness and NP- hard Problems"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

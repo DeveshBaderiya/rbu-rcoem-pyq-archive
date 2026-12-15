@@ -1,0 +1,81 @@
+{
+  "course_slug": "digital-circuits",
+  "course_code": "26EE07TH0102",
+  "course_name": "Digital Circuits",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-B.Tech-Electrical-Engineering-Specialization-AI-and-Applications-2026-27-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Digital Electronics",
+      "hours": null,
+      "topics": [
+        "Motivation for digital systems",
+        "Number Systems and Digital Codes (conversion and arithmetic)",
+        "representation of signed numbers",
+        "Boolean algebra",
+        "SOP",
+        "POS forms",
+        "Karnaugh-maps",
+        "Introduction to Logic family",
+        "Timing Issues in Digital Circuit",
+        "Fan-In",
+        "Fan-Out",
+        "Propagation Delay",
+        "Power dissipation",
+        "Noise Margin",
+        "Timing issues"
+      ],
+      "raw_text": "Motivation for digital systems, Number Systems and Digital Codes (conversion and arithmetic), representation of signed numbers, Boolean algebra, SOP, POS forms, Karnaugh-maps, Introduction to Logic family. Timing Issues in Digital Circuit, Fan-In, Fan-Out, Propagation Delay, Power dissipation, Noise Margin, Timing issues"
+    },
+    {
+      "unit_number": 2,
+      "title": "Combinational Circuit Design",
+      "hours": null,
+      "topics": [
+        "Multiplexers",
+        "De-multiplexers",
+        "Encoders",
+        "Decoders",
+        "Code Converters",
+        "Adders",
+        "Subtractor",
+        "BCD Adder/Subtractor",
+        "comparator"
+      ],
+      "raw_text": "Multiplexers, De-multiplexers, Encoders, Decoders, Code Converters, Adders, Subtractor, BCD Adder/Subtractor, comparator."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sequential Circuit",
+      "hours": null,
+      "topics": [
+        "Latches",
+        "Flip Flops \u2013 RS",
+        "Master Slave JK",
+        "T flip flop",
+        "their excitation and truth table",
+        "Conversion of one Flip Flop to another",
+        "Timing and Clocking issues"
+      ],
+      "raw_text": "Latches, Flip Flops \u2013 RS, D, JK, Master Slave JK, T flip flop, their excitation and truth table, Conversion of one Flip Flop to another, Timing and Clocking issues."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sequential circuits Design",
+      "hours": null,
+      "topics": [
+        "Design of asynchronous and synchronous counters",
+        "Shift Registers",
+        "Application of shift register"
+      ],
+      "raw_text": "Design of asynchronous and synchronous counters, Shift Registers, Application of shift register."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260723,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

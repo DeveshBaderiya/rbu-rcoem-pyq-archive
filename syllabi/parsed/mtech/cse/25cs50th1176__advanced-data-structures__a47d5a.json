@@ -1,0 +1,81 @@
+{
+  "course_slug": "advanced-data-structures",
+  "course_code": "25CS50TH1176",
+  "course_name": "Advanced Data Structures",
+  "source_file": "RBU-M-tech-2025-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Linked Lists: Singly Linked Lists and Operations, Doubly Linked Lists and",
+      "hours": null,
+      "topics": [
+        "Operation, Linked Stacks and Linked Queues"
+      ],
+      "raw_text": "Operation, Linked Stacks and Linked Queues."
+    },
+    {
+      "unit_number": 2,
+      "title": "Graphs: Classification, Representation, Breadth First Search, Depth First Search",
+      "hours": null,
+      "topics": [
+        "Connected Components, Spanning Trees, Shortest Paths"
+      ],
+      "raw_text": "Connected Components, Spanning Trees, Shortest Paths."
+    },
+    {
+      "unit_number": 3,
+      "title": "Dictionaries: Definition, Dictionary Abstract Data Type, Implementation of",
+      "hours": null,
+      "topics": [
+        "Dictionaries",
+        "Hashing: Open Addressing and Separate Chaining",
+        "Collision Resolution",
+        "Cuckoo Hashing",
+        "Hopscotch Hashing",
+        "Extendible Hashing"
+      ],
+      "raw_text": "Dictionaries. Hashing: Open Addressing and Separate Chaining, Collision Resolution, Cuckoo Hashing, Hopscotch Hashing, Extendible Hashing."
+    },
+    {
+      "unit_number": 4,
+      "title": "Red Black Trees: Height of a Red Black Tree, Bottom-Up Red Black Tree &",
+      "hours": null,
+      "topics": [
+        "Operations: Insertion",
+        "Deletion and Searching. 2-3 Trees: Advantage of 2-3 trees over Binary Search Trees",
+        "Search and Update Operations on 2-3 Trees"
+      ],
+      "raw_text": "Operations: Insertion, Deletion and Searching. 2-3 Trees: Advantage of 2-3 trees over Binary Search Trees, Search and Update Operations on 2-3 Trees."
+    },
+    {
+      "unit_number": 5,
+      "title": "B+-Trees: Advantage of B+-trees over BSTs, Height of B+-Tree, Search and",
+      "hours": null,
+      "topics": [
+        "Update Operations on B+-Trees",
+        "Splay Trees: Splaying, Search and Update Operations on Splay Trees"
+      ],
+      "raw_text": "Update Operations on B+-Trees. Splay Trees: Splaying, Search and Update Operations on Splay Trees."
+    },
+    {
+      "unit_number": 6,
+      "title": "Dynamic Programming: Basic Strategy, Multistage Graphs, All Pairs Shortest",
+      "hours": null,
+      "topics": [
+        "Path",
+        "Optimal Binary Search Trees",
+        "Traveling Salesman Problem",
+        "String Editing",
+        "Longest Common Subsequence Problem and its variations"
+      ],
+      "raw_text": "Path, Optimal Binary Search Trees, Traveling Salesman Problem, String Editing, Longest Common Subsequence Problem and its variations. ."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

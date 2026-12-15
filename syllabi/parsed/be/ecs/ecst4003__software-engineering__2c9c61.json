@@ -1,0 +1,31 @@
+{
+  "course_slug": "software-engineering",
+  "course_code": "ECST4003",
+  "course_name": "Software Engineering",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 6,
+      "title": "Software Quality Management: Introduction to Software Quality, Evolution of quality systems",
+      "hours": null,
+      "topics": [
+        "Quality Control",
+        "Quality Assurance",
+        "Total Quality Management",
+        "Process Improvement",
+        "Process and Product Quality",
+        "CMM (Capability Maturity Model)",
+        "Personal Software Process (PSP) Software Reliability",
+        "Risk management"
+      ],
+      "raw_text": "Quality Control, Quality Assurance, Total Quality Management, Process Improvement, Process and Product Quality, CMM (Capability Maturity Model), Personal Software Process (PSP) Software Reliability, Risk management"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

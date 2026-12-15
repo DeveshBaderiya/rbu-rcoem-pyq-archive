@@ -1,0 +1,91 @@
+{
+  "course_slug": "industrial-automation",
+  "course_code": "26ES03MT0501",
+  "course_name": "Industrial Automation",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO MECHATRONICS",
+      "hours": null,
+      "topics": [
+        "Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27 Definition and scope",
+        "interdisciplinary nature",
+        "system approach",
+        "mechatronics in product design",
+        "evolution of automation",
+        "Examples of mechatronic systems: automatic doors, washing machines, 3D printers"
+      ],
+      "raw_text": "08 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 Definition and scope, interdisciplinary nature, system approach, mechatronics in product design, evolution of automation. Examples of mechatronic systems: automatic doors, washing machines, 3D printers."
+    },
+    {
+      "unit_number": 2,
+      "title": "SENSORS AND TRANSDUCERS",
+      "hours": null,
+      "topics": [
+        "Types of sensors \u2013 temperature, pressure, proximity, vision, and motion",
+        "signal conditioning",
+        "selection criteria",
+        "Working principles of capacitive",
+        "resistive",
+        "and inductive sensors",
+        "smart sensors with built-in processors"
+      ],
+      "raw_text": "08 Hrs. Types of sensors \u2013 temperature, pressure, proximity, vision, and motion; signal conditioning; selection criteria. Working principles of capacitive, resistive, and inductive sensors, smart sensors with built-in processors."
+    },
+    {
+      "unit_number": 3,
+      "title": "ACTUATORS AND DRIVERS",
+      "hours": null,
+      "topics": [
+        "stepper and servo motors",
+        "hydraulic and pneumatic actuators",
+        "H-bridge and motor drivers",
+        "PWM control",
+        "Selection of motors based on torque/speed/load",
+        "practical interfacing circuits and protection strategies"
+      ],
+      "raw_text": "08 Hrs. DC, stepper and servo motors, hydraulic and pneumatic actuators, H-bridge and motor drivers, PWM control. Selection of motors based on torque/speed/load, practical interfacing circuits and protection strategies."
+    },
+    {
+      "unit_number": 4,
+      "title": "CONTROLLERS AND INTERFACING",
+      "hours": null,
+      "topics": [
+        "Microcontrollers (Arduino, STM)",
+        "PLCs",
+        "basics of embedded C",
+        "ladder logic",
+        "interfacing I/O devices",
+        "timers",
+        "counters",
+        "Real-time clock use, PWM techniques, interrupt handling in microcontrollers"
+      ],
+      "raw_text": "08 Hrs. Microcontrollers (Arduino, STM), PLCs, basics of embedded C, ladder logic, interfacing I/O devices, timers, counters. Real-time clock use, PWM techniques, interrupt handling in microcontrollers."
+    },
+    {
+      "unit_number": 5,
+      "title": "AUTOMATION CASE STUDIES",
+      "hours": null,
+      "topics": [
+        "Assembly line automation",
+        "smart home automation",
+        "robotic arms",
+        "packaging systems",
+        "and real-time control implementation",
+        "Case study of sorting conveyor",
+        "bottling line control",
+        "elevator control system using ladder logic"
+      ],
+      "raw_text": "08 Hrs. Assembly line automation, smart home automation, robotic arms, packaging systems, and real-time control implementation. Case study of sorting conveyor, bottling line control, elevator control system using ladder logic."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

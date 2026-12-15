@@ -1,0 +1,74 @@
+{
+  "course_slug": "microcontrollers-and-iot-applications-03-00-00",
+  "course_code": "26EE05TH0408-1",
+  "course_name": "Microcontrollers and IoT Applications 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO MICROCONTROLLERS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of microcontroller versus microprocessor",
+        "overview of the architecture of a typical microcontroller (8-bit/32-bit)",
+        "overview of popular microcontroller families for IoT (ARM Cortex-M, ESP32)"
+      ],
+      "raw_text": "0 Basic concept of microcontroller versus microprocessor, overview of the architecture of a typical microcontroller (8-bit/32-bit), overview of popular microcontroller families for IoT (ARM Cortex-M, ESP32)."
+    },
+    {
+      "unit_number": 2,
+      "title": "MICROCONTROLLER PROGRAMMING",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of the programming environment and toolchain",
+        "embedded C programming basics",
+        "basic concept of memory organization",
+        "overview of programming for IoT tasks"
+      ],
+      "raw_text": "0 Basic concept of the programming environment and toolchain, embedded C programming basics, basic concept of memory organization, overview of programming for IoT tasks."
+    },
+    {
+      "unit_number": 3,
+      "title": "GPIO, TIMERS AND INTERRUPTS",
+      "hours": null,
+      "topics": [
+        "0 General purpose input/output (GPIO) programming",
+        "basic concept of timer/counter modules",
+        "overview of interrupt handling",
+        "basic concept of PWM generation"
+      ],
+      "raw_text": "0 General purpose input/output (GPIO) programming, basic concept of timer/counter modules, overview of interrupt handling, basic concept of PWM generation."
+    },
+    {
+      "unit_number": 4,
+      "title": "COMMUNICATION INTERFACES",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of serial communication: UART",
+        "overview of the I2C protocol",
+        "basic concept of the SPI protocol",
+        "interfacing sensors and peripherals using these protocols"
+      ],
+      "raw_text": "0 Basic concept of serial communication: UART, overview of the I2C protocol, basic concept of the SPI protocol, interfacing sensors and peripherals using these protocols."
+    },
+    {
+      "unit_number": 5,
+      "title": "MICROCONTROLLER-BASED IOT APPLICATIONS",
+      "hours": null,
+      "topics": [
+        "0 Design of microcontroller-based IoT nodes",
+        "overview of integration of sensors and wireless modules",
+        "basic concept of power management in microcontroller-based IoT devices",
+        "case studies of IoT applications"
+      ],
+      "raw_text": "0 Design of microcontroller-based IoT nodes, overview of integration of sensors and wireless modules, basic concept of power management in microcontroller-based IoT devices, case studies of IoT applications."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

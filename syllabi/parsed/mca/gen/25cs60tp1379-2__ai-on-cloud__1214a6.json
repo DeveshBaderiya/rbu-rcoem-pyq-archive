@@ -1,0 +1,90 @@
+{
+  "course_slug": "ai-on-cloud",
+  "course_code": "25CS60TP1379-2",
+  "course_name": "AI on Cloud",
+  "source_file": "MCAAIML-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cloud Computing and AI",
+      "hours": null,
+      "topics": [
+        "Overview of cloud computing",
+        "Evolution of cloud technologies",
+        "Cloud service models (IaaS, PaaS, SaaS)",
+        "Cloud deployment models (public, private, hybrid, multi-cloud)",
+        "Introduction to Artificial Intelligence and Machine Learning",
+        "Role of cloud in scalable AI solutions"
+      ],
+      "raw_text": "Overview of cloud computing, Evolution of cloud technologies, Cloud service models (IaaS, PaaS, SaaS), Cloud deployment models (public, private, hybrid, multi-cloud), Introduction to Artificial Intelligence and Machine Learning, Role of cloud in scalable AI solutions."
+    },
+    {
+      "unit_number": 2,
+      "title": "Cloud Platforms and AI Services",
+      "hours": null,
+      "topics": [
+        "Introduction to major cloud platforms (AWS, Microsoft Azure, Google Cloud)",
+        "AI and ML services offered by cloud providers",
+        "Compute",
+        "storage",
+        "and networking for AI workloads",
+        "Cloud-based data storage solutions",
+        "Introduction to cloud-native AI tools and APIs"
+      ],
+      "raw_text": "Introduction to major cloud platforms (AWS, Microsoft Azure, Google Cloud), AI and ML services offered by cloud providers, Compute, storage, and networking for AI workloads, Cloud-based data storage solutions, Introduction to cloud-native AI tools and APIs."
+    },
+    {
+      "unit_number": 3,
+      "title": "Machine Learning on Cloud",
+      "hours": null,
+      "topics": [
+        "Cloud-based machine learning workflow",
+        "Data preparation and management on cloud",
+        "Training and evaluation of ML models on cloud platforms",
+        "AutoML concepts",
+        "Model versioning and experiment tracking",
+        "Use of containers and virtual machines for ML"
+      ],
+      "raw_text": "Cloud-based machine learning workflow, Data preparation and management on cloud, Training and evaluation of ML models on cloud platforms, AutoML concepts, Model versioning and experiment tracking, Use of containers and virtual machines for ML."
+    },
+    {
+      "unit_number": 4,
+      "title": "Deployment, Scalability, and MLOps",
+      "hours": null,
+      "topics": [
+        "Deploying AI models on cloud",
+        "Model serving and inference",
+        "Scalability and load balancing",
+        "Introduction to MLOps",
+        "Continuous integration and deployment (CI/CD) for ML",
+        "Monitoring and performance optimization of AI models",
+        "Cost optimization strategies"
+      ],
+      "raw_text": "Deploying AI models on cloud, Model serving and inference, Scalability and load balancing, Introduction to MLOps, Continuous integration and deployment (CI/CD) for ML, Monitoring and performance optimization of AI models, Cost optimization strategies."
+    },
+    {
+      "unit_number": 5,
+      "title": "Security, Ethics, and Applications of AI on Cloud",
+      "hours": null,
+      "topics": [
+        "Security challenges in cloud-based AI systems",
+        "Data privacy and compliance in cloud AI",
+        "Ethical considerations in AI deployment",
+        "Responsible AI practices",
+        "Case studies and applications: AI on cloud in healthcare",
+        "finance",
+        "smart cities",
+        "retail",
+        "and education"
+      ],
+      "raw_text": "Security challenges in cloud-based AI systems, Data privacy and compliance in cloud AI, Ethical considerations in AI deployment, Responsible AI practices, Case studies and applications: AI on cloud in healthcare, finance, smart cities, retail, and education."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

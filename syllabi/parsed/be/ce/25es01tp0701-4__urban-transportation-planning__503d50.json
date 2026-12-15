@@ -1,0 +1,83 @@
+{
+  "course_slug": "urban-transportation-planning",
+  "course_code": "25ES01TP0701-4",
+  "course_name": "Urban Transportation Planning",
+  "source_file": "RBU-B.Tech-2-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Urbanization and Transportation: Importance of urban area, Structure of urban area, urban",
+      "hours": null,
+      "topics": [
+        "design,use of roadspace,classificationofurbanroads"
+      ],
+      "raw_text": "design,use of roadspace,classificationofurbanroads."
+    },
+    {
+      "unit_number": 2,
+      "title": "Urban Transportation Characteristics : Factors influencing transportation needs, transportation",
+      "hours": null,
+      "topics": [
+        "demand, type of trips, mode of travel, urban transportation scene in India",
+        "Road congestion, impact oftransport on environment"
+      ],
+      "raw_text": "demand, type of trips, mode of travel, urban transportation scene in India. Road congestion, impact oftransport on environment."
+    },
+    {
+      "unit_number": 3,
+      "title": "Urban Transportation Planning Process : Urban transportation planning objectives, urban",
+      "hours": null,
+      "topics": [
+        "transportation system",
+        "urban transportation planning process",
+        "data collection",
+        "surveys for data collection,environmentalimpactanalysis"
+      ],
+      "raw_text": "transportation system, urban transportation planning process, data collection, surveys for data collection,environmentalimpactanalysis."
+    },
+    {
+      "unit_number": 4,
+      "title": "Travel Demand Forecasting : Trip generation and attraction analysis, trip distribution models",
+      "hours": null,
+      "topics": [
+        "modelsplit analysis,routeassignmentanalysis"
+      ],
+      "raw_text": "modelsplit analysis,routeassignmentanalysis."
+    },
+    {
+      "unit_number": 5,
+      "title": "Public Transportation : Bus transport characteristics, bus route planning, performance indicator",
+      "hours": null,
+      "topics": [
+        "types of rail transit",
+        "rail transit system development in Indian cities",
+        "Integrated Transport System",
+        "Modes of Integratedtransportsystems"
+      ],
+      "raw_text": "types of rail transit, rail transit system development in Indian cities, Integrated Transport System, Modes of Integratedtransportsystems."
+    },
+    {
+      "unit_number": 6,
+      "title": "Innovations in Urban Transportation : Need for innovative approaches, track guided bus, BRT",
+      "hours": null,
+      "topics": [
+        "GIS, ITS, functional areas of ITS",
+        "Non-motorized Urban Transportation : Importance of pedestrian facilities",
+        "sidewalks",
+        "PUP & POB",
+        "bicycle facility planning",
+        "types of bicycle facilities",
+        "bicycle network planning,bicycle parking",
+        "cycle-rickshaws"
+      ],
+      "raw_text": "GIS, ITS, functional areas of ITS. Non-motorized Urban Transportation : Importance of pedestrian facilities, sidewalks, PUP & POB, bicycle facility planning, types of bicycle facilities, bicycle network planning,bicycle parking, cycle-rickshaws."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

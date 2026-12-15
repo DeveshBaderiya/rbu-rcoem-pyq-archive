@@ -1,4 +1,4 @@
-export interface CatalogFacets {
+interface CatalogFacets {
   programs: string[];
   branches: string[];
   semesters: number[];

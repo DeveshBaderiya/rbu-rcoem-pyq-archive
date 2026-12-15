@@ -1,0 +1,89 @@
+{
+  "course_slug": "cellular-communication-mdm-course",
+  "course_code": "26EE05TH0407",
+  "course_name": "Cellular Communication (MDM Course)",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cellular Communication System",
+      "hours": null,
+      "topics": [
+        "Evolution of mobile communications",
+        "Trend in Cellular radio and personal communication",
+        "Cellular Network structure",
+        "Wireless Local Area network",
+        "Personal Area Networks",
+        "Concepts of small and large scale fading",
+        "delay spread"
+      ],
+      "raw_text": "Evolution of mobile communications, Trend in Cellular radio and personal communication, Cellular Network structure, Wireless Local Area network , Personal Area Networks, Concepts of small and large scale fading, delay spread"
+    },
+    {
+      "unit_number": 2,
+      "title": "2G and 3G Cellular Systems",
+      "hours": null,
+      "topics": [
+        "The Cellular Concept- frequency reuse",
+        "Channel Assignment Strategies",
+        "Channel & co- channel interference reduction",
+        "Handoff Strategies",
+        "Improving Coverage & Capacity in Cellular System",
+        "GSM Architecture",
+        "overview of UMTS Architecture",
+        "Handover"
+      ],
+      "raw_text": "The Cellular Concept- frequency reuse, Channel Assignment Strategies, Channel & co- channel interference reduction, Handoff Strategies, Improving Coverage & Capacity in Cellular System, GSM Architecture, overview of UMTS Architecture, Handover"
+    },
+    {
+      "unit_number": 3,
+      "title": "Mobile Communication Standards",
+      "hours": null,
+      "topics": [
+        "IEEE 802.11 WLAN standard and its variants",
+        "IEEE 802.15 WPAN standard",
+        "IEEE 802.16 Wireless broadband access standard",
+        "PHY and MAC layer overview",
+        "WiMAX network architecture",
+        "Initialization and handover procedures"
+      ],
+      "raw_text": "IEEE 802.11 WLAN standard and its variants, IEEE 802.15 WPAN standard, IEEE 802.16 Wireless broadband access standard, PHY and MAC layer overview, WiMAX network architecture, Initialization and handover procedures"
+    },
+    {
+      "unit_number": 4,
+      "title": "Beyond 3G",
+      "hours": null,
+      "topics": [
+        "OFDM",
+        "NOMA",
+        "Heterogeneous Networks",
+        "Internetworking",
+        "MIMO Systems",
+        "Beamforming Techniques"
+      ],
+      "raw_text": "OFDM, NOMA, Heterogeneous Networks, Internetworking, MIMO Systems, Beamforming Techniques"
+    },
+    {
+      "unit_number": 5,
+      "title": "Recent Trends in mobile communication",
+      "hours": null,
+      "topics": [
+        "190 Introduction to Wi-Fi",
+        "WiMAX",
+        "ZigBee Networks",
+        "Software-Defined Radio",
+        "UWB Radio",
+        "Wireless Adhoc Network and Mobile Portability",
+        "Security issues and challenges in a Wireless network"
+      ],
+      "raw_text": "Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 190 Introduction to Wi-Fi, WiMAX, ZigBee Networks, Software-Defined Radio, UWB Radio, Wireless Adhoc Network and Mobile Portability, Security issues and challenges in a Wireless network."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

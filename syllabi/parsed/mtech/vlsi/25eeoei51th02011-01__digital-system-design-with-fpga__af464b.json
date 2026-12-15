@@ -1,0 +1,64 @@
+{
+  "course_slug": "digital-system-design-with-fpga",
+  "course_code": "25EEOEI51TH02011-01",
+  "course_name": "Digital System Design with FPGA",
+  "source_file": "Scheme-M.-Tech.-VLSI-RBU-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Digital",
+      "hours": null,
+      "topics": [
+        "Systems: Combinational Circuits"
+      ],
+      "raw_text": "Systems: Combinational Circuits,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Sequential",
+      "hours": null,
+      "topics": [
+        "Circuits, Timing",
+        "Digital System Design : Top down Approach to Design",
+        "Case study",
+        "Data Path",
+        "Control Path",
+        "Controller behavior and Design",
+        "Case study Mealy & Moore Machines",
+        "Timing of sequential circuits",
+        "Pipelining",
+        "Resource sharing",
+        "Hardware Description language : Introduction",
+        "Behavioral",
+        "Data flow",
+        "Structural Models",
+        "Simulation Cycles",
+        "Process",
+        "Concurrent Statements",
+        "Sequential Statements",
+        "Loops",
+        "Sequential Circuits",
+        "FSM Coding",
+        "Library",
+        "Packages",
+        "Functions",
+        "Procedures",
+        "Test bench",
+        "FSM Design: Controller (FSM)",
+        "metastability",
+        "synchronization",
+        "FSM issues",
+        "timing issues",
+        "FPGA : FPGA Architecture Xilinx and Altera, Logic block and routing architecture"
+      ],
+      "raw_text": "Circuits, Timing. Digital System Design : Top down Approach to Design, Case study, Data Path, Control Path, Controller behavior and Design, Case study Mealy & Moore Machines, Timing of sequential circuits, Pipelining, Resource sharing. Hardware Description language : Introduction, Behavioral, Data flow, Structural Models, Simulation Cycles, Process, Concurrent Statements, Sequential Statements, Loops, Sequential Circuits, FSM Coding, Library, Packages, Functions, Procedures, Test bench. FSM Design: Controller (FSM), metastability, synchronization, FSM issues, timing issues, pipelining, resource sharing, case study. FPGA : FPGA Architecture Xilinx and Altera, Logic block and routing architecture."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "VLSI Design",
+  "dept_slug": "vlsi"
+}

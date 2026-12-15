@@ -1,0 +1,84 @@
+{
+  "course_slug": "signals-and-systems",
+  "course_code": "BMT203",
+  "course_name": "Signals and Systems",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Module \u2013 1 Introduction to Signals and Systems",
+      "hours": null,
+      "topics": [
+        "Elementary continuous & discrete time signals",
+        "introduction to biomedical signals like electroencephalogram (EEG)",
+        "electrocardiogram (ECG),electro-oculography (EOG)",
+        "surface electromyogram (EMG)",
+        "galvanic skin response(GSR)",
+        "basic operations on signals",
+        "classification of signals",
+        "introduction to system and system classification",
+        "Module \u2013 2 Time domain analysis of Continuous Time(CT) system Classical method",
+        "convolution integral and their properties",
+        "causality",
+        "correlation",
+        "stability",
+        "step response",
+        "impulse response of interconnected systems",
+        "Module \u2013 3 Fourier series analysis of CT Periodic signals Representation",
+        "properties",
+        "Fourier spectrum",
+        "Gibb's phenomenon",
+        "introduction to Discrete Time Fourier Series (DTFS)",
+        "Module \u2013 4 Continuous Time Fourier transform (CTFT) Properties",
+        "FT of periodic signals",
+        "modulation",
+        "system analysis with FT"
+      ],
+      "raw_text": "Elementary continuous & discrete time signals, introduction to biomedical signals like electroencephalogram (EEG), electrocardiogram (ECG),electro-oculography (EOG), surface electromyogram (EMG), galvanic skin response(GSR), basic operations on signals, classification of signals, introduction to system and system classification. Module \u2013 2 Time domain analysis of Continuous Time(CT) system Classical method, convolution integral and their properties, causality, correlation, stability, step response, impulse response of interconnected systems. Module \u2013 3 Fourier series analysis of CT Periodic signals Representation, properties, Fourier spectrum, Gibb's phenomenon, introduction to Discrete Time Fourier Series (DTFS). Module \u2013 4 Continuous Time Fourier transform (CTFT) Properties, FT of periodic signals, modulation, system analysis with FT."
+    },
+    {
+      "unit_number": 2,
+      "title": "Module \u2013 5 Overview of Laplace Transform",
+      "hours": null,
+      "topics": [
+        "Need of Laplace Transform",
+        "Unilateral and bilateral Laplace Transform",
+        "properties criterion",
+        "concept of Region of Convergence (ROC)",
+        "inverse of Laplace Transform",
+        "the S-plane and BIBO stability criterion and Causality",
+        "Transfer function",
+        "Solution of differential equations",
+        "Analysis of LTI System Using L.T. and Applications",
+        "relation between Fourier Transform and Laplace Transform"
+      ],
+      "raw_text": "Need of Laplace Transform, Unilateral and bilateral Laplace Transform, properties criterion, concept of Region of Convergence (ROC), inverse of Laplace Transform, the S-plane and BIBO stability criterion and Causality, Transfer function, Solution of differential equations, Analysis of LTI System Using L.T. and Applications, relation between Fourier Transform and Laplace Transform. |"
+    },
+    {
+      "unit_number": 3,
+      "title": "Module \u2013 6 Sampling",
+      "hours": null,
+      "topics": [
+        "Nyquist Criteria of sampling",
+        "sampling theorem",
+        "aliasing",
+        "signal reconstruction",
+        "analog to digital conversion",
+        "signal transmission through linear system",
+        "distortion less transmission through a system",
+        "linear phase system",
+        "ideal filter",
+        "signal and system bandwidth",
+        "relationship between bandwidth and rise time"
+      ],
+      "raw_text": "Nyquist Criteria of sampling, sampling theorem, aliasing, signal reconstruction, analog to digital conversion, signal transmission through linear system, distortion less transmission through a system, linear phase system, ideal filter, signal and system bandwidth, relationship between bandwidth and rise time."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

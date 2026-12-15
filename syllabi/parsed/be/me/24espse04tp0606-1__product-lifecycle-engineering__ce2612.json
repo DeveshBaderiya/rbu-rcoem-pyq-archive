@@ -1,0 +1,80 @@
+{
+  "course_slug": "product-lifecycle-engineering",
+  "course_code": "24ESPSE04TP0606-1",
+  "course_name": "Product Lifecycle Engineering",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO ROBOTICS",
+      "hours": null,
+      "topics": [
+        "Definition and importance",
+        "lifecycle phases: conception, design, manufacture, use, service, disposal",
+        "lifecycle thinking",
+        "stakeholder perspectives",
+        "case examples"
+      ],
+      "raw_text": "09 Hrs. Definition and importance; lifecycle phases: conception, design, manufacture, use, service, disposal; lifecycle thinking; stakeholder perspectives; case examples."
+    },
+    {
+      "unit_number": 2,
+      "title": "KINEMATICS AND DYNAMICS OF ROBOTS",
+      "hours": null,
+      "topics": [
+        "Design for X (DFX): manufacturability, reliability, sustainability",
+        "concurrent engineering",
+        "value engineering",
+        "cost analysis across lifecycle stages"
+      ],
+      "raw_text": "09 Hrs. Design for X (DFX): manufacturability, reliability, sustainability; concurrent engineering; value engineering; cost analysis across lifecycle stages."
+    },
+    {
+      "unit_number": 3,
+      "title": "TRAJECTORY PLANNING",
+      "hours": null,
+      "topics": [
+        "Product Lifecycle Management (PLM) systems",
+        "data structuring",
+        "configuration management",
+        "change management",
+        "integration with CAD/CAM/CAE systems"
+      ],
+      "raw_text": "9 Hrs. Product Lifecycle Management (PLM) systems; data structuring; configuration management; change management; integration with CAD/CAM/CAE systems."
+    },
+    {
+      "unit_number": 4,
+      "title": "ROBOT CONTROL, PROGRAMMING AND APPLICATIONS",
+      "hours": null,
+      "topics": [
+        "Life Cycle Assessment (LCA)",
+        "eco-design",
+        "materials selection",
+        "environmental regulations and compliance",
+        "cost\u2013benefit analysis",
+        "remanufacturing and recycling"
+      ],
+      "raw_text": "9 Hrs. Life Cycle Assessment (LCA); eco-design; materials selection; environmental regulations and compliance; cost\u2013benefit analysis; remanufacturing and recycling."
+    },
+    {
+      "unit_number": 5,
+      "title": "DRIVE SYSTEMS, SENSORS, AND ROBOTIC VISION SYSTEM",
+      "hours": null,
+      "topics": [
+        "Applications in automotive, aerospace, consumer products",
+        "digital twin and Industry 4.0",
+        "IoT in lifecycle management",
+        "cloud-based PLM",
+        "future of lifecycle engineering"
+      ],
+      "raw_text": "9 Hrs. Applications in automotive, aerospace, consumer products; digital twin and Industry 4.0; IoT in lifecycle management; cloud-based PLM; future of lifecycle engineering."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

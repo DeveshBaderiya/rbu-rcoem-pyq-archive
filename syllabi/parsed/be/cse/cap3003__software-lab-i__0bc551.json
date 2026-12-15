@@ -1,0 +1,81 @@
+{
+  "course_slug": "software-lab-i",
+  "course_code": "CAP3003",
+  "course_name": "Software Lab - I",
+  "source_file": "RBU-CSE-AIML-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Python Basic Libraries",
+      "hours": null,
+      "topics": [
+        "NumPy: A library for scientific computing with Python",
+        "It provides a high- performance multidimensional array object",
+        "and tools for working with these arrays",
+        "Pandas: A library for data analysis and manipulation",
+        "It provides data structures and operations for manipulating numerical tables and time series",
+        "Seaborn: A library for data visualization",
+        "It provides a high-level interface for drawing statistical graphics",
+        "Matplotlib: A library for creating static",
+        "animated",
+        "and interactive visualizations in Python",
+        "Scipy: A library for scientific computing with Python",
+        "It provides modules for optimization, linear algebra, statistics, and signal processing",
+        "EDA: A library for exploratory data analysis",
+        "It provides tools for visualizing and summarizing data"
+      ],
+      "raw_text": "\u2022 NumPy: A library for scientific computing with Python. It provides a high- performance multidimensional array object, and tools for working with these arrays. \u2022 Pandas: A library for data analysis and manipulation. It provides data structures and operations for manipulating numerical tables and time series. \u2022 Seaborn: A library for data visualization. It provides a high-level interface for drawing statistical graphics. \u2022 Matplotlib: A library for creating static, animated, and interactive visualizations in Python. \u2022 Scipy: A library for scientific computing with Python. It provides modules for optimization, linear algebra, statistics, and signal processing. \u2022 EDA: A library for exploratory data analysis. It provides tools for visualizing and summarizing data."
+    },
+    {
+      "unit_number": 2,
+      "title": "\u2022 Virtual Machine",
+      "hours": null,
+      "topics": [
+        "VMWare: A software for creating and running virtual machines",
+        "It allows you to run multiple operating systems on a single computer",
+        "VirtualBox: A software for creating and running virtual machines",
+        "It is free and open-source",
+        "Jira: A software for project management and issue tracking",
+        "It is used to plan, track, and release software"
+      ],
+      "raw_text": "\u2022 VMWare: A software for creating and running virtual machines. It allows you to run multiple operating systems on a single computer. \u2022 VirtualBox: A software for creating and running virtual machines. It is free and open-source. \u2022 Jira: A software for project management and issue tracking. It is used to plan, track, and release software."
+    },
+    {
+      "unit_number": 3,
+      "title": "\u2022 Shell Scripting (TCL)",
+      "hours": null,
+      "topics": [
+        "TCL: A scripting language for Unix-like operating systems",
+        "It is used for automating tasks and creating user interfaces"
+      ],
+      "raw_text": "\u2022 TCL: A scripting language for Unix-like operating systems. It is used for automating tasks and creating user interfaces."
+    },
+    {
+      "unit_number": 4,
+      "title": "\u2022 VHDL",
+      "hours": null,
+      "topics": [
+        "VHDL: A hardware description language used to describe the behavior of electronic circuits",
+        "It is used in the design and verification of integrated circuits"
+      ],
+      "raw_text": "\u2022 VHDL: A hardware description language used to describe the behavior of electronic circuits. It is used in the design and verification of integrated circuits."
+    },
+    {
+      "unit_number": 5,
+      "title": "\u2022 Modelsim",
+      "hours": null,
+      "topics": [
+        "Modelsim: A software for simulating VHDL designs",
+        "It allows you to verify the behavior of electronic circuits before they are manufactured"
+      ],
+      "raw_text": "\u2022 Modelsim: A software for simulating VHDL designs. It allows you to verify the behavior of electronic circuits before they are manufactured."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260729,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

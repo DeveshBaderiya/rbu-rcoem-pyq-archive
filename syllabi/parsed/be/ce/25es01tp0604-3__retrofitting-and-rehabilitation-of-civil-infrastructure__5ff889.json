@@ -1,0 +1,78 @@
+{
+  "course_slug": "retrofitting-and-rehabilitation-of-civil-infrastructure",
+  "course_code": "25ES01TP0604-3",
+  "course_name": "Retrofitting & Rehabilitation of Civil Infrastructure",
+  "source_file": "RBU-B.Tech-2-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "StrengthandDurabilityofstructures 10",
+      "hours": null,
+      "topics": [
+        "Inspection",
+        "identification and diagnosis of common defects and failure with possible cause in buildingsandinfrastructuralutilities b",
+        "Holistic Models of deterioration in RCC c",
+        "Corrosion in RCC: Type of corrosion",
+        "causes of corrosion of embedded reinforcement in concrete",
+        "effect of reinforcement",
+        "corrosion on concrete",
+        "Oxidation process between two metals in contactsanditspreventivemaintenance. d",
+        "Permeability in concrete"
+      ],
+      "raw_text": "a. Inspection, identification and diagnosis of common defects and failure with possible cause in buildingsandinfrastructuralutilities b. Holistic Models of deterioration in RCC c. Corrosion in RCC: Type of corrosion, causes of corrosion of embedded reinforcement in concrete, effect of reinforcement, corrosion on concrete. Oxidation process between two metals in contactsanditspreventivemaintenance. d. Permeability in concrete"
+    },
+    {
+      "unit_number": 2,
+      "title": "DamageAssessment methods 10",
+      "hours": null,
+      "topics": [
+        "Concept of structural auditing b",
+        "Condition Survey c",
+        "Non Destructive testing of Structures (UPV, Rebound hammer, Half cell potentiometer, RCPT,Cover meter,Coretesting,etc.) d",
+        "Performance evaluation"
+      ],
+      "raw_text": "a. Concept of structural auditing b. Condition Survey c. Non Destructive testing of Structures (UPV, Rebound hammer, Half cell potentiometer, RCPT,Cover meter,Coretesting,etc.) d. Performance evaluation"
+    },
+    {
+      "unit_number": 3,
+      "title": "Repairing materials 10",
+      "hours": null,
+      "topics": [
+        "Grouts",
+        "FRP wrapping materials",
+        "Micro concrete",
+        "Adhesives and sealants",
+        "Corrosion inhibitors,Special typesofconcretesetc"
+      ],
+      "raw_text": "a. Grouts, FRP wrapping materials, Micro concrete, Adhesives and sealants, Corrosion inhibitors,Special typesofconcretesetc."
+    },
+    {
+      "unit_number": 4,
+      "title": "TechniquesforRepairandProtectionMethods 10",
+      "hours": null,
+      "topics": [
+        "Shoring,Underpinning,Jacketing,FRPapplication,Grouting,Guniting,Case studies References 1",
+        "Denison Campbell",
+        "Allen and Harold Roper",
+        "\u201cConcrete Structures",
+        "Materials,Maintenance and Repair\u201d,LongmanScientificandTechnicalUK,1991. 2",
+        "Shetty M.S.,\"Concrete Technology -Theory and Practice\", S.Chand and Company, 2008 3",
+        "HandBookonrepairandrehabilitationofRCCbuilding,CPWD,GOI,NewDelhi 4.Ravishankar.K",
+        "Krishnamoorthy.T.S",
+        "\" Structural Health Monitoring",
+        "Repair andRehabilitation of ConcreteStructures\",AlliedPublishers,2004. 5",
+        "Dov Kominetzky.M.S",
+        "\"Design and Construction Failures",
+        "TMH Course Name: retrofitting & rehabilitation of civil infrastructure lab Assignments (minimum 8) based on above said syllabus & case studies on retrofitting & rehabilitation of civil infrastructure Syllabus for Semester"
+      ],
+      "raw_text": "a. Shoring,Underpinning,Jacketing,FRPapplication,Grouting,Guniting,Case studies References 1. Denison Campbell, Allen and Harold Roper, \u201cConcrete Structures, Materials,Maintenance and Repair\u201d,LongmanScientificandTechnicalUK,1991. 2. Shetty M.S.,\"Concrete Technology -Theory and Practice\", S.Chand and Company, 2008 3. HandBookonrepairandrehabilitationofRCCbuilding,CPWD,GOI,NewDelhi 4.Ravishankar.K., Krishnamoorthy.T.S, \" Structural Health Monitoring, Repair andRehabilitation of ConcreteStructures\",AlliedPublishers,2004. 5. Dov Kominetzky.M.S., \"Design and Construction Failures, TMH Course Name: retrofitting & rehabilitation of civil infrastructure lab Assignments (minimum 8) based on above said syllabus & case studies on retrofitting & rehabilitation of civil infrastructure Ramdeobaba University, Nagpur Department of Civil Engineering Syllabus for Semester B.Tech VI"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

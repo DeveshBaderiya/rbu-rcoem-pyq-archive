@@ -1,0 +1,94 @@
+{
+  "course_slug": "project-management",
+  "course_code": "26SM50TH1181",
+  "course_name": "Project Management",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Project Management and its Methodologies",
+      "hours": null,
+      "topics": [
+        "Project Management Concepts",
+        "Need for project management",
+        "Roles of Project Manager",
+        "Project Life Cycle",
+        "Developing a project Plan",
+        "Scope",
+        "Charter & Work Breakdown Structure",
+        "Overview of PMBOK\u00ae",
+        "Stakeholder & Team Performance Domain",
+        "Project Development Approaches (Predictive, Agile, Scrum, Kanban & Hybrid)"
+      ],
+      "raw_text": "Project Management Concepts, Need for project management, Roles of Project Manager, Project Life Cycle, Developing a project Plan, Scope, Charter & Work Breakdown Structure; Overview of PMBOK\u00ae, Stakeholder & Team Performance Domain, Project Development Approaches (Predictive, Agile, Scrum, Kanban & Hybrid)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Project Planning, Scheduling and Network Analysis",
+      "hours": null,
+      "topics": [
+        "Develop a project network: Activities",
+        "sequencing",
+        "dependency relationships",
+        "Duration and Scheduling",
+        "CPM/PERT and various types of floats associated with it"
+      ],
+      "raw_text": "Develop a project network: Activities, sequencing, dependency relationships, Duration and Scheduling, CPM/PERT and various types of floats associated with it."
+    },
+    {
+      "unit_number": 3,
+      "title": "Risk and Quality Management",
+      "hours": null,
+      "topics": [
+        "Project Risk Management",
+        "Risk Management Process",
+        "Risk Identification",
+        "Qualitative & Quantitative Risk Analysis",
+        "Assessment",
+        "Risk Response & Control",
+        "Project Quality Management & Planning"
+      ],
+      "raw_text": "Project Risk Management, Risk Management Process, Risk Identification, Qualitative & Quantitative Risk Analysis, Assessment, Risk Response & Control, Project Quality Management & Planning."
+    },
+    {
+      "unit_number": 4,
+      "title": "Project Cost Management",
+      "hours": null,
+      "topics": [
+        "Cost Factors Influencing quality of Estimate",
+        "Top down & Bottom up methods of Estimation",
+        "Project Cost duration relationships & graphs",
+        "Cost estimation",
+        "Budgeting",
+        "Cost baseline",
+        "Earned Value Management (EVM)",
+        "Schedule Performance Index (SPI)",
+        "Cost Performance Index (CPI)",
+        "Schedule Variance (SV)",
+        "Cost Variance (CV)"
+      ],
+      "raw_text": "Cost Factors Influencing quality of Estimate, Top down & Bottom up methods of Estimation, Project Cost duration relationships & graphs, Cost estimation, Budgeting, Cost baseline, Earned Value Management (EVM), Schedule Performance Index (SPI), Cost Performance Index (CPI), Schedule Variance (SV), Cost Variance (CV)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Project Performance & Closure, Sustainability",
+      "hours": null,
+      "topics": [
+        "Project Performance",
+        "Evaluation & closure structure of PMIS",
+        "Project Control Process Monitoring Time performance through Gantt Chart",
+        "Types of Project Closure & Wrap-up closure Activities",
+        "Sustainable & Green Project Management",
+        "Sustainable procurement basics & carbon Footprint"
+      ],
+      "raw_text": "Project Performance, Evaluation & closure structure of PMIS, Project Control Process Monitoring Time performance through Gantt Chart, Types of Project Closure & Wrap-up closure Activities, Sustainable & Green Project Management, Sustainable procurement basics & carbon Footprint."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

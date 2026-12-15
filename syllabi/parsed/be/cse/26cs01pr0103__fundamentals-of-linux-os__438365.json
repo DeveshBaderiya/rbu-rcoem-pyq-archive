@@ -1,0 +1,31 @@
+{
+  "course_slug": "fundamentals-of-linux-os",
+  "course_code": "26CS01PR0103",
+  "course_name": "Fundamentals of Linux OS",
+  "source_file": "CSE_Scheme-2026-27_Syllabus-of-1-2-Semester-20-06-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduce Linux and the Red Hat Enterprise Linux ecosystem",
+      "hours": null,
+      "topics": [
+        "Introduce Linux and the Red Hat Enterprise Linux ecosystem",
+        "Run commands and view shell environments",
+        "Manage, organize, and secure files",
+        "Manage users, groups, and user security policies",
+        "Control and monitor systemd services",
+        "Configure remote access by using the web console and SSH",
+        "Configure network interfaces and settings",
+        "Manage software by using DNF"
+      ],
+      "raw_text": "\u2022 Introduce Linux and the Red Hat Enterprise Linux ecosystem. \u2022 Run commands and view shell environments. \u2022 Manage, organize, and secure files. \u2022 Manage users, groups, and user security policies. \u2022 Control and monitor systemd services. \u2022 Configure remote access by using the web console and SSH. \u2022 Configure network interfaces and settings. \u2022 Manage software by using DNF."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260620,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

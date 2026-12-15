@@ -1,0 +1,87 @@
+{
+  "course_slug": "machine-learning",
+  "course_code": "24CS01TH0501",
+  "course_name": "Machine Learning",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundation of Machine Learning",
+      "hours": null,
+      "topics": [
+        "Introduction to the Learning Landscape: Taxonomy of Learning: Supervised",
+        "Unsupervised",
+        "Semi- Supervised",
+        "Reinforcement",
+        "and Self-Supervised Learning",
+        "Concept Learning: The concept learning task",
+        "General-to-specific ordering of hypotheses",
+        "Version spaces",
+        "Inductive bias",
+        "Evaluation Metrics: Accuracy, Precision-Recall, F1-Score, and ROC/AUC, MSE,MAE,RMSE"
+      ],
+      "raw_text": "Introduction to the Learning Landscape: Taxonomy of Learning: Supervised, Unsupervised, Semi- Supervised, Reinforcement, and Self-Supervised Learning. Concept Learning: The concept learning task, General-to-specific ordering of hypotheses, Version spaces, Inductive bias. Evaluation Metrics: Accuracy, Precision-Recall, F1-Score, and ROC/AUC, MSE,MAE,RMSE."
+    },
+    {
+      "unit_number": 2,
+      "title": "Parametric & Generative Learning",
+      "hours": null,
+      "topics": [
+        "Bayesian Estimation: Intro to Maximum A Posteriori (MAP) and conjugate priors",
+        "Generative Classifiers: Naive Bayes: Conditional independence assumptions",
+        "Linear Discriminant Analysis (LDA) and Quadratic Discriminant Analysis (QDA)",
+        "Latent Variables & Semi-Parametric Methods",
+        "Gaussian Mixture Models (GMM): Modeling complex densities",
+        "The Expectation-Maximization (EM) Algorithm: Handling missing data and latent variables"
+      ],
+      "raw_text": "Bayesian Estimation: Intro to Maximum A Posteriori (MAP) and conjugate priors. Generative Classifiers: Naive Bayes: Conditional independence assumptions. Linear Discriminant Analysis (LDA) and Quadratic Discriminant Analysis (QDA). Latent Variables & Semi-Parametric Methods. Gaussian Mixture Models (GMM): Modeling complex densities. The Expectation-Maximization (EM) Algorithm: Handling missing data and latent variables."
+    },
+    {
+      "unit_number": 3,
+      "title": "Non-Parametric & Discriminative Models",
+      "hours": null,
+      "topics": [
+        "Density-Based Methods: Non-parametric density estimation: Parzen Windows and Kernel Density Estimation.K-Nearest Neighbors (K-NN): Memory-based learning and the curse of dimensionality",
+        "Logistic Regression",
+        "Tree-Based Model: Decision Trees: Entropy, Information Gain",
+        "Pruning and handling categorical data",
+        "Feature Engineering & Selection: Dimensionality Reduction: Principal Component Analysis (PCA)"
+      ],
+      "raw_text": "Density-Based Methods: Non-parametric density estimation: Parzen Windows and Kernel Density Estimation.K-Nearest Neighbors (K-NN): Memory-based learning and the curse of dimensionality. Logistic Regression. Tree-Based Model: Decision Trees: Entropy, Information Gain. Pruning and handling categorical data. Feature Engineering & Selection: Dimensionality Reduction: Principal Component Analysis (PCA)."
+    },
+    {
+      "unit_number": 4,
+      "title": "High-Dimensional Space Optimization and Ensemble Learning",
+      "hours": null,
+      "topics": [
+        "Support Vector Machines (SVMs): The Maximal Margin Classifier and Hard vs",
+        "Soft Margin SVM",
+        "The Kernel Trick: Mapping to high-dimensional feature spaces (RBF, Polynomial kernels)",
+        "Model Evaluation & Selection: Bias-Variance Tradeoff",
+        "Cross-validation, Bootstrapping, and Hypothesis Testing for model comparison",
+        "Ensemble Learning: Bagging: Random Forests",
+        "Boosting: AdaBoost, Gradient Boosting, and XGBoost"
+      ],
+      "raw_text": "Support Vector Machines (SVMs): The Maximal Margin Classifier and Hard vs. Soft Margin SVM. The Kernel Trick: Mapping to high-dimensional feature spaces (RBF, Polynomial kernels). Model Evaluation & Selection: Bias-Variance Tradeoff. Cross-validation, Bootstrapping, and Hypothesis Testing for model comparison. Ensemble Learning: Bagging: Random Forests. Boosting: AdaBoost, Gradient Boosting, and XGBoost."
+    },
+    {
+      "unit_number": 5,
+      "title": "Specialized Learning Paradigms",
+      "hours": null,
+      "topics": [
+        "Sequential & Unsupervised Learning: Hidden Markov Models (HMMs): Probability over sequences",
+        "Unsupervised Learning (Clustering): K-Means",
+        "Hierarchical Clustering: Single Linkage",
+        "Complete Linkage and Average Linkage"
+      ],
+      "raw_text": "Sequential & Unsupervised Learning: Hidden Markov Models (HMMs): Probability over sequences. Unsupervised Learning (Clustering): K-Means, Hierarchical Clustering: Single Linkage, Complete Linkage and Average Linkage."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,28 @@
+{
+  "course_slug": "introduction-to-german-language-and-culture",
+  "course_code": "25HS02PR0105-17",
+  "course_name": "Introduction to German Language and culture",
+  "source_file": "B.Tech-Electrical_Specilization-AI-and-Applications-Teaching-and-Evaluation-Scheme-and-Syllabi_2025_26_onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical-1",
+      "hours": null,
+      "topics": [
+        "Practical-1: Orientation about Germany",
+        "the language",
+        "and culture Practical-2: Vocabulary building for everyday conversations Practical -3: Numbers",
+        "days and time Practical-4: Introducing Oneself & Others Practical-5: Reading Skills: Reading simple text in German language Practical-6: Basic Verbs & Sentence Construction Practical-7: Food & Dining",
+        "Giving Directions & Transportation Practical-8: Writing Skills: Write basic German and practice"
+      ],
+      "raw_text": "Practical-1: Orientation about Germany, the language, and culture Practical-2: Vocabulary building for everyday conversations Practical -3: Numbers, days and time Practical-4: Introducing Oneself & Others Practical-5: Reading Skills: Reading simple text in German language Practical-6: Basic Verbs & Sentence Construction Practical-7: Food & Dining, Giving Directions & Transportation Practical-8: Writing Skills: Write basic German and practice"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250806,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

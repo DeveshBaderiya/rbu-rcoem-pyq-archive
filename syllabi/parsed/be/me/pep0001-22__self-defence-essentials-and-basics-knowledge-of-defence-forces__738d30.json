@@ -1,0 +1,40 @@
+{
+  "course_slug": "self-defence-essentials-and-basics-knowledge-of-defence-forces",
+  "course_code": "PEP0001-22",
+  "course_name": "Self-defence Essentials and Basics Knowledge of Defence Forces",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "3. Self-defence techniques for specific situations",
+      "hours": null,
+      "topics": [
+        "General conditioning and self-defence specific conditioning. 2",
+        "Applications of techniques of combative sports for self-defence. 3",
+        "Self-defence techniques for specific situations: chain snatching",
+        "knife or stick attack",
+        "holding from back or front etc. 4",
+        "Basic Military Knowledge and exposure making students Confident",
+        "bold",
+        "disciplined and trains them to join Armed Forces"
+      ],
+      "raw_text": "1. General conditioning and self-defence specific conditioning. 2. Applications of techniques of combative sports for self-defence. 3. Self-defence techniques for specific situations: chain snatching, knife or stick attack, holding from back or front etc. 4. Basic Military Knowledge and exposure making students Confident, bold, disciplined and trains them to join Armed Forces."
+    },
+    {
+      "unit_number": 2,
+      "title": "Programme Scheme & Syllabi",
+      "hours": null,
+      "topics": [
+        "45 Programme Scheme & Syllabi"
+      ],
+      "raw_text": "45 Programme Scheme & Syllabi"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,29 @@
+{
+  "course_slug": "data-warehousing-and-mining-lab-pe-ii",
+  "course_code": "CAP6003",
+  "course_name": "Data Warehousing and Mining Lab (PE-II)",
+  "source_file": "RBU-CSE-AIML-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Experiments based on the syllabus. Course Outcomes",
+      "hours": null,
+      "topics": [
+        "Experiments based on the syllabus",
+        "Course Outcomes: On successful completion of the course, students will be able to: 1",
+        "Use the fundamental theories and concepts of data warehousing in real life application. 2",
+        "Apply multi-dimensional modeling techniques in designing data warehouses and learn the process of data cleaning and pre-processing for mining applications. 3",
+        "Use the principles of data mining for designing data mining applications and Apply different methods and techniques involved in data mining. 4",
+        "Distinguish problems related to classification and clustering and evaluate accuracy of various classification and clustering algorithms"
+      ],
+      "raw_text": "Experiments based on the syllabus. Course Outcomes: On successful completion of the course, students will be able to: 1. Use the fundamental theories and concepts of data warehousing in real life application. 2. Apply multi-dimensional modeling techniques in designing data warehouses and learn the process of data cleaning and pre-processing for mining applications. 3. Use the principles of data mining for designing data mining applications and Apply different methods and techniques involved in data mining. 4. Distinguish problems related to classification and clustering and evaluate accuracy of various classification and clustering algorithms."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260729,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,30 @@
+{
+  "course_slug": "introduction-to-defense-forces-and-obstacle-training",
+  "course_code": "24HS04PR0102-2",
+  "course_name": "Introduction to Defense Forces & Obstacle Training",
+  "source_file": "BCA-2024-2028.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Pattern of Classes",
+      "hours": null,
+      "topics": [
+        "Knot and Hitch practice session 2",
+        "Activities like Rappelling & Wall Climbing 3",
+        "Burma bridge & ladder bridge 4",
+        "First Aid 5",
+        "Rifle Shooting 6",
+        "Horse riding 7",
+        "Group Task and Team building activities Pattern of Classes: 2 Days and 1 Night Camp"
+      ],
+      "raw_text": "1. Knot and Hitch practice session 2. Activities like Rappelling & Wall Climbing 3. Burma bridge & ladder bridge 4. First Aid 5. Rifle Shooting 6. Horse riding 7. Group Task and Team building activities Pattern of Classes: 2 Days and 1 Night Camp"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

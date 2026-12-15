@@ -1,0 +1,106 @@
+{
+  "course_slug": "sales-force",
+  "course_code": "ECST8002-4",
+  "course_name": "Sales Force",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Unit 1: Salesforce Fundamentals & Admin Architecture",
+      "hours": 10,
+      "topics": [
+        "Con\ufb01guration : Multi-tenant architecture",
+        "Data Modeling (Master-Detail, Lookup, Junction Objects)",
+        "Data Governance (Roll-up Summaries, Validation Rules)",
+        "Security Model (OWD, Role Hierarchy, Pro\ufb01les, Permission Sets)",
+        "Record-Triggered Flows",
+        "Screen Flows",
+        "Tools/technologies: Salesforce Developer Edition Org",
+        "Flow Builder",
+        "Schema Builder",
+        "Data Loader",
+        "Hands-on tasks: Architect \"University Management System\" (departments/students)",
+        "Con\ufb01gure OWD to Private with sharing rules",
+        "Create auto-assign task Flow"
+      ],
+      "raw_text": "Con\ufb01guration : Multi-tenant architecture, Data Modeling (Master-Detail, Lookup, Junction Objects), Data Governance (Roll-up Summaries, Validation Rules), Security Model (OWD, Role Hierarchy, Pro\ufb01les, Permission Sets), Record-Triggered Flows, Screen Flows. Tools/technologies: Salesforce Developer Edition Org, Flow Builder, Schema Builder, Data Loader. Hands-on tasks: Architect \"University Management System\" (departments/students); Con\ufb01gure OWD to Private with sharing rules; Create auto-assign task Flow."
+    },
+    {
+      "unit_number": 2,
+      "title": "Unit 2: Core Backend Logic with Apex",
+      "hours": 10,
+      "topics": [
+        "Backend: Apex Collections (Lists, Sets, Maps)",
+        "SOQL/SOSL",
+        "DML operations",
+        "Trigger architecture",
+        "Asynchronous Apex (Batch, Future, Queueable)",
+        "Governor Limits",
+        "bulki\ufb01cation",
+        "Tools/technologies: VS Code + Salesforce Extension Pack",
+        "Salesforce CLI",
+        "Developer Console",
+        "Hands-on tasks: Write bulki\ufb01ed Apex trigger updating Contact addresses when Account address changes",
+        "Test classes with @testSetup (>90% coverage)"
+      ],
+      "raw_text": "Backend: Apex Collections (Lists, Sets, Maps), SOQL/SOSL, DML operations, Trigger architecture, Asynchronous Apex (Batch, Future, Queueable), Governor Limits, bulki\ufb01cation. Tools/technologies: VS Code + Salesforce Extension Pack, Salesforce CLI, Developer Console. Hands-on tasks: Write bulki\ufb01ed Apex trigger updating Contact addresses when Account address changes; Test classes with @testSetup (>90% coverage)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Unit 3: Modern UI with Lightning Web Components (LWC)",
+      "hours": 10,
+      "topics": [
+        "UI : ES6+ JavaScript",
+        "LWC decorators (@api, @track, @wire)",
+        "lifecycle hooks (connectedCallback vs renderedCallback)",
+        "inter-component communication (Custom Events, Lightning Message Service)",
+        "Tools/technologies: LWC Local Development Server",
+        "Chrome Developer Tools",
+        "Lightning Data Service (LDS)",
+        "Hands-on tasks: Build dynamic LWC datatable with inline editing",
+        "\ufb01lters",
+        "imperative Apex call handling partial DML failures"
+      ],
+      "raw_text": "UI : ES6+ JavaScript, LWC decorators (@api, @track, @wire), lifecycle hooks (connectedCallback vs renderedCallback), inter-component communication (Custom Events, Lightning Message Service). Tools/technologies: LWC Local Development Server, Chrome Developer Tools, Lightning Data Service (LDS). Hands-on tasks: Build dynamic LWC datatable with inline editing, \ufb01lters, imperative Apex call handling partial DML failures."
+    },
+    {
+      "unit_number": 4,
+      "title": "Unit 4: Enterprise Integration & Agentforce",
+      "hours": 5,
+      "topics": [
+        "Integration : Outbound/Inbound REST APIs",
+        "JSON parsing",
+        "Platform Events",
+        "Agentforce basics (AI agents, prompt builder)",
+        "Tools/technologies: Postman",
+        "JSON2Apex",
+        "Agentforce Studio",
+        "public REST APIs (OpenWeatherMap)",
+        "Hands-on tasks: Write Apex REST callout to fetch live weather data based on Contact city",
+        "Display via LWC",
+        "Create basic Agentforce Service Agent to summarize candidate resumes"
+      ],
+      "raw_text": "Integration : Outbound/Inbound REST APIs, JSON parsing, Platform Events, Agentforce basics (AI agents, prompt builder). Tools/technologies: Postman, JSON2Apex, Agentforce Studio, public REST APIs (OpenWeatherMap). Hands-on tasks: Write Apex REST callout to fetch live weather data based on Contact city; Display via LWC; Create basic Agentforce Service Agent to summarize candidate resumes."
+    },
+    {
+      "unit_number": 5,
+      "title": "Unit 5: DevOps and Career Strategy",
+      "hours": 5,
+      "topics": [
+        "Salesforce DevOps (Change Sets vs Git/SFDX deployment)",
+        "ATS-friendly resume optimization",
+        "interview preparation for Indian IT companies (Persistent Systems, TCS)",
+        "Tools/technologies: GitHub, Trailhead Superbadges",
+        "Hands-on tasks: Build GitHub portfolio with 3 projects (Placement Management System, ATS with API, Job Application Tracker)"
+      ],
+      "raw_text": "Salesforce DevOps (Change Sets vs Git/SFDX deployment), ATS-friendly resume optimization, interview preparation for Indian IT companies (Persistent Systems, TCS). Tools/technologies: GitHub, Trailhead Superbadges. Hands-on tasks: Build GitHub portfolio with 3 projects (Placement Management System, ATS with API, Job Application Tracker)."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

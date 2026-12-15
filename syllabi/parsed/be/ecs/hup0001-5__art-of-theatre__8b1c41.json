@@ -1,0 +1,31 @@
+{
+  "course_slug": "art-of-theatre",
+  "course_code": "HUP0001-5",
+  "course_name": "Art of Theatre",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "3. Voice and Speech training",
+      "hours": null,
+      "topics": [
+        "Orientation in theatre 2",
+        "Voice and Speech training 3",
+        "Voice and Speech training: practice sessions 4",
+        "Art of acting 5",
+        "Art of acting: practice sessions 6",
+        "Art of script writing 7",
+        "Art of script writing: practice sessions 8",
+        "Final performances"
+      ],
+      "raw_text": "1. Orientation in theatre 2. Voice and Speech training 3. Voice and Speech training: practice sessions 4. Art of acting 5. Art of acting: practice sessions 6. Art of script writing 7. Art of script writing: practice sessions 8. Final performances"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

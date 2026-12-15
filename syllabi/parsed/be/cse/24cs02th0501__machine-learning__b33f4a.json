@@ -1,0 +1,101 @@
+{
+  "course_slug": "machine-learning",
+  "course_code": "24CS02TH0501",
+  "course_name": "Machine Learning",
+  "source_file": "RBU-CSE-AIDS-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Machine Learning",
+      "hours": null,
+      "topics": [
+        "Basics of Machine Learning",
+        "Supervised Learning",
+        "Unsupervised Learning",
+        "Cost Function",
+        "Regression",
+        "Linear Regression, Loss function",
+        "Least-squares fit",
+        "Parameter estimation",
+        "Statistical view on the regression",
+        "Gradient descent",
+        "Gradient Descent for Linear Regression",
+        "Logistic Regression"
+      ],
+      "raw_text": "Basics of Machine Learning, Supervised Learning, Unsupervised Learning, Cost Function, Regression. Linear Regression, Loss function. Least-squares fit. Parameter estimation. Statistical view on the regression. Gradient descent. Gradient Descent for Linear Regression. Logistic Regression."
+    },
+    {
+      "unit_number": 2,
+      "title": "Supervised Learning Algorithms",
+      "hours": null,
+      "topics": [
+        "Classification in Machine Learning",
+        "k-Nearest Neighbor (KNN) Algorithm",
+        "Decision Tree Learning",
+        "Support Vector Machine",
+        "Naive Bayes Classifier",
+        "Overfitting and underfitting",
+        "Model evaluation"
+      ],
+      "raw_text": "Classification in Machine Learning, k-Nearest Neighbor (KNN) Algorithm, Decision Tree Learning, Support Vector Machine, Naive Bayes Classifier, Overfitting and underfitting, Model evaluation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Unsupervised Learning and Data Clustering",
+      "hours": null,
+      "topics": [
+        "Clustering concepts and objectives",
+        "Cluster analysis: finding similarities in data",
+        "Representation of clustering results",
+        "Evaluation of clustering results",
+        "Partitional clustering",
+        "Hierarchical clustering",
+        "K-Means clustering",
+        "Expectation-Maximization (EM) algorithm",
+        "Gaussian Mixture Models (GMM)"
+      ],
+      "raw_text": "Clustering concepts and objectives, Cluster analysis: finding similarities in data, Representation of clustering results, Evaluation of clustering results, Partitional clustering, Hierarchical clustering, K-Means clustering, Expectation-Maximization (EM) algorithm, Gaussian Mixture Models (GMM)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Ensemble Learning and Model Optimization",
+      "hours": null,
+      "topics": [
+        "Ensemble Methods: Bagging",
+        "Boosting",
+        "Random Forest",
+        "AdaBoost",
+        "Gradient Boosting",
+        "XGBoost",
+        "Bias Variance Trade-off",
+        "Cross-validation techniques"
+      ],
+      "raw_text": "Ensemble Methods: Bagging, Boosting, Random Forest, AdaBoost, Gradient Boosting, XGBoost, Bias Variance Trade-off, Cross-validation techniques."
+    },
+    {
+      "unit_number": 5,
+      "title": "Neural Networks and Application",
+      "hours": null,
+      "topics": [
+        "Introduction to Artificial Neural Networks (ANN)",
+        "Perceptron model",
+        "Multilayer neural networks",
+        "Recurrent Neural Networks (RNN)",
+        "Introduction to probabilistic learning",
+        "Bayesian learning concepts",
+        "Applications of Machine Learning in healthcare",
+        "finance",
+        "marketing",
+        "and recommendation systems"
+      ],
+      "raw_text": "Introduction to Artificial Neural Networks (ANN), Perceptron model, Multilayer neural networks, Recurrent Neural Networks (RNN), Introduction to probabilistic learning, Bayesian learning concepts, Applications of Machine Learning in healthcare, finance, marketing, and recommendation systems."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

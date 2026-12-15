@@ -1,0 +1,40 @@
+{
+  "course_slug": "personality-development-and-soft-skills",
+  "course_code": "25HS02PR1475",
+  "course_name": "Personality Development and Soft Skills",
+  "source_file": "MCAAIML-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "1. Self-Analysis",
+      "hours": null,
+      "topics": [
+        "List of Practical (2 hours each for each batch) 1",
+        "Self-Analysis: Personality assessment through Big 5 Model, SWOC analysis and RBS"
+      ],
+      "raw_text": "List of Practical (2 hours each for each batch) 1. Self-Analysis: Personality assessment through Big 5 Model, SWOC analysis and RBS"
+    },
+    {
+      "unit_number": 2,
+      "title": "Technique",
+      "hours": null,
+      "topics": [
+        "Goal Setting 3",
+        "Group Dynamics and Leadership Skills 4",
+        "Conflict Resolution 5",
+        "Critical Thinking and Problem Solving 6",
+        "Time Management 7",
+        "Stress Management 8",
+        "Image Building"
+      ],
+      "raw_text": "2. Goal Setting 3. Group Dynamics and Leadership Skills 4. Conflict Resolution 5. Critical Thinking and Problem Solving 6. Time Management 7. Stress Management 8. Image Building"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

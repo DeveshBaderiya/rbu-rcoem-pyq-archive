@@ -1,0 +1,98 @@
+{
+  "course_slug": "blockchain-and-cryptocurrency-technologies",
+  "course_code": "ITT8002-02",
+  "course_name": "Blockchain & Cryptocurrency Technologies",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Blockchain Introduction",
+      "hours": null,
+      "topics": [
+        "Blockchain Technology Mechanisms & Networks",
+        "Blockchain Origins",
+        "Blockchain Objectives",
+        "Blockchain Users & Adoption",
+        "Distributed Ledger Technology (DLT)",
+        "Blockchain Challenges",
+        "P2P Systems",
+        "Hash Pointers and Data Structures",
+        "Blockchain Transactions",
+        "Types of blockchain (public, private, consortium)"
+      ],
+      "raw_text": "Blockchain Technology Mechanisms & Networks, Blockchain Origins, Blockchain Objectives, Blockchain Users & Adoption, Distributed Ledger Technology (DLT), Blockchain Challenges, P2P Systems, Hash Pointers and Data Structures, Blockchain Transactions, Types of blockchain (public, private, consortium)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Consensus Mechanism: Permissioned Blockchain, Permissionless Blockchain, Different Consensus",
+      "hours": null,
+      "topics": [
+        "Mechanism- Proof of Work",
+        "Proof of Stake",
+        "Proof of Activity",
+        "Proof of Burn",
+        "Proof of Elapsed Time",
+        "Proof of Authority",
+        "Proof of Importance"
+      ],
+      "raw_text": "Mechanism- Proof of Work, Proof of Stake, Proof of Activity, Proof of Burn, Proof of Elapsed Time, Proof of Authority, Proof of Importance"
+    },
+    {
+      "unit_number": 3,
+      "title": "Smart contract and Ethereum: Overview of Ethereum and its architecture, Smart contracts and their",
+      "hours": null,
+      "topics": [
+        "lifecycle",
+        "Solidity basics",
+        "Writing and deploying smart contracts using Remix IDE",
+        "Ethereum networks",
+        "understanding blocks and transactions"
+      ],
+      "raw_text": "lifecycle, Solidity basics, Writing and deploying smart contracts using Remix IDE, Ethereum networks, understanding blocks and transactions."
+    },
+    {
+      "unit_number": 4,
+      "title": "Cryptocurrency and Wallet: Introduction to cryptocurrency and digital wallets, Bitcoin architecture",
+      "hours": null,
+      "topics": [
+        "transaction lifecycle",
+        "role of wallets in blockchain ecosystem",
+        "Types of Wallets",
+        "Desktop Wallet",
+        "App based Wallet",
+        "Browser based wallet",
+        "MetaMask",
+        "Creating an account in MetaMask",
+        "Use of faucet to fund wallet",
+        "transfer of cryptocurrency in MetaMask"
+      ],
+      "raw_text": "transaction lifecycle, role of wallets in blockchain ecosystem, Types of Wallets, Desktop Wallet, App based Wallet, Browser based wallet, MetaMask, Creating an account in MetaMask, Use of faucet to fund wallet, transfer of cryptocurrency in MetaMask."
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications of Blockchain and Cryptocurrency: Enterprise applications of blockchain: Cross-border",
+      "hours": null,
+      "topics": [
+        "payments",
+        "KYC",
+        "Supply chain",
+        "Trade finance",
+        "Digital identity",
+        "Energy sector",
+        "Governance",
+        "Security issues in blockchain",
+        "51% attack",
+        "double spending",
+        "Emerging trends and future scope of blockchain and cryptocurrency"
+      ],
+      "raw_text": "payments, KYC, Supply chain, Trade finance, Digital identity, Energy sector, Governance, Security issues in blockchain, 51% attack, double spending, Emerging trends and future scope of blockchain and cryptocurrency."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

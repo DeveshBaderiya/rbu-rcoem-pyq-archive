@@ -1,0 +1,101 @@
+{
+  "course_slug": "open-source-software-lab-i",
+  "course_code": "25CS50PR1180",
+  "course_name": "Open Source Software Lab \u2013 I",
+  "source_file": "RBU-M-tech-2025-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "HTML5",
+      "hours": null,
+      "topics": [
+        "Creation of headers",
+        "paragraphs",
+        "links",
+        "importing of images",
+        "tables",
+        "designing of forms",
+        "and document structure of HTML",
+        "Multimedia based tags- audio",
+        "video",
+        "iframe",
+        "Creating Animations"
+      ],
+      "raw_text": "Creation of headers, paragraphs, links, importing of images, tables, designing of forms, and document structure of HTML, Multimedia based tags- audio, video, iframe, Creating Animations,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Style Sheets",
+      "hours": null,
+      "topics": [
+        "CSS3 - Introduction to Cascading Style Sheets- Features-Core syntax - Style Sheets and HTML Style Rule",
+        "Text Properties"
+      ],
+      "raw_text": "CSS3 - Introduction to Cascading Style Sheets- Features-Core syntax - Style Sheets and HTML Style Rule, Text Properties"
+    },
+    {
+      "unit_number": 3,
+      "title": "Client- Side Programming",
+      "hours": null,
+      "topics": [
+        "Introduction to JavaScript",
+        "Syntax",
+        "Variables and Data Types",
+        "Statements",
+        "Operators",
+        "Literals",
+        "Functions",
+        "Objects-Arrays-Built-in Objects",
+        "Form Validation",
+        "DOM Manipulation",
+        "jQuery"
+      ],
+      "raw_text": "Introduction to JavaScript, Syntax, Variables and Data Types, Statements, Operators, Literals, Functions, Objects-Arrays-Built-in Objects, Form Validation, DOM Manipulation, jQuery"
+    },
+    {
+      "unit_number": 4,
+      "title": "Data               Visualization",
+      "hours": null,
+      "topics": [
+        "CanvasJS Library, HighChartsLibrary"
+      ],
+      "raw_text": "CanvasJS Library, HighChartsLibrary"
+    },
+    {
+      "unit_number": 5,
+      "title": "Angular JS",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Features of AngularJS ,Model-View-Controller",
+        "Built-In Filters",
+        "Using AngularJS Filters",
+        "Controllers & Modules",
+        "Working with Angular Forms",
+        "Model Binding"
+      ],
+      "raw_text": "Introduction, Features of AngularJS ,Model-View-Controller, Built-In Filters, Using AngularJS Filters, Controllers & Modules, Working with Angular Forms, Model Binding"
+    },
+    {
+      "unit_number": 6,
+      "title": "React JS",
+      "hours": null,
+      "topics": [
+        "React and JSX",
+        "React components \u2013 class and functional",
+        "lifecycle methods",
+        "props vs. state",
+        "event handling",
+        "conditional rendering"
+      ],
+      "raw_text": "React and JSX, React components \u2013 class and functional, lifecycle methods, props vs. state, event handling, conditional rendering"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

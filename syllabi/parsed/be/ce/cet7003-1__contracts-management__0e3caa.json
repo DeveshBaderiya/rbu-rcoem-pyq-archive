@@ -1,0 +1,92 @@
+{
+  "course_slug": "contracts-management",
+  "course_code": "CET7003-1",
+  "course_name": "Contracts Management",
+  "source_file": "RCOEM-B.Tech-NEP-4-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Preparation of Tender Documents and its submission, Evaluation of Tender and Award of",
+      "hours": null,
+      "topics": [
+        "contract \u2013 Letter of Award",
+        "Letter of Intent",
+        "Issues in tendering process: Pre - Registration",
+        "Pre \u2013 Qualification",
+        "Nominated Tendering",
+        "Rejection of Tenders",
+        "Repeat Orders",
+        "Revocation of Tenders and Unbalanced Bidding"
+      ],
+      "raw_text": "contract \u2013 Letter of Award, Letter of Intent, Issues in tendering process: Pre - Registration, Pre \u2013 Qualification, Nominated Tendering, Rejection of Tenders, Repeat Orders, Revocation of Tenders and Unbalanced Bidding."
+    },
+    {
+      "unit_number": 2,
+      "title": "Bids & Proposals; Bid Evaluation; General Principles of Contracts Management: Indian",
+      "hours": null,
+      "topics": [
+        "Contract Act, Valid & Voidable Contracts",
+        "Prime and sub-contracts",
+        "Joint Ventures & Consortium, Build-Own- Operate & variations",
+        "Public- Private Partnerships",
+        "International Commercial Terms, Breach of contract"
+      ],
+      "raw_text": "Contract Act, Valid & Voidable Contracts; Prime and sub-contracts; Joint Ventures & Consortium, Build-Own- Operate & variations; Public- Private Partnerships; International Commercial Terms, Breach of contract."
+    },
+    {
+      "unit_number": 3,
+      "title": "Essentials for a legally valid contract, Documents for an Engineering Contract; Types of",
+      "hours": null,
+      "topics": [
+        "contracts relative merits",
+        "general and special conditions",
+        "termination of contracts",
+        "extra work and Changes",
+        "R.A",
+        "Bill &Final Bill, Payment of advance, insurance, claims, price variation, etc"
+      ],
+      "raw_text": "contracts relative merits, general and special conditions, termination of contracts, extra work and Changes, R.A. Bill &Final Bill, Payment of advance, insurance, claims, price variation, etc."
+    },
+    {
+      "unit_number": 4,
+      "title": "General, Methods for dispute resolution\u2212Negotiations, Mediation, Conciliation, Dispute",
+      "hours": null,
+      "topics": [
+        "Resolution Boards (DRB)",
+        "Arbitration : \u2013 appointment",
+        "challenge",
+        "jurisdiction",
+        "powers",
+        "grounds of challenge",
+        "procedure and court assistance",
+        "Award including Form and content",
+        "Grounds for setting aside an award",
+        "Enforcement",
+        "Appeal and Revision"
+      ],
+      "raw_text": "Resolution Boards (DRB), Arbitration : \u2013 appointment, challenge, jurisdiction, powers, grounds of challenge, procedure and court assistance; Award including Form and content, Grounds for setting aside an award, Enforcement, Appeal and Revision."
+    },
+    {
+      "unit_number": 5,
+      "title": "Variations & Changes in Contracts; Differing site conditions; Cost escalation; Delays",
+      "hours": null,
+      "topics": [
+        "Suspensions &Terminations",
+        "Time extensions & Force Majeure",
+        "Delay Analysis",
+        "Damage Assessment, and Claims for Damages",
+        "Liquidated damages & Penalties",
+        "Insurance & Taxation",
+        "Introduction to FIDIC"
+      ],
+      "raw_text": "Suspensions &Terminations; Time extensions & Force Majeure; Delay Analysis; Damage Assessment, and Claims for Damages. Liquidated damages & Penalties; Insurance & Taxation; Introduction to FIDIC."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

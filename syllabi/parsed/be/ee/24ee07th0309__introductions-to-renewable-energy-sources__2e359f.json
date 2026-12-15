@@ -1,0 +1,88 @@
+{
+  "course_slug": "introductions-to-renewable-energy-sources",
+  "course_code": "24EE07TH0309",
+  "course_name": "Introductions to Renewable Energy Sources",
+  "source_file": "Electrical_Track_Renewable-Energy-and-E-Mobility-1.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Global and National Energy Scenario",
+      "hours": 4,
+      "topics": [
+        "Over view of conventional & renewable energy sources",
+        "need",
+        "potential & development of renewable energy sources",
+        "Global and Indian Energy scenario",
+        "Energy for sustainable development",
+        "Global climate change",
+        "carbon credits and carbon footprint calculation"
+      ],
+      "raw_text": "Over view of conventional & renewable energy sources, need, potential & development of renewable energy sources, Global and Indian Energy scenario, Energy for sustainable development, Global climate change, carbon credits and carbon footprint calculation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Solar Energy",
+      "hours": 6,
+      "topics": [
+        "Global and Indian solar energy potential",
+        "Types of solar energy: Thermal and Photovoltaic",
+        "Basic principles of solar radiation",
+        "Solar constant",
+        "solar spectrum",
+        "Extraterrestrial and terrestrial radiation",
+        "Solar time",
+        "solar angle",
+        "sun-path diagrams",
+        "Tilt angle",
+        "tracking systems",
+        "Solar radiation data and modeling"
+      ],
+      "raw_text": "Global and Indian solar energy potential, Types of solar energy: Thermal and Photovoltaic, Basic principles of solar radiation, Solar constant, solar spectrum, Extraterrestrial and terrestrial radiation, Solar time, solar angle, sun-path diagrams, Tilt angle, tracking systems, Solar radiation data and modeling"
+    },
+    {
+      "unit_number": 3,
+      "title": "Solar PV Fundaments",
+      "hours": 8,
+      "topics": [
+        "Introduction to photovoltaic solar cell",
+        "characteristics and its connections",
+        "Concept of Maximum Power Point tracking",
+        "Different PV topologies"
+      ],
+      "raw_text": "Introduction to photovoltaic solar cell, characteristics and its connections, Concept of Maximum Power Point tracking, Different PV topologies."
+    },
+    {
+      "unit_number": 3,
+      "title": "Wind Energy",
+      "hours": 6,
+      "topics": [
+        "Wind Energy Conversion",
+        "Potential",
+        "Nature of the wind",
+        "Types of wind turbines",
+        "Wind- Electric Generation"
+      ],
+      "raw_text": "Wind Energy Conversion, Potential, Nature of the wind, Types of wind turbines, Wind- Electric Generation. Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering"
+    },
+    {
+      "unit_number": 4,
+      "title": "Other Renewable Sources",
+      "hours": 8,
+      "topics": [
+        "Introduction to hydel-power generation",
+        "tidal energy",
+        "biomass energy",
+        "geothermal energy",
+        "Other renewable Energy Sources"
+      ],
+      "raw_text": "Introduction to hydel-power generation, tidal energy, biomass energy, geothermal energy, Other renewable Energy Sources"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250702,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

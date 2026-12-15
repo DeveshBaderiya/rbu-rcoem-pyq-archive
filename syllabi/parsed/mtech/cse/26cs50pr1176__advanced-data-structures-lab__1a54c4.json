@@ -1,0 +1,25 @@
+{
+  "course_slug": "advanced-data-structures-lab",
+  "course_code": "26CS50PR1176",
+  "course_name": "Advanced Data Structures Lab",
+  "source_file": "RBU-M.-Tech.-26-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Experiments based on theory Syllabus in C, C++, Java or Python",
+      "hours": null,
+      "topics": [
+        "Experiments based on theory Syllabus in C, C++, Java or Python",
+        "Few lab sessions shall be conducted using virtual lab platforms to enhance learning experiences and accessibility"
+      ],
+      "raw_text": "Experiments based on theory Syllabus in C, C++, Java or Python. Few lab sessions shall be conducted using virtual lab platforms to enhance learning experiences and accessibility."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260806,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

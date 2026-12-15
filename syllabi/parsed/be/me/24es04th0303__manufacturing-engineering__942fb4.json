@@ -1,0 +1,104 @@
+{
+  "course_slug": "manufacturing-engineering",
+  "course_code": "24ES04TH0303",
+  "course_name": "Manufacturing Engineering",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO MANUFACTURING PROCESSES",
+      "hours": null,
+      "topics": [
+        "Introduction and classification of manufacturing process",
+        "properties of engineering materials and process selection",
+        "product life cycle",
+        "manufacturing economics",
+        "Molding and Casting - Pattern making types",
+        "material",
+        "allowances",
+        "core types",
+        "materials and its properties",
+        "Types of molding sand, properties, composition and applications, casting defects",
+        "Special Casting Processes - Investment casting, centrifugal casting, shell molding"
+      ],
+      "raw_text": "06 Hrs. Introduction and classification of manufacturing process, properties of engineering materials and process selection, product life cycle, manufacturing economics. Molding and Casting - Pattern making types, material, allowances, core types, materials and its properties. Types of molding sand, properties, composition and applications, casting defects. Special Casting Processes - Investment casting, centrifugal casting, shell molding."
+    },
+    {
+      "unit_number": 2,
+      "title": "METAL CUTTING",
+      "hours": null,
+      "topics": [
+        "Single and multi-point cutting",
+        "chip formation",
+        "Tool wear and tool life",
+        "Surface finish and integrity",
+        "Cutting fluids",
+        "Cutting tool materials and machinability",
+        "Lathe: specification",
+        "construction",
+        "work holding devices and tools",
+        "attachments for various operations",
+        "taper turning",
+        "thread cutting operations on Lathe",
+        "Unconventional machining processes"
+      ],
+      "raw_text": "05 Hrs. Single and multi-point cutting, chip formation, Tool wear and tool life, Surface finish and integrity, Cutting fluids, Cutting tool materials and machinability. Lathe: specification, construction, work holding devices and tools, attachments for various operations, taper turning, thread cutting operations on Lathe. Unconventional machining processes."
+    },
+    {
+      "unit_number": 3,
+      "title": "SHAPER AND MILLING MACHINE",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2024-25 59 of 151 Introduction",
+        "type",
+        "specification",
+        "Quick return Mechanisms",
+        "Table feed mechanism",
+        "work holding devices",
+        "shaper operations",
+        "Milling Machine: Introduction",
+        "types",
+        "mechanisms and attachments for milling",
+        "milling operations",
+        "Indexing-simple",
+        "compound and differential"
+      ],
+      "raw_text": "05 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 59 of 151 Introduction, type, specification, Quick return Mechanisms, Table feed mechanism, work holding devices, shaper operations. Milling Machine: Introduction, specification, types, mechanisms and attachments for milling, milling operations, Indexing-simple, compound and differential."
+    },
+    {
+      "unit_number": 4,
+      "title": "FORMING PROCESSES",
+      "hours": null,
+      "topics": [
+        "Fundamentals of hot and cold working processes",
+        "Smithy and forging operations plastic deformation and yield criteria",
+        "bulk forming (rolling, extrusion, drawing) and sheet forming (shearing, deep drawing bending)"
+      ],
+      "raw_text": "05 Hrs. Fundamentals of hot and cold working processes, Smithy and forging operations plastic deformation and yield criteria, bulk forming (rolling, extrusion, drawing) and sheet forming (shearing, deep drawing bending)."
+    },
+    {
+      "unit_number": 5,
+      "title": "WELDING",
+      "hours": null,
+      "topics": [
+        "Principles of Welding",
+        "classification and types",
+        "arc welding",
+        "TIG and MIG processes and their parameter selection",
+        "welding of cast iron",
+        "welding electrode \u2013 types",
+        "composition",
+        "specification",
+        "Resistance Welding, Principle, equipment and processes,Gas welding, brazing & soldering"
+      ],
+      "raw_text": "05 Hrs. Principles of Welding, classification and types, arc welding, TIG and MIG processes and their parameter selection, welding of cast iron, welding electrode \u2013 types, composition, specification. Resistance Welding, Principle, equipment and processes,Gas welding, brazing & soldering."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

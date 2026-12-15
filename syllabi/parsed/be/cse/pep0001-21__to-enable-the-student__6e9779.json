@@ -1,0 +1,39 @@
+{
+  "course_slug": "to-enable-the-student",
+  "course_code": "PEP0001-21",
+  "course_name": "To enable the student",
+  "source_file": "RBU-CSE-CS-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic adventure 2",
+      "hours": null,
+      "topics": [
+        "Basic adventure 2",
+        "First AID 3. various types of knots 4",
+        "Shelter making 5",
+        "Disaster management 6",
+        "Team building and goal setting 7",
+        "Realization of fear",
+        "risk and their roles and analyzing safety Management Plan SHRI RAMDEOBABA COLLEGE OF ENGINEERING & MANAGEMENT"
+      ],
+      "raw_text": "1. Basic adventure 2. First AID 3. various types of knots 4. Shelter making 5. Disaster management 6. Team building and goal setting 7. Realization of fear, risk and their roles and analyzing safety Management Plan SHRI RAMDEOBABA COLLEGE OF ENGINEERING & MANAGEMENT,"
+    },
+    {
+      "unit_number": 2,
+      "title": "NAGPUR",
+      "hours": null,
+      "topics": [
+        "Syllabus of Semester I and II UG Engineering Program COURSE: SELF-DEFENSE ESSENTIALS AND BASICS KNOWLEDGE OF DEFENSE"
+      ],
+      "raw_text": "Syllabus of Semester I and II UG Engineering Program COURSE: SELF-DEFENSE ESSENTIALS AND BASICS KNOWLEDGE OF DEFENSE"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,79 @@
+{
+  "course_slug": "research-methodology-program",
+  "course_code": "ITT7005",
+  "course_name": "Research Methodology PROGRAM",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Meaning of research; Types of research, Steps involved in research process; Ethics in",
+      "hours": null,
+      "topics": [
+        "research, research misconducts, codes and policies for research ethics",
+        "Selecting the research problem, Types of research designs"
+      ],
+      "raw_text": "research, research misconducts, codes and policies for research ethics. Selecting the research problem, Types of research designs"
+    },
+    {
+      "unit_number": 2,
+      "title": "Sampling Fundamentals: Need for sampling; Steps in sampling design, Different types of sample",
+      "hours": null,
+      "topics": [
+        "designs, Concept of standard error",
+        "Estimating population mean and proportion, Determination of sample size"
+      ],
+      "raw_text": "designs, Concept of standard error; Estimating population mean and proportion, Determination of sample size."
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Collection Methods and Testing of Hypotheses: Methods for collection of data through",
+      "hours": null,
+      "topics": [
+        "questionnaires and schedules",
+        "Design of questionnaires",
+        "Data processing operations",
+        "Statistics in research",
+        "Analysis of Variance (ANOVA)- setting up ANOVA table",
+        "Important methods of factor analysis",
+        "Testing of hypotheses"
+      ],
+      "raw_text": "questionnaires and schedules; Design of questionnaires; Data processing operations; Statistics in research; Analysis of Variance (ANOVA)- setting up ANOVA table, Important methods of factor analysis. Testing of hypotheses."
+    },
+    {
+      "unit_number": 4,
+      "title": "Measurement and Scaling Techniques, Measurement scales, Sources of error, Tests of measurement",
+      "hours": null,
+      "topics": [
+        "scaling",
+        "Data processing operations",
+        "Statistics in research mathematical tools for analysis",
+        "statistical analysis of data",
+        "regression analysis",
+        "correlation",
+        "concept of best fit and exact fit"
+      ],
+      "raw_text": "scaling. Data processing operations; Statistics in research mathematical tools for analysis, statistical analysis of data, regression analysis, correlation, concept of best fit and exact fit."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to Testing: What is Testing? Why is Testing Necessary? Role of Tester, Testing",
+      "hours": null,
+      "topics": [
+        "and Quality, Overview of STLC",
+        "Software Testing Life Cycle - V model: SDLC vs STLC",
+        "Different Stages in STLC",
+        "Document Templates Generated in Different Phases of STLC",
+        "Different Level Testing",
+        "and Different Types of Testing"
+      ],
+      "raw_text": "and Quality, Overview of STLC. Software Testing Life Cycle - V model: SDLC vs STLC, Different Stages in STLC, Document Templates Generated in Different Phases of STLC, Different Level Testing, and Different Types of Testing."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

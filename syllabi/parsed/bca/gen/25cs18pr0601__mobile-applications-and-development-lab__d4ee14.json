@@ -1,0 +1,54 @@
+{
+  "course_slug": "mobile-applications-and-development-lab",
+  "course_code": "25CS18PR0601",
+  "course_name": "Mobile Applications and Development Lab",
+  "source_file": "BCA-2025-2029.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Getting Started with Flutter",
+      "hours": null,
+      "topics": [
+        "Minimum 8 practical\u2019s and assignments based on but not limited to the following topics",
+        "Getting Started with Flutter: Hello World App"
+      ],
+      "raw_text": "Minimum 8 practical\u2019s and assignments based on but not limited to the following topics: \u25cf Getting Started with Flutter: Hello World App \u25cf"
+    },
+    {
+      "unit_number": 2,
+      "title": "Designing Interactive Forms with Input Validation",
+      "hours": null,
+      "topics": [
+        "Screen Navigation and Route Management in Flutter"
+      ],
+      "raw_text": "\u25cf Screen Navigation and Route Management in Flutter \u25cf"
+    },
+    {
+      "unit_number": 3,
+      "title": "Developing a To-Do List App using Stateful Widgets",
+      "hours": null,
+      "topics": [
+        "Fetching and Displaying Data from REST APIs"
+      ],
+      "raw_text": "\u25cf Fetching and Displaying Data from REST APIs \u25cf"
+    },
+    {
+      "unit_number": 4,
+      "title": "User Authentication with Firebase in Flutter Apps",
+      "hours": null,
+      "topics": [
+        "Using Shared Preferences for Local Data Storage",
+        "Mini Project: Building a Feature-Rich Mobile Application with Flutter SYLLABUS OF SEMESTER VI",
+        "BCA (BACHELOR OF COMPUTER"
+      ],
+      "raw_text": "\u25cf Using Shared Preferences for Local Data Storage \u25cf Mini Project: Building a Feature-Rich Mobile Application with Flutter SYLLABUS OF SEMESTER VI, BCA (BACHELOR OF COMPUTER"
+    }
+  ],
+  "scheme_year": 2029,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

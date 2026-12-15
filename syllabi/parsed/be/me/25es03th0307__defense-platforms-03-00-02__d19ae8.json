@@ -1,0 +1,78 @@
+{
+  "course_slug": "defense-platforms-03-00-02",
+  "course_code": "25ES03TH0307",
+  "course_name": "Defense Platforms 03-00-02",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO DEFENSE PLATFORMS",
+      "hours": null,
+      "topics": [
+        "Definition and scope of defense platforms",
+        "historical evolution of military platforms",
+        "classification of platforms: land",
+        "air",
+        "naval and space-based",
+        "overview of the role of defense platforms in national security"
+      ],
+      "raw_text": "06 Hrs. Definition and scope of defense platforms, historical evolution of military platforms, classification of platforms: land, air, naval and space-based, overview of the role of defense platforms in national security."
+    },
+    {
+      "unit_number": 2,
+      "title": "LAND-BASED DEFENSE PLATFORMS",
+      "hours": null,
+      "topics": [
+        "Overview of the classification of armored vehicles: tanks",
+        "infantry combat vehicles and armored personnel carriers",
+        "basic configuration and mobility considerations",
+        "historical overview of the evolution of land platform technology"
+      ],
+      "raw_text": "08 Hrs. Overview of the classification of armored vehicles: tanks, infantry combat vehicles and armored personnel carriers, basic configuration and mobility considerations, historical overview of the evolution of land platform technology."
+    },
+    {
+      "unit_number": 3,
+      "title": "AIR-BASED DEFENSE PLATFORMS",
+      "hours": null,
+      "topics": [
+        "Overview of the classification of military aircraft: fighters",
+        "transport and reconnaissance aircraft",
+        "basic aerodynamic and propulsion considerations",
+        "historical overview of the evolution of military aviation technology"
+      ],
+      "raw_text": "08 Hrs. Overview of the classification of military aircraft: fighters, transport and reconnaissance aircraft, basic aerodynamic and propulsion considerations, historical overview of the evolution of military aviation technology."
+    },
+    {
+      "unit_number": 4,
+      "title": "NAVAL DEFENSE PLATFORMS",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2025-26 144 of 148 Overview of the classification of naval platforms: surface combatants",
+        "submarines and aircraft carriers",
+        "basic configuration and role of naval platforms",
+        "historical overview of the evolution of naval platform technology"
+      ],
+      "raw_text": "09 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 144 of 148 Overview of the classification of naval platforms: surface combatants, submarines and aircraft carriers, basic configuration and role of naval platforms, historical overview of the evolution of naval platform technology."
+    },
+    {
+      "unit_number": 5,
+      "title": "EMERGING PLATFORM TECHNOLOGIES",
+      "hours": null,
+      "topics": [
+        "Overview of unmanned systems: UAVs",
+        "UGVs and UUVs",
+        "basic concept of platform stealth and survivability considerations",
+        "role of automation and networking in modern defense platforms",
+        "future trends in platform technology"
+      ],
+      "raw_text": "08 Hrs. Overview of unmanned systems: UAVs, UGVs and UUVs, basic concept of platform stealth and survivability considerations, role of automation and networking in modern defense platforms, future trends in platform technology."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

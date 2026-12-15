@@ -1,0 +1,51 @@
+{
+  "course_slug": "fundamentals-of-computer-networking",
+  "course_code": "ECT2980",
+  "course_name": "Fundamentals of Computer Networking",
+  "source_file": "EC_NEP_2023-24_SchemeSyllabus_17-September-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to computer networks and the Internet, Network types: LAN, MAN, WAN",
+      "hours": null,
+      "topics": [
+        "Reference models- OSI and TCP/IP"
+      ],
+      "raw_text": "Reference models- OSI and TCP/IP."
+    },
+    {
+      "unit_number": 2,
+      "title": "Hubs, Switches, Bridges, Routers, Transmission media, Switching, Error detection and",
+      "hours": null,
+      "topics": [
+        "control, IPv4 addressing, Routing protocols"
+      ],
+      "raw_text": "control, IPv4 addressing, Routing protocols"
+    },
+    {
+      "unit_number": 3,
+      "title": "World Wide Web (WWW), Hyper Text Transfer Protocol (HTTP), File Transfer (FTP)",
+      "hours": null,
+      "topics": [
+        "Domain Name System (DNS), Electronic Mail (E-mail)"
+      ],
+      "raw_text": "Domain Name System (DNS), Electronic Mail (E-mail),"
+    },
+    {
+      "unit_number": 4,
+      "title": "Security: Cryptography, Digital Signature",
+      "hours": null,
+      "topics": [
+        "Security: Cryptography, Digital Signature"
+      ],
+      "raw_text": ""
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260917,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

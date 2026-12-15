@@ -1,0 +1,73 @@
+{
+  "course_slug": "autonomous-vehicle-03-00-00",
+  "course_code": "26EE07TH0609",
+  "course_name": "Autonomous Vehicle 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO AUTONOMOUS VEHICLES",
+      "hours": null,
+      "topics": [
+        "Basic concept of levels of vehicle autonomy (SAE Levels 0-5)",
+        "history and evolution of autonomous vehicles",
+        "applications of autonomous vehicles"
+      ],
+      "raw_text": "Basic concept of levels of vehicle autonomy (SAE Levels 0-5), history and evolution of autonomous vehicles, applications of autonomous vehicles."
+    },
+    {
+      "unit_number": 2,
+      "title": "SENSORS FOR AUTONOMOUS VEHICLES",
+      "hours": null,
+      "topics": [
+        "Overview of LiDAR",
+        "camera",
+        "radar and ultrasonic sensors",
+        "basic concept of sensor fusion",
+        "overview of sensor placement and calibration"
+      ],
+      "raw_text": "Overview of LiDAR, camera, radar and ultrasonic sensors, basic concept of sensor fusion, overview of sensor placement and calibration."
+    },
+    {
+      "unit_number": 3,
+      "title": "PERCEPTION AND LOCALIZATION",
+      "hours": null,
+      "topics": [
+        "Basic concept of object detection and classification",
+        "basic concept of localization techniques: GPS and SLAM",
+        "overview of mapping for autonomous vehicles"
+      ],
+      "raw_text": "Basic concept of object detection and classification, basic concept of localization techniques: GPS and SLAM, overview of mapping for autonomous vehicles."
+    },
+    {
+      "unit_number": 4,
+      "title": "PATH PLANNING AND VEHICLE CONTROL",
+      "hours": null,
+      "topics": [
+        "Basic concept of path planning algorithms",
+        "overview of trajectory generation",
+        "basic concept of vehicle control systems for autonomous driving"
+      ],
+      "raw_text": "Basic concept of path planning algorithms, overview of trajectory generation, basic concept of vehicle control systems for autonomous driving."
+    },
+    {
+      "unit_number": 5,
+      "title": "SAFETY, REGULATIONS AND CHALLENGES",
+      "hours": null,
+      "topics": [
+        "Basic concept of functional safety in autonomous vehicles",
+        "overview of the regulatory framework for autonomous vehicles",
+        "ethical and technological challenges",
+        "case studies of autonomous vehicle deployment"
+      ],
+      "raw_text": "Basic concept of functional safety in autonomous vehicles, overview of the regulatory framework for autonomous vehicles, ethical and technological challenges, case studies of autonomous vehicle deployment."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

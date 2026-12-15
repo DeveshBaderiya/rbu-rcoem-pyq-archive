@@ -1,0 +1,84 @@
+{
+  "course_slug": "vlsi-signal-processing",
+  "course_code": "26EE51TH1207-01",
+  "course_name": "VLSI Signal Processing",
+  "source_file": "M.-Tech.-Scheme-and-Syllabus_VLSI-RBU-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Digital Signal Processing (DSP) systems, sampling theorem, discrete time signal &",
+      "hours": null,
+      "topics": [
+        "systems",
+        "representation of discrete systems in Z domain",
+        "basic DSP algorithms and its mathematical representation",
+        "representation of DSP algorithms using block diagram",
+        "data flow graph",
+        "dependence graph",
+        "signal flow graph",
+        "Loop bound and Iteration bound algorithms",
+        "difference between recursive(IIR) and non-recursive (FIR) systems"
+      ],
+      "raw_text": "systems, representation of discrete systems in Z domain, basic DSP algorithms and its mathematical representation, representation of DSP algorithms using block diagram, data flow graph, dependence graph, signal flow graph, Loop bound and Iteration bound algorithms, difference between recursive(IIR) and non-recursive (FIR) systems"
+    },
+    {
+      "unit_number": 2,
+      "title": "Basics of pipelining and parallel processing, cut-set theory, data broadcast structure and transpose",
+      "hours": null,
+      "topics": [
+        "structure of FIR systems",
+        "fine-grain and course-grain pipelining techniques",
+        "realizing a parallel architecture for FIR systems",
+        "pipelining and parallel processing for low power"
+      ],
+      "raw_text": "structure of FIR systems, fine-grain and course-grain pipelining techniques, realizing a parallel architecture for FIR systems, pipelining and parallel processing for low power."
+    },
+    {
+      "unit_number": 3,
+      "title": "Retiming algorithm for IIR systems, cut set retiming and pipelining, retiming for clock period",
+      "hours": null,
+      "topics": [
+        "minimization, retiming for register minimization"
+      ],
+      "raw_text": "minimization, retiming for register minimization."
+    },
+    {
+      "unit_number": 4,
+      "title": "Unfolding algorithms, properties, unfolding for sample period reduction, word level processing, bit",
+      "hours": null,
+      "topics": [
+        "level processing, register minimization techniques using folding transformation"
+      ],
+      "raw_text": "level processing, register minimization techniques using folding transformation."
+    },
+    {
+      "unit_number": 5,
+      "title": "Folding algorithms, properties, register minimization techniques using folding transformation",
+      "hours": null,
+      "topics": [
+        "Folding equation, Lifetime analysis, Register allocation"
+      ],
+      "raw_text": "Folding equation, Lifetime analysis, Register allocation"
+    },
+    {
+      "unit_number": 6,
+      "title": "Systolic architecture design, block diagram, space representation, edge mapping table, low level",
+      "hours": null,
+      "topics": [
+        "implementations",
+        "space time representation for systolic arrays",
+        "Applications of systolic architectures in matrix multiplication",
+        "convolution",
+        "neural network accelerators and tensor processing units"
+      ],
+      "raw_text": "implementations, space time representation for systolic arrays, Applications of systolic architectures in matrix multiplication, convolution, neural network accelerators and tensor processing units."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "VLSI Design",
+  "dept_slug": "vlsi"
+}

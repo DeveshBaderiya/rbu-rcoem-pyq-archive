@@ -1,0 +1,93 @@
+{
+  "course_slug": "english-for-professional-communication-lab",
+  "course_code": "HUP1002",
+  "course_name": "English for Professional Communication Lab",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Computer Assisted and Activity Based Language Learning",
+      "hours": null,
+      "topics": [
+        "Everyday Situations: Conversations and Dialogues \u2013 Speaking Skills 2",
+        "Pronunciation, Intonation, Stress, and Rhythm 3",
+        "Everyday Situations: Conversations and Dialogues \u2013 Listening Skills"
+      ],
+      "raw_text": "1. Everyday Situations: Conversations and Dialogues \u2013 Speaking Skills 2. Pronunciation, Intonation, Stress, and Rhythm 3. Everyday Situations: Conversations and Dialogues \u2013 Listening Skills"
+    },
+    {
+      "unit_number": 2,
+      "title": "Activity Based Language Learning",
+      "hours": null,
+      "topics": [
+        "Presentation Skills: Orientation & Mock Session 5",
+        "Presentation Skills: Practice 6",
+        "Group Discussions: Orientation & Mock Session 7",
+        "Group Discussions: Practice 8",
+        "Personal Interviews: Orientation & Mock Session 9.Personal Interviews: Practice Course Title: Liberal/Performing Arts"
+      ],
+      "raw_text": "4. Presentation Skills: Orientation & Mock Session 5. Presentation Skills: Practice 6. Group Discussions: Orientation & Mock Session 7. Group Discussions: Practice 8. Personal Interviews: Orientation & Mock Session 9.Personal Interviews: Practice Course Title: Liberal/Performing Arts"
+    },
+    {
+      "unit_number": 3,
+      "title": "CourseCo",
+      "hours": null,
+      "topics": [
+        "de Course Name Se m"
+      ],
+      "raw_text": "de Course Name Se m."
+    },
+    {
+      "unit_number": 4,
+      "title": "Hours/we",
+      "hours": null,
+      "topics": [
+        "ek Credi ts"
+      ],
+      "raw_text": "ek Credi ts"
+    },
+    {
+      "unit_number": 5,
+      "title": "Continuous",
+      "hours": null,
+      "topics": [
+        "EvaluationMax.ma rks"
+      ],
+      "raw_text": "EvaluationMax.ma rks"
+    },
+    {
+      "unit_number": 6,
+      "title": "Indian Classical",
+      "hours": null,
+      "topics": [
+        "Dance: Bharatnatayam I 2 1 50"
+      ],
+      "raw_text": "Dance: Bharatnatayam I 2 1 50"
+    },
+    {
+      "unit_number": 7,
+      "title": "Indian Classical",
+      "hours": null,
+      "topics": [
+        "Dance: Kathak I 2 1 50"
+      ],
+      "raw_text": "Dance: Kathak I 2 1 50"
+    },
+    {
+      "unit_number": 8,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "to Digital Photograp hy I 2 1 50"
+      ],
+      "raw_text": "to Digital Photograp hy I 2 1 50"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

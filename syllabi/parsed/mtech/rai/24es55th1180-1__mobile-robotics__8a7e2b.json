@@ -1,0 +1,95 @@
+{
+  "course_slug": "mobile-robotics",
+  "course_code": "24ES55TH1180-1",
+  "course_name": "Mobile Robotics",
+  "source_file": "M.-Tech.Ind-Automation-Robotics-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to mobile robots",
+      "hours": null,
+      "topics": [
+        "Mobile robot, definition, types of robots, Applications of Mobile Robot",
+        "Robot Hardware Robot locomotion",
+        "Types of locomotion",
+        "hopping robots",
+        "legged robots",
+        "wheeled robots",
+        "stability",
+        "maneuverability",
+        "controllability",
+        "Robot kinematics and dynamics: Forward and inverse kinematics",
+        "holonomic and nonholonomic constraints",
+        "kinematic models of simple car and legged robots",
+        "dynamics simulation of mobile robots"
+      ],
+      "raw_text": "Mobile robot, definition, types of robots, Applications of Mobile Robot. Robot Hardware Robot locomotion, Types of locomotion, hopping robots, legged robots, wheeled robots, stability, maneuverability, controllability, Robot kinematics and dynamics: Forward and inverse kinematics, holonomic and nonholonomic constraints, kinematic models of simple car and legged robots, dynamics simulation of mobile robots;"
+    },
+    {
+      "unit_number": 2,
+      "title": "Perception",
+      "hours": null,
+      "topics": [
+        "Sensors Proprioceptive/Exteroceptive and passive/active sensors",
+        "performance measures of sensors",
+        "sensors for mobile robots like global positioning system (GPS)",
+        "Doppler effect-based sensors",
+        "vision-based sensors",
+        "uncertainty in sensing",
+        "filtering"
+      ],
+      "raw_text": "Sensors Proprioceptive/Exteroceptive and passive/active sensors, performance measures of sensors, sensors for mobile robots like global positioning system (GPS), Doppler effect-based sensors, vision-based sensors, uncertainty in sensing, filtering;"
+    },
+    {
+      "unit_number": 3,
+      "title": "Localization",
+      "hours": null,
+      "topics": [
+        "Odometric position estimation",
+        "belief representation",
+        "probabilistic mapping",
+        "Markov localization",
+        "Bayesian localization",
+        "Kalman localization",
+        "positioning beacon systems"
+      ],
+      "raw_text": "Odometric position estimation, belief representation, probabilistic mapping, Markov localization, Bayesian localization, Kalman localization, positioning beacon systems;"
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Path Planning and Navigation",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Path Planning",
+        "offline and online path planning",
+        "obstacle avoidance",
+        "path planning algorithms based on A-star",
+        "Dijkstra",
+        "Voronoi diagrams",
+        "probabilistic roadmaps (PRM)",
+        "Potential field etc"
+      ],
+      "raw_text": "Introduction, Path Planning, offline and online path planning, obstacle avoidance, path planning algorithms based on A-star, Dijkstra, Voronoi diagrams, probabilistic roadmaps (PRM), Potential field etc."
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced Topics: AI based techniques for navigation, Bio Inspired Algorithm, Multiple robot coordination. Design of intelligent robots",
+      "hours": null,
+      "topics": [
+        "Advanced Topics: AI based techniques for navigation",
+        "Bio Inspired Algorithm",
+        "Multiple robot coordination",
+        "Design of intelligent robots"
+      ],
+      "raw_text": ""
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

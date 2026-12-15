@@ -1,0 +1,106 @@
+{
+  "course_slug": "project-management",
+  "course_code": "26ES03TH0801",
+  "course_name": "Project Management",
+  "source_file": "RAI_-2025-26_Schemes-and-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO PROJECT MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "Definition of project and project management",
+        "Project life cycle phases",
+        "Types of projects",
+        "Characteristics of successful projects",
+        "Role of project manager",
+        "Project selection methods",
+        "Feasibility analysis",
+        "Project charter",
+        "Organizational structures",
+        "Project stakeholders",
+        "Ethics in Project Management"
+      ],
+      "raw_text": "06 Hrs. Definition of project and project management, Project life cycle phases, Types of projects, Characteristics of successful projects, Role of project manager, Project selection methods, Feasibility analysis, Project charter, Organizational structures, Project stakeholders, Ethics in Project Management"
+    },
+    {
+      "unit_number": 2,
+      "title": "PROJECT PLANNING AND SCHEDULING",
+      "hours": null,
+      "topics": [
+        "Project scope definition",
+        "Work Breakdown Structure (WBS)",
+        "Project time management",
+        "Gantt chart",
+        "Network diagrams",
+        "Critical Path Method (CPM)",
+        "Program Evaluation and Review Technique (PERT)",
+        "Milestone planning",
+        "Time-cost trade-offs",
+        "Resource allocation and levelling",
+        "AI tools in project planning"
+      ],
+      "raw_text": "06 Hrs. Project scope definition, Work Breakdown Structure (WBS), Project time management, Gantt chart, Network diagrams, Critical Path Method (CPM), Program Evaluation and Review Technique (PERT), Milestone planning, Time-cost trade-offs, Resource allocation and levelling, AI tools in project planning"
+    },
+    {
+      "unit_number": 3,
+      "title": "PROJECT COSTING AND BUDGETING",
+      "hours": null,
+      "topics": [
+        "Cost estimation techniques",
+        "Project budgeting methods",
+        "Cost baseline",
+        "Earned Value Management (EVM)",
+        "Project cash flows",
+        "Financial analysis: NPV",
+        "IRR",
+        "Payback period",
+        "Break-even analysis",
+        "Cost control methods"
+      ],
+      "raw_text": "06 Hrs. Cost estimation techniques, Project budgeting methods, Cost baseline, Earned Value Management (EVM), Project cash flows, Financial analysis: NPV, IRR, Payback period, Break-even analysis, Cost control methods"
+    },
+    {
+      "unit_number": 4,
+      "title": "PROJECT QUALITY AND RISK MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "Project quality planning",
+        "Quality assurance and control",
+        "Six Sigma in project management",
+        "Risk identification and classification",
+        "Qualitative and quantitative risk analysis",
+        "Risk response planning",
+        "Contingency planning",
+        "Risk monitoring and control",
+        "Lifecycle assessment and Environmental impact assessment"
+      ],
+      "raw_text": "06 Hrs. Project quality planning, Quality assurance and control, Six Sigma in project management, Risk identification and classification, Qualitative and quantitative risk analysis, Risk response planning, Contingency planning, Risk monitoring and control, Lifecycle assessment and Environmental impact assessment."
+    },
+    {
+      "unit_number": 5,
+      "title": "PROJECT MONITORING, CONTROL, AND CLOSURE",
+      "hours": null,
+      "topics": [
+        "Monitoring and control processes",
+        "Key performance indicators (KPIs)",
+        "Project audits",
+        "Conflict resolution",
+        "Change management",
+        "Generative AI for documentation & reporting",
+        "Project evaluation and termination",
+        "Post-project review",
+        "Lessons learned",
+        "Project management software tools (MS Project, Power BI, Primavera)"
+      ],
+      "raw_text": "06 Hrs. Monitoring and control processes, Key performance indicators (KPIs), Project audits, Conflict resolution, Change management, Generative AI for documentation & reporting, Project evaluation and termination, Post-project review, Lessons learned, Project management software tools (MS Project, Power BI, Primavera)"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

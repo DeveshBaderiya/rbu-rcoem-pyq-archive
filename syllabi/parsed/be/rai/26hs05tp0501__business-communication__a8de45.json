@@ -1,0 +1,72 @@
+{
+  "course_slug": "business-communication",
+  "course_code": "26HS05TP0501",
+  "course_name": "Business Communication",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Deep Learning",
+      "hours": null,
+      "topics": [
+        "Types of communication, communication process, barriers, and overcoming them",
+        "Nonverbal cues",
+        "communication channels",
+        "intercultural communication",
+        "formal vs informal styles"
+      ],
+      "raw_text": "09 Hrs. Types of communication, communication process, barriers, and overcoming them. Nonverbal cues, communication channels, intercultural communication, formal vs informal styles."
+    },
+    {
+      "unit_number": 2,
+      "title": "Convolutional Neural Networks",
+      "hours": null,
+      "topics": [
+        "Email etiquette, report writing, proposals, technical documentation",
+        "Business proposals, circulars, notices, resumes, agendas and minutes of meetings"
+      ],
+      "raw_text": "09 Hrs. Email etiquette, report writing, proposals, technical documentation. Business proposals, circulars, notices, resumes, agendas and minutes of meetings."
+    },
+    {
+      "unit_number": 3,
+      "title": "Recurrent Neural Networks",
+      "hours": null,
+      "topics": [
+        "Presentations, body language, voice modulation, confidence building",
+        "Handling Q&A, managing stage fear, using visual aids effectively in presentations"
+      ],
+      "raw_text": "9 Hrs. Presentations, body language, voice modulation, confidence building. Handling Q&A, managing stage fear, using visual aids effectively in presentations."
+    },
+    {
+      "unit_number": 4,
+      "title": "Generative Models",
+      "hours": null,
+      "topics": [
+        "Mock GDs, interview strategies, frequently asked questions, STAR approach",
+        "Types of interviews, handling stress interviews, structured vs unstructured GD formats"
+      ],
+      "raw_text": "9 Hrs. Mock GDs, interview strategies, frequently asked questions, STAR approach. Types of interviews, handling stress interviews, structured vs unstructured GD formats."
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications and Tools",
+      "hours": null,
+      "topics": [
+        "Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27 Workplace communication",
+        "teamwork",
+        "leadership skills",
+        "time and stress management",
+        "Emotional intelligence, worklife balance, conflict resolution, peer communication"
+      ],
+      "raw_text": "9 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 Workplace communication, teamwork, leadership skills, time and stress management. Emotional intelligence, worklife balance, conflict resolution, peer communication."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

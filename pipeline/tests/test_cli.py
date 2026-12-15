@@ -189,7 +189,7 @@ def test_sync_shard_incremental_crawl_after_rename_preserves_and_increments_coun
     )
 
     with (
-        patch("pyq_pipeline.cli.crawl_with_fallback", return_value=("103.220.82.76", remote)),
+        patch("pyq_pipeline.cli.crawl_with_fallback", return_value=("ftp.example.invalid", remote)),
         patch("pyq_pipeline.cli.ResilientFTPClient", FakeFTP),
         patch("pyq_pipeline.cli.process_pdf", side_effect=fake_process_pdf),
         patch("pyq_pipeline.cli.upload_pdf_to_release", side_effect=fake_upload_single),
@@ -254,7 +254,7 @@ def test_sync_shard_stamps_ocr_error_for_retry_and_preserves_in_merge(tmp_path):
     )
 
     with (
-        patch("pyq_pipeline.cli.crawl_with_fallback", return_value=("103.220.82.76", remote)),
+        patch("pyq_pipeline.cli.crawl_with_fallback", return_value=("ftp.example.invalid", remote)),
         patch("pyq_pipeline.cli.ResilientFTPClient", FakeFTP),
         patch("pyq_pipeline.cli.process_pdf", side_effect=fake_locked_ocr),
     ):
@@ -285,7 +285,7 @@ def test_sync_shard_stamps_ocr_error_for_retry_and_preserves_in_merge(tmp_path):
         )
 
     with (
-        patch("pyq_pipeline.cli.crawl_with_fallback", return_value=("103.220.82.76", remote)),
+        patch("pyq_pipeline.cli.crawl_with_fallback", return_value=("ftp.example.invalid", remote)),
         patch("pyq_pipeline.cli.ResilientFTPClient", FakeFTP),
         patch("pyq_pipeline.cli.process_pdf", side_effect=fake_retry_ocr),
     ):
@@ -416,7 +416,7 @@ def test_sync_shard_retries_legacy_failed_ocr_engine_without_error_key_and_drops
     )
 
     with (
-        patch("pyq_pipeline.cli.crawl_with_fallback", return_value=("103.220.82.76", remote)),
+        patch("pyq_pipeline.cli.crawl_with_fallback", return_value=("ftp.example.invalid", remote)),
         patch("pyq_pipeline.cli.ResilientFTPClient", FakeFTP),
         patch("pyq_pipeline.cli.process_pdf", side_effect=fake_ocr),
     ):

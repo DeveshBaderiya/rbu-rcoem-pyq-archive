@@ -1,0 +1,74 @@
+{
+  "course_slug": "business-analytics",
+  "course_code": "24SM01TH0602-1",
+  "course_name": "Business Analytics",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Business Analytics: Concepts of business analytics, Difference between",
+      "hours": null,
+      "topics": [
+        "analytics and analysis",
+        "Broad types of business analytics",
+        "Organizational benefits of using analytics"
+      ],
+      "raw_text": "analytics and analysis, Broad types of business analytics, Organizational benefits of using analytics"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data and Business Intelligence: Importance of data, Difference between data, information",
+      "hours": null,
+      "topics": [
+        "and knowledge",
+        "Various stages of data maturity",
+        "Data mining approach to business intelligence and business analytics"
+      ],
+      "raw_text": "and knowledge, Various stages of data maturity, Data mining approach to business intelligence and business analytics"
+    },
+    {
+      "unit_number": 3,
+      "title": "Descriptive and Inferential Statistics: Descriptive statistics: Frequency distributions",
+      "hours": null,
+      "topics": [
+        "measures of central tendency",
+        "measures of dispersion and shape",
+        "correlation",
+        "and regression",
+        "Inferential statistics: Z-Test",
+        "T-test",
+        "Paired T-test",
+        "ANOVA",
+        "Chi-Square Test"
+      ],
+      "raw_text": "measures of central tendency, measures of dispersion and shape, correlation, and regression, Inferential statistics: Z-Test, T-test, Paired T-test, ANOVA, Chi-Square Test"
+    },
+    {
+      "unit_number": 4,
+      "title": "Business Analytics using Excel - Descriptive Analysis: Using data analysis pack in Excel",
+      "hours": null,
+      "topics": [
+        "Performing descriptive analysis tests under the data analysis tab",
+        "Validating business assumptions",
+        "Developing business models to validate assumptions"
+      ],
+      "raw_text": "Performing descriptive analysis tests under the data analysis tab, Validating business assumptions, Developing business models to validate assumptions"
+    },
+    {
+      "unit_number": 5,
+      "title": "Inferential Analysis and Visualization: Performing inferential analysis tests under the data",
+      "hours": null,
+      "topics": [
+        "analysis tab, Using Slicer, PowerPivot, and Power View for visual analytics"
+      ],
+      "raw_text": "analysis tab, Using Slicer, PowerPivot, and Power View for visual analytics"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

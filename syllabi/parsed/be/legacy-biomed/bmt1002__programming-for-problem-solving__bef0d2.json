@@ -1,0 +1,83 @@
+{
+  "course_slug": "programming-for-problem-solving",
+  "course_code": "BMT1002",
+  "course_name": "Programming for Problem Solving",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Programming",
+      "hours": null,
+      "topics": [
+        "Introduction to components of a computer system",
+        "Idea of algorithm: Steps to solve logical and numerical problems",
+        "Representation of algorithm: Flowchart / Pseudocode with examples",
+        "Arithmetic expressions and precedence"
+      ],
+      "raw_text": "Introduction to components of a computer system. Idea of algorithm: Steps to solve logical and numerical problems. Representation of algorithm: Flowchart / Pseudocode with examples. Arithmetic expressions and precedence"
+    },
+    {
+      "unit_number": 2,
+      "title": "C Programming Language",
+      "hours": null,
+      "topics": [
+        "Introduction to C language: Keywords",
+        "Constant",
+        "Variable",
+        "Data types",
+        "Operators",
+        "Types of Statements: Decision Control Statement-if",
+        "if-else",
+        "Nested if-else statement",
+        "Switch case",
+        "Loops statements",
+        "etc",
+        "Preprocessor Directives"
+      ],
+      "raw_text": "Introduction to C language: Keywords, Constant, Variable, Data types, Operators, Types of Statements: Decision Control Statement-if, if-else, Nested if-else statement, Switch case, Loops statements, etc. Preprocessor Directives."
+    },
+    {
+      "unit_number": 3,
+      "title": "Arrays and Functions",
+      "hours": null,
+      "topics": [
+        "Arrays: 1-D, 2-D, Character arrays and Strings",
+        "Searching, Basic Sorting Algorithms (Bubble, Insertion and Selection)",
+        "User defined and Library Functions",
+        "Parameter passing in functions",
+        "call by value",
+        "passing arrays to functions: idea of call by reference",
+        "Recursion"
+      ],
+      "raw_text": "Arrays: 1-D, 2-D, Character arrays and Strings. Searching, Basic Sorting Algorithms (Bubble, Insertion and Selection). User defined and Library Functions, Parameter passing in functions, call by value, passing arrays to functions: idea of call by reference. Recursion."
+    },
+    {
+      "unit_number": 4,
+      "title": "Pointers, Structures and File handling",
+      "hours": null,
+      "topics": [
+        "Structures",
+        "Defining structures",
+        "Array of Structures",
+        "Introduction to pointers",
+        "Defining pointers",
+        "Pointer arithmetic",
+        "pointer operators",
+        "Use of Pointers",
+        "Streams in C",
+        "Types of Files",
+        "File Input/ Output Operations: Modes of file opening",
+        "Reading and writing the file",
+        "closing the files"
+      ],
+      "raw_text": "Structures, Defining structures, Array of Structures, Introduction to pointers, Defining pointers, Pointer arithmetic, pointer operators, Use of Pointers. Streams in C, Types of Files, File Input/ Output Operations: Modes of file opening, Reading and writing the file, closing the files."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

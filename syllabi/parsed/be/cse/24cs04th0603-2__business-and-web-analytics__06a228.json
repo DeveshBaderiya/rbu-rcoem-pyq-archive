@@ -1,0 +1,71 @@
+{
+  "course_slug": "business-and-web-analytics",
+  "course_code": "24CS04TH0603-2",
+  "course_name": "Business and Web Analytics",
+  "source_file": "RBU-CSE-DSA-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Business Analytics; Types of Analytics: Descriptive, Diagnostic, Predictive",
+      "hours": null,
+      "topics": [
+        "and Prescriptive",
+        "The Business Analytics Process Cycle",
+        "Data Management for Analytics: ETL processes",
+        "Data Quality",
+        "and Big Data integration in business contexts"
+      ],
+      "raw_text": "and Prescriptive. The Business Analytics Process Cycle. Data Management for Analytics: ETL processes, Data Quality, and Big Data integration in business contexts."
+    },
+    {
+      "unit_number": 2,
+      "title": "Segmentation and Targeting: RFM (Recency, Frequency, Monetary) Analysis. Customer",
+      "hours": null,
+      "topics": [
+        "Lifetime Value (CLV) calculation",
+        "Market Basket Analysis (Association Rules)",
+        "Predictive modeling for Customer Churn and Sales Forecasting"
+      ],
+      "raw_text": "Lifetime Value (CLV) calculation. Market Basket Analysis (Association Rules). Predictive modeling for Customer Churn and Sales Forecasting."
+    },
+    {
+      "unit_number": 3,
+      "title": "How Web Analytics works: Log files vs. tagging. Key Performance Indicators (KPIs)",
+      "hours": null,
+      "topics": [
+        "Bounce Rate, Exit Rate, Conversion Rate, and Session Duration",
+        "Traffic Sources: Organic, Paid Search (SEM), Referrals, and Social"
+      ],
+      "raw_text": "Bounce Rate, Exit Rate, Conversion Rate, and Session Duration. Traffic Sources: Organic, Paid Search (SEM), Referrals, and Social."
+    },
+    {
+      "unit_number": 4,
+      "title": "Setting up Google Analytics 4 (GA4): Data Streams and Event Tracking. Analysis of User",
+      "hours": null,
+      "topics": [
+        "Journeys and Funnel Visualizations",
+        "Tracking E-commerce conversions and Revenue Attribution models",
+        "A/B Testing for web optimization"
+      ],
+      "raw_text": "Journeys and Funnel Visualizations. Tracking E-commerce conversions and Revenue Attribution models. A/B Testing for web optimization."
+    },
+    {
+      "unit_number": 5,
+      "title": "Principles of Data Storytelling. Dashboard design using Tableau, Power BI, or Google Looker",
+      "hours": null,
+      "topics": [
+        "Studio",
+        "Automating business reports",
+        "Heatmaps and Click-stream analysis for UX improvement"
+      ],
+      "raw_text": "Studio. Automating business reports. Heatmaps and Click-stream analysis for UX improvement."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

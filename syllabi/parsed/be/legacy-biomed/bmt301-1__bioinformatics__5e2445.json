@@ -1,0 +1,95 @@
+{
+  "course_slug": "bioinformatics",
+  "course_code": "BMT301-1",
+  "course_name": "Bioinformatics",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Concepts and importance of Bioinformatics",
+      "hours": 7,
+      "topics": [
+        "Concepts and importance of Bioinformatics",
+        "Concept of gene",
+        "Coding and non-coding regions",
+        "Promoter",
+        "Sequence analysis: protein and nucleic acids"
+      ],
+      "raw_text": "Concepts and importance of Bioinformatics, Concept of gene, Coding and non-coding regions, Promoter, Sequence analysis: protein and nucleic acids"
+    },
+    {
+      "unit_number": 2,
+      "title": "Biological Databases: Types",
+      "hours": 9,
+      "topics": [
+        "Biological Databases: Types",
+        "Nucleotide sequence database (Primary database)",
+        "EMBL",
+        "DDBJ",
+        "GenBank",
+        "protein sequence database and their classification",
+        "motif sequence databases",
+        "structural databases",
+        "Sequence Alignment: Pair wise and multiple sequence alignment",
+        "Global and local alignment",
+        "Tools used for sequence alignment BLAST",
+        "CLUSTAL",
+        "Tools used for sequence analysis"
+      ],
+      "raw_text": "Biological Databases: Types, Nucleotide sequence database (Primary database), EMBL, DDBJ, GenBank, protein sequence database and their classification, motif sequence databases, structural databases. Sequence Alignment: Pair wise and multiple sequence alignment, Global and local alignment, Tools used for sequence alignment BLAST, CLUSTAL. Tools used for sequence analysis."
+    },
+    {
+      "unit_number": 3,
+      "title": "Protein Primary",
+      "hours": 8,
+      "topics": [
+        "Protein Primary",
+        "secondary and tertiary structures Ramachandran plot",
+        "secondary structure prediction",
+        "Protein Data Bank",
+        "visualization tools",
+        "structural classification of protein databases"
+      ],
+      "raw_text": "Protein Primary, secondary and tertiary structures Ramachandran plot, secondary structure prediction, Protein Data Bank, visualization tools, structural classification of protein databases."
+    },
+    {
+      "unit_number": 4,
+      "title": "Protein stability",
+      "hours": 6,
+      "topics": [
+        "Protein stability",
+        "energetic contributions",
+        "database",
+        "stabilizing residues",
+        "stability upon mutations",
+        "Protein folding rates",
+        "proteins interactions",
+        "binding site residues",
+        "Computer aided drug design, docking"
+      ],
+      "raw_text": "Protein stability, energetic contributions, database, stabilizing residues, stability upon mutations, Protein folding rates, proteins interactions, binding site residues. Computer aided drug design, docking."
+    },
+    {
+      "unit_number": 5,
+      "title": "DNA Mapping and sequencing: Map alignment",
+      "hours": 6,
+      "topics": [
+        "DNA Mapping and sequencing: Map alignment",
+        "Large scale sequencing and alignment",
+        "Shotgun-DNA sequencing",
+        "Sequence assembly",
+        "Gene predictions",
+        "Molecular predictions with DNA strings",
+        "Introduction to next generation sequencing techniques and its application"
+      ],
+      "raw_text": "DNA Mapping and sequencing: Map alignment, Large scale sequencing and alignment, Shotgun-DNA sequencing, Sequence assembly, Gene predictions, Molecular predictions with DNA strings. Introduction to next generation sequencing techniques and its application."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

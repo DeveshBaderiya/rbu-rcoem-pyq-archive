@@ -1,0 +1,68 @@
+{
+  "course_slug": "elements-of-iot",
+  "course_code": "ECST305-2",
+  "course_name": "Elements of IoT",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Internet of Everything",
+      "hours": 6,
+      "topics": [
+        "Introduction to Internet of Everything",
+        "IoT Reference Model",
+        "Different IoT models",
+        "Elements in IoT Infrastructure"
+      ],
+      "raw_text": "Introduction to Internet of Everything, IoT Reference Model, Different IoT models, Elements in IoT Infrastructure"
+    },
+    {
+      "unit_number": 2,
+      "title": "IoT Infrastructure Elements and their roles at Different Layers in IoT",
+      "hours": 6,
+      "topics": [
+        "IoT Infrastructure Elements and their roles at Different Layers in IoT Reference Model",
+        "Devices/Function of elements in IoT: Sensors",
+        "Controllers",
+        "Network",
+        "Cloud",
+        "User Applications and Data Analytics"
+      ],
+      "raw_text": "IoT Infrastructure Elements and their roles at Different Layers in IoT Reference Model, Devices/Function of elements in IoT: Sensors, Controllers, Network, Cloud, User Applications and Data Analytics"
+    },
+    {
+      "unit_number": 3,
+      "title": "Perception Layer, Network Layer, Application Layer Architecture in IoT",
+      "hours": 6,
+      "topics": [
+        "Perception Layer, Network Layer, Application Layer Architecture in IoT system"
+      ],
+      "raw_text": "Perception Layer, Network Layer, Application Layer Architecture in IoT system"
+    },
+    {
+      "unit_number": 4,
+      "title": "Resources used at Perception Layer, Network Layer, Application Layer",
+      "hours": 6,
+      "topics": [
+        "Resources used at Perception Layer, Network Layer, Application Layer"
+      ],
+      "raw_text": "Resources used at Perception Layer, Network Layer, Application Layer"
+    },
+    {
+      "unit_number": 5,
+      "title": "Use cases of IoT Systems built across SAMIoT / Arduino / ESP32 / NodeM",
+      "hours": 6,
+      "topics": [
+        "Use cases of IoT Systems built across SAMIoT / Arduino / ESP32 / NodeMCU / PI-PICO H/W variants"
+      ],
+      "raw_text": "Use cases of IoT Systems built across SAMIoT / Arduino / ESP32 / NodeMCU / PI-PICO H/W variants"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

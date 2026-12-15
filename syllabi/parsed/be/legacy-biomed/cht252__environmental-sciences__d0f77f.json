@@ -1,0 +1,110 @@
+{
+  "course_slug": "environmental-sciences",
+  "course_code": "CHT252",
+  "course_name": "Environmental Sciences",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Module \u2013 1 Air pollution and its control techniques",
+      "hours": null,
+      "topics": [
+        "Principle of contaminant Behaviour and recent trends in environmental pollution control Module \u2013 1 Air pollution and its control techniques: (4 lectures) Contaminant Behaviour in the environment",
+        "Air pollution due to SOx",
+        "NOx",
+        "photochemical smog",
+        "Indoor air pollution Natural pathways for degradation: Carbon cycle",
+        "Sulphur cycle",
+        "Nitrogen cycle",
+        "Oxygen cycle",
+        "Factors responsible for altering the composition of atmosphere (deforestation, burning of fossil fuels, industrial and vehicular emissions, CFCs)",
+        "Techniques to control Air pollution",
+        "ambient air quality and continuous air quality monitoring",
+        "Control measures at source",
+        "Kyoto Protocol",
+        "Carbon Credits",
+        "Module \u2013 2 Noise pollution and its control techniques: (2 lectures)"
+      ],
+      "raw_text": "Principle of contaminant Behaviour and recent trends in environmental pollution control Module \u2013 1 Air pollution and its control techniques: (4 lectures) Contaminant Behaviour in the environment, Air pollution due to SOx, NOx, photochemical smog, Indoor air pollution Natural pathways for degradation: Carbon cycle, Sulphur cycle, Nitrogen cycle, Oxygen cycle. Factors responsible for altering the composition of atmosphere (deforestation, burning of fossil fuels, industrial and vehicular emissions, CFCs). Techniques to control Air pollution, ambient air quality and continuous air quality monitoring, Control measures at source, Kyoto Protocol, Carbon Credits. Module \u2013 2 Noise pollution and its control techniques: (2 lectures)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to noise pollution and its causes",
+      "hours": null,
+      "topics": [
+        "Noise pollution control: Recent advances in noise pollution control and Benefits",
+        "Module \u2013 3 Soil pollution and its control techniques: (5 lectures) Soil pollution: Soil around us",
+        "Soil water characteristics",
+        "soil pollution",
+        "Solid waste management: Composting",
+        "vermiculture",
+        "landfills",
+        "hazardous waste treatment",
+        "bioremediation technologies",
+        "conventional techniques (land farming, constructed wetlands)",
+        "and phytoremediation",
+        "Degradation of xenobiotics in environment: Petroleum hydrocarbons",
+        "pesticides",
+        "heavy metals",
+        "Module \u2013 4 Water pollution and its control techniques: (8 lectures) Major sources of water pollution: Eutrophication",
+        "acid mine drains",
+        "pesticides and fertilizers",
+        "dyeing and tanning",
+        "marine pollution",
+        "microplastics Techniques to control water pollution: Conventional waste water treatment-types of sewage",
+        "sewerage system",
+        "alternative systems",
+        "primary",
+        "secondary and tertiary processes including aerobic and anaerobic techniques",
+        "safe disposal",
+        "Case studies: Treatment schemes for waste water from dairy",
+        "textile",
+        "power plants",
+        "pharmaceutical industries",
+        "and agro based industries such as rice mills"
+      ],
+      "raw_text": "Noise pollution control: Recent advances in noise pollution control and Benefits. Module \u2013 3 Soil pollution and its control techniques: (5 lectures) Soil pollution: Soil around us, Soil water characteristics, soil pollution. Solid waste management: Composting, vermiculture, landfills, hazardous waste treatment, bioremediation technologies, conventional techniques (land farming, constructed wetlands), and phytoremediation. | Degradation of xenobiotics in environment: Petroleum hydrocarbons, pesticides, heavy metals. Module \u2013 4 Water pollution and its control techniques: (8 lectures) Major sources of water pollution: Eutrophication, acid mine drains, pesticides and fertilizers, dyeing and tanning, marine pollution, microplastics Techniques to control water pollution: Conventional waste water treatment-types of sewage, sewerage system, alternative systems, primary, secondary and tertiary processes including aerobic and anaerobic techniques, safe disposal. Case studies: Treatment schemes for waste water from dairy, textile, power plants, pharmaceutical industries, and agro based industries such as rice mills."
+    },
+    {
+      "unit_number": 3,
+      "title": "Module \u2013 5 E-wastes (2 lectures)",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "types of e-wastes",
+        "environmental impact",
+        "e-waste recycling",
+        "e-waste management rules",
+        "Module \u2013 6 Environmental Sustainability: Role of Green technology (5 lectures) Concept of green technologies",
+        "categories",
+        "goals and significance",
+        "sustainability Green energy",
+        "green chemistry",
+        "challenges to green technology",
+        "advantage and disadvantages of green processes",
+        "Eco mark certification- its importance and implementation"
+      ],
+      "raw_text": "Introduction, types of e-wastes, environmental impact, e-waste recycling, e-waste management rules. Module \u2013 6 Environmental Sustainability: Role of Green technology (5 lectures) Concept of green technologies, categories, goals and significance, sustainability Green energy, green chemistry, challenges to green technology, advantage and disadvantages of green processes, Eco mark certification- its importance and implementation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Module \u2013 7 Different government initiatives (2 lectures)",
+      "hours": null,
+      "topics": [
+        "National ambient air quality standard 2009",
+        "Swacch bharat abhiyan",
+        "National afforestation program and Act- 2016",
+        "National river conservation plan",
+        "Formation of National Green Tribunal"
+      ],
+      "raw_text": "National ambient air quality standard 2009, Swacch bharat abhiyan, National afforestation program and Act- 2016, National river conservation plan, Formation of National Green Tribunal."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

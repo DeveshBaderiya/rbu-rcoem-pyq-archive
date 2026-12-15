@@ -1,0 +1,96 @@
+{
+  "course_slug": "data-privacy-and-ethical-ai-pe-ii",
+  "course_code": "24CS03TH0603-1",
+  "course_name": "Data Privacy and Ethical AI (PE-II)",
+  "source_file": "RBU-CSE-AIML-2024-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Data Privacy and Microdata Protection: Need for sharing bata",
+      "hours": null,
+      "topics": [
+        "Methods of Protecting Data, Importance of Balancing Data Privacy and utility, Disclosure",
+        "Tabular Data, Micro data, Approaches to Statistical disclosure control, Ethics",
+        "Principles, guidelines and regulations",
+        "Disclosure",
+        "Disclosure risk",
+        "Estimating re-identification risk",
+        "Non- perturbative microdata masking"
+      ],
+      "raw_text": "Methods of Protecting Data, Importance of Balancing Data Privacy and utility, Disclosure. Tabular Data, Micro data, Approaches to Statistical disclosure control, Ethics. Principles, guidelines and regulations. Disclosure, Disclosure risk, Estimating re-identification risk, Non- perturbative microdata masking."
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Anonymization Techniques for Structured Data: Privacy Preserving Methods",
+      "hours": null,
+      "topics": [
+        "Classification of Data in a Multidimensional Data Set",
+        "Group Based Anonymization",
+        "k- Anonymity",
+        "Diversity",
+        "I-closeness",
+        "Privacy Preserving Graph Data",
+        "Privacy Preserving Time Series Data",
+        "Time Series Data Protection Methods",
+        "Privacy Preservation of Longitudinal Data",
+        "Privacy Preservation of Transaction Data"
+      ],
+      "raw_text": "Classification of Data in a Multidimensional Data Set, Group Based Anonymization, k- Anonymity, Diversity, I-closeness. Privacy Preserving Graph Data, Privacy Preserving Time Series Data, Time Series Data Protection Methods, Privacy Preservation of Longitudinal Data, Privacy Preservation of Transaction Data."
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Anonymization Threats: Threats to Anonymized Data, Threats to Data",
+      "hours": null,
+      "topics": [
+        "Structures",
+        "Threats by Anonymization Techniques",
+        "Randomization",
+        "k- Anonymization",
+        "1- Diversity",
+        "1-Closeness",
+        "Dynamic Data Protection: Tokenization",
+        "Understanding Tokenization",
+        "Use Cases for Dynamic Data Protection",
+        "Benefits of Tokenization Compared to Other Methods",
+        "Components for Tokenization"
+      ],
+      "raw_text": "Structures, Threats by Anonymization Techniques, Randomization, k- Anonymization, 1- Diversity, 1-Closeness. Dynamic Data Protection: Tokenization, Understanding Tokenization, Use Cases for Dynamic Data Protection, Benefits of Tokenization Compared to Other Methods, Components for Tokenization."
+    },
+    {
+      "unit_number": 4,
+      "title": "Ethical initiatives in the field of Al: Definition of morality and ethics in Al-impact",
+      "hours": null,
+      "topics": [
+        "on society",
+        "Impact on human psychology",
+        "Impact on the legal system",
+        "Impact on the environment and the planet",
+        "Impact on trust",
+        "International ethical initiatives",
+        "Ethical harms and concerns are tackled by these initiatives",
+        "Harms in detail, case studies"
+      ],
+      "raw_text": "on society, Impact on human psychology, Impact on the legal system, Impact on the environment and the planet, Impact on trust. International ethical initiatives. Ethical harms and concerns are tackled by these initiatives. Harms in detail, case studies."
+    },
+    {
+      "unit_number": 5,
+      "title": "Al standards and regulations: National and international strategies in AI, Government",
+      "hours": null,
+      "topics": [
+        "readiness for AI",
+        "Model Process for Addressing Ethical Concerns During System Design Transparency of Autonomous Systems-Data Privacy Process",
+        "Algorithmic Bias Considerations Ontological Standard for Ethically Driven Robotics and Automation Systems",
+        "Emerging themes: Addressing ethical issues through national and international strategies",
+        "Addressing governance challenges posed by Al"
+      ],
+      "raw_text": "readiness for AI, Model Process for Addressing Ethical Concerns During System Design Transparency of Autonomous Systems-Data Privacy Process, Algorithmic Bias Considerations Ontological Standard for Ethically Driven Robotics and Automation Systems. Emerging themes: Addressing ethical issues through national and international strategies. Addressing governance challenges posed by Al."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260507,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

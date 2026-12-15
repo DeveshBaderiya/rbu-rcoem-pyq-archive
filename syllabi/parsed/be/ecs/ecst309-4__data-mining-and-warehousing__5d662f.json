@@ -1,0 +1,63 @@
+{
+  "course_slug": "data-mining-and-warehousing",
+  "course_code": "ECST309-4",
+  "course_name": "Data Mining and Warehousing",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to database system Environment, Different models of Databases",
+      "hours": null,
+      "topics": [
+        "Introduction to database system Environment, Different models of Databases"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Data storage system, Datamining knowledge discovery Databases (KDD), prediction of data in",
+      "hours": null,
+      "topics": [
+        "databases, different models of training"
+      ],
+      "raw_text": "databases, different models of training"
+    },
+    {
+      "unit_number": 3,
+      "title": "Data warehousing component: Database (Backend), Data source (UI), Data loaders (Engines), query",
+      "hours": null,
+      "topics": [
+        "and analysis tools (Front End)"
+      ],
+      "raw_text": "and analysis tools (Front End)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Approaches of schema design, data transformation \u2013 cleansing, analytical Progressing (Aggregation)",
+      "hours": null,
+      "topics": [
+        "Approaches of schema design",
+        "data transformation \u2013 cleansing",
+        "analytical Progressing (Aggregation)"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Use cases of different data mining algorithm\u2019s, Data warehousing in Oracle cloud infrastructure",
+      "hours": null,
+      "topics": [
+        "Use cases of different data mining algorithm\u2019s",
+        "Data warehousing in Oracle cloud infrastructure"
+      ],
+      "raw_text": ""
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

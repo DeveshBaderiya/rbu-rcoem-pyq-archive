@@ -1,0 +1,122 @@
+{
+  "course_slug": "organizational-behaviour",
+  "course_code": "26SM50TH1180",
+  "course_name": "Organizational Behaviour",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Organizational Behaviour",
+      "hours": null,
+      "topics": [
+        "Introduction to Organizational Behaviour, Organizational Behaviour Model",
+        "Contemporary Workplace Challenges including diversity",
+        "hybrid work",
+        "employee wellbeing",
+        "technological changes (AI)",
+        "and sustainability/ESG considerations",
+        "Foundations of Individual Behaviour",
+        "Drivers of Individual Behaviour",
+        "Behaviour and Workplace Outcomes",
+        "Individual Behaviour in Organizational Contexts"
+      ],
+      "raw_text": "Introduction to Organizational Behaviour, Organizational Behaviour Model; Contemporary Workplace Challenges including diversity, hybrid work, employee wellbeing, technological changes (AI), and sustainability/ESG considerations; Foundations of Individual Behaviour; Drivers of Individual Behaviour; Behaviour and Workplace Outcomes; Individual Behaviour in Organizational Contexts."
+    },
+    {
+      "unit_number": 2,
+      "title": "Personality and Perception",
+      "hours": null,
+      "topics": [
+        "Personality: Meaning and determinants",
+        "Big Five Personality framework",
+        "personality in workplace behaviour and job fit",
+        "Perception: Meaning, perceptual process (overview), factors influencing perception",
+        "perceptual biases and errors in decision-making (including implications in diversity",
+        "ethical",
+        "and technology (AI) contexts",
+        "perception in organizations and management of perceptual biases"
+      ],
+      "raw_text": "Personality: Meaning and determinants; Big Five Personality framework; personality in workplace behaviour and job fit. Perception: Meaning, perceptual process (overview), factors influencing perception; perceptual biases and errors in decision-making (including implications in diversity, ethical, and technology (AI) contexts); perception in organizations and management of perceptual biases."
+    },
+    {
+      "unit_number": 3,
+      "title": "Motivation, Attitudes and Value",
+      "hours": null,
+      "topics": [
+        "Motivation: Meaning and types of motivation (intrinsic and extrinsic)",
+        "Herzberg\u2019s Two-Factor Theory, Expectancy Theory, and Equity Theory",
+        "motivation and performance",
+        "designing motivation strategies",
+        "Attitudes and values: Meaning and components of attitudes",
+        "job satisfaction and employee engagement",
+        "attitude\u2013behaviour relationship",
+        "Motivation and attitudes in organizations and their impact on behaviour",
+        "including implications for diversity",
+        "fairness",
+        "ethical behaviour",
+        "and sustainability"
+      ],
+      "raw_text": "Motivation: Meaning and types of motivation (intrinsic and extrinsic); Herzberg\u2019s Two-Factor Theory, Expectancy Theory, and Equity Theory; motivation and performance; designing motivation strategies. Attitudes and values: Meaning and components of attitudes; job satisfaction and employee engagement; attitude\u2013behaviour relationship. Motivation and attitudes in organizations and their impact on behaviour, including implications for diversity, fairness, ethical behaviour, and sustainability."
+    },
+    {
+      "unit_number": 4,
+      "title": "Team Dynamics and Conflict Management",
+      "hours": null,
+      "topics": [
+        "Groups and Teams: Concept of groups and teams",
+        "difference between groups and teams",
+        "stages of group development",
+        "group properties including roles, norms, and cohesiveness",
+        "understanding in-group and out- group dynamics in diverse workplaces",
+        "Teams: Characteristics and types of teams (including virtual teams)",
+        "creating effective teams",
+        "team roles and skills",
+        "developing team players and enhancing team effectiveness in organisational settings",
+        "Conflict Management: Meaning and types of conflict (task, relationship, process)",
+        "conflict process (overview)",
+        "functional and dysfunctional conflict",
+        "conflict management styles and their application",
+        "managing conflict in teams and organisations. 19 Team dynamics and conflict in organizational contexts",
+        "including implications for diversity",
+        "inclusion",
+        "and technology-enabled (virtual) work environments"
+      ],
+      "raw_text": "Groups and Teams: Concept of groups and teams; difference between groups and teams; stages of group development; group properties including roles, norms, and cohesiveness; understanding in-group and out- group dynamics in diverse workplaces. Teams: Characteristics and types of teams (including virtual teams); creating effective teams; team roles and skills; developing team players and enhancing team effectiveness in organisational settings. Conflict Management: Meaning and types of conflict (task, relationship, process); conflict process (overview); functional and dysfunctional conflict; conflict management styles and their application; managing conflict in teams and organisations. 19 Team dynamics and conflict in organizational contexts, including implications for diversity, inclusion, and technology-enabled (virtual) work environments."
+    },
+    {
+      "unit_number": 5,
+      "title": "Organizational Culture and Organizational Change",
+      "hours": null,
+      "topics": [
+        "Organisational Culture: Meaning and characteristics of organisational culture",
+        "types of organisational culture",
+        "creation and sustenance of culture",
+        "how employees learn culture",
+        "strong and weak cultures, dominant culture and subcultures",
+        "culture as an asset and liability in organisations",
+        "Ethical and Positive Culture: Ethical culture and leadership",
+        "positive organisational culture",
+        "role of reward systems and leadership in shaping behaviour",
+        "culture and person\u2013organization fit",
+        "culture in contemporary organisations, including virtual work environments",
+        "Organisational Change: Meaning and nature of change",
+        "forces for change (internal and external)",
+        "Lewin\u2019s model of change",
+        "change management process (overview)",
+        "resistance to change (individual, group, organisational) and strategies for managing resistance",
+        "Culture and change in organisational contexts",
+        "including implications for diversity and inclusion",
+        "sustainability",
+        "and technology-driven transformation"
+      ],
+      "raw_text": "Organisational Culture: Meaning and characteristics of organisational culture; types of organisational culture; creation and sustenance of culture; how employees learn culture; strong and weak cultures, dominant culture and subcultures; culture as an asset and liability in organisations. Ethical and Positive Culture: Ethical culture and leadership; positive organisational culture; role of reward systems and leadership in shaping behaviour; culture and person\u2013organization fit; culture in contemporary organisations, including virtual work environments. Organisational Change: Meaning and nature of change; forces for change (internal and external); Lewin\u2019s model of change; change management process (overview); resistance to change (individual, group, organisational) and strategies for managing resistance. Culture and change in organisational contexts, including implications for diversity and inclusion, sustainability, and technology-driven transformation."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

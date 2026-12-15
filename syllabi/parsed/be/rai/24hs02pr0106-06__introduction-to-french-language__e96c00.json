@@ -1,0 +1,36 @@
+{
+  "course_slug": "introduction-to-french-language",
+  "course_code": "24HS02PR0106-06",
+  "course_name": "Introduction to French Language",
+  "source_file": "RAI-2024-25_scheme-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "ListofPracticals",
+      "hours": null,
+      "topics": [
+        "ListofPracticals: Practical-1:OrientationaboutFrance,thelanguage",
+        "andculture Practical-2:CommunicationSkills1: Vocabularybuildingforeverydayconversations Practical-3:Practicesessions Practical-4:ReadingandwritingSkills:ReadingandwritingsimpletextinFrench Practical-5:Practicesessions Practical-6:CommunicationSkills2:listeningcomprehension Practical-7:Practicesessions Practical-8:WritingSkills:WritebasicFrenchandpractice"
+      ],
+      "raw_text": "ListofPracticals: Practical-1:OrientationaboutFrance,thelanguage, andculture Practical-2:CommunicationSkills1: Vocabularybuildingforeverydayconversations Practical-3:Practicesessions Practical-4:ReadingandwritingSkills:ReadingandwritingsimpletextinFrench Practical-5:Practicesessions Practical-6:CommunicationSkills2:listeningcomprehension Practical-7:Practicesessions Practical-8:WritingSkills:WritebasicFrenchandpractice"
+    },
+    {
+      "unit_number": 2,
+      "title": "Recommendedreading",
+      "hours": null,
+      "topics": [
+        "1. 15-minuteFrenchbyCaroline Lemoine 2",
+        "CoursdeLangue etdeCivilisationFran\u00e7aisesbyG.MaugerVol.1.1 3",
+        "Cosmopolite IbyNatalieHirschsprung,TonyTricot 51 RBU, Nagpur ("
+      ],
+      "raw_text": "1. 15-minuteFrenchbyCaroline Lemoine 2. CoursdeLangue etdeCivilisationFran\u00e7aisesbyG.MaugerVol.1.1 3. Cosmopolite IbyNatalieHirschsprung,TonyTricot 51 RBU, Nagpur ("
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

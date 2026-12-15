@@ -1,0 +1,94 @@
+{
+  "course_slug": "software-engineering-and-project-management",
+  "course_code": "24CS04TH0502",
+  "course_name": "Software Engineering and Project Management",
+  "source_file": "RBU-CSE-DSA-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "The Evolving Role of Software - Software Characteristics, Applications, Principles and Myths",
+      "hours": null,
+      "topics": [
+        "Software Engineering as a Layered Technology",
+        "Software Process Framework",
+        "Software Process Models - Waterfall Model",
+        "Evolutionary Models",
+        "Unified Process Model",
+        "Agile Process Models",
+        "Extreme Programming (XP)",
+        "Scrum Model"
+      ],
+      "raw_text": "Software Engineering as a Layered Technology; Software Process Framework. Software Process Models - Waterfall Model, Evolutionary Models, Unified Process Model, Agile Process Models, Extreme Programming (XP), Scrum Model."
+    },
+    {
+      "unit_number": 2,
+      "title": "Understanding Requirements: Requirements Engineering, Eliciting Requirements, Analysis",
+      "hours": null,
+      "topics": [
+        "Requirements Analysis, Modeling Approaches",
+        "Data Modeling",
+        "Object-Oriented Analysis",
+        "Scenario-Based Modeling",
+        "Flow-Oriented Modeling",
+        "Class-based Modeling",
+        "Behavioral Model",
+        "Design Concepts, The Design Model, Component Level Design, User Interface Design"
+      ],
+      "raw_text": "Requirements Analysis, Modeling Approaches; Data Modeling, Object-Oriented Analysis, Scenario-Based Modeling, Flow-Oriented Modeling, Class-based Modeling, Behavioral Model. Design Concepts, The Design Model, Component Level Design, User Interface Design."
+    },
+    {
+      "unit_number": 3,
+      "title": "Software Project Management - Plans, Methods and Methodology; Project Success and Failure",
+      "hours": null,
+      "topics": [
+        "Factors",
+        "Project Scheduling",
+        "Software Quality Management - Software Quality Framework, Quality Attributes",
+        "Software Effort Estimation - Albrecht Function Point Analysis",
+        "Cost Estimation - COCOMO Model",
+        "CMMI Maturity Levels",
+        "ISO 9001 Product Metrics - Metrics for Analysis & Design Models",
+        "Metrics for Source Code",
+        "Defect Metrics",
+        "Process & Project Metrics, Software Measurement",
+        "Unit \u2013 IV: Agile Project Management Methods",
+        "People & Team Management: Team Structures",
+        "Responsibility Assignment Matrix (RAM)",
+        "Conflict Resolution",
+        "Motivation & Leadership",
+        "Stakeholder Management: Stakeholder Identification & Analysis",
+        "Communication Plans",
+        "Reporting & Escalation",
+        "Project Procurement & Outsourcing: Make-or-Buy Decision",
+        "Vendor Selection",
+        "Contract Types",
+        "Service Level Agreement (SLA) Management",
+        "Project Management Tools",
+        "Project Governance & Closure",
+        "Software Project Economics"
+      ],
+      "raw_text": "Factors; Project Scheduling; Software Quality Management - Software Quality Framework, Quality Attributes; Software Effort Estimation - Albrecht Function Point Analysis, Cost Estimation - COCOMO Model; CMMI Maturity Levels, ISO 9001 Product Metrics - Metrics for Analysis & Design Models, Metrics for Source Code, Defect Metrics; Process & Project Metrics, Software Measurement. Unit \u2013 IV: Agile Project Management Methods; People & Team Management: Team Structures, Responsibility Assignment Matrix (RAM), Conflict Resolution, Motivation & Leadership; Stakeholder Management: Stakeholder Identification & Analysis, Communication Plans, Reporting & Escalation; Project Procurement & Outsourcing: Make-or-Buy Decision, Vendor Selection, Contract Types, Service Level Agreement (SLA) Management; Project Management Tools; Project Governance & Closure; Software Project Economics."
+    },
+    {
+      "unit_number": 5,
+      "title": "Software Testing Fundamentals: Software Testing life cycle; Verification & Validation; Testing",
+      "hours": null,
+      "topics": [
+        "Levels: Unit, Integration, System, Acceptance",
+        "White-Box Testing: Basis Path, Control Structure, Condition Coverage, Loop Testing",
+        "Black-Box Testing: Equivalence Partitioning, Boundary Value Analysis",
+        "Software Quality Assurance (SQA), Software Configuration Management (SCM)",
+        "Risk Management, Risk Strategies",
+        "Software Reengineering Process, Reverse Engineering, Forward Engineering"
+      ],
+      "raw_text": "Levels: Unit, Integration, System, Acceptance; White-Box Testing: Basis Path, Control Structure, Condition Coverage, Loop Testing; Black-Box Testing: Equivalence Partitioning, Boundary Value Analysis; Software Quality Assurance (SQA), Software Configuration Management (SCM); Risk Management, Risk Strategies; Software Reengineering Process, Reverse Engineering, Forward Engineering."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,70 @@
+{
+  "course_slug": "modern-cloud-security-architecture",
+  "course_code": "26CS01TH0507-3",
+  "course_name": "Modern Cloud Security Architecture",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "FUNDAMENTALS OF CLOUD SECURITY ARCHITECTURE",
+      "hours": null,
+      "topics": [
+        "Basic concept of cloud computing security challenges",
+        "overview of the shared responsibility model",
+        "basic concept of cloud security architecture principles"
+      ],
+      "raw_text": "Basic concept of cloud computing security challenges, overview of the shared responsibility model, basic concept of cloud security architecture principles."
+    },
+    {
+      "unit_number": 2,
+      "title": "IDENTITY AND ACCESS MANAGEMENT IN CLOUD",
+      "hours": null,
+      "topics": [
+        "Basic concept of identity and access management (IAM) in cloud environments",
+        "overview of single sign- on and federated identity",
+        "basic concept of privileged access management"
+      ],
+      "raw_text": "Basic concept of identity and access management (IAM) in cloud environments, overview of single sign- on and federated identity, basic concept of privileged access management."
+    },
+    {
+      "unit_number": 3,
+      "title": "DATA SECURITY AND ENCRYPTION IN CLOUD",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2026-27 240 of 257 Basic concept of data classification and protection in the cloud",
+        "overview of encryption techniques for data at rest and in transit",
+        "basic concept of key management in cloud systems"
+      ],
+      "raw_text": "Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 240 of 257 Basic concept of data classification and protection in the cloud, overview of encryption techniques for data at rest and in transit, basic concept of key management in cloud systems."
+    },
+    {
+      "unit_number": 4,
+      "title": "CLOUD NETWORK SECURITY AND ARCHITECTURE DESIGN",
+      "hours": null,
+      "topics": [
+        "Basic concept of secure cloud network design",
+        "overview of virtual network security controls",
+        "basic concept of zero trust architecture"
+      ],
+      "raw_text": "Basic concept of secure cloud network design, overview of virtual network security controls, basic concept of zero trust architecture."
+    },
+    {
+      "unit_number": 5,
+      "title": "COMPLIANCE AND GOVERNANCE FOR CLOUD SECURITY",
+      "hours": null,
+      "topics": [
+        "Overview of cloud security compliance frameworks (basic concept of ISO 27001 and SOC 2)",
+        "overview of cloud security governance",
+        "case studies of cloud security architecture"
+      ],
+      "raw_text": "Overview of cloud security compliance frameworks (basic concept of ISO 27001 and SOC 2), overview of cloud security governance, case studies of cloud security architecture."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

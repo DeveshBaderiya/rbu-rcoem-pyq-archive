@@ -1,0 +1,85 @@
+{
+  "course_slug": "mechatronics",
+  "course_code": "26ES03TH0403",
+  "course_name": "Mechatronics",
+  "source_file": "RAI-2024-25_scheme-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Mechatronics",
+      "hours": null,
+      "topics": [
+        "Introduction: Definition of Mechatronics",
+        "Mechatronics in manufacturing",
+        "measurement system",
+        "microprocessor-based controllers",
+        "Products",
+        "and design",
+        "Comparison between Traditional and Mechatronics approach",
+        "Industrial sensor & actuator selection criteria"
+      ],
+      "raw_text": "06 Hrs. Introduction: Definition of Mechatronics, Mechatronics in manufacturing, measurement system, microprocessor-based controllers, Products, and design. Comparison between Traditional and Mechatronics approach, Industrial sensor & actuator selection criteria."
+    },
+    {
+      "unit_number": 2,
+      "title": "Signal Conditioning and Data Acquisition",
+      "hours": null,
+      "topics": [
+        "Transducers & signal characteristics",
+        "Analog and digital signals",
+        "Analog to Digital (A/D) and Digital to Analog (D/A) converters",
+        "Signal conditioning (sensor \u2192 amplifier \u2192 ADC) using op-amps",
+        "filtering",
+        "amplification",
+        "noise reduction techniques",
+        "Introduction to DAQ hardware"
+      ],
+      "raw_text": "07 Hrs. Transducers & signal characteristics, Analog and digital signals, Analog to Digital (A/D) and Digital to Analog (D/A) converters, Signal conditioning (sensor \u2192 amplifier \u2192 ADC) using op-amps, filtering, amplification, noise reduction techniques, Introduction to DAQ hardware."
+    },
+    {
+      "unit_number": 3,
+      "title": "Programmable Logic Controllers (PLC)",
+      "hours": null,
+      "topics": [
+        "07 Hrs. 89 RBU",
+        "Nagpur ( Introduction to embedded systems",
+        "PLC architecture and components",
+        "PLC programming concepts",
+        "I/o Processing",
+        "Ladder logic diagrams: logic gates",
+        "timers",
+        "counters",
+        "PLC-based system control",
+        "sequencing",
+        "Timers and counters",
+        "shift registers",
+        "PLC applications in industrial automation and robotics"
+      ],
+      "raw_text": "07 Hrs. 89 RBU, Nagpur (B. Tech. Robotics &AI) Introduction to embedded systems, PLC architecture and components, PLC programming concepts, I/o Processing, Ladder logic diagrams: logic gates, timers, counters, PLC-based system control, sequencing, Timers and counters, shift registers, PLC applications in industrial automation and robotics."
+    },
+    {
+      "unit_number": 4,
+      "title": "System Modelling and Mechatronic System Design",
+      "hours": null,
+      "topics": [
+        "Introduction to system modeling and simulation",
+        "Mechatronic system design methodology",
+        "Integration of sensors",
+        "actuators",
+        "controllers",
+        "and control logic",
+        "Case studies: Washing machine",
+        "ABS",
+        "pick-and-place robots"
+      ],
+      "raw_text": "07Hrs. Introduction to system modeling and simulation, Mechatronic system design methodology, Integration of sensors, actuators, controllers, and control logic, Case studies: Washing machine, ABS, pick-and-place robots"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

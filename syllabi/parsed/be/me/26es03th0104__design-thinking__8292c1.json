@@ -1,0 +1,115 @@
+{
+  "course_slug": "design-thinking",
+  "course_code": "26ES03TH0104",
+  "course_name": "Design Thinking",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Making a case for creativity, Creative thinking as a",
+      "hours": null,
+      "topics": [
+        "skill",
+        "Valuing diversity in thinking: Thinking preferences",
+        "Creativity styles",
+        "Creativity in problem solving 02Hrs"
+      ],
+      "raw_text": "skill, Valuing diversity in thinking: Thinking preferences, Creativity styles, Creativity in problem solving 02Hrs."
+    },
+    {
+      "unit_number": 2,
+      "title": "Pattern Breaking: Thinking differently , Lateral thinking, Mind",
+      "hours": null,
+      "topics": [
+        "stimulation: games",
+        "brain-twisters and puzzles",
+        "Idea-collection processes",
+        "Brainstorming/Brain-writing",
+        "The SCAMPER methods",
+        "Metaphoric thinking",
+        "Outrageous thinking",
+        "Mapping thoughts",
+        "Other (new approaches) 03 Hrs"
+      ],
+      "raw_text": "stimulation: games, brain-twisters and puzzles, Idea-collection processes, Brainstorming/Brain-writing, The SCAMPER methods, Metaphoric thinking, Outrageous thinking , Mapping thoughts, Other (new approaches) 03 Hrs."
+    },
+    {
+      "unit_number": 3,
+      "title": "Using Math and Science, Systematic logical thinking, Using math",
+      "hours": null,
+      "topics": [
+        "concepts",
+        "Eight-Dimensional (8D) Approach to Ideation: Uniqueness",
+        "Dimensionality",
+        "Directionality",
+        "Consolidation",
+        "Segmentation",
+        "Modification",
+        "Similarity",
+        "Experimentation 3 Hrs"
+      ],
+      "raw_text": "concepts, Eight-Dimensional (8D) Approach to Ideation: Uniqueness, Dimensionality, Directionality, Consolidation, Segmentation, Modification, Similarity, Experimentation 3 Hrs."
+    },
+    {
+      "unit_number": 4,
+      "title": "Systematic Inventive Thinking: Systematic inventive thinking: The",
+      "hours": null,
+      "topics": [
+        "TRIZ methodology",
+        "Decision and Evaluation: Focused thinking framework",
+        "Six thinking hats",
+        "Ethical considerations 02 Hrs"
+      ],
+      "raw_text": "TRIZ methodology, Decision and Evaluation: Focused thinking framework, Six thinking hats , Ethical considerations 02 Hrs."
+    },
+    {
+      "unit_number": 5,
+      "title": "Design for Innovation: Introduction to design for interaction, nine",
+      "hours": null,
+      "topics": [
+        "lessons for innovation",
+        "difference in creativity and innovation",
+        "Building blocks for innovation 02Hrs"
+      ],
+      "raw_text": "lessons for innovation, difference in creativity and innovation, Building blocks for innovation 02Hrs."
+    },
+    {
+      "unit_number": 6,
+      "title": "Intellectual Property: Introduction to intellectual property: Patents",
+      "hours": null,
+      "topics": [
+        "Copyrights \uf0e3",
+        "Trademarks \uf0e2",
+        "Trade Secret",
+        "Unfair Competition. 2 Hrs Teaching and Evaluation Scheme Session: 2026-27 72 of 257 1",
+        "TEXT BOOKS: Creative Problem Solving for Managers - Tony Proctor - Routledge Taylor & Francis Group 2. 101 Activities for Teaching creativity and Problem Solving - By Arthur B Vangundy - Pfeiffer 3",
+        "REFERENCE BOOKS: H",
+        "Fogler and S.E",
+        "LeBlanc, Strategies for Creative Problem Solving, Prentice Hall 4",
+        "Lumsdaine and M",
+        "Lumsdaine, Creative Problem Solving, McGraw Hill, 5",
+        "Goldenberg and D",
+        "Mazursky, Creativity in product innovation",
+        "Cambridge University Press, 2002",
+        "Course Assignments for internal continuous assessment of 50 Marks (NO written Exam) o Brain teasers (aka Puzzle Busters, to be solved individually) o Cartoon captions (small teams) o Book readings and discussions (small teams) o Small teams presentations on innovation: (1) innovative individual",
+        "(2) innovative company",
+        "(3) innovative movie/game",
+        "(4) sustainable innovation",
+        "(5) innovation in business",
+        "(6) innovation in art",
+        "(7) innovation in architecture",
+        "(8) innovative nation",
+        "(9) innovation in science",
+        "and (10) innovation in engineering. o Large groups hands-on projects o Eight-dimensional (8D) ideation method examples o Large teams videos"
+      ],
+      "raw_text": "Copyrights \uf0e3, Trademarks \uf0e2, Trade Secret, Unfair Competition. 2 Hrs Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 72 of 257 1. TEXT BOOKS: Creative Problem Solving for Managers - Tony Proctor - Routledge Taylor & Francis Group 2. 101 Activities for Teaching creativity and Problem Solving - By Arthur B Vangundy - Pfeiffer 3. REFERENCE BOOKS: H. S. Fogler and S.E. LeBlanc, Strategies for Creative Problem Solving, Prentice Hall 4. E. Lumsdaine and M. Lumsdaine, Creative Problem Solving, McGraw Hill, 5. J. Goldenberg and D. Mazursky, Creativity in product innovation. Cambridge University Press, 2002. Course Assignments for internal continuous assessment of 50 Marks (NO written Exam) o Brain teasers (aka Puzzle Busters, to be solved individually) o Cartoon captions (small teams) o Book readings and discussions (small teams) o Small teams presentations on innovation: (1) innovative individual, (2) innovative company, (3) innovative movie/game, (4) sustainable innovation, (5) innovation in business, (6) innovation in art, (7) innovation in architecture, (8) innovative nation, (9) innovation in science, and (10) innovation in engineering. o Large groups hands-on projects o Eight-dimensional (8D) ideation method examples o Large teams videos"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

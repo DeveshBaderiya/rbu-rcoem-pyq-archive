@@ -1,0 +1,25 @@
+{
+  "course_slug": "introduction-to-digital-photography",
+  "course_code": "25HS02PR0105-3",
+  "course_name": "Introduction to Digital Photography",
+  "source_file": "RBU-CSE-SAP-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical 1",
+      "hours": null,
+      "topics": [
+        "Practical 1: Orientation in digital photography: Genres",
+        "camera handling and settings Practical 2: Rules of Composition Practical 3: Rules of Composition: practice sessions Practical 4: Understanding Exposure and Art of Pre-Visualization Practical 5: Rules of Composition and Art of Pre-Visualization: practice sessions Practical 6: Post Processing Photographs and Portfolio creation Practical 7: Post Processing Photographs: practice sessions Practical 8: Portfolio finalization and presentation in selected genre"
+      ],
+      "raw_text": "Practical 1: Orientation in digital photography: Genres, camera handling and settings Practical 2: Rules of Composition Practical 3: Rules of Composition: practice sessions Practical 4: Understanding Exposure and Art of Pre-Visualization Practical 5: Rules of Composition and Art of Pre-Visualization: practice sessions Practical 6: Post Processing Photographs and Portfolio creation Practical 7: Post Processing Photographs: practice sessions Practical 8: Portfolio finalization and presentation in selected genre."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250909,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

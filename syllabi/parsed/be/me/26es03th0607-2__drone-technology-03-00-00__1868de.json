@@ -1,0 +1,80 @@
+{
+  "course_slug": "drone-technology-03-00-00",
+  "course_code": "26ES03TH0607-2",
+  "course_name": "Drone Technology 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO DRONE TECHNOLOGY",
+      "hours": null,
+      "topics": [
+        "0 Definition",
+        "history and classification of UAVs/drones",
+        "overview of drone components",
+        "basic concept of types of drones: fixed wing",
+        "rotary wing and hybrid"
+      ],
+      "raw_text": "0 Definition, history and classification of UAVs/drones, overview of drone components, basic concept of types of drones: fixed wing, rotary wing and hybrid."
+    },
+    {
+      "unit_number": 2,
+      "title": "AERODYNAMICS AND FLIGHT PRINCIPLES",
+      "hours": null,
+      "topics": [
+        "0 Teaching and Evaluation Scheme Session: 2026-27 206 of 257 Basic principles of flight: lift",
+        "drag",
+        "thrust and weight",
+        "overview of aerodynamics of multirotor drones",
+        "basic concept of stability and control surfaces"
+      ],
+      "raw_text": "0 Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 206 of 257 Basic principles of flight: lift, drag, thrust and weight, overview of aerodynamics of multirotor drones, basic concept of stability and control surfaces."
+    },
+    {
+      "unit_number": 3,
+      "title": "PROPULSION AND CONTROL SYSTEMS",
+      "hours": null,
+      "topics": [
+        "0 Overview of drone propulsion systems: motors",
+        "propellers and batteries",
+        "basic concept of flight controllers",
+        "overview of sensors used in drones: IMU",
+        "GPS and barometer"
+      ],
+      "raw_text": "0 Overview of drone propulsion systems: motors, propellers and batteries, basic concept of flight controllers, overview of sensors used in drones: IMU, GPS and barometer."
+    },
+    {
+      "unit_number": 4,
+      "title": "NAVIGATION, COMMUNICATION AND PAYLOAD SYSTEMS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of drone navigation systems",
+        "overview of communication systems and telemetry",
+        "basic concept of payload systems: cameras and sensors",
+        "basic concept of the ground control station"
+      ],
+      "raw_text": "0 Basic concept of drone navigation systems, overview of communication systems and telemetry, basic concept of payload systems: cameras and sensors, basic concept of the ground control station."
+    },
+    {
+      "unit_number": 5,
+      "title": "DRONE APPLICATIONS AND REGULATIONS",
+      "hours": null,
+      "topics": [
+        "0 Overview of applications of drones: agriculture",
+        "surveillance",
+        "delivery and mapping",
+        "basic concept of drone regulations in India (DGCA guidelines)",
+        "safety considerations in drone operations",
+        "emerging trends in drone technology"
+      ],
+      "raw_text": "0 Overview of applications of drones: agriculture, surveillance, delivery and mapping, basic concept of drone regulations in India (DGCA guidelines), safety considerations in drone operations, emerging trends in drone technology."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

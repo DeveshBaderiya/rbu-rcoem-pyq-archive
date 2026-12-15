@@ -1,0 +1,73 @@
+{
+  "course_slug": "financial-reporting-statements-and-analysis",
+  "course_code": "24SM01TH0301",
+  "course_name": "Financial Reporting, Statements and Analysis",
+  "source_file": "8-MBA_-track1_Banking-Financial-Services-and-Insurance-BFSI.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Financial Accounting",
+      "hours": null,
+      "topics": [
+        "Book Keeping",
+        "Financial Accounting: - definition and Scope",
+        "objectives",
+        "advantages & limitation",
+        "Accounting v/s Book Keeping",
+        "Branches of Accounting",
+        "users of accounting information",
+        "Terms used in accounting",
+        "Accounting Principles",
+        "Concepts and Conventions"
+      ],
+      "raw_text": "Book Keeping, Financial Accounting: - definition and Scope, objectives, advantages & limitation. Accounting v/s Book Keeping, Branches of Accounting, users of accounting information, Terms used in accounting, Accounting Principles, Concepts and Conventions."
+    },
+    {
+      "unit_number": 2,
+      "title": "Recording of Transactions",
+      "hours": null,
+      "topics": [
+        "Accounting Process, Journals, Ledger and Preparation of Trial Balance"
+      ],
+      "raw_text": "Accounting Process, Journals, Ledger and Preparation of Trial Balance."
+    },
+    {
+      "unit_number": 3,
+      "title": "Depreciation Accounting",
+      "hours": null,
+      "topics": [
+        "Meaning",
+        "need & importance of depreciation",
+        "methods of charging depreciation (WDV & SLM)"
+      ],
+      "raw_text": "Meaning, need & importance of depreciation, methods of charging depreciation (WDV & SLM)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Preparation of Financial Statements",
+      "hours": null,
+      "topics": [
+        "Introduction and preparation of Financial Statements of Corporate Entities"
+      ],
+      "raw_text": "Introduction and preparation of Financial Statements of Corporate Entities."
+    },
+    {
+      "unit_number": 5,
+      "title": "Financial Statement analysis & Interpretation",
+      "hours": null,
+      "topics": [
+        "Meaning of financial statements (Balance Sheet, Income Statement & Cash flow statement)",
+        "Ratio Analysis - classification of various ratios",
+        "Reading the balance sheet and other financial data to comment on the financial soundness of the firm"
+      ],
+      "raw_text": "Meaning of financial statements (Balance Sheet, Income Statement & Cash flow statement), Ratio Analysis - classification of various ratios, Reading the balance sheet and other financial data to comment on the financial soundness of the firm."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250707,
+  "is_latest": false,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

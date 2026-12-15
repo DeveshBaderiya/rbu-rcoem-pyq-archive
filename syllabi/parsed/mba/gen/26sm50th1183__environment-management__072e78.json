@@ -1,0 +1,70 @@
+{
+  "course_slug": "environment-management",
+  "course_code": "26SM50TH1183",
+  "course_name": "Environment Management",
+  "source_file": "Final_MBA_2026-28_Scheme.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Ecosystem, Biodiversity and its conservation, Types of environmental pollution",
+      "hours": null,
+      "topics": [
+        "Conservation of resources"
+      ],
+      "raw_text": "Conservation of resources."
+    },
+    {
+      "unit_number": 2,
+      "title": "Ways of managing waste; usage of landfills; Electronic waste; effective management of electronic waste",
+      "hours": null,
+      "topics": [
+        "role of extended producer responsibility"
+      ],
+      "raw_text": "role of extended producer responsibility."
+    },
+    {
+      "unit_number": 3,
+      "title": "Environment Impact assessment; Environmental clearance in India; procedure & importance; difference",
+      "hours": null,
+      "topics": [
+        "between environment impact assessment and environmental audit",
+        "National Green Tribunal and its powers",
+        "Issues involved in enforcement of environmental legislation"
+      ],
+      "raw_text": "between environment impact assessment and environmental audit; National Green Tribunal and its powers; Issues involved in enforcement of environmental legislation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Construction of dams & Industrial projects and displacement of people and its issues; Narmada dam case",
+      "hours": null,
+      "topics": [
+        "study",
+        "Environment and human health",
+        "Bhopal Gas Tragedy case study",
+        "Climate change",
+        "global warming"
+      ],
+      "raw_text": "study. Environment and human health, Bhopal Gas Tragedy case study, Climate change, global warming."
+    },
+    {
+      "unit_number": 5,
+      "title": "Right to information: Concept, Procedure, Rights & Cases; Public Interest Litigation: Concept, Procedure",
+      "hours": null,
+      "topics": [
+        "Rights & Cases, Role of NGOs in Environmental Protection",
+        "(Cases),Consumerism and waste products, Public awareness (Plastic beads in Shampoos)",
+        "Natural calamities and diseases. (Cases)",
+        "Sustainable development",
+        "Triple Bottom Line"
+      ],
+      "raw_text": "Rights & Cases, Role of NGOs in Environmental Protection; (Cases),Consumerism and waste products, Public awareness (Plastic beads in Shampoos). Natural calamities and diseases. (Cases). Sustainable development. Triple Bottom Line"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260820,
+  "is_latest": true,
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

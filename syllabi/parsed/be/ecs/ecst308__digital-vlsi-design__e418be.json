@@ -1,0 +1,97 @@
+{
+  "course_slug": "digital-vlsi-design",
+  "course_code": "ECST308",
+  "course_name": "Digital VLSI Design",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of VLSI Design Methodology, Design Flow & hierarchy, Introduction to MOS",
+      "hours": null,
+      "topics": [
+        "Transistors",
+        "Threshold voltage",
+        "body effect",
+        "MOS device design equations",
+        "second order effects",
+        "MOS Models-Level-1",
+        "Level-2",
+        "Level-3"
+      ],
+      "raw_text": "Transistors, Threshold voltage, body effect, MOS device design equations, second order effects, MOS Models-Level-1, Level-2, Level-3."
+    },
+    {
+      "unit_number": 2,
+      "title": "Static Load MOS Inverters, CMOS Inverter: The Static Behavior, Switching threshold, Noise",
+      "hours": null,
+      "topics": [
+        "Margins",
+        "The Dynamic Behavior",
+        "Power",
+        "Energy",
+        "and Energy-Delay",
+        "the Tri State Inverter",
+        "Transmission Gate",
+        "CMOS fabrication process flow",
+        "N-well",
+        "P-well",
+        "Twin-tub process flow",
+        "Silicon on insulator",
+        "Latch-up",
+        "Layout design rules (DRC)"
+      ],
+      "raw_text": "Margins, The Dynamic Behavior, Power, Energy, and Energy-Delay, the Tri State Inverter, Transmission Gate. CMOS fabrication process flow, N-well, P-well, Twin-tub process flow, Silicon on insulator, Latch-up, Layout design rules (DRC)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Circuit Characterization and Performance Estimation: Introduction, Resistance Estimation",
+      "hours": null,
+      "topics": [
+        "Capacitance Estimation",
+        "CMOS gate transistor sizing",
+        "Driving Large capacitive loads",
+        "Scaling of MOS transistors"
+      ],
+      "raw_text": "Capacitance Estimation, CMOS gate transistor sizing, Driving Large capacitive loads, Scaling of MOS transistors."
+    },
+    {
+      "unit_number": 4,
+      "title": "Designing combinational logic gates in CMOS: Complementary CMOS, Ratioed Logic, Pass",
+      "hours": null,
+      "topics": [
+        "Transistor Logic",
+        "Dynamic CMOS Design",
+        "Dynamic Logic: Basic Principles",
+        "Issues in Dynamic Design",
+        "Cascading of Dynamic Gates",
+        "Domino Logic"
+      ],
+      "raw_text": "Transistor Logic, Dynamic CMOS Design, Dynamic Logic: Basic Principles, Issues in Dynamic Design, Cascading of Dynamic Gates, Domino Logic."
+    },
+    {
+      "unit_number": 5,
+      "title": "Sequential logic design: Timing Metrics for Sequential Circuits, Classification of Memory Elements",
+      "hours": null,
+      "topics": [
+        "Static Latches and Registers, Dynamic Latches and Registers"
+      ],
+      "raw_text": "Static Latches and Registers, Dynamic Latches and Registers"
+    },
+    {
+      "unit_number": 6,
+      "title": "Clocking Strategies, CMOS Sub-system design: SRAM, DRAM",
+      "hours": null,
+      "topics": [
+        "Clocking Strategies, CMOS Sub-system design: SRAM, DRAM"
+      ],
+      "raw_text": ""
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

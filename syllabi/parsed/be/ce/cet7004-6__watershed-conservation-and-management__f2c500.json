@@ -1,0 +1,105 @@
+{
+  "course_slug": "watershed-conservation-and-management",
+  "course_code": "CET7004-6",
+  "course_name": "Watershed Conservation and Management",
+  "source_file": "RCOEM-B.Tech-NEP-4-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Watershed",
+      "hours": 6,
+      "topics": [
+        "Definition and concept of watershed",
+        "Watershed characteristics: size, shape, slope, drainage density",
+        "Hydrological cycle in watershed context",
+        "Types of watersheds (micro, mini, macro)",
+        "Watershed problems: soil erosion, flooding, drought"
+      ],
+      "raw_text": "\u25cf Definition and concept of watershed \u25cf Watershed characteristics: size, shape, slope, drainage density \u25cf Hydrological cycle in watershed context \u25cf Types of watersheds (micro, mini, macro) \u25cf Watershed problems: soil erosion, flooding, drought"
+    },
+    {
+      "unit_number": 2,
+      "title": "Hydrological Processes in Watershed",
+      "hours": 8,
+      "topics": [
+        "Rainfall-runoff relationship",
+        "Infiltration and evapotranspiration",
+        "Surface runoff estimation methods",
+        "Hydrograph analysis",
+        "Groundwater recharge mechanisms"
+      ],
+      "raw_text": "\u25cf Rainfall-runoff relationship \u25cf Infiltration and evapotranspiration \u25cf Surface runoff estimation methods \u25cf Hydrograph analysis \u25cf Groundwater recharge mechanisms"
+    },
+    {
+      "unit_number": 3,
+      "title": "Soil Erosion and Sediment Transport",
+      "hours": 8,
+      "topics": [
+        "Causes and types of soil erosion",
+        "Erosion prediction models (USLE concept)",
+        "Sediment yield estimation",
+        "Impact of erosion on reservoirs and rivers",
+        "Erosion control measures"
+      ],
+      "raw_text": "\u25cf Causes and types of soil erosion \u25cf Erosion prediction models (USLE concept) \u25cf Sediment yield estimation \u25cf Impact of erosion on reservoirs and rivers \u25cf Erosion control measures"
+    },
+    {
+      "unit_number": 4,
+      "title": "Watershed Management Practices",
+      "hours": 10,
+      "topics": [
+        "Principles of watershed management",
+        "Structural measures: \u25cb Check dams \u25cb Contour bunding \u25cb Terracing \u25cb Gully control structures",
+        "Non-structural measures: \u25cb Afforestation \u25cb Crop management \u25cb Land use planning",
+        "Rainwater harvesting techniques"
+      ],
+      "raw_text": "\u25cf Principles of watershed management \u25cf Structural measures: \u25cb Check dams \u25cb Contour bunding \u25cb Terracing \u25cb Gully control structures \u25cf Non-structural measures: \u25cb Afforestation \u25cb Crop management \u25cb Land use planning \u25cf Rainwater harvesting techniques"
+    },
+    {
+      "unit_number": 5,
+      "title": "Watershed Planning and Modelling",
+      "hours": 8,
+      "topics": [
+        "Watershed planning approach",
+        "Prioritization of watersheds",
+        "Hydrological modelling basics",
+        "Introduction to decision support systems",
+        "Climate change impact on watershed"
+      ],
+      "raw_text": "\u25cf Watershed planning approach \u25cf Prioritization of watersheds \u25cf Hydrological modelling basics \u25cf Introduction to decision support systems \u25cf Climate change impact on watershed"
+    },
+    {
+      "unit_number": 6,
+      "title": "GIS & Remote Sensing Applications",
+      "hours": 6,
+      "topics": [
+        "Basics of GIS in watershed management",
+        "Remote sensing data interpretation",
+        "Digital Elevation Models (DEM)",
+        "Watershed delineation using GIS tools",
+        "Case studies using GIS"
+      ],
+      "raw_text": "\u25cf Basics of GIS in watershed management \u25cf Remote sensing data interpretation \u25cf Digital Elevation Models (DEM) \u25cf Watershed delineation using GIS tools \u25cf Case studies using GIS"
+    },
+    {
+      "unit_number": 7,
+      "title": "Socio-Economic and Environmental Aspects",
+      "hours": 6,
+      "topics": [
+        "Community participation in watershed development",
+        "Integrated watershed management",
+        "Environmental impact assessment",
+        "Government schemes (e.g., watershed development programs in India)",
+        "Sustainability and policy framework"
+      ],
+      "raw_text": "\u25cf Community participation in watershed development \u25cf Integrated watershed management \u25cf Environmental impact assessment \u25cf Government schemes (e.g., watershed development programs in India) \u25cf Sustainability and policy framework"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

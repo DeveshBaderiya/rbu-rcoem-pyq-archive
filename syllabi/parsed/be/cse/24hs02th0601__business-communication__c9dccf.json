@@ -1,0 +1,74 @@
+{
+  "course_slug": "business-communication",
+  "course_code": "24HS02TH0601",
+  "course_name": "Business Communication",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Business Communication",
+      "hours": null,
+      "topics": [
+        "4 hours Introduction to Communication: Nature and Purpose Communication Models: SBAR Framework (Situation, Background, Assessment, Recommendation)",
+        "Schramm\u2019s Interactive Model",
+        "Transactional Model (case-based)"
+      ],
+      "raw_text": "4 hours Introduction to Communication: Nature and Purpose Communication Models: SBAR Framework (Situation, Background, Assessment, Recommendation), Schramm\u2019s Interactive Model, Transactional Model (case-based)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Business Correspondence",
+      "hours": null,
+      "topics": [
+        "4 hours Communication Planning and AI Integration: Planning Business Messages",
+        "Language and sensitivity to various audiences",
+        "Chat communication etiquette",
+        "Human-AI collaboration",
+        "Ethical use of AI Routine Correspondence and prompt engineering: Internal Communication emails",
+        "Client emails",
+        "Escalation emails",
+        "Follow-up emails",
+        "Status update emails",
+        "Action confirmation emails",
+        "Use of AI Prompts for email drafting"
+      ],
+      "raw_text": "4 hours Communication Planning and AI Integration: Planning Business Messages, Language and sensitivity to various audiences, Chat communication etiquette, Human-AI collaboration, Ethical use of AI Routine Correspondence and prompt engineering: Internal Communication emails, Client emails, Escalation emails, Follow-up emails, Status update emails, Action confirmation emails, Use of AI Prompts for email drafting"
+    },
+    {
+      "unit_number": 3,
+      "title": "Business Reports",
+      "hours": null,
+      "topics": [
+        "4 hours Fundamentals of Business Reports: purpose",
+        "structure",
+        "and standard formats Types of Reports and Professional Documents: feasibility",
+        "progress",
+        "and project reports",
+        "agenda, notices, minutes of meetings, and organizational announcements",
+        "writing a business case AI-Assisted Report Writing: Use of AI prompts for planning",
+        "drafting",
+        "and structuring reports"
+      ],
+      "raw_text": "4 hours Fundamentals of Business Reports: purpose, structure, and standard formats Types of Reports and Professional Documents: feasibility, progress, and project reports; agenda, notices, minutes of meetings, and organizational announcements; writing a business case AI-Assisted Report Writing: Use of AI prompts for planning, drafting, and structuring reports"
+    },
+    {
+      "unit_number": 4,
+      "title": "Employment and Workplace Tools",
+      "hours": null,
+      "topics": [
+        "3 hours Employment Communication: job descriptions",
+        "effective use of job portals (LinkedIn, Indeed, etc.)",
+        "and AI in hiring Workplace Etiquette and Ethics: professional and communication etiquette",
+        "ethical practices in organizational context Workplace and AI Tools: use of collaboration tools (Slack, Teams, Signal App) and AI tools (Grammarly, Claude) for professional communication Books"
+      ],
+      "raw_text": "3 hours Employment Communication: job descriptions, effective use of job portals (LinkedIn, Indeed, etc.), and AI in hiring Workplace Etiquette and Ethics: professional and communication etiquette, ethical practices in organizational context Workplace and AI Tools: use of collaboration tools (Slack, Teams, Signal App) and AI tools (Grammarly, Claude) for professional communication Books"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

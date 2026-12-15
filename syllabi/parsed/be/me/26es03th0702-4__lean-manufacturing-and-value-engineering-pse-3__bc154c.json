@@ -1,0 +1,118 @@
+{
+  "course_slug": "lean-manufacturing-and-value-engineering-pse-3",
+  "course_code": "26ES03TH0702-4",
+  "course_name": "Lean Manufacturing and Value Engineering PSE 3",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Lean Manufacturing Fundamentals and Smart Production Systems",
+      "hours": null,
+      "topics": [
+        "Lean philosophy and evolution",
+        "Toyota Production System principles",
+        "lean vs traditional manufacturing",
+        "identification of waste (Muda, Mura, Muri)",
+        "value-added and non-value-added activities",
+        "takt time",
+        "cycle time",
+        "lead time analysis",
+        "pull vs push systems",
+        "continuous flow manufacturing",
+        "introduction to Industry 4.0",
+        "cyber-physical production systems",
+        "smart factories",
+        "digital manufacturing concepts",
+        "role of automation and robotics in lean environments"
+      ],
+      "raw_text": "07 Hrs. Lean philosophy and evolution, Toyota Production System principles, lean vs traditional manufacturing, identification of waste (Muda, Mura, Muri), value-added and non-value-added activities, takt time, cycle time, lead time analysis, pull vs push systems, continuous flow manufacturing, introduction to Industry 4.0, cyber-physical production systems, smart factories, digital manufacturing concepts, role of automation and robotics in lean environments."
+    },
+    {
+      "unit_number": 2,
+      "title": "Lean Tools, Techniques and Process Optimization",
+      "hours": null,
+      "topics": [
+        "08 Hrs. 5S methodology and workplace organization",
+        "Kaizen and continuous improvement strategies",
+        "Just- In-Time (JIT) production",
+        "Kanban systems",
+        "visual management systems",
+        "standardized work procedures",
+        "line balancing techniques",
+        "cellular manufacturing",
+        "group technology",
+        "bottleneck identification",
+        "value stream mapping (current and future state)",
+        "process flow analysis in automated systems",
+        "integration with flexible manufacturing systems (FMS) and robotic cells"
+      ],
+      "raw_text": "08 Hrs. 5S methodology and workplace organization, Kaizen and continuous improvement strategies, Just- In-Time (JIT) production, Kanban systems, visual management systems, standardized work procedures, line balancing techniques, cellular manufacturing, group technology, bottleneck identification, value stream mapping (current and future state), process flow analysis in automated systems, integration with flexible manufacturing systems (FMS) and robotic cells."
+    },
+    {
+      "unit_number": 3,
+      "title": "Advanced Lean Systems and Automation Integration",
+      "hours": null,
+      "topics": [
+        "Total Productive Maintenance (TPM)",
+        "Overall Equipment Effectiveness (OEE)",
+        "breakdown analysis and maintenance strategies",
+        "SMED (Single Minute Exchange of Dies)",
+        "setup time reduction",
+        "poka- yoke and error-proofing systems",
+        "reliability engineering in automated production",
+        "sensor-based monitoring",
+        "IoT-enabled predictive maintenance",
+        "real-time data acquisition",
+        "AI-based process optimization",
+        "lean implementation in CNC and robotic systems"
+      ],
+      "raw_text": "08 Hrs. Total Productive Maintenance (TPM), Overall Equipment Effectiveness (OEE), breakdown analysis and maintenance strategies, SMED (Single Minute Exchange of Dies), setup time reduction, poka- yoke and error-proofing systems, reliability engineering in automated production, sensor-based monitoring, IoT-enabled predictive maintenance, real-time data acquisition, , AI-based process optimization, lean implementation in CNC and robotic systems."
+    },
+    {
+      "unit_number": 4,
+      "title": "Value Engineering",
+      "hours": null,
+      "topics": [
+        "Concept of value",
+        "cost-worth analysis",
+        "function definition and classification",
+        "FAST (Function Analysis System Technique)",
+        "value engineering job plan phases",
+        "creativity and idea generation techniques",
+        "evaluation and selection methods",
+        "product cost reduction strategies",
+        "design for manufacturability (DFM)",
+        "design for assembly (DFA)",
+        "application in automated product design"
+      ],
+      "raw_text": "07 Hrs. Concept of value, cost-worth analysis, function definition and classification, FAST (Function Analysis System Technique), value engineering job plan phases, creativity and idea generation techniques, evaluation and selection methods, product cost reduction strategies, design for manufacturability (DFM), design for assembly (DFA), application in automated product design."
+    },
+    {
+      "unit_number": 5,
+      "title": "Lean\u2013Value Engineering Integration",
+      "hours": null,
+      "topics": [
+        "Integration of lean and value engineering",
+        "value stream cost analysis",
+        "elimination of non-value functions",
+        "lean product development",
+        "concurrent engineering",
+        "cost reduction in automated production systems",
+        "lean supply chain and inventory reduction",
+        "sustainability and green manufacturing",
+        "application in automotive and electronics industries",
+        "role of AI and data analytics in lean systems",
+        "challenges in implementation",
+        "lean culture and continuous improvement practices"
+      ],
+      "raw_text": "07 Hrs. Integration of lean and value engineering, value stream cost analysis, elimination of non-value functions, lean product development, concurrent engineering, cost reduction in automated production systems, lean supply chain and inventory reduction, sustainability and green manufacturing, application in automotive and electronics industries, role of AI and data analytics in lean systems, challenges in implementation, lean culture and continuous improvement practices."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

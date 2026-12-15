@@ -1,0 +1,81 @@
+{
+  "course_slug": "sports-yoga-recreation",
+  "course_code": "PET-PEP1001",
+  "course_name": "SPORTS- YOGA-RECREATION",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Theory: Introduction",
+      "hours": null,
+      "topics": [
+        "Meaning",
+        "Definition and Importance of Health & Wellness Dimensions of Health and Wellness Factors influencing Health and Wellness Physical Fitness",
+        "Nutrition",
+        "Habits",
+        "Age",
+        "Gender",
+        "Lifestyle",
+        "Body Types Health & Wellness through Physical Activities",
+        "Sports",
+        "Games",
+        "Yoga and Recreation activities Causes of Stress & Stress relief through Exercise and Yoga Safety in Sports"
+      ],
+      "raw_text": "Meaning, Definition and Importance of Health & Wellness Dimensions of Health and Wellness Factors influencing Health and Wellness Physical Fitness, Nutrition, Habits, Age, Gender, Lifestyle, Body Types Health & Wellness through Physical Activities, Sports, Games, Yoga and Recreation activities Causes of Stress & Stress relief through Exercise and Yoga Safety in Sports"
+    },
+    {
+      "unit_number": 2,
+      "title": "Practical- Exercises for Health and Wellness",
+      "hours": null,
+      "topics": [
+        "Warm-Up and Cool Down - General & Specific Exercises",
+        "Physical Fitness Activities Stretching Exercises",
+        "General & Specific Exercises for Strength",
+        "Speed",
+        "Agility",
+        "Flexibility",
+        "coordinative abilities",
+        "Cardiovascular Exercises",
+        "Assessment of BMI",
+        "Relaxation techniques",
+        "Physical Efficiency Tests"
+      ],
+      "raw_text": "Warm-Up and Cool Down - General & Specific Exercises, Physical Fitness Activities Stretching Exercises, General & Specific Exercises for Strength, Speed, Agility, Flexibility, coordinative abilities, Cardiovascular Exercises, Assessment of BMI, Relaxation techniques, Physical Efficiency Tests"
+    },
+    {
+      "unit_number": 3,
+      "title": "Yoga",
+      "hours": null,
+      "topics": [
+        "Shukshma Vyayam",
+        "Suryanamaskar",
+        "Basic Set of Yogasanas \u2013 Sitting",
+        "standing",
+        "supine and prone position",
+        "Basic Set of Pranayama & Meditation References: 1",
+        "Russell, R.P. (1994)",
+        "Health and Fitness Through Physical Education",
+        "USA: Human Kinetics. 2",
+        "Uppal, A.K. (1992)",
+        "Physical Fitness",
+        "New Delhi: Friends Publication. 3",
+        "AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 4",
+        "Kumar, Ajith. (1984) Yoga Pravesha",
+        "Bengaluru: Rashtrothanna Prakashana. 5",
+        "Devinder K",
+        "Kansal",
+        "A Textbook of Test Evaluation",
+        "Accreditation",
+        "Measurements and Standards (TEAMS \u2018Science) Syllabus for"
+      ],
+      "raw_text": "Shukshma Vyayam, Suryanamaskar, Basic Set of Yogasanas \u2013 Sitting, standing, supine and prone position, Basic Set of Pranayama & Meditation References: 1. Russell, R.P. (1994). Health and Fitness Through Physical Education. USA: Human Kinetics. 2. Uppal, A.K. (1992). Physical Fitness. New Delhi: Friends Publication. 3. AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 4. Kumar, Ajith. (1984) Yoga Pravesha. Bengaluru: Rashtrothanna Prakashana. 5. Dr. Devinder K. Kansal, A Textbook of Test Evaluation, Accreditation, Measurements and Standards (TEAMS \u2018Science) Syllabus for B.Tech III Semester Department of Biomedical Engineering"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

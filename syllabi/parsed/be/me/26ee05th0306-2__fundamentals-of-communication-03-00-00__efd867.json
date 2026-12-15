@@ -1,0 +1,78 @@
+{
+  "course_slug": "fundamentals-of-communication-03-00-00",
+  "course_code": "26EE05TH0306-2",
+  "course_name": "Fundamentals of Communication 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO COMMUNICATION SYSTEMS",
+      "hours": null,
+      "topics": [
+        "0 Elements of a communication system",
+        "classification of signals",
+        "need for modulation",
+        "basic concept of baseband and passband transmission"
+      ],
+      "raw_text": "0 Elements of a communication system, classification of signals, need for modulation, basic concept of baseband and passband transmission."
+    },
+    {
+      "unit_number": 2,
+      "title": "MODULATION TECHNIQUES",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of analog modulation: AM",
+        "FM and PM",
+        "overview of digital modulation: ASK",
+        "FSK",
+        "PSK and QAM",
+        "comparison of modulation techniques"
+      ],
+      "raw_text": "0 Basic concept of analog modulation: AM, FM and PM, overview of digital modulation: ASK, FSK, PSK and QAM, comparison of modulation techniques."
+    },
+    {
+      "unit_number": 3,
+      "title": "MULTIPLEXING AND MULTIPLE ACCESS TECHNIQUES",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of multiplexing techniques: FDM and TDM",
+        "overview of multiple access techniques: FDMA",
+        "TDMA and CDMA",
+        "basic concept of OFDM"
+      ],
+      "raw_text": "0 Basic concept of multiplexing techniques: FDM and TDM, overview of multiple access techniques: FDMA, TDMA and CDMA, basic concept of OFDM."
+    },
+    {
+      "unit_number": 4,
+      "title": "TRANSMISSION MEDIA AND CHANNEL CHARACTERISTICS",
+      "hours": null,
+      "topics": [
+        "0 Overview of wired media: twisted pair",
+        "coaxial cable and optical fiber",
+        "basic concept of wireless channel characteristics: path loss",
+        "fading and multipath",
+        "basic concept of channel capacity"
+      ],
+      "raw_text": "0 Overview of wired media: twisted pair, coaxial cable and optical fiber, basic concept of wireless channel characteristics: path loss, fading and multipath, basic concept of channel capacity."
+    },
+    {
+      "unit_number": 5,
+      "title": "NOISE AND PERFORMANCE ANALYSIS",
+      "hours": null,
+      "topics": [
+        "0 Sources and types of noise in communication systems",
+        "basic concept of signal-to-noise ratio",
+        "basic concept of bit error rate",
+        "performance evaluation of communication systems"
+      ],
+      "raw_text": "0 Sources and types of noise in communication systems, basic concept of signal-to-noise ratio, basic concept of bit error rate, performance evaluation of communication systems."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,112 @@
+{
+  "course_slug": "machine-learning",
+  "course_code": "24ES03TH0402",
+  "course_name": "Machine Learning",
+  "source_file": "RAI-2024-25_scheme-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of Machine Learning and Data Preprocessing",
+      "hours": null,
+      "topics": [
+        "Introduction to machine learning & sklearn libraries",
+        "types of machine learning (supervised, unsupervised, reinforcement)",
+        "machine learning workflow",
+        "data collection and cleaning",
+        "handling missing values",
+        "outlier detection",
+        "encoding categorical variables",
+        "feature scaling (normalization, standardization)",
+        "train-test split",
+        "K-fold cross-validation"
+      ],
+      "raw_text": "09 Hrs. Introduction to machine learning & sklearn libraries, types of machine learning (supervised, unsupervised, reinforcement), machine learning workflow, data collection and cleaning, handling missing values, outlier detection, encoding categorical variables, feature scaling (normalization, standardization), train-test split, K-fold cross-validation"
+    },
+    {
+      "unit_number": 2,
+      "title": "Supervised Learning \u2013 Regression and Classification Techniques",
+      "hours": null,
+      "topics": [
+        "Simple linear regression",
+        "multiple linear regression",
+        "polynomial regression",
+        "assumptions of regression",
+        "overfitting and underfitting",
+        "ridge regression (L2)",
+        "lasso regression (L1)",
+        "elastic net",
+        "evaluation metrics (MAE, MSE, RMSE, R\u00b2 score)",
+        "logistic regression",
+        "k-nearest neighbors (k-NN)",
+        "decision trees (Gini index, entropy)",
+        "random forest classifier",
+        "support vector machines (SVM) with kernel trick",
+        "confusion matrix",
+        "accuracy",
+        "precision",
+        "recall",
+        "F1- 86 RBU",
+        "Nagpur ( score"
+      ],
+      "raw_text": "09 Hrs. Simple linear regression, multiple linear regression, polynomial regression, assumptions of regression, overfitting and underfitting, ridge regression (L2), lasso regression (L1), elastic net, evaluation metrics (MAE, MSE, RMSE, R\u00b2 score), logistic regression, k-nearest neighbors (k-NN), decision trees (Gini index, entropy), random forest classifier, support vector machines (SVM) with kernel trick, confusion matrix, accuracy, precision, recall, F1- 86 RBU, Nagpur (B. Tech. Robotics &AI) score,"
+    },
+    {
+      "unit_number": 3,
+      "title": "Unsupervised Learning and Dimensionality Reduction",
+      "hours": null,
+      "topics": [
+        "9 Hrs. k-means clustering",
+        "elbow method",
+        "silhouette score,hierarchical clustering",
+        "dendrograms",
+        "DBSCAN algorithm",
+        "principal component analysis (PCA)",
+        "comparison of clustering techniques",
+        "customer segmentation",
+        "anomaly detection"
+      ],
+      "raw_text": "9 Hrs. k-means clustering, elbow method, silhouette score,hierarchical clustering, dendrograms, DBSCAN algorithm, principal component analysis (PCA), comparison of clustering techniques, customer segmentation, anomaly detection"
+    },
+    {
+      "unit_number": 4,
+      "title": "Ensemble Learning, Model Selection, and Optimization",
+      "hours": null,
+      "topics": [
+        "Ensemble learning concepts",
+        "bagging",
+        "boosting",
+        "stacking",
+        "random forest (bagging)",
+        "AdaBoost",
+        "gradient boosting (GBM, XGBoost)",
+        "bias-variance trade-off",
+        "model selection",
+        "hyperparameter tuning with grid search and random search",
+        "K-fold and stratified cross- validation"
+      ],
+      "raw_text": "9 Hrs. Ensemble learning concepts, bagging, boosting, stacking, random forest (bagging), AdaBoost, gradient boosting (GBM, XGBoost), bias-variance trade-off, model selection, hyperparameter tuning with grid search and random search, K-fold and stratified cross- validation"
+    },
+    {
+      "unit_number": 5,
+      "title": "Neural Networks and Applications of Machine Learning",
+      "hours": null,
+      "topics": [
+        "Introduction to neural networks",
+        "perceptron model",
+        "activation functions (sigmoid, tanh, ReLU)",
+        "multilayer perceptron (MLP)",
+        "forward and backward propagation (conceptual)",
+        "gradient descent optimization",
+        "introduction to TensorFlow and Keras"
+      ],
+      "raw_text": "9 Hrs. Introduction to neural networks, perceptron model, activation functions (sigmoid, tanh, ReLU), multilayer perceptron (MLP), forward and backward propagation (conceptual), gradient descent optimization, introduction to TensorFlow and Keras."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

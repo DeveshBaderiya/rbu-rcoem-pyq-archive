@@ -355,3 +355,24 @@ def test_gold_benchmark_boilerplate_lift_conflicts_and_short_clusters():
     res_tfidf = analyze_course_questions([st_q1, st_q2], None, FakeStBackend(), repeat_threshold=0.80)
     assert len(res_tfidf["repeated_clusters"]) == 1  # explicit 0.80 merges 0.82
 
+    # 6. Residual OCR instruction & bare-stem regressions stay filtered
+    for noise in (
+        "Ulustrate your answers with neat sketches wherever necessary.",
+        "Mllustrate your answers with the help of neat sketches.",
+        "Due credit will be awarded for neatness and adequate dimensions.",
+        "Due credits shall be given to neatness and labeling.",
+        "Weightage will be given to explanation with neat diagram, wherever necessary.",
+        "Each question has the marks that are indicated against them.",
+        "Use of heat transfer data book is permitted.",
+        "Give suitable illustrations and examples wherever necessary.",
+        "Support your answers with examples and cases.",
+        "Write a short note on (any two) :—",
+        "Answer the following questions in short :––",
+        "Solve any two : -z -z",
+        "Explain with a diagram if required.",
+        "Use of programmable calculator is not permitted.",
+        "All question compulsory",
+        "All of the mentioned",
+    ):
+        assert is_boilerplate_question(noise) is True, noise
+

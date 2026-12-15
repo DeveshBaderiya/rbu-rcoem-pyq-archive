@@ -1,0 +1,84 @@
+{
+  "course_slug": "cognitive-systems-pe-iii",
+  "course_code": "24CS03TH0604-4",
+  "course_name": "Cognitive Systems (PE-III)",
+  "source_file": "RBU-CSE-AIML-2024-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cognitive Science: Cognitive Computing, Cognitive Psychology, The",
+      "hours": null,
+      "topics": [
+        "Architecture of the Mind",
+        "The Nature of Cognitive Psychology",
+        "Cognitive architecture",
+        "Cognitive processes"
+      ],
+      "raw_text": "Architecture of the Mind, The Nature of Cognitive Psychology, Cognitive architecture, Cognitive processes"
+    },
+    {
+      "unit_number": 2,
+      "title": "Cognitive Computing with AI: , The Cognitive Modeling Paradigms, Declarative /",
+      "hours": null,
+      "topics": [
+        "Logic based Computational cognitive modeling, connectionist models \u2013Bayesian models",
+        "Introduction to Knowledge-Based AI \u2013 Human Cognition on AI \u2013 Cognitive Architectures"
+      ],
+      "raw_text": "Logic based Computational cognitive modeling, connectionist models \u2013Bayesian models. Introduction to Knowledge-Based AI \u2013 Human Cognition on AI \u2013 Cognitive Architectures"
+    },
+    {
+      "unit_number": 3,
+      "title": "Cognitive Computing with Inference and Decision Support Systems: Intelligent",
+      "hours": null,
+      "topics": [
+        "Decision making",
+        "Fuzzy Cognitive Maps",
+        "learning algorithms: Nonlinear Hebbian Learning",
+        "Data driven NHL",
+        "Hybrid learning",
+        "Fuzzy Grey cognitive maps",
+        "Dynamic Random fuzzy cognitive Maps"
+      ],
+      "raw_text": "Decision making, Fuzzy Cognitive Maps, learning algorithms: Nonlinear Hebbian Learning, Data driven NHL, Hybrid learning, Fuzzy Grey cognitive maps, Dynamic Random fuzzy cognitive Maps"
+    },
+    {
+      "unit_number": 4,
+      "title": "Cognitive Computing with Machine Learning: Machine Learning Techniques for",
+      "hours": null,
+      "topics": [
+        "cognitive decision making",
+        "Hypothesis Generation and Scoring",
+        "Natural Language Processing",
+        "Representing Knowledge",
+        "Taxonomies and Ontologies",
+        "N-Gram models",
+        "Application"
+      ],
+      "raw_text": "cognitive decision making, Hypothesis Generation and Scoring, Natural Language Processing, Representing Knowledge, Taxonomies and Ontologies, N-Gram models, Application"
+    },
+    {
+      "unit_number": 5,
+      "title": "Case Studies: Cognitive Systems in health care, Cognitive Assistant for visually",
+      "hours": null,
+      "topics": [
+        "impaired",
+        "AI for cancer detection",
+        "Predictive Analytics",
+        "Text Analytics",
+        "Image Analytics",
+        "Speech Analytics",
+        "IBM Watson",
+        "Introduction to IBM\u2019s Power AI Platform",
+        "Introduction to Google\u2019s TensorFlow Development Environment"
+      ],
+      "raw_text": "impaired, AI for cancer detection, Predictive Analytics, Text Analytics, Image Analytics, Speech Analytics, IBM Watson, Introduction to IBM\u2019s Power AI Platform, Introduction to Google\u2019s TensorFlow Development Environment"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260507,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

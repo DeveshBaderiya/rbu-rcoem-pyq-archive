@@ -1,0 +1,73 @@
+{
+  "course_slug": "big-data-analytics-pe-iv",
+  "course_code": "CAT7004-1",
+  "course_name": "Big Data Analytics (PE-IV)",
+  "source_file": "RBU-CSE-AIML-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Hadoop and System optimization for big data processing: Hadoop Eco System",
+      "hours": null,
+      "topics": [
+        "Introduction to Hive",
+        "Pig",
+        "Big data storage- Hadoop Distributed File System",
+        "HBase Architecture",
+        "Improvements of map-reduce framework optimization for task scheduling and load balancing of map-reduce",
+        "job scheduling of Hadoop and its improvement",
+        "performance optimization of HDFS"
+      ],
+      "raw_text": "Introduction to Hive, Pig, Big data storage- Hadoop Distributed File System, HBase Architecture, Improvements of map-reduce framework optimization for task scheduling and load balancing of map-reduce, job scheduling of Hadoop and its improvement, performance optimization of HDFS."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to NoSQL databases, Cassandra: Architecture, Data Replication in",
+      "hours": null,
+      "topics": [
+        "Cassandra",
+        "Data model: cluster",
+        "keyspace",
+        "column family",
+        "Cassandra Keyspace Operations: Create",
+        "Alter",
+        "drop",
+        "Table Operations: create",
+        "truncate",
+        "index",
+        "CURD Operations",
+        "Cassandra CQL: data types",
+        "collections",
+        "Unit \u2013 IV: Hadoop Vs Spark",
+        "Big data computing framework: Spark \u2013 Introduction",
+        "Architecture",
+        "Spark\u2019s Language APIs",
+        "Spark concepts like Data Frames",
+        "Transformations",
+        "RDD",
+        "etc",
+        "Spark toolset, Spark SQL, Spark streaming, programming in Spark"
+      ],
+      "raw_text": "Cassandra, Data model: cluster, keyspace, column family, Cassandra Keyspace Operations: Create, Alter, drop, Table Operations: create, alter, drop, truncate, index, CURD Operations, Cassandra CQL: data types, collections. Unit \u2013 IV: Hadoop Vs Spark, Big data computing framework: Spark \u2013 Introduction, Architecture, Spark\u2019s Language APIs, Spark concepts like Data Frames, Transformations, RDD, etc.; Spark toolset, Spark SQL, Spark streaming, programming in Spark."
+    },
+    {
+      "unit_number": 5,
+      "title": "Machine Learning with Big Data and Link Analytics: Machine Learning with MLlib",
+      "hours": null,
+      "topics": [
+        "classification and clustering with Big Data tool like Spark or Hadoop",
+        "Link Analysis - Rank",
+        "Modified rank",
+        "Search Engine Optimization using rank",
+        "Analyzing a Web Graph"
+      ],
+      "raw_text": "classification and clustering with Big Data tool like Spark or Hadoop, Link Analysis - Rank, Modified rank, Search Engine Optimization using rank; Analyzing a Web Graph."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260729,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

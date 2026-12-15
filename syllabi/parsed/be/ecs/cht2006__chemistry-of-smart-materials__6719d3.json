@@ -1,0 +1,75 @@
+{
+  "course_slug": "chemistry-of-smart-materials",
+  "course_code": "CHT2006",
+  "course_name": "Chemistry of Smart Materials",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Smart Sensors and Materials",
+      "hours": null,
+      "topics": [
+        "RFID and IONT materials: Synthesis",
+        "properties and applications in logistic information",
+        "intelligent packaging systems (Graphene oxide",
+        "carbon nanotubes (CNTs) and polyaniline",
+        "Sensors: Introduction",
+        "types of sensors (Piezoelectric and electrochemical)",
+        "nanomaterials for sensing applications (Strain sensors, gas sensor, biomolecules and volatile organic compounds)"
+      ],
+      "raw_text": "RFID and IONT materials: Synthesis, properties and applications in logistic information, intelligent packaging systems (Graphene oxide, carbon nanotubes (CNTs) and polyaniline). Sensors: Introduction, types of sensors (Piezoelectric and electrochemical), nanomaterials for sensing applications (Strain sensors, gas sensor, biomolecules and volatile organic compounds)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Nanomaterials",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "classification",
+        "size dependent properties",
+        "surface area",
+        "optical and catalytic properties",
+        "Synthesis methods of nanomaterials - Top down and bottom-up approach",
+        "Carbon nanomaterials: Types, properties and applications of CNT and graphene",
+        "Applications of nanomaterials"
+      ],
+      "raw_text": "Introduction, classification, size dependent properties, surface area, optical and catalytic properties, Synthesis methods of nanomaterials - Top down and bottom-up approach. Carbon nanomaterials: Types, properties and applications of CNT and graphene. Applications of nanomaterials."
+    },
+    {
+      "unit_number": 3,
+      "title": "Characterization Techniques and Computational Tools",
+      "hours": null,
+      "topics": [
+        "Fundamentals of spectroscopy",
+        "Electronic Spectroscopy",
+        "Nuclear Magnetic Resonance Spectroscopy",
+        "Basics of Nuclear magnetic resonance quantum computer",
+        "Synthesis of drugs, basic softwares for bio-chemical assessment of drugs"
+      ],
+      "raw_text": "Fundamentals of spectroscopy, Electronic Spectroscopy, Nuclear Magnetic Resonance Spectroscopy. Basics of Nuclear magnetic resonance quantum computer. Synthesis of drugs, basic softwares for bio-chemical assessment of drugs."
+    },
+    {
+      "unit_number": 4,
+      "title": "Green Computing and Chemistry",
+      "hours": null,
+      "topics": [
+        "E-wastes - Types",
+        "environmental and health risks",
+        "segregation and recycling (Hydrometallurgical, pyrometallurgical and direct recycling)",
+        "Extraction of precious metals from e-wastes",
+        "Twelve principles of Green Chemistry",
+        "Green Computing",
+        "Role of Green Computing in Environment and Research",
+        "Green devices and Green data Servers"
+      ],
+      "raw_text": "E-wastes - Types, environmental and health risks, segregation and recycling (Hydrometallurgical, pyrometallurgical and direct recycling), Extraction of precious metals from e-wastes, Twelve principles of Green Chemistry. Green Computing, Role of Green Computing in Environment and Research, Green devices and Green data Servers."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

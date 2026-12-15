@@ -1,0 +1,130 @@
+{
+  "course_slug": "heat-transfer",
+  "course_code": "24ES04TH0501",
+  "course_name": "Heat Transfer",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic modes of Heat Transfer",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Basic modes of Heat Transfer",
+        "Conduction",
+        "Convection and Radiation",
+        "Laws of Heat Transfer",
+        "General Heat conduction equation in Cartesian Coordinates",
+        "Thermal conductivity and diffusivity",
+        "One dimensional steady state conduction equation for the plane wall",
+        "Cylinder and Sphere",
+        "Thermal resistance of composite structures",
+        "Contact resistance",
+        "overall heat transfer coefficient",
+        "critical thickness of insulation"
+      ],
+      "raw_text": "09 Hrs. Introduction, Basic modes of Heat Transfer, Conduction, Convection and Radiation, Laws of Heat Transfer, General Heat conduction equation in Cartesian Coordinates, Thermal conductivity and diffusivity, One dimensional steady state conduction equation for the plane wall, Cylinder and Sphere, Thermal resistance of composite structures, Contact resistance, overall heat transfer coefficient, critical thickness of insulation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Heat Conduction",
+      "hours": null,
+      "topics": [
+        "Conduction with internal heat generation for plane wall",
+        "Cylinder and sphere",
+        "Extended Surfaces",
+        "Types of Fins",
+        "Fins of uniform cross section area",
+        "temperature distribution and their heat transfer rate",
+        "Fin efficiency and effectiveness",
+        "Unsteady state Heat transfer",
+        "Lumped Heat Capacity analysis",
+        "Heisler charts",
+        "Biot number",
+        "Fourier number and their significance"
+      ],
+      "raw_text": "09 Hrs. Conduction with internal heat generation for plane wall, Cylinder and sphere, Extended Surfaces, Types of Fins, Fins of uniform cross section area, temperature distribution and their heat transfer rate, Fin efficiency and effectiveness, Unsteady state Heat transfer, Lumped Heat Capacity analysis, Heisler charts, Biot number, Fourier number and their significance."
+    },
+    {
+      "unit_number": 3,
+      "title": "Forced convection",
+      "hours": null,
+      "topics": [
+        "Forced convection",
+        "physical significance of non-dimensional parameters",
+        "Flow of high",
+        "moderate and low Prandtl number fluid over flat surface",
+        "Concept of velocity and thermal boundary layer thickness",
+        "Local and average Heat Transfer coefficient",
+        "empirical co-relation for external",
+        "internal flow",
+        "Laminar and turbulent flow through conduits"
+      ],
+      "raw_text": "9 Hrs. Forced convection, physical significance of non-dimensional parameters, Flow of high, moderate and low Prandtl number fluid over flat surface, Concept of velocity and thermal boundary layer thickness, Local and average Heat Transfer coefficient, empirical co-relation for external, internal flow, Laminar and turbulent flow through conduits."
+    },
+    {
+      "unit_number": 4,
+      "title": "Free or Natural Convection",
+      "hours": null,
+      "topics": [
+        "Free or Natural Convection",
+        "Grashoff number",
+        "Rayleigh number",
+        "horizontal and vertical plate",
+        "empirical correlations for Cylinders and sphere",
+        "Heat transfer with phase change",
+        "pool boiling curve and regimes of pool boiling",
+        "film and drop wise condensation",
+        "Laminar film condensation on vertical surface",
+        "Film condensation on horizontal tubes"
+      ],
+      "raw_text": "9 Hrs. Free or Natural Convection, Grashoff number, Rayleigh number, horizontal and vertical plate, empirical correlations for Cylinders and sphere, Heat transfer with phase change, pool boiling curve and regimes of pool boiling, film and drop wise condensation, Laminar film condensation on vertical surface, Film condensation on horizontal tubes"
+    },
+    {
+      "unit_number": 5,
+      "title": "Thermal radiation",
+      "hours": null,
+      "topics": [
+        "Radiation",
+        "nature of thermal radiation",
+        "black body radiation",
+        "radiation intensity",
+        "laws of radiation- Kirchoffs",
+        "Planks",
+        "Weins displacement",
+        "Stefen-Boltzmann and Lamberts Cosine law",
+        "Emissivity",
+        "absorptivity",
+        "transmissivity",
+        "reflectivity",
+        "radiosity",
+        "emissive power",
+        "irradiation",
+        "Radiation network",
+        "radiation exchange between surfaces",
+        "idea of shape factor and reciprocity theorem",
+        "radiation between parallel plates",
+        "Cylinder and sphere",
+        "radiation shields",
+        "effect of radiation on temperature measurement",
+        "UNIT \u2013 VI: Heat exchanger 08 Hrs",
+        "Heat exchanger : classification",
+        "overall heat transfer coefficient",
+        "Fouling factor",
+        "LMTD method of heat exchanger analysis",
+        "Analysis for parallel",
+        "counter flow and cross flow arrangement",
+        "effectiveness-NTU method",
+        "heat exchanger analysis by NTU method"
+      ],
+      "raw_text": "08 Hrs. Radiation, nature of thermal radiation, black body radiation, radiation intensity, laws of radiation- Kirchoffs, Planks, Weins displacement, Stefen-Boltzmann and Lamberts Cosine law, Emissivity, absorptivity, transmissivity, reflectivity, radiosity, emissive power, irradiation, Radiation network, radiation exchange between surfaces, idea of shape factor and reciprocity theorem, radiation between parallel plates, Cylinder and sphere, radiation shields, effect of radiation on temperature measurement. UNIT \u2013 VI: Heat exchanger 08 Hrs. Heat exchanger : classification, overall heat transfer coefficient, Fouling factor, LMTD method of heat exchanger analysis, Analysis for parallel, counter flow and cross flow arrangement, effectiveness-NTU method, heat exchanger analysis by NTU method"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

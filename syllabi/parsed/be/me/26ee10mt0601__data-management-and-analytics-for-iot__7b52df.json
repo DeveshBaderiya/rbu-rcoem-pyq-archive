@@ -1,0 +1,75 @@
+{
+  "course_slug": "data-management-and-analytics-for-iot",
+  "course_code": "26EE10MT0601",
+  "course_name": "Data Management and Analytics for IoT",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "FUNDAMENTALS OF IOT DATA MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "Characteristics of IoT data (volume, velocity, variety)",
+        "data management challenges in IoT",
+        "basic concept of the IoT data lifecycle",
+        "overview of data management architectures for IoT"
+      ],
+      "raw_text": "Characteristics of IoT data (volume, velocity, variety), data management challenges in IoT, basic concept of the IoT data lifecycle, overview of data management architectures for IoT."
+    },
+    {
+      "unit_number": 2,
+      "title": "DATA STORAGE TECHNOLOGIES",
+      "hours": null,
+      "topics": [
+        "Overview of relational (SQL) and non-relational (NoSQL) databases",
+        "basic concept of time-series databases",
+        "data storage considerations for IoT applications",
+        "basic concept of edge and cloud data storage"
+      ],
+      "raw_text": "Overview of relational (SQL) and non-relational (NoSQL) databases, basic concept of time-series databases, data storage considerations for IoT applications, basic concept of edge and cloud data storage."
+    },
+    {
+      "unit_number": 3,
+      "title": "DATA PREPROCESSING FOR IOT",
+      "hours": null,
+      "topics": [
+        "Data cleaning techniques",
+        "handling missing and noisy data",
+        "basic concept of data transformation and normalization",
+        "overview of feature extraction for IoT data"
+      ],
+      "raw_text": "Data cleaning techniques, handling missing and noisy data, basic concept of data transformation and normalization, overview of feature extraction for IoT data."
+    },
+    {
+      "unit_number": 4,
+      "title": "DATA VISUALIZATION AND ANALYTICS",
+      "hours": null,
+      "topics": [
+        "Overview of data visualization tools and dashboards",
+        "descriptive analytics for IoT data",
+        "basic concept of statistical analysis of IoT data",
+        "overview of real-time data visualization"
+      ],
+      "raw_text": "Overview of data visualization tools and dashboards, descriptive analytics for IoT data, basic concept of statistical analysis of IoT data, overview of real-time data visualization."
+    },
+    {
+      "unit_number": 5,
+      "title": "MACHINE LEARNING FOR IOT DATA",
+      "hours": null,
+      "topics": [
+        "Basic concept of machine learning for IoT applications",
+        "overview of supervised and unsupervised learning techniques",
+        "application of basic predictive analytics on IoT data",
+        "case studies of analytics-driven IoT applications"
+      ],
+      "raw_text": "Basic concept of machine learning for IoT applications, overview of supervised and unsupervised learning techniques, application of basic predictive analytics on IoT data, case studies of analytics-driven IoT applications."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

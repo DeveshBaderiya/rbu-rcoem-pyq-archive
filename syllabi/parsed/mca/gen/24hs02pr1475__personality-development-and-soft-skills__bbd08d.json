@@ -1,0 +1,88 @@
+{
+  "course_slug": "personality-development-and-soft-skills",
+  "course_code": "24HS02PR1475",
+  "course_name": "Personality Development and Soft Skills",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Self-Analysis",
+      "hours": null,
+      "topics": [
+        "List of Practical (2 hours each for each batch) 1",
+        "Self-Analysis: Personality assessment through Big 5 Model, SWOC analysis and RBS"
+      ],
+      "raw_text": "List of Practical (2 hours each for each batch) 1. Self-Analysis: Personality assessment through Big 5 Model, SWOC analysis and RBS"
+    },
+    {
+      "unit_number": 2,
+      "title": "Technique",
+      "hours": null,
+      "topics": [
+        "Technique"
+      ],
+      "raw_text": "2."
+    },
+    {
+      "unit_number": 3,
+      "title": "Goal Setting",
+      "hours": null,
+      "topics": [
+        "Goal Setting"
+      ],
+      "raw_text": "3."
+    },
+    {
+      "unit_number": 4,
+      "title": "Group Dynamics and Leadership Skills",
+      "hours": null,
+      "topics": [
+        "Group Dynamics and Leadership Skills"
+      ],
+      "raw_text": "4."
+    },
+    {
+      "unit_number": 5,
+      "title": "Conflict Resolution",
+      "hours": null,
+      "topics": [
+        "Conflict Resolution"
+      ],
+      "raw_text": "5."
+    },
+    {
+      "unit_number": 6,
+      "title": "Critical Thinking and Problem Solving",
+      "hours": null,
+      "topics": [
+        "Critical Thinking and Problem Solving"
+      ],
+      "raw_text": "6."
+    },
+    {
+      "unit_number": 7,
+      "title": "Time Management",
+      "hours": null,
+      "topics": [
+        "Time Management"
+      ],
+      "raw_text": "7."
+    },
+    {
+      "unit_number": 8,
+      "title": "Stress Management",
+      "hours": null,
+      "topics": [
+        "Stress Management"
+      ],
+      "raw_text": "8."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

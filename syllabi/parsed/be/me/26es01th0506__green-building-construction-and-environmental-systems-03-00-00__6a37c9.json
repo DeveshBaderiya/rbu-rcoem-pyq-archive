@@ -1,0 +1,72 @@
+{
+  "course_slug": "green-building-construction-and-environmental-systems-03-00-00",
+  "course_code": "26ES01TH0506",
+  "course_name": "Green Building Construction and Environmental Systems 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO GREEN BUILDING",
+      "hours": null,
+      "topics": [
+        "Concept of sustainable development and green buildings",
+        "basic concept of principles of green building design",
+        "overview of benefits of green buildings"
+      ],
+      "raw_text": "Concept of sustainable development and green buildings, basic concept of principles of green building design, overview of benefits of green buildings."
+    },
+    {
+      "unit_number": 2,
+      "title": "ENERGY-EFFICIENT BUILDING DESIGN",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2026-27 245 of 257 Basic concept of passive design strategies",
+        "overview of building orientation and daylighting",
+        "basic concept of energy-efficient HVAC systems",
+        "overview of renewable energy integration in buildings"
+      ],
+      "raw_text": "Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 245 of 257 Basic concept of passive design strategies, overview of building orientation and daylighting, basic concept of energy-efficient HVAC systems, overview of renewable energy integration in buildings."
+    },
+    {
+      "unit_number": 3,
+      "title": "SUSTAINABLE MATERIALS AND CONSTRUCTION PRACTICES",
+      "hours": null,
+      "topics": [
+        "Basic concept of sustainable and eco-friendly building materials",
+        "overview of low-carbon construction practices",
+        "basic concept of life cycle assessment of building materials"
+      ],
+      "raw_text": "Basic concept of sustainable and eco-friendly building materials, overview of low-carbon construction practices, basic concept of life cycle assessment of building materials."
+    },
+    {
+      "unit_number": 4,
+      "title": "WATER AND WASTE MANAGEMENT SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Basic concept of rainwater harvesting",
+        "overview of water conservation and recycling in buildings",
+        "basic concept of solid waste management in construction",
+        "overview of wastewater treatment systems"
+      ],
+      "raw_text": "Basic concept of rainwater harvesting, overview of water conservation and recycling in buildings, basic concept of solid waste management in construction, overview of wastewater treatment systems."
+    },
+    {
+      "unit_number": 5,
+      "title": "GREEN BUILDING RATING AND CERTIFICATION",
+      "hours": null,
+      "topics": [
+        "Overview of green building rating systems (basic concept of LEED, GRIHA and IGBC)",
+        "overview of the certification process",
+        "case studies of certified green buildings"
+      ],
+      "raw_text": "Overview of green building rating systems (basic concept of LEED, GRIHA and IGBC), overview of the certification process, case studies of certified green buildings."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

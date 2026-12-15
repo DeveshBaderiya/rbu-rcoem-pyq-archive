@@ -1,0 +1,80 @@
+{
+  "course_slug": "product-design-and-digital-manufacturing",
+  "course_code": "24ES04MT0501",
+  "course_name": "Product Design and Digital Manufacturing",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Product Design",
+      "hours": null,
+      "topics": [
+        "Product development process and lifecycle",
+        "Design thinking and innovation frameworks",
+        "User-centered design, ergonomics, aesthetics",
+        "Concurrent engineering and DFX principles",
+        "Case studies of successful product designs"
+      ],
+      "raw_text": "09 Hrs. \u2022 Product development process and lifecycle \u2022 Design thinking and innovation frameworks \u2022 User-centered design, ergonomics, aesthetics \u2022 Concurrent engineering and DFX principles \u2022 Case studies of successful product designs."
+    },
+    {
+      "unit_number": 2,
+      "title": "CAD and CAE in Product Design",
+      "hours": null,
+      "topics": [
+        "Solid and surface modeling (parametric and direct modeling)",
+        "Assembly modeling and tolerance analysis",
+        "Finite Element Analysis (FEA) for design validation",
+        "Topology optimization and generative design",
+        "Digital mock-ups and design iterations"
+      ],
+      "raw_text": "09 Hrs. \u2022 Solid and surface modeling (parametric and direct modeling) \u2022 Assembly modeling and tolerance analysis \u2022 Finite Element Analysis (FEA) for design validation \u2022 Topology optimization and generative design \u2022 Digital mock-ups and design iterations"
+    },
+    {
+      "unit_number": 3,
+      "title": "Digital Manufacturing Fundamentals",
+      "hours": null,
+      "topics": [
+        "Definition and components of digital manufacturing",
+        "Cyber-Physical Systems and Smart Factories",
+        "Role of CAD/CAM/CAE/PDM/PLM",
+        "Digital threads and digital twins",
+        "Real-time data monitoring and decision-making"
+      ],
+      "raw_text": "09 Hrs. \u2022 Definition and components of digital manufacturing \u2022 Cyber-Physical Systems and Smart Factories \u2022 Role of CAD/CAM/CAE/PDM/PLM \u2022 Digital threads and digital twins \u2022 Real-time data monitoring and decision-making"
+    },
+    {
+      "unit_number": 4,
+      "title": "Additive and Subtractive Manufacturing",
+      "hours": null,
+      "topics": [
+        "Additive Manufacturing (AM) processes and integration",
+        "Design for Additive Manufacturing (DfAM)",
+        "CNC-based subtractive manufacturing techniques Teaching and Evaluation Scheme Session: 2024-25 141 of 151",
+        "Toolpath generation and simulation",
+        "Hybrid manufacturing approaches"
+      ],
+      "raw_text": "09 Hrs. \u2022 Additive Manufacturing (AM) processes and integration \u2022 Design for Additive Manufacturing (DfAM) \u2022 CNC-based subtractive manufacturing techniques Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 141 of 151 \u2022 Toolpath generation and simulation \u2022 Hybrid manufacturing approaches"
+    },
+    {
+      "unit_number": 5,
+      "title": "Industry 4.0 and Intelligent Manufacturing",
+      "hours": null,
+      "topics": [
+        "IoT in manufacturing: sensors, data acquisition",
+        "Cloud manufacturing and digital supply chains",
+        "Automation, robotics, and smart assembly systems",
+        "Sustainability and green manufacturing",
+        "Case studies: Digital manufacturing in automotive, aerospace, healthcare"
+      ],
+      "raw_text": "09 Hrs. \u2022 IoT in manufacturing: sensors, data acquisition \u2022 Cloud manufacturing and digital supply chains \u2022 Automation, robotics, and smart assembly systems \u2022 Sustainability and green manufacturing \u2022 Case studies: Digital manufacturing in automotive, aerospace, healthcare."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

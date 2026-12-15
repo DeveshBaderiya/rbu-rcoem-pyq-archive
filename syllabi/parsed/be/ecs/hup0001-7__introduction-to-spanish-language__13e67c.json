@@ -1,0 +1,63 @@
+{
+  "course_slug": "introduction-to-spanish-language",
+  "course_code": "HUP0001-7",
+  "course_name": "Introduction to Spanish Language",
+  "source_file": "NEP_ECS_2023_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "List of Practicals",
+      "hours": null,
+      "topics": [
+        "Orientation about Spain, the language, and culture 2",
+        "Communication Skills 1: Vocabulary building for everyday conversations 3"
+      ],
+      "raw_text": "1. Orientation about Spain, the language, and culture 2. Communication Skills 1: Vocabulary building for everyday conversations 3."
+    },
+    {
+      "unit_number": 2,
+      "title": "Practice sessions",
+      "hours": null,
+      "topics": [
+        "Reading and Writing Skills: Reading and writing simple text in Spanish 5",
+        "Communication Skills 2: Listening comprehension 6"
+      ],
+      "raw_text": "4. Reading and Writing Skills: Reading and writing simple text in Spanish 5. Communication Skills 2: Listening comprehension 6."
+    },
+    {
+      "unit_number": 3,
+      "title": "Practice sessions",
+      "hours": null,
+      "topics": [
+        "Writing Skills: Write basic Spanish and practice"
+      ],
+      "raw_text": "7. Writing Skills: Write basic Spanish and practice"
+    },
+    {
+      "unit_number": 4,
+      "title": "Recommended Reading",
+      "hours": null,
+      "topics": [
+        "Recommended Reading"
+      ],
+      "raw_text": "1."
+    },
+    {
+      "unit_number": 5,
+      "title": "15-Minute Spanish by Ana Bremon",
+      "hours": null,
+      "topics": [
+        "Aula Internacional 1 by Jaime Corpas, Eva Garcia, Agustin Garmendia 3",
+        "Chicos Chicas Libro del Alumno by Mar\u00eda \u00c1ngeles Palomino"
+      ],
+      "raw_text": "2. Aula Internacional 1 by Jaime Corpas, Eva Garcia, Agustin Garmendia 3. Chicos Chicas Libro del Alumno by Mar\u00eda \u00c1ngeles Palomino"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250710,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

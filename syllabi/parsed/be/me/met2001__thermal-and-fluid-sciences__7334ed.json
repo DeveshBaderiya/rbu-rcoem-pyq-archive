@@ -1,0 +1,63 @@
+{
+  "course_slug": "thermal-and-fluid-sciences",
+  "course_code": "MET2001",
+  "course_name": "Thermal and Fluid Sciences",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Unit \u2013 I",
+      "hours": null,
+      "topics": [
+        "Unit \u2013 I: Introduction to Thermodynamics: Basic concepts and laws of Thermodynamics and their applications",
+        "Ideal Gas equation of state",
+        "Internal energy and specific heats of gases",
+        "Universal Gas Constant",
+        "Unit \u2013II: Properties of Steam: Formation of Steam",
+        "Application of Steam Table",
+        "Dryness fraction",
+        "Internal energy of steam",
+        "T-S diagram",
+        "Mollier chart",
+        "Work and Heat transfer during various Thermo dynamics processes with steam as working fluid",
+        "Determination of dryness fraction using various calorimeters",
+        "Properties of gases and gas mixtures",
+        "Unit \u2013III: Air Standard Cycles: Otto and Diesel cycle",
+        "Vapour Cycles: Simple and Modified Rankine cycle with reheat & regeneration",
+        "Binary cycle",
+        "Refrigeration cycles",
+        "Unit \u2013 IV: Introduction to Fluid Mechanics: Properties & Types of fluids",
+        "Concept and measurement of Fluid pressure",
+        "Unit \u2013 V: Hydrostatics: Pascal's Law",
+        "Forces on submerged plane",
+        "inclined",
+        "curved surfaces",
+        "Relating Buoyancy & Flotation to Stability of floating and submerged bodies. 55"
+      ],
+      "raw_text": "Unit \u2013 I: Introduction to Thermodynamics: Basic concepts and laws of Thermodynamics and their applications. Ideal Gas equation of state, Internal energy and specific heats of gases, Universal Gas Constant. Unit \u2013II: Properties of Steam: Formation of Steam, Application of Steam Table, Dryness fraction, Internal energy of steam, T-S diagram, Mollier chart. Work and Heat transfer during various Thermo dynamics processes with steam as working fluid. Determination of dryness fraction using various calorimeters, Properties of gases and gas mixtures. Unit \u2013III: Air Standard Cycles: Otto and Diesel cycle, Vapour Cycles: Simple and Modified Rankine cycle with reheat & regeneration, Binary cycle. Refrigeration cycles. Unit \u2013 IV: Introduction to Fluid Mechanics: Properties & Types of fluids. Concept and measurement of Fluid pressure. Unit \u2013 V: Hydrostatics: Pascal's Law, Forces on submerged plane, inclined, curved surfaces. Relating Buoyancy & Flotation to Stability of floating and submerged bodies. 55"
+    },
+    {
+      "unit_number": 2,
+      "title": "Programme Scheme & Syllabi",
+      "hours": null,
+      "topics": [
+        "56 Unit \u2013 VI: Kinematics of Fluid Flow: Types of flow",
+        "Continuity equation in Cartesian Coordinates, Velocity and Acceleration at a point",
+        "Stream function & Velocity potential function",
+        "Stream line",
+        "equipotential lines",
+        "Path line",
+        "Streak line",
+        "Stream tube"
+      ],
+      "raw_text": "56 Unit \u2013 VI: Kinematics of Fluid Flow: Types of flow. Continuity equation in Cartesian Coordinates, Velocity and Acceleration at a point. Stream function & Velocity potential function, Stream line, equipotential lines, Path line, Streak line, Stream tube."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

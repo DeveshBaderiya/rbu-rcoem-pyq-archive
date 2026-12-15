@@ -1,0 +1,25 @@
+{
+  "course_slug": "capstone-project-phase-i",
+  "course_code": "26MC60PR1381",
+  "course_name": "Capstone Project Phase-I",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Project work to be carried out under the supervision of one internal g",
+      "hours": null,
+      "topics": [
+        "Project work to be carried out under the supervision of one internal guide. 1. 51 SYLLABUS OF SEMESTER -IV",
+        "MCA (MASTER OF COMPUTER APPLICATIONS)"
+      ],
+      "raw_text": "Project work to be carried out under the supervision of one internal guide. 1. 51 SYLLABUS OF SEMESTER -IV, MCA (MASTER OF COMPUTER APPLICATIONS)"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

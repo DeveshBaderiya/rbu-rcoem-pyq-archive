@@ -1,0 +1,72 @@
+{
+  "course_slug": "deep-learning-ii",
+  "course_code": "CDT7001",
+  "course_name": "Deep Learning \u2013 II",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Directed Graphical Models Recap of Probability Theory, Joint Distributions, representations of joint",
+      "hours": null,
+      "topics": [
+        "distribution",
+        "graphical representation of joint distribution",
+        "reasoning in a Bayesian network",
+        "Causal Reasoning",
+        "Evidential Reasoning",
+        "Independencies encoded by a Bayesian network (Case 1: Node and its parents)",
+        "Independencies encoded by a Bayesian network (Case 2: Node and its non- parents)",
+        "Independencies encoded by a Bayesian network (Case 3: Node and its descendants)"
+      ],
+      "raw_text": "distribution, graphical representation of joint distribution, reasoning in a Bayesian network, Causal Reasoning, Evidential Reasoning, Independencies encoded by a Bayesian network (Case 1: Node and its parents), Independencies encoded by a Bayesian network (Case 2: Node and its non- parents), Independencies encoded by a Bayesian network (Case 3: Node and its descendants)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Markov Networks Markov Networks: Motivation, Factors in Markov Network, Local Independencies",
+      "hours": null,
+      "topics": [
+        "in a Markov Network",
+        "Using joint distributions for classification and sampling",
+        "concept of a latent variable"
+      ],
+      "raw_text": "in a Markov Network, Using joint distributions for classification and sampling, concept of a latent variable."
+    },
+    {
+      "unit_number": 3,
+      "title": "Restricted Boltzmann Machines Introduction to Restricted Boltzmann Machines, RBMs as Stochastic",
+      "hours": null,
+      "topics": [
+        "Neural Networks",
+        "Unsupervised Learning with RBMs",
+        "Computing the gradient of thelog likelihood",
+        "Motivation for Sampling",
+        "Unit \u2013 IV: Markov Chains Introduction to Markov Chains",
+        "Need of Markov Chains",
+        "setting up a Markov Chain for RBMs",
+        "Training RBMs using Gibbs Sampling",
+        "Training RBMs using Contrastive Divergence"
+      ],
+      "raw_text": "Neural Networks, Unsupervised Learning with RBMs, Computing the gradient of thelog likelihood, Motivation for Sampling. Unit \u2013 IV: Markov Chains Introduction to Markov Chains, Need of Markov Chains, setting up a Markov Chain for RBMs, Training RBMs using Gibbs Sampling, Training RBMs using Contrastive Divergence."
+    },
+    {
+      "unit_number": 5,
+      "title": "Variational Autoencoders Revisiting Autoencoders, Variational Autoencoders: The Neural Network",
+      "hours": null,
+      "topics": [
+        "Perspective",
+        "Variational autoencoders: (The graphical model perspective)",
+        "Neural Autoregressive Density Estimator",
+        "Masked Autoencoder Density Estimator",
+        "Introduction to Generative Adversarial Networks, Applications of GAN"
+      ],
+      "raw_text": "Perspective, Variational autoencoders: (The graphical model perspective), Neural Autoregressive Density Estimator, Masked Autoencoder Density Estimator. Introduction to Generative Adversarial Networks, Applications of GAN."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

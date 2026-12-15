@@ -1,0 +1,42 @@
+{
+  "course_slug": "microcontroller-design-lab",
+  "course_code": "CAP5005",
+  "course_name": "Microcontroller Design Lab",
+  "source_file": "RBU-CSE-AIML-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical\u2019s are based on Theory Syllabus CAT 5005 Course Outcomes",
+      "hours": null,
+      "topics": [
+        "Practical\u2019s are based on Theory Syllabus CAT 5005 Course Outcomes: On successful completion of the course",
+        "students will be able to: 1",
+        "Understand microcontrollers & ARM Cortex-M architecture. 2",
+        "Develop Embedded C programs for ARM. 3",
+        "Interface and control peripherals like LEDs",
+        "LCDs",
+        "motors",
+        "and sensors using GPIO",
+        "ADC",
+        "and DAC. 4",
+        "Implement timers",
+        "interrupts",
+        "and communication protocols such as UART",
+        "SPI",
+        "I2C",
+        "and wireless interfaces. 5",
+        "Design ARM microcontroller based systems using advanced ARM features",
+        "RTOS concepts",
+        "and real-time embedded applications"
+      ],
+      "raw_text": "Practical\u2019s are based on Theory Syllabus CAT 5005 Course Outcomes: On successful completion of the course, students will be able to: 1. Understand microcontrollers & ARM Cortex-M architecture. 2. Develop Embedded C programs for ARM. 3. Interface and control peripherals like LEDs, LCDs, motors, and sensors using GPIO, ADC, and DAC. 4. Implement timers, interrupts, and communication protocols such as UART, SPI, I2C, and wireless interfaces. 5. Design ARM microcontroller based systems using advanced ARM features, RTOS concepts, and real-time embedded applications."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260729,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

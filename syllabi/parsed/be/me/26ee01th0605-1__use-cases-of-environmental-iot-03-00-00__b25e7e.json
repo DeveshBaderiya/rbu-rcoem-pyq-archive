@@ -1,0 +1,70 @@
+{
+  "course_slug": "use-cases-of-environmental-iot-03-00-00",
+  "course_code": "26EE01TH0605-1",
+  "course_name": "Use Cases of Environmental IoT 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "IOT FOR ENVIRONMENTAL MONITORING - OVERVIEW",
+      "hours": null,
+      "topics": [
+        "0 Role of IoT in environmental sustainability",
+        "overview of environmental monitoring parameters",
+        "basic concept of IoT-based environmental monitoring system architecture"
+      ],
+      "raw_text": "0 Role of IoT in environmental sustainability, overview of environmental monitoring parameters, basic concept of IoT-based environmental monitoring system architecture."
+    },
+    {
+      "unit_number": 2,
+      "title": "IOT FOR AIR AND WATER QUALITY MONITORING",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of IoT applications for air quality monitoring",
+        "overview of IoT applications for water quality monitoring",
+        "case studies of air/water quality IoT deployments"
+      ],
+      "raw_text": "0 Basic concept of IoT applications for air quality monitoring, overview of IoT applications for water quality monitoring, case studies of air/water quality IoT deployments."
+    },
+    {
+      "unit_number": 3,
+      "title": "IOT FOR CLIMATE AND WEATHER MONITORING",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of IoT applications in weather monitoring stations",
+        "overview of IoT for climate data collection",
+        "basic Teaching and Evaluation Scheme Session: 2026-27 221 of 257 concept of integration with weather forecasting systems"
+      ],
+      "raw_text": "0 Basic concept of IoT applications in weather monitoring stations, overview of IoT for climate data collection, basic Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 221 of 257 concept of integration with weather forecasting systems."
+    },
+    {
+      "unit_number": 4,
+      "title": "IOT FOR WILDLIFE AND FOREST CONSERVATION",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of IoT applications in wildlife tracking and monitoring",
+        "overview of IoT for forest fire detection and prevention",
+        "basic concept of IoT in biodiversity conservation"
+      ],
+      "raw_text": "0 Basic concept of IoT applications in wildlife tracking and monitoring, overview of IoT for forest fire detection and prevention, basic concept of IoT in biodiversity conservation."
+    },
+    {
+      "unit_number": 5,
+      "title": "EMERGING TRENDS AND CASE STUDIES",
+      "hours": null,
+      "topics": [
+        "0 Overview of emerging applications of environmental IoT: smart agriculture and waste management",
+        "basic concept of integration of AI with environmental IoT",
+        "presentation and discussion of real-world environmental IoT case studies"
+      ],
+      "raw_text": "0 Overview of emerging applications of environmental IoT: smart agriculture and waste management, basic concept of integration of AI with environmental IoT, presentation and discussion of real-world environmental IoT case studies."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

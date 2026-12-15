@@ -1,0 +1,41 @@
+{
+  "course_slug": "nature-camp",
+  "course_code": "25HS02PR0102-11",
+  "course_name": "Nature Camp",
+  "source_file": "BCA-2025-2029.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "of the following topics as decided by the course coordinator",
+      "hours": null,
+      "topics": [
+        "In collaboration with the Forest Department and/or a local NGO working in the field of environment conservation",
+        "this course would be conducted in 24 hours",
+        "Students will be taken to a tiger reserve in Central Indian region or Forest fringe villages or work with an NGO from Central Indian region working on natural resource management",
+        "The camps (for 2 days) will cover any one of the following topics as decided by the course coordinator: 1",
+        "Awareness about each element of biodiversity (camps on moths, butterflies, birds, other wildlife etc) 2",
+        "Environment management (water, forest, wildlife) \u2013 practices of Forest Department in managing a tiger reserve",
+        "and other aspects of water and forest conservation. 3",
+        "Sustainable natural resource management - initiatives by rural communities and local"
+      ],
+      "raw_text": "In collaboration with the Forest Department and/or a local NGO working in the field of environment conservation, this course would be conducted in 24 hours. Students will be taken to a tiger reserve in Central Indian region or Forest fringe villages or work with an NGO from Central Indian region working on natural resource management. The camps (for 2 days) will cover any one of the following topics as decided by the course coordinator: 1. Awareness about each element of biodiversity (camps on moths, butterflies, birds, other wildlife etc) 2. Environment management (water, forest, wildlife) \u2013 practices of Forest Department in managing a tiger reserve, and other aspects of water and forest conservation. 3. Sustainable natural resource management - initiatives by rural communities and local"
+    },
+    {
+      "unit_number": 2,
+      "title": "NGOs",
+      "hours": null,
+      "topics": [
+        "Man-animal conflict and solutions (socio-economic and technical) \u2013 role of local communities and Forest Department 5",
+        "Traditional practices in environment conservation \u2013 role of local communities and local"
+      ],
+      "raw_text": "4. Man-animal conflict and solutions (socio-economic and technical) \u2013 role of local communities and Forest Department 5. Traditional practices in environment conservation \u2013 role of local communities and local"
+    }
+  ],
+  "scheme_year": 2029,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

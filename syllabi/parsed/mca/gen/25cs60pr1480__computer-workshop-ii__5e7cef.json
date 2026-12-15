@@ -1,0 +1,30 @@
+{
+  "course_slug": "computer-workshop-ii",
+  "course_code": "25CS60PR1480",
+  "course_name": "Computer Workshop-II",
+  "source_file": "MCAAIML-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Minimum 8 practical\u2019s based on Flutter App development",
+      "hours": null,
+      "topics": [
+        "Environment setup & Dart essentials 2",
+        "Stateless vs Stateful widgets 3",
+        "Layout widgets 4",
+        "Material & Cupertino components 5",
+        "State Management : setState & lifting state up 6",
+        "Navigation 7",
+        "Networking, storage & forms"
+      ],
+      "raw_text": "1. Environment setup & Dart essentials 2. Stateless vs Stateful widgets 3. Layout widgets 4. Material & Cupertino components 5. State Management : setState & lifting state up 6. Navigation 7. Networking, storage & forms"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

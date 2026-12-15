@@ -1,0 +1,75 @@
+{
+  "course_slug": "network-analysis-and-synthesis",
+  "course_code": "BMT206",
+  "course_name": "Network Analysis and Synthesis",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Module \u2013 1 Node and Mesh Analysis",
+      "hours": null,
+      "topics": [
+        "Node and mesh analysis",
+        "matrix approach of network containing voltage",
+        "current sources and reactances",
+        "source transformation and duality",
+        "Mutual coupled circuits, Dot Convention in coupled circuits"
+      ],
+      "raw_text": "Node and mesh analysis, matrix approach of network containing voltage, current sources and reactances, source transformation and duality. Mutual coupled circuits, Dot Convention in coupled circuits."
+    },
+    {
+      "unit_number": 2,
+      "title": "Module \u2013 2 Network theorems",
+      "hours": null,
+      "topics": [
+        "Superposition",
+        "reciprocity",
+        "Thevenin's",
+        "Norton's",
+        "Maximum power Transfer",
+        "compensation and Tallegen's theorem as applied to AC. circuits",
+        "Module \u2013 3 behaviors of AC circuit and Introduction to Filters Ac circuit analysis with dependent current and voltage sources",
+        "Series and parallel resonant circuits",
+        "Introduction to band pass, low pass, high pass and band reject filters",
+        "Module \u2013 4 Electrical Circuit Analysis Using Laplace Transforms Review of Laplace Transform",
+        "Partial fractions",
+        "singularity functions",
+        "Analysis of electrical circuits using Laplace Transform for standard inputs",
+        "convolution integral",
+        "inverse Laplace transform",
+        "evaluation of initial conditions",
+        "Transformed network with initial conditions",
+        "waveform synthesis",
+        "and analysis of RC",
+        "and RLC networks with and without initial conditions with Laplace transforms",
+        "Module \u2013 5 Transient behavior of Network and Network Functions Driving points and transfer functions poles and zeros of immittance function",
+        "their properties",
+        "sinusoidal response from pole-zero locations",
+        "convolution theorem"
+      ],
+      "raw_text": "Superposition, reciprocity, Thevenin's, Norton's, Maximum power Transfer, compensation and Tallegen's theorem as applied to AC. circuits. Module \u2013 3 behaviors of AC circuit and Introduction to Filters Ac circuit analysis with dependent current and voltage sources. Series and parallel resonant circuits. Introduction to band pass, low pass, high pass and band reject filters. Module \u2013 4 Electrical Circuit Analysis Using Laplace Transforms Review of Laplace Transform, Partial fractions, singularity functions, Analysis of electrical circuits using Laplace Transform for standard inputs, convolution integral, inverse Laplace transform, evaluation of initial conditions. Transformed network with initial conditions, waveform synthesis, and analysis of RC, RL, and RLC networks with and without initial conditions with Laplace transforms. Module \u2013 5 Transient behavior of Network and Network Functions Driving points and transfer functions poles and zeros of immittance function, their properties, sinusoidal response from pole-zero locations, convolution theorem."
+    },
+    {
+      "unit_number": 3,
+      "title": "Module \u2013 6 Two port network",
+      "hours": null,
+      "topics": [
+        "Two Port Networks",
+        "terminal pairs",
+        "relationship of two port variables",
+        "impedance parameters",
+        "admittance parameters",
+        "transmission parameters and hybrid parameters",
+        "interconnections of two port networks"
+      ],
+      "raw_text": "Two Port Networks, terminal pairs, relationship of two port variables, impedance parameters, admittance parameters, transmission parameters and hybrid parameters, interconnections of two port networks. |"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

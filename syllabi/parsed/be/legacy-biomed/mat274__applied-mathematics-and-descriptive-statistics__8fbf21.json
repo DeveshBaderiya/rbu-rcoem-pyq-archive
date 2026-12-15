@@ -1,0 +1,65 @@
+{
+  "course_slug": "applied-mathematics-and-descriptive-statistics",
+  "course_code": "MAT274",
+  "course_name": "Applied Mathematics and Descriptive statistics",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Partial Differential equations (9 - Lectures) : Partial differential equation of first order first degree i.e. Lagrange's",
+      "hours": null,
+      "topics": [
+        "form",
+        "Linear homogeneous PDE of nth order with constant coefficient",
+        "method of separation of variables",
+        "Applications of partial differential equations"
+      ],
+      "raw_text": "form. Linear homogeneous PDE of nth order with constant coefficient, method of separation of variables, Applications of partial differential equations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Functions of a Complex Variable (9 - Lectures) : Function of a complex variable, Analytic functions, Cauchy",
+      "hours": null,
+      "topics": [
+        "Riemann conditions",
+        "Conjugate functions",
+        "singularities Cauchy's integral theorem and integral formula",
+        "Taylor's and Laurent's theorem",
+        "Residue theorem",
+        "contour integration"
+      ],
+      "raw_text": "Riemann conditions, Conjugate functions, singularities Cauchy's integral theorem and integral formula, Taylor's and Laurent's theorem, Residue theorem, contour integration."
+    },
+    {
+      "unit_number": 3,
+      "title": "Random variables (9 - Lectures) : Random variables, Discrete and continuous distributions, Mathematical",
+      "hours": null,
+      "topics": [
+        "expectations, variance and standard deviation, moment generating function"
+      ],
+      "raw_text": "expectations, variance and standard deviation, moment generating function."
+    },
+    {
+      "unit_number": 4,
+      "title": "Descriptive Statistics (9 - Lectures) : Types of statistical data: categorical, ranked, discrete, and continuous",
+      "hours": null,
+      "topics": [
+        "Distinction between univariate",
+        "bi-variate",
+        "and multivariate statistics",
+        "Visualization techniques such as joint contingency tables",
+        "scatter plots",
+        "2D histograms and line graphs",
+        "Measures of central tendency and Dispersion"
+      ],
+      "raw_text": "Distinction between univariate, bi-variate, and multivariate statistics, Visualization techniques such as joint contingency tables, scatter plots, 2D histograms and line graphs , Measures of central tendency and Dispersion ."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

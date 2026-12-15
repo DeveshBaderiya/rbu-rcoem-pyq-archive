@@ -1,0 +1,51 @@
+{
+  "course_slug": "building-construction-methods-and-management",
+  "course_code": "24ES01TH0607",
+  "course_name": "Building Construction Methods and Management",
+  "source_file": "Civil_Track_Civil-Engineering-for-Sustainable-Development-1.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Specifications building accessories like plumbing, flooring & roofing materials etc in",
+      "hours": null,
+      "topics": [
+        "buildings"
+      ],
+      "raw_text": "buildings."
+    },
+    {
+      "unit_number": 2,
+      "title": "Types of steel section/steel pipes used in building, Methods of approximate estimate of",
+      "hours": null,
+      "topics": [
+        "buildings"
+      ],
+      "raw_text": "buildings."
+    },
+    {
+      "unit_number": 3,
+      "title": "Contract, Types of contracts, Tender notice, EMD, SD, Techno commercial condition of",
+      "hours": null,
+      "topics": [
+        "Contract"
+      ],
+      "raw_text": "Contract."
+    },
+    {
+      "unit_number": 4,
+      "title": "Construction projects: their methods of execution; role of client and contractor.Construction",
+      "hours": null,
+      "topics": [
+        "Planning, Project planning.CPM,PERT and Line of Balancing Techniques"
+      ],
+      "raw_text": "Planning, Project planning.CPM,PERT and Line of Balancing Techniques"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250705,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

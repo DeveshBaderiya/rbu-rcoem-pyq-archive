@@ -1,0 +1,100 @@
+{
+  "course_slug": "machine-learning-for-healthcare",
+  "course_code": "BMT6003",
+  "course_name": "Machine Learning for Healthcare",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Supervised learning algorithms",
+      "hours": 6,
+      "topics": [
+        "Supervised learning algorithms",
+        "unsupervised learning algorithms",
+        "Probabilistic Machine Learning Reinforcement Learning: Introduction to RL terminology",
+        "Markov property",
+        "Markov chains",
+        "Markov reward process (MRP)",
+        "Overview of Monte Carlo methods for model free RL"
+      ],
+      "raw_text": "Supervised learning algorithms, unsupervised learning algorithms, Probabilistic Machine Learning Reinforcement Learning: Introduction to RL terminology, Markov property, Markov chains, Markov reward process (MRP). Overview of Monte Carlo methods for model free RL."
+    },
+    {
+      "unit_number": 2,
+      "title": "Uniqueness of ML in healthcare and its importance .Electronic Health R",
+      "hours": 6,
+      "topics": [
+        "Uniqueness of ML in healthcare and its importance .Electronic Health Record",
+        "ML in various task of healthcare- Diagnosis",
+        "Prognosis",
+        "Treatment",
+        "Prevention/Public Health Learning Health Care System",
+        "clinical data and its types \u2013 Demographics",
+        "Vital signs",
+        "Medications",
+        "Laboratory",
+        "Pathology",
+        "Microbiology",
+        "notes",
+        "Quantified Self etc"
+      ],
+      "raw_text": "Uniqueness of ML in healthcare and its importance .Electronic Health Record, ML in various task of healthcare- Diagnosis , Prognosis , Treatment , Prevention/Public Health Learning Health Care System, clinical data and its types \u2013 Demographics, Vital signs, Medications, Laboratory, Pathology, Microbiology, notes, Quantified Self etc."
+    },
+    {
+      "unit_number": 3,
+      "title": "Risk stratification Framing as supervised learning problem Deriving la",
+      "hours": 6,
+      "topics": [
+        "Risk stratification Framing as supervised learning problem Deriving labels \u2013 Evaluation \u2013 Subtleties with ML- based risk stratification .Survival modelling",
+        "Evaluation for survival modelling Physiological time-series",
+        "NLP for Healthcare"
+      ],
+      "raw_text": "Risk stratification Framing as supervised learning problem Deriving labels \u2013 Evaluation \u2013 Subtleties with ML- based risk stratification .Survival modelling, Evaluation for survival modelling Physiological time-series, NLP for Healthcare."
+    },
+    {
+      "unit_number": 4,
+      "title": "Computerized Physician Order Entry (CPOE) ,FDA Approach to Regulating ",
+      "hours": 6,
+      "topics": [
+        "Computerized Physician Order Entry (CPOE) ,FDA Approach to Regulating AI-based \u201cdevices\u201d",
+        "FDA- Approved AI Algorithms for Clinical Applications -OsteoDetect",
+        "IDX software",
+        "Viz\u2019s",
+        "Arterys"
+      ],
+      "raw_text": "Computerized Physician Order Entry (CPOE) ,FDA Approach to Regulating AI-based \u201cdevices\u201d, FDA- Approved AI Algorithms for Clinical Applications -OsteoDetect , IDX software , Viz\u2019s, Arterys"
+    },
+    {
+      "unit_number": 5,
+      "title": "Differential Diagnosis",
+      "hours": 6,
+      "topics": [
+        "Differential Diagnosis",
+        "Models for Diagnostic Reasoning",
+        "Diagnostic Reasoning with Naive Bayes",
+        "Evaluation of Diagnostic Systems"
+      ],
+      "raw_text": "Differential Diagnosis, Models for Diagnostic Reasoning, Diagnostic Reasoning with Naive Bayes, Evaluation of Diagnostic Systems."
+    },
+    {
+      "unit_number": 6,
+      "title": "Regulatory Aspects and Ethical",
+      "hours": 6,
+      "topics": [
+        "Regulatory Aspects and Ethical",
+        "Legal",
+        "and Societal Implications",
+        "FDA Regulation of AI/ML Use,Concepts of Ethical and Social Implications of Health AI/ML,Reporting Standards",
+        "Certification/Accreditation & Reproducibility"
+      ],
+      "raw_text": "Regulatory Aspects and Ethical, Legal, and Societal Implications, :- FDA Regulation of AI/ML Use,Concepts of Ethical and Social Implications of Health AI/ML,Reporting Standards, Certification/Accreditation & Reproducibility."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

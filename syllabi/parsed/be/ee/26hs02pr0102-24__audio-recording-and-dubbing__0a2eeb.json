@@ -1,0 +1,26 @@
+{
+  "course_slug": "audio-recording-and-dubbing",
+  "course_code": "26HS02PR0102-24",
+  "course_name": "Audio Recording & Dubbing",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-B.Tech-Electrical-Engineering-Specialization-AI-and-Applications-2026-27-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical 1",
+      "hours": null,
+      "topics": [
+        "Practical 1: Orientation in Sound and Basics of Audio Practical 2: Orientation in Input and Output Practical 3: Orientation in Audio Devices (Hardware & Software) Practical 4: Audio Recording: Song",
+        "Voiceover",
+        "Dubbing Practical 5: Audio Editing Practical 6: Audio Session I Practical 7: Audio Session II Practical 8: Audio Session III"
+      ],
+      "raw_text": "Practical 1: Orientation in Sound and Basics of Audio Practical 2: Orientation in Input and Output Practical 3: Orientation in Audio Devices (Hardware & Software) Practical 4: Audio Recording: Song, Voiceover, Dubbing Practical 5: Audio Editing Practical 6: Audio Session I Practical 7: Audio Session II Practical 8: Audio Session III"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260723,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

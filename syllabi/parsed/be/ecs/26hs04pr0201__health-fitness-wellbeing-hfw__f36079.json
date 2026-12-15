@@ -1,0 +1,48 @@
+{
+  "course_slug": "health-fitness-wellbeing-hfw",
+  "course_code": "26HS04PR0201",
+  "course_name": "Health-Fitness-Wellbeing (HFW)",
+  "source_file": "ECS-Scheme-and-Syllabus_RBU_2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Warm up and Cool Down and Stretching Exercises",
+      "hours": null,
+      "topics": [
+        "Warm up and Cool Down and Stretching Exercises",
+        "General and Specific Exercises",
+        "Calculation of BMI & Resting Pulse Rate",
+        "General and Specific exercises for strength",
+        "Speed",
+        "Agility",
+        "Cardiovascular Endurance",
+        "Flexibility",
+        "Coordinative abilities",
+        "Practice of Fundamental Skills of Volleyball, Table Tennis and Chess, etc",
+        "Knowledge and practice of the Equipment used in a Gymnasium and its application"
+      ],
+      "raw_text": "Warm up and Cool Down and Stretching Exercises. \u25cf General and Specific Exercises. \u25cf Calculation of BMI & Resting Pulse Rate. \u25cf General and Specific exercises for strength, Speed, Agility, Cardiovascular Endurance, Flexibility, Coordinative abilities. \u25cf Practice of Fundamental Skills of Volleyball, Table Tennis and Chess, etc. \u25cf Knowledge and practice of the Equipment used in a Gymnasium and its application."
+    },
+    {
+      "unit_number": 2,
+      "title": "Yoga: Standing, Sitting, Prone & Supine positions",
+      "hours": null,
+      "topics": [
+        "Yoga: Standing, Sitting, Prone & Supine positions",
+        "Suryanamaskar",
+        "Pranayama, Meditation and Relaxation Techniques",
+        "Recreational Games",
+        "Practice of Fundamental Skills of Basketball, Football, Carrom, etc",
+        "Health related Physical Fitness Test"
+      ],
+      "raw_text": "Yoga: Standing, Sitting, Prone & Supine positions. \u25cf Suryanamaskar. \u25cf Pranayama, Meditation and Relaxation Techniques. \u25cf Recreational Games. \u25cf Practice of Fundamental Skills of Basketball, Football, Carrom, etc. \u25cf Health related Physical Fitness Test."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

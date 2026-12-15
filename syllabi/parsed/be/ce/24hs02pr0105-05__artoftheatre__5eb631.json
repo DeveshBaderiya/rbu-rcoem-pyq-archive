@@ -1,0 +1,24 @@
+{
+  "course_slug": "artoftheatre",
+  "course_code": "24HS02PR0105-05",
+  "course_name": "ArtofTheatre",
+  "source_file": "RBU-Civil-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Syllabus",
+      "hours": null,
+      "topics": [
+        "Practical1:Orientationintheatre Practical2:VoiceandSpeechtraining Practical3:VoiceandSpeechtraining:practicesessions Practical4:Artofacting Practical5:Artofacting:practicesessions Practical6:Artofscript writing Practical7:Artofscriptwriting:practicesessions Practical8:Final performances"
+      ],
+      "raw_text": "Practical1:Orientationintheatre Practical2:VoiceandSpeechtraining Practical3:VoiceandSpeechtraining:practicesessions Practical4:Artofacting Practical5:Artofacting:practicesessions Practical6:Artofscript writing Practical7:Artofscriptwriting:practicesessions Practical8:Final performances"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

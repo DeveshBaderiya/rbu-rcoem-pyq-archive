@@ -1,0 +1,118 @@
+{
+  "course_slug": "advanced-competitive-coding",
+  "course_code": "24EE01PR0607",
+  "course_name": "Advanced Competitive Coding",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Advanced",
+      "hours": null,
+      "topics": [
+        "Complexity & Optimization Amortized analysis",
+        "complexity trade-offs",
+        "optimization techniques LeetCode \u2013 Medium Problems"
+      ],
+      "raw_text": "Complexity & Optimization Amortized analysis, complexity trade-offs, optimization techniques LeetCode \u2013 Medium Problems"
+    },
+    {
+      "unit_number": 2,
+      "title": "Advanced",
+      "hours": null,
+      "topics": [
+        "Arrays & Strings Advanced sliding window",
+        "two pointers",
+        "hashing",
+        "string algorithms LeetCode \u2013 \u201cLongest Substring Without Repeating Characters\u201d"
+      ],
+      "raw_text": "Arrays & Strings Advanced sliding window, two pointers, hashing, string algorithms LeetCode \u2013 \u201cLongest Substring Without Repeating Characters\u201d"
+    },
+    {
+      "unit_number": 3,
+      "title": "Recursion &",
+      "hours": null,
+      "topics": [
+        "Backtracking Backtracking problems (N-Queens, Rat in a Maze)",
+        "subsets",
+        "permutations HackerRank \u2013 Backtracking LeetCode \u2013 \u201cSubsets\u201d",
+        "\u201cPermutations\u201d"
+      ],
+      "raw_text": "Backtracking Backtracking problems (N-Queens, Rat in a Maze), subsets, permutations HackerRank \u2013 Backtracking LeetCode \u2013 \u201cSubsets\u201d, \u201cPermutations\u201d"
+    },
+    {
+      "unit_number": 4,
+      "title": "Advanced",
+      "hours": null,
+      "topics": [
+        "Searching & Sorting Binary search on answer",
+        "merge sort",
+        "quick sort",
+        "order statistics LeetCode \u2013 \u201cFind Peak Element\u201d"
+      ],
+      "raw_text": "Searching & Sorting Binary search on answer, merge sort, quick sort, order statistics LeetCode \u2013 \u201cFind Peak Element\u201d"
+    },
+    {
+      "unit_number": 5,
+      "title": "Trees &",
+      "hours": null,
+      "topics": [
+        "Graphs Binary trees",
+        "BST",
+        "traversals (DFS, BFS)",
+        "graph representation",
+        "shortest path basics LeetCode \u2013 \u201cBinary Tree Level Order Traversal\u201d",
+        "\u201cNumber of Islands\u201d"
+      ],
+      "raw_text": "Graphs Binary trees, BST, traversals (DFS, BFS), graph representation, shortest path basics LeetCode \u2013 \u201cBinary Tree Level Order Traversal\u201d, \u201cNumber of Islands\u201d"
+    },
+    {
+      "unit_number": 6,
+      "title": "Advanced Data",
+      "hours": null,
+      "topics": [
+        "Structures Heap",
+        "priority queue",
+        "hashing (map/set)",
+        "disjoint sets (Union-Find) LeetCode \u2013 \u201cTop K Frequent Elements\u201d"
+      ],
+      "raw_text": "Structures Heap, priority queue, hashing (map/set), disjoint sets (Union-Find) LeetCode \u2013 \u201cTop K Frequent Elements\u201d"
+    },
+    {
+      "unit_number": 7,
+      "title": "Dynamic",
+      "hours": null,
+      "topics": [
+        "Programming Memoization",
+        "tabulation",
+        "knapsack",
+        "LIS",
+        "LCS",
+        "DP on grids LeetCode \u2013 \u201cLongest Increasing Subsequence\u201d",
+        "\u201c0/1 Knapsack\u201d"
+      ],
+      "raw_text": "Programming Memoization, tabulation, knapsack, LIS, LCS, DP on grids LeetCode \u2013 \u201cLongest Increasing Subsequence\u201d, \u201c0/1 Knapsack\u201d"
+    },
+    {
+      "unit_number": 8,
+      "title": "Greedy & Bit",
+      "hours": null,
+      "topics": [
+        "Manipulation Greedy strategies",
+        "interval problems",
+        "bitwise operations LeetCode \u2013 \u201cJump Game\u201d",
+        "\u201cSingle Number\u201d Module 9: Competitive Coding Strategy & Mock Tests Contest strategy",
+        "time management",
+        "solving medium-hard problems",
+        "mock interviews Codeforces / LeetCode Contests Module-wise Coding Practice Framework for Problem Solving Module Topics Problems to Solve (Outcome) Platform Choice (Level-wise) Platform + Problem Count + Difficulty"
+      ],
+      "raw_text": "Manipulation Greedy strategies, interval problems, bitwise operations LeetCode \u2013 \u201cJump Game\u201d, \u201cSingle Number\u201d Module 9: Competitive Coding Strategy & Mock Tests Contest strategy, time management, solving medium-hard problems, mock interviews Codeforces / LeetCode Contests Module-wise Coding Practice Framework for Problem Solving Module Topics Problems to Solve (Outcome) Platform Choice (Level-wise) Platform + Problem Count + Difficulty"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

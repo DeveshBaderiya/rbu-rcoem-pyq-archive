@@ -1,0 +1,24 @@
+{
+  "course_slug": "science-of-life-through-bhagwad-gita",
+  "course_code": "26HS02PR0102-15",
+  "course_name": "Science of life through Bhagwad Gita",
+  "source_file": "RBU-B.Tech-1-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical 1",
+      "hours": null,
+      "topics": [
+        "Practical 1: Introduction to Bhagwad Gita - methodology Practical 2: Real life application of chapter 1-3 Practical 3: Real life application of chapter 4-6 Practical 4: Real life application of chapter 7-9 Practical 5: Real life application of chapter 10-12 Practical 6: Real life application of chapter 13-15 Practical 7: Real life application of chapter 16-18 Practical 8: Meditation and breathing techniques"
+      ],
+      "raw_text": "Practical 1: Introduction to Bhagwad Gita - methodology Practical 2: Real life application of chapter 1-3 Practical 3: Real life application of chapter 4-6 Practical 4: Real life application of chapter 7-9 Practical 5: Real life application of chapter 10-12 Practical 6: Real life application of chapter 13-15 Practical 7: Real life application of chapter 16-18 Practical 8: Meditation and breathing techniques"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

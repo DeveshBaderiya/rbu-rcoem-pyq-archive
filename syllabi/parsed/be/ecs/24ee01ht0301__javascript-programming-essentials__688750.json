@@ -1,0 +1,60 @@
+{
+  "course_slug": "javascript-programming-essentials",
+  "course_code": "24EE01HT0301",
+  "course_name": "JavaScript Programming Essentials",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to JavaScript Programming Environment, Core Syntax, Variables, Data",
+      "hours": null,
+      "topics": [
+        "Types, Control Structures, and Functions"
+      ],
+      "raw_text": "Types, Control Structures, and Functions."
+    },
+    {
+      "unit_number": 2,
+      "title": "Document Object Model (DOM) Manipulation and Event Handling, Introduction to APIs",
+      "hours": null,
+      "topics": [
+        "and Fetch Requests"
+      ],
+      "raw_text": "and Fetch Requests."
+    },
+    {
+      "unit_number": 3,
+      "title": "Front-end Components: JavaScript Libraries (e.g., jQuery) and Frameworks (e.g., React",
+      "hours": null,
+      "topics": [
+        "Basics), UI Design, and Animation Techniques"
+      ],
+      "raw_text": "Basics), UI Design, and Animation Techniques."
+    },
+    {
+      "unit_number": 4,
+      "title": "Backend Integration: JavaScript and Node.js Overview, Data Handling with JSON",
+      "hours": null,
+      "topics": [
+        "Working with REST APIs"
+      ],
+      "raw_text": "Working with REST APIs."
+    },
+    {
+      "unit_number": 5,
+      "title": "Use Cases of JavaScript Algorithms: Problem Solving in Web Applications, Full-stack",
+      "hours": null,
+      "topics": [
+        "Implementation Scenarios using Express.js and MongoDB"
+      ],
+      "raw_text": "Implementation Scenarios using Express.js and MongoDB."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -1,0 +1,92 @@
+{
+  "course_slug": "fundamentals-of-blockchain",
+  "course_code": "24CS08TH0403",
+  "course_name": "Fundamentals of Blockchain",
+  "source_file": "RBU-CSE-CS-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Blockchain Introduction",
+      "hours": null,
+      "topics": [
+        "Blockchain Technology Mechanisms & Networks",
+        "Blockchain Origins",
+        "Blockchain Objectives",
+        "Blockchain Users & Adoption",
+        "Blockchain Challenges",
+        "P2P Systems",
+        "Hash Pointers and Data Structures",
+        "Blockchain Transactions"
+      ],
+      "raw_text": "Blockchain Technology Mechanisms & Networks, Blockchain Origins, Blockchain Objectives, Blockchain Users & Adoption, Blockchain Challenges, P2P Systems, Hash Pointers and Data Structures, Blockchain Transactions"
+    },
+    {
+      "unit_number": 2,
+      "title": "Consensus Mechanisms and Security",
+      "hours": null,
+      "topics": [
+        "Permissioned Blockchain",
+        "Permisionless Blockchain",
+        "Different Consensus Mechanisms- Proof of Work",
+        "Proof of Stake",
+        "Proof of Activity",
+        "Proof of Burn",
+        "Proof of Elapsed Time",
+        "Proof of Authority",
+        "Proof of Importance",
+        "Distributed Denial-of-Service (DDoS) Attack",
+        "51% Attack",
+        "Double spending problem",
+        "Merkel Tree",
+        "Security Threats to Blockchain Technology"
+      ],
+      "raw_text": "Permissioned Blockchain, Permisionless Blockchain, Different Consensus Mechanisms- Proof of Work, Proof of Stake, Proof of Activity, Proof of Burn, Proof of Elapsed Time, Proof of Authority, Proof of Importance, Distributed Denial-of-Service (DDoS) Attack, 51% Attack, Double spending problem, Merkel Tree, Security Threats to Blockchain Technology"
+    },
+    {
+      "unit_number": 3,
+      "title": "Cryptography Fundamentals",
+      "hours": null,
+      "topics": [
+        "Encryption, Digital Signatures, Public-Key Cryptography, Private Key Cryptography"
+      ],
+      "raw_text": "Encryption, Digital Signatures, Public-Key Cryptography, Private Key Cryptography"
+    },
+    {
+      "unit_number": 4,
+      "title": "Cryptocurrency and Wallets",
+      "hours": null,
+      "topics": [
+        "Types of Wallets",
+        "Desktop Wallets",
+        "App-based Wallets",
+        "Browser-based Wallets",
+        "Metamask",
+        "Creating an Account in Metamask",
+        "Use of Faucet to Fund Wallet",
+        "Transfer of Cryptocurrency in Metamask"
+      ],
+      "raw_text": "Types of Wallets, Desktop Wallets, App-based Wallets, Browser-based Wallets, Metamask, Creating an Account in Metamask, Use of Faucet to Fund Wallet, Transfer of Cryptocurrency in Metamask."
+    },
+    {
+      "unit_number": 5,
+      "title": "Smart Contracts and Ethereum",
+      "hours": null,
+      "topics": [
+        "Overview of Ethereum",
+        "Writing Smart Contracts in Solidity",
+        "Remix IDE",
+        "Different Networks of Ethereum",
+        "Understanding Blocks in Blockchain",
+        "Compilation and Deployment of Smart Contracts in Remix"
+      ],
+      "raw_text": "Overview of Ethereum, Writing Smart Contracts in Solidity, Remix IDE, Different Networks of Ethereum, Understanding Blocks in Blockchain, Compilation and Deployment of Smart Contracts in Remix."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260725,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

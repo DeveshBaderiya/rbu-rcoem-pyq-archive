@@ -1,0 +1,93 @@
+{
+  "course_slug": "advanced-biomechanics",
+  "course_code": "BMT401-2",
+  "course_name": "Advanced Biomechanics",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Metabolism",
+      "hours": 7,
+      "topics": [
+        "Metabolism",
+        "Heat and Power Energy conservation in Human Body",
+        "Energy Storage mechanisms",
+        "Metabolic Rates",
+        "Introduction to Heat Transfer",
+        "Modes of Heat Transfer",
+        "Heat balance Sheet",
+        "Concept of heat Generation in Human Body",
+        "Body Temperature Regulation Mechanism"
+      ],
+      "raw_text": "Metabolism, Heat and Power Energy conservation in Human Body, Energy Storage mechanisms, Metabolic Rates, Introduction to Heat Transfer, Modes of Heat Transfer, Heat balance Sheet, Concept of heat Generation in Human Body, Body Temperature Regulation Mechanism"
+    },
+    {
+      "unit_number": 2,
+      "title": "Physics of Lungs and Breathing Physics of breathing",
+      "hours": 7,
+      "topics": [
+        "Physics of Lungs and Breathing Physics of breathing",
+        "Construction of Alveoli",
+        "Air Flow during breathing",
+        "Mechanical model of human respiratory system",
+        "Inspiration and Expiration cycle",
+        "Higher Elevation breathing cycle",
+        "Work Required to Breathe"
+      ],
+      "raw_text": "Physics of Lungs and Breathing Physics of breathing, Construction of Alveoli, Air Flow during breathing, Mechanical model of human respiratory system, Inspiration and Expiration cycle, Higher Elevation breathing cycle, Work Required to Breathe"
+    },
+    {
+      "unit_number": 3,
+      "title": "Mechanics of Sound Speech and Hearing Physics of Sound",
+      "hours": 7,
+      "topics": [
+        "Mechanics of Sound Speech and Hearing Physics of Sound",
+        "Sound Generation by Vocal Chords",
+        "Intensity of sound waves",
+        "Resonant Cavities in Human Body",
+        "Energetics of Speaking",
+        "Auditory Sensitivity",
+        "Connections to hearing perception",
+        "Energy Transfer in sound production"
+      ],
+      "raw_text": "Mechanics of Sound Speech and Hearing Physics of Sound, Sound Generation by Vocal Chords, Intensity of sound waves, Resonant Cavities in Human Body, Energetics of Speaking, Auditory Sensitivity, Connections to hearing perception, Energy Transfer in sound production"
+    },
+    {
+      "unit_number": 4,
+      "title": "Mechanics of Light Optics and Vision",
+      "hours": 7,
+      "topics": [
+        "Mechanics of Light Optics and Vision",
+        "Mechanics of vision",
+        "focussing and imaging with lenses",
+        "Combination of lenses for refractive surfaces",
+        "Transmission of light within the eye Field of view and stereoscopic vision",
+        "Types of vision impairment"
+      ],
+      "raw_text": "Mechanics of Light Optics and Vision | Mechanics of vision, focussing and imaging with lenses, Combination of lenses for refractive surfaces, Transmission of light within the eye Field of view and stereoscopic vision, Types of vision impairment,"
+    },
+    {
+      "unit_number": 5,
+      "title": "Electrical and Magnetic Properties Review of electrical properties of ",
+      "hours": 7,
+      "topics": [
+        "Electrical and Magnetic Properties Review of electrical properties of body tissues",
+        "Nerve Conduction",
+        "Ion Channels",
+        "physics of senses",
+        "Electrical properties of heart",
+        "Signal transmission though brain",
+        "Magnetic properites of anxiom",
+        "Magnetic sense of nervous system"
+      ],
+      "raw_text": "Electrical and Magnetic Properties Review of electrical properties of body tissues, Nerve Conduction, Ion Channels, physics of senses, Electrical properties of heart, Signal transmission though brain, Magnetic properites of anxiom, Magnetic sense of nervous system"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

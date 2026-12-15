@@ -1,0 +1,77 @@
+{
+  "course_slug": "designing-with-arduino",
+  "course_code": "ECST398-1",
+  "course_name": "Designing with Arduino",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Arduino platform, Prototyping environment, electronic component overview, Arduino IDE, setting",
+      "hours": null,
+      "topics": [
+        "up the Arduino board",
+        "creating sketches",
+        "using Libraries",
+        "using example codes",
+        "Debugging using the Serial Monitor"
+      ],
+      "raw_text": "up the Arduino board, creating sketches, using Libraries, using example codes, Debugging using the Serial Monitor."
+    },
+    {
+      "unit_number": 2,
+      "title": "Arduino C, Data types, Decision making, Loops, Functions, Pointers, Structures, writing sketches",
+      "hours": null,
+      "topics": [
+        "using C"
+      ],
+      "raw_text": "using C."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sensors, Digital and Analog signals, Temperature sensors, Humidity sensors, Obstacle sensors",
+      "hours": null,
+      "topics": [
+        "Ultrasonic sensor, Accelerometer and gyroscope"
+      ],
+      "raw_text": "Ultrasonic sensor, Accelerometer and gyroscope."
+    },
+    {
+      "unit_number": 4,
+      "title": "Wired and Wireless communication, Communication Protocols- UART, TWI, SPI, Interfacing",
+      "hours": null,
+      "topics": [
+        "Communication Modules with Arduino"
+      ],
+      "raw_text": "Communication Modules with Arduino."
+    },
+    {
+      "unit_number": 5,
+      "title": "Interfacing Nokia5110 GLCD and SSD1306 OLED displays, displaying text, drawing geometrical",
+      "hours": null,
+      "topics": [
+        "shapes, displaying bitmaps on displays"
+      ],
+      "raw_text": "shapes, displaying bitmaps on displays."
+    },
+    {
+      "unit_number": 6,
+      "title": "Tone functions, melody generation, Motor interfacing - DC, Servo, Stepper motor with Arduino",
+      "hours": null,
+      "topics": [
+        "Tone functions",
+        "melody generation",
+        "Motor interfacing - DC",
+        "Servo",
+        "Stepper motor with Arduino"
+      ],
+      "raw_text": ""
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

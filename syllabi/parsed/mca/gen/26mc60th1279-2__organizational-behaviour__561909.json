@@ -1,0 +1,82 @@
+{
+  "course_slug": "organizational-behaviour",
+  "course_code": "26MC60TH1279-2",
+  "course_name": "Organizational Behaviour",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Organization Behaviour: Importance, Fundamental Concepts of",
+      "hours": null,
+      "topics": [
+        "Developing an OB Model",
+        "Challenges and Opportunities",
+        "Foundations of Individual Behaviour"
+      ],
+      "raw_text": "OB, Developing an OB Model, Challenges and Opportunities, Foundations of Individual Behaviour"
+    },
+    {
+      "unit_number": 2,
+      "title": "Personality and Perception: Personality \u2013 Meaning, Personality Frameworks, Personality and",
+      "hours": null,
+      "topics": [
+        "Situations",
+        "Perceptions \u2013 Meaning",
+        "Factors Influencing Perception",
+        "Perception Process",
+        "Perceptual Errors"
+      ],
+      "raw_text": "Situations, Perceptions \u2013 Meaning, Factors Influencing Perception, Perception Process, Perceptual Errors"
+    },
+    {
+      "unit_number": 3,
+      "title": "Attitudes, Motivation, and Values: Attitude \u2013 Components of Attitudes, Workplace Attitudes",
+      "hours": null,
+      "topics": [
+        "Organizational Commitment",
+        "Job Satisfaction Motivation \u2013 Definition",
+        "Early Theories of Motivation",
+        "Contemporary Theories of Motivation",
+        "Values \u2013 Sources and Types of Values (Values will be for self-study)"
+      ],
+      "raw_text": "Organizational Commitment, Job Satisfaction Motivation \u2013 Definition, Early Theories of Motivation, Contemporary Theories of Motivation, Values \u2013 Sources and Types of Values (Values will be for self-study)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Work Teams and Conflict Management: Concept of Group & Team, Stages of Group",
+      "hours": null,
+      "topics": [
+        "Formation",
+        "Group Properties",
+        "Creating Effective Teams",
+        "Turning individuals into team players",
+        "Conflict Management: Types and Loci of Conflict",
+        "The Conflict Process 31"
+      ],
+      "raw_text": "Formation, Group Properties, Creating Effective Teams, Turning individuals into team players, Conflict Management: Types and Loci of Conflict, The Conflict Process 31"
+    },
+    {
+      "unit_number": 5,
+      "title": "Organization Culture and Organizational Change: Organizational Culture: Purpose of",
+      "hours": null,
+      "topics": [
+        "Culture",
+        "How Employees Learn Culture",
+        "Creating and Sustaining Culture",
+        "Influencing Culture Organizational Change: Forces for Change",
+        "Planned Change",
+        "Resistance to Change",
+        "Approaches to Change",
+        "Facilitating Change"
+      ],
+      "raw_text": "Culture, How Employees Learn Culture, Creating and Sustaining Culture, Influencing Culture Organizational Change: Forces for Change, Planned Change, Resistance to Change, Approaches to Change, Facilitating Change"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

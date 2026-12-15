@@ -1,0 +1,93 @@
+{
+  "course_slug": "linear-algebra-and-integral-calculus",
+  "course_code": "25HS03TH0217",
+  "course_name": "Linear Algebra and Integral calculus",
+  "source_file": "RAI_-2025-26_Schemes-and-syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Linear Algebra",
+      "hours": null,
+      "topics": [
+        "7 Hours Rank-nullity theorem",
+        "System of linear equations",
+        "Symmetric, skew-symmetric and orthogonal matrices",
+        "Eigenvalues and eigenvectors",
+        "Diagonalization of matrices",
+        "Orthogonal transformation and quadratic to canonical forms",
+        "Introduction to n-dimensional space",
+        "Singular value decomposition and its application in reducing the dimensionality of images and data"
+      ],
+      "raw_text": "7 Hours Rank-nullity theorem; System of linear equations; Symmetric, skew-symmetric and orthogonal matrices; Eigenvalues and eigenvectors; Diagonalization of matrices; Orthogonal transformation and quadratic to canonical forms, Introduction to n-dimensional space, Singular value decomposition and its application in reducing the dimensionality of images and data ."
+    },
+    {
+      "unit_number": 2,
+      "title": "Integral Calculus",
+      "hours": null,
+      "topics": [
+        "7Hours Evaluation of definite and improper integrals",
+        "Beta and Gamma functions and their properties",
+        "Tracing of curves(Cartesian form)"
+      ],
+      "raw_text": "7Hours Evaluation of definite and improper integrals; Beta and Gamma functions and their properties; Tracing of curves(Cartesian form)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Multiple Integral",
+      "hours": null,
+      "topics": [
+        "8 Hours Multiple Integration: Double and triple integrals (Cartesian and polar)",
+        "change of order of integration in double integrals",
+        "Change of variables (Cartesian to polar)",
+        "Applications: area",
+        "mass and volume by double integration",
+        "Center of mass and Gravity (basic concepts)"
+      ],
+      "raw_text": "8 Hours Multiple Integration: Double and triple integrals (Cartesian and polar), change of order of integration in double integrals, Change of variables (Cartesian to polar), Applications: area, mass and volume by double integration, Center of mass and Gravity (basic concepts)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Vector Calculus (Differentiation)",
+      "hours": null,
+      "topics": [
+        "7 Hours Scalar point function",
+        "Vector point function",
+        "vector differentiation",
+        "gradient",
+        "divergence and curl",
+        "directional derivatives with their physical interpretations",
+        "solenoidal and irrotational motions",
+        "Scalar potential function"
+      ],
+      "raw_text": "7 Hours Scalar point function, Vector point function, vector differentiation, gradient, divergence and curl, directional derivatives with their physical interpretations, solenoidal and irrotational motions, Scalar potential function."
+    },
+    {
+      "unit_number": 5,
+      "title": "Vector Calculus (Integration)",
+      "hours": null,
+      "topics": [
+        "7 Hours Vector integration: Line integrals",
+        "work done",
+        "conservative fields",
+        "surface integrals and volume integrals",
+        "Stoke's theorem",
+        "Gauss divergence theorem",
+        "Green's theorem and their simple applications",
+        "Topics for self-learning Rolle\u2018s theorem",
+        "Mean value theorems",
+        "Indeterminate forms",
+        "Applications of definite integrals to evaluate perimeter",
+        "area",
+        "surface areas and volumes of revolutions"
+      ],
+      "raw_text": "7 Hours Vector integration: Line integrals, work done, conservative fields, surface integrals and volume integrals, Stoke's theorem, Gauss divergence theorem, Green's theorem and their simple applications. Topics for self-learning Rolle\u2018s theorem, Mean value theorems, Indeterminate forms, Applications of definite integrals to evaluate perimeter, area, surface areas and volumes of revolutions."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260818,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

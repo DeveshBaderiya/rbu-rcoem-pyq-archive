@@ -1,0 +1,82 @@
+{
+  "course_slug": "fabrication-practices-vesc",
+  "course_code": "24ES03TH0205",
+  "course_name": "Fabrication Practices VESC",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "09 Hrs",
+      "hours": null,
+      "topics": [
+        "Introduction to foundries",
+        "metal casting",
+        "types of sand",
+        "introduction to moulding tools & different casting process"
+      ],
+      "raw_text": "Introduction to foundries, metal casting, types of sand, introduction to moulding tools & different casting process."
+    },
+    {
+      "unit_number": 2,
+      "title": "09 Hrs",
+      "hours": null,
+      "topics": [
+        "Fundamentals of metal cutting",
+        "lathe machine specification and operations",
+        "metal cutting parameters",
+        "single point cutting tool"
+      ],
+      "raw_text": "Fundamentals of metal cutting, lathe machine specification and operations, metal cutting parameters, single point cutting tool"
+    },
+    {
+      "unit_number": 3,
+      "title": "9 Hrs",
+      "hours": null,
+      "topics": [
+        "Fundamentals of metal cutting",
+        "Lathe machine specification and operations",
+        "metal cutting parameters",
+        "single point cutting tool"
+      ],
+      "raw_text": "Fundamentals of metal cutting, Lathe machine specification and operations, metal cutting parameters, single point cutting tool"
+    },
+    {
+      "unit_number": 4,
+      "title": "9 Hrs",
+      "hours": null,
+      "topics": [
+        "Smithy and forging",
+        "hot working and cold working of metals",
+        "forging tools like chisels",
+        "hammers",
+        "types of furnaces"
+      ],
+      "raw_text": "Smithy and forging, hot working and cold working of metals, forging tools like chisels, hammers, types of furnaces"
+    },
+    {
+      "unit_number": 5,
+      "title": "9 Hrs",
+      "hours": null,
+      "topics": [
+        "Fitting operations and associated measuring and marking tools, sheet metal operations"
+      ],
+      "raw_text": "Fitting operations and associated measuring and marking tools, sheet metal operations."
+    },
+    {
+      "unit_number": 6,
+      "title": "Metal Joining Process, Types of Welding, Mechanics of Welding, Soldering and Brazing",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2024-25 44 of 151"
+      ],
+      "raw_text": "Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 44 of 151"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

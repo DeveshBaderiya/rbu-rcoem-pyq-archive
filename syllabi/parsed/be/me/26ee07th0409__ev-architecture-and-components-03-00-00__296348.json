@@ -1,0 +1,75 @@
+{
+  "course_slug": "ev-architecture-and-components-03-00-00",
+  "course_code": "26EE07TH0409",
+  "course_name": "EV Architecture and Components 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO EV ARCHITECTURE",
+      "hours": null,
+      "topics": [
+        "Overview of electric vehicles: BEV",
+        "HEV",
+        "PHEV and FCEV",
+        "basic concept of EV architecture and subsystems",
+        "comparison with conventional vehicles"
+      ],
+      "raw_text": "Overview of electric vehicles: BEV, HEV, PHEV and FCEV, basic concept of EV architecture and subsystems, comparison with conventional vehicles."
+    },
+    {
+      "unit_number": 2,
+      "title": "EV POWERTRAIN CONFIGURATIONS",
+      "hours": null,
+      "topics": [
+        "Basic concept of series",
+        "parallel and series-parallel hybrid configurations",
+        "overview of powertrain sizing considerations",
+        "basic concept of regenerative braking"
+      ],
+      "raw_text": "Basic concept of series, parallel and series-parallel hybrid configurations, overview of powertrain sizing considerations, basic concept of regenerative braking."
+    },
+    {
+      "unit_number": 3,
+      "title": "ELECTRIC MOTORS AND POWER ELECTRONICS IN EVS",
+      "hours": null,
+      "topics": [
+        "Overview of traction motors used in EVs",
+        "basic concept of power electronic converters in EVs",
+        "overview of motor drive and control",
+        "Teaching and Evaluation Scheme Session: 2026-27 249 of 257"
+      ],
+      "raw_text": "Overview of traction motors used in EVs, basic concept of power electronic converters in EVs, overview of motor drive and control. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 249 of 257"
+    },
+    {
+      "unit_number": 4,
+      "title": "EV BATTERY AND CHARGING SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Basic concept of EV battery types and characteristics",
+        "overview of the battery management system (BMS)",
+        "basic concept of EV charging methods and standards"
+      ],
+      "raw_text": "Basic concept of EV battery types and characteristics, overview of the battery management system (BMS), basic concept of EV charging methods and standards."
+    },
+    {
+      "unit_number": 5,
+      "title": "EV SUBSYSTEM INTEGRATION",
+      "hours": null,
+      "topics": [
+        "Basic concept of integration of motor",
+        "battery and power electronics",
+        "overview of thermal management in EVs",
+        "case studies of EV architecture"
+      ],
+      "raw_text": "Basic concept of integration of motor, battery and power electronics, overview of thermal management in EVs, case studies of EV architecture."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

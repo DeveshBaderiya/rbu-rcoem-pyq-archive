@@ -1,0 +1,133 @@
+{
+  "course_slug": "design-and-manufacturing-of-implants-and-prostheses",
+  "course_code": "BMT405",
+  "course_name": "Design and Manufacturing of Implants and Prostheses",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Material Selection for Implant/Prosthesis Design: Biocompatibility",
+      "hours": 6,
+      "topics": [
+        "Material Selection for Implant/Prosthesis Design: Biocompatibility",
+        "Sterilization",
+        "Biomaterials",
+        "Classification",
+        "Regulatory Requirements for Medical Implants and Prosthesis",
+        "Attributes and Features of Bio Compatible Materials",
+        "Physical Properties",
+        "Metals for Implants",
+        "Crystal Structure",
+        "Physical Properties of Metals",
+        "Crystal Structures",
+        "Packing Efficiency Calculation",
+        "Corrosion Treatments",
+        "Introduction to Heat Treatment",
+        "Ceramics",
+        "Properties of Ceramics",
+        "Processing of Ceramics for Implants",
+        "Polymers",
+        "and their processing"
+      ],
+      "raw_text": "Material Selection for Implant/Prosthesis Design: Biocompatibility, Sterilization, Biomaterials, Classification, Regulatory Requirements for Medical Implants and Prosthesis, Attributes and Features of Bio Compatible Materials, Physical Properties, Metals for Implants, Crystal Structure, Physical Properties of Metals, Crystal Structures, Packing Efficiency Calculation, Corrosion Treatments, Introduction to Heat Treatment, Ceramics, Properties of Ceramics, Processing of Ceramics for Implants, Polymers, and their processing |"
+    },
+    {
+      "unit_number": 2,
+      "title": "Mechanical Behaviour of Structural Tissues: Tissue Building Blocks",
+      "hours": 6,
+      "topics": [
+        "Mechanical Behaviour of Structural Tissues: Tissue Building Blocks",
+        "Mechanism of Pull in a muscle",
+        "Load Bearing Tissues",
+        "Enamel and Dentin",
+        "Mechanics of Human Bone",
+        "Elasticity",
+        "Stress Strain Curves in Natural Bone",
+        "Introduction to bending theory",
+        "Principal Stresses and Strain",
+        "Mohr\u2019s Circle",
+        "Composite Member Analysis",
+        "Modifying Material Cross section for improving bone absorption"
+      ],
+      "raw_text": "Mechanical Behaviour of Structural Tissues: Tissue Building Blocks, Mechanism of Pull in a muscle, Load Bearing Tissues, Enamel and Dentin, Mechanics of Human Bone, Elasticity, Stress Strain Curves in Natural Bone, Introduction to bending theory, Principal Stresses and Strain, Mohr\u2019s Circle, Composite Member Analysis, Modifying Material Cross section for improving bone absorption,"
+    },
+    {
+      "unit_number": 3,
+      "title": "Failure Theories and Viscoelasticity Introduction to Viscoelasticity",
+      "hours": 7,
+      "topics": [
+        "Failure Theories and Viscoelasticity Introduction to Viscoelasticity",
+        "Material properties",
+        "Tissues as Viscoelastic Solids",
+        "first order Viscoelastic models",
+        "Generalized linear viscoelasticity",
+        "Failure Theories",
+        "Maximum Principal Stress Theory",
+        "Tresca\u2019s theory",
+        "Von Misses Theory",
+        "Maximum Normal Stress Theory",
+        "Stress Concentration Factor",
+        "Notch Sensitivity",
+        "Stress Distribution in Total join replacement"
+      ],
+      "raw_text": "Failure Theories and Viscoelasticity Introduction to Viscoelasticity, Material properties, Tissues as Viscoelastic Solids, first order Viscoelastic models, Generalized linear viscoelasticity, Failure Theories, Maximum Principal Stress Theory, Tresca\u2019s theory, Von Misses Theory, Maximum Normal Stress Theory, Stress Concentration Factor, Notch Sensitivity, Stress Distribution in Total join replacement"
+    },
+    {
+      "unit_number": 4,
+      "title": "Fracture Mechanics",
+      "hours": 7,
+      "topics": [
+        "Fracture Mechanics",
+        "Implant Wear and Fatigue Introduction to Fracture Mechanics",
+        "Crack Propagation",
+        "Linear Elastic Fracture Mechanics",
+        "Elastoplastic Fracture Mechanics",
+        "Fracture mechanisms in structural materials",
+        "Fatigue terminology",
+        "Fatigue Fracture of Trapezoidal Hip Stems",
+        "Wear mechanism",
+        "Lubrication",
+        "Surface Contact Mechanics",
+        "hertzian Stresses",
+        "Surface Contact in Biomaterials"
+      ],
+      "raw_text": "Fracture Mechanics , Implant Wear and Fatigue Introduction to Fracture Mechanics, Crack Propagation, Linear Elastic Fracture Mechanics, Elastoplastic Fracture Mechanics, Fracture mechanisms in structural materials, Fatigue terminology, Fatigue Fracture of Trapezoidal Hip Stems, Wear mechanism, Lubrication, Surface Contact Mechanics, hertzian Stresses, Surface Contact in Biomaterials"
+    },
+    {
+      "unit_number": 5,
+      "title": "Implant Manufacturing Process Introduction to Implant Manufacturing Pr",
+      "hours": 7,
+      "topics": [
+        "Implant Manufacturing Process Introduction to Implant Manufacturing Process",
+        "Machining",
+        "Casting Forming",
+        "Plastic Working Process",
+        "Data Conversion from CT scan to STL and Additive Manufacturing of Implants"
+      ],
+      "raw_text": "Implant Manufacturing Process Introduction to Implant Manufacturing Process, Machining, Casting Forming, Plastic Working Process, Data Conversion from CT scan to STL and Additive Manufacturing of Implants,"
+    },
+    {
+      "unit_number": 6,
+      "title": "Cardiovascular Devices",
+      "hours": 7,
+      "topics": [
+        "Cardiovascular Devices",
+        "Maxillofacial Devices",
+        "Soft Tissue Implants Historical Perspectives",
+        "Cardiovascular Anatomy",
+        "Load bearing devices",
+        "Oral and Maxillofacial Anatomy",
+        "Dental Implants",
+        "and Introduction to Soft Tissue Implants"
+      ],
+      "raw_text": "Cardiovascular Devices, Maxillofacial Devices, Soft Tissue Implants Historical Perspectives, Cardiovascular Anatomy, Load bearing devices, Oral and Maxillofacial Anatomy, Dental Implants, and Introduction to Soft Tissue Implants"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

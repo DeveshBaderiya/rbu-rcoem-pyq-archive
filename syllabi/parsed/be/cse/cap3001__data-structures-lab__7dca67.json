@@ -1,0 +1,25 @@
+{
+  "course_slug": "data-structures-lab",
+  "course_code": "CAP3001",
+  "course_name": "Data Structures Lab",
+  "source_file": "RBU-CSE-AIML-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Experiments based on CAT3001 Syllabus in C, C++, Java",
+      "hours": null,
+      "topics": [
+        "Experiments based on CAT3001 Syllabus in C, C++, Java",
+        "Few lab sessions shall be conducted using virtual lab platforms to enhance learning experiences and accessibility"
+      ],
+      "raw_text": "Experiments based on CAT3001 Syllabus in C, C++, Java. Few lab sessions shall be conducted using virtual lab platforms to enhance learning experiences and accessibility."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260729,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

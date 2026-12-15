@@ -1,0 +1,37 @@
+{
+  "course_slug": "mechanical-marvels",
+  "course_code": "MET1001",
+  "course_name": "Mechanical Marvels",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Progression in Mechanical Engineering from Ancient to Modern",
+      "hours": null,
+      "topics": [
+        "Progression in Mechanical Engineering from Ancient to Modern",
+        "Mechanical Engineering in day to day life",
+        "Technical Disruptions",
+        "Cutting edge technologies in Mechanical Engineering Like Drone",
+        "Robots",
+        "Electric vehicles",
+        "UAS",
+        "Space Technology",
+        "Defence Technology",
+        "Marine Technology",
+        "Future Fuels",
+        "Advanced Materials",
+        "green manufacturing",
+        "modern machines and infrastructure etc. 26"
+      ],
+      "raw_text": "Progression in Mechanical Engineering from Ancient to Modern, Mechanical Engineering in day to day life, Technical Disruptions, Cutting edge technologies in Mechanical Engineering Like Drone, Robots, Electric vehicles, UAS, Space Technology, Defence Technology, Marine Technology, Future Fuels, Advanced Materials , green manufacturing, modern machines and infrastructure etc. 26"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

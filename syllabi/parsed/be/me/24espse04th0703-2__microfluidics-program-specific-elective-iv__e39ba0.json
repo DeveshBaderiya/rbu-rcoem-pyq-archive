@@ -1,0 +1,79 @@
+{
+  "course_slug": "microfluidics-program-specific-elective-iv",
+  "course_code": "24ESPSE04TH0703-2",
+  "course_name": "Microfluidics (Program Specific Elective-IV)",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Microfluidics",
+      "hours": null,
+      "topics": [
+        "Overview",
+        "applications",
+        "physics at microscale",
+        "Reynolds number",
+        "continuum hypothesis",
+        "scaling laws. 09 Hrs"
+      ],
+      "raw_text": "Overview, applications, physics at microscale, Reynolds number, continuum hypothesis, scaling laws. 09 Hrs."
+    },
+    {
+      "unit_number": 2,
+      "title": "Microscale Fluid Flow",
+      "hours": null,
+      "topics": [
+        "Laminar flow",
+        "Hagen\u2013Poiseuille equation",
+        "electrokinetic phenomena",
+        "mixing and diffusion. 09 Hrs",
+        "Teaching and Evaluation Scheme Session: 2024-25 107 of 151"
+      ],
+      "raw_text": "Laminar flow, Hagen\u2013Poiseuille equation, electrokinetic phenomena, mixing and diffusion. 09 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 107 of 151"
+    },
+    {
+      "unit_number": 3,
+      "title": "Microscale Heat and Mass Transfer",
+      "hours": null,
+      "topics": [
+        "Conduction and convection in microchannels",
+        "thermal management",
+        "chemical transport. 09 Hrs"
+      ],
+      "raw_text": "Conduction and convection in microchannels, thermal management, chemical transport. 09 Hrs."
+    },
+    {
+      "unit_number": 4,
+      "title": "Microfabrication Techniques",
+      "hours": null,
+      "topics": [
+        "Photolithography",
+        "soft lithography",
+        "etching",
+        "polymer microfabrication",
+        "bonding.. 09 Hrs"
+      ],
+      "raw_text": "Photolithography, soft lithography, etching, polymer microfabrication, bonding.. 09 Hrs."
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications of Microfluidics",
+      "hours": null,
+      "topics": [
+        "Lab-on-chip systems",
+        "point-of-care diagnostics",
+        "drug delivery",
+        "DNA analysis",
+        "environmental sensors. 09 Hrs"
+      ],
+      "raw_text": "Lab-on-chip systems, point-of-care diagnostics, drug delivery, DNA analysis, environmental sensors. 09 Hrs."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

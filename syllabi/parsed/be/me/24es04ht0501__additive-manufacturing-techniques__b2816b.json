@@ -1,0 +1,82 @@
+{
+  "course_slug": "additive-manufacturing-techniques",
+  "course_code": "24ES04HT0501",
+  "course_name": "Additive Manufacturing Techniques",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Additive Manufacturing (AM)",
+      "hours": null,
+      "topics": [
+        "Definition, history, and evolution of AM",
+        "Comparison with subtractive and formative manufacturing",
+        "Classification of AM processes Vat photopolymerization",
+        "material extrusion",
+        "powder bed fusion",
+        "binder jetting",
+        "etc",
+        "Advantages, limitations, and applications of AM"
+      ],
+      "raw_text": "09 Hrs. \u2022 Definition, history, and evolution of AM. \u2022 Comparison with subtractive and formative manufacturing. \u2022 Classification of AM processes Vat photopolymerization, material extrusion, powder bed fusion, binder jetting, etc. \u2022 Advantages, limitations, and applications of AM. ."
+    },
+    {
+      "unit_number": 2,
+      "title": "Additive Manufacturing Processes",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2024-25 135 of 151",
+        "Vat Photopolymerization (SLA, DLP) \u2013 Process, materials, applications",
+        "Material Extrusion (FDM/FFF) \u2013 Process, equipment, filament materials",
+        "Powder Bed Fusion (SLS, SLM, EBM) \u2013 Mechanisms, lasers/electron beams, materials",
+        "Binder Jetting and Material Jetting \u2013 Working principles and applications",
+        "Sheet Lamination & Directed Energy Deposition (DED)"
+      ],
+      "raw_text": "09 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 135 of 151 \u2022 Vat Photopolymerization (SLA, DLP) \u2013 Process, materials, applications. \u2022 Material Extrusion (FDM/FFF) \u2013 Process, equipment, filament materials. \u2022 Powder Bed Fusion (SLS, SLM, EBM) \u2013 Mechanisms, lasers/electron beams, materials. \u2022 Binder Jetting and Material Jetting \u2013 Working principles and applications. \u2022 Sheet Lamination & Directed Energy Deposition (DED). \u2022"
+    },
+    {
+      "unit_number": 3,
+      "title": "Materials for Additive Manufacturing",
+      "hours": null,
+      "topics": [
+        "Polymers: Thermoplastics (PLA, ABS, Nylon), thermosets",
+        "Metals: Titanium, Aluminum, Stainless steel, Inconel",
+        "Ceramics and composites in AM",
+        "Material behavior, process-material compatibility, mechanical properties"
+      ],
+      "raw_text": "09 Hrs. \u2022 Polymers: Thermoplastics (PLA, ABS, Nylon), thermosets. \u2022 Metals: Titanium, Aluminum, Stainless steel, Inconel. \u2022 Ceramics and composites in AM. \u2022 Material behavior, process-material compatibility, mechanical properties."
+    },
+    {
+      "unit_number": 4,
+      "title": "Design for Additive Manufacturing (DfAM)",
+      "hours": null,
+      "topics": [
+        "Principles of DfAM",
+        "Topology optimization and lattice structures",
+        "Support structures and build orientation",
+        "CAD tools and file formats (STL, AMF)",
+        "Design rules and constraints in AM"
+      ],
+      "raw_text": "09 Hrs. \u2022 Principles of DfAM. \u2022 Topology optimization and lattice structures. \u2022 Support structures and build orientation. \u2022 CAD tools and file formats (STL, AMF). \u2022 Design rules and constraints in AM. \u2022"
+    },
+    {
+      "unit_number": 5,
+      "title": "Post-Processing and Applications",
+      "hours": null,
+      "topics": [
+        "Post-processing techniques: Heat treatment, surface finishing, machining, infiltration",
+        "Inspection, testing, and quality assurance",
+        "Applications: Aerospace, biomedical, automotive, architecture, tooling",
+        "Sustainability and economic aspects of AM"
+      ],
+      "raw_text": "09 Hrs. \u2022 Post-processing techniques: Heat treatment, surface finishing, machining, infiltration. \u2022 Inspection, testing, and quality assurance. \u2022 Applications: Aerospace, biomedical, automotive, architecture, tooling. \u2022 Sustainability and economic aspects of AM."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

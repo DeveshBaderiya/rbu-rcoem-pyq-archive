@@ -1,0 +1,79 @@
+{
+  "course_slug": "instrumentation-and-control-03-02-02",
+  "course_code": "25ES04TP0504",
+  "course_name": "Instrumentation and Control 03-02-02",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "FUNDAMENTALS OF MEASUREMENT SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Elements of a generalized measurement system",
+        "static and dynamic characteristics of instruments",
+        "errors in measurement",
+        "basic concept of calibration",
+        "classification of transducers"
+      ],
+      "raw_text": "06 Hrs. Elements of a generalized measurement system, static and dynamic characteristics of instruments, errors in measurement, basic concept of calibration, classification of transducers."
+    },
+    {
+      "unit_number": 2,
+      "title": "TRANSDUCERS FOR MECHANICAL MEASUREMENTS",
+      "hours": null,
+      "topics": [
+        "Transducers for displacement",
+        "velocity and acceleration measurement",
+        "strain gauges and load cells",
+        "overview of transducers for pressure",
+        "temperature and flow measurement"
+      ],
+      "raw_text": "08 Hrs. Transducers for displacement, velocity and acceleration measurement, strain gauges and load cells, overview of transducers for pressure, temperature and flow measurement."
+    },
+    {
+      "unit_number": 3,
+      "title": "MATHEMATICAL MODELING OF CONTROL SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Concept of open loop and closed loop control systems",
+        "mathematical modeling of mechanical and electrical systems",
+        "transfer function representation",
+        "block diagram reduction",
+        "basic concept of signal flow graphs",
+        "Teaching and Evaluation Scheme Session: 2025-26 99 of 148"
+      ],
+      "raw_text": "08 Hrs. Concept of open loop and closed loop control systems, mathematical modeling of mechanical and electrical systems, transfer function representation, block diagram reduction, basic concept of signal flow graphs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 99 of 148"
+    },
+    {
+      "unit_number": 4,
+      "title": "TIME AND FREQUENCY RESPONSE ANALYSIS",
+      "hours": null,
+      "topics": [
+        "Time response of first and second order systems",
+        "time domain specifications",
+        "steady state error analysis",
+        "basic concept of frequency response and the Bode plot"
+      ],
+      "raw_text": "09 Hrs. Time response of first and second order systems, time domain specifications, steady state error analysis, basic concept of frequency response and the Bode plot."
+    },
+    {
+      "unit_number": 5,
+      "title": "STABILITY ANALYSIS OF CONTROL SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Concept of stability",
+        "Routh-Hurwitz stability criterion",
+        "basic concept of the root locus technique",
+        "introduction to PID controllers and their application in control systems"
+      ],
+      "raw_text": "08 Hrs. Concept of stability, Routh-Hurwitz stability criterion, basic concept of the root locus technique, introduction to PID controllers and their application in control systems."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

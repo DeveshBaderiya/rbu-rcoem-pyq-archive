@@ -1,0 +1,72 @@
+{
+  "course_slug": "cloud-security-fundamentals-google-cloud-cyber-security-certificate-03-00-00",
+  "course_code": "26CS01TH0607-2",
+  "course_name": "Cloud Security Fundamentals + Google Cloud Cyber Security Certificate 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "FUNDAMENTALS OF CLOUD SECURITY",
+      "hours": null,
+      "topics": [
+        "Basic concept of cloud security concepts and principles",
+        "overview of the shared responsibility model",
+        "basic concept of common cloud security threats",
+        "Teaching and Evaluation Scheme Session: 2026-27 236 of 257"
+      ],
+      "raw_text": "Basic concept of cloud security concepts and principles, overview of the shared responsibility model, basic concept of common cloud security threats. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 236 of 257"
+    },
+    {
+      "unit_number": 2,
+      "title": "IDENTITY AND ACCESS MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "Basic concept of identity and access management (IAM)",
+        "overview of roles and permissions on GCP",
+        "basic concept of multi-factor authentication"
+      ],
+      "raw_text": "Basic concept of identity and access management (IAM), overview of roles and permissions on GCP, basic concept of multi-factor authentication."
+    },
+    {
+      "unit_number": 3,
+      "title": "DATA PROTECTION AND ENCRYPTION",
+      "hours": null,
+      "topics": [
+        "Basic concept of data protection in the cloud",
+        "overview of encryption at rest and in transit",
+        "basic concept of key management services"
+      ],
+      "raw_text": "Basic concept of data protection in the cloud, overview of encryption at rest and in transit, basic concept of key management services."
+    },
+    {
+      "unit_number": 4,
+      "title": "NETWORK SECURITY AND THREAT DETECTION",
+      "hours": null,
+      "topics": [
+        "Basic concept of network security on GCP: firewalls and VPC service controls",
+        "overview of threat detection tools on GCP",
+        "basic concept of security monitoring and logging"
+      ],
+      "raw_text": "Basic concept of network security on GCP: firewalls and VPC service controls, overview of threat detection tools on GCP, basic concept of security monitoring and logging."
+    },
+    {
+      "unit_number": 5,
+      "title": "PREPARATION FOR CLOUD SECURITY CERTIFICATION",
+      "hours": null,
+      "topics": [
+        "Overview of foundational cloud security certification domains",
+        "basic concept of hands-on use of GCP security tools",
+        "case studies of cloud security incidents",
+        "overview of certification preparation guidance"
+      ],
+      "raw_text": "Overview of foundational cloud security certification domains, basic concept of hands-on use of GCP security tools, case studies of cloud security incidents, overview of certification preparation guidance."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

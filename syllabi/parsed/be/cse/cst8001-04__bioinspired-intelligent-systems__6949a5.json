@@ -1,0 +1,92 @@
+{
+  "course_slug": "bioinspired-intelligent-systems",
+  "course_code": "CST8001-04",
+  "course_name": "Bioinspired Intelligent Systems",
+  "source_file": "B.-Tech-CSE-NEP-2023-24-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Bioinspired Computing",
+      "hours": null,
+      "topics": [
+        "Overview of natural computing paradigms",
+        "Biological inspiration in computing",
+        "Complex adaptive systems",
+        "Self-organization and emergence",
+        "Comparison of bioinspired approaches",
+        "Applications and case studies"
+      ],
+      "raw_text": "Overview of natural computing paradigms, Biological inspiration in computing, Complex adaptive systems, Self-organization and emergence, Comparison of bioinspired approaches, Applications and case studies."
+    },
+    {
+      "unit_number": 2,
+      "title": "Evolutionary Computation",
+      "hours": null,
+      "topics": [
+        "Genetic Algorithms (GA): representation",
+        "selection",
+        "crossover",
+        "mutation",
+        "Genetic Programming",
+        "Evolution Strategies",
+        "Differential Evolution",
+        "Multi-objective evolutionary optimization (NSGA-II)",
+        "Convergence and diversity in evolutionary algorithms"
+      ],
+      "raw_text": "Genetic Algorithms (GA): representation, selection, crossover, mutation, Genetic Programming, Evolution Strategies, Differential Evolution, Multi-objective evolutionary optimization (NSGA-II), Convergence and diversity in evolutionary algorithms."
+    },
+    {
+      "unit_number": 3,
+      "title": "Swarm Intelligence",
+      "hours": null,
+      "topics": [
+        "Particle Swarm Optimization (PSO)",
+        "Ant Colony Optimization (ACO)",
+        "Artificial Bee Colony (ABC) algorithm",
+        "Firefly algorithm",
+        "Cuckoo Search",
+        "Applications in routing",
+        "scheduling",
+        "and optimization problems"
+      ],
+      "raw_text": "Particle Swarm Optimization (PSO), Ant Colony Optimization (ACO), Artificial Bee Colony (ABC) algorithm, Firefly algorithm, Cuckoo Search, Applications in routing, scheduling, and optimization problems."
+    },
+    {
+      "unit_number": 4,
+      "title": "Neural and Immune-Inspired Computing",
+      "hours": null,
+      "topics": [
+        "Biological neuron and Artificial Neural Networks recap",
+        "Spiking Neural Networks",
+        "Artificial Immune Systems: clonal selection",
+        "negative selection",
+        "Immune network theory",
+        "Applications in anomaly detection and pattern recognition"
+      ],
+      "raw_text": "Biological neuron and Artificial Neural Networks recap, Spiking Neural Networks, Artificial Immune Systems: clonal selection, negative selection, Immune network theory, Applications in anomaly detection and pattern recognition."
+    },
+    {
+      "unit_number": 5,
+      "title": "Hybrid Bioinspired Systems and Applications",
+      "hours": null,
+      "topics": [
+        "Hybridization of bioinspired algorithms",
+        "Neuro-fuzzy and evolutionary-neural hybrids",
+        "DNA computing and membrane computing overview",
+        "Applications in robotics",
+        "optimization",
+        "healthcare",
+        "and IoT",
+        "Case studies of bioinspired system design"
+      ],
+      "raw_text": "Hybridization of bioinspired algorithms, Neuro-fuzzy and evolutionary-neural hybrids, DNA computing and membrane computing overview, Applications in robotics, optimization, healthcare, and IoT, Case studies of bioinspired system design."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

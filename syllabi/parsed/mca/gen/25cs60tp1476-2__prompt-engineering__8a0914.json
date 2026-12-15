@@ -1,0 +1,105 @@
+{
+  "course_slug": "prompt-engineering",
+  "course_code": "25CS60TP1476-2",
+  "course_name": "Prompt Engineering",
+  "source_file": "MCAAIML-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to LLM and Prompting",
+      "hours": null,
+      "topics": [
+        "Introduction to Large Language Models What are Text Generation Models",
+        "Large Language Models are Magic",
+        "A Brief History of Language Models",
+        "LLMs in the Market Understanding Prompting and Prompt Techniques Five Principles of Prompting",
+        "Introducing LLM Prompts",
+        "How LLM Prompts Work",
+        "Types of Prompts",
+        "Components of an Prompt",
+        "Defining Personality in Prompts",
+        "Mix and Match Strategic Combination for Enhanced Prompts",
+        "Challenges and Limitations of Using Prompts Case Studies and Examples for Successful Prompt Designs"
+      ],
+      "raw_text": "Introduction to Large Language Models What are Text Generation Models, Large Language Models are Magic, A Brief History of Language Models, LLMs in the Market Understanding Prompting and Prompt Techniques Five Principles of Prompting, Introducing LLM Prompts, How LLM Prompts Work, Types of Prompts, Components of an Prompt, Defining Personality in Prompts, Mix and Match Strategic Combination for Enhanced Prompts, Challenges and Limitations of Using Prompts Case Studies and Examples for Successful Prompt Designs."
+    },
+    {
+      "unit_number": 2,
+      "title": "The Art of Text Data Generation with GenAI",
+      "hours": null,
+      "topics": [
+        "Standard Practices for Text Generation Generating Lists",
+        "Explain It Like I\u2019m Five",
+        "Universal Translation Through LLMs",
+        "Ask For Context",
+        "Text Style Unbundling",
+        "Identifying the Desired Textual Features",
+        "Generating New Content with the Extracted Features",
+        "Role Prompting",
+        "Analyzing Existing Prompts for Strengths and Weaknesses"
+      ],
+      "raw_text": "Standard Practices for Text Generation Generating Lists, Explain It Like I\u2019m Five, Universal Translation Through LLMs, Ask For Context, Text Style Unbundling, Identifying the Desired Textual Features, Generating New Content with the Extracted Features, Role Prompting, Analyzing Existing Prompts for Strengths and Weaknesses"
+    },
+    {
+      "unit_number": 3,
+      "title": "Generating Text with AI for Content Creation",
+      "hours": null,
+      "topics": [
+        "Using AI for Copywriting, Creating Social Media Posts",
+        "Writing Video Scripts",
+        "Using AI for Personalized Messaging",
+        "Creating Engaging and Tailored Content with AI",
+        "Techniques for Crafting Effective Prompts for Surveys",
+        "Assessments",
+        "and Data Collection",
+        "Using Prompts in Research Methodology"
+      ],
+      "raw_text": "Using AI for Copywriting, Creating Social Media Posts. Writing Video Scripts, Using AI for Personalized Messaging, Creating Engaging and Tailored Content with AI, Techniques for Crafting Effective Prompts for Surveys, Assessments, and Data Collection, Using Prompts in Research Methodology"
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Diffusion Models for Image Generation",
+      "hours": null,
+      "topics": [
+        "Introduction to Image Generation with AI",
+        "Principles of Designing Prompts for Image Generation",
+        "Available Models - OpenAI DALL-E",
+        "Midjourney",
+        "Stable Diffusion",
+        "Google Gemini",
+        "Text to Video",
+        "Model Comparison",
+        "Reverse Engineering Prompts",
+        "Negative Prompts",
+        "Prompt Re-Writing",
+        "Prompt Analysis"
+      ],
+      "raw_text": "Introduction to Image Generation with AI, Principles of Designing Prompts for Image Generation, Available Models - OpenAI DALL-E, Midjourney, Stable Diffusion, Google Gemini, Text to Video, Model Comparison, Reverse Engineering Prompts, Negative Prompts, Prompt Re-Writing, Prompt Analysis"
+    },
+    {
+      "unit_number": 5,
+      "title": "Building AI Powered Applications",
+      "hours": null,
+      "topics": [
+        "AI Blog Writing",
+        "Topic Research",
+        "Expert Interview",
+        "Generate Outline",
+        "Text Generation",
+        "Writing Style",
+        "Title Optimization",
+        "AI Blog Images",
+        "User Interface",
+        "Ethical Considerations of Using AI for Text and Image Generation"
+      ],
+      "raw_text": "AI Blog Writing, Topic Research, Expert Interview, Generate Outline, Text Generation, Writing Style, Title Optimization, AI Blog Images, User Interface, Ethical Considerations of Using AI for Text and Image Generation"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

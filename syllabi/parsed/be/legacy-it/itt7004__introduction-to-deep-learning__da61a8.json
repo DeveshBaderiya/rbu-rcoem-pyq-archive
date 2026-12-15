@@ -1,0 +1,92 @@
+{
+  "course_slug": "introduction-to-deep-learning",
+  "course_code": "ITT7004",
+  "course_name": "Introduction to Deep Learning",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic of Deep Learning: History of Deep Learning, McCulloch Pitts Neuron, Thresholding Logic",
+      "hours": null,
+      "topics": [
+        "Perceptron",
+        "Perceptron Learning Algorithm and Convergence",
+        "Multilayer Perceptrons (MLPs)",
+        "Representation Power of MLPs",
+        "Sigmoid Neurons",
+        "Feed forward Neural Networks"
+      ],
+      "raw_text": "Perceptron, Perceptron Learning Algorithm and Convergence, Multilayer Perceptrons (MLPs), Representation Power of MLPs, Sigmoid Neurons, Feed forward Neural Networks"
+    },
+    {
+      "unit_number": 2,
+      "title": "Feedforward Neural Network: Representation, Training, and Global Optimization",
+      "hours": null,
+      "topics": [
+        "Representation Power of Feed forward Neural Networks",
+        "Training of feed forward neural network",
+        "Gradient Descent",
+        "Gradient Descent (GD)",
+        "Momentum Based GD",
+        "Nesterov Accelerated GD",
+        "Stochastic GD",
+        "AdaGrad",
+        "RMSProp",
+        "Adam"
+      ],
+      "raw_text": "Representation Power of Feed forward Neural Networks, Training of feed forward neural network, Gradient Descent, Gradient Descent (GD), Momentum Based GD, Nesterov Accelerated GD, Stochastic GD, AdaGrad, RMSProp, Adam"
+    },
+    {
+      "unit_number": 3,
+      "title": "Foundations of Neural Network Stability and Generalization Activation Function and Initialization",
+      "hours": null,
+      "topics": [
+        "Methods: Sigmoid",
+        "Tanh",
+        "Relu",
+        "Xavier and He initialization",
+        "Regularization: Bias and variance",
+        "Overfitting",
+        "Hyperparameters tuning",
+        "L1 and L2 regularization",
+        "Data Augmentation and early stopping",
+        "Parameter sharing and tying"
+      ],
+      "raw_text": "Methods: Sigmoid, Tanh, Relu, Xavier and He initialization, Regularization: Bias and variance, Overfitting, Hyperparameters tuning, L1 and L2 regularization, Data Augmentation and early stopping, Parameter sharing and tying"
+    },
+    {
+      "unit_number": 4,
+      "title": "Convolution Neural Network (CNN) Convolutional Neural Networks, 1D convolution network, 2D",
+      "hours": null,
+      "topics": [
+        "convolution network Visualizing Convolutional Neural Networks, Guided Backpropagation",
+        "Region Based CNN and Variants of CNN : LeNet, AlexNet, VGGNet, GoogLeNet, ResNet"
+      ],
+      "raw_text": "convolution network Visualizing Convolutional Neural Networks, Guided Backpropagation. Region Based CNN and Variants of CNN : LeNet, AlexNet, VGGNet, GoogLeNet, ResNet."
+    },
+    {
+      "unit_number": 5,
+      "title": "Recurrent Neural Network (RNN) Recurrent Neural Networks, Backpropagation through Time",
+      "hours": null,
+      "topics": [
+        "(BPTT)",
+        "Vanishing and Exploding Gradients",
+        "Gated Recurrent Units (GRUs)",
+        "Long Short-Term Memory (LSTM) Cells",
+        "Encoder Decoder Models",
+        "Introduction to transformers",
+        "Attention Mechanism",
+        "ConvRNNs",
+        "PROGRAM"
+      ],
+      "raw_text": "(BPTT), Vanishing and Exploding Gradients, Gated Recurrent Units (GRUs), Long Short-Term Memory (LSTM) Cells, Encoder Decoder Models, Introduction to transformers, Attention Mechanism, ConvRNNs. PROGRAM SCHEME & SYLLABUS B. TECH. (INFORMATION TECHNOLOGY) 2023-2027 (NEP)"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

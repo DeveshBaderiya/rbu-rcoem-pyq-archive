@@ -1,0 +1,111 @@
+{
+  "course_slug": "system-design",
+  "course_code": "ECST7005-4",
+  "course_name": "System Design",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Storage Systems & Data Center Fundamentals (5\u20136 Hours)",
+      "hours": null,
+      "topics": [
+        "Introduction to information storage",
+        "Data center elements: Compute",
+        "storage",
+        "networking Storage devices: HDD",
+        "SSD",
+        "performance metrics RAID levels and storage provisioning Virtualization overview (compute, storage) Industry Enhancement: Hyperscale data centers",
+        "NVMe",
+        "SSD optimization"
+      ],
+      "raw_text": "Introduction to information storage, Data center elements: Compute, storage, networking Storage devices: HDD, SSD, performance metrics RAID levels and storage provisioning Virtualization overview (compute, storage) Industry Enhancement: Hyperscale data centers, NVMe, SSD optimization"
+    },
+    {
+      "unit_number": 2,
+      "title": "Storage Networking & Virtualization (5\u20136 Hours)",
+      "hours": null,
+      "topics": [
+        "Storage networking: SAN",
+        "NAS",
+        "Object storage",
+        "Protocols: Fibre Channel",
+        "iSCSI",
+        "FCIP",
+        "FCoE",
+        "Storage virtualization: Block-level and file-level",
+        "Unified storage platforms Industry Enhancement: Software-defined storage (SDS)",
+        "cloud storage abstraction"
+      ],
+      "raw_text": "Storage networking: SAN, NAS, Object storage, Protocols: Fibre Channel, iSCSI, FCIP, FCoE, Storage virtualization: Block-level and file-level , Unified storage platforms Industry Enhancement: Software-defined storage (SDS), cloud storage abstraction"
+    },
+    {
+      "unit_number": 3,
+      "title": "Backup, Replication & Business Continuity (5\u20136 Hours)",
+      "hours": null,
+      "topics": [
+        "Business continuity planning (BCP)",
+        "Backup techniques: Full",
+        "incremental",
+        "differential",
+        "Data deduplication Replication: Local and remote",
+        "Continuous data protection (CDP) Industry Enhancement: Disaster Recovery as a Service (DRaaS)",
+        "cloud backup"
+      ],
+      "raw_text": "Business continuity planning (BCP), Backup techniques: Full, incremental, differential, Data deduplication Replication: Local and remote , Continuous data protection (CDP) Industry Enhancement: Disaster Recovery as a Service (DRaaS), cloud backup"
+    },
+    {
+      "unit_number": 4,
+      "title": "Distributed System Design & Scalability",
+      "hours": 6,
+      "topics": [
+        "Monolithic vs distributed systems",
+        "Scalability: Vertical vs horizontal scaling",
+        "CAP theorem",
+        "Load balancing and caching Database scaling: Sharding",
+        "replication",
+        "Industry Enhancement: High-scale systems (Google, Amazon patterns)"
+      ],
+      "raw_text": "Monolithic vs distributed systems, Scalability: Vertical vs horizontal scaling, CAP theorem , Load balancing and caching Database scaling: Sharding, replication, Industry Enhancement: High-scale systems (Google, Amazon patterns)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Security, Monitoring & Storage Management (5\u20136 Hours)",
+      "hours": null,
+      "topics": [
+        "Storage infrastructure security threats",
+        "Security in SAN",
+        "NAS",
+        "cloud environments",
+        "Monitoring and management tools",
+        "Information Lifecycle Management (ILM)",
+        "Storage tiering",
+        "Industry Enhancement: Observability",
+        "SIEM",
+        "Zero Trust"
+      ],
+      "raw_text": "Storage infrastructure security threats , Security in SAN, NAS, cloud environments , Monitoring and management tools, Information Lifecycle Management (ILM) , Storage tiering, Industry Enhancement: Observability, SIEM, Zero Trust"
+    },
+    {
+      "unit_number": 6,
+      "title": "Cloud System Design & Case Studies (5\u20136 Hours)",
+      "hours": null,
+      "topics": [
+        "Cloud infrastructure components",
+        "Cloud service models and deployment",
+        "Cloud migration strategies",
+        "Microservices and API-based design",
+        "Case studies: Cloud storage systems Scalable web applications Industry Enhancement: Microservices",
+        "serverless",
+        "system design interviews"
+      ],
+      "raw_text": "Cloud infrastructure components, Cloud service models and deployment , Cloud migration strategies, Microservices and API-based design, Case studies: Cloud storage systems Scalable web applications Industry Enhancement: Microservices, serverless, system design interviews"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

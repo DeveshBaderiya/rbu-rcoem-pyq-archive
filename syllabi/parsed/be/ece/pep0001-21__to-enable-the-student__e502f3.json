@@ -1,0 +1,38 @@
+{
+  "course_slug": "to-enable-the-student",
+  "course_code": "PEP0001-21",
+  "course_name": "To enable the student",
+  "source_file": "EC_NEP_2023-24_SchemeSyllabus_17-September-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic adventure 2",
+      "hours": null,
+      "topics": [
+        "Basic adventure 2",
+        "First AID 3. various types of knots 4",
+        "Shelter making 5",
+        "Disaster management 6",
+        "Team building and goal setting 7",
+        "Realization of fear, risk and their roles and analyzing safety Management"
+      ],
+      "raw_text": "1. Basic adventure 2. First AID 3. various types of knots 4. Shelter making 5. Disaster management 6. Team building and goal setting 7. Realization of fear, risk and their roles and analyzing safety Management"
+    },
+    {
+      "unit_number": 2,
+      "title": "Syllabus of Semester I UG Engineering Program",
+      "hours": null,
+      "topics": [
+        "COURSE: SELF-DEFENSE ESSENTIALS AND BASIC KNOWLEDGE OF DEFENSE FORCES"
+      ],
+      "raw_text": "COURSE: SELF-DEFENSE ESSENTIALS AND BASIC KNOWLEDGE OF DEFENSE FORCES"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260917,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

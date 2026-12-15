@@ -1,0 +1,106 @@
+{
+  "course_slug": "environmental-science",
+  "course_code": "24HS01TH0401",
+  "course_name": "Environmental Science",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Air pollution and its control techniques",
+      "hours": null,
+      "topics": [
+        "Contaminant behaviour in the environment",
+        "Air pollution due to SOx",
+        "NOx",
+        "photochemical smog",
+        "Indoor air pollution,Natural pathways for degradation: Carbon cycle",
+        "Sulphur cycle",
+        "Nitrogen cycle",
+        "Oxygen cycle",
+        "Factors responsible for altering the composition of atmosphere (deforestation, burning of fossil fuels, industrial and vehicular emissions, CFCs).Techniques to control Air pollution",
+        "ambient air quality and continuous air quality monitoring",
+        "Control measures at source",
+        "Kyoto Protocol",
+        "Carbon Credits"
+      ],
+      "raw_text": "4 Hrs. Contaminant behaviour in the environment, Air pollution due to SOx, NOx, photochemical smog, Indoor air pollution,Natural pathways for degradation: Carbon cycle, Sulphur cycle, Nitrogen cycle, Oxygen cycle. Factors responsible for altering the composition of atmosphere (deforestation, burning of fossil fuels, industrial and vehicular emissions, CFCs).Techniques to control Air pollution, ambient air quality and continuous air quality monitoring, Control measures at source, Kyoto Protocol, Carbon Credits"
+    },
+    {
+      "unit_number": 2,
+      "title": "Noise pollution and its control techniques",
+      "hours": null,
+      "topics": [
+        "Introduction to noise pollution and its causes Noise pollution control: Recent advances in noise pollution control and benefits"
+      ],
+      "raw_text": "2 Hrs. Introduction to noise pollution and its causes Noise pollution control: Recent advances in noise pollution control and benefits."
+    },
+    {
+      "unit_number": 3,
+      "title": "Soil pollution and its control techniques",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2024-25 75 of 151 Soil pollution: Soil around us",
+        "Soil water characteristics",
+        "soil pollution",
+        "Solid waste management: Composting",
+        "vermiculture",
+        "landfills",
+        "hazardous waste treatment",
+        "bioremediation technologies",
+        "conventional techniques (land farming, constructed wetlands)",
+        "and phytoremediation",
+        "Degradation of xenobiotics in environment: Petroleum hydrocarbons",
+        "pesticides",
+        "heavy metals"
+      ],
+      "raw_text": "5 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 75 of 151 Soil pollution: Soil around us, Soil water characteristics, soil pollution. Solid waste management: Composting, vermiculture, landfills, hazardous waste treatment, bioremediation technologies, conventional techniques (land farming, constructed wetlands), and phytoremediation. Degradation of xenobiotics in environment: Petroleum hydrocarbons, pesticides, heavy metals"
+    },
+    {
+      "unit_number": 4,
+      "title": "Water pollution and its control techniques",
+      "hours": null,
+      "topics": [
+        "Major sources of water pollution: Eutrophication",
+        "acid mine drains",
+        "pesticides and fertilizers",
+        "dyeing and tanning",
+        "marine pollution",
+        "microplastics",
+        "Techniques to control water pollution: Conventional waste water treatment-types of sewage",
+        "sewerage system",
+        "alternative systems",
+        "primary",
+        "secondary and tertiary processes including aerobic and anaerobic techniques",
+        "safe disposal"
+      ],
+      "raw_text": "8 Hrs. Major sources of water pollution: Eutrophication, acid mine drains, pesticides and fertilizers, dyeing and tanning, marine pollution, microplastics, Techniques to control water pollution: Conventional waste water treatment-types of sewage, sewerage system, alternative systems, primary, secondary and tertiary processes including aerobic and anaerobic techniques, safe disposal."
+    },
+    {
+      "unit_number": 5,
+      "title": "E-wastes & Environmental Sustainability: Role of Green technology",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "types of e-wastes",
+        "environmental impact",
+        "e-waste recycling",
+        "e-waste management rules Concept of green technologies",
+        "categories",
+        "goals and significance",
+        "sustainability Green energy",
+        "green chemistry",
+        "challenges to green technology",
+        "advantage and disadvantages of green processes",
+        "Eco mark certification- its importance and implementation Different government initiatives"
+      ],
+      "raw_text": "7 Hrs. Introduction, types of e-wastes, environmental impact, e-waste recycling, e-waste management rules Concept of green technologies, categories, goals and significance, sustainability Green energy, green chemistry, challenges to green technology, advantage and disadvantages of green processes, Eco mark certification- its importance and implementation Different government initiatives"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

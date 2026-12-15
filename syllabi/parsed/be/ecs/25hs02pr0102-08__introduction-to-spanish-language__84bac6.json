@@ -1,0 +1,38 @@
+{
+  "course_slug": "introduction-to-spanish-language",
+  "course_code": "25HS02PR0102-08",
+  "course_name": "Introduction to Spanish Language",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-.docx.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "List of Practicals",
+      "hours": null,
+      "topics": [
+        "1.Orientation about Spain",
+        "the language",
+        "and culture 2.Communication Skills 1: Vocabulary building for everyday conversations 3.Practice sessions 4.Reading and writing Skills: Reading and writing simple text in Spanish 6.Communication Skills 2: listening comprehension 7.Practice sessions 8",
+        "Writing Skills: Write basic Spanish and practice"
+      ],
+      "raw_text": "1.Orientation about Spain, the language, and culture 2.Communication Skills 1: Vocabulary building for everyday conversations 3.Practice sessions 4.Reading and writing Skills: Reading and writing simple text in Spanish 6.Communication Skills 2: listening comprehension 7.Practice sessions 8. Writing Skills: Write basic Spanish and practice"
+    },
+    {
+      "unit_number": 2,
+      "title": "Recommended reading",
+      "hours": null,
+      "topics": [
+        "1. 15-Minute Spanish by Ana Bremon 2",
+        "Aula Internacional 1 by Jaime Corpas ,Eva Garcia",
+        "Agustin Garmendia. 3.Chicos Chicas Libro del Alumno by Mar\u00eda \u00c1ngeles Palomino"
+      ],
+      "raw_text": "1. 15-Minute Spanish by Ana Bremon 2. Aula Internacional 1 by Jaime Corpas ,Eva Garcia, Agustin Garmendia. 3.Chicos Chicas Libro del Alumno by Mar\u00eda \u00c1ngeles Palomino"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20261203,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

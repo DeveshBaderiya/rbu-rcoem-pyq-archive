@@ -1,0 +1,51 @@
+{
+  "course_slug": "first-aid-and-disaster-management",
+  "course_code": "25HS04PR0102-3",
+  "course_name": "First Aid & Disaster Management",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-updated-on-8th-Aug.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic First Aid",
+      "hours": null,
+      "topics": [
+        "Basic First Aid"
+      ],
+      "raw_text": "\u25cf Basic First Aid \u25cf"
+    },
+    {
+      "unit_number": 2,
+      "title": "Transportation of Casualty",
+      "hours": null,
+      "topics": [
+        "Injury Prevention & Cure"
+      ],
+      "raw_text": "\u25cf Injury Prevention & Cure \u25cf"
+    },
+    {
+      "unit_number": 3,
+      "title": "Various Types of Knots & Hitches",
+      "hours": null,
+      "topics": [
+        "Various team building activities"
+      ],
+      "raw_text": "\u25cf Various team building activities \u25cf"
+    },
+    {
+      "unit_number": 4,
+      "title": "Fire emergencies & use of extinguishers (Optional)",
+      "hours": null,
+      "topics": [
+        "Snake Bite & Environmental emergencies"
+      ],
+      "raw_text": "\u25cf Snake Bite & Environmental emergencies."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250808,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

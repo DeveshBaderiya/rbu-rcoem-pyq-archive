@@ -1,0 +1,51 @@
+{
+  "course_slug": "liberal-performing-art-courses-creative-and-content-writing-cca",
+  "course_code": "24HS02PR0106-13",
+  "course_name": "Liberal/Performing Art Courses Creative and content writing CCA",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Creative Writing",
+      "hours": null,
+      "topics": [
+        "Practical 1: Introduction to Creative and Content Writing Practical 2: Character and Story Development Practical 3: Crafting Compelling Narratives"
+      ],
+      "raw_text": "Practical 1: Introduction to Creative and Content Writing Practical 2: Character and Story Development Practical 3: Crafting Compelling Narratives"
+    },
+    {
+      "unit_number": 2,
+      "title": "Content Writing",
+      "hours": null,
+      "topics": [
+        "Practical 4: SEO and Digital Content Strategies Practical 5: Writing for Media Practical 6: Tools"
+      ],
+      "raw_text": "Practical 4: SEO and Digital Content Strategies Practical 5: Writing for Media Practical 6: Tools"
+    },
+    {
+      "unit_number": 3,
+      "title": "Content Creation",
+      "hours": null,
+      "topics": [
+        "Practical 7: Digital Storytelling Practical 8: Creative Portfolio Launch"
+      ],
+      "raw_text": "Practical 7: Digital Storytelling Practical 8: Creative Portfolio Launch"
+    },
+    {
+      "unit_number": 4,
+      "title": "Teaching and Evaluation Scheme",
+      "hours": null,
+      "topics": [
+        "Session: 2024-25 53 of 151"
+      ],
+      "raw_text": "Session: 2024-25 53 of 151"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

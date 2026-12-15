@@ -1,0 +1,98 @@
+{
+  "course_slug": "advanced-computer-architecture",
+  "course_code": "ECST7005-2",
+  "course_name": "Advanced Computer Architecture",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Quantitative Design and Advanced Instruction Fetch Classes of",
+      "hours": 6,
+      "topics": [
+        "Computers, Defining Computer Architecture, Trends in Technology, Power, and Cost",
+        "Dependability, Measuring, Reporting, and Summarizing Performance (Amdahl\u2019s Law)",
+        "Advanced Branch Prediction: Correlating predictors",
+        "Tournament predictors",
+        "Branch Target Buffers (BTB)",
+        "and Return Address Predictors"
+      ],
+      "raw_text": "Computers, Defining Computer Architecture, Trends in Technology, Power, and Cost. Dependability, Measuring, Reporting, and Summarizing Performance (Amdahl\u2019s Law). Advanced Branch Prediction: Correlating predictors, Tournament predictors, Branch Target Buffers (BTB), and Return Address Predictors."
+    },
+    {
+      "unit_number": 2,
+      "title": "Instruction-Level Parallelism (ILP) and Dynamic Scheduling Data",
+      "hours": 8,
+      "topics": [
+        "Dependencies and Hazards",
+        "Overcoming Data Hazards with Dynamic Scheduling: Tomasulo\u2019s Algorithm",
+        "Hardware-Based Speculation: The Reorder Buffer (ROB)",
+        "Exploiting ILP using Multiple Issue and Static Scheduling: VLIW and Superscalar processors",
+        "Advanced techniques for instruction delivery and speculation"
+      ],
+      "raw_text": "Dependencies and Hazards. Overcoming Data Hazards with Dynamic Scheduling: Tomasulo\u2019s Algorithm. Hardware-Based Speculation: The Reorder Buffer (ROB). Exploiting ILP using Multiple Issue and Static Scheduling: VLIW and Superscalar processors. Advanced techniques for instruction delivery and speculation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Data-Level Parallelism (DLP) Vector Architecture: How vector",
+      "hours": 7,
+      "topics": [
+        "processors work, Vector execution time, Multiple lanes",
+        "SIMD Instruction Set Extensions for Multimedia",
+        "Graphics Processing Units (GPUs): GPU programming models",
+        "GPU architecture characteristics",
+        "NVIDIA GPU compute architecture (SIMT)",
+        "and mapping DLP to GPUs"
+      ],
+      "raw_text": "processors work, Vector execution time, Multiple lanes. SIMD Instruction Set Extensions for Multimedia. Graphics Processing Units (GPUs): GPU programming models, GPU architecture characteristics, NVIDIA GPU compute architecture (SIMT), and mapping DLP to GPUs."
+    },
+    {
+      "unit_number": 4,
+      "title": "Thread-Level Parallelism (TLP) and Multiprocessors Centralized",
+      "hours": 8,
+      "topics": [
+        "Shared-Memory Architectures",
+        "Cache Coherence Problem",
+        "Snooping Coherence Protocols",
+        "Distributed Shared-Memory and Directory-Based Coherence",
+        "Synchronization primitives",
+        "Introduction to Memory Consistency Models: Sequential Consistency and Relaxed Consistency"
+      ],
+      "raw_text": "Shared-Memory Architectures. Cache Coherence Problem. Snooping Coherence Protocols. Distributed Shared-Memory and Directory-Based Coherence. Synchronization primitives. Introduction to Memory Consistency Models: Sequential Consistency and Relaxed Consistency."
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced Memory Hierarchy Design Review of basic cache",
+      "hours": 6,
+      "topics": [
+        "performance",
+        "Advanced optimizations of Cache Performance: Reducing hit time",
+        "increasing cache bandwidth",
+        "reducing miss penalty",
+        "reducing miss rate",
+        "and reducing miss penalty or miss rate via parallelism",
+        "Main Memory and advanced DRAM organizations (e.g., HBM)",
+        "Virtual Memory and Virtual Machines"
+      ],
+      "raw_text": "performance. Advanced optimizations of Cache Performance: Reducing hit time, increasing cache bandwidth, reducing miss penalty, reducing miss rate, and reducing miss penalty or miss rate via parallelism. Main Memory and advanced DRAM organizations (e.g., HBM). Virtual Memory and Virtual Machines."
+    },
+    {
+      "unit_number": 6,
+      "title": "Domain-Specific Architectures (DSA) The end of Dennard Scaling",
+      "hours": 5,
+      "topics": [
+        "and Moore's Law",
+        "Introduction to Domain-Specific Architectures",
+        "Guidelines for DSA",
+        "Example DSAs: Google's Tensor Processing Unit (TPU) architecture for Deep Neural Networks"
+      ],
+      "raw_text": "and Moore's Law. Introduction to Domain-Specific Architectures. Guidelines for DSA. Example DSAs: Google's Tensor Processing Unit (TPU) architecture for Deep Neural Networks."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

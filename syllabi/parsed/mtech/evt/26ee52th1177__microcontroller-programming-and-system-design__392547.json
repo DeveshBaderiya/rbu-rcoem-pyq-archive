@@ -1,0 +1,46 @@
+{
+  "course_slug": "microcontroller-programming-and-system-design",
+  "course_code": "26EE52TH1177",
+  "course_name": "Microcontroller Programming and System Design",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-M.Tech-Electrical-Vehicle-Technology-2026-27-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Introduction: Review of microcontrollers",
+        "architecture",
+        "memory organization",
+        "CPU details",
+        "Interrupt structure",
+        "addressing modes",
+        "peripheral Modules",
+        "Introduction to Instruction set",
+        "Microcontroller Programming: Introduction",
+        "C Compiler",
+        "Integrated development environment",
+        "Introduction to GPIO",
+        "Timer",
+        "ADC",
+        "DAC",
+        "Memories",
+        "Serial Communication: Operation and Programming",
+        "Peripheral programming",
+        "Interrupt programming using C Microcontroller based system design: Introduction to system design approach",
+        "Hardware development",
+        "firmware development",
+        "Microcontroller based application development",
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2026-2027"
+      ],
+      "raw_text": "Introduction: Review of microcontrollers, architecture, memory organization, CPU details, Interrupt structure, addressing modes, peripheral Modules. Introduction to Instruction set. Microcontroller Programming: Introduction, C Compiler, Integrated development environment, Introduction to GPIO, Timer, ADC, DAC, Memories; Serial Communication: Operation and Programming, Peripheral programming, Interrupt programming using C Microcontroller based system design: Introduction to system design approach, Hardware development, firmware development. Microcontroller based application development. M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2026-2027"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260726,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "Electric Vehicle Tech",
+  "dept_slug": "evt"
+}

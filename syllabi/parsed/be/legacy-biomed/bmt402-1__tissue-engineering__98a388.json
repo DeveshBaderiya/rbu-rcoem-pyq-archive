@@ -1,0 +1,102 @@
+{
+  "course_slug": "tissue-engineering",
+  "course_code": "BMT402-1",
+  "course_name": "Tissue Engineering",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Introduction to tissue engineering: Basic definition",
+      "hours": 10,
+      "topics": [
+        "Introduction: Introduction to tissue engineering: Basic definition",
+        "current scope of development",
+        "use in therapeutics",
+        "cells as therapeutic agents",
+        "cell numbers and growth rates",
+        "measurement of cell characteristics morphology",
+        "number viability",
+        "motility and functions",
+        "Measurement of tissue characteristics ,appearance",
+        "cellular component",
+        "ECM component",
+        "mechanical measurements and physical properties"
+      ],
+      "raw_text": "Introduction: Introduction to tissue engineering: Basic definition; current scope of development; use in therapeutics, cells as therapeutic agents, cell numbers and growth rates, measurement of cell characteristics morphology, number viability, motility and functions. Measurement of tissue characteristics ,appearance, cellular component, ECM component, mechanical measurements and physical properties."
+    },
+    {
+      "unit_number": 2,
+      "title": "Tissue Architecture: tissue types and Tissue components",
+      "hours": 10,
+      "topics": [
+        "Tissue Architecture: tissue types and Tissue components",
+        "Tissue repair",
+        "Engineering wound healing and sequence of events",
+        "Basic wound healing Applications of growth factors: VEGF/angiogenesis",
+        "Basic properties",
+        "Cell-Matrix& Cell-Cell Interactions",
+        "telomeres and Self-renewal",
+        "Control of cell migration in tissue engineering"
+      ],
+      "raw_text": "Tissue Architecture: tissue types and Tissue components, Tissue repair, Engineering wound healing and sequence of events. Basic wound healing Applications of growth factors: VEGF/angiogenesis, Basic properties, Cell-Matrix& Cell-Cell Interactions, telomeres and Self-renewal, Control of cell migration in tissue engineering."
+    },
+    {
+      "unit_number": 3,
+      "title": "Basic Stem Cell Biology: Stem Cells: Introduction",
+      "hours": 10,
+      "topics": [
+        "Basic Stem Cell Biology: Stem Cells: Introduction",
+        "hematopoietic differentiation pathway Potency and plasticity of stem cells",
+        "sources",
+        "embryonic stem cells",
+        "hematopoietic and mesenchymal stem cells",
+        "Stem Cell markers",
+        "FACS analysis",
+        "Differentiation",
+        "Stem cell systems- Liver",
+        "neuronal stem cells",
+        "Types & sources of stem cell with characteristics: embryonic",
+        "adult",
+        "haematopoietic",
+        "foetal",
+        "cord blood",
+        "placenta",
+        "bone marrow",
+        "primordial germ cells",
+        "cancer stem cells induced pluripotent stem cells"
+      ],
+      "raw_text": "Basic Stem Cell Biology: Stem Cells: Introduction, hematopoietic differentiation pathway Potency and plasticity of stem cells, sources, embryonic stem cells, hematopoietic and mesenchymal stem cells, Stem Cell markers, FACS analysis, Differentiation, Stem cell systems- Liver, neuronal stem cells, Types & sources of stem cell with characteristics: embryonic, adult, haematopoietic, foetal, cord blood, placenta, bone marrow, primordial germ cells, cancer stem cells induced pluripotent stem cells."
+    },
+    {
+      "unit_number": 4,
+      "title": "Clinical Applications: Stem cell therapy",
+      "hours": 10,
+      "topics": [
+        "Clinical Applications: Stem cell therapy",
+        "Molecular therapy",
+        "In vitro organogenesis",
+        "neurodegenerative diseases",
+        "spinal cord injury",
+        "heart disease",
+        "diabetes",
+        "burns and skin ulcers",
+        "muscular dystrophy",
+        "orthopaedicapplications",
+        "Stem cells and Gene therapy Physiological models",
+        "issue engineered therapies",
+        "product characterization",
+        "components, safety, efficacy",
+        "Preservation \u2013freezing and drying",
+        "Patent protection and regulation of of tissue- engineered products, ethical issues"
+      ],
+      "raw_text": "Clinical Applications: Stem cell therapy, Molecular therapy, In vitro organogenesis, neurodegenerative diseases, spinal cord injury, heart disease, diabetes, burns and skin ulcers, muscular dystrophy, orthopaedicapplications, Stem cells and Gene therapy Physiological models, issue engineered therapies, product characterization, | components, safety, efficacy. Preservation \u2013freezing and drying. Patent protection and regulation of of tissue- engineered products, ethical issues."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

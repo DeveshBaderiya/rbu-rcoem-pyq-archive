@@ -1,0 +1,99 @@
+{
+  "course_slug": "engineering-economy-and-cost-control",
+  "course_code": "26ESPSE04TH0703-4",
+  "course_name": "Engineering Economy and Cost Control",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Finance Function and Engineering Economy",
+      "hours": null,
+      "topics": [
+        "Definition and scope of finance function",
+        "role of finance in engineering enterprises",
+        "sources of finance",
+        "ownership and borrowed capital",
+        "types of companies and company formation",
+        "introduction to capital and stock markets",
+        "basics of engineering economy",
+        "time value of money",
+        "simple and compound interest",
+        "cash flow diagrams"
+      ],
+      "raw_text": "07 Hrs. Definition and scope of finance function, role of finance in engineering enterprises, sources of finance, ownership and borrowed capital, types of companies and company formation, introduction to capital and stock markets, basics of engineering economy, time value of money, simple and compound interest, cash flow diagrams."
+    },
+    {
+      "unit_number": 2,
+      "title": "Economic Analysis and Project Evaluation",
+      "hours": null,
+      "topics": [
+        "Present",
+        "future and annual worth methods",
+        "nominal and effective interest rates",
+        "gradient series",
+        "minimum attractive rate of return (MARR)",
+        "payback period",
+        "rate of return methods",
+        "comparison and selection of alternatives",
+        "replacement decisions",
+        "economic decision-making in engineering projects"
+      ],
+      "raw_text": "07 Hrs. Present, future and annual worth methods, nominal and effective interest rates, gradient series, minimum attractive rate of return (MARR), payback period, rate of return methods, comparison and selection of alternatives, replacement decisions, economic decision-making in engineering projects."
+    },
+    {
+      "unit_number": 3,
+      "title": "Depreciation and Financial Statement Analysis",
+      "hours": null,
+      "topics": [
+        "Concept and need of depreciation",
+        "methods of depreciation (straight line, declining balance)",
+        "impact on machine and equipment costs",
+        "basic elements of accounting",
+        "preparation of profit and loss account and balance sheet",
+        "interpretation of financial statements",
+        "ratio analysis for industrial decision-making"
+      ],
+      "raw_text": "08 Hrs. Concept and need of depreciation, methods of depreciation (straight line, declining balance), impact on machine and equipment costs, basic elements of accounting, preparation of profit and loss account and balance sheet, interpretation of financial statements, ratio analysis for industrial decision-making."
+    },
+    {
+      "unit_number": 4,
+      "title": "Cost Accounting and Costing Methods",
+      "hours": null,
+      "topics": [
+        "Introduction to cost accounting",
+        "elements of cost (material, labor, overhead)",
+        "costing systems",
+        "job costing and batch costing",
+        "process costing (normal and abnormal losses)",
+        "cost estimation",
+        "cost control techniques in manufacturing industries"
+      ],
+      "raw_text": "08 Hrs. Introduction to cost accounting, elements of cost (material, labor, overhead), costing systems, job costing and batch costing, process costing (normal and abnormal losses), cost estimation, cost control techniques in manufacturing industries."
+    },
+    {
+      "unit_number": 5,
+      "title": "Management Accounting and Cost Control Techniques",
+      "hours": null,
+      "topics": [
+        "Management accounting concepts",
+        "marginal costing",
+        "break-even analysis",
+        "cost-volume-profit (CVP) analysis",
+        "budgeting and budgetary control",
+        "fixed and flexible budgets",
+        "standard costing and variance analysis",
+        "cost-based decision making like make or buy decisions",
+        "cost control and cost reduction strategies",
+        "Teaching and Evaluation Scheme Session: 2025-26 130 of 148"
+      ],
+      "raw_text": "07 Hrs. Management accounting concepts, marginal costing, break-even analysis, cost-volume-profit (CVP) analysis, budgeting and budgetary control, fixed and flexible budgets, standard costing and variance analysis, cost-based decision making like make or buy decisions, cost control and cost reduction strategies. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 130 of 148"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

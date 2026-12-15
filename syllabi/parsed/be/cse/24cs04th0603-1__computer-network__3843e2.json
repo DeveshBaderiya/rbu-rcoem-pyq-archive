@@ -1,0 +1,74 @@
+{
+  "course_slug": "computer-network",
+  "course_code": "24CS04TH0603-1",
+  "course_name": "Computer Network",
+  "source_file": "RBU-CSE-DSA-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Network hardware, Network software, Protocol hierarchies, Design issues for",
+      "hours": null,
+      "topics": [
+        "layers",
+        "The ISO-OSI reference model, TCP/IP model",
+        "Physical Layer: Issues, Transmission Impairments, Data Rate Limits, Performance",
+        "Bandwidth Utilization: Multiplexing, Transmission Media: Guided and Unguided"
+      ],
+      "raw_text": "layers. The ISO-OSI reference model, TCP/IP model. Physical Layer: Issues, Transmission Impairments, Data Rate Limits, Performance. Bandwidth Utilization: Multiplexing, Transmission Media: Guided and Unguided."
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Link Layer - Design issues, Services, Error Detection and Correction, Data Link",
+      "hours": null,
+      "topics": [
+        "Control, Elementary Data Link Layer protocols",
+        "Medium Access Sub Layer: Multiple Access Protocols",
+        "IEEE standards: Ethernet (802.3)",
+        "Wireless LAN (802.11)"
+      ],
+      "raw_text": "Control, Elementary Data Link Layer protocols. Medium Access Sub Layer: Multiple Access Protocols, IEEE standards: Ethernet (802.3), Wireless LAN (802.11)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Network Layer: IPv4 Addressing, Datagram forwarding in IP4, Subnetting, CIDR Notation",
+      "hours": null,
+      "topics": [
+        "Address Translation (ARP)",
+        "Host Configuration (DHCP)",
+        "Routing algorithms",
+        "Introduction to IPv6"
+      ],
+      "raw_text": "Address Translation (ARP), Host Configuration (DHCP), Routing algorithms, Introduction to IPv6."
+    },
+    {
+      "unit_number": 4,
+      "title": "Transport Layer: Elements of Transport protocols: Addressing, Connection establishment",
+      "hours": null,
+      "topics": [
+        "Connection release, User Datagram Protocol (UDP), Transmission Control Protocol (TCP)",
+        "TCP congestion control",
+        "Traffic shaping Leaky Bucket and token bucket algorithm"
+      ],
+      "raw_text": "Connection release, User Datagram Protocol (UDP), Transmission Control Protocol (TCP). TCP congestion control. Traffic shaping Leaky Bucket and token bucket algorithm."
+    },
+    {
+      "unit_number": 5,
+      "title": "Application Layer: Domain Name Space (DNS), File Transfer Protocol (FTP), Cryptographic",
+      "hours": null,
+      "topics": [
+        "techniques (symmetric/asymmetric encryption)",
+        "SSL/TLS protocols",
+        "Load Balancing Optimization using AI/ML",
+        "AI-based Threat Hunting in Network Security"
+      ],
+      "raw_text": "techniques (symmetric/asymmetric encryption), SSL/TLS protocols, Load Balancing Optimization using AI/ML, AI-based Threat Hunting in Network Security."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

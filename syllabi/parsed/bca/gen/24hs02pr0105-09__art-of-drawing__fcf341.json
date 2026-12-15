@@ -1,0 +1,27 @@
+{
+  "course_slug": "art-of-drawing",
+  "course_code": "24HS02PR0105-09",
+  "course_name": "Art of Drawing",
+  "source_file": "2024-2028-BCA-Course-Book_07.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical 1",
+      "hours": null,
+      "topics": [
+        "Practical 1: Orientation in Drawing tools & basics of lines",
+        "shapes",
+        "light",
+        "shadows and textures Practical 2: The art of observation how to see shapes in drawing Practical 3: One/two-point basic linear perspective Practical 4: Nature drawing and landscapes Practical 5: Gestalt principles of visual composition Practical 6: Figure drawing: structure and proportions of human body Practical 7: Gesture drawing: expression and compositions of human figures Practical 8: Memory drawing: an exercise to combine the techniques learnt"
+      ],
+      "raw_text": "Practical 1: Orientation in Drawing tools & basics of lines, shapes, light, shadows and textures Practical 2: The art of observation how to see shapes in drawing Practical 3: One/two-point basic linear perspective Practical 4: Nature drawing and landscapes Practical 5: Gestalt principles of visual composition Practical 6: Figure drawing: structure and proportions of human body Practical 7: Gesture drawing: expression and compositions of human figures Practical 8: Memory drawing: an exercise to combine the techniques learnt"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20250707,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

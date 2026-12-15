@@ -1,0 +1,97 @@
+{
+  "course_slug": "microprocessor-and-microcontroller",
+  "course_code": "BMT208",
+  "course_name": "Microprocessor and Microcontroller",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Module \u2013 1 8085 architecture and Instructions",
+      "hours": null,
+      "topics": [
+        "Introduction to RISC and CISC processors",
+        "Harvard and Von Neumann architecture",
+        "Introduction to Intel's 8085",
+        "architecture",
+        "pin diagram",
+        "bus concepts",
+        "addressing modes",
+        "Instruction set",
+        "stack and subroutines- simple & nested",
+        "stack manipulation",
+        "simple programs"
+      ],
+      "raw_text": "Introduction to RISC and CISC processors, Harvard and Von Neumann architecture, Introduction to Intel's 8085, architecture, pin diagram, bus concepts, addressing modes. Instruction set, stack and subroutines- simple & nested, stack manipulation, simple programs."
+    },
+    {
+      "unit_number": 2,
+      "title": "Module \u2013 2 8085 Timing diagram and Interrupts",
+      "hours": null,
+      "topics": [
+        "Timing diagrams",
+        "Memory mapping",
+        "interrupts-concept and structure",
+        "interrupt service routines",
+        "Introduction to X86"
+      ],
+      "raw_text": "Timing diagrams, Memory mapping, interrupts-concept and structure, interrupt service routines. Introduction to X86."
+    },
+    {
+      "unit_number": 3,
+      "title": "Module \u2013 3 The Cortex - M processor",
+      "hours": null,
+      "topics": [
+        "Simplified view \u2013 block diagram",
+        "programming model \u2013Registers",
+        "Operation modes",
+        "Exceptions and Interrupts",
+        "Reset Sequence",
+        "Instruction Set"
+      ],
+      "raw_text": "Simplified view \u2013 block diagram, programming model \u2013Registers, Operation modes, Exceptions and Interrupts, Reset Sequence, Instruction Set."
+    },
+    {
+      "unit_number": 4,
+      "title": "Module \u2013 4 Interfacing with Cortex M0",
+      "hours": null,
+      "topics": [
+        "Interfacing of Switches & Relays",
+        "Stepper motor",
+        "LED",
+        "SSD",
+        "LCD",
+        "Analog-to-Digital Converter (ADC)",
+        "DC motor",
+        "Power management: Sleep mode, idle mode, Run Mode",
+        "Commutation Protocols: I/O Port Expansion using RS232",
+        "RS422",
+        "RS485",
+        "Serial Peripheral Interface (SPI)",
+        "I2C Communication",
+        "Module \u2013 5 Introduction to EmBedded OS",
+        "Interrupt",
+        "Task",
+        "Resources Semaphore",
+        "Events",
+        "Message Queue",
+        "Mailbox",
+        "Mutex Linux as an emBedded OS",
+        "Tools and development",
+        "Building Linux Kernel",
+        "Module \u2013 6 EmBedded systems medical and biomedical applications MRI and CT Scanner",
+        "Sonography",
+        "Digital Flow Sensors",
+        "Blood Pressure and Glucose Test Device",
+        "Wearable Device"
+      ],
+      "raw_text": "Interfacing of Switches & Relays, Stepper motor, LED, SSD, LCD, Analog-to-Digital Converter (ADC), DC motor. Power management: Sleep mode, idle mode, Run Mode. Commutation Protocols: I/O Port Expansion using RS232, RS422, RS485, Serial Peripheral Interface (SPI), I2C Communication. Module \u2013 5 Introduction to EmBedded OS, Interrupt, Task, Resources Semaphore, Events, Message Queue, Mailbox, Mutex Linux as an emBedded OS, Tools and development, Building Linux Kernel. Module \u2013 6 EmBedded systems medical and biomedical applications MRI and CT Scanner, Sonography, Digital Flow Sensors, Blood Pressure and Glucose Test Device, Wearable Device. |"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

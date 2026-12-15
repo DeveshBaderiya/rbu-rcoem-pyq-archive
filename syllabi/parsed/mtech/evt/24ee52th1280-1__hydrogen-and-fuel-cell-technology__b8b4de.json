@@ -1,0 +1,43 @@
+{
+  "course_slug": "hydrogen-and-fuel-cell-technology",
+  "course_code": "24EE52TH1280-1",
+  "course_name": "Hydrogen and Fuel Cell Technology",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_M.Tech-Electrical-Vehicle-Technology-2024-25-onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Hydrogen Energy Fundamentals",
+      "hours": null,
+      "topics": [
+        "Hydrogen Energy Fundamentals: Hydrogen as a source of energy",
+        "physical and chemical properties",
+        "properties of hydrogen as fuel",
+        "hydrogen production",
+        "storage",
+        "transportation and safety aspects",
+        "Introduction to Fuel Cell: Principle",
+        "working",
+        "thermodynamics and kinetics of fuel cell process",
+        "types of Fuel Cell \u2013 Merits and Demerits",
+        "Nernst equation",
+        "Fuel Cell Performance: Performance characteristics and efficiency of fuel cells",
+        "and factors affecting them",
+        "Fuel cell modelling and polarization curve",
+        "Application of Fuel Cell and Economics: Fuel Cell usage for domestic power systems",
+        "large scale power generation",
+        "automobile",
+        "Economic and environmental analysis on usage of Hydrogen and Fuel cell",
+        "future trends of Fuel Cell",
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025"
+      ],
+      "raw_text": "Hydrogen Energy Fundamentals: Hydrogen as a source of energy, physical and chemical properties, properties of hydrogen as fuel, hydrogen production, storage, transportation and safety aspects. Introduction to Fuel Cell: Principle, working, thermodynamics and kinetics of fuel cell process, types of Fuel Cell \u2013 Merits and Demerits, Nernst equation. Fuel Cell Performance: Performance characteristics and efficiency of fuel cells, and factors affecting them. Fuel cell modelling and polarization curve. Application of Fuel Cell and Economics: Fuel Cell usage for domestic power systems, large scale power generation, automobile, Economic and environmental analysis on usage of Hydrogen and Fuel cell, future trends of Fuel Cell. M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250711,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "Electric Vehicle Tech",
+  "dept_slug": "evt"
+}

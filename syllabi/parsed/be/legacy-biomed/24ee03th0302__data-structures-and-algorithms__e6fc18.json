@@ -1,0 +1,51 @@
+{
+  "course_slug": "data-structures-and-algorithms",
+  "course_code": "24EE03TH0302",
+  "course_name": "Data Structures and Algorithms",
+  "source_file": "RBU_Biomedical_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Module \u2013 I (07Hrs)",
+      "hours": null,
+      "topics": [
+        "Module \u2013 I (07Hrs) : Introduction to programming",
+        "algorithms and data structures",
+        "Introduction to Python variables",
+        "operators",
+        "control flow statements",
+        "loop statements",
+        "Module \u2013II (08 Hrs): Python strings, lists, tuples, array, dictionary",
+        "Python functions: optional arguments",
+        "default values",
+        "passing functions as an argument",
+        "Nested functions",
+        "higher order functions on lists: map",
+        "list comprehension",
+        "Module \u2013 III (07 Hrs): Exception handling",
+        "Basic input/output",
+        "Handling files",
+        "String processing",
+        "Introduction to Python object- oriented Programming",
+        "Abstract data-types",
+        "Classes and objects in Python",
+        "Module \u2013 IV (08 Hrs): Introduction to Data structures and algorithm: stack, queue, Heaps",
+        "Sorting",
+        "Hashing &Searching",
+        "Linked lists",
+        "Trees and tree algorithm",
+        "graphs and graph algorithm",
+        "Introduction to Open CV python, reading, writing and storing images",
+        "Various operations on images with OpenCV python"
+      ],
+      "raw_text": "Module \u2013 I (07Hrs) : Introduction to programming, algorithms and data structures, Introduction to Python variables, operators, control flow statements, loop statements. Module \u2013II (08 Hrs): Python strings, lists, tuples, array, dictionary. Python functions: optional arguments, default values, passing functions as an argument, Nested functions, higher order functions on lists: map, list comprehension. Module \u2013 III (07 Hrs): Exception handling, Basic input/output, Handling files, String processing. Introduction to Python object- oriented Programming, Abstract data-types, Classes and objects in Python. Module \u2013 IV (08 Hrs): Introduction to Data structures and algorithm: stack, queue, Heaps. Sorting, Hashing &Searching, Linked lists, Trees and tree algorithm, graphs and graph algorithm. Introduction to Open CV python, reading, writing and storing images. Various operations on images with OpenCV python."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

@@ -1,0 +1,39 @@
+{
+  "course_slug": "digital-circuits-lab",
+  "course_code": "24CS18PR0102",
+  "course_name": "Digital Circuits Lab",
+  "source_file": "BCA-2024-2028.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "DIGITAL ELECTRONICS",
+      "hours": null,
+      "topics": [
+        "DIGITAL ELECTRONICS: Practicals based on- 1",
+        "Verification of Truth Table for gates 2",
+        "Karnaugh map Reduction and Logic Circuit Implementation. 3",
+        "Verification of DeMorgan\u2019s Laws. 4",
+        "Implementation of Adder and Subtractor"
+      ],
+      "raw_text": "DIGITAL ELECTRONICS: Practicals based on- 1. Verification of Truth Table for gates 2. Karnaugh map Reduction and Logic Circuit Implementation. 3. Verification of DeMorgan\u2019s Laws. 4. Implementation of Adder and Subtractor."
+    },
+    {
+      "unit_number": 2,
+      "title": "Practicals based on-",
+      "hours": null,
+      "topics": [
+        "1. 8 Bit/ 16 bit Addition and Subtraction. 2",
+        "BCD Addition and Subtraction. 3. 8 Bit Multiplication and Division. 4",
+        "Searching and Sorting"
+      ],
+      "raw_text": "1. 8 Bit/ 16 bit Addition and Subtraction. 2. BCD Addition and Subtraction. 3. 8 Bit Multiplication and Division. 4. Searching and Sorting"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

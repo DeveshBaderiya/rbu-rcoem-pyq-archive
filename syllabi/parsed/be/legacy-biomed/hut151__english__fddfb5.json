@@ -1,0 +1,94 @@
+{
+  "course_slug": "english",
+  "course_code": "HUT151",
+  "course_name": "English",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Vocabulary Building",
+      "hours": null,
+      "topics": [
+        "The concept of Word Formation 1.2",
+        "Root words from foreign languages and their use in English 1.3",
+        "Acquaintance with prefixes and suffixes from foreign languages in English to form derivatives 1.4",
+        "Synonyms, Antonyms and standard abbreviations"
+      ],
+      "raw_text": "1.1. The concept of Word Formation 1.2. Root words from foreign languages and their use in English 1.3. Acquaintance with prefixes and suffixes from foreign languages in English to form derivatives 1.4. Synonyms, Antonyms and standard abbreviations"
+    },
+    {
+      "unit_number": 2,
+      "title": "Basic Writing Skills",
+      "hours": null,
+      "topics": [
+        "Sentence Structures 2.2",
+        "Use of phrases and clauses in sentences 2.3",
+        "Importance of proper punctuation 2.4",
+        "Creating coherence 2.5",
+        "Organizing principles of paragraphs in documents 2.6",
+        "Techniques for writing precisely"
+      ],
+      "raw_text": "2.1. Sentence Structures 2.2. Use of phrases and clauses in sentences 2.3. Importance of proper punctuation 2.4. Creating coherence 2.5. Organizing principles of paragraphs in documents 2.6. Techniques for writing precisely"
+    },
+    {
+      "unit_number": 3,
+      "title": "Identifying Common Errors in Writing",
+      "hours": null,
+      "topics": [
+        "Subject-verb agreement",
+        "Noun-pronoun agreement 3.3",
+        "Misplaced modifiers 3.4",
+        "Articles 3.5",
+        "Redundancies 3.6",
+        "Clich\u00e9s"
+      ],
+      "raw_text": "3.1. Subject-verb agreement | 3.2. Noun-pronoun agreement 3.3. Misplaced modifiers 3.4. Articles 3.5. Redundancies 3.6. Clich\u00e9s"
+    },
+    {
+      "unit_number": 4,
+      "title": "Nature and Style of sensible Writing",
+      "hours": null,
+      "topics": [
+        "Describing 4.2",
+        "Defining 4.3",
+        "Classifying 4.4",
+        "Providing examples or evidence"
+      ],
+      "raw_text": "4.1. Describing 4.2. Defining 4.3. Classifying 4.4. Providing examples or evidence"
+    },
+    {
+      "unit_number": 5,
+      "title": "Writing Practices",
+      "hours": null,
+      "topics": [
+        "Comprehension 5.2",
+        "Pr\u00e9cis Writing 5.3",
+        "Essay Writing 5.4",
+        "Letter Writing 5.5",
+        "Email Writing"
+      ],
+      "raw_text": "5.1. Comprehension 5.2. Pr\u00e9cis Writing 5.3. Essay Writing 5.4. Letter Writing 5.5. Email Writing"
+    },
+    {
+      "unit_number": 6,
+      "title": "Oral Communication",
+      "hours": null,
+      "topics": [
+        "Listening Comprehension. 6.2",
+        "Pronunciation, Intonation, Stress and Rhythm 6.3",
+        "Common Everyday Situations: Conversations and Dialogues 6.4",
+        "Communication at Workplace 6.5",
+        "Interviews 6.6",
+        "Formal Presentations"
+      ],
+      "raw_text": "6.1. Listening Comprehension. 6.2. Pronunciation, Intonation, Stress and Rhythm 6.3. Common Everyday Situations: Conversations and Dialogues 6.4. Communication at Workplace 6.5. Interviews 6.6. Formal Presentations"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

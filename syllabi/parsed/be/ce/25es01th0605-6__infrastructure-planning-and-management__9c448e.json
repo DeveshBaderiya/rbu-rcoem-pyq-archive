@@ -1,0 +1,103 @@
+{
+  "course_slug": "infrastructure-planning-and-management",
+  "course_code": "25ES01TH0605-6",
+  "course_name": "Infrastructure Planning and Management",
+  "source_file": "RBU-B.Tech-CIVIL-INFRA-3-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Infrastructure Systems",
+      "hours": null,
+      "topics": [
+        "Definition and classification of infrastructure (physical, social, economic)",
+        "Role of infrastructure in economic development",
+        "Infrastructure sectors: transportation, water supply, energy, communication",
+        "Infrastructure scenario in India",
+        "Institutional and regulatory framework (Central, State, Urban Local Bodies)"
+      ],
+      "raw_text": "\u25cf Definition and classification of infrastructure (physical, social, economic) \u25cf Role of infrastructure in economic development \u25cf Infrastructure sectors: transportation, water supply, energy, communication \u25cf Infrastructure scenario in India \u25cf Institutional and regulatory framework (Central, State, Urban Local Bodies)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Infrastructure Planning Process",
+      "hours": null,
+      "topics": [
+        "Infrastructure planning cycle",
+        "Demand assessment and forecasting techniques",
+        "Data collection and analysis",
+        "System approach to infrastructure planning",
+        "Regional and urban infrastructure planning",
+        "Land use\u2013transport interaction"
+      ],
+      "raw_text": "\u25cf Infrastructure planning cycle \u25cf Demand assessment and forecasting techniques \u25cf Data collection and analysis \u25cf System approach to infrastructure planning \u25cf Regional and urban infrastructure planning \u25cf Land use\u2013transport interaction"
+    },
+    {
+      "unit_number": 3,
+      "title": "Economic and Financial Analysis",
+      "hours": null,
+      "topics": [
+        "Time value of money",
+        "Cost\u2013benefit analysis (CBA)",
+        "Cost-effectiveness analysis",
+        "Life Cycle Costing (LCC)",
+        "Internal Rate of Return (IRR), Net Present Value (NPV), Benefit-Cost Ratio (BCR)",
+        "Sensitivity and risk analysis"
+      ],
+      "raw_text": "\u25cf Time value of money \u25cf Cost\u2013benefit analysis (CBA) \u25cf Cost-effectiveness analysis \u25cf Life Cycle Costing (LCC) \u25cf Internal Rate of Return (IRR), Net Present Value (NPV), Benefit-Cost Ratio (BCR) \u25cf Sensitivity and risk analysis"
+    },
+    {
+      "unit_number": 4,
+      "title": "Infrastructure Project Management",
+      "hours": null,
+      "topics": [
+        "Project identification and formulation",
+        "Detailed Project Report (DPR) preparation",
+        "Project scheduling techniques (CPM, PERT)",
+        "Resource planning and allocation",
+        "Construction management basics",
+        "Monitoring and evaluation of infrastructure projects"
+      ],
+      "raw_text": "\u25cf Project identification and formulation \u25cf Detailed Project Report (DPR) preparation \u25cf Project scheduling techniques (CPM, PERT) \u25cf Resource planning and allocation \u25cf Construction management basics \u25cf Monitoring and evaluation of infrastructure projects"
+    },
+    {
+      "unit_number": 5,
+      "title": "Public Private Partnership (PPP)",
+      "hours": null,
+      "topics": [
+        "Need and evolution of PPP",
+        "Types of PPP models (BOT, BOOT, DBFO, HAM, etc.)",
+        "Risk allocation in PPP projects",
+        "Contract management and concession agreements",
+        "Case studies of PPP projects in India"
+      ],
+      "raw_text": "\u25cf Need and evolution of PPP \u25cf Types of PPP models (BOT, BOOT, DBFO, HAM, etc.) \u25cf Risk allocation in PPP projects \u25cf Contract management and concession agreements \u25cf Case studies of PPP projects in India"
+    },
+    {
+      "unit_number": 6,
+      "title": "Sustainable Infrastructure and Asset Management",
+      "hours": null,
+      "topics": [
+        "Concept of sustainable infrastructure",
+        "Environmental and social impact assessment (EIA & SIA)",
+        "Climate-resilient infrastructure planning",
+        "Infrastructure asset management systems",
+        "Maintenance strategies and performance evaluation",
+        "Smart infrastructure and digital tools (IoT, GIS, BIM basics) Teaching-Learning Methods",
+        "Lectures and case studies",
+        "Software exposure (basic scheduling tools / spreadsheets)",
+        "Field visits (infrastructure projects, municipal bodies)",
+        "Guest lectures from industry experts Assessment Scheme (NBA Pattern)",
+        "Continuous Internal Evaluation (CIE): 30 marks \u25cb Assignments / Case Study: 10 \u25cb Mid-Term Test: 20",
+        "End Semester Examination (ESE): 70 marks"
+      ],
+      "raw_text": "\u25cf Concept of sustainable infrastructure \u25cf Environmental and social impact assessment (EIA & SIA) \u25cf Climate-resilient infrastructure planning \u25cf Infrastructure asset management systems \u25cf Maintenance strategies and performance evaluation \u25cf Smart infrastructure and digital tools (IoT, GIS, BIM basics) Teaching-Learning Methods \u25cf Lectures and case studies \u25cf Software exposure (basic scheduling tools / spreadsheets) \u25cf Field visits (infrastructure projects, municipal bodies) \u25cf Guest lectures from industry experts Assessment Scheme (NBA Pattern) \u25cf Continuous Internal Evaluation (CIE): 30 marks \u25cb Assignments / Case Study: 10 \u25cb Mid-Term Test: 20 \u25cf End Semester Examination (ESE): 70 marks"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

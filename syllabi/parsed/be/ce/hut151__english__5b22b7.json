@@ -1,0 +1,79 @@
+{
+  "course_slug": "english",
+  "course_code": "HUT151",
+  "course_name": "English",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "The concept of Word Formation",
+      "hours": null,
+      "topics": [
+        "Root words from foreign languages and their use in English Acquaintance with prefixes and suffixes from foreign languages in English to form derivatives Synonyms",
+        "Antonyms and standard abbreviations 2"
+      ],
+      "raw_text": "Root words from foreign languages and their use in English Acquaintance with prefixes and suffixes from foreign languages in English to form derivatives Synonyms, Antonyms and standard abbreviations 2."
+    },
+    {
+      "unit_number": 3,
+      "title": "Techniques for writing precisely",
+      "hours": null,
+      "topics": [
+        "Techniques for writing precisely"
+      ],
+      "raw_text": "3."
+    },
+    {
+      "unit_number": 4,
+      "title": "Identifying Common Errors in Writing",
+      "hours": null,
+      "topics": [
+        "35 Shri Ramdeobaba College of Engineering and Management, Nagpur"
+      ],
+      "raw_text": "35 Shri Ramdeobaba College of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 5,
+      "title": "Cliches",
+      "hours": null,
+      "topics": [
+        "Cliches"
+      ],
+      "raw_text": "1."
+    },
+    {
+      "unit_number": 6,
+      "title": "Providing examples or evidence",
+      "hours": null,
+      "topics": [
+        "Providing examples or evidence"
+      ],
+      "raw_text": "2."
+    },
+    {
+      "unit_number": 7,
+      "title": "Email Writing",
+      "hours": null,
+      "topics": [
+        "Email Writing"
+      ],
+      "raw_text": "3."
+    },
+    {
+      "unit_number": 8,
+      "title": "Oral Communication",
+      "hours": null,
+      "topics": [
+        "(This unit involves interactive practice sessions in Language Lab)"
+      ],
+      "raw_text": "(This unit involves interactive practice sessions in Language Lab) \u2022"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

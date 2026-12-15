@@ -1,0 +1,51 @@
+{
+  "course_slug": "solar-technician",
+  "course_code": "RTC13",
+  "course_name": "Solar Technician",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Solar Energy",
+      "hours": null,
+      "topics": [
+        "\ue12c Introduction to Solar Energy : Basic Terminologies and measuring instruments \ue12c Solar Photovoltaic Technology : \ue12c"
+      ],
+      "raw_text": "\ue12c Introduction to Solar Energy : Basic Terminologies and measuring instruments \ue12c Solar Photovoltaic Technology : \ue12c"
+    },
+    {
+      "unit_number": 2,
+      "title": "Construction and working of solar cells and Modules",
+      "hours": null,
+      "topics": [
+        "\ue12c Different PV technologies \ue12c"
+      ],
+      "raw_text": "\ue12c Different PV technologies \ue12c"
+    },
+    {
+      "unit_number": 3,
+      "title": "Types of Solar PV plants",
+      "hours": null,
+      "topics": [
+        "\ue12c Site survey for PV plant \ue12c"
+      ],
+      "raw_text": "\ue12c Site survey for PV plant \ue12c"
+    },
+    {
+      "unit_number": 4,
+      "title": "System Design and Sizing",
+      "hours": null,
+      "topics": [
+        "\ue12c Installation Practices \ue12c"
+      ],
+      "raw_text": "\ue12c Installation Practices \ue12c"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

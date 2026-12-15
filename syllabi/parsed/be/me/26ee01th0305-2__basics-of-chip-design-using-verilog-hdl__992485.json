@@ -1,0 +1,75 @@
+{
+  "course_slug": "basics-of-chip-design-using-verilog-hdl",
+  "course_code": "26EE01TH0305-2",
+  "course_name": "Basics of Chip Design using Verilog HDL",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO DIGITAL CHIP DESIGN",
+      "hours": null,
+      "topics": [
+        "0 Overview of the digital design flow",
+        "basic concept of the ASIC and FPGA design flow",
+        "introduction to hardware description languages (HDL)",
+        "role of Verilog in chip design"
+      ],
+      "raw_text": "0 Overview of the digital design flow, basic concept of the ASIC and FPGA design flow, introduction to hardware description languages (HDL), role of Verilog in chip design."
+    },
+    {
+      "unit_number": 2,
+      "title": "VERILOG HDL FUNDAMENTALS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of Verilog HDL syntax: modules",
+        "ports and data types",
+        "operators and expressions",
+        "overview of Verilog design constructs"
+      ],
+      "raw_text": "0 Basic concept of Verilog HDL syntax: modules, ports and data types, operators and expressions, overview of Verilog design constructs."
+    },
+    {
+      "unit_number": 3,
+      "title": "BEHAVIORAL AND STRUCTURAL MODELING",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of behavioral modeling: always block and initial block",
+        "overview of structural modeling: gate-level and dataflow modeling",
+        "basic concept of procedural assignments"
+      ],
+      "raw_text": "0 Basic concept of behavioral modeling: always block and initial block, overview of structural modeling: gate-level and dataflow modeling, basic concept of procedural assignments."
+    },
+    {
+      "unit_number": 4,
+      "title": "DESIGNING COMBINATIONAL AND SEQUENTIAL CIRCUITS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of design of combinational circuits: multiplexers",
+        "adders and decoders",
+        "overview of design of sequential circuits: flip-flops",
+        "counters and registers",
+        "basic concept of finite state machine design"
+      ],
+      "raw_text": "0 Basic concept of design of combinational circuits: multiplexers, adders and decoders, overview of design of sequential circuits: flip-flops, counters and registers, basic concept of finite state machine design."
+    },
+    {
+      "unit_number": 5,
+      "title": "SIMULATION AND SYNTHESIS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of testbench design",
+        "overview of simulation of Verilog designs",
+        "introduction to logic synthesis",
+        "basic concept of synthesizable versus non-synthesizable code"
+      ],
+      "raw_text": "0 Basic concept of testbench design, overview of simulation of Verilog designs, introduction to logic synthesis, basic concept of synthesizable versus non-synthesizable code."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

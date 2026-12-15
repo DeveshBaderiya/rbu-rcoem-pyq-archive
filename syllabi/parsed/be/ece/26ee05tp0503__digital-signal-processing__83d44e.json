@@ -1,0 +1,64 @@
+{
+  "course_slug": "digital-signal-processing",
+  "course_code": "26EE05TP0503",
+  "course_name": "Digital Signal Processing",
+  "source_file": "ECE_RBU_2026-27_Scheme__Syllabus_12-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Discrete Fourier Transform (DFT), Properties of DFT, Inverse Discrete Fourier Transform",
+      "hours": null,
+      "topics": [
+        "(IDFT), Circular Convolution using DFT/IDFT, Use of DFT in linear filtering",
+        "Fast Fourier Transform (FFT) Algorithms"
+      ],
+      "raw_text": "(IDFT), Circular Convolution using DFT/IDFT, Use of DFT in linear filtering. Fast Fourier Transform (FFT) Algorithms."
+    },
+    {
+      "unit_number": 2,
+      "title": "Structures for realization of LTI discrete-time systems in z domain: IIR systems: Direct",
+      "hours": null,
+      "topics": [
+        "Form-I, Direct Form-II, Cascade form and Parallel form",
+        "FIR systems: Direct form, cascade form and linear phase realization"
+      ],
+      "raw_text": "Form-I, Direct Form-II, Cascade form and Parallel form. FIR systems: Direct form, cascade form and linear phase realization."
+    },
+    {
+      "unit_number": 3,
+      "title": "Design of discrete time IIR filters from continuous time filters, IIR filter design by the",
+      "hours": null,
+      "topics": [
+        "Bilinear Transformation, Butterworth filters, Chebyshev filters"
+      ],
+      "raw_text": "Bilinear Transformation, Butterworth filters, Chebyshev filters."
+    },
+    {
+      "unit_number": 4,
+      "title": "Design of FIR filters by Fourier series and windowing method \u2013 Bartlet, Hanning, Hamming",
+      "hours": null,
+      "topics": [
+        "Blackman and Kaiser. 119"
+      ],
+      "raw_text": "Blackman and Kaiser. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU 2026-27) 119"
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to Programmable Digital Signal Processors(P-DSP) Architecture, Some",
+      "hours": null,
+      "topics": [
+        "examples of DSP Processors",
+        "DSPs applications",
+        "Overview of TMS320 Family DSP processors"
+      ],
+      "raw_text": "examples of DSP Processors, DSPs applications, Overview of TMS320 Family DSP processors."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260812,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

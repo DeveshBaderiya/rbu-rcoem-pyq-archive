@@ -1,0 +1,119 @@
+{
+  "course_slug": "system-verilog-and-uvm-for-verification",
+  "course_code": "26EE51TH1202",
+  "course_name": "System Verilog & UVM for Verification",
+  "source_file": "M.-Tech.-Scheme-and-Syllabus_VLSI-RBU-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "SystemVerilog Verification Foundations",
+      "hours": null,
+      "topics": [
+        "Introduction to Hardware Verification",
+        "Verification Guidelines, Verification Process and Verification Planning",
+        "Verification Methodologies",
+        "Simulation-based Verification Flow",
+        "Basic Testbench Architecture",
+        "SystemVerilog Data Types: Built-in data types",
+        "literals",
+        "arrays (Fixed, Dynamic, Associative)",
+        "Queues",
+        "Structures",
+        "Unions",
+        "Enumerated Types",
+        "Typedef",
+        "Packages and Compilation Units",
+        "Procedural Blocks, Procedural Statements, Operators, Tasks and Functions"
+      ],
+      "raw_text": "Introduction to Hardware Verification. Verification Guidelines, Verification Process and Verification Planning. Verification Methodologies. Simulation-based Verification Flow. Basic Testbench Architecture. SystemVerilog Data Types: Built-in data types, literals, arrays (Fixed, Dynamic, Associative), Queues, Structures, Unions, Enumerated Types, Typedef, Packages and Compilation Units. Procedural Blocks, Procedural Statements, Operators, Tasks and Functions."
+    },
+    {
+      "unit_number": 2,
+      "title": "Object-Oriented Programming in SystemVerilog",
+      "hours": null,
+      "topics": [
+        "Object-Oriented Programming Concepts",
+        "Classes, Objects, Handles, Constructors and Methods",
+        "Data Hiding and Encapsulation",
+        "Inheritance, Polymorphism and Virtual Methods",
+        "Static Members, Abstract Classes, Virtual Classes and Parameterized Classes",
+        "Deep Copy and Shallow Copy",
+        "Class-based Verification Environment Development",
+        "Reusable Verification Components"
+      ],
+      "raw_text": "Object-Oriented Programming Concepts. Classes, Objects, Handles, Constructors and Methods. Data Hiding and Encapsulation. Inheritance, Polymorphism and Virtual Methods. Static Members, Abstract Classes, Virtual Classes and Parameterized Classes. Deep Copy and Shallow Copy. Class-based Verification Environment Development. Reusable Verification Components."
+    },
+    {
+      "unit_number": 3,
+      "title": "Constrained Random Verification",
+      "hours": null,
+      "topics": [
+        "Threads and Process Control",
+        "Inter-Process Communication (IPC): Events, Mailboxes and Semaphores",
+        "Directed Testing versus Constrained-Random Verification",
+        "Random Variables and Randomization Methods",
+        "Constraint Blocks",
+        "Constraint Inheritance",
+        "Constraint Override",
+        "Inline Constraints",
+        "State-dependent Constraints",
+        "Weighted Distribution and Random Stability",
+        "Development of Reusable Constrained-Random Testbenches"
+      ],
+      "raw_text": "Threads and Process Control. Inter-Process Communication (IPC): Events, Mailboxes and Semaphores. Directed Testing versus Constrained-Random Verification. Random Variables and Randomization Methods. Constraint Blocks, Constraint Inheritance, Constraint Override, Inline Constraints, State-dependent Constraints, Weighted Distribution and Random Stability. Development of Reusable Constrained-Random Testbenches."
+    },
+    {
+      "unit_number": 4,
+      "title": "Assertion-Based Verification and Functional Coverage",
+      "hours": null,
+      "topics": [
+        "Assertion-Based Verification Concepts",
+        "Immediate Assertions and Concurrent Assertions",
+        "Sequences",
+        "Properties",
+        "Implication Operators",
+        "Repetition Operators",
+        "Assertion Control and Disable Conditions",
+        "Assertion- Based Protocol Checking",
+        "Functional Coverage Fundamentals",
+        "Covergroups",
+        "Coverpoints",
+        "Bins",
+        "Automatic Bins",
+        "Transition Bins",
+        "Ignore Bins",
+        "Illegal Bins",
+        "Cross Coverage",
+        "Coverage Collection and Coverage Closure"
+      ],
+      "raw_text": "Assertion-Based Verification Concepts. Immediate Assertions and Concurrent Assertions. Sequences, Properties, Implication Operators, Repetition Operators, Assertion Control and Disable Conditions. Assertion- Based Protocol Checking. Functional Coverage Fundamentals. Covergroups, Coverpoints, Bins, Automatic Bins, Transition Bins, Ignore Bins, Illegal Bins, Cross Coverage, Coverage Collection and Coverage Closure."
+    },
+    {
+      "unit_number": 5,
+      "title": "Universal Verification Methodology (UVM)",
+      "hours": null,
+      "topics": [
+        "Introduction to Universal Verification Methodology (UVM)",
+        "UVM Architecture and Verification Flow",
+        "UVM Base Classes (uvm_object, uvm_component)",
+        "UVM Phases and Objection Mechanism",
+        "UVM Factory and Factory Overrides",
+        "Configuration Database (uvm_config_db)",
+        "Sequence Items, Sequences and Sequencers",
+        "Drivers, Monitors, Agents, Environments and Scoreboards",
+        "Virtual Interfaces and Virtual Sequences",
+        "Building Reusable UVM Verification Environments",
+        "Introduction to Regression Execution and Python-based EDA Automation for Simulation",
+        "Log Parsing and Regression Testing"
+      ],
+      "raw_text": "Introduction to Universal Verification Methodology (UVM). UVM Architecture and Verification Flow. UVM Base Classes (uvm_object, uvm_component). UVM Phases and Objection Mechanism. UVM Factory and Factory Overrides. Configuration Database (uvm_config_db). Sequence Items, Sequences and Sequencers. Drivers, Monitors, Agents, Environments and Scoreboards. Virtual Interfaces and Virtual Sequences. Building Reusable UVM Verification Environments. Introduction to Regression Execution and Python-based EDA Automation for Simulation, Log Parsing and Regression Testing."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "VLSI Design",
+  "dept_slug": "vlsi"
+}

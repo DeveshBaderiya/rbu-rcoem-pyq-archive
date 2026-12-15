@@ -1,0 +1,102 @@
+{
+  "course_slug": "microcontrollers-and-its-application-in-healthcare",
+  "course_code": "BMT4002",
+  "course_name": "Microcontrollers and its application in Healthcare",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to RISC and CISC processors architecture",
+      "hours": 5,
+      "topics": [
+        "Introduction to RISC and CISC processors architecture",
+        "Introduction to Intel's 8085",
+        "architecture",
+        "pin diagram",
+        "bus concepts",
+        "addressing modes",
+        "Instruction set, simple programs"
+      ],
+      "raw_text": "Introduction to RISC and CISC processors architecture, Introduction to Intel's 8085, architecture, pin diagram, bus concepts, addressing modes. Instruction set, simple programs."
+    },
+    {
+      "unit_number": 2,
+      "title": "Memory interfacing, Timing diagram of 8085, interrupts in 8085, Introd",
+      "hours": 5,
+      "topics": [
+        "Memory interfacing, Timing diagram of 8085, interrupts in 8085, Introduction to X86"
+      ],
+      "raw_text": "Memory interfacing, Timing diagram of 8085, interrupts in 8085, Introduction to X86."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to Microcontroller architecture and family",
+      "hours": 4,
+      "topics": [
+        "Introduction to Microcontroller architecture and family",
+        "The Arduino Development Environment",
+        "Creating sketches",
+        "including Libraries",
+        "using example codes",
+        "Arduino Playground",
+        "Debugging using the Serial Monitor",
+        "Power management in microcontroller: Sleep mode, idle mode, Run Mode"
+      ],
+      "raw_text": "Introduction to Microcontroller architecture and family, The Arduino Development Environment, Creating sketches, including Libraries, using example codes, Arduino Playground, Debugging using the Serial Monitor. Power management in microcontroller: Sleep mode, idle mode, Run Mode."
+    },
+    {
+      "unit_number": 4,
+      "title": "Study of Interfacing of LED",
+      "hours": 6,
+      "topics": [
+        "Study of Interfacing of LED",
+        "SSD",
+        "LCD",
+        "Switches & Relays",
+        "DC motor",
+        "Stepper motor",
+        "Servo-motors"
+      ],
+      "raw_text": "Study of Interfacing of LED, SSD, LCD, Switches & Relays, DC motor, Stepper motor, Servo-motors."
+    },
+    {
+      "unit_number": 5,
+      "title": "Sensors",
+      "hours": 6,
+      "topics": [
+        "Sensors",
+        "Digital Versus Analog",
+        "Connecting Digital and Analog Sensors",
+        "Temperature sensors",
+        "Humidity Sensors",
+        "Obstacle sensors",
+        "Ultrasonic sensor",
+        "Real-Time Clock (RTC)",
+        "Accelerometer and gyro"
+      ],
+      "raw_text": "Sensors, Digital Versus Analog, Connecting Digital and Analog Sensors, Temperature sensors, Humidity Sensors, Obstacle sensors, Ultrasonic sensor, Real-Time Clock (RTC), Accelerometer and gyro."
+    },
+    {
+      "unit_number": 6,
+      "title": "Commutation Protocols used with microcontroller: Parallel communicatio",
+      "hours": 4,
+      "topics": [
+        "Commutation Protocols used with microcontroller: Parallel communication",
+        "Serial communication",
+        "Serial Peripheral Interface (SPI)",
+        "I2C Communication",
+        "Introduction to USB",
+        "Biomedical instrumentation with microcontrollers",
+        "Microcontroller based biomedical applications case study"
+      ],
+      "raw_text": "Commutation Protocols used with microcontroller: Parallel communication, Serial communication, Serial Peripheral Interface (SPI), I2C Communication, Introduction to USB. Biomedical instrumentation with microcontrollers. Microcontroller based biomedical applications case study"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

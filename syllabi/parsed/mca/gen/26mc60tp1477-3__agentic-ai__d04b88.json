@@ -1,0 +1,94 @@
+{
+  "course_slug": "agentic-ai",
+  "course_code": "26MC60TP1477-3",
+  "course_name": "Agentic AI",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of Agentic AI",
+      "hours": null,
+      "topics": [
+        "Definition and scope of agentic AI",
+        "Rational agents and agent-based systems",
+        "PEAS (Performance measure, Environment, Actuators, Sensors)",
+        "Types of agents \u2013 reflex",
+        "model-based",
+        "goal-based",
+        "utility-based",
+        "learning agents",
+        "Agent architectures and design paradigms"
+      ],
+      "raw_text": "Definition and scope of agentic AI, Rational agents and agent-based systems, PEAS (Performance measure, Environment, Actuators, Sensors), Types of agents \u2013 reflex, model-based, goal-based, utility-based, learning agents, Agent architectures and design paradigms"
+    },
+    {
+      "unit_number": 2,
+      "title": "Environment and Agent Interactions",
+      "hours": null,
+      "topics": [
+        "Agent-environment interface",
+        "Task environments and their classification",
+        "Properties of environments \u2013 deterministic vs stochastic",
+        "fully vs partially observable",
+        "discrete vs continuous",
+        "multi-agent systems and communication",
+        "Cooperation",
+        "competition",
+        "and coordination in agent systems"
+      ],
+      "raw_text": "Agent-environment interface, Task environments and their classification, Properties of environments \u2013 deterministic vs stochastic, fully vs partially observable, discrete vs continuous, multi-agent systems and communication, Cooperation, competition, and coordination in agent systems"
+    },
+    {
+      "unit_number": 3,
+      "title": "Learning and Planning in Agentic Systems",
+      "hours": null,
+      "topics": [
+        "Introduction to planning in intelligent agents",
+        "Search algorithms for planning",
+        "Reactive vs deliberative planning",
+        "Learning agents and reinforcement learning basics",
+        "Exploration vs exploitation",
+        "Model-based and model-free learning in agentic systems"
+      ],
+      "raw_text": "Introduction to planning in intelligent agents, Search algorithms for planning, Reactive vs deliberative planning, Learning agents and reinforcement learning basics, Exploration vs exploitation, Model-based and model-free learning in agentic systems"
+    },
+    {
+      "unit_number": 4,
+      "title": "Autonomous and Goal-Oriented Behavior",
+      "hours": null,
+      "topics": [
+        "Autonomy in agents",
+        "Goal formulation andintention recognition",
+        "Goal hierarchies and utility- based decision making",
+        "Agent deliberation cycles",
+        "Meta-reasoning and self-adaptive agents",
+        "Integration of learning and reasoning in autonomous agents"
+      ],
+      "raw_text": "Autonomy in agents, Goal formulation andintention recognition, Goal hierarchies and utility- based decision making, Agent deliberation cycles, Meta-reasoning and self-adaptive agents, Integration of learning and reasoning in autonomous agents"
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications and Ethics in Agentic AI",
+      "hours": null,
+      "topics": [
+        "Applications in robotics",
+        "smart assistants",
+        "autonomous vehicles",
+        "multi-agent simulation and gaming",
+        "Trust",
+        "safety",
+        "and ethics in agentic behavior",
+        "Value alignment and human-agent collaboration",
+        "Future directions in AGI and agent-based AI 60"
+      ],
+      "raw_text": "Applications in robotics, smart assistants, autonomous vehicles, multi-agent simulation and gaming, Trust, safety, and ethics in agentic behavior, Value alignment and human-agent collaboration, Future directions in AGI and agent-based AI 60"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

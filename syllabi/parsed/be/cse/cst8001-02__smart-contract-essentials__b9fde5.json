@@ -1,0 +1,112 @@
+{
+  "course_slug": "smart-contract-essentials",
+  "course_code": "CST8001-02",
+  "course_name": "Smart Contract Essentials",
+  "source_file": "B.-Tech-CSE-NEP-2023-24-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Blockchain and Smart Contracts",
+      "hours": null,
+      "topics": [
+        "Blockchain fundamentals",
+        "distributed ledger technology",
+        "consensus mechanisms (PoW, PoS, PBFT)",
+        "blocks and chains",
+        "cryptographic hash functions",
+        "digital signatures",
+        "public-private key cryptography",
+        "blockchain types: public",
+        "private",
+        "consortium",
+        "Introduction to smart contracts",
+        "history and evolution",
+        "Ethereum Virtual Machine (EVM) overview"
+      ],
+      "raw_text": "Blockchain fundamentals, distributed ledger technology, consensus mechanisms (PoW, PoS, PBFT), blocks and chains, cryptographic hash functions, digital signatures, public-private key cryptography, blockchain types: public, private, consortium, Introduction to smart contracts, history and evolution, Ethereum Virtual Machine (EVM) overview."
+    },
+    {
+      "unit_number": 2,
+      "title": "Smart Contract Fundamentals",
+      "hours": null,
+      "topics": [
+        "Smart contract lifecycle: writing",
+        "compiling",
+        "deploying",
+        "executing",
+        "terminating",
+        "Gas and gas optimization",
+        "Account types: Externally Owned Accounts (EOA) and Contract Accounts",
+        "State variables and storage",
+        "Functions",
+        "modifiers",
+        "events",
+        "Contract-to-contract interaction",
+        "Solidity syntax and semantics"
+      ],
+      "raw_text": "Smart contract lifecycle: writing, compiling, deploying, executing, terminating, Gas and gas optimization, Account types: Externally Owned Accounts (EOA) and Contract Accounts, State variables and storage, Functions, modifiers, events, Contract-to-contract interaction, Solidity syntax and semantics."
+    },
+    {
+      "unit_number": 3,
+      "title": "Solidity Programming",
+      "hours": null,
+      "topics": [
+        "Data types",
+        "control structures",
+        "mappings",
+        "arrays and structs",
+        "Inheritance and interfaces",
+        "Error handling: require",
+        "assert",
+        "revert",
+        "Payable functions and fallback/receive functions",
+        "Libraries and imports",
+        "Design patterns: Factory",
+        "Proxy",
+        "Access control patterns (Ownable, Role-based access)"
+      ],
+      "raw_text": "Data types, control structures, mappings, arrays and structs, Inheritance and interfaces, Error handling: require, assert, revert, Payable functions and fallback/receive functions, Libraries and imports, Design patterns: Factory, Proxy, Access control patterns (Ownable, Role-based access)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Smart Contract Security and Testing",
+      "hours": null,
+      "topics": [
+        "Common vulnerabilities: reentrancy",
+        "integer overflow/underflow",
+        "front-running",
+        "denial of service",
+        "Security best practices and design principles",
+        "Static and dynamic analysis tools",
+        "Unit testing frameworks (Truffle, Hardhat, Foundry)",
+        "Auditing methodology",
+        "Formal verification concepts"
+      ],
+      "raw_text": "Common vulnerabilities: reentrancy, integer overflow/underflow, front-running, denial of service, Security best practices and design principles, Static and dynamic analysis tools, Unit testing frameworks (Truffle, Hardhat, Foundry), Auditing methodology, Formal verification concepts."
+    },
+    {
+      "unit_number": 5,
+      "title": "Smart Contract Standards and Applications",
+      "hours": null,
+      "topics": [
+        "Token standards: ERC-20",
+        "ERC-721",
+        "ERC-1155",
+        "Decentralized Finance (DeFi) primitives: lending",
+        "staking",
+        "DEX",
+        "Oracles and off-chain data integration (Chainlink)",
+        "Upgradeable contracts and governance",
+        "Case studies of real-world smart contract applications"
+      ],
+      "raw_text": "Token standards: ERC-20, ERC-721, ERC-1155, Decentralized Finance (DeFi) primitives: lending, staking, DEX, Oracles and off-chain data integration (Chainlink), Upgradeable contracts and governance, Case studies of real-world smart contract applications."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

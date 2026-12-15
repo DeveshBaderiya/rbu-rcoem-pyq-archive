@@ -1,0 +1,90 @@
+{
+  "course_slug": "spatial-data-management",
+  "course_code": "CDT7003-2",
+  "course_name": "Spatial Data Management",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Spatial Data and GIS",
+      "hours": null,
+      "topics": [
+        "Basics of spatial data: Definition",
+        "types (vector, raster)",
+        "Spatial vs non-spatial data",
+        "Components of Geographic Information Systems (GIS)",
+        "Coordinate systems and map projections",
+        "Data acquisition methods: Remote sensing",
+        "GPS",
+        "surveys",
+        "Applications of spatial data (urban planning, agriculture, disaster management)"
+      ],
+      "raw_text": "Basics of spatial data: Definition, types (vector, raster), Spatial vs non-spatial data, Components of Geographic Information Systems (GIS), Coordinate systems and map projections, Data acquisition methods: Remote sensing, GPS, surveys, Applications of spatial data (urban planning, agriculture, disaster management)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Spatial Data Models and Structures",
+      "hours": null,
+      "topics": [
+        "Vector data model: Points",
+        "lines",
+        "polygons",
+        "Raster data model: Grid representation",
+        "Topological relationships: Adjacency",
+        "connectivity",
+        "containment",
+        "Spatial data structures: Quad-trees",
+        "R-trees",
+        "Data representation and storage formats (Shapefile, GeoJSON)",
+        "Metadata standards and data quality issues"
+      ],
+      "raw_text": "Vector data model: Points, lines, polygons, Raster data model: Grid representation, Topological relationships: Adjacency, connectivity, containment, Spatial data structures: Quad-trees, R-trees, Data representation and storage formats (Shapefile, GeoJSON), Metadata standards and data quality issues"
+    },
+    {
+      "unit_number": 3,
+      "title": "Spatial Databases and Query Processing",
+      "hours": null,
+      "topics": [
+        "Introduction to spatial databases",
+        "Spatial extensions of DBMS (PostGIS, Oracle Spatial) Spatial data types and operations",
+        "Spatial query languages (SQL with spatial extensions) Query processing techniques for spatial queries",
+        "Spatial indexing (R-tree, KD-tree) Unit \u2013 IV: Spatial Data Analysis and Mining Spatial analysis concepts",
+        "Buffering",
+        "overlay",
+        "and proximity analysis",
+        "Network analysis (shortest path, routing)",
+        "Spatial statistics and interpolation methods",
+        "Spatial data mining: clustering",
+        "pattern detection",
+        "Handling big spatial data and real-time spatial analytics"
+      ],
+      "raw_text": "Introduction to spatial databases, Spatial extensions of DBMS (PostGIS, Oracle Spatial) Spatial data types and operations, Spatial query languages (SQL with spatial extensions) Query processing techniques for spatial queries, Spatial indexing (R-tree, KD-tree) Unit \u2013 IV: Spatial Data Analysis and Mining Spatial analysis concepts, Buffering, overlay, and proximity analysis, Network analysis (shortest path, routing), Spatial statistics and interpolation methods, Spatial data mining: clustering, pattern detection, Handling big spatial data and real-time spatial analytics"
+    },
+    {
+      "unit_number": 5,
+      "title": "Visualization and Applications",
+      "hours": null,
+      "topics": [
+        "Spatial data visualization techniques",
+        "Thematic mapping and cartographic principles",
+        "Web GIS and cloud-based spatial systems",
+        "Tools: QGIS",
+        "ArcGIS",
+        "Google Earth Engine",
+        "Case studies: Smart cities",
+        "environmental monitoring",
+        "logistics",
+        "healthcare",
+        "Ethical and privacy issues in spatial data"
+      ],
+      "raw_text": "Spatial data visualization techniques, Thematic mapping and cartographic principles, Web GIS and cloud-based spatial systems, Tools: QGIS, ArcGIS, Google Earth Engine, Case studies: Smart cities, environmental monitoring, logistics, healthcare, Ethical and privacy issues in spatial data"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

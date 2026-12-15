@@ -1,0 +1,92 @@
+{
+  "course_slug": "agentic-ai",
+  "course_code": "26ES03TH0702",
+  "course_name": "Agentic AI",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Agentic AI",
+      "hours": null,
+      "topics": [
+        "Introduction to Artificial Intelligence",
+        "Intelligent agents and environments",
+        "Types of agents (simple reflex, model-based, goal-based, utility-based)",
+        "Rational agents",
+        "PEAS representation",
+        "Agent memory and decision making",
+        "Applications of Agentic AI"
+      ],
+      "raw_text": "08 Hrs. Introduction to Artificial Intelligence, Intelligent agents and environments, Types of agents (simple reflex, model-based, goal-based, utility-based), Rational agents, PEAS representation, Agent memory and decision making, Applications of Agentic AI"
+    },
+    {
+      "unit_number": 2,
+      "title": "Natural Language Processing and Text Understanding",
+      "hours": null,
+      "topics": [
+        "Introduction to Natural Language Processing (NLP)",
+        "Text preprocessing",
+        "Tokenization",
+        "Stop-word removal",
+        "Stemming and Lemmatization",
+        "Word embeddings (basic idea)",
+        "Text classification",
+        "Applications of NLP"
+      ],
+      "raw_text": "09 Hrs. Introduction to Natural Language Processing (NLP), Text preprocessing, Tokenization, Stop-word removal, Stemming and Lemmatization, Word embeddings (basic idea), Text classification, Applications of NLP"
+    },
+    {
+      "unit_number": 3,
+      "title": "Transformers and Large Language Models",
+      "hours": null,
+      "topics": [
+        "09rs",
+        "Transformer architecture",
+        "Attention mechanism",
+        "Pre-trained models",
+        "Multi perceptron Neural Network",
+        "Large Language Models (LLMs)"
+      ],
+      "raw_text": "09rs. Transformer architecture, Attention mechanism, Pre-trained models, Multi perceptron Neural Network, Large Language Models (LLMs),"
+    },
+    {
+      "unit_number": 4,
+      "title": "Prompt Engineering and Agentic Systems",
+      "hours": null,
+      "topics": [
+        "Prompt engineering techniques",
+        "Context handling",
+        "Memory in AI agents",
+        "Tool-using agents",
+        "Autonomous agents",
+        "Hallucination and limitations of LLMs",
+        "AI agent workflows and reasoning"
+      ],
+      "raw_text": "08 Hrs. Prompt engineering techniques, Context handling, Memory in AI agents, Tool-using agents, Autonomous agents, Hallucination and limitations of LLMs, AI agent workflows and reasoning"
+    },
+    {
+      "unit_number": 5,
+      "title": "RAG and Multi-Agent Systems 09 Hrs",
+      "hours": null,
+      "topics": [
+        "Retrieval-Augmented Generation (RAG)",
+        "Vector databases (conceptual)",
+        "Knowledge retrieval",
+        "Multi-agent systems",
+        "Agent communication and coordination",
+        "Applications in chatbots",
+        "robotics",
+        "automation",
+        "and intelligent assistants"
+      ],
+      "raw_text": "Retrieval-Augmented Generation (RAG), Vector databases (conceptual), Knowledge retrieval, Multi-agent systems, Agent communication and coordination, Applications in chatbots, robotics, automation, and intelligent assistants"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

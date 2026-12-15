@@ -1,0 +1,74 @@
+{
+  "course_slug": "speech-and-audio-processing",
+  "course_code": "24EE05TH0605",
+  "course_name": "Speech and Audio Processing",
+  "source_file": "EC_RBU_2024-25_SchemeSyllabus_20-July-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Digital speech processing and its applications, production and classification of speech",
+      "hours": null,
+      "topics": [
+        "sounds, lossless tube models, digital models for speech signals",
+        "Analysis and synthesis of pole-zero speech models",
+        "Levinson recursion",
+        "lattice synthesis filter"
+      ],
+      "raw_text": "sounds, lossless tube models, digital models for speech signals; Analysis and synthesis of pole-zero speech models, Levinson recursion, lattice synthesis filter."
+    },
+    {
+      "unit_number": 2,
+      "title": "Time dependent processing of speech, pitch period estimation, frequency domain pitch",
+      "hours": null,
+      "topics": [
+        "estimation",
+        "Discrete-time short-time Fourier transform and its application",
+        "phase vocoder",
+        "channel vocoder"
+      ],
+      "raw_text": "estimation; Discrete-time short-time Fourier transform and its application, phase vocoder, channel vocoder."
+    },
+    {
+      "unit_number": 3,
+      "title": "Homomorphic speech processing, waveform coders, hybrid coders and vector quantization of",
+      "hours": null,
+      "topics": [
+        "speech",
+        "Model based coding: Linear predictive, RELP, MELP, CELP",
+        "Speech synthesis"
+      ],
+      "raw_text": "speech; Model based coding: Linear predictive, RELP, MELP, CELP; Speech synthesis."
+    },
+    {
+      "unit_number": 4,
+      "title": "Principles of speech recognition, spectral distance measures, dynamic time warping, word",
+      "hours": null,
+      "topics": [
+        "recognition using phoneme units",
+        "hidden Markov models and word recognition",
+        "speech recognition systems",
+        "speaker recognition. 148"
+      ],
+      "raw_text": "recognition using phoneme units, hidden Markov models and word recognition, speech recognition systems, speaker recognition. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 148"
+    },
+    {
+      "unit_number": 5,
+      "title": "Ear physiology, psychoacoustics, perception model and auditory system as filter bank; Filter",
+      "hours": null,
+      "topics": [
+        "bank design and modified discrete cosine transform algorithm for audio compression in MP3 and AAC coders",
+        "Tree-structured filter banks, multi complementary filter banks",
+        "wavelet transform",
+        "applications of wavelet signal processing in audio and speech coding"
+      ],
+      "raw_text": "bank design and modified discrete cosine transform algorithm for audio compression in MP3 and AAC coders; Tree-structured filter banks, multi complementary filter banks; wavelet transform; applications of wavelet signal processing in audio and speech coding."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260720,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

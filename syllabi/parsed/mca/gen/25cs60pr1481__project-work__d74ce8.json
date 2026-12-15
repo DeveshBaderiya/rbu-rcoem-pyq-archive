@@ -1,0 +1,25 @@
+{
+  "course_slug": "project-work",
+  "course_code": "25CS60PR1481",
+  "course_name": "Project Work",
+  "source_file": "MCAAIML-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Project work to be carried out under the supervision of one internal g",
+      "hours": null,
+      "topics": [
+        "Project work to be carried out under the supervision of one internal guide",
+        "SYLLABUS OF SEMESTER - IV, MCA (MASTER OF COMPUTER APPLICATIONS)"
+      ],
+      "raw_text": "Project work to be carried out under the supervision of one internal guide. SYLLABUS OF SEMESTER - IV, MCA (MASTER OF COMPUTER APPLICATIONS)"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

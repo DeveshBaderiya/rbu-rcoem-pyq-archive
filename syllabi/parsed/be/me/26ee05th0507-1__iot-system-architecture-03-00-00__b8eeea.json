@@ -1,0 +1,77 @@
+{
+  "course_slug": "iot-system-architecture-03-00-00",
+  "course_code": "26EE05TH0507-1",
+  "course_name": "IoT System Architecture 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "IOT ARCHITECTURE FUNDAMENTALS",
+      "hours": null,
+      "topics": [
+        "0 Overview of IoT reference architecture",
+        "basic concept of layered IoT architecture: perception",
+        "network",
+        "middleware and application layers",
+        "IoT architecture design considerations"
+      ],
+      "raw_text": "0 Overview of IoT reference architecture, basic concept of layered IoT architecture: perception, network, middleware and application layers, IoT architecture design considerations."
+    },
+    {
+      "unit_number": 2,
+      "title": "IOT COMMUNICATION AND NETWORKING",
+      "hours": null,
+      "topics": [
+        "0 Overview of IoT communication protocols: MQTT",
+        "CoAP and HTTP",
+        "basic concept of network layer protocols: 6LoWPAN and RPL",
+        "overview of IoT networking topologies"
+      ],
+      "raw_text": "0 Overview of IoT communication protocols: MQTT, CoAP and HTTP, basic concept of network layer protocols: 6LoWPAN and RPL, overview of IoT networking topologies."
+    },
+    {
+      "unit_number": 3,
+      "title": "IOT MIDDLEWARE AND DATA MANAGEMENT",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of the role of middleware in IoT architecture",
+        "data management architecture for IoT",
+        "basic concept of message brokers and data buses",
+        "overview of API management for IoT"
+      ],
+      "raw_text": "0 Basic concept of the role of middleware in IoT architecture, data management architecture for IoT, basic concept of message brokers and data buses, overview of API management for IoT."
+    },
+    {
+      "unit_number": 4,
+      "title": "EDGE, FOG AND CLOUD COMPUTING IN IOT",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of edge computing in IoT architecture",
+        "overview of fog computing",
+        "cloud computing integration in IoT architecture",
+        "comparison of edge",
+        "fog and cloud computing approaches"
+      ],
+      "raw_text": "0 Basic concept of edge computing in IoT architecture, overview of fog computing, cloud computing integration in IoT architecture, comparison of edge, fog and cloud computing approaches."
+    },
+    {
+      "unit_number": 5,
+      "title": "IOT PLATFORM DESIGN AND SECURITY ARCHITECTURE",
+      "hours": null,
+      "topics": [
+        "0 Overview of popular IoT platforms and their architecture",
+        "basic concept of IoT platform design principles",
+        "basic Teaching and Evaluation Scheme Session: 2026-27 210 of 257 concept of security architecture for IoT systems",
+        "case studies of IoT system architectures"
+      ],
+      "raw_text": "0 Overview of popular IoT platforms and their architecture, basic concept of IoT platform design principles, basic Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 210 of 257 concept of security architecture for IoT systems, case studies of IoT system architectures."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

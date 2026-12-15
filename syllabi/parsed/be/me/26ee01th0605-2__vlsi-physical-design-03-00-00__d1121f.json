@@ -1,0 +1,74 @@
+{
+  "course_slug": "vlsi-physical-design-03-00-00",
+  "course_code": "26EE01TH0605-2",
+  "course_name": "VLSI Physical Design 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO VLSI PHYSICAL DESIGN",
+      "hours": null,
+      "topics": [
+        "0 Overview of the VLSI design flow",
+        "basic concept of physical design flow stages",
+        "overview of design rules and constraints",
+        "basic concept of the standard cell library"
+      ],
+      "raw_text": "0 Overview of the VLSI design flow, basic concept of physical design flow stages, overview of design rules and constraints, basic concept of the standard cell library."
+    },
+    {
+      "unit_number": 2,
+      "title": "FLOORPLANNING AND POWER PLANNING",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of floorplanning: objectives and techniques",
+        "overview of power planning: power grid design",
+        "basic concept of the power distribution network",
+        "Teaching and Evaluation Scheme Session: 2026-27 226 of 257"
+      ],
+      "raw_text": "0 Basic concept of floorplanning: objectives and techniques, overview of power planning: power grid design, basic concept of the power distribution network. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 226 of 257"
+    },
+    {
+      "unit_number": 3,
+      "title": "PLACEMENT",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of placement problem formulation",
+        "overview of placement algorithms: constructive and iterative techniques",
+        "basic concept of placement optimization"
+      ],
+      "raw_text": "0 Basic concept of placement problem formulation, overview of placement algorithms: constructive and iterative techniques, basic concept of placement optimization."
+    },
+    {
+      "unit_number": 4,
+      "title": "CLOCK TREE SYNTHESIS AND ROUTING",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of clock tree synthesis",
+        "overview of clock skew and clock latency",
+        "basic concept of routing: global and detailed routing",
+        "basic concept of routing congestion"
+      ],
+      "raw_text": "0 Basic concept of clock tree synthesis, overview of clock skew and clock latency, basic concept of routing: global and detailed routing, basic concept of routing congestion."
+    },
+    {
+      "unit_number": 5,
+      "title": "STATIC TIMING ANALYSIS AND VERIFICATION",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of static timing analysis (STA)",
+        "overview of setup and hold time analysis",
+        "basic concept of physical verification: DRC and LVS",
+        "case studies of the physical design flow"
+      ],
+      "raw_text": "0 Basic concept of static timing analysis (STA), overview of setup and hold time analysis, basic concept of physical verification: DRC and LVS, case studies of the physical design flow."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

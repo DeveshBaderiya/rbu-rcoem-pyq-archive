@@ -1,0 +1,62 @@
+{
+  "course_slug": "software-lab-ii",
+  "course_code": "CAP4004",
+  "course_name": "Software Lab - II",
+  "source_file": "RBU-CSE-AIML-2023-2024.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Machine Learning Tools",
+      "hours": null,
+      "topics": [
+        "Introduction to Machine Learning Tools",
+        "Overview of Scikit-learn library",
+        "Exploring various machine learning algorithms",
+        "Data preprocessing and feature engineering techniques 2",
+        "Deep Learning Frameworks",
+        "Introduction to Keras",
+        "TensorFlow",
+        "and PyTorch",
+        "Neural network architectures and training",
+        "Transfer learning and fine-tuning pre-trained models 3",
+        "Natural Language Processing (NLP) Libraries a",
+        "Introduction to NLTK (Natural Language Toolkit)",
+        "Text preprocessing and cleaning",
+        "Text classification and sentiment analysis using NLTK 4",
+        "Advanced NLP with Spacy",
+        "Overview of Spacy library for NLP tasks, Named Entity Recognition (NER)"
+      ],
+      "raw_text": "1. Introduction to Machine Learning Tools \u2022 Overview of Scikit-learn library, Exploring various machine learning algorithms, Data preprocessing and feature engineering techniques 2. Deep Learning Frameworks \u2022 Introduction to Keras, TensorFlow, and PyTorch, Neural network architectures and training, Transfer learning and fine-tuning pre-trained models 3. Natural Language Processing (NLP) Libraries a. Introduction to NLTK (Natural Language Toolkit), Text preprocessing and cleaning, Text classification and sentiment analysis using NLTK 4. Advanced NLP with Spacy \u2022 Overview of Spacy library for NLP tasks, Named Entity Recognition (NER),"
+    },
+    {
+      "unit_number": 2,
+      "title": "Dependency parsing and text processing",
+      "hours": null,
+      "topics": [
+        "Web Scraping Techniques",
+        "Introduction to web scraping",
+        "Extracting data using Beautiful Soup library",
+        "Building web spiders with Scrapy 6",
+        "Data Visualization and Monitoring",
+        "Introduction to data visualization with Grafana",
+        "Monitoring and analyzing data using Grafana dashboards",
+        "Integrating data sources with Minikube 7",
+        "Internet of Things (IoT) Development",
+        "Introduction to Arduino and Raspberry Pi platforms",
+        "Building IoT applications using Python",
+        "Sensor integration and data acquisition 8",
+        "Project Work",
+        "Hands-on project to apply the learned concepts and tools",
+        "Students will work on a real-world problem using the acquired skills"
+      ],
+      "raw_text": "5. Web Scraping Techniques \u2022 Introduction to web scraping, Extracting data using Beautiful Soup library, Building web spiders with Scrapy 6. Data Visualization and Monitoring \u2022 Introduction to data visualization with Grafana, Monitoring and analyzing data using Grafana dashboards, Integrating data sources with Minikube 7. Internet of Things (IoT) Development \u2022 Introduction to Arduino and Raspberry Pi platforms, Building IoT applications using Python, Sensor integration and data acquisition 8. Project Work \u2022 Hands-on project to apply the learned concepts and tools \u2022 Students will work on a real-world problem using the acquired skills"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260729,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

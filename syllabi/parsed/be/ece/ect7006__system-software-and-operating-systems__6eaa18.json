@@ -1,0 +1,73 @@
+{
+  "course_slug": "system-software-and-operating-systems",
+  "course_code": "ECT7006",
+  "course_name": "System Software and Operating Systems",
+  "source_file": "EC_NEP_2023-24_SchemeSyllabus_17-September-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Evolution of OS, Types of OS, Basic h/w support necessary for modern",
+      "hours": null,
+      "topics": [
+        "operating systems",
+        "services provided by OS",
+        "system programs and system calls",
+        "system design and implementation"
+      ],
+      "raw_text": "operating systems, services provided by OS, system programs and system calls, system design and implementation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Process Management: Process concept, Process control block, Types of scheduler, Context",
+      "hours": null,
+      "topics": [
+        "switch, Multithreading model, Goals of scheduling and different scheduling algorithms",
+        "Process cooperation and synchronization: Concurrency conditions",
+        "Critical section problem",
+        "software and hardware solution",
+        "Semaphores",
+        "conditional critical regions and monitors",
+        "Classical Inter process Communication Problems"
+      ],
+      "raw_text": "switch, Multithreading model, Goals of scheduling and different scheduling algorithms. Process cooperation and synchronization: Concurrency conditions, Critical section problem, software and hardware solution, Semaphores, conditional critical regions and monitors, Classical Inter process Communication Problems."
+    },
+    {
+      "unit_number": 3,
+      "title": "Deadlocks: System Model, Deadlock characterization, Deadlock Prevention, Deadlock",
+      "hours": null,
+      "topics": [
+        "Avoidance",
+        "Deadlock Detection and recovery Memory management: Basics of Memory Management",
+        "Swapping",
+        "Memory allocation",
+        "Paging",
+        "Demand Paging",
+        "Segmentation",
+        "Virtual memory",
+        "replacement",
+        "replacement algorithms"
+      ],
+      "raw_text": "Avoidance, Deadlock Detection and recovery Memory management: Basics of Memory Management, Swapping, Memory allocation, Paging, Demand Paging, Segmentation, Virtual memory, replacement, replacement algorithms"
+    },
+    {
+      "unit_number": 4,
+      "title": "File systems: File concept, Access methods, Disk space management and space allocation",
+      "hours": null,
+      "topics": [
+        "strategies",
+        "Directory structures",
+        "Recovery",
+        "Log-structured File System",
+        "Disk arm scheduling strategies"
+      ],
+      "raw_text": "strategies, Directory structures, Recovery, Log-structured File System, Disk arm scheduling strategies"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260917,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

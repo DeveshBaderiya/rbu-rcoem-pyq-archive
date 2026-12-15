@@ -1,0 +1,83 @@
+{
+  "course_slug": "multi-robot-systems-and-swarm-intelligence",
+  "course_code": "24ES03HT0601",
+  "course_name": "Multi-Robot Systems and Swarm Intelligence",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO MULTI-ROBOT SYSTEMS",
+      "hours": null,
+      "topics": [
+        "Taxonomy of multi-robot systems",
+        "task allocation",
+        "coordination vs cooperation",
+        "communication models",
+        "Detailed taxonomy: homogeneous vs heterogeneous swarms",
+        "direct vs indirect communication"
+      ],
+      "raw_text": "08 Hrs. Taxonomy of multi-robot systems, task allocation, coordination vs cooperation, communication models. Detailed taxonomy: homogeneous vs heterogeneous swarms, direct vs indirect communication."
+    },
+    {
+      "unit_number": 2,
+      "title": "FORMATION AND MOTION PLANNING",
+      "hours": null,
+      "topics": [
+        "Flocking",
+        "formation keeping",
+        "leader-follower models",
+        "Behavior-based design methods",
+        "navigation in dynamic environments",
+        "application of flocking in aerial vehicles"
+      ],
+      "raw_text": "08 Hrs. Flocking, formation keeping, leader-follower models, Behavior-based design methods, navigation in dynamic environments, application of flocking in aerial vehicles."
+    },
+    {
+      "unit_number": 3,
+      "title": "SWARM INTELLIGENCE BASICS",
+      "hours": null,
+      "topics": [
+        "Inspiration from natural swarms, stigmergy, bio-inspired rules, emergent behavior",
+        "Algorithms inspired by ants, bees and fish",
+        "emergent collective behavior under minimal rules"
+      ],
+      "raw_text": "8 Hrs. Inspiration from natural swarms, stigmergy, bio-inspired rules, emergent behavior. Algorithms inspired by ants, bees and fish; emergent collective behavior under minimal rules."
+    },
+    {
+      "unit_number": 4,
+      "title": "DISTRIBUTED CONTROL AND CONSENSUS",
+      "hours": null,
+      "topics": [
+        "Decentralized systems, consensus algorithms, fault tolerance, robustness in swarm",
+        "Impact of latency and communication failures",
+        "robustness against individual failure",
+        "real-time consensus strategies"
+      ],
+      "raw_text": "8 Hrs. Decentralized systems, consensus algorithms, fault tolerance, robustness in swarm. Impact of latency and communication failures, robustness against individual failure, real-time consensus strategies."
+    },
+    {
+      "unit_number": 5,
+      "title": "APPLICATIONS AND TOOLS",
+      "hours": null,
+      "topics": [
+        "Exploration",
+        "search and rescue",
+        "warehouse automation",
+        "simulation tools: ARGoS",
+        "Webots",
+        "ROS multi-robot packages",
+        "Comparative analysis of simulation platforms",
+        "integration with physical robot swarms",
+        "human- swarm interaction"
+      ],
+      "raw_text": "8 Hrs. Exploration, search and rescue, warehouse automation, simulation tools: ARGoS, Webots, ROS multi-robot packages. Comparative analysis of simulation platforms, integration with physical robot swarms, human- swarm interaction."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

@@ -1,0 +1,93 @@
+{
+  "course_slug": "human-anatomy-and-physiology-for-engineers-ii",
+  "course_code": "BMT4001",
+  "course_name": "Human Anatomy and Physiology for Engineers-II",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Respiratory System",
+      "hours": null,
+      "topics": [
+        "Respiratory system Anatomy",
+        "Exchange and Transport of Oxygen and Carbon dioxide",
+        "Control of respiration",
+        "Development and Aging of Respiration System"
+      ],
+      "raw_text": "Respiratory system Anatomy; Exchange and Transport of Oxygen and Carbon dioxide; Control of respiration; Development and Aging of Respiration System"
+    },
+    {
+      "unit_number": 2,
+      "title": "Cardiovascular System",
+      "hours": null,
+      "topics": [
+        "Blood and its Property and Function",
+        "Anatomy of Heart",
+        "Cardiac Muscle tissue and conduction system",
+        "the cardiac cycle and output",
+        "structure and function of blood vessels",
+        "Capillary exchange",
+        "Hemodynamics",
+        "Circulatory route",
+        "Aging and development of cardiovascular system"
+      ],
+      "raw_text": "Blood and its Property and Function; Anatomy of Heart; Cardiac Muscle tissue and conduction system; the cardiac cycle and output; structure and function of blood vessels; Capillary exchange; Hemodynamics; Circulatory route; Aging and development of cardiovascular system"
+    },
+    {
+      "unit_number": 3,
+      "title": "Nervous System",
+      "hours": null,
+      "topics": [
+        "Overview of nervous system",
+        "Generation and transmission of electrical signals in neurons",
+        "Anatomy and Physiology of Spinal Cord",
+        "Brain",
+        "Somatic and Autonomic nervous systems"
+      ],
+      "raw_text": "Overview of nervous system; Generation and transmission of electrical signals in neurons; Anatomy and Physiology of Spinal Cord; Brain; Somatic and Autonomic nervous systems"
+    },
+    {
+      "unit_number": 4,
+      "title": "Fluid, Electrolyte & Acid Base Homeostasis",
+      "hours": null,
+      "topics": [
+        "Fluid compartment and Balance",
+        "Electrolyte in Body Fluids",
+        "Acid Base balance",
+        "Aging"
+      ],
+      "raw_text": "Fluid compartment and Balance; Electrolyte in Body Fluids; Acid Base balance; Aging."
+    },
+    {
+      "unit_number": 5,
+      "title": "The Lymphatic and Immune system",
+      "hours": null,
+      "topics": [
+        "Structure and Function of Lymphatic system",
+        "Innate and Adaptive Immunity",
+        "Ceel and Antibody Mediated Immunity",
+        "Self recognition and Self Tolerance",
+        "Aging and stress on Immunity"
+      ],
+      "raw_text": "Structure and Function of Lymphatic system; Innate and Adaptive Immunity; Ceel and Antibody Mediated Immunity; Self recognition and Self Tolerance; Aging and stress on Immunity"
+    },
+    {
+      "unit_number": 6,
+      "title": "Reproductive system",
+      "hours": null,
+      "topics": [
+        "Male and Female Reproductive system",
+        "The Female reproduction cycle",
+        "Development and Aging of reproductive systems"
+      ],
+      "raw_text": "Male and Female Reproductive system; The Female reproduction cycle; Development and Aging of reproductive systems."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

@@ -1,0 +1,30 @@
+{
+  "course_slug": "software-lab-iii",
+  "course_code": "26MC60PR1380",
+  "course_name": "Software Lab-III",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Minimum 8 practical\u2019s based on Flutter App development",
+      "hours": null,
+      "topics": [
+        "Environment setup & Dart essentials 2",
+        "Stateless vs Stateful widgets 3",
+        "Layout widgets 4",
+        "Material & Cupertino components 5",
+        "State Management : setState & lifting state up 6",
+        "Navigation 7",
+        "Networking, storage & forms"
+      ],
+      "raw_text": "1. Environment setup & Dart essentials 2. Stateless vs Stateful widgets 3. Layout widgets 4. Material & Cupertino components 5. State Management : setState & lifting state up 6. Navigation 7. Networking, storage & forms"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

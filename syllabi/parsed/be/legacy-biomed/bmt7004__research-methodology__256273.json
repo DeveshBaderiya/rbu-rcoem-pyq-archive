@@ -1,0 +1,119 @@
+{
+  "course_slug": "research-methodology",
+  "course_code": "BMT7004",
+  "course_name": "Research Methodology",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Research Methodology: Meaning of research",
+      "hours": 6,
+      "topics": [
+        "Introduction to Research Methodology: Meaning of research",
+        "Objectives of research",
+        "Types of research: Basic",
+        "Applied",
+        "Experimental and Clinical research",
+        "Interdisciplinary research in Biomedical Engineering",
+        "Identification of research problems",
+        "Formulation of hypothesis"
+      ],
+      "raw_text": "Introduction to Research Methodology: Meaning of research, Objectives of research, Types of research: Basic, Applied, Experimental and Clinical research, Interdisciplinary research in Biomedical Engineering, Identification of research problems, Formulation of hypothesis."
+    },
+    {
+      "unit_number": 2,
+      "title": "Literature Review and Research Planning: Sources of literature",
+      "hours": 6,
+      "topics": [
+        "Literature Review and Research Planning: Sources of literature",
+        "Journals",
+        "Patents",
+        "Conferences",
+        "Use of IEEE",
+        "PubMed",
+        "Scopus",
+        "Google Scholar",
+        "Review techniques",
+        "Gap identification",
+        "Research objectives",
+        "Scope definition",
+        "Research planning and timelines"
+      ],
+      "raw_text": "Literature Review and Research Planning: Sources of literature, Journals, Patents, Conferences, Use of IEEE, PubMed, Scopus, Google Scholar, Review techniques, Gap identification, Research objectives, Scope definition, Research planning and timelines."
+    },
+    {
+      "unit_number": 3,
+      "title": "Experimental Design and Biomedical Data Collection: Variables and cont",
+      "hours": 6,
+      "topics": [
+        "Experimental Design and Biomedical Data Collection: Variables and controls",
+        "Sampling methods",
+        "Experimental protocols",
+        "Clinical data collection",
+        "Biosignal acquisition",
+        "Sensor calibration",
+        "Questionnaire design",
+        "Reliability and validity of measurements"
+      ],
+      "raw_text": "Experimental Design and Biomedical Data Collection: Variables and controls, Sampling methods, Experimental protocols, Clinical data collection, Biosignal acquisition, Sensor calibration, Questionnaire design, Reliability and validity of measurements."
+    },
+    {
+      "unit_number": 4,
+      "title": "Statistical Methods and Data Analysis: Descriptive statistics",
+      "hours": 6,
+      "topics": [
+        "Statistical Methods and Data Analysis: Descriptive statistics",
+        "Probability distributions",
+        "Hypothesis testing",
+        "t-test",
+        "ANOVA",
+        "Regression analysis",
+        "Correlation",
+        "Biomedical data visualization",
+        "Use of MATLAB / Python / SPSS tools"
+      ],
+      "raw_text": "Statistical Methods and Data Analysis: Descriptive statistics, Probability distributions, Hypothesis testing, t-test, ANOVA, Regression analysis, Correlation, Biomedical data visualization, Use of MATLAB / Python / SPSS tools."
+    },
+    {
+      "unit_number": 5,
+      "title": "Technical Writing and Publication: Structure of research paper",
+      "hours": 6,
+      "topics": [
+        "Technical Writing and Publication: Structure of research paper",
+        "Abstract writing",
+        "Citation styles",
+        "Referencing tools",
+        "Thesis writing",
+        "Graphical presentation of results",
+        "Journal selection",
+        "Peer review process",
+        "Avoiding plagiarism"
+      ],
+      "raw_text": "Technical Writing and Publication: Structure of research paper, Abstract writing, Citation styles, Referencing tools, Thesis writing, Graphical presentation of results, Journal selection, Peer review process, Avoiding plagiarism."
+    },
+    {
+      "unit_number": 6,
+      "title": "Research Ethics",
+      "hours": 6,
+      "topics": [
+        "Research Ethics",
+        "IPR and Funding: Ethics in biomedical research",
+        "Informed consent",
+        "Data privacy",
+        "Patents",
+        "Copyrights",
+        "Technology transfer",
+        "Startup and innovation ecosystem",
+        "Grant proposal writing"
+      ],
+      "raw_text": "Research Ethics, IPR and Funding: Ethics in biomedical research, Informed consent, Data privacy, Patents, Copyrights, Technology transfer, Startup and innovation ecosystem, Grant proposal writing"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

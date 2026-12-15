@@ -1,0 +1,101 @@
+{
+  "course_slug": "work-system-design-pse-1",
+  "course_code": "26ES03TH0505-4",
+  "course_name": "Work System Design PSE 1",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Work System Design and Productivity",
+      "hours": null,
+      "topics": [
+        "Concept of work systems in manufacturing",
+        "productivity",
+        "factors affecting productivity",
+        "measures to improve productivity",
+        "Total time of job",
+        "management techniques to reduce work content and ineffective time. work study fundamentals",
+        "Digital productivity tracking and smart manufacturing metrics used in Industry 4.0 environments"
+      ],
+      "raw_text": "08 Hrs. Concept of work systems in manufacturing, productivity, factors affecting productivity, measures to improve productivity. Total time of job, management techniques to reduce work content and ineffective time. work study fundamentals, Digital productivity tracking and smart manufacturing metrics used in Industry 4.0 environments."
+    },
+    {
+      "unit_number": 2,
+      "title": "Method Study and Work Analysis",
+      "hours": null,
+      "topics": [
+        "Systematic analysis and improvement of work methods using tools such as process charts",
+        "flow diagrams",
+        "and activity charts",
+        "micro-motion study",
+        "principles of motion economy",
+        "and man-machine interaction analysis",
+        "The use of simulation tools, video- based analysis"
+      ],
+      "raw_text": "07 Hrs. Systematic analysis and improvement of work methods using tools such as process charts, flow diagrams, and activity charts, micro-motion study, principles of motion economy, and man-machine interaction analysis. The use of simulation tools, video- based analysis."
+    },
+    {
+      "unit_number": 3,
+      "title": "Work Measurement and Time Standards",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2025-26 113 of 148 Techniques for measuring work and establishing time standards",
+        "including stopwatch time study",
+        "work sampling",
+        "and predetermined motion time systems (PMTS) such as MTM and MOST. performance rating",
+        "allowances",
+        "and standard time calculation"
+      ],
+      "raw_text": "7 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 113 of 148 Techniques for measuring work and establishing time standards, including stopwatch time study, work sampling, and predetermined motion time systems (PMTS) such as MTM and MOST. performance rating, allowances, and standard time calculation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Plant Layout",
+      "hours": null,
+      "topics": [
+        "Plant layout: definition",
+        "objectives and types\u2014product",
+        "process",
+        "fixed position",
+        "cellular",
+        "layouts with common flow patterns",
+        "Production systems: job",
+        "batch",
+        "line",
+        "and continuous production with characteristics",
+        "advantages",
+        "disadvantages",
+        "and selection assumptions",
+        "Basic features of modern manufacturing including automation",
+        "lean systems",
+        "and digital integration"
+      ],
+      "raw_text": "8 Hrs. Plant layout: definition, objectives and types\u2014product, process, fixed position, cellular, layouts with common flow patterns. Production systems: job, batch, line, and continuous production with characteristics, advantages, disadvantages, and selection assumptions. Basic features of modern manufacturing including automation, lean systems, and digital integration."
+    },
+    {
+      "unit_number": 5,
+      "title": "Integrated Work Systems, Lean and Automation",
+      "hours": null,
+      "topics": [
+        "Integration and optimization of complete work systems using modern industrial engineering approaches",
+        "Assembly line balancing: cycle time",
+        "task sequencing",
+        "workstation allocation",
+        "efficiency",
+        "and simple numerical problems. lean manufacturing",
+        "automation",
+        "smart factories",
+        "IoT-enabled systems",
+        "and human-robot collaboration"
+      ],
+      "raw_text": "8 Hrs. Integration and optimization of complete work systems using modern industrial engineering approaches, Assembly line balancing: cycle time, task sequencing, workstation allocation, efficiency, and simple numerical problems. lean manufacturing, automation, smart factories, IoT-enabled systems, and human-robot collaboration."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

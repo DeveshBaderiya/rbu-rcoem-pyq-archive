@@ -1,0 +1,74 @@
+{
+  "course_slug": "digital-systems",
+  "course_code": "26BC18TP0102",
+  "course_name": "Digital Systems",
+  "source_file": "BCA-2026-2030.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Computers: Digital and Analog signals, Block diagram of a computer",
+      "hours": null,
+      "topics": [
+        "hardware",
+        "Generation of Computers",
+        "Types of computers",
+        "Memory concepts and classification",
+        "Storage devices: Input devices and Output devices"
+      ],
+      "raw_text": "hardware, Generation of Computers, Types of computers, Memory concepts and classification, Storage devices: Input devices and Output devices."
+    },
+    {
+      "unit_number": 2,
+      "title": "Number Systems and Boolean Algebra: Number system: Decimal, Binary, Octal",
+      "hours": null,
+      "topics": [
+        "Hexadecimal",
+        "Number system conversions",
+        "Binary arithmetic basics",
+        "Boolean algebra and laws",
+        "De-Morgan\u2019s law",
+        "simplification of Boolean expressions"
+      ],
+      "raw_text": "Hexadecimal, Number system conversions, Binary arithmetic basics, Boolean algebra and laws, De-Morgan\u2019s law, simplification of Boolean expressions."
+    },
+    {
+      "unit_number": 3,
+      "title": "Logic Gates and Simplification Techniques: basic and universal gates, Implementation",
+      "hours": null,
+      "topics": [
+        "of Boolean expressions using gates",
+        "Simplification method: K-map and Tabulation method: Quine- McCluskey method"
+      ],
+      "raw_text": "of Boolean expressions using gates, Simplification method: K-map and Tabulation method: Quine- McCluskey method."
+    },
+    {
+      "unit_number": 4,
+      "title": "Combination circuit: Half Adder and Full Adder, Half Subtractor and Full Subtractor",
+      "hours": null,
+      "topics": [
+        "Binary parallel adder and carry propagation",
+        "magnitude comparator",
+        "decoder and encoder",
+        "multiplexer and demultiplexer",
+        "design of code converter"
+      ],
+      "raw_text": "Binary parallel adder and carry propagation, magnitude comparator, decoder and encoder, multiplexer and demultiplexer, design of code converter."
+    },
+    {
+      "unit_number": 5,
+      "title": "Types of flip flop S-R, D, J-K, T flip flop, Counter: Synchronous counters",
+      "hours": null,
+      "topics": [
+        "asynchronous counter, and shift register"
+      ],
+      "raw_text": "asynchronous counter, and shift register."
+    }
+  ],
+  "scheme_year": 2030,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

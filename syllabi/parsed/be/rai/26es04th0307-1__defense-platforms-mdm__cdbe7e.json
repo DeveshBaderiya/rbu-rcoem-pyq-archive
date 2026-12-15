@@ -1,0 +1,112 @@
+{
+  "course_slug": "defense-platforms-mdm",
+  "course_code": "26ES04TH0307-1",
+  "course_name": "Defense Platforms (MDM)",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Defense Systems and Platforms",
+      "hours": null,
+      "topics": [
+        "08 Hrs Overview of national defense and security framework",
+        "Classification of defense platforms: Land",
+        "Air",
+        "Naval",
+        "Cyber",
+        "and Space",
+        "Basic technology: weapon systems",
+        "support systems",
+        "communication and control",
+        "Role of mechanical engineers in defense"
+      ],
+      "raw_text": "08 Hrs Overview of national defense and security framework, Classification of defense platforms: Land, Air, Naval, Cyber, and Space, Basic technology: weapon systems, support systems, communication and control, Role of mechanical engineers in defense."
+    },
+    {
+      "unit_number": 2,
+      "title": "Land-Based Platforms",
+      "hours": null,
+      "topics": [
+        "08 Hrs Tracked vehicles: Tanks",
+        "Armoured Recovery Vehicle\u2018s",
+        "Light Tanks",
+        "Infantry Combat Vehicles (ICVs)",
+        "Armoured Personnel Carriers (APCs)",
+        "Artillery systems: Towed",
+        "Self-Propelled Gun",
+        "Advanced Towed Artillery Gun System (ATAGS)",
+        "Design principles: mobility",
+        "armour",
+        "firepower",
+        "Logistics and maintenance systems"
+      ],
+      "raw_text": "08 Hrs Tracked vehicles: Tanks, Armoured Recovery Vehicle\u2018s, Light Tanks, Infantry Combat Vehicles (ICVs), Armoured Personnel Carriers (APCs), Artillery systems: Towed, Self-Propelled Gun, Advanced Towed Artillery Gun System (ATAGS), Design principles: mobility, armour, firepower, Logistics and maintenance systems"
+    },
+    {
+      "unit_number": 3,
+      "title": "Naval Platforms",
+      "hours": null,
+      "topics": [
+        "08 Hrs Design",
+        "structure and classification of vessels",
+        "Warships: Destroyers",
+        "Frigates",
+        "Corvettes",
+        "Submarines",
+        "Propulsion systems: Diesel-electric",
+        "nuclear",
+        "Weaponry and stealth in naval platforms",
+        "Vehicle robotics and underwater drones"
+      ],
+      "raw_text": "08 Hrs Design, structure and classification of vessels, Warships: Destroyers, Frigates, Corvettes, Submarines, Propulsion systems: Diesel-electric, nuclear, Weaponry and stealth in naval platforms, Vehicle robotics and underwater drones."
+    },
+    {
+      "unit_number": 4,
+      "title": "Aerial Platforms",
+      "hours": null,
+      "topics": [
+        "08 Hrs Fighter aircraft types (Tejas, Sukhoi-30 MKI)",
+        "UAV/drones: Nishant",
+        "Rustom",
+        "Heron",
+        "Helicopters: LCH",
+        "ALH Dhruv",
+        "Apache",
+        "Aerodynamics",
+        "propulsion",
+        "stealth and avionics",
+        "Future aerial combat systems Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27"
+      ],
+      "raw_text": "08 Hrs Fighter aircraft types (Tejas, Sukhoi-30 MKI), UAV/drones: Nishant, Rustom, Heron, Helicopters: LCH, ALH Dhruv, Apache, Aerodynamics, propulsion, stealth and avionics, Future aerial combat systems Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27"
+    },
+    {
+      "unit_number": 5,
+      "title": "Emerging Technologies in Defense",
+      "hours": null,
+      "topics": [
+        "08 Hrs Network centric warfare and systems",
+        "Artificial Intelligence and decision making",
+        "Directed Energy Weapons (DEW)/EMRG (railgun/coilgun etc)",
+        "Unmanned systems: hypersonics",
+        "swarm drones",
+        "directed- energy weapons",
+        "indigenous technology development Books: 1",
+        "Understanding Modern Warfare \u2013 David Jordan et al. 2",
+        "Introduction to Defense Acquisition Management \u2013 Defense Acquisition University 3",
+        "Weapons: An International Encyclopedia \u2013 Diagram Group 4",
+        "Military Vehicle Technology \u2013 David McLellan 5",
+        "Jane\u2019s Armour and Artillery \u2013 Jane\u2018s Information Group Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27"
+      ],
+      "raw_text": "08 Hrs Network centric warfare and systems, Artificial Intelligence and decision making, Directed Energy Weapons (DEW)/EMRG (railgun/coilgun etc), Unmanned systems: hypersonics, swarm drones, directed- energy weapons, indigenous technology development Books: 1. Understanding Modern Warfare \u2013 David Jordan et al. 2. Introduction to Defense Acquisition Management \u2013 Defense Acquisition University 3. Weapons: An International Encyclopedia \u2013 Diagram Group 4. Military Vehicle Technology \u2013 David McLellan 5. Jane\u2019s Armour and Artillery \u2013 Jane\u2018s Information Group Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

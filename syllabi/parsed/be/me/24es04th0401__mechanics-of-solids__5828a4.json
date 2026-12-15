@@ -1,0 +1,111 @@
+{
+  "course_slug": "mechanics-of-solids",
+  "course_code": "24ES04TH0401",
+  "course_name": "Mechanics of Solids",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "8 Hrs",
+      "hours": null,
+      "topics": [
+        "Bending and shear stresses in beams : Theory of simple bending",
+        "significance of moment of inertia",
+        "beam of uniform strength",
+        "variation of shear stress in different section of beam",
+        "Slope and deflection of beams: Beam differential equation",
+        "determination of slope and deflection by various methods i.e. double integration method",
+        "Macaulay\u2019s method",
+        "Moment-area method",
+        "Castiglione\u2019s theorem",
+        "Introduction to Maxwell\u2019s reciprocal deflection theorem and Betti\u2019s theorem of reciprocal deflection"
+      ],
+      "raw_text": "Bending and shear stresses in beams : Theory of simple bending, significance of moment of inertia, beam of uniform strength, variation of shear stress in different section of beam. Slope and deflection of beams: Beam differential equation, determination of slope and deflection by various methods i.e. double integration method, Macaulay\u2019s method, Moment-area method, Castiglione\u2019s theorem. Introduction to Maxwell\u2019s reciprocal deflection theorem and Betti\u2019s theorem of reciprocal deflection."
+    },
+    {
+      "unit_number": 2,
+      "title": "8 Hrs",
+      "hours": null,
+      "topics": [
+        "Torsion of circular shaft: Theory of torsion",
+        "significance of polar moment of inertia",
+        "Torsion of tapered shaft",
+        "strain energy in torsion",
+        "combined bending and torsion",
+        "Column and strut: Euler\u2019s theory of column",
+        "concept of equivalent length",
+        "slenderness ratio and radius of gyration",
+        "Rankine\u2019s formula"
+      ],
+      "raw_text": "Torsion of circular shaft: Theory of torsion, significance of polar moment of inertia, Torsion of tapered shaft, strain energy in torsion, combined bending and torsion. Column and strut: Euler\u2019s theory of column, concept of equivalent length, slenderness ratio and radius of gyration, Rankine\u2019s formula."
+    },
+    {
+      "unit_number": 3,
+      "title": "8 Hrs",
+      "hours": null,
+      "topics": [
+        "Cylinders and rotating disc: Theory of thin and thick cylinders",
+        "hoop and circumferential stresses developed in thin cylinders",
+        "stresses developed in thin rotating ring (flywheel) and disc of uniform thickness"
+      ],
+      "raw_text": "Cylinders and rotating disc: Theory of thin and thick cylinders, hoop and circumferential stresses developed in thin cylinders, stresses developed in thin rotating ring (flywheel) and disc of uniform thickness"
+    },
+    {
+      "unit_number": 4,
+      "title": "7 Hrs",
+      "hours": null,
+      "topics": [
+        "Design of joints: Temporary and permanent joints",
+        "Cotter joint",
+        "knuckle joint",
+        "bolted",
+        "riveted and welded joint for axial and eccentric loading"
+      ],
+      "raw_text": "Design of joints: Temporary and permanent joints, Cotter joint, knuckle joint, bolted, riveted and welded joint for axial and eccentric loading."
+    },
+    {
+      "unit_number": 5,
+      "title": "7 Hrs",
+      "hours": null,
+      "topics": [
+        "Design of mechanical springs: Classification and application of springs",
+        "design of closed coil helical springs",
+        "springs in series and parallel",
+        "design of leaf spring for automotive applications",
+        "Design of Power Screw: Terminology of power screw",
+        "types of power screw",
+        "Design of screw and toggle jack",
+        "Simple applications of power screw"
+      ],
+      "raw_text": "Design of mechanical springs: Classification and application of springs, design of closed coil helical springs, springs in series and parallel, design of leaf spring for automotive applications. Design of Power Screw: Terminology of power screw, types of power screw, Design of screw and toggle jack. Simple applications of power screw."
+    },
+    {
+      "unit_number": 6,
+      "title": "7 Hrs",
+      "hours": null,
+      "topics": [
+        "Design of Brakes: Requirement",
+        "Kinematics of friction drives",
+        "Design of Block brake",
+        "band brake",
+        "band and block brake",
+        "internal expanding shoe brake",
+        "Design of Clutches: Positive and friction Clutches",
+        "Material for Friction Surfaces",
+        "Single Disc or Plate Clutch",
+        "Multiple Disc Clutch",
+        "Cone Clutch",
+        "Centrifugal Clutch",
+        "Recent advancement of clutches in automotive sector"
+      ],
+      "raw_text": "Design of Brakes: Requirement, Kinematics of friction drives, Design of Block brake, band brake, band and block brake, internal expanding shoe brake. Design of Clutches: Positive and friction Clutches, Material for Friction Surfaces, Single Disc or Plate Clutch, Multiple Disc Clutch, Cone Clutch, Centrifugal Clutch. Recent advancement of clutches in automotive sector."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

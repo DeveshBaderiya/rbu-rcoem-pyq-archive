@@ -1,0 +1,106 @@
+{
+  "course_slug": "internet-and-web-programming",
+  "course_code": "ITT6002",
+  "course_name": "Internet and Web Programming",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Internet and Web Technologies",
+      "hours": null,
+      "topics": [
+        "Evolution of Internet and World Wide Web",
+        "Internet protocols: HTTP",
+        "HTTPS",
+        "FTP",
+        "TCP/IP",
+        "DNS",
+        "Domain Names",
+        "Hosting",
+        "and Web Servers",
+        "Introduction to Web Browsers and Search Engines",
+        "Web Architecture: Client-Server",
+        "2-tier",
+        "3-tier",
+        "n-tier architectures"
+      ],
+      "raw_text": "Evolution of Internet and World Wide Web, Internet protocols: HTTP, HTTPS, FTP, TCP/IP, DNS, Domain Names, Hosting, and Web Servers, Introduction to Web Browsers and Search Engines, Web Architecture: Client-Server, 2-tier, 3-tier, n-tier architectures"
+    },
+    {
+      "unit_number": 2,
+      "title": "HTML and CSS",
+      "hours": null,
+      "topics": [
+        "Structure of HTML5 Document",
+        "Elements",
+        "Attributes",
+        "Forms",
+        "Tables",
+        "Multimedia Elements",
+        "Introduction to CSS: Inline",
+        "Internal",
+        "External CSS",
+        "CSS3 Features: Box Model",
+        "Flexbox",
+        "Grid",
+        "Media Queries",
+        "Responsive Web Design using CSS"
+      ],
+      "raw_text": "Structure of HTML5 Document, Elements, Attributes, Forms, Tables, Multimedia Elements, Introduction to CSS: Inline, Internal, External CSS, CSS3 Features: Box Model, Flexbox, Grid, Media Queries, Responsive Web Design using CSS"
+    },
+    {
+      "unit_number": 3,
+      "title": "Client-Side Scripting with JavaScript",
+      "hours": null,
+      "topics": [
+        "JavaScript Basics: Syntax",
+        "Variables",
+        "Data Types",
+        "Operators",
+        "Control Structures",
+        "Functions",
+        "Arrays",
+        "Objects",
+        "DOM Manipulation and Event Handling",
+        "Form Validation Techniques",
+        "Introduction to ES6 Features"
+      ],
+      "raw_text": "JavaScript Basics: Syntax, Variables, Data Types, Operators, Control Structures, Functions, Arrays, Objects, DOM Manipulation and Event Handling, Form Validation Techniques, Introduction to ES6 Features"
+    },
+    {
+      "unit_number": 4,
+      "title": "Server-Side Programming",
+      "hours": null,
+      "topics": [
+        "Introduction to Web Servers (Apache, Nginx),Basics of PHP or Node.js (choose per curriculum needs)",
+        "Handling Form Data",
+        "File Uploads",
+        "Working with Sessions and Cookies",
+        "Error Handling and Security Basics"
+      ],
+      "raw_text": "Introduction to Web Servers (Apache, Nginx),Basics of PHP or Node.js (choose per curriculum needs), Handling Form Data, File Uploads, Working with Sessions and Cookies, Error Handling and Security Basics"
+    },
+    {
+      "unit_number": 5,
+      "title": "Database Integration and Web Development Tools",
+      "hours": null,
+      "topics": [
+        "MySQL or MongoDB Basics (Tables/Collections, CRUD operations)",
+        "Connecting Web Applications to Databases",
+        "Introduction to AJAX and JSON",
+        "Using Web Development Tools: VS Code",
+        "Git",
+        "Browser DevTools",
+        "Introduction to Frontend Frameworks (e.g., Bootstrap) and Backend (e.g., Express.js) PROGRAM"
+      ],
+      "raw_text": "MySQL or MongoDB Basics (Tables/Collections, CRUD operations), Connecting Web Applications to Databases, Introduction to AJAX and JSON, Using Web Development Tools: VS Code, Git, Browser DevTools, Introduction to Frontend Frameworks (e.g., Bootstrap) and Backend (e.g., Express.js) PROGRAM SCHEME & SYLLABUS B. TECH. (INFORMATION TECHNOLOGY) 2023-27 (NEP)"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

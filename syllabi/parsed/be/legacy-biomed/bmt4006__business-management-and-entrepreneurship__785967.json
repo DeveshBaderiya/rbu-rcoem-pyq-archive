@@ -1,0 +1,96 @@
+{
+  "course_slug": "business-management-and-entrepreneurship",
+  "course_code": "BMT4006",
+  "course_name": "Business Management and Entrepreneurship",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Business Management: Nature \u2013 Function \u2013 Definition \u2013 ",
+      "hours": 5,
+      "topics": [
+        "Introduction to Business Management: Nature \u2013 Function \u2013 Definition \u2013 Importance of Management Scope of Management Is management a science or art? \u2013 Management Functions and skills Development of Management Thought (Contribution of Taylor, Fayol, Hawthorne experiments)"
+      ],
+      "raw_text": "Introduction to Business Management: Nature \u2013 Function \u2013 Definition \u2013 Importance of Management Scope of Management Is management a science or art? \u2013 Management Functions and skills Development of Management Thought (Contribution of Taylor, Fayol, Hawthorne experiments)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Planning: Concept \u2013 Nature \u2013 Importance \u2013 Types of Planning \u2013 Strategi",
+      "hours": 5,
+      "topics": [
+        "Planning: Concept \u2013 Nature \u2013 Importance \u2013 Types of Planning \u2013 Strategic and Operational Plans (Policy, Procedures, Methods, Rules, Budget, Mission, Objectives)",
+        "Planning Premises"
+      ],
+      "raw_text": "Planning: Concept \u2013 Nature \u2013 Importance \u2013 Types of Planning \u2013 Strategic and Operational Plans (Policy, Procedures, Methods, Rules, Budget, Mission, Objectives), Planning Premises."
+    },
+    {
+      "unit_number": 3,
+      "title": "Organizing: Concept \u2013 Principles involved \u2013 Types of organization stru",
+      "hours": 6,
+      "topics": [
+        "Organizing: Concept \u2013 Principles involved \u2013 Types of organization structure - Combining Jobs: Departmentation",
+        "Span of Control",
+        "Delegation of Authority",
+        "Decision Making: Concept \u2013 Types - Steps involved\u2013 methods of decision making \u2013 Committee Decision Making"
+      ],
+      "raw_text": "Organizing: Concept \u2013 Principles involved \u2013 Types of organization structure - Combining Jobs: Departmentation, Span of Control, Delegation of Authority. Decision Making: Concept \u2013 Types - Steps involved\u2013 methods of decision making \u2013 Committee Decision Making."
+    },
+    {
+      "unit_number": 4,
+      "title": "Entrepreneurship \u2013 Meaning",
+      "hours": 7,
+      "topics": [
+        "Entrepreneurship \u2013 Meaning",
+        "Types",
+        "Qualities of an Entrepreneur",
+        "Classification of Entrepreneurs",
+        "Factors influencing Entrepreneurship",
+        "Entrepreneurship Development Programmes (EDP)",
+        "Business Idea: Sources & Evaluation"
+      ],
+      "raw_text": "Entrepreneurship \u2013 Meaning, Types, Qualities of an Entrepreneur, Classification of Entrepreneurs, Factors influencing Entrepreneurship, Entrepreneurship Development Programmes (EDP), Business Idea: Sources & Evaluation ."
+    },
+    {
+      "unit_number": 5,
+      "title": "Entrepreneurial Finance: Debt",
+      "hours": 6,
+      "topics": [
+        "Entrepreneurial Finance: Debt",
+        "Venture Capital",
+        "Buying a Business: challenges",
+        "The Search",
+        "Process",
+        "Scrutiny",
+        "Valuation",
+        "Negotiation",
+        "Franchising",
+        "Commercial Banks"
+      ],
+      "raw_text": "Entrepreneurial Finance: Debt, Venture Capital, Buying a Business: challenges, The Search, Process, Scrutiny, Valuation, Negotiation, Franchising, Commercial Banks."
+    },
+    {
+      "unit_number": 6,
+      "title": "Entrepreneurship E-Business",
+      "hours": 6,
+      "topics": [
+        "Entrepreneurship E-Business",
+        "Networking: Starting & Managing a Network",
+        "Infrastructure",
+        "Best Practices",
+        "Growth Strategies: Stages of Growth",
+        "Global Expansion",
+        "Relocation",
+        "Financing Growth",
+        "Business Cases"
+      ],
+      "raw_text": "Entrepreneurship E-Business, Networking: Starting & Managing a Network, Infrastructure, Best Practices, Growth Strategies: Stages of Growth, Global Expansion, Relocation, Financing Growth, Business Cases"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

@@ -1,0 +1,88 @@
+{
+  "course_slug": "electric-vehicle-technology",
+  "course_code": "26ESPSE04TH0703-2",
+  "course_name": "Electric Vehicle Technology",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Electric Vehicles",
+      "hours": null,
+      "topics": [
+        "8 Hours History and evolution of electric vehicles",
+        "global and Indian EV scenario",
+        "current trends and future scope",
+        "Advantages of EVs over conventional vehicles, challenges in EV adoption",
+        "EV efficiency and performance parameters",
+        "Basic architecture of electric vehicles: power source",
+        "electric motor and auxiliary systems",
+        "Comparison between ICE vehicles and EVs"
+      ],
+      "raw_text": "8 Hours History and evolution of electric vehicles, global and Indian EV scenario, current trends and future scope. Advantages of EVs over conventional vehicles, challenges in EV adoption. EV efficiency and performance parameters. Basic architecture of electric vehicles: power source, electric motor and auxiliary systems. Comparison between ICE vehicles and EVs."
+    },
+    {
+      "unit_number": 2,
+      "title": "EV Drives, Motors and Control",
+      "hours": null,
+      "topics": [
+        "8 Hours Tractive effort and vehicle dynamics",
+        "calculation of tractive force and power requirement",
+        "Motor sizing and selection criteria for EV applications",
+        "Types of motors used in EVs: DC motor",
+        "Induction motor",
+        "construction",
+        "working principles",
+        "advantages and limitations"
+      ],
+      "raw_text": "8 Hours Tractive effort and vehicle dynamics, calculation of tractive force and power requirement. Motor sizing and selection criteria for EV applications. Types of motors used in EVs: DC motor, Induction motor, construction, working principles, advantages and limitations."
+    },
+    {
+      "unit_number": 3,
+      "title": "Energy Storage Systems",
+      "hours": null,
+      "topics": [
+        "8 Hours Overview of energy storage systems in EVs",
+        "Lead-acid batteries: construction, working, advantages and limitations",
+        "Lithium-ion batteries: types, characteristics, advantages over conventional batteries",
+        "Comparison of different battery chemistries",
+        "Battery parameters and terminology (SOC, SOH, depth of discharge, C-rate)",
+        "Introduction to converters and inverters used in EVs",
+        "Battery Management System (BMS): functions, architecture and importance"
+      ],
+      "raw_text": "8 Hours Overview of energy storage systems in EVs. Lead-acid batteries: construction, working, advantages and limitations. Lithium-ion batteries: types, characteristics, advantages over conventional batteries. Comparison of different battery chemistries. Battery parameters and terminology (SOC, SOH, depth of discharge, C-rate). Introduction to converters and inverters used in EVs. Battery Management System (BMS): functions, architecture and importance."
+    },
+    {
+      "unit_number": 4,
+      "title": "EV Charging Systems and Infrastructure",
+      "hours": null,
+      "topics": [
+        "8 Hours Types of EV charging (AC/DC), slow, fast and rapid charging",
+        "Charging modes and charger classifications",
+        "Communication between vehicle and grid (G2V and V2G concepts)",
+        "Challenges in developing EV charging networks"
+      ],
+      "raw_text": "8 Hours Types of EV charging (AC/DC), slow, fast and rapid charging. Charging modes and charger classifications. Communication between vehicle and grid (G2V and V2G concepts). Challenges in developing EV charging networks."
+    },
+    {
+      "unit_number": 5,
+      "title": "Safety, Testing, Certification and Emerging Trends",
+      "hours": null,
+      "topics": [
+        "8 Hours Teaching and Evaluation Scheme Session: 2025-26 127 of 148 Safety aspects in EVs: electrical",
+        "thermal and functional safety",
+        "Standards for EV components (battery, motor, power electronics)",
+        "Testing procedures for electric vehicles Policy framework and business opportunities in EV sector",
+        "Advanced topics: Fuel cells, types and working principles",
+        "Hydrogen as an alternative fuel and Fuel Cell Electric Vehicles (FCEVs)"
+      ],
+      "raw_text": "8 Hours Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 127 of 148 Safety aspects in EVs: electrical, thermal and functional safety. Standards for EV components (battery, motor, power electronics). Testing procedures for electric vehicles Policy framework and business opportunities in EV sector. Advanced topics: Fuel cells, types and working principles. Hydrogen as an alternative fuel and Fuel Cell Electric Vehicles (FCEVs)."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

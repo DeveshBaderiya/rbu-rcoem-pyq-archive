@@ -1,0 +1,75 @@
+{
+  "course_slug": "lte-technologies-03-00-00",
+  "course_code": "26EE05TH0507-2",
+  "course_name": "LTE Technologies 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO LTE",
+      "hours": null,
+      "topics": [
+        "0 Evolution from 3G to LTE",
+        "basic concept of LTE network architecture: E-UTRAN and EPC",
+        "overview of LTE requirements and objectives"
+      ],
+      "raw_text": "0 Evolution from 3G to LTE, basic concept of LTE network architecture: E-UTRAN and EPC, overview of LTE requirements and objectives."
+    },
+    {
+      "unit_number": 2,
+      "title": "LTE RADIO INTERFACE",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of OFDMA and SC-FDMA",
+        "overview of the LTE frame structure",
+        "basic concept of MIMO technology in LTE",
+        "overview of LTE physical channels"
+      ],
+      "raw_text": "0 Basic concept of OFDMA and SC-FDMA, overview of the LTE frame structure, basic concept of MIMO technology in LTE, overview of LTE physical channels."
+    },
+    {
+      "unit_number": 3,
+      "title": "LTE PROTOCOLS AND PROCEDURES",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of the LTE protocol stack",
+        "overview of attach and detach procedures",
+        "basic concept of handover procedures in LTE",
+        "overview of mobility management"
+      ],
+      "raw_text": "0 Basic concept of the LTE protocol stack, overview of attach and detach procedures, basic concept of handover procedures in LTE, overview of mobility management."
+    },
+    {
+      "unit_number": 4,
+      "title": "LTE-ADVANCED TECHNOLOGIES",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of carrier aggregation",
+        "overview of enhanced MIMO techniques",
+        "basic concept of coordinated multipoint (CoMP)",
+        "basic concept of relay nodes"
+      ],
+      "raw_text": "0 Basic concept of carrier aggregation, overview of enhanced MIMO techniques, basic concept of coordinated multipoint (CoMP), basic concept of relay nodes."
+    },
+    {
+      "unit_number": 5,
+      "title": "LTE NETWORK PLANNING AND QOS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of LTE network planning",
+        "basic concept of quality of service (QoS) architecture in LTE",
+        "overview of VoLTE",
+        "case studies of LTE network deployment",
+        "Teaching and Evaluation Scheme Session: 2026-27 215 of 257"
+      ],
+      "raw_text": "0 Basic concept of LTE network planning, basic concept of quality of service (QoS) architecture in LTE, overview of VoLTE, case studies of LTE network deployment. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 215 of 257"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

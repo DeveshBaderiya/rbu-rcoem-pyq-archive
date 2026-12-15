@@ -1,0 +1,74 @@
+{
+  "course_slug": "operations-research-and-optimization",
+  "course_code": "24ESPSE04TP0704-5",
+  "course_name": "Operations Research & Optimization",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Operations Research and Linear Programming",
+      "hours": null,
+      "topics": [
+        "Definition, scope and applications of OR",
+        "formulation of LPP",
+        "graphical and simplex methods",
+        "duality in LPP"
+      ],
+      "raw_text": "09 Hrs. Definition, scope and applications of OR; formulation of LPP; graphical and simplex methods; duality in LPP."
+    },
+    {
+      "unit_number": 2,
+      "title": "Transportation and Assignment Problems",
+      "hours": null,
+      "topics": [
+        "Initial basic feasible solution methods (NWCR, VAM)",
+        "optimality testing (MODI)",
+        "balanced and unbalanced problems",
+        "Hungarian method for assignments"
+      ],
+      "raw_text": "09 Hrs. Initial basic feasible solution methods (NWCR, VAM); optimality testing (MODI); balanced and unbalanced problems; Hungarian method for assignments."
+    },
+    {
+      "unit_number": 3,
+      "title": "Integer and Nonlinear Programming",
+      "hours": null,
+      "topics": [
+        "Integer programming models",
+        "branch and bound method",
+        "cutting plane method",
+        "unconstrained and constrained nonlinear optimization techniques",
+        "KKT conditions"
+      ],
+      "raw_text": "9 Hrs. Integer programming models; branch and bound method; cutting plane method; unconstrained and constrained nonlinear optimization techniques; KKT conditions."
+    },
+    {
+      "unit_number": 4,
+      "title": "Queuing Models and Decision Analysis",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2024-25 116 of 151 Structure and types of queues",
+        "M/M/1 and M/M/c models",
+        "decision-making under certainty, risk, and uncertainty",
+        "decision trees"
+      ],
+      "raw_text": "9 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 116 of 151 Structure and types of queues; M/M/1 and M/M/c models; decision-making under certainty, risk, and uncertainty; decision trees."
+    },
+    {
+      "unit_number": 5,
+      "title": "Project Management and Dynamic Programming",
+      "hours": null,
+      "topics": [
+        "PERT/CPM networks, critical path analysis, time-cost trade-off",
+        "dynamic programming approach to multi- stage decision problems"
+      ],
+      "raw_text": "9 Hrs. PERT/CPM networks, critical path analysis, time-cost trade-off; dynamic programming approach to multi- stage decision problems."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

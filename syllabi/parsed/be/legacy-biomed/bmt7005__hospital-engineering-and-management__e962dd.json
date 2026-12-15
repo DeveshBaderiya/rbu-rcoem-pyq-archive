@@ -1,0 +1,147 @@
+{
+  "course_slug": "hospital-engineering-and-management",
+  "course_code": "BMT7005",
+  "course_name": "Hospital Engineering and Management",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Engineering services in a hospital -Civil assets",
+      "hours": 6,
+      "topics": [
+        "Engineering services in a hospital -Civil assets",
+        "Electricity supply",
+        "water supply",
+        "steam supply",
+        "piped medical gases",
+        "air and clinical vacuum delivery system",
+        "air conditioning and refrigeration",
+        "lifts and dumb waiters",
+        "public health services",
+        "lightening protection",
+        "public address system",
+        "telephones",
+        "paging system",
+        "TV and piped music system",
+        "non-conventional energy devices",
+        "and workshop facilities for repairs and maintenance"
+      ],
+      "raw_text": "Engineering services in a hospital -Civil assets, Electricity supply, water supply, steam supply, piped medical gases, air and clinical vacuum delivery system, air conditioning and refrigeration, lifts and dumb waiters, public health services, lightening protection, public address system, telephones, paging system , TV and piped music system, non-conventional energy devices, and workshop facilities for repairs and maintenance."
+    },
+    {
+      "unit_number": 2,
+      "title": "A Conceptual Approach to Understanding the Health Care Systems \u2013 Evolu",
+      "hours": 8,
+      "topics": [
+        "A Conceptual Approach to Understanding the Health Care Systems \u2013 Evolution",
+        "Institutional Setting",
+        "Out-patient services",
+        "Medical Services",
+        "Surgical Services",
+        "Operating department",
+        "Pediatric services",
+        "Dental services",
+        "Psychiatric services",
+        "Casualty &amp",
+        "Emergency services",
+        "Hospital Laboratory services",
+        "Anesthesia services",
+        "Obstetrics and Gynecology services",
+        "Neurosurgery service",
+        "Neurology services"
+      ],
+      "raw_text": "A Conceptual Approach to Understanding the Health Care Systems \u2013 Evolution, Institutional Setting, Out-patient services, Medical Services, Surgical Services, Operating department, Pediatric services, Dental services, Psychiatric services, Casualty &amp, Emergency services, Hospital Laboratory services, Anesthesia services, Obstetrics and Gynecology services, Neurosurgery service, Neurology services."
+    },
+    {
+      "unit_number": 3,
+      "title": "Overview of Health Care Sector in India \u2013 Primary care",
+      "hours": 8,
+      "topics": [
+        "Overview of Health Care Sector in India \u2013 Primary care",
+        "Secondary care",
+        "Tertiary care",
+        "Rural Medical care",
+        "urban medical care",
+        "curative care",
+        "Preventive care",
+        "General &amp",
+        "special Hospitals-Understanding the Hospital Management",
+        "Role of Medical",
+        "Nursing Staff",
+        "Paramedical and Supporting Staff",
+        "Health Policy",
+        "Population Policy",
+        "Drug Policy",
+        "Medical Education Policy"
+      ],
+      "raw_text": "Overview of Health Care Sector in India \u2013 Primary care, Secondary care, Tertiary care, Rural Medical care, urban medical care, curative care, Preventive care, General &amp, special Hospitals-Understanding the Hospital Management, Role of Medical, Nursing Staff, Paramedical and Supporting Staff, Health Policy, Population Policy, Drug Policy, Medical Education Policy"
+    },
+    {
+      "unit_number": 4,
+      "title": "Health Care Regulation \u2013 WHO",
+      "hours": 6,
+      "topics": [
+        "Health Care Regulation \u2013 WHO",
+        "International Health regulations",
+        "IMA",
+        "MCI",
+        "State Medical Council Bodies",
+        "Health universities and Teaching Hospitals and other Health care Delivery Systems"
+      ],
+      "raw_text": "Health Care Regulation \u2013 WHO, International Health regulations, IMA, MCI, State Medical Council Bodies, Health universities and Teaching Hospitals and other Health care Delivery Systems."
+    },
+    {
+      "unit_number": 5,
+      "title": "Hospital standards and design: Building requirements",
+      "hours": 6,
+      "topics": [
+        "Hospital standards and design: Building requirements",
+        "Entrance &amp",
+        "Ambulatory Zone",
+        "Diagnostic Zone",
+        "Intermediate Zone",
+        "Critical zone",
+        "Service Zone",
+        "Administrative zone",
+        "List of Utilities",
+        "Communication facility",
+        "Biomedical equipment",
+        "Voluntary &amp",
+        "Mandatory standards",
+        "General standards",
+        "Mechanical standards",
+        "Electrical standards",
+        "standard for centralized medical gas system \u2013standards for biomedical waste"
+      ],
+      "raw_text": "Hospital standards and design: Building requirements, Entrance &amp, Ambulatory Zone, Diagnostic Zone, Intermediate Zone, Critical zone, Service Zone, Administrative zone, List of Utilities, Communication facility, Biomedical equipment, Voluntary &amp; Mandatory standards, General standards, Mechanical standards, Electrical standards, standard for centralized medical gas system \u2013standards for biomedical waste."
+    },
+    {
+      "unit_number": 6,
+      "title": "Epidemiology",
+      "hours": 6,
+      "topics": [
+        "Epidemiology",
+        "Aims",
+        "Principles \u2013 Descriptive",
+        "Analytical and Experimental Epidemiology - Methods - Uses References 1",
+        "Gupta S.K",
+        "SunilKant Chandra Shekhar",
+        "R Satpathy",
+        "Modern Trends In Planning And Designing Of Hospitals 2",
+        "Syed Amin Tabish, Hospital And Nursing Homes Planning, Organisations & Management 3",
+        "G.D.Kunders, Hospitals, Facilities Planning And Management 4",
+        "Gilienfeld, \u201c Foundation Of Epidemiology\u201d 5",
+        "R.C",
+        "Goyal, Handbook of Hospital Personal Management, Prentice Hall of India, 1993"
+      ],
+      "raw_text": "Epidemiology, Aims, Principles \u2013 Descriptive, Analytical and Experimental Epidemiology - Methods - Uses References 1. Gupta S.K, SunilKant Chandra Shekhar, R Satpathy, Modern Trends In Planning And Designing Of Hospitals 2. Syed Amin Tabish, Hospital And Nursing Homes Planning, Organisations & Management 3. G.D.Kunders, Hospitals, Facilities Planning And Management 4. Gilienfeld, \u201c Foundation Of Epidemiology\u201d 5. R.C. Goyal, Handbook of Hospital Personal Management, Prentice Hall of India, 1993"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

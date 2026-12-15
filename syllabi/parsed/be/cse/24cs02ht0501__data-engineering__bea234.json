@@ -1,0 +1,70 @@
+{
+  "course_slug": "data-engineering",
+  "course_code": "24CS02HT0501",
+  "course_name": "Data Engineering",
+  "source_file": "RBU-CSE-AIDS-2024-25__11-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Data Engineering: What is Data Engineering, Roles and responsibilities of a Data Engineer, Data",
+      "hours": null,
+      "topics": [
+        "Engineering vs",
+        "Data Science, Overview of the data lifecycle"
+      ],
+      "raw_text": "Engineering vs. Data Science, Overview of the data lifecycle"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Storage Technologies: Relational databases (SQL, PostgreSQL), NoSQL databases (MongoDB), Introduction to",
+      "hours": null,
+      "topics": [
+        "data lakes and data warehouses"
+      ],
+      "raw_text": "data lakes and data warehouses"
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Processing: Introduction to batch and stream processing, Python for data processing, Basic data transformation",
+      "hours": null,
+      "topics": [
+        "and cleaning"
+      ],
+      "raw_text": "and cleaning"
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Ingestion: Data sources (files, databases, APIs), Data ingestion tools (Python libraries, Apache Kafka)",
+      "hours": null,
+      "topics": [
+        "Introduction to data pipelines"
+      ],
+      "raw_text": "Introduction to data pipelines"
+    },
+    {
+      "unit_number": 5,
+      "title": "Data Pipelines and Orchestration: Components of a data pipeline, Introduction to Apache Airflow, Scheduling and",
+      "hours": null,
+      "topics": [
+        "monitoring data pipelines"
+      ],
+      "raw_text": "monitoring data pipelines"
+    },
+    {
+      "unit_number": 6,
+      "title": "Data Engineering Tools and Practices: Introduction to cloud data platforms (AWS, GCP), Data governance and security",
+      "hours": null,
+      "topics": [
+        "basics, Best practices in data engineering"
+      ],
+      "raw_text": "basics, Best practices in data engineering"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260811,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

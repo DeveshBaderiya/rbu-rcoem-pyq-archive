@@ -1,0 +1,71 @@
+{
+  "course_slug": "kinematics-of-robots-03-00-00",
+  "course_code": "26ES03TH0407-2",
+  "course_name": "Kinematics of Robots 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "MATHEMATICAL FOUNDATIONS FOR ROBOT KINEMATICS",
+      "hours": null,
+      "topics": [
+        "0 Coordinate systems and transformations",
+        "homogeneous transformation matrices",
+        "basic concept of rotation matrices",
+        "representation of position and orientation"
+      ],
+      "raw_text": "0 Coordinate systems and transformations, homogeneous transformation matrices, basic concept of rotation matrices, representation of position and orientation."
+    },
+    {
+      "unit_number": 2,
+      "title": "FORWARD KINEMATICS",
+      "hours": null,
+      "topics": [
+        "0 Denavit-Hartenberg (D-H) representation",
+        "basic concept of forward kinematics of 2-link and 3-link manipulators",
+        "overview of forward kinematics of standard robot configurations"
+      ],
+      "raw_text": "0 Denavit-Hartenberg (D-H) representation, basic concept of forward kinematics of 2-link and 3-link manipulators, overview of forward kinematics of standard robot configurations."
+    },
+    {
+      "unit_number": 3,
+      "title": "INVERSE KINEMATICS",
+      "hours": null,
+      "topics": [
+        "0 Inverse kinematics problem formulation",
+        "basic concept of analytical and geometric solution methods",
+        "multiple solutions and workspace considerations"
+      ],
+      "raw_text": "0 Inverse kinematics problem formulation, basic concept of analytical and geometric solution methods, multiple solutions and workspace considerations."
+    },
+    {
+      "unit_number": 4,
+      "title": "ROBOT WORKSPACE AND TRAJECTORY PLANNING",
+      "hours": null,
+      "topics": [
+        "0 Robot workspace: definition and types",
+        "basic concept of joint space and cartesian space trajectory planning",
+        "overview of trajectory generation techniques"
+      ],
+      "raw_text": "0 Robot workspace: definition and types, basic concept of joint space and cartesian space trajectory planning, overview of trajectory generation techniques."
+    },
+    {
+      "unit_number": 5,
+      "title": "ROBOT DYNAMICS AND JACOBIAN ANALYSIS",
+      "hours": null,
+      "topics": [
+        "0 Basic concept of the robot Jacobian and velocity analysis",
+        "overview of robot dynamics: Lagrangian formulation",
+        "basic concept of singularity"
+      ],
+      "raw_text": "0 Basic concept of the robot Jacobian and velocity analysis, overview of robot dynamics: Lagrangian formulation, basic concept of singularity."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

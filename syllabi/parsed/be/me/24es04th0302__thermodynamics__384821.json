@@ -1,0 +1,106 @@
+{
+  "course_slug": "thermodynamics",
+  "course_code": "24ES04TH0302",
+  "course_name": "Thermodynamics",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Thermodynamics",
+      "hours": null,
+      "topics": [
+        "Introduction to Thermodynamics: Basic concepts of Thermodynamics",
+        "Zeroth Law of Thermodynamics",
+        "Introduction to First Law of Thermodynamics",
+        "Heat and Work",
+        "The Ideal Gas equation of state",
+        "Internal energy and specific heats of gases",
+        "Universal Gas Constants. 9 Hrs"
+      ],
+      "raw_text": "09 Hrs. Introduction to Thermodynamics: Basic concepts of Thermodynamics, Zeroth Law of Thermodynamics, Introduction to First Law of Thermodynamics, Heat and Work, The Ideal Gas equation of state, Internal energy and specific heats of gases, Universal Gas Constants. 9 Hrs."
+    },
+    {
+      "unit_number": 2,
+      "title": "First Law of Thermodynamics",
+      "hours": null,
+      "topics": [
+        "First Law of Thermodynamics: Closed Systems",
+        "Work done",
+        "Change in Internal energy",
+        "Heat transferred during various thermodynamic processes",
+        "P-V diagrams",
+        "Flow work and enthalpy",
+        "Steady flow process. 9 Hrs"
+      ],
+      "raw_text": "First Law of Thermodynamics: Closed Systems, Work done, Change in Internal energy, Heat transferred during various thermodynamic processes, P-V diagrams, Flow work and enthalpy, Steady flow process. 9 Hrs."
+    },
+    {
+      "unit_number": 3,
+      "title": "Second Law of Thermodynamics",
+      "hours": null,
+      "topics": [
+        "Second Law of Thermodynamics: Introduction",
+        "Kelvin-Plank & Clausius statements",
+        "Heat engines",
+        "Refrigerator and Heat pump",
+        "Perpetual motion machines",
+        "Reversible and Irreversible processes",
+        "Carnot cycle",
+        "Thermodynamic temperature scale",
+        "Entropy: The Clausius inequality",
+        "Entropy",
+        "Principle of increase of entropy",
+        "Change in entropy for Closed and Steady flow open systems. 9 Hrs"
+      ],
+      "raw_text": "Second Law of Thermodynamics: Introduction, Kelvin-Plank & Clausius statements, Heat engines, Refrigerator and Heat pump, Perpetual motion machines, Reversible and Irreversible processes, Carnot cycle, Thermodynamic temperature scale. Entropy: The Clausius inequality, Entropy, Principle of increase of entropy, Change in entropy for Closed and Steady flow open systems. 9 Hrs."
+    },
+    {
+      "unit_number": 4,
+      "title": "Properties of Steam",
+      "hours": null,
+      "topics": [
+        "Properties of Steam: Formation of Steam",
+        "Application of Steam Table",
+        "Dryness fraction",
+        "Internal energy of steam",
+        "T-S diagram",
+        "Mollier chart",
+        "Work and Heat transfer during various Thermo dynamics processes with steam as working fluid",
+        "Determination of dryness fraction using various calorimeters 9 Hrs"
+      ],
+      "raw_text": "Properties of Steam: Formation of Steam, Application of Steam Table, Dryness fraction, Internal energy of steam, T-S diagram, Mollier chart. Work and Heat transfer during various Thermo dynamics processes with steam as working fluid. Determination of dryness fraction using various calorimeters 9 Hrs."
+    },
+    {
+      "unit_number": 5,
+      "title": "Air Standard Cycle",
+      "hours": null,
+      "topics": [
+        "Air Standard Cycles: Otto and Diesel cycle",
+        "Vapour Cycles: Simple and Modified Rankine cycle with reheat &regeneration",
+        "Binary cycle. 7 Hrs"
+      ],
+      "raw_text": "Air Standard Cycles: Otto and Diesel cycle, Vapour Cycles: Simple and Modified Rankine cycle with reheat &regeneration, Binary cycle. 7 Hrs."
+    },
+    {
+      "unit_number": 6,
+      "title": "Compressible Flow",
+      "hours": null,
+      "topics": [
+        "Compressible Flow: Stagnation properties",
+        "Speed of sound wave",
+        "Mach number",
+        "one dimensional isentropic flow",
+        "Stagnation properties",
+        "Isentropic flow through convergent divergent nozzles. 7 Hrs"
+      ],
+      "raw_text": "Compressible Flow: Stagnation properties, Speed of sound wave, Mach number, one dimensional isentropic flow, Stagnation properties, Isentropic flow through convergent divergent nozzles. 7 Hrs."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

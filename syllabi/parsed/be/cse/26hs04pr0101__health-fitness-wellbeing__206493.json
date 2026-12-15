@@ -1,0 +1,45 @@
+{
+  "course_slug": "health-fitness-wellbeing",
+  "course_code": "26HS04PR0101",
+  "course_name": "Health-Fitness-Wellbeing",
+  "source_file": "CSE_Scheme-2026-27_Syllabus-of-1-2-Semester-20-06-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Health & Wellness: Meaning, Definition and Importance, Dimensions, Influencing",
+      "hours": null,
+      "topics": [
+        "Factors & Enhancing Factors",
+        "Concept of Health-related Fitness & Body Types",
+        "Importance and Assessment of BMI & Pulse Rate",
+        "Healthy Dietary Habits and prevention from Sedentary Lifestyle",
+        "Yoga: Suryanamaskar, Types of Asana, Pranayama & Meditation",
+        "Causes of Stress & Stress relief through Exercise and Yoga"
+      ],
+      "raw_text": "Factors & Enhancing Factors. \u2022 Concept of Health-related Fitness & Body Types. \u2022 Importance and Assessment of BMI & Pulse Rate. \u2022 Healthy Dietary Habits and prevention from Sedentary Lifestyle. \u2022 Yoga: Suryanamaskar, Types of Asana, Pranayama & Meditation \u2022 Causes of Stress & Stress relief through Exercise and Yoga"
+    },
+    {
+      "unit_number": 2,
+      "title": "Current Trends in Sports Science through audio-visual learning",
+      "hours": null,
+      "topics": [
+        "Competitions & Tournament records",
+        "Sports Current Affairs",
+        "Importance of Warm up & Cool Down",
+        "Safety Measures in Sports and Essential Equipment required for Football",
+        "Volleyball",
+        "Basketball",
+        "Table Tennis & Chess",
+        "Recreational Activities: Types, Importance and benefits"
+      ],
+      "raw_text": "\u2022 Competitions & Tournament records. \u2022 Sports Current Affairs. \u2022 Importance of Warm up & Cool Down. \u2022 Safety Measures in Sports and Essential Equipment required for Football, Volleyball, Basketball, Table Tennis & Chess. \u2022 Recreational Activities: Types, Importance and benefits."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260620,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

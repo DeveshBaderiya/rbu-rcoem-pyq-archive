@@ -1,0 +1,69 @@
+{
+  "course_slug": "cyber-laws-and-ethics-in-ai",
+  "course_code": "26CS01TH0104-1",
+  "course_name": "Cyber Laws & Ethics in AI",
+  "source_file": "CSE_Scheme-2026-27_Syllabus-of-1-2-Semester-20-06-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of Ethics & IT Security (The Basics)",
+      "hours": null,
+      "topics": [
+        "Introduction to Ethics: Importance of ethics in the business world and the IT profession",
+        "Common IT professional malpractices",
+        "Security Fundamentals: Introduction to Firewalls and Intrusion Detection Systems (IDS) as ethical safeguards",
+        "Data Integrity: Understanding the distortion and fabrication of information and its consequences"
+      ],
+      "raw_text": "Introduction to Ethics: Importance of ethics in the business world and the IT profession. Common IT professional malpractices. Security Fundamentals: Introduction to Firewalls and Intrusion Detection Systems (IDS) as ethical safeguards. Data Integrity: Understanding the distortion and fabrication of information and its consequences."
+    },
+    {
+      "unit_number": 2,
+      "title": "Organizational Ethics & Digital Society",
+      "hours": null,
+      "topics": [
+        "Ethics within IT Organizations: Managing contingent workers and H-1B workers",
+        "Whistleblowing: The role of a whistleblower",
+        "legal protections for whistleblowers",
+        "and handling whistleblowing situations ethically",
+        "The Digital Divide: Social and ethical implications of unequal access to technology and information"
+      ],
+      "raw_text": "Ethics within IT Organizations: Managing contingent workers and H-1B workers. Whistleblowing: The role of a whistleblower, legal protections for whistleblowers, and handling whistleblowing situations ethically. The Digital Divide: Social and ethical implications of unequal access to technology and information."
+    },
+    {
+      "unit_number": 3,
+      "title": "AI Ethics, Bias & Privacy (The AI Shift)",
+      "hours": null,
+      "topics": [
+        "Introduction to AI Ethics: Why AI needs a different ethical framework",
+        "Algorithmic Bias: How AI can be \"unfair\" (discrimination in hiring, lending, and policing)",
+        "Generative AI Ethics: The rise of Deepfakes",
+        "misinformation",
+        "and the ethics of \"creating\" content",
+        "Privacy in the AI Age: Consumer profiling",
+        "data harvesting for AI training",
+        "and the right to be forgotten"
+      ],
+      "raw_text": "Introduction to AI Ethics: Why AI needs a different ethical framework. Algorithmic Bias: How AI can be \"unfair\" (discrimination in hiring, lending, and policing). Generative AI Ethics: The rise of Deepfakes, misinformation, and the ethics of \"creating\" content. Privacy in the AI Age: Consumer profiling, data harvesting for AI training, and the right to be forgotten."
+    },
+    {
+      "unit_number": 4,
+      "title": "AI Jurisprudence & The Law",
+      "hours": null,
+      "topics": [
+        "Cyber Laws in the Digital Age: Emergence of Cyberspace and Cyber Jurisprudence",
+        "Legal Liability of AI: Who is responsible when an AI makes a mistake? (Self-driving cars, medical AI)",
+        "AI & Intellectual Property: Copyright and Plagiarism issues in AI-generated art and code",
+        "Cyber Crimes 2.0: AI-powered hacking, identity theft, and stalking",
+        "Overview of the Indian IT Act 2000 in the context of emerging AI technologies"
+      ],
+      "raw_text": "Cyber Laws in the Digital Age: Emergence of Cyberspace and Cyber Jurisprudence. Legal Liability of AI: Who is responsible when an AI makes a mistake? (Self-driving cars, medical AI). AI & Intellectual Property: Copyright and Plagiarism issues in AI-generated art and code. Cyber Crimes 2.0: AI-powered hacking, identity theft, and stalking. Overview of the Indian IT Act 2000 in the context of emerging AI technologies."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260620,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

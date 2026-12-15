@@ -1,0 +1,39 @@
+{
+  "course_slug": "advanced-programming-lab-i",
+  "course_code": "26CS50PR1179",
+  "course_name": "Advanced Programming Lab-I",
+  "source_file": "RBU-M.-Tech.-26-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Python Data Structures and its Applications",
+      "hours": null,
+      "topics": [
+        "Python Data Structures and its Applications: Lists, Tuples, Sets, Dictionaries, Slicing",
+        "Handling Strings in Python, String Operations, List Comprehension",
+        "Basics of Python Programming: Operators",
+        "Control structures",
+        "Functions",
+        "Creating and importing Modules in program",
+        "Dealing with files in Python, Modules and Packages",
+        "Working with Open Source Python based libraries: Scipy",
+        "Pandas",
+        "Numpy",
+        "Matplotlib and Seaborn",
+        "Data Pre-Processing and visualization using Python libraries",
+        "Python object oriented features: concepts of classes, methods, objects and inheritance",
+        "Web scrapping: Introduction to Web scrapping and its need in application development to scrape the web with the help of standard libraries like Requests and Beautiful Soup",
+        "EDA: A library for exploratory data analysis",
+        "It provides tools for visualizing and summarizing data"
+      ],
+      "raw_text": "Python Data Structures and its Applications: Lists, Tuples, Sets, Dictionaries, Slicing. Handling Strings in Python, String Operations, List Comprehension. Basics of Python Programming: Operators, Control structures, Functions, Creating and importing Modules in program. Dealing with files in Python, Modules and Packages. Working with Open Source Python based libraries: Scipy, Pandas, Numpy, Matplotlib and Seaborn. Data Pre-Processing and visualization using Python libraries. Python object oriented features: concepts of classes, methods, objects and inheritance. Web scrapping: Introduction to Web scrapping and its need in application development to scrape the web with the help of standard libraries like Requests and Beautiful Soup. EDA: A library for exploratory data analysis. It provides tools for visualizing and summarizing data."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260806,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

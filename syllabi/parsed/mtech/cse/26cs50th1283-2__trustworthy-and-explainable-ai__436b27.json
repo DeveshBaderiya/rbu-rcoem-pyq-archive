@@ -1,0 +1,84 @@
+{
+  "course_slug": "trustworthy-and-explainable-ai",
+  "course_code": "26CS50TH1283-2",
+  "course_name": "Trustworthy and Explainable AI",
+  "source_file": "RBU-M.-Tech.-26-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Trustworthy AI: Need for trustworthy AI, Principles of trustworthy AI (fairness, accountability",
+      "hours": null,
+      "topics": [
+        "transparency, ethics",
+        "Overview of AI risks including bias",
+        "safety",
+        "and adversarial attacks",
+        "Trust challenges in AI applications",
+        "Real-world case studies of AI failures due to lack of trust"
+      ],
+      "raw_text": "transparency, ethics), Overview of AI risks including bias, safety, and adversarial attacks, Trust challenges in AI applications, Real-world case studies of AI failures due to lack of trust"
+    },
+    {
+      "unit_number": 2,
+      "title": "Fundamentals of Explainable AI (XAI): Explainability in AI systems, Black-box vs white-box models, Importance",
+      "hours": null,
+      "topics": [
+        "of model interpretability",
+        "Types of explanations (local vs global, model-specific vs model-agnostic)",
+        "Introduction to LIME",
+        "SHAP",
+        "partial dependence plots",
+        "Saliency maps and rule-based explanations"
+      ],
+      "raw_text": "of model interpretability, Types of explanations (local vs global, model-specific vs model-agnostic), Introduction to LIME, SHAP, partial dependence plots, Saliency maps and rule-based explanations"
+    },
+    {
+      "unit_number": 3,
+      "title": "Fairness, Bias, and Ethical Considerations: Types and sources of bias in AI systems, Fairness metrics",
+      "hours": null,
+      "topics": [
+        "(statistical parity, equal opportunity, equalized odds)",
+        "Techniques for mitigating bias (pre-processing, in- processing, post-processing)",
+        "Ethical implications of biased AI",
+        "Introduction to ethical frameworks and responsible AI design"
+      ],
+      "raw_text": "(statistical parity, equal opportunity, equalized odds), Techniques for mitigating bias (pre-processing, in- processing, post-processing), Ethical implications of biased AI, Introduction to ethical frameworks and responsible AI design"
+    },
+    {
+      "unit_number": 4,
+      "title": "Robustness, Safety, and Accountability: Adversarial examples and vulnerabilities in AI, Model robustness",
+      "hours": null,
+      "topics": [
+        "techniques",
+        "Explainability for debugging and validation",
+        "Human-in-the-loop systems",
+        "Accountability and auditability in AI",
+        "Overview of AI regulations (GDPR, AI Act)",
+        "Safety and compliance in deployed AI systems"
+      ],
+      "raw_text": "techniques, Explainability for debugging and validation, Human-in-the-loop systems, Accountability and auditability in AI, Overview of AI regulations (GDPR, AI Act), Safety and compliance in deployed AI systems"
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications and Tools for Trustworthy AI: Practical tools for XAI and fairness (AIF360, What-If Tool, Interpret",
+      "hours": null,
+      "topics": [
+        "Use cases in healthcare",
+        "finance",
+        "and criminal justice",
+        "Explainability in NLP and computer vision",
+        "Causal inference and counterfactual explanations",
+        "Design of fair and interpretable ML systems",
+        "Hands-on mini-project on building a trustworthy AI model"
+      ],
+      "raw_text": "ML), Use cases in healthcare, finance, and criminal justice, Explainability in NLP and computer vision, Causal inference and counterfactual explanations, Design of fair and interpretable ML systems, Hands-on mini-project on building a trustworthy AI model"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260806,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

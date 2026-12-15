@@ -1,0 +1,99 @@
+{
+  "course_slug": "discrete-structures-and-digital-logic",
+  "course_code": "25CS60TH1199",
+  "course_name": "Discrete Structures and Digital Logic",
+  "source_file": "MCAAIML-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Set Theory: Introduction, Combination of sets, Multisets, Ordered pairs, Set Identities",
+      "hours": null,
+      "topics": [
+        "Relations: Definition",
+        "Operations on relations",
+        "Properties of relations",
+        "Composite Relations",
+        "Equality of relations",
+        "Order of relations",
+        "Functions: Definition, Classification of functions, Operations on functions"
+      ],
+      "raw_text": "Relations: Definition, Operations on relations, Properties of relations, Composite Relations, Equality of relations, Order of relations. Functions: Definition, Classification of functions, Operations on functions."
+    },
+    {
+      "unit_number": 2,
+      "title": "Algebraic Structures: Definition, Groups, Subgroups and order, Semigroups, Monoids, Cyclic",
+      "hours": null,
+      "topics": [
+        "Groups, Cosets",
+        "Combinatorics: Sum and product rule",
+        "Principle of Inclusion Exclusion",
+        "Permutations and Combination",
+        "Pigeon Hole Principle",
+        "Linear Recurrence relations"
+      ],
+      "raw_text": "Groups, Cosets. Combinatorics: Sum and product rule, Principle of Inclusion Exclusion, Permutations and Combination, Pigeon Hole Principle, Linear Recurrence relations."
+    },
+    {
+      "unit_number": 3,
+      "title": "Methods of Proof: Proof by Contrapositive, Proofs by Cases, Proofs by Contradiction, The",
+      "hours": null,
+      "topics": [
+        "Principle of Mathematical Induction",
+        "Propositional Logic: Proposition",
+        "well-formed formula",
+        "Truth tables",
+        "Tautology",
+        "Satisfiability",
+        "Contradiction",
+        "Algebra of proposition",
+        "Normal forms",
+        "Theory of Inference",
+        "Natural Deduction",
+        "Predicate Logic: First order predicate",
+        "well-formed formula of predicate",
+        "quantifiers",
+        "Inference theory of predicate logic"
+      ],
+      "raw_text": "Principle of Mathematical Induction. Propositional Logic: Proposition, well-formed formula, Truth tables, Tautology, Satisfiability, Contradiction, Algebra of proposition, Normal forms, Theory of Inference, Natural Deduction. Predicate Logic: First order predicate, well-formed formula of predicate, quantifiers, Inference theory of predicate logic."
+    },
+    {
+      "unit_number": 4,
+      "title": "Binary Systems: Digital Computers and Digital Systems, Number Systems, Representation of",
+      "hours": null,
+      "topics": [
+        "Signed Numbers and Binary Arithmetic in Computers,Binary Codes",
+        "Logic gates:Truth table",
+        "properties and symbolic representation of NOT",
+        "AND",
+        "NOR",
+        "NAND",
+        "EX-OR",
+        "EX-NOR gates",
+        "NOR and NAND gates as a universal gate",
+        "Boolean algebra: Axioms and Laws of Boolean Algebra",
+        "Duality",
+        "Canonical and Standard Forms",
+        "Minimization of switching functions: 2",
+        "4 variable Karnaugh map"
+      ],
+      "raw_text": "Signed Numbers and Binary Arithmetic in Computers,Binary Codes. Logic gates:Truth table, properties and symbolic representation of NOT, AND, OR, NOR, NAND, EX-OR, EX-NOR gates. NOR and NAND gates as a universal gate. Boolean algebra: Axioms and Laws of Boolean Algebra, Duality, Canonical and Standard Forms, Minimization of switching functions: 2, 3, 4 variable Karnaugh map."
+    },
+    {
+      "unit_number": 5,
+      "title": "Combinational Logic - Adders, Subtractors (Half and Full), Decoders, Encoders",
+      "hours": null,
+      "topics": [
+        "Multiplexers, Demultiplexers, code converter",
+        "Sequential Logic - Flip-Flop, Concept of clock, Counters- Ring Counter, Johnson Counter"
+      ],
+      "raw_text": "Multiplexers, Demultiplexers, code converter. Sequential Logic - Flip-Flop, Concept of clock, Counters- Ring Counter, Johnson Counter."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

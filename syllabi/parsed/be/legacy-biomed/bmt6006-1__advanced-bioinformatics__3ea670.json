@@ -1,0 +1,106 @@
+{
+  "course_slug": "advanced-bioinformatics",
+  "course_code": "BMT6006-1",
+  "course_name": "Advanced Bioinformatics",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Genomics and sequence analysis- Biomolecular sequence alignment",
+      "hours": 7,
+      "topics": [
+        "Genomics and sequence analysis- Biomolecular sequence alignment",
+        "Dot matrix alignment method",
+        "Dynamic programming",
+        "Needleman-wunsch algorithm",
+        "Smith-waterman algorithm",
+        "Database Similarity Searches",
+        "FASTA",
+        "BLAST",
+        "Multiple sequence alignment algorithms",
+        "CLUSTALW",
+        "MUSCLE",
+        "DALIGN",
+        "T-Coffee",
+        "Sequence logos",
+        "consensus & patterns",
+        "Basic concept of sequence profiles",
+        "Derivation of profiles",
+        "applications, PSI-BLAST"
+      ],
+      "raw_text": "Genomics and sequence analysis- Biomolecular sequence alignment, Dot matrix alignment method, Dynamic programming, Needleman-wunsch algorithm, Smith-waterman algorithm, Database Similarity Searches, FASTA, BLAST, Multiple sequence alignment algorithms, CLUSTALW, MUSCLE, DALIGN, T-Coffee, Sequence logos, consensus & patterns, Basic concept of sequence profiles, Derivation of profiles; applications, PSI-BLAST."
+    },
+    {
+      "unit_number": 2,
+      "title": "Overview of Structural Bioinformatics- Prediction of protein structure",
+      "hours": 7,
+      "topics": [
+        "Overview of Structural Bioinformatics- Prediction of protein structure",
+        "secondary structure prediction methods",
+        "First",
+        "second and third generation methods",
+        "Tertiary structure prediction-Homology modeling",
+        "Fold Recognition:1D-3D Profile-based methods",
+        "Threading methods",
+        "ab initio methods",
+        "Structural alignments of proteins",
+        "Superimposition of structures & calculation of RMSD",
+        "Structure-based classification of proteins: SCOP & CATH",
+        "Prediction of binding pockets on protein structures",
+        "Structure-based function Prediction",
+        "Prediction of RNA structures"
+      ],
+      "raw_text": "Overview of Structural Bioinformatics- Prediction of protein structure, secondary structure prediction methods, First, second and third generation methods, Tertiary structure prediction-Homology modeling, Fold Recognition:1D-3D Profile-based methods, Threading methods, ab initio methods, Structural alignments of proteins, Superimposition of structures & calculation of RMSD , Structure-based classification of proteins: SCOP & CATH, Prediction of binding pockets on protein structures, Structure-based function Prediction, Prediction of RNA structures."
+    },
+    {
+      "unit_number": 3,
+      "title": "Software for Biological Data analysis: BLAST",
+      "hours": 7,
+      "topics": [
+        "Software for Biological Data analysis: BLAST",
+        "Primer designing software",
+        "EMBOSS",
+        "ExPasy",
+        "SwissPDBviewer",
+        "Rasmol",
+        "Gene prediction Software",
+        "Galaxy (for big data analysis)"
+      ],
+      "raw_text": "Software for Biological Data analysis: BLAST, Primer designing software, EMBOSS, ExPasy, SwissPDBviewer, Rasmol, Gene prediction Software, Galaxy (for big data analysis)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Transcriptomics- Regulation of transcription in prokaryotes and eukary",
+      "hours": 7,
+      "topics": [
+        "Transcriptomics- Regulation of transcription in prokaryotes and eukaryotes",
+        "dynamics in gene expression",
+        "Principle and methodology of tools to study comparative gene expression \u2013 RT-PCR",
+        "qRTPCR",
+        "differential display RT-PCR"
+      ],
+      "raw_text": "Transcriptomics- Regulation of transcription in prokaryotes and eukaryotes, dynamics in gene expression, Principle and methodology of tools to study comparative gene expression \u2013 RT-PCR, qRTPCR, differential display RT-PCR."
+    },
+    {
+      "unit_number": 5,
+      "title": "cDNA micro-array",
+      "hours": 7,
+      "topics": [
+        "cDNA micro-array",
+        "Northern blotting",
+        "Transcriptome analysis- RNA-seq",
+        "miRNA-seq",
+        "miRNA-micro-array",
+        "Computational methods for Transciptome analysis and case studies"
+      ],
+      "raw_text": "cDNA micro-array, Northern blotting, Transcriptome analysis- RNA-seq, miRNA-seq, miRNA-micro-array, Computational methods for Transciptome analysis and case studies."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

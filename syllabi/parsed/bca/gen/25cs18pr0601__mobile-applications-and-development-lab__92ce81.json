@@ -1,0 +1,45 @@
+{
+  "course_slug": "mobile-applications-and-development-lab",
+  "course_code": "25CS18PR0601",
+  "course_name": "Mobile Applications and Development Lab",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "\u25cf Getting Started with Flutter",
+      "hours": null,
+      "topics": [
+        "Minimum 8 practical\u2019s and assignments based on but not limited to the following topics",
+        "Getting Started with Flutter: Hello World App"
+      ],
+      "raw_text": "Minimum 8 practical\u2019s and assignments based on but not limited to the following topics: \u25cf Getting Started with Flutter: Hello World App"
+    },
+    {
+      "unit_number": 2,
+      "title": "\u25cf Screen Navigation and Route Management in Flutter",
+      "hours": null,
+      "topics": [
+        "Developing a To-Do List App using Stateful Widgets",
+        "Fetching and Displaying Data from REST APIs"
+      ],
+      "raw_text": "\u25cf Developing a To-Do List App using Stateful Widgets \u25cf Fetching and Displaying Data from REST APIs"
+    },
+    {
+      "unit_number": 3,
+      "title": "\u25cf Using Shared Preferences for Local Data Storage",
+      "hours": null,
+      "topics": [
+        "Mini Project: Building a Feature-Rich Mobile Application with Flutter SYLLABUS OF SEMESTER VI",
+        "BCA (BACHELOR OF COMPUTER"
+      ],
+      "raw_text": "\u25cf Mini Project: Building a Feature-Rich Mobile Application with Flutter SYLLABUS OF SEMESTER VI, BCA (BACHELOR OF COMPUTER"
+    }
+  ],
+  "scheme_year": 2029,
+  "source_date": 20251108,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

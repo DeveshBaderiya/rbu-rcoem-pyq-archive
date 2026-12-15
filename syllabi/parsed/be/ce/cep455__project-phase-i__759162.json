@@ -1,0 +1,69 @@
+{
+  "course_slug": "project-phase-i",
+  "course_code": "CEP455",
+  "course_name": "Project Phase - I",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Every student has to undertake a project of professional interest",
+      "hours": null,
+      "topics": [
+        "Every student has to undertake a project of professional interest",
+        "The project may be related to a theoretical analysis",
+        "an experimental investigation",
+        "a proto-type design",
+        "a new correlation and analysis of data",
+        "fabrication and setup of new equipment",
+        "Not more than four students may carry out the major project together",
+        "The work includes preparation of preliminaries for the project work to be under taken in 8th Semester. 1"
+      ],
+      "raw_text": "Every student has to undertake a project of professional interest. The project may be related to a theoretical analysis, an experimental investigation, a proto-type design, a new correlation and analysis of data, fabrication and setup of new equipment. Not more than four students may carry out the major project together. The work includes preparation of preliminaries for the project work to be under taken in 8th Semester. 1."
+    },
+    {
+      "unit_number": 2,
+      "title": "Finalizing the title of the project",
+      "hours": null,
+      "topics": [
+        "Finalizing the title of the project"
+      ],
+      "raw_text": "2."
+    },
+    {
+      "unit_number": 3,
+      "title": "Literature Survey",
+      "hours": null,
+      "topics": [
+        "Literature Survey"
+      ],
+      "raw_text": "3."
+    },
+    {
+      "unit_number": 4,
+      "title": "Collection of Data",
+      "hours": null,
+      "topics": [
+        "Collection of Data"
+      ],
+      "raw_text": "4."
+    },
+    {
+      "unit_number": 5,
+      "title": "Scope of the project",
+      "hours": null,
+      "topics": [
+        "Project work shall be evaluated by mid-term seminar/s",
+        "the quality of work carried out",
+        "project report submission and the viva-voce examination"
+      ],
+      "raw_text": "Project work shall be evaluated by mid-term seminar/s, the quality of work carried out, project report submission and the viva-voce examination."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

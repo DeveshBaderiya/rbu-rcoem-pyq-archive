@@ -1,0 +1,94 @@
+{
+  "course_slug": "design-and-development-of-blockchain-applications",
+  "course_code": "CST8002-02",
+  "course_name": "Design and Development of Blockchain Applications",
+  "source_file": "B.-Tech-CSE-NEP-2023-24-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Blockchain Application Architecture",
+      "hours": null,
+      "topics": [
+        "Overview of blockchain platforms: Ethereum",
+        "Hyperledger Fabric",
+        "Polygon",
+        "Solana",
+        "Application layers: on-chain vs off-chain components",
+        "Front-end",
+        "middleware",
+        "and smart contract integration",
+        "Wallets and identity management",
+        "Web3 architecture overview"
+      ],
+      "raw_text": "Overview of blockchain platforms: Ethereum, Hyperledger Fabric, Polygon, Solana, Application layers: on-chain vs off-chain components, Front-end, middleware, and smart contract integration, Wallets and identity management, Web3 architecture overview."
+    },
+    {
+      "unit_number": 2,
+      "title": "DApp Development Frameworks and Tools",
+      "hours": null,
+      "topics": [
+        "Development environments: Remix",
+        "Hardhat",
+        "Truffle",
+        "Ganache",
+        "Web3.js and Ethers.js libraries",
+        "IPFS for decentralized storage",
+        "MetaMask integration",
+        "Testing and deployment on testnets and mainnets"
+      ],
+      "raw_text": "Development environments: Remix, Hardhat, Truffle, Ganache, Web3.js and Ethers.js libraries, IPFS for decentralized storage, MetaMask integration, Testing and deployment on testnets and mainnets."
+    },
+    {
+      "unit_number": 3,
+      "title": "Permissioned Blockchain Application Development",
+      "hours": null,
+      "topics": [
+        "Hyperledger Fabric architecture: peers",
+        "orderers",
+        "channels",
+        "Chaincode development",
+        "Membership Service Provider (MSP)",
+        "Designing consortium blockchain applications",
+        "Comparison of permissioned vs permissionless application design"
+      ],
+      "raw_text": "Hyperledger Fabric architecture: peers, orderers, channels, Chaincode development, Membership Service Provider (MSP), Designing consortium blockchain applications, Comparison of permissioned vs permissionless application design."
+    },
+    {
+      "unit_number": 4,
+      "title": "Application Design Patterns and Scalability",
+      "hours": null,
+      "topics": [
+        "Design patterns for DApps",
+        "Layer-2 scaling solutions: rollups",
+        "sidechains",
+        "state channels",
+        "Interoperability and cross-chain communication",
+        "Gas optimization strategies at application level",
+        "Upgradeable and modular application architecture"
+      ],
+      "raw_text": "Design patterns for DApps, Layer-2 scaling solutions: rollups, sidechains, state channels, Interoperability and cross-chain communication, Gas optimization strategies at application level, Upgradeable and modular application architecture."
+    },
+    {
+      "unit_number": 5,
+      "title": "Real-World Blockchain Application Development",
+      "hours": null,
+      "topics": [
+        "Building decentralized finance (DeFi) applications",
+        "NFT marketplace design and development",
+        "Supply chain and identity management applications",
+        "Blockchain application security and auditing",
+        "Deployment",
+        "monitoring",
+        "and maintenance of production DApps"
+      ],
+      "raw_text": "Building decentralized finance (DeFi) applications, NFT marketplace design and development, Supply chain and identity management applications, Blockchain application security and auditing, Deployment, monitoring, and maintenance of production DApps."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

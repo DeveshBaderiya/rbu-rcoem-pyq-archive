@@ -1,0 +1,38 @@
+{
+  "course_slug": "introduction-to-french-language",
+  "course_code": "24HS02PR0105-06",
+  "course_name": "Introduction to French Language",
+  "source_file": "RBU-CSE-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "List of Practicals",
+      "hours": null,
+      "topics": [
+        "Practical-1: Orientation about France",
+        "the language",
+        "and culture Practical-2: Communication Skills 1: Vocabulary building for everyday conversations Practical -3: Practice sessions Practical-4: Reading and writing Skills : Reading and writing simple text in French Practical-5: Practice sessions Practical-6: Communication Skills 2: listening comprehension Practical-7: Practice sessions Practical-8: Writing Skills: Write basic French and practice"
+      ],
+      "raw_text": "Practical-1: Orientation about France, the language, and culture Practical-2: Communication Skills 1: Vocabulary building for everyday conversations Practical -3: Practice sessions Practical-4: Reading and writing Skills : Reading and writing simple text in French Practical-5: Practice sessions Practical-6: Communication Skills 2: listening comprehension Practical-7: Practice sessions Practical-8: Writing Skills: Write basic French and practice"
+    },
+    {
+      "unit_number": 2,
+      "title": "Recommended reading",
+      "hours": null,
+      "topics": [
+        "1. 15-minute French by Caroline Lemoine 2",
+        "Cours de Langue et de Civilisation Fran\u00e7aises by G",
+        "Mauger Vol. 1.1 3",
+        "Cosmopolite I by Natalie Hirschsprung, Tony Tricot"
+      ],
+      "raw_text": "1. 15-minute French by Caroline Lemoine 2. Cours de Langue et de Civilisation Fran\u00e7aises by G. Mauger Vol. 1.1 3. Cosmopolite I by Natalie Hirschsprung, Tony Tricot"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250617,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

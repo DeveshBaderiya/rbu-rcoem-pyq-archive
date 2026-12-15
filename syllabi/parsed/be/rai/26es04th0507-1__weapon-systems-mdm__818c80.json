@@ -1,0 +1,100 @@
+{
+  "course_slug": "weapon-systems-mdm",
+  "course_code": "26ES04TH0507-1",
+  "course_name": "Weapon Systems (MDM)",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Weapon Systems",
+      "hours": null,
+      "topics": [
+        "08 Hrs Definition and classification of weapon systems",
+        "Evolution of weapon systems from ancient to modern era",
+        "Components: launcher",
+        "projectile",
+        "guidance",
+        "fire control",
+        "Precision-guided munitions (PGMs)",
+        "loitering munitions",
+        "Role of mechanical engineering in weapon design"
+      ],
+      "raw_text": "08 Hrs Definition and classification of weapon systems, Evolution of weapon systems from ancient to modern era, Components: launcher, projectile, guidance, fire control, Precision-guided munitions (PGMs), loitering munitions, Role of mechanical engineering in weapon design."
+    },
+    {
+      "unit_number": 2,
+      "title": "Missile and Rocket Systems",
+      "hours": null,
+      "topics": [
+        "08 Hrs Basic structure and classification of missiles and rockets",
+        "Propulsion systems \u2013 solid",
+        "liquid",
+        "hybrid",
+        "Aerodynamics and heat shielding",
+        "Guidance and control mechanisms",
+        "Launch platforms \u2013 mobile",
+        "static",
+        "naval and aerial-based"
+      ],
+      "raw_text": "08 Hrs Basic structure and classification of missiles and rockets, Propulsion systems \u2013 solid, liquid, hybrid, Aerodynamics and heat shielding, Guidance and control mechanisms, Launch platforms \u2013 mobile, static, naval and aerial-based."
+    },
+    {
+      "unit_number": 3,
+      "title": "Defence Production Policy & Industrial Ecosystem",
+      "hours": null,
+      "topics": [
+        "08 Hrs Evolution of India's defence production policy",
+        "Categories of defence procurement",
+        "Make I & II",
+        "Defence Industrial Corridors",
+        "Defence Public Sector Undertakings (DPSUs)",
+        "Private sector integration",
+        "offset policy",
+        "ToT (Transfer of Technology) mechanisms and FDI limits in defence manufacturing"
+      ],
+      "raw_text": "08 Hrs Evolution of India's defence production policy, Categories of defence procurement, Make I & II, Defence Industrial Corridors, Defence Public Sector Undertakings (DPSUs), Private sector integration, offset policy, ToT (Transfer of Technology) mechanisms and FDI limits in defence manufacturing."
+    },
+    {
+      "unit_number": 4,
+      "title": "Weapon Manufacturing Technologies",
+      "hours": null,
+      "topics": [
+        "08 Hrs Weapon-grade materials",
+        "Precision machining",
+        "Forging and casting of weapon components",
+        "Heat treatment Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27 and surface hardening",
+        "Additive manufacturing (3D printing)",
+        "Ammunition manufacturing",
+        "Non-destructive testing (NDT)",
+        "Quality assurance framework",
+        "Supply chain management",
+        "vendor development",
+        "indigenisation of critical sub-systems technologies"
+      ],
+      "raw_text": "08 Hrs Weapon-grade materials, Precision machining, Forging and casting of weapon components, Heat treatment Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 and surface hardening, Additive manufacturing (3D printing), Ammunition manufacturing, Non-destructive testing (NDT), Quality assurance framework, Supply chain management, vendor development, indigenisation of critical sub-systems technologies."
+    },
+    {
+      "unit_number": 5,
+      "title": "Indigenous Weapon Manufacturing Programmes in India",
+      "hours": null,
+      "topics": [
+        "08 Hrs Dhanush 155mm Howitzer",
+        "AK-203 Assault Rifle programme",
+        "Pinaka Multi-Barrel Rocket System",
+        "AKASH Surface-to-Air Missile System",
+        "Arjun Main Battle Tank Mk1A",
+        "Light Combat Aircraft Tejas and its gun/weapon delivery system: HAL's production scaling",
+        "Mk1A order"
+      ],
+      "raw_text": "08 Hrs Dhanush 155mm Howitzer, AK-203 Assault Rifle programme, Pinaka Multi-Barrel Rocket System, AKASH Surface-to-Air Missile System, Arjun Main Battle Tank Mk1A, Light Combat Aircraft Tejas and its gun/weapon delivery system: HAL's production scaling, Mk1A order."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

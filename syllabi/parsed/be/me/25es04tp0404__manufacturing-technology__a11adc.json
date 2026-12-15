@@ -1,0 +1,98 @@
+{
+  "course_slug": "manufacturing-technology",
+  "course_code": "25ES04TP0404",
+  "course_name": "Manufacturing Technology",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Die and Mold Design",
+      "hours": null,
+      "topics": [
+        "Tooling for conventional and non-conventional machining processes",
+        "mould and die design",
+        "press tools \u2013 configuration",
+        "working of die and punch",
+        "principles of forging die design. jigs and fixtures, principles, design and applications",
+        "Interpretation and significance of process planning",
+        "steps in process planning",
+        "classification of operations",
+        "sequencing of operations"
+      ],
+      "raw_text": "6 Hrs. Tooling for conventional and non-conventional machining processes, mould and die design, press tools \u2013 configuration, working of die and punch; principles of forging die design. jigs and fixtures, principles, design and applications. Interpretation and significance of process planning, steps in process planning, classification of operations, sequencing of operations"
+    },
+    {
+      "unit_number": 2,
+      "title": "Limits, fits and tolerances",
+      "hours": null,
+      "topics": [
+        "Limits",
+        "fits and tolerances",
+        "tolerances limits",
+        "types of fits",
+        "types of allowances",
+        "shaft basis system and hole basis system",
+        "tolerance analysis in assembly",
+        "taylor\u2018s principle",
+        "design of limit gauges. selective assembly",
+        "interchangeability"
+      ],
+      "raw_text": "9 Hrs. Limits, fits and tolerances, tolerances limits, types of fits, types of allowances, shaft basis system and hole basis system, tolerance analysis in assembly, taylor\u2018s principle, design of limit gauges. selective assembly, interchangeability."
+    },
+    {
+      "unit_number": 3,
+      "title": "Metrology",
+      "hours": null,
+      "topics": [
+        "Metrology: definition",
+        "standard of measurements",
+        "methods of measurement",
+        "instruments for linear and angular measurements",
+        "measurement of straightness and flatness",
+        "measurements of thread",
+        "characteristics of surface finish",
+        "precautions while using an instruments for getting higher precision and accuracy"
+      ],
+      "raw_text": "9 Hrs. Metrology: definition, standard of measurements, methods of measurement, instruments for linear and angular measurements, measurement of straightness and flatness, measurements of thread, characteristics of surface finish, precautions while using an instruments for getting higher precision and accuracy."
+    },
+    {
+      "unit_number": 4,
+      "title": "Quality and quality control",
+      "hours": null,
+      "topics": [
+        "Quality and quality control: definition",
+        "function",
+        "objective and characteristics. quality of design and conformance",
+        "statistical quality control (SQC)",
+        "process capability and control limits",
+        "causes of variation",
+        "control charts for variables and attributes"
+      ],
+      "raw_text": "6 Hrs. Quality and quality control: definition, function, objective and characteristics. quality of design and conformance, statistical quality control (SQC), process capability and control limits, causes of variation, control charts for variables and attributes."
+    },
+    {
+      "unit_number": 5,
+      "title": "Acceptance sampling for inspections",
+      "hours": null,
+      "topics": [
+        "Acceptance sampling for inspections",
+        "comparison with 100% inspection",
+        "different types of sampling plans",
+        "OC curve- importance and significance",
+        "producers risk",
+        "consumer\u2018s risk",
+        "production planning and control",
+        "types and characteristics of production systems",
+        "Total quality management"
+      ],
+      "raw_text": "6 Hrs. Acceptance sampling for inspections, comparison with 100% inspection, different types of sampling plans, OC curve- importance and significance, producers risk, consumer\u2018s risk, production planning and control, types and characteristics of production systems, Total quality management."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

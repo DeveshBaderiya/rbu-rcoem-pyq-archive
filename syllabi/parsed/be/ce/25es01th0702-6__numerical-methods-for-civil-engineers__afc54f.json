@@ -1,0 +1,41 @@
+{
+  "course_slug": "numerical-methods-for-civil-engineers",
+  "course_code": "25ES01TH0702-6",
+  "course_name": "Numerical Methods for Civil Engineers",
+  "source_file": "RBU-B.Tech-2-Year-Civil-Engg-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Solution of algebraic equations",
+      "hours": null,
+      "topics": [
+        "Solution of algebraic equations : Bisection Method",
+        "Regula Falsi Method",
+        "Newton-Raphson method Interpolation & Extrapolation techniques : Newton's Foreword Difference Technique",
+        "Newton's"
+      ],
+      "raw_text": "Solution of algebraic equations : Bisection Method, Regula Falsi Method, Newton-Raphson method Interpolation & Extrapolation techniques : Newton's Foreword Difference Technique, Newton's"
+    },
+    {
+      "unit_number": 2,
+      "title": "Backward Difference Technique",
+      "hours": null,
+      "topics": [
+        "Numerical integration techniques : Simpson's method",
+        "Trapezoidal method",
+        "Gauss Quadrature method Solution of linear algebraic equations : Direct methods and iterative methods Eigen values problems:Direct",
+        "Jacobi",
+        "Givens Method",
+        "Householders method"
+      ],
+      "raw_text": "Numerical integration techniques : Simpson's method, Trapezoidal method, Gauss Quadrature method Solution of linear algebraic equations : Direct methods and iterative methods Eigen values problems:Direct, Jacobi, Givens Method, Householders method."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260817,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

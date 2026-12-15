@@ -1,0 +1,90 @@
+{
+  "course_slug": "product-management",
+  "course_code": "24SM01TH0606-13",
+  "course_name": "Product Management",
+  "source_file": "BBA-2024-Scheme-Syllabi-22.07.2026.-Syllabi-122-162-All-Four-Years-Final-Version.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Product Management: Fundamentals of Product Management, Role and",
+      "hours": null,
+      "topics": [
+        "Responsibilities of a Product Manager",
+        "Key Skills: Strategic Thinking",
+        "Problem-Solving",
+        "Communication",
+        "Product vs",
+        "Project Management Case Studies of Successful Product Managers"
+      ],
+      "raw_text": "Responsibilities of a Product Manager, Key Skills: Strategic Thinking, Problem-Solving, Communication, Product vs. Project Management Case Studies of Successful Product Managers"
+    },
+    {
+      "unit_number": 2,
+      "title": "Market Research & Product Strategy: Understanding Customer Needs and Market Gaps",
+      "hours": null,
+      "topics": [
+        "Competitive Analysis and Market Positioning",
+        "Customer Segmentation and Persona Development",
+        "Product Vision and Roadmap Planning",
+        "Writing a Product Requirements Document (PRD)"
+      ],
+      "raw_text": "Competitive Analysis and Market Positioning, Customer Segmentation and Persona Development, Product Vision and Roadmap Planning, Writing a Product Requirements Document (PRD)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Product Development & Agile Methodologies: Introduction to Agile, Lean, and Scrum",
+      "hours": null,
+      "topics": [
+        "Frameworks",
+        "Product Development Lifecycle (SDLC)",
+        "Working with Engineering and Design Teams",
+        "Building MVPs (Minimum Viable Products)",
+        "User Experience (UX) and Wireframing"
+      ],
+      "raw_text": "Frameworks, Product Development Lifecycle (SDLC), Working with Engineering and Design Teams, Building MVPs (Minimum Viable Products), User Experience (UX) and Wireframing"
+    },
+    {
+      "unit_number": 4,
+      "title": "Product Metrics & Data-Driven Decision Making: Key Performance Indicators (KPIs)",
+      "hours": null,
+      "topics": [
+        "for Products",
+        "User Engagement",
+        "Retention",
+        "and Growth Metrics",
+        "A/B Testing and Experimentation",
+        "Product Analytics Tools (Google Analytics, Mixpanel, Amplitude) Data-Driven Product Enhancements"
+      ],
+      "raw_text": "for Products, User Engagement, Retention, and Growth Metrics, A/B Testing and Experimentation, Product Analytics Tools (Google Analytics, Mixpanel, Amplitude) Data-Driven Product Enhancements"
+    },
+    {
+      "unit_number": 5,
+      "title": "Monetization & Business Models: Different Business Models (Subscription, Freemium",
+      "hours": null,
+      "topics": [
+        "Transactional",
+        "Pricing Strategies and Revenue Forecasting",
+        "Customer Acquisition",
+        "Conversion",
+        "and Retention Strategies",
+        "Growth Hacking Techniques",
+        "Case Studies of Monetization Success Stories",
+        "Go-To-Market Strategy & Product Launch: Developing a GTM Strategy",
+        "Managing Product Launches and Marketing Plans",
+        "Working with Sales",
+        "Customer Support",
+        "and Other Teams",
+        "Post- Launch Product Maintenance and Continuous Improvement",
+        "Scaling and Expanding Product Offerings"
+      ],
+      "raw_text": "Transactional), Pricing Strategies and Revenue Forecasting, Customer Acquisition, Conversion, and Retention Strategies, Growth Hacking Techniques, Case Studies of Monetization Success Stories. Go-To-Market Strategy & Product Launch: Developing a GTM Strategy, Managing Product Launches and Marketing Plans, Working with Sales, Customer Support, and Other Teams, Post- Launch Product Maintenance and Continuous Improvement, Scaling and Expanding Product Offerings"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260722,
+  "is_latest": false,
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

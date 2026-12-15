@@ -1,0 +1,104 @@
+{
+  "course_slug": "healthcare-data-analytics",
+  "course_code": "BMT8001-1",
+  "course_name": "Healthcare Data Analytics",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Data Sources and Data Collection Introduction to struc",
+      "hours": 5,
+      "topics": [
+        "Introduction to Data Sources and Data Collection Introduction to structured and unstructured data sources",
+        "Types of data generated in engineering and healthcare applications ,Data collection techniques using sensors",
+        "surveys",
+        "and different instruments with examples of data collection and storing for different domains such as IoT",
+        "Audio and Video",
+        "Web and Social Networks",
+        "Healthcare monitoring systems"
+      ],
+      "raw_text": "Introduction to Data Sources and Data Collection Introduction to structured and unstructured data sources, Types of data generated in engineering and healthcare applications ,Data collection techniques using sensors, surveys, and different instruments with examples of data collection and storing for different domains such as IoT, Audio and Video, Web and Social Networks, Healthcare monitoring systems"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Preprocessing and Exploratory Analysis Importance of data correct",
+      "hours": 6,
+      "topics": [
+        "Data Preprocessing and Exploratory Analysis Importance of data correction",
+        "Basic features for data analysis",
+        "Descriptive data summarization",
+        "data cleaning",
+        "normalization",
+        "data integration and transformation",
+        "data reduction",
+        "Data cleaning and missing value handling",
+        "Feature extraction and feature selection",
+        "standardization",
+        "Handling imbalanced datasets",
+        "Exploratory Data Analysis (EDA)"
+      ],
+      "raw_text": "Data Preprocessing and Exploratory Analysis Importance of data correction, Basic features for data analysis, Descriptive data summarization, data cleaning, normalization, data integration and transformation, data reduction. Data cleaning and missing value handling, Feature extraction and feature selection , standardization , Handling imbalanced datasets , Exploratory Data Analysis (EDA)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Representation and Feature Engineering Importance of data represe",
+      "hours": 6,
+      "topics": [
+        "Data Representation and Feature Engineering Importance of data representations",
+        "Extracting salient features from data",
+        "Examples include MFCC from audio signals",
+        "histogram representation for text",
+        "feature representations for images",
+        "encoded representations",
+        "Spatial data representation: cartography",
+        "GIS paper maps to ArcGIS ArcMap symbolizing"
+      ],
+      "raw_text": "Data Representation and Feature Engineering Importance of data representations, Extracting salient features from data, Examples include MFCC from audio signals, histogram representation for text, feature representations for images, encoded representations, Spatial data representation: cartography, GIS paper maps to ArcGIS ArcMap symbolizing,"
+    },
+    {
+      "unit_number": 4,
+      "title": "Fundamentals of Healthcare Data Analytics Introduction to healthcare s",
+      "hours": 6,
+      "topics": [
+        "Fundamentals of Healthcare Data Analytics Introduction to healthcare systems",
+        "Uniqueness of Machine Learning in healthcare",
+        "Importance of healthcare analytics",
+        "Types of healthcare data",
+        "Structured and unstructured healthcare data",
+        "Electronic Health Records (EHR)",
+        "Electronic Medical Records (EMR)"
+      ],
+      "raw_text": "Fundamentals of Healthcare Data Analytics Introduction to healthcare systems , Uniqueness of Machine Learning in healthcare , Importance of healthcare analytics , Types of healthcare data , Structured and unstructured healthcare data, Electronic Health Records (EHR) , Electronic Medical Records (EMR)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Clinical Decision Support Systems (CDSS)",
+      "hours": 5,
+      "topics": [
+        "Clinical Decision Support Systems (CDSS)",
+        "Computerized Physician Order Entry (CPOE)",
+        "Medical imaging datasets",
+        "Physiological signal datasets",
+        "Healthcare data standards (HL7, FHIR, DICOM)"
+      ],
+      "raw_text": "Clinical Decision Support Systems (CDSS) , Computerized Physician Order Entry (CPOE) , Medical imaging datasets , Physiological signal datasets , Healthcare data standards (HL7, FHIR, DICOM)"
+    },
+    {
+      "unit_number": 6,
+      "title": "Time-series data representations",
+      "hours": 4,
+      "topics": [
+        "Time-series data representations",
+        "Time-series preprocessing for physiological data, Data visualization in healthcare"
+      ],
+      "raw_text": "Time-series data representations. Time-series preprocessing for physiological data, Data visualization in healthcare."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

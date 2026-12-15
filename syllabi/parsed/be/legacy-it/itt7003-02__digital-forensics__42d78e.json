@@ -1,0 +1,70 @@
+{
+  "course_slug": "digital-forensics",
+  "course_code": "ITT7003-02",
+  "course_name": "Digital Forensics",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Computer forensics fundamentals, Benefits of forensics, computer crimes, computer forensics",
+      "hours": null,
+      "topics": [
+        "evidence and courts, legal concerns and private issues"
+      ],
+      "raw_text": "evidence and courts, legal concerns and private issues."
+    },
+    {
+      "unit_number": 2,
+      "title": "Understanding Computing Investigations \u2013 Procedure for corporate High-Tech investigations",
+      "hours": null,
+      "topics": [
+        "understanding data recovery workstation and software, conducting and investigations"
+      ],
+      "raw_text": "understanding data recovery workstation and software, conducting and investigations."
+    },
+    {
+      "unit_number": 3,
+      "title": "Data acquisition- understanding storage formats and digital evidence, determining the best",
+      "hours": null,
+      "topics": [
+        "acquisition method",
+        "acquisition tools",
+        "validating data acquisitions",
+        "performing RAID data acquisitions",
+        "remote network acquisition tools",
+        "other forensics acquisitions tools"
+      ],
+      "raw_text": "acquisition method, acquisition tools, validating data acquisitions, performing RAID data acquisitions, remote network acquisition tools, other forensics acquisitions tools."
+    },
+    {
+      "unit_number": 4,
+      "title": "Processing crimes and incident scenes, securing a computer incident or crime, seizing digital evidence",
+      "hours": null,
+      "topics": [
+        "at scene, storing digital evidence, obtaining digital hash, reviewing case"
+      ],
+      "raw_text": "at scene, storing digital evidence, obtaining digital hash, reviewing case."
+    },
+    {
+      "unit_number": 5,
+      "title": "Current computer forensics tools- software, hardware tools, validating and testing forensic software",
+      "hours": null,
+      "topics": [
+        "addressing data-hiding techniques",
+        "performing remote acquisitions",
+        "E-Mail investigations- investigating email crime and violations",
+        "understanding E-Mail servers",
+        "specialized E-Mail forensics tool",
+        "PROGRAM"
+      ],
+      "raw_text": "addressing data-hiding techniques, performing remote acquisitions, E-Mail investigations- investigating email crime and violations, understanding E-Mail servers, specialized E-Mail forensics tool. PROGRAM SCHEME & SYLLABUS B. TECH. (INFORMATION TECHNOLOGY) 2023-2027 (NEP)"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

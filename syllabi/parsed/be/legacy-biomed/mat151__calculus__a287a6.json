@@ -1,0 +1,85 @@
+{
+  "course_slug": "calculus",
+  "course_code": "MAT151",
+  "course_name": "Calculus",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Differential Calculus",
+      "hours": 12,
+      "topics": [
+        "Taylor's and Maclaurin series expansions ,Radius of Curvature(Cartesian form)",
+        "evolutes and involutes",
+        "Limit and countinuity of Functions of several Variable and their partial derivatives,Eulers theorem,Chain rule,Total derivative,Jacobian,Maxima",
+        "Minima and Saddle points",
+        "Method of Lagrange multipliers"
+      ],
+      "raw_text": "Taylor's and Maclaurin series expansions ,Radius of Curvature(Cartesian form) , evolutes and involutes, Limit and countinuity of Functions of several Variable and their partial derivatives,Eulers theorem,Chain rule,Total derivative,Jacobian,Maxima , Minima and Saddle points; Method of Lagrange multipliers."
+    },
+    {
+      "unit_number": 2,
+      "title": "Integral Calculus",
+      "hours": 6,
+      "topics": [
+        "Evaluation of definite and improper integrals",
+        "Beta and Gamma functions and their properties",
+        "Tracing of curves(Cartesian form)"
+      ],
+      "raw_text": "Evaluation of definite and improper integrals; Beta and Gamma functions and their properties; Tracing of curves(Cartesian form)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Sequences and series",
+      "hours": 7,
+      "topics": [
+        "Convergence of sequence and series",
+        "tests for convergence",
+        "power series",
+        "Fourier series: Half range sine and cosine series",
+        "Parseval's theorem"
+      ],
+      "raw_text": "Convergence of sequence and series, tests for convergence, power series, Fourier series: Half range sine and cosine series, Parseval's theorem."
+    },
+    {
+      "unit_number": 4,
+      "title": "Multiple Integrals",
+      "hours": 10,
+      "topics": [
+        "Multiple Integration: double and triple integrals (Cartesian and polar)",
+        "change of order of integration in double integrals",
+        "Change of variables (Cartesian to polar)",
+        "Applications: areas and volumes by (double integration) Center of mass and Gravity (Basic Concepts)"
+      ],
+      "raw_text": "Multiple Integration: double and triple integrals (Cartesian and polar), change of order of integration in double integrals, Change of variables (Cartesian to polar), Applications: areas and volumes by (double integration) Center of mass and Gravity (Basic Concepts)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Vector Calculus",
+      "hours": 7,
+      "topics": [
+        "Vector Differentiation",
+        "Directional derivatives",
+        "total derivative",
+        "Gradient",
+        "curl and divergence",
+        "Vector integration , Theorems of Green, Gauss and Stokes and their application",
+        "Topics for self learning Rolls theorem",
+        "Mean value theorem ,Indeterminate form",
+        "Maxima and minima for function of one variable",
+        "Geometrical interpretation of Partial Differentiation (Tangent plane and Normal line )",
+        "Applications of definite integrals to evaluate perimeter",
+        "area",
+        "surface areas and volumes of revolutions"
+      ],
+      "raw_text": "Vector Differentiation, Directional derivatives, total derivative , Gradient, curl and divergence. Vector integration , Theorems of Green, Gauss and Stokes and their application. | Topics for self learning Rolls theorem, Mean value theorem ,Indeterminate form, Maxima and minima for function of one variable, Geometrical interpretation of Partial Differentiation (Tangent plane and Normal line ) , Applications of definite integrals to evaluate perimeter, area, surface areas and volumes of revolutions."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

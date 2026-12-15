@@ -1,0 +1,35 @@
+{
+  "course_slug": "english-for-professional-communication-lab",
+  "course_code": "24HS02PR0101",
+  "course_name": "English for Professional Communication Lab",
+  "source_file": "RBU-Civil-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Computer Assisted + Activity Based Language Learning",
+      "hours": null,
+      "topics": [
+        "Practical1:EverydaySituations:ConversationsandDialogues\u2013SpeakingSkills Practical2: Pronunciation",
+        "Intonation,Stress",
+        "andRhythm Practical3:EverydaySituations:ConversationsandDialogues\u2013ListeningSkills"
+      ],
+      "raw_text": "Practical1:EverydaySituations:ConversationsandDialogues\u2013SpeakingSkills Practical2: Pronunciation, Intonation,Stress, andRhythm Practical3:EverydaySituations:ConversationsandDialogues\u2013ListeningSkills"
+    },
+    {
+      "unit_number": 2,
+      "title": "ActivityBasedLanguageLearning",
+      "hours": null,
+      "topics": [
+        "Practical4:PresentationSkills:Orientation&MockSession Practical5:PresentationSkills:Practice Practical6:GroupDiscussions:Orientation&MockSession Practical7:GroupDiscussions:Practice Practical8:PersonalInterviews:Orientation&MockSession Practical 9:PersonalInterviews:Practice"
+      ],
+      "raw_text": "Practical4:PresentationSkills:Orientation&MockSession Practical5:PresentationSkills:Practice Practical6:GroupDiscussions:Orientation&MockSession Practical7:GroupDiscussions:Practice Practical8:PersonalInterviews:Orientation&MockSession Practical 9:PersonalInterviews:Practice"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

@@ -1,0 +1,76 @@
+{
+  "course_slug": "project-management",
+  "course_code": "24ES55TH1394-3",
+  "course_name": "Project Management",
+  "source_file": "M.-Tech.Ind-Automation-Robotics-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Project Management",
+      "hours": null,
+      "topics": [
+        "\ue12c Definition",
+        "characteristics",
+        "and objectives of a project \ue12c Project life cycle and phases \ue12c Project management processes: Initiating",
+        "Planning",
+        "Executing",
+        "Controlling",
+        "Closing \ue12c Project stakeholders and organization structures (functional, matrix, projectized) \ue12c Role and responsibilities of a project manager"
+      ],
+      "raw_text": "\ue12c Definition, characteristics, and objectives of a project \ue12c Project life cycle and phases \ue12c Project management processes: Initiating, Planning, Executing, Controlling, Closing \ue12c Project stakeholders and organization structures (functional, matrix, projectized) \ue12c Role and responsibilities of a project manager"
+    },
+    {
+      "unit_number": 2,
+      "title": "Project Planning and Scheduling",
+      "hours": null,
+      "topics": [
+        "\ue12c Project scope",
+        "Work Breakdown Structure (WBS) \ue12c Time estimation techniques \ue12c Gantt charts",
+        "Network diagrams \ue12c Critical Path Method (CPM) \ue12c Program Evaluation and Review Technique (PERT) \ue12c Milestone charts and precedence networks"
+      ],
+      "raw_text": "\ue12c Project scope, Work Breakdown Structure (WBS) \ue12c Time estimation techniques \ue12c Gantt charts, Network diagrams \ue12c Critical Path Method (CPM) \ue12c Program Evaluation and Review Technique (PERT) \ue12c Milestone charts and precedence networks"
+    },
+    {
+      "unit_number": 3,
+      "title": "Cost Estimation and Budgeting",
+      "hours": null,
+      "topics": [
+        "\ue12c Project cost management: direct and indirect costs \ue12c Estimation methods: Analogous",
+        "Parametric",
+        "Bottom-Up \ue12c Budgeting and cost baseline \ue12c Earned Value Management (EVM): SPI",
+        "CPI",
+        "BAC",
+        "EAC \ue12c Cost control and performance indices"
+      ],
+      "raw_text": "\ue12c Project cost management: direct and indirect costs \ue12c Estimation methods: Analogous, Parametric, Bottom-Up \ue12c Budgeting and cost baseline \ue12c Earned Value Management (EVM): SPI, CPI, BAC, EAC \ue12c Cost control and performance indices"
+    },
+    {
+      "unit_number": 4,
+      "title": "Project Risk, Quality, and Resource Management",
+      "hours": null,
+      "topics": [
+        "\ue12c Risk identification",
+        "analysis (qualitative and quantitative) \ue12c Risk response planning and mitigation \ue12c Quality planning",
+        "assurance",
+        "and control \ue12c Resource leveling and allocation \ue12c Communication and stakeholder management \ue12c Procurement management and contracts"
+      ],
+      "raw_text": "\ue12c Risk identification, analysis (qualitative and quantitative) \ue12c Risk response planning and mitigation \ue12c Quality planning, assurance, and control \ue12c Resource leveling and allocation \ue12c Communication and stakeholder management \ue12c Procurement management and contracts"
+    },
+    {
+      "unit_number": 5,
+      "title": "Project Execution, Monitoring and Closure",
+      "hours": null,
+      "topics": [
+        "\ue12c Execution strategies and progress tracking \ue12c Project monitoring tools and Key Performance Indicators (KPIs) \ue12c Project documentation and reporting \ue12c Lessons learned and knowledge management \ue12c Project closure steps: administrative and contractual \ue12c Case studies on successful and failed projects"
+      ],
+      "raw_text": "\ue12c Execution strategies and progress tracking \ue12c Project monitoring tools and Key Performance Indicators (KPIs) \ue12c Project documentation and reporting \ue12c Lessons learned and knowledge management \ue12c Project closure steps: administrative and contractual \ue12c Case studies on successful and failed projects"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

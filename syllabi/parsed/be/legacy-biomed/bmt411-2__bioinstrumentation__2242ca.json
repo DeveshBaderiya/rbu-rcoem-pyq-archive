@@ -1,0 +1,73 @@
+{
+  "course_slug": "bioinstrumentation",
+  "course_code": "BMT411-2",
+  "course_name": "Bioinstrumentation",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Microscopy: Principles and use of light microscope, bright-field, dark-field, phase-contrast, fluorescent, electron",
+      "hours": null,
+      "topics": [
+        "microscopy (SEM, TEM), confocal microscopy and scanning probe microscopy",
+        "Specimen preparation for light microscopy and electron microscopy",
+        "staining of specific structures",
+        "fixatives and dyes",
+        "principle and uses of simple staining and differential staining"
+      ],
+      "raw_text": "microscopy (SEM, TEM), confocal microscopy and scanning probe microscopy. Specimen preparation for light microscopy and electron microscopy, staining of specific structures, fixatives and dyes, principle and uses of simple staining and differential staining"
+    },
+    {
+      "unit_number": 2,
+      "title": "Principle and working of instruments used for sterilization",
+      "hours": null,
+      "topics": [
+        "Electrophoresis: zonal techniques",
+        "supporting medium",
+        "vertical",
+        "submarine",
+        "gradient and two dimensional electrophoresis",
+        "Isoelectric focusing"
+      ],
+      "raw_text": "Electrophoresis: zonal techniques, supporting medium, vertical, submarine, gradient and two dimensional electrophoresis. Isoelectric focusing"
+    },
+    {
+      "unit_number": 3,
+      "title": "Spectroscopy: Beer-Lambert relationship",
+      "hours": null,
+      "topics": [
+        "Spectroscopy: Beer-Lambert relationship",
+        "components of a spectrophotometer",
+        "type of detectors",
+        "UV-Vis spectrophotometry, atomic absorption spectroscopy",
+        "Applications of spectroscopy"
+      ],
+      "raw_text": "Spectroscopy: Beer-Lambert relationship, components of a spectrophotometer, type of detectors; UV-Vis spectrophotometry, atomic absorption spectroscopy. Applications of spectroscopy."
+    },
+    {
+      "unit_number": 4,
+      "title": "Chromatography: Adsorption Chromatography, liquid Chromatography, Gas- liquid Chromatography, Ion",
+      "hours": null,
+      "topics": [
+        "exchange Chromatography, Affinity Chromatography, GC-MS, HPLC"
+      ],
+      "raw_text": "exchange Chromatography, Affinity Chromatography, GC-MS, HPLC."
+    },
+    {
+      "unit_number": 5,
+      "title": "Centrifugation: Basic principle, working and application of analytical and preparative centrifuges, Differential",
+      "hours": null,
+      "topics": [
+        "density gradient, zonal and isopycnic"
+      ],
+      "raw_text": "density gradient, zonal and isopycnic."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

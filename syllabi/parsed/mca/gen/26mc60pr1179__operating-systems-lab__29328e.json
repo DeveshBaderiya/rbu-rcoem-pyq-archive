@@ -1,0 +1,32 @@
+{
+  "course_slug": "operating-systems-lab",
+  "course_code": "26MC60PR1179",
+  "course_name": "Operating Systems Lab",
+  "source_file": "MCAAIML-2026-27.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduce Linux and the Red Hat Enterprise Linux ecosystem. 2",
+      "hours": null,
+      "topics": [
+        "Introduce Linux and the Red Hat Enterprise Linux ecosystem. 2",
+        "Run commands and view shell environments. 3",
+        "Manage, organize, and secure files. 4",
+        "Manage users, groups, and user security policies. 5",
+        "Control and monitor systemd services. 6",
+        "Configure remote access by using the web console and SSH. 7",
+        "Configure network interfaces and settings. 8",
+        "Manage software by using DNF. 18 SYLLABUS OF SEMESTER - I",
+        "MCA (MASTER OF COMPUTER APPLICATIONS)"
+      ],
+      "raw_text": "1. Introduce Linux and the Red Hat Enterprise Linux ecosystem. 2. Run commands and view shell environments. 3. Manage, organize, and secure files. 4. Manage users, groups, and user security policies. 5. Control and monitor systemd services. 6. Configure remote access by using the web console and SSH. 7. Configure network interfaces and settings. 8. Manage software by using DNF. 18 SYLLABUS OF SEMESTER - I, MCA (MASTER OF COMPUTER APPLICATIONS)"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260727,
+  "is_latest": true,
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

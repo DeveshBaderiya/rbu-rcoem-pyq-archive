@@ -1,0 +1,119 @@
+{
+  "course_slug": "field-and-service-robot",
+  "course_code": "26ES03MT0401",
+  "course_name": "Field & Service Robot",
+  "source_file": "RAI_2026-27_Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO FIELD & SERVICE ROBOTS",
+      "hours": null,
+      "topics": [
+        "History and evolution of robotics",
+        "laws of robotics",
+        "robots",
+        "robot subsystems",
+        "robot configurations",
+        "classification of robots",
+        "Typical applications- welding",
+        "assembly",
+        "painting",
+        "automated material transfer",
+        "machining",
+        "human-robot cooperation for handling tasks"
+      ],
+      "raw_text": "08 Hrs. History and evolution of robotics, laws of robotics, robots, robot subsystems, robot configurations, classification of robots, Typical applications- welding, assembly, painting, automated material transfer, machining, human-robot cooperation for handling tasks."
+    },
+    {
+      "unit_number": 2,
+      "title": "UNDERWATER, AERIAL AND SPACE ROBOTICS",
+      "hours": null,
+      "topics": [
+        "Introduction to underwater robotics",
+        "historical background",
+        "sensor systems",
+        "actuating systems",
+        "applications",
+        "Introduction to aerial robotics",
+        "unmanned aerial vehicles",
+        "quadrotors",
+        "components of autonomous flight",
+        "applications and challenges of aerial robotics",
+        "Introduction to space robotics",
+        "orbital robotics systems",
+        "surface robotic systems",
+        "applications and examples"
+      ],
+      "raw_text": "08 Hrs. Introduction to underwater robotics, historical background, sensor systems, actuating systems, applications. Introduction to aerial robotics, historical background, unmanned aerial vehicles, quadrotors, components of autonomous flight, applications and challenges of aerial robotics. Introduction to space robotics, historical background, orbital robotics systems, surface robotic systems, applications and examples."
+    },
+    {
+      "unit_number": 3,
+      "title": "AGRICULTURE, CONSTRUCTION AND MINING ROBOTICS",
+      "hours": null,
+      "topics": [
+        "Introduction to agricultural robotics",
+        "overview of the agricultural robots",
+        "typical applications",
+        "challenges of the field",
+        "Introduction to robotics in construction",
+        "system overview",
+        "basic types of construction robots",
+        "economic aspects",
+        "applications",
+        "Introduction to robotics in mining",
+        "historical background",
+        "applications in mining process"
+      ],
+      "raw_text": "08 Hrs. Introduction to agricultural robotics, overview of the agricultural robots, typical applications, challenges of the field. Introduction to robotics in construction, system overview, basic types of construction robots, economic aspects, applications. Introduction to robotics in mining, historical background, applications in mining process."
+    },
+    {
+      "unit_number": 4,
+      "title": "DOMESTIC AND MEDICAL ROBOTICS",
+      "hours": null,
+      "topics": [
+        "Introduction to home automation",
+        "domestic robotics",
+        "cleaning robots",
+        "lawn moving robots",
+        "challenges and applications",
+        "Introduction to medical robotics",
+        "historical background",
+        "surgical robots",
+        "rehabilitation robots",
+        "exoskeletons",
+        "issues related to safety and ethics",
+        "applications and challenges in medical robotics"
+      ],
+      "raw_text": "08 Hrs. Introduction to home automation, domestic robotics, cleaning robots, lawn moving robots, challenges and applications. Introduction to medical robotics, historical background, surgical robots, rehabilitation robots, exoskeletons, issues related to safety and ethics, applications and challenges in medical robotics."
+    },
+    {
+      "unit_number": 5,
+      "title": "HUMANOIDS AND INTELLIGENT VEHICLES",
+      "hours": null,
+      "topics": [
+        "Engineering",
+        "Teaching and Evaluation Scheme Session: 2026-27 Introduction to humanoids",
+        "historical background",
+        "locomotion and manipulation of humanoids",
+        "whole body activities",
+        "teaching methodologies",
+        "applications",
+        "Concept of intelligence",
+        "need and necessity of intelligent vehicles",
+        "driver assistance systems",
+        "driver monitoring systems",
+        "road scene interpretation",
+        "automated vehicles",
+        "applications and challenges"
+      ],
+      "raw_text": "08 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering, School of Engineering Sciences Teaching and Evaluation Scheme B.Tech. in Robotics and Artificial Intelligence Session: 2026-27 Introduction to humanoids, historical background, locomotion and manipulation of humanoids, whole body activities, teaching methodologies, applications. Concept of intelligence, need and necessity of intelligent vehicles, driver assistance systems, driver monitoring systems, road scene interpretation, automated vehicles, applications and challenges."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

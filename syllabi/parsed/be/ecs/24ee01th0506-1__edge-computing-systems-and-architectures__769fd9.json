@@ -1,0 +1,100 @@
+{
+  "course_slug": "edge-computing-systems-and-architectures",
+  "course_code": "24EE01TH0506-1",
+  "course_name": "Edge Computing Systems & Architectures",
+  "source_file": "RBU_ECS_2024_25__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Edge Computing",
+      "hours": null,
+      "topics": [
+        "Introduction to Edge Computing",
+        "Evolution from Cloud to Edge Computing",
+        "Characteristics",
+        "Benefits",
+        "and Challenges of Edge Computing",
+        "Edge Computing Ecosystem"
+      ],
+      "raw_text": "Introduction to Edge Computing, Evolution from Cloud to Edge Computing, Characteristics, Benefits, and Challenges of Edge Computing, Edge Computing Ecosystem."
+    },
+    {
+      "unit_number": 2,
+      "title": "Edge Computing Components",
+      "hours": null,
+      "topics": [
+        "Edge Computing Reference Architectures",
+        "Edge Nodes",
+        "Gateways",
+        "and Edge Servers",
+        "Hardware Platforms for Edge Computing",
+        "Virtualization and Containerization Technologies",
+        "Resource Management at the Edge"
+      ],
+      "raw_text": "Edge Computing Reference Architectures, Edge Nodes, Gateways, and Edge Servers, Hardware Platforms for Edge Computing, Virtualization and Containerization Technologies, Resource Management at the Edge."
+    },
+    {
+      "unit_number": 3,
+      "title": "Edge Networking and Communication",
+      "hours": null,
+      "topics": [
+        "Communication Models in Edge Computing",
+        "IoT Protocols for Edge Environments (MQTT, CoAP)",
+        "Wireless Communication Technologies",
+        "Edge-to-Cloud Integration",
+        "Software-Defined Networking (SDN) and Network Virtualization. 118",
+        "Pag"
+      ],
+      "raw_text": "Communication Models in Edge Computing, IoT Protocols for Edge Environments (MQTT, CoAP), Wireless Communication Technologies, Edge-to-Cloud Integration, Software-Defined Networking (SDN) and Network Virtualization. 118|Pag"
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Processing and Edge Intelligence",
+      "hours": null,
+      "topics": [
+        "Data Collection and Preprocessing at the Edge",
+        "Real-Time Data Analytics",
+        "Distributed Computing at the Edge",
+        "Machine Learning and Artificial Intelligence at the Edge",
+        "Edge AI Frameworks and Applications"
+      ],
+      "raw_text": "Data Collection and Preprocessing at the Edge, Real-Time Data Analytics, Distributed Computing at the Edge, Machine Learning and Artificial Intelligence at the Edge, Edge AI Frameworks and Applications."
+    },
+    {
+      "unit_number": 5,
+      "title": "Security and Privacy in Edge Computing",
+      "hours": null,
+      "topics": [
+        "Security Challenges in Edge Environments",
+        "Authentication and Access Control Mechanisms",
+        "Data Privacy and Protection",
+        "Secure Edge Device Management",
+        "Blockchain-Based Security Solutions"
+      ],
+      "raw_text": "Security Challenges in Edge Environments, Authentication and Access Control Mechanisms, Data Privacy and Protection, Secure Edge Device Management, Blockchain-Based Security Solutions."
+    },
+    {
+      "unit_number": 6,
+      "title": "Edge Computing Applications and Future Trends",
+      "hours": null,
+      "topics": [
+        "Smart Cities and Intelligent Transportation Systems",
+        "Industrial IoT and Smart Manufacturing",
+        "Healthcare and Wearable Computing",
+        "Autonomous Systems and Robotics",
+        "Emerging Trends: Edge AI",
+        "TinyML",
+        "Digital Twins",
+        "and 6G"
+      ],
+      "raw_text": "Smart Cities and Intelligent Transportation Systems, Industrial IoT and Smart Manufacturing, Healthcare and Wearable Computing, Autonomous Systems and Robotics, Emerging Trends: Edge AI, TinyML, Digital Twins, and 6G."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

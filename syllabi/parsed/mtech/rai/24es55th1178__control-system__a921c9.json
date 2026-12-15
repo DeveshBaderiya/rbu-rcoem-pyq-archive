@@ -1,0 +1,92 @@
+{
+  "course_slug": "control-system",
+  "course_code": "24ES55TH1178",
+  "course_name": "Control System",
+  "source_file": "M.-Tech.Ind-Automation-Robotics-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction and System Modeling",
+      "hours": null,
+      "topics": [
+        "Introduction to manipulator control problem",
+        "open and closed loop control",
+        "forward and inverse dynamics considerations",
+        "properties of the dynamic model",
+        "introduction to nonlinear systems and control schemes"
+      ],
+      "raw_text": "Introduction to manipulator control problem, open and closed loop control, forward and inverse dynamics considerations, properties of the dynamic model, introduction to nonlinear systems and control schemes."
+    },
+    {
+      "unit_number": 2,
+      "title": "Linear Control",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "control techniques",
+        "block diagram",
+        "transfer function",
+        "signal flow diagram",
+        "state space representation",
+        "performance and stability of feedback control",
+        "Proportional-Derivative-Integral (PID) control",
+        "selection of PID controller gains",
+        "state feedback control",
+        "joint controllers"
+      ],
+      "raw_text": "Introduction, control techniques, block diagram, transfer function, signal flow diagram, state space representation, performance and stability of feedback control, Proportional-Derivative-Integral (PID) control, selection of PID controller gains, state feedback control, joint controllers."
+    },
+    {
+      "unit_number": 3,
+      "title": "Nonlinear Control",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "multivariable robot control",
+        "linearized control",
+        "Proportional-Derivative (PD) control",
+        "computed torque control",
+        "robust control",
+        "adaptive control",
+        "cartesian control",
+        "hybrid control"
+      ],
+      "raw_text": "Introduction, multivariable robot control, linearized control, Proportional-Derivative (PD) control, computed torque control, robust control, adaptive control, cartesian control, hybrid control."
+    },
+    {
+      "unit_number": 4,
+      "title": "Joint Space and Task Space Control Schemes",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "manipulator interaction with environment",
+        "compliance control",
+        "impedance control",
+        "force control",
+        "position control",
+        "velocity control",
+        "trajectory control"
+      ],
+      "raw_text": "Introduction, manipulator interaction with environment, compliance control, impedance control, force control, position control, velocity control, trajectory control."
+    },
+    {
+      "unit_number": 5,
+      "title": "System Stability and Optimal Control",
+      "hours": null,
+      "topics": [
+        "Introduction to Lyapunov stability analysis",
+        "direct and indirect methods",
+        "time varying optimal control",
+        "applications and examples"
+      ],
+      "raw_text": "Introduction to Lyapunov stability analysis, direct and indirect methods, time varying optimal control, applications and examples."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

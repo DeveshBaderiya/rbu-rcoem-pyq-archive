@@ -1,0 +1,123 @@
+{
+  "course_slug": "mechatronics",
+  "course_code": "MET498-1",
+  "course_name": "Mechatronics",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Introduction to Mechatronics Systems",
+        "Definition of Mechatronics",
+        "Classification and Description of Mechatronic using Graphical and Block Diagram Method",
+        "Multi- disciplinary scenario",
+        "origins",
+        "Evolution of Mechatronics",
+        "Mechatronics key elements",
+        "Mechatronics design process",
+        "Need for mechatronics in industries",
+        "Objectives",
+        "advantages and disadvantages of mechatronics. 2"
+      ],
+      "raw_text": "Introduction to Mechatronics Systems, Definition of Mechatronics, Classification and Description of Mechatronic using Graphical and Block Diagram Method, Multi- disciplinary scenario, origins. Evolution of Mechatronics, Mechatronics key elements, Mechatronics design process, Need for mechatronics in industries, Objectives, advantages and disadvantages of mechatronics. 2."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sensors and Transducers",
+      "hours": null,
+      "topics": [
+        "Introduction to Sensors and Transducers: Performance Terminology Displacement",
+        "Position and Proximity-Velocity and Motion-Fluid",
+        "Classifications of different sensors used in mechatronics systems. 3"
+      ],
+      "raw_text": "Introduction to Sensors and Transducers: Performance Terminology Displacement, Position and Proximity-Velocity and Motion-Fluid, Classifications of different sensors used in mechatronics systems. 3."
+    },
+    {
+      "unit_number": 4,
+      "title": "Actuation Systems",
+      "hours": null,
+      "topics": [
+        "Pneumatic and Hydraulic system, mechanical and electrical actuation systems",
+        "Smart materials and Systems \u2013 Piezoelectric actuators\u2013 Shape memory alloy (SMA) actuators",
+        "Magneto rheological and Electro rheological Fluids and its applications",
+        "Dampers, Clutch, Valves etc. 4"
+      ],
+      "raw_text": "Pneumatic and Hydraulic system, mechanical and electrical actuation systems. Smart materials and Systems \u2013 Piezoelectric actuators\u2013 Shape memory alloy (SMA) actuators, Magneto rheological and Electro rheological Fluids and its applications; Dampers, Clutch, Valves etc. 4."
+    },
+    {
+      "unit_number": 5,
+      "title": "Elements of CNC Machines",
+      "hours": null,
+      "topics": [
+        "Introduction to Computer Numerical Control",
+        "Features of CNC Machines",
+        "Structure",
+        "Drive Mechanism",
+        "gearbox",
+        "Main drive",
+        "feed drive",
+        "Spindle Motors",
+        "Axes motors",
+        "Timing belts and pulleys",
+        "Spindle bearing \u2013 Arrangement and installation",
+        "Slide ways",
+        "Re - circulating ball screws \u2013 Backlash"
+      ],
+      "raw_text": "Introduction to Computer Numerical Control, Features of CNC Machines, Structure, Drive Mechanism, gearbox, Main drive, feed drive, Spindle Motors, Axes motors. Timing belts and pulleys, Spindle bearing \u2013 Arrangement and installation, Slide ways, Re - circulating ball screws \u2013 Backlash"
+    },
+    {
+      "unit_number": 6,
+      "title": "197",
+      "hours": null,
+      "topics": [
+        "Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur measurement and compensation",
+        "linear motion guide ways",
+        "Retrofitting of Conventional Machine Tools",
+        "Description of a simple CNC control system",
+        "Types of measuring systems in CNC machines. 5"
+      ],
+      "raw_text": "Shri Ramdeobaba College Of Engineering and Management, Nagpur measurement and compensation, linear motion guide ways, Retrofitting of Conventional Machine Tools, Description of a simple CNC control system. Types of measuring systems in CNC machines. 5."
+    },
+    {
+      "unit_number": 7,
+      "title": "Design of Mechatronics System",
+      "hours": null,
+      "topics": [
+        "Stages in designing Mechatronics Systems\u2013 Traditional and Mechatronic Design-Possible Design Solutions",
+        "Intelligent techniques in mechatronics \u2013 algorithms man machine interface- case studies 6"
+      ],
+      "raw_text": "Stages in designing Mechatronics Systems\u2013 Traditional and Mechatronic Design-Possible Design Solutions, Intelligent techniques in mechatronics \u2013 algorithms man machine interface- case studies 6."
+    },
+    {
+      "unit_number": 8,
+      "title": "Applied Mechatronics",
+      "hours": null,
+      "topics": [
+        "Principle of working of automatic camera",
+        "engine management system",
+        "and automatic washing machine",
+        "Pick and Place robot",
+        "Mechatronics design in Automated car parking system",
+        "Automated Washing Machine System",
+        "Automated Traffic signal Method",
+        "Case studies in: Mechatronics in Home appliances",
+        "Medical Devices",
+        "Defense",
+        "Automobiles and office automation",
+        "Industrial Automation",
+        "Future of Mechatronics"
+      ],
+      "raw_text": "Principle of working of automatic camera, engine management system, and automatic washing machine. Pick and Place robot, Mechatronics design in Automated car parking system, Automated Washing Machine System, Automated Traffic signal Method,. Case studies in: Mechatronics in Home appliances, Medical Devices, Defense, Automobiles and office automation, Industrial Automation, Future of Mechatronics."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

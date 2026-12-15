@@ -1,0 +1,89 @@
+{
+  "course_slug": "image-analysis-and-computer-vision",
+  "course_code": "CDT7003-1",
+  "course_name": "Image Analysis and Computer Vision",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamental Steps in Image Processing, Image representation, Components of digital image",
+      "hours": null,
+      "topics": [
+        "processing systems",
+        "Sampling and Quantization",
+        "Relationship between pixels \u2013 neighborhoods",
+        "adjacency connectivity",
+        "regions",
+        "boundaries",
+        "and distance measures"
+      ],
+      "raw_text": "processing systems, Sampling and Quantization, Relationship between pixels \u2013 neighborhoods, adjacency connectivity, regions, boundaries, and distance measures."
+    },
+    {
+      "unit_number": 2,
+      "title": "Image Enhancement in the Spatial Domain: Introduction to Spatial and Frequency methods, Basic Gray",
+      "hours": null,
+      "topics": [
+        "Level Transformations",
+        "Histogram Equalization",
+        "Histogram Processing",
+        "Local Enhancement",
+        "Image Subtraction",
+        "Image Averaging",
+        "Basics of Spatial Filtering",
+        "Smoothing Spatial Filters",
+        "Sharpening Spatial Filters"
+      ],
+      "raw_text": "Level Transformations, Histogram Equalization, Histogram Processing, Local Enhancement, Image Subtraction, Image Averaging, Basics of Spatial Filtering, Smoothing Spatial Filters, Sharpening Spatial Filters."
+    },
+    {
+      "unit_number": 3,
+      "title": "Color models: RGB, HSV, Grayscale, Image Segmentation: segmentation fundamentals, edge",
+      "hours": null,
+      "topics": [
+        "detection (Sobel, Canny)",
+        "thresholding techniques (global, adaptive)",
+        "region-based segmentation"
+      ],
+      "raw_text": "detection (Sobel, Canny), thresholding techniques (global, adaptive), region-based segmentation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Image Compression and Coding: Introduction to image compression, coding redundancy and interpixel",
+      "hours": null,
+      "topics": [
+        "redundancy",
+        "fidelity criteria",
+        "image compression models",
+        "error-free compression techniques",
+        "variable length coding",
+        "bit-plane coding",
+        "lossless predictive coding",
+        "lossy compression methods",
+        "and image compression standards such as JPEG and MPEG"
+      ],
+      "raw_text": "redundancy, fidelity criteria, image compression models, error-free compression techniques, variable length coding, bit-plane coding, lossless predictive coding, lossy compression methods, and image compression standards such as JPEG and MPEG."
+    },
+    {
+      "unit_number": 5,
+      "title": "Motion Analysis and Dynamic Scene Understanding: Introduction to motion analysis, Optical Flow",
+      "hours": null,
+      "topics": [
+        "Lucas\u2013Kanade and Horn\u2013Schunck approaches",
+        "feature point tracking",
+        "motion parameter estimation",
+        "motion-based object detection",
+        "background subtraction",
+        "texture Segmentation"
+      ],
+      "raw_text": "Lucas\u2013Kanade and Horn\u2013Schunck approaches, feature point tracking, motion parameter estimation, motion-based object detection, background subtraction, texture Segmentation."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

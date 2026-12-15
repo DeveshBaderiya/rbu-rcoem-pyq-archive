@@ -1,0 +1,91 @@
+{
+  "course_slug": "biomechanics",
+  "course_code": "BMT5001",
+  "course_name": "Biomechanics",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Biomechanics: Introduction, Newton\u2019s law- mechanical behaviour of bodies; Stress, Strain",
+      "hours": null,
+      "topics": [
+        "Elasticity",
+        "Hooke\u2019s Law",
+        "Introduction to biomechanics",
+        "work",
+        "power and energy relationship \u2013 Angular kinematics of human movement-measuring angles",
+        "resistance to angular acceleration",
+        "angular momentum",
+        "center of gravity",
+        "stability and balance"
+      ],
+      "raw_text": "Elasticity; Hooke\u2019s Law; Introduction to biomechanics, work, power and energy relationship \u2013 Angular kinematics of human movement-measuring angles, resistance to angular acceleration, angular momentum, center of gravity, stability and balance."
+    },
+    {
+      "unit_number": 2,
+      "title": "Biosolid Mechanics: Bone structure & composition, mechanical and viscoelastic properties of bone\u2013 Bone",
+      "hours": null,
+      "topics": [
+        "growth and development \u2013 Bone response to stress \u2013 Osteoporosis \u2013 causes",
+        "diagnosis",
+        "treatment \u2013 Elasticity and strength of bone.Mechanical Properties of Bones and Implants",
+        "Design Consideration of Stress Shielding, Kinetics and Kinematics of Joints",
+        "Lubrication of Joints"
+      ],
+      "raw_text": "growth and development \u2013 Bone response to stress \u2013 Osteoporosis \u2013 causes, diagnosis, treatment \u2013 Elasticity and strength of bone.Mechanical Properties of Bones and Implants; Design Consideration of Stress Shielding, Kinetics and Kinematics of Joints; Lubrication of Joints."
+    },
+    {
+      "unit_number": 3,
+      "title": "Soft Tissue Mechanics: Non-Linear Stress-Strain Relationship; viscoelastic properties of cartilage",
+      "hours": null,
+      "topics": [
+        "Anisotropy and composite models Structure Function and Mechanical Properties of cartilage",
+        "Ligaments and Tendons",
+        "muscles and skin",
+        "Factors affecting muscular force generation \u2013 Muscular strength",
+        "power and endurance \u2013 Muscle injuries"
+      ],
+      "raw_text": "Anisotropy and composite models Structure Function and Mechanical Properties of cartilage, Ligaments and Tendons, muscles and skin. Factors affecting muscular force generation \u2013 Muscular strength, power and endurance \u2013 Muscle injuries."
+    },
+    {
+      "unit_number": 4,
+      "title": "Biofluid Mechanics: Nature of fluids, Newtonian Fluid; Non- Newtonian Fluid; Viscoelastic Fluids; non",
+      "hours": null,
+      "topics": [
+        "viscous fluid, Rheological properties of blood, Velocity and Pressure of Blood Flow",
+        "Propulsion in fluid medium, Resistance Against Flow",
+        "Fundamental properties of arterioles, capillary vessels and veins"
+      ],
+      "raw_text": "viscous fluid, Rheological properties of blood, Velocity and Pressure of Blood Flow; Propulsion in fluid medium, Resistance Against Flow. Fundamental properties of arterioles, capillary vessels and veins."
+    },
+    {
+      "unit_number": 5,
+      "title": "Cardiovascular Mechanics: Mechanical Properties of Blood Vessels: Arteries, Arterioles, Capillaries and",
+      "hours": null,
+      "topics": [
+        "Veins",
+        "Function of Cardiac Chambers & Valves",
+        "Mechanics of Angiography and Angioplasty",
+        "Stent Deployment & Prosthetic Replacement of Cardiac Valves"
+      ],
+      "raw_text": "Veins; Function of Cardiac Chambers & Valves; Mechanics of Angiography and Angioplasty; Stent Deployment & Prosthetic Replacement of Cardiac Valves."
+    },
+    {
+      "unit_number": 6,
+      "title": "Case Studies in Biomechanics: Computational Biomechanics, Tissue material models, Case studies in",
+      "hours": null,
+      "topics": [
+        "Biomechanical clinical research",
+        "Some Applications of Biomechanics in Qualitative Analysis"
+      ],
+      "raw_text": "Biomechanical clinical research, Some Applications of Biomechanics in Qualitative Analysis."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

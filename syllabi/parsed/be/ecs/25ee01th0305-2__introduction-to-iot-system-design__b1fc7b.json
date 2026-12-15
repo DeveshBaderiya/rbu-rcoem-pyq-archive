@@ -1,0 +1,106 @@
+{
+  "course_slug": "introduction-to-iot-system-design",
+  "course_code": "25EE01TH0305-2",
+  "course_name": "Introduction to IoT System Design",
+  "source_file": "RBU_ECS_2025_26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to IoT: - Introduction to Internet of Things (IoT), Functional Characteristics",
+      "hours": null,
+      "topics": [
+        "Architecture: 3 layer/5 layer models",
+        "Recent Trends in the Adoption of IoT",
+        "Role of cloud in IoT",
+        "Main design principles and needed capabilities",
+        "M2M and IoT Technology",
+        "Societal Benefits of IoT"
+      ],
+      "raw_text": "Architecture: 3 layer/5 layer models, Recent Trends in the Adoption of IoT, Role of cloud in IoT, Main design principles and needed capabilities, M2M and IoT Technology, Societal Benefits of IoT."
+    },
+    {
+      "unit_number": 2,
+      "title": "IoT PROTOCOLS- IoT Access Technologies: Physical and MAC layers, topology and",
+      "hours": null,
+      "topics": [
+        "Security of IEEE 802.15.4 and Lora WAN",
+        "Connectivity and Communication Protocols: WiFi",
+        "Bluetooth",
+        "Zigbee",
+        "6LoWPAN",
+        "Application Layer Protocols: CoAP",
+        "MQTT",
+        "HTTP/HTTPS"
+      ],
+      "raw_text": "Security of IEEE 802.15.4 and Lora WAN, Connectivity and Communication Protocols: WiFi, Bluetooth, Zigbee, 6LoWPAN, Application Layer Protocols: CoAP, MQTT, HTTP/HTTPS."
+    },
+    {
+      "unit_number": 3,
+      "title": "Development boards for IoT and Platforms",
+      "hours": null,
+      "topics": [
+        "Introduction to Arduino",
+        "Raspberry Pi",
+        "ESP8266",
+        "Their versions",
+        "models",
+        "physical design",
+        "specifications",
+        "GPIO pin structure",
+        "OS requirement",
+        "capabilities",
+        "reading datasheet",
+        "C/C++ for Arduino/ESP32",
+        "Python for RPi"
+      ],
+      "raw_text": "Introduction to Arduino, Raspberry Pi, ESP8266, - Their versions, models, physical design, specifications, GPIO pin structure, OS requirement, capabilities, reading datasheet, C/C++ for Arduino/ESP32, Python for RPi."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sensing and Actuation: -Role of Sensors and Actuators in IoT",
+      "hours": null,
+      "topics": [
+        "Sensors- Definition",
+        "characteristics",
+        "types and their working- Soil moisture sensor",
+        "DHT11",
+        "Ultrasonic sensor",
+        "IR sensor",
+        "PIR sensor",
+        "sound sensor",
+        "touch sensor",
+        "LDR",
+        "Gas sensor",
+        "etc",
+        "Actuator- Definition",
+        "types and their working- LED",
+        "Relay",
+        "DC motor",
+        "stepper motor",
+        "servo motor",
+        "SSD etc"
+      ],
+      "raw_text": "Sensors- Definition, characteristics, types and their working- Soil moisture sensor, DHT11, Ultrasonic sensor, IR sensor, PIR sensor, sound sensor, touch sensor, LDR, Gas sensor, etc. Actuator- Definition, characteristics, types and their working- LED, Relay, DC motor, stepper motor, servo motor, SSD etc."
+    },
+    {
+      "unit_number": 5,
+      "title": "Case Studies/Industrial Applications: IoT applications in home, infrastructures, buildings",
+      "hours": null,
+      "topics": [
+        "security",
+        "Industries",
+        "Home appliances",
+        "other IoT electronic equipment\u2019s",
+        "Industry 4.0 concepts"
+      ],
+      "raw_text": "security, Industries, Home appliances, other IoT electronic equipment\u2019s, Industry 4.0 concepts."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -1,0 +1,103 @@
+{
+  "course_slug": "fluid-mechanics-and-hydraulic-machines-lab",
+  "course_code": "24ES04PR0403",
+  "course_name": "Fluid Mechanics and Hydraulic machines Lab",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Die and Mold Design",
+      "hours": null,
+      "topics": [
+        "Tooling for conventional and non-conventional machining processes",
+        "mould and die design",
+        "press tools \u2013 configuration",
+        "working of die and punch",
+        "principles of forging die design. jigs and fixtures",
+        "principles",
+        "design and applications"
+      ],
+      "raw_text": "9 Hrs. Tooling for conventional and non-conventional machining processes, mould and die design, press tools \u2013 configuration, working of die and punch; principles of forging die design. jigs and fixtures, principles, design and applications."
+    },
+    {
+      "unit_number": 2,
+      "title": "Limits, fits and tolerances",
+      "hours": null,
+      "topics": [
+        "Limits",
+        "fits and tolerances",
+        "tolerances limits",
+        "types of fits",
+        "types of allowances",
+        "shaft basis system and hole basis system",
+        "tolerance analysis in assembly",
+        "taylor\u2019s principle",
+        "design of limit gauges"
+      ],
+      "raw_text": "9 Hrs. Limits, fits and tolerances, tolerances limits, types of fits, types of allowances, shaft basis system and hole basis system, tolerance analysis in assembly, taylor\u2019s principle, design of limit gauges."
+    },
+    {
+      "unit_number": 3,
+      "title": "Process Planning",
+      "hours": null,
+      "topics": [
+        "Interpretation and significance of process planning",
+        "steps in process planning",
+        "preparation of tolerance chart",
+        "classification of operations",
+        "sequencing of operations",
+        "selective assembly",
+        "interchangeability"
+      ],
+      "raw_text": "9 Hrs. Interpretation and significance of process planning, steps in process planning, preparation of tolerance chart, classification of operations, sequencing of operations, selective assembly, interchangeability."
+    },
+    {
+      "unit_number": 4,
+      "title": "Metrology",
+      "hours": null,
+      "topics": [
+        "Metrology: definition",
+        "standard of measurements",
+        "methods of measurement",
+        "instruments for linear and angular measurements",
+        "measurement of straightness and flatness",
+        "measurements of thread",
+        "characteristics of surface finish",
+        "precautions while using an instruments for getting higher precision and accuracy"
+      ],
+      "raw_text": "8 Hrs. Metrology: definition, standard of measurements, methods of measurement, instruments for linear and angular measurements, measurement of straightness and flatness, measurements of thread, characteristics of surface finish, precautions while using an instruments for getting higher precision and accuracy."
+    },
+    {
+      "unit_number": 5,
+      "title": "Quality and quality control",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2024-25 72 of 151 Quality and quality control: definition",
+        "function",
+        "objective and characteristics. quality of design and conformance",
+        "statistical quality control (SQC)",
+        "process capability and control limits",
+        "causes of variation",
+        "control charts for variables and attributes",
+        "UNIT \u2013 VI: Acceptance sampling for inspections 8 Hrs",
+        "Acceptance sampling for inspections",
+        "comparison with 100% inspection",
+        "different types of sampling plans",
+        "OC curve- importance and significance",
+        "producers risk",
+        "consumer\u2019s risk",
+        "production planning and control",
+        "types and characteristics of production systems",
+        "Total quality management"
+      ],
+      "raw_text": "8 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 72 of 151 Quality and quality control: definition, function, objective and characteristics. quality of design and conformance, statistical quality control (SQC), process capability and control limits, causes of variation, control charts for variables and attributes. UNIT \u2013 VI: Acceptance sampling for inspections 8 Hrs. Acceptance sampling for inspections, comparison with 100% inspection, different types of sampling plans, OC curve- importance and significance, producers risk, consumer\u2019s risk, production planning and control, types and characteristics of production systems, Total quality management."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

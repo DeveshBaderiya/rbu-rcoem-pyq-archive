@@ -1,0 +1,94 @@
+{
+  "course_slug": "development-of-progressive-web-applications",
+  "course_code": "ITTH4100-1",
+  "course_name": "Development of Progressive Web Applications",
+  "source_file": "RCOEM-IT-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to PWAs: Understanding PWAs",
+      "hours": null,
+      "topics": [
+        "Overview",
+        "significance",
+        "and difference from traditional web and mobile applications",
+        "Core Technologies: Overview of HTML5",
+        "CSS3",
+        "and JavaScript ES6",
+        "Building Blocks of PWAs: Introduction to Service Workers",
+        "Fetch API",
+        "Cache API",
+        "Promises",
+        "and Web App Manifest"
+      ],
+      "raw_text": "Overview, significance, and difference from traditional web and mobile applications, Core Technologies: Overview of HTML5, CSS3, and JavaScript ES6, Building Blocks of PWAs: Introduction to Service Workers, Fetch API, Cache API, Promises, and Web App Manifest."
+    },
+    {
+      "unit_number": 2,
+      "title": "Building Responsive UI and Enhancing Offline Capabilities",
+      "hours": null,
+      "topics": [
+        "Designing Responsive Layouts: Introduction to responsive design principles",
+        "media queries",
+        "and accessibility considerations",
+        "Offline First Approach: Understanding the offline-first concept",
+        "working with Service Workers for offline functionality",
+        "Advanced Service Worker Management: Lifecycle, fetch and cache management"
+      ],
+      "raw_text": "Designing Responsive Layouts: Introduction to responsive design principles, media queries, and accessibility considerations. Offline First Approach: Understanding the offline-first concept, working with Service Workers for offline functionality. Advanced Service Worker Management: Lifecycle, fetch and cache management."
+    },
+    {
+      "unit_number": 3,
+      "title": "Native-Like Functionality",
+      "hours": null,
+      "topics": [
+        "Introduction to Web APIs: Overview of Notification API",
+        "Background Sync API",
+        "and Web Payment API",
+        "Working with IndexedDB: Introduction to IndexedDB for client-side data storage",
+        "operations on IndexedDB",
+        "Implementing Push Notifications: Working with the Notification and Push APIs"
+      ],
+      "raw_text": "Introduction to Web APIs: Overview of Notification API, Background Sync API, and Web Payment API. Working with IndexedDB: Introduction to IndexedDB for client-side data storage, operations on IndexedDB. Implementing Push Notifications: Working with the Notification and Push APIs."
+    },
+    {
+      "unit_number": 4,
+      "title": "PWA Optimization Techniques",
+      "hours": null,
+      "topics": [
+        "PWA Performance Optimization: Understanding the PRPL Pattern",
+        "code splitting and tree shaking techniques",
+        "Application Shell Architecture: Introduction and implementation of the App Shell Model",
+        "SEO & PWA: Best practices for making PWAs SEO friendly"
+      ],
+      "raw_text": "PWA Performance Optimization: Understanding the PRPL Pattern, code splitting and tree shaking techniques. Application Shell Architecture: Introduction and implementation of the App Shell Model. SEO & PWA: Best practices for making PWAs SEO friendly."
+    },
+    {
+      "unit_number": 5,
+      "title": "Testing and Deployment",
+      "hours": null,
+      "topics": [
+        "Testing PWAs: Using tools like Lighthouse",
+        "Chrome DevTools for testing performance and PWA features",
+        "PWA Deployment: Overview of various deployment options and considerations for deploying PWAs",
+        "Future of PWAs: Upcoming features, trends and benefits of PWAs in the near future",
+        "Refence Books: 1.Rojas, C. (2019)",
+        "Building Progressive Web Applications with Vue. js: Reliable",
+        "Fast",
+        "and Engaging Apps with Vue. js",
+        "Apress. 2.Ater, T. (2017)",
+        "Building progressive web apps: bringing the power of native to the browser. \" O'Reilly Media",
+        "Inc.\"",
+        "PROGRAM Syllabus for MINOR COURSE"
+      ],
+      "raw_text": "Testing PWAs: Using tools like Lighthouse, Chrome DevTools for testing performance and PWA features. PWA Deployment: Overview of various deployment options and considerations for deploying PWAs. Future of PWAs: Upcoming features, trends and benefits of PWAs in the near future. Refence Books: 1.Rojas, C. (2019). Building Progressive Web Applications with Vue. js: Reliable, Fast, and Engaging Apps with Vue. js. Apress. 2.Ater, T. (2017). Building progressive web apps: bringing the power of native to the browser. \" O'Reilly Media, Inc.\". PROGRAM SCHEME & SYLLABUS B. TECH. (INFORMATION TECHNOLOGY) 2023-27 (NEP) Syllabus for B. Tech. IV Semester Department of Information Technology MINOR COURSE"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260803,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-it"
+}

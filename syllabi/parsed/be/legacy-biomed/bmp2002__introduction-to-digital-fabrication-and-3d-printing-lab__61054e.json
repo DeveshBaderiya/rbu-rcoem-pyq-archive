@@ -1,0 +1,35 @@
+{
+  "course_slug": "introduction-to-digital-fabrication-and-3d-printing-lab",
+  "course_code": "BMP2002",
+  "course_name": "Introduction to Digital Fabrication & 3D Printing Lab",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to data visualization: Different data visualization tools, Microsoft Excel functions, Add Ins. for",
+      "hours": null,
+      "topics": [
+        "data tools, Data Analysis Tab in Excel",
+        "Pivot Tables, Recording Macros",
+        "GUI of Microsoft Excel for better visualizations"
+      ],
+      "raw_text": "data tools, Data Analysis Tab in Excel. Pivot Tables, Recording Macros. GUI of Microsoft Excel for better visualizations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Tableau: GUI of Tableau, Features of Tableau, building blocks of Tableau, connecting to",
+      "hours": null,
+      "topics": [
+        "data sources, getting data from excel files, using Tableau desktop"
+      ],
+      "raw_text": "data sources, getting data from excel files, using Tableau desktop."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

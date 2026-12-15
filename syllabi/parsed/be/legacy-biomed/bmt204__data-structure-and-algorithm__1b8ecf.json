@@ -1,0 +1,88 @@
+{
+  "course_slug": "data-structure-and-algorithm",
+  "course_code": "BMT204",
+  "course_name": "Data Structure and algorithm",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Module \u2013 1",
+      "hours": null,
+      "topics": [
+        "Introduction to programming",
+        "algorithms and data structures",
+        "Introduction to Python variables",
+        "operators",
+        "control flow statements",
+        "loops statements"
+      ],
+      "raw_text": "Introduction to programming, algorithms and data structures, Introduction to Python variables, operators, control flow statements, loops statements."
+    },
+    {
+      "unit_number": 2,
+      "title": "Module \u2013 2",
+      "hours": null,
+      "topics": [
+        "Python strings, lists, tuples, array, dictionary",
+        "Python functions: optional arguments",
+        "default values",
+        "passing functions as arguments",
+        "Nested functions",
+        "higher order functions on lists: map",
+        "list comprehension"
+      ],
+      "raw_text": "Python strings, lists, tuples, array, dictionary. Python functions: optional arguments, default values, passing functions as arguments, Nested functions, higher order functions on lists: map, list comprehension."
+    },
+    {
+      "unit_number": 3,
+      "title": "Module \u2013 3",
+      "hours": null,
+      "topics": [
+        "Exception handling, Basic input/output, Handling files, String processing"
+      ],
+      "raw_text": "Exception handling, Basic input/output, Handling files, String processing."
+    },
+    {
+      "unit_number": 4,
+      "title": "Module \u2013 4",
+      "hours": null,
+      "topics": [
+        "Introduction to Python object oriented Programming",
+        "Abstract data-types",
+        "Classes and objects in Python"
+      ],
+      "raw_text": "Introduction to Python object oriented Programming, Abstract data-types, Classes and objects in Python."
+    },
+    {
+      "unit_number": 5,
+      "title": "Module \u2013 5",
+      "hours": null,
+      "topics": [
+        "Introduction to Data structures and algorithm: stack, queue, Heaps",
+        "Sorting",
+        "Hashing & Searching",
+        "Linked lists",
+        "Trees and tree algorithm",
+        "graphs and graph algorithm"
+      ],
+      "raw_text": "Introduction to Data structures and algorithm: stack, queue, Heaps. Sorting, Hashing & Searching, Linked lists, Trees and tree algorithm, graphs and graph algorithm."
+    },
+    {
+      "unit_number": 6,
+      "title": "Module \u2013 6",
+      "hours": null,
+      "topics": [
+        "Introduction to Open CV python, reading, writing and storing images",
+        "Various operations on images with Open CV python"
+      ],
+      "raw_text": "Introduction to Open CV python, reading, writing and storing images. Various operations on images with Open CV python."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

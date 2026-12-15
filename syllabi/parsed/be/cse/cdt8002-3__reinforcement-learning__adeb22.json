@@ -1,0 +1,116 @@
+{
+  "course_slug": "reinforcement-learning",
+  "course_code": "CDT8002-3",
+  "course_name": "Reinforcement Learning",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24__22-Aug-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Reinforcement Learning and Bandits",
+      "hours": null,
+      "topics": [
+        "Introduction to Reinforcement Learning",
+        "Agent\u2013Environment interaction",
+        "Elements of RL (state, action, reward, policy, value function)",
+        "Exploration vs Exploitation dilemma",
+        "Multi-armed bandit problem",
+        "Regret minimization",
+        "Action-value methods",
+        "Incremental implementation",
+        "Upper Confidence Bound (UCB) algorithm",
+        "Optimism in the face of uncertainty",
+        "Probably Approximately Correct (PAC) learning framework",
+        "Sample complexity",
+        "Applications of bandit algorithms"
+      ],
+      "raw_text": "Introduction to Reinforcement Learning, Agent\u2013Environment interaction, Elements of RL (state, action, reward, policy, value function), Exploration vs Exploitation dilemma, Multi-armed bandit problem, Regret minimization, Action-value methods, Incremental implementation, Upper Confidence Bound (UCB) algorithm, Optimism in the face of uncertainty, Probably Approximately Correct (PAC) learning framework, Sample complexity, Applications of bandit algorithms"
+    },
+    {
+      "unit_number": 2,
+      "title": "Advanced Bandit Algorithms and Policy Learning",
+      "hours": null,
+      "topics": [
+        "Median Elimination algorithm",
+        "PAC guarantees in bandits",
+        "Exploration strategies comparison",
+        "Introduction to policy-based methods",
+        "Policy Gradient",
+        "Stochastic policies",
+        "Gradient ascent in policy space",
+        "REINFORCE algorithm",
+        "Variance reduction techniques",
+        "Comparison between value-based and policy-based methods",
+        "Limitations of bandit approaches"
+      ],
+      "raw_text": "Median Elimination algorithm, PAC guarantees in bandits, Exploration strategies comparison, Introduction to policy-based methods, Policy Gradient, Stochastic policies, Gradient ascent in policy space, REINFORCE algorithm, Variance reduction techniques, Comparison between value-based and policy-based methods, Limitations of bandit approaches"
+    },
+    {
+      "unit_number": 3,
+      "title": "Markov Decision Processes (MDPs)",
+      "hours": null,
+      "topics": [
+        "Introduction to sequential decision making",
+        "Markov Decision Process",
+        "Markov property",
+        "State transition probabilities",
+        "Reward functions",
+        "Episodic vs continuing tasks",
+        "Discount factor",
+        "Policy evaluation",
+        "Policy improvement",
+        "Optimal policies",
+        "Value functions (state-value and action-value functions)",
+        "Bellman expectation equations"
+      ],
+      "raw_text": "Introduction to sequential decision making, Markov Decision Process, Markov property, State transition probabilities, Reward functions, Episodic vs continuing tasks, Discount factor, Policy evaluation, Policy improvement, Optimal policies, Value functions (state-value and action-value functions), Bellman expectation equations"
+    },
+    {
+      "unit_number": 4,
+      "title": "Bellman Optimality and Dynamic Programming",
+      "hours": null,
+      "topics": [
+        "Bellman optimality equations",
+        "Optimal value functions",
+        "Policy iteration",
+        "Value iteration",
+        "Convergence properties",
+        "Dynamic Programming methods",
+        "Model-based RL concepts",
+        "Limitations of DP",
+        "Introduction to Temporal Difference (TD) learning",
+        "TD(0)",
+        "Monte Carlo vs TD methods",
+        "Bias-variance tradeoff in RL",
+        "On- policy vs off-policy learning (SARSA, Q-learning)"
+      ],
+      "raw_text": "Bellman optimality equations, Optimal value functions, Policy iteration, Value iteration, Convergence properties, Dynamic Programming methods, Model-based RL concepts, Limitations of DP, Introduction to Temporal Difference (TD) learning, TD(0), Monte Carlo vs TD methods, Bias-variance tradeoff in RL, On- policy vs off-policy learning (SARSA, Q-learning)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Temporal Difference Learning and Eligibility Traces",
+      "hours": null,
+      "topics": [
+        "Temporal Difference learning extensions",
+        "n-step TD methods",
+        "Forward and backward view of TD learning",
+        "Eligibility traces concept",
+        "TD(\u03bb) algorithm",
+        "SARSA(\u03bb)",
+        "Watkins Q(\u03bb)",
+        "Trade-off between bias and variance using \u03bb",
+        "Function approximation basics",
+        "Introduction to deep reinforcement learning",
+        "Stability and convergence issues",
+        "Practical challenges in RL implementation"
+      ],
+      "raw_text": "Temporal Difference learning extensions, n-step TD methods, Forward and backward view of TD learning, Eligibility traces concept, TD(\u03bb) algorithm, SARSA(\u03bb), Watkins Q(\u03bb), Trade-off between bias and variance using \u03bb, Function approximation basics, Introduction to deep reinforcement learning, Stability and convergence issues, Practical challenges in RL implementation"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260822,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,38 @@
+{
+  "course_slug": "day-to-day-electrical-systems",
+  "course_code": "24EE07PR0105",
+  "course_name": "Day-to-Day Electrical Systems",
+  "source_file": "RBU-CSE-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Identification of parameters of home appliances using the Power guard ",
+      "hours": null,
+      "topics": [
+        "Identification of parameters of home appliances using the Power guard meter",
+        "Calculation and verification of the residential energy bill",
+        "Energy efficiencies of home appliances- Introduction to Star ratings: Case Study",
+        "Implementation of simple wiring used in residential installations",
+        "Identification of components of Solar Photovoltaic systems for residential consumers",
+        "Understanding the necessity and application of Earth Leakage Circuit Breaker (ELCB) and Miniature Circuit Breaker (MCB) and Fuse"
+      ],
+      "raw_text": "\u2022 Identification of parameters of home appliances using the Power guard meter. \u2022 Calculation and verification of the residential energy bill. \u2022 Energy efficiencies of home appliances- Introduction to Star ratings: Case Study. \u2022 Implementation of simple wiring used in residential installations. \u2022 Identification of components of Solar Photovoltaic systems for residential consumers. \u2022 Understanding the necessity and application of Earth Leakage Circuit Breaker (ELCB) and Miniature Circuit Breaker (MCB) and Fuse."
+    },
+    {
+      "unit_number": 2,
+      "title": "\u2022 Comparative study of Electric Two-Wheelers (Market Survey)",
+      "hours": null,
+      "topics": [
+        "Hands-on training in Digital meters"
+      ],
+      "raw_text": "\u2022 Hands-on training in Digital meters."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250617,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

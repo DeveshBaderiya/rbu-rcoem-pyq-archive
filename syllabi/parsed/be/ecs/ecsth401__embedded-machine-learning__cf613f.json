@@ -1,0 +1,79 @@
+{
+  "course_slug": "embedded-machine-learning",
+  "course_code": "ECSTH401",
+  "course_name": "Embedded Machine Learning",
+  "source_file": "ECS_2022_23__09-Jan-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Machine Learning, background, overview and its limitations, Machine Learning on",
+      "hours": null,
+      "topics": [
+        "embedded systems and computer interfaces"
+      ],
+      "raw_text": "embedded systems and computer interfaces."
+    },
+    {
+      "unit_number": 2,
+      "title": "Background and overview on Deep Neural Networks, Training versus Inference, Applications of",
+      "hours": null,
+      "topics": [
+        "DNNs",
+        "Key Metrics: Accuracy",
+        "Throughput and Latency",
+        "Energy Efficiency and Power Consumption",
+        "Hardware Cost",
+        "Flexibility",
+        "Scalability",
+        "Interplay Between Different Metrics"
+      ],
+      "raw_text": "DNNs, Key Metrics: Accuracy, Throughput and Latency, Energy Efficiency and Power Consumption, Hardware Cost, Flexibility, Scalability, Interplay Between Different Metrics."
+    },
+    {
+      "unit_number": 2,
+      "title": "(continued)",
+      "hours": null,
+      "topics": [
+        "Introduction to processors included in detail",
+        "Processors \u2013 Graphics Processing Unit (GPU)",
+        "Central Processing Unit (CPU)",
+        "Neural Processing Unit (NPU)",
+        "Embedded AI devices",
+        "Embedded versus Cloud"
+      ],
+      "raw_text": "Introduction to processors included in detail. Processors \u2013 Graphics Processing Unit (GPU), Central Processing Unit (CPU), Neural Processing Unit (NPU), Embedded AI devices, Embedded versus Cloud."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to Software Framework: PyTorch, TinyML",
+      "hours": null,
+      "topics": [
+        "Introduction to Software Framework: PyTorch, TinyML"
+      ],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Operation mapping on specialized hardware, Audio classification on embedded systems, Precision",
+      "hours": null,
+      "topics": [
+        "reduction, Quantization, Sparsity"
+      ],
+      "raw_text": "reduction, Quantization, Sparsity."
+    },
+    {
+      "unit_number": 5,
+      "title": "Case Study: Real world machine learning application and implementation",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

@@ -1,0 +1,116 @@
+{
+  "course_slug": "cloud-and-edge-computing-for-ai",
+  "course_code": "24CS03TH0502",
+  "course_name": "Cloud & Edge Computing for AI",
+  "source_file": "RBU-CSE-AIML-2024-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of Cloud and Edge Computing: Evolution of computing: centralized",
+      "hours": null,
+      "topics": [
+        "distributed",
+        "cloud",
+        "edge",
+        "Distributed systems",
+        "cluster computing",
+        "grid computing",
+        "Cloud computing fundamentals: characteristics",
+        "service models (IaaS, PaaS, SaaS)",
+        "deployment models",
+        "Introduction to edge computing",
+        "fog computing",
+        "and cloud-edge continuum",
+        "Need for edge AI: latency",
+        "bandwidth",
+        "privacy",
+        "real-time processing",
+        "Overview of AI workloads"
+      ],
+      "raw_text": "distributed, cloud, edge, Distributed systems, cluster computing, grid computing, Cloud computing fundamentals: characteristics, service models (IaaS, PaaS, SaaS), deployment models, Introduction to edge computing, fog computing, and cloud-edge continuum, Need for edge AI: latency, bandwidth, privacy, real-time processing, Overview of AI workloads"
+    },
+    {
+      "unit_number": 2,
+      "title": "Virtualization, Containers and Cloud Infrastructure: Virtualization concepts",
+      "hours": null,
+      "topics": [
+        "hypervisors",
+        "VMs",
+        "containerization (Docker basics)",
+        "Resource provisioning and scheduling in cloud",
+        "VM migration",
+        "load balancing",
+        "auto-scaling",
+        "Cloud platforms overview: AWS",
+        "Azure",
+        "Google Cloud",
+        "Storage systems: distributed storage",
+        "object storage",
+        "Introduction to serverless computing (FaaS)"
+      ],
+      "raw_text": "hypervisors, VMs, containerization (Docker basics), Resource provisioning and scheduling in cloud, VM migration, load balancing, auto-scaling, Cloud platforms overview: AWS, Azure, Google Cloud, Storage systems: distributed storage, object storage, Introduction to serverless computing (FaaS)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Cloud Computing for AI and Data Processing: AI/ML lifecycle on cloud platforms",
+      "hours": null,
+      "topics": [
+        "Data pipelines and big data processing (MapReduce concept, Spark overview)",
+        "Parallel and distributed computing for AI",
+        "GPU/TPU acceleration in cloud",
+        "Cloud-based AI services (ML APIs, AutoML concepts)",
+        "Case studies: AI applications on cloud"
+      ],
+      "raw_text": "Data pipelines and big data processing (MapReduce concept, Spark overview), Parallel and distributed computing for AI, GPU/TPU acceleration in cloud, Cloud-based AI services (ML APIs, AutoML concepts), Case studies: AI applications on cloud"
+    },
+    {
+      "unit_number": 4,
+      "title": "Edge Computing and Edge AI: Edge computing architecture and components, Edge",
+      "hours": null,
+      "topics": [
+        "devices: IoT sensors",
+        "microcontrollers",
+        "embedded systems",
+        "Edge AI frameworks: TensorFlow Lite",
+        "TinyML basics",
+        "Model optimization: pruning",
+        "quantization",
+        "compression",
+        "Distributed training and inference (cloud-edge collaboration)",
+        "Edge analytics and real-time decision systems",
+        "Case studies: smart cities",
+        "autonomous vehicles",
+        "industrial IoT"
+      ],
+      "raw_text": "devices: IoT sensors, microcontrollers, embedded systems, Edge AI frameworks: TensorFlow Lite, TinyML basics, Model optimization: pruning, quantization, compression, Distributed training and inference (cloud-edge collaboration), Edge analytics and real-time decision systems, Case studies: smart cities, autonomous vehicles, industrial IoT"
+    },
+    {
+      "unit_number": 5,
+      "title": "Security, Privacy, and Advanced Topics: Cloud security",
+      "hours": null,
+      "topics": [
+        "authentication",
+        "authorization",
+        "IAM",
+        "Data privacy and compliance (GDPR basics, data protection concepts)",
+        "Security challenges in edge environments",
+        "Fault tolerance",
+        "reliability",
+        "SLA in cloud systems",
+        "Cloud-edge orchestration and interoperability",
+        "Emerging trends: Federated learning",
+        "Edge intelligence",
+        "Serverless AI",
+        "Green cloud computing"
+      ],
+      "raw_text": "authentication, authorization, IAM, Data privacy and compliance (GDPR basics, data protection concepts), Security challenges in edge environments, Fault tolerance, reliability, SLA in cloud systems, Cloud-edge orchestration and interoperability, Emerging trends: Federated learning, Edge intelligence, Serverless AI, Green cloud computing"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260507,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,79 @@
+{
+  "course_slug": "ev-drives-and-control",
+  "course_code": "26EE52TH1275",
+  "course_name": "EV Drives and Control",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-M.Tech-Electrical-Vehicle-Technology-2026-27-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Dynamics of Electric Drive",
+      "hours": null,
+      "topics": [
+        "Basic elements of electric drive",
+        "classification of electric drive",
+        "types of load torque",
+        "components of load torque",
+        "selection of motor torque and power rating",
+        "stability considerations of electric drive"
+      ],
+      "raw_text": "Basic elements of electric drive, classification of electric drive, types of load torque, components of load torque, selection of motor torque and power rating, stability considerations of electric drive."
+    },
+    {
+      "unit_number": 2,
+      "title": "DC Motor Drive",
+      "hours": null,
+      "topics": [
+        "Steady state characteristics",
+        "speed control",
+        "Phase Controlled DC motor drive",
+        "Chopper Controlled DC Motor Drive",
+        "four quadrant operations"
+      ],
+      "raw_text": "Steady state characteristics, speed control, Phase Controlled DC motor drive, Chopper Controlled DC Motor Drive, four quadrant operations."
+    },
+    {
+      "unit_number": 3,
+      "title": "Three Phase Induction Motor Drive",
+      "hours": null,
+      "topics": [
+        "Stator voltage control",
+        "frequency control",
+        "VVVF control",
+        "energy conservation by using VFD",
+        "slip-energy recovery scheme. abc to d-q transformation and vice-versa",
+        "dynamic modelling of induction machine",
+        "Vector control (FOC): a qualitative examination",
+        "direct and indirect vector M",
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2026-2027 control",
+        "concept of voltage space vector",
+        "direct torque control (DTC)",
+        "concept of speed-sensor less control",
+        "Model Reference Adaptive System (MRAS) for speed-sensor less control"
+      ],
+      "raw_text": "Stator voltage control, frequency control, VVVF control, energy conservation by using VFD, slip-energy recovery scheme. abc to d-q transformation and vice-versa, dynamic modelling of induction machine, Vector control (FOC): a qualitative examination, direct and indirect vector M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2026-2027 control, concept of voltage space vector, direct torque control (DTC), concept of speed-sensor less control, Model Reference Adaptive System (MRAS) for speed-sensor less control."
+    },
+    {
+      "unit_number": 4,
+      "title": "Special Motor Drives",
+      "hours": null,
+      "topics": [
+        "Switched reluctance motor (SRM): construction",
+        "variation of phase inductance with rotor position",
+        "torque and control",
+        "Synchronous machine with PMs: different topologies of rotor",
+        "development of sinusoidal and trapezoidal emfs",
+        "hall effect sensor",
+        "BLDC motor drive",
+        "control strategies"
+      ],
+      "raw_text": "Switched reluctance motor (SRM): construction, variation of phase inductance with rotor position, torque and control; Synchronous machine with PMs: different topologies of rotor, development of sinusoidal and trapezoidal emfs, hall effect sensor, BLDC motor drive, control strategies."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260726,
+  "is_latest": true,
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "Electric Vehicle Tech",
+  "dept_slug": "evt"
+}

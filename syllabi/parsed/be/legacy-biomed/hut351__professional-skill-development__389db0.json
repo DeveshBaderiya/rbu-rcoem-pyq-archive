@@ -1,0 +1,67 @@
+{
+  "course_slug": "professional-skill-development",
+  "course_code": "HUT351",
+  "course_name": "Professional skill development",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Verbal and non-verbal skills",
+      "hours": null,
+      "topics": [
+        "Verbal : Presentation and public speaking skills",
+        "Skills to conduct a meeting",
+        "PAC concept in communication",
+        "Non-verbal : Body Language",
+        "Kinesics",
+        "Proxemics",
+        "Haptic",
+        "Paralinguistic",
+        "Chromatic",
+        "Chronomatic",
+        "Dress sense"
+      ],
+      "raw_text": "Verbal : Presentation and public speaking skills, Skills to conduct a meeting, PAC concept in communication. Non-verbal : Body Language, Kinesics, Proxemics, Haptic, Paralinguistic, Chromatic, Chronomatic, Dress sense."
+    },
+    {
+      "unit_number": 2,
+      "title": "Writing Skills",
+      "hours": null,
+      "topics": [
+        "Grammar for effective writing : Tighten word sentences",
+        "repair sentence fragments",
+        "subject-verb agreement",
+        "Pronoun and antecedent agreement",
+        "tense and voice",
+        "Email and letter Writing : Basic format, types",
+        "Report writing : Basic format, Progress, project report, business proposal",
+        "Organizational communication : Notices, circulars, minutes of the meeting",
+        "Technology enabled communication : Text messaging",
+        "Podcast",
+        "Videoconferencing",
+        "and Social media in professional settings"
+      ],
+      "raw_text": "Grammar for effective writing : Tighten word sentences, repair sentence fragments, subject-verb agreement, Pronoun and antecedent agreement, tense and voice. Email and letter Writing : Basic format, types. Report writing : Basic format, Progress, project report, business proposal. Organizational communication : Notices, circulars, minutes of the meeting. Technology enabled communication : Text messaging, Podcast, Videoconferencing, and Social media in professional settings."
+    },
+    {
+      "unit_number": 3,
+      "title": "Generic Skills",
+      "hours": null,
+      "topics": [
+        "Leadership Skills",
+        "Innovation and creativity",
+        "Problem-solving skills",
+        "Decision-making",
+        "Time- management"
+      ],
+      "raw_text": "Leadership Skills, Innovation and creativity, Problem-solving skills, Decision-making, Time- management."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

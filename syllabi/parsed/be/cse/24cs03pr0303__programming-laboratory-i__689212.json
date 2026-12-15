@@ -1,0 +1,99 @@
+{
+  "course_slug": "programming-laboratory-i",
+  "course_code": "24CS03PR0303",
+  "course_name": "Programming Laboratory I",
+  "source_file": "RBU-CSE-AIML-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Variables",
+      "hours": null,
+      "topics": [
+        "Variables",
+        "Data Types",
+        "and Input/Output Declare variables of different types and print their values and Use input () to take user input and print() to display output"
+      ],
+      "raw_text": "Variables, Data Types, and Input/Output Declare variables of different types and print their values and Use input () to take user input and print() to display output."
+    },
+    {
+      "unit_number": 2,
+      "title": "Operators and Expressions",
+      "hours": null,
+      "topics": [
+        "Perform arithmetic",
+        "comparison",
+        "logical",
+        "and assignment operations and Evaluate expressions using operator precedence"
+      ],
+      "raw_text": "Perform arithmetic, comparison, logical, and assignment operations and Evaluate expressions using operator precedence."
+    },
+    {
+      "unit_number": 3,
+      "title": "Conditional Statements",
+      "hours": null,
+      "topics": [
+        "Use if-else to check conditions (e.g., even/odd, largest number) and create a simple calculator using conditional logic"
+      ],
+      "raw_text": "Use if-else to check conditions (e.g., even/odd, largest number) and create a simple calculator using conditional logic."
+    },
+    {
+      "unit_number": 4,
+      "title": "Looping Constructs",
+      "hours": null,
+      "topics": [
+        "Use for and while loops to print sequences and numbers and Implement Fibonacci series and loop control statements (break, continue)"
+      ],
+      "raw_text": "Use for and while loops to print sequences and numbers and Implement Fibonacci series and loop control statements (break, continue)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Functions and Modules",
+      "hours": null,
+      "topics": [
+        "Define functions with parameters and return values as well as Import and use built-in and user-defined modules"
+      ],
+      "raw_text": "Define functions with parameters and return values as well as Import and use built-in and user-defined modules."
+    },
+    {
+      "unit_number": 6,
+      "title": "Lists and Tuples",
+      "hours": null,
+      "topics": [
+        "Create and manipulate lists (add, remove, sort, reverse)",
+        "Access and slice tuples to extract values"
+      ],
+      "raw_text": "Create and manipulate lists (add, remove, sort, reverse), Access and slice tuples to extract values."
+    },
+    {
+      "unit_number": 7,
+      "title": "Dictionaries and Sets",
+      "hours": null,
+      "topics": [
+        "Store key-value pairs in dictionaries and access values",
+        "and perform set operations like union",
+        "intersection",
+        "and difference"
+      ],
+      "raw_text": "Store key-value pairs in dictionaries and access values, and perform set operations like union, intersection, and difference."
+    },
+    {
+      "unit_number": 8,
+      "title": "File Handling (Basic)",
+      "hours": null,
+      "topics": [
+        "Create",
+        "read",
+        "and write text files",
+        "append data to an existing file and display its content"
+      ],
+      "raw_text": "Create, read, and write text files, append data to an existing file and display its content."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

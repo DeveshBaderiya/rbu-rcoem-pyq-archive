@@ -1,0 +1,90 @@
+{
+  "course_slug": "introduction-to-digital-fabrication-and-3d-printing",
+  "course_code": "BMT2002",
+  "course_name": "Introduction to Digital Fabrication & 3D Printing",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to CAD and Concept Design",
+      "hours": null,
+      "topics": [
+        "Introduction to Views",
+        "Concept of Projections",
+        "Design Process",
+        "Typical Design Cycle",
+        "Role of CAD and Modified Design Cycle",
+        "Introduction to CAD",
+        "Boundary Representation of Objects",
+        "CAD Geometry Representations",
+        "Geometric Transformations",
+        "3D Modelling Software pre-requisites",
+        "working architecture"
+      ],
+      "raw_text": ": Introduction to Views, Concept of Projections, Design Process, Typical Design Cycle, Role of CAD and Modified Design Cycle, Introduction to CAD, Boundary Representation of Objects, CAD Geometry Representations, Geometric Transformations, 3D Modelling Software pre-requisites, working architecture."
+    },
+    {
+      "unit_number": 2,
+      "title": "3D printing Fundamentals",
+      "hours": null,
+      "topics": [
+        "Need for time compression in product development",
+        "Need for Digital Fabrication Technologies",
+        "Historical Development of Prototyping methodologies",
+        "Advantages and Limitations",
+        "Classifications of Terminologies related to Digital Fabrication",
+        "Fundamental Automated Processes: Distinction between AM and CNC",
+        "other related technologies"
+      ],
+      "raw_text": "Need for time compression in product development, Need for Digital Fabrication Technologies. Historical Development of Prototyping methodologies, Advantages and Limitations, Classifications of Terminologies related to Digital Fabrication, Advantages and Limitations, Fundamental Automated Processes: Distinction between AM and CNC, other related technologies."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to Solid, Liquid and Powder Based Process",
+      "hours": null,
+      "topics": [
+        "Classification of different Prototyping based methods",
+        "Mechanisms",
+        "working",
+        "advantages",
+        "Limitations",
+        "Case Studies of Different Prototyping Process",
+        "Customized Implants and Prosthesis using Digital Fabrication- Introduction and Case Studies"
+      ],
+      "raw_text": "Classification of different Prototyping based methods, Mechanisms, working, advantages, Limitations, Case Studies of Different Prototyping Process, Customized Implants and Prosthesis using Digital Fabrication- Introduction and Case Studies"
+    },
+    {
+      "unit_number": 4,
+      "title": "Reverse Engineering and Digital Fabrication",
+      "hours": null,
+      "topics": [
+        "Reverse Engineering Philosophy",
+        "Point Cloud Extraction",
+        "File Formats like STL",
+        "IGES etc",
+        "Reengineering for Digital Representation",
+        "STL Format",
+        "STL File Problems,Features of various AM software\u2019s like Magics",
+        "Mimics",
+        "Solid View",
+        "View Expert",
+        "3 D View",
+        "Velocity 2",
+        "Rhino",
+        "STL View 3 Data Expert and 3 D doctor",
+        "SurgiGuide",
+        "3-matic",
+        "Simplant",
+        "MeshLab"
+      ],
+      "raw_text": "Reverse Engineering Philosophy, Point Cloud Extraction, File Formats like STL, IGES etc, Reengineering for Digital Representation, STL Format, STL File Problems,Features of various AM software\u2019s like Magics, Mimics, Solid View, View Expert, 3 D View, Velocity 2, Rhino, STL View 3 Data Expert and 3 D doctor, SurgiGuide, 3-matic, Simplant, MeshLab."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

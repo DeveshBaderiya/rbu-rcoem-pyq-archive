@@ -1,0 +1,101 @@
+{
+  "course_slug": "biomaterials",
+  "course_code": "BMT5002",
+  "course_name": "Biomaterials",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of Biomaterials",
+      "hours": 9,
+      "topics": [
+        "Definition of biomaterials",
+        "requirements of biomaterials",
+        "classification of biomaterials",
+        "Characterization of biomaterials",
+        "Biomaterials and their properties",
+        "Applications of materials in tissue engineering",
+        "Applications of materials in medical device implants"
+      ],
+      "raw_text": "Definition of biomaterials, requirements of biomaterials, classification of biomaterials, Characterization of biomaterials, Biomaterials and their properties. Applications of materials in tissue engineering. Applications of materials in medical device implants."
+    },
+    {
+      "unit_number": 2,
+      "title": "Properties of Biomaterials",
+      "hours": 9,
+      "topics": [
+        "Bioactivity, biocompatibility and biodegradability",
+        "Surface properties and surface characterization of biomaterials",
+        "Physicochemical surface modification of materials used in medicine",
+        "Surface patterning",
+        "Textured and porous materials",
+        "Biomimetic materials",
+        "Medical fibers",
+        "Nanostructured materials \u2013 properties",
+        "characterization and applications in biomedical engineering"
+      ],
+      "raw_text": "Bioactivity, biocompatibility and biodegradability. Surface properties and surface characterization of biomaterials. Physicochemical surface modification of materials used in medicine. Surface patterning. Textured and porous materials. Biomimetic materials. Medical fibers. Nanostructured materials \u2013 properties, characterization and applications in biomedical engineering."
+    },
+    {
+      "unit_number": 3,
+      "title": "Metals & Non Metals in Biomaterials and Medical Device Implants",
+      "hours": 9,
+      "topics": [
+        "Ferrous Materials: Iron Materials, Alloy steels like Marogim Steel, Hard Field Steel",
+        "Stainless Steel",
+        "Tool Steel",
+        "Non-ferrous metals",
+        "Polymeric Materials",
+        "Carbon fibre reinforced Plastics",
+        "Rubbers and Elastomers",
+        "Biopolymers",
+        "Composite Materials",
+        "Ceramics",
+        "Refractory materials",
+        "Electronic Materials",
+        "Metallic glasses \u2013 Biometallic ceramics \u2013 Cermets \u2013 Electrets",
+        "SMART Materials, Conducting Polymers"
+      ],
+      "raw_text": "Ferrous Materials: Iron Materials, Alloy steels like Marogim Steel, Hard Field Steel. Stainless Steel. Tool Steel. Non-ferrous metals. Polymeric Materials. Carbon fibre reinforced Plastics. Rubbers and Elastomers. Biopolymers. Composite Materials. Ceramics. Refractory materials. Electronic Materials. Metallic glasses \u2013 Biometallic ceramics \u2013 Cermets \u2013 Electrets. SMART Materials, Conducting Polymers."
+    },
+    {
+      "unit_number": 4,
+      "title": "Host Reactions to Biomaterials",
+      "hours": 7,
+      "topics": [
+        "Inflammation",
+        "Wound healing and the Foreign body response",
+        "Systemic toxicity and Hypersensitivity",
+        "Blood coagulation and Blood-materials Interactions",
+        "Tumorigenesis",
+        "Degradation of Materials in Biological Environment: Degradation of Polymers",
+        "Metals and Ceramics"
+      ],
+      "raw_text": "Inflammation; Wound healing and the Foreign body response; Systemic toxicity and Hypersensitivity; Blood coagulation and Blood-materials Interactions; Tumorigenesis. Degradation of Materials in Biological Environment: Degradation of Polymers, Metals and Ceramics."
+    },
+    {
+      "unit_number": 5,
+      "title": "Application of Biomaterials",
+      "hours": 7,
+      "topics": [
+        "Cardiovascular Applications",
+        "Dental implants",
+        "Adhesives and Sealants",
+        "Opthalmologic Applications",
+        "Orthopedic Applications",
+        "Drug Delivery System",
+        "Sutures",
+        "Bioelectrodes",
+        "Biomedical Sensors and Biosensors"
+      ],
+      "raw_text": "Cardiovascular Applications; Dental implants; Adhesives and Sealants; Opthalmologic Applications; Orthopedic Applications; Drug Delivery System; Sutures; Bioelectrodes; Biomedical Sensors and Biosensors."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

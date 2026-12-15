@@ -1,0 +1,119 @@
+{
+  "course_slug": "solar-energy-technology",
+  "course_code": "METM71",
+  "course_name": "Solar Energy Technology",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Energy Scenario and Solar Resources",
+      "hours": null,
+      "topics": [
+        "Global energy scenario",
+        "status of solar energy utilization in the world",
+        "Introduction to electromagnetic spectrum",
+        "solar spectrum",
+        "estimation of extraterrestrial radiations",
+        "solar constant",
+        "air mass",
+        "attenuation of solar radiations through atmosphere",
+        "solar geometry",
+        "measurement of solar radiations",
+        "empirical equations for predicting availability of terrestrial radiations"
+      ],
+      "raw_text": "Global energy scenario, status of solar energy utilization in the world, Introduction to electromagnetic spectrum, solar spectrum, estimation of extraterrestrial radiations, solar constant, air mass, attenuation of solar radiations through atmosphere, solar geometry, measurement of solar radiations, empirical equations for predicting availability of terrestrial radiations"
+    },
+    {
+      "unit_number": 2,
+      "title": "Solar Thermal systems",
+      "hours": null,
+      "topics": [
+        "Principles of solar thermal energy collection",
+        "different types of solar thermal collectors",
+        "novel designs of collectors",
+        "solar energy storage: sensible",
+        "latent and thermo chemical storage"
+      ],
+      "raw_text": "Principles of solar thermal energy collection, different types of solar thermal collectors, novel designs of collectors, solar energy storage: sensible, latent and thermo chemical storage."
+    },
+    {
+      "unit_number": 3,
+      "title": "Solar thermal applications",
+      "hours": null,
+      "topics": [
+        "Water and space heating",
+        "solar ponds",
+        "dryers",
+        "distillation",
+        "solar cookers",
+        "Solar thermal power plants",
+        "design of solar thermal systems"
+      ],
+      "raw_text": "Water and space heating; solar ponds; dryers, distillation, solar cookers, Solar thermal power plants, design of solar thermal systems."
+    },
+    {
+      "unit_number": 4,
+      "title": "Basics of solar photovoltaics",
+      "hours": null,
+      "topics": [
+        "Photovoltaic effect",
+        "different types of photovoltaic cells",
+        "cell materials",
+        "Module specifications",
+        "manufacturing of PV cells and modules",
+        "PV cell characteristics",
+        "cost of PV technologies"
+      ],
+      "raw_text": "Photovoltaic effect, different types of photovoltaic cells, cell materials, Module specifications, manufacturing of PV cells and modules, PV cell characteristics, cost of PV technologies."
+    },
+    {
+      "unit_number": 5,
+      "title": "Components of Photovoltaic Systems",
+      "hours": null,
+      "topics": [
+        "balance of PV systems",
+        "module hot spots",
+        "bypasses diodes",
+        "PV arrays and PV systems",
+        "mounting structures",
+        "series and parallel connections of PV modules",
+        "mismatch in PV connections",
+        "charge controllers",
+        "MPPT",
+        "cables",
+        "storage batteries",
+        "inverters"
+      ],
+      "raw_text": "balance of PV systems, module hot spots, bypasses diodes, PV arrays and PV systems, mounting structures, series and parallel connections of PV modules, mismatch in PV connections, charge controllers, MPPT, cables, storage batteries, inverters."
+    },
+    {
+      "unit_number": 6,
+      "title": "Design",
+      "hours": null,
+      "topics": [
+        "of PV"
+      ],
+      "raw_text": "of PV"
+    },
+    {
+      "unit_number": 7,
+      "title": "Systems Standalone PV",
+      "hours": null,
+      "topics": [
+        "systems, grid connected PV systems Text Books : 1",
+        "Solar Energy: Principles of Thermal Collection and Storage, S.P",
+        "Sukhatme, 2nd edition, Tata McGraw Hill New Delhi, 1984. 2",
+        "Solar Photovoltaics: Fundamental Applications and Technologies, C",
+        "Solanki, 2nd edition, Prentice Hall of India New Delhi 2011"
+      ],
+      "raw_text": "systems, grid connected PV systems Text Books : 1. Solar Energy: Principles of Thermal Collection and Storage, S.P. Sukhatme, 2nd edition, Tata McGraw Hill New Delhi, 1984. 2. Solar Photovoltaics: Fundamental Applications and Technologies, C. S. Solanki, 2nd edition, Prentice Hall of India New Delhi 2011."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

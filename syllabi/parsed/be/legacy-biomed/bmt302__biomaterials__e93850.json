@@ -1,0 +1,88 @@
+{
+  "course_slug": "biomaterials",
+  "course_code": "BMT302",
+  "course_name": "Biomaterials",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Biomaterials: Introduction to Biomaterials",
+      "hours": 7,
+      "topics": [
+        "Introduction to Biomaterials: Introduction to Biomaterials",
+        "Historical background of biomaterials",
+        "Introduction to processing of biomaterials",
+        "Different types of Biomaterials (three classes: metals, ceramics, and polymers)"
+      ],
+      "raw_text": "Introduction to Biomaterials: Introduction to Biomaterials, Historical background of biomaterials, Introduction to processing of biomaterials, Different types of Biomaterials (three classes: metals, ceramics, and polymers)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Biomaterials Biocompatibility: Definition of biocompatibility",
+      "hours": 7,
+      "topics": [
+        "Biomaterials Biocompatibility: Definition of biocompatibility",
+        "Introduction to Biomaterials Biocompatibility",
+        "Components of biocompatibility (cytotoxicity, genotoxicity, mutagenicity, carcinogenicity and immunogenicity etc.)",
+        "Biocompatibility Test Methods (In-Vivo, In-Vitro)"
+      ],
+      "raw_text": "Biomaterials Biocompatibility: Definition of biocompatibility, Introduction to Biomaterials Biocompatibility, Components of biocompatibility (cytotoxicity, genotoxicity, mutagenicity, carcinogenicity and immunogenicity etc.), Biocompatibility Test Methods (In-Vivo, In-Vitro)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Metal-Biomaterials: Metals-biomaterial types",
+      "hours": 6,
+      "topics": [
+        "Metal-Biomaterials: Metals-biomaterial types",
+        "classifications",
+        "essential properties and applications related medical application"
+      ],
+      "raw_text": "Metal-Biomaterials: Metals-biomaterial types, classifications, essential properties and applications related medical application."
+    },
+    {
+      "unit_number": 4,
+      "title": "Ceramic-Biomaterials: Ceramics-biomaterial type",
+      "hours": 6,
+      "topics": [
+        "Ceramic-Biomaterials: Ceramics-biomaterial type",
+        "classifications",
+        "essential properties and applications related medical application"
+      ],
+      "raw_text": "Ceramic-Biomaterials: Ceramics-biomaterial type, classifications, essential properties and applications related medical application."
+    },
+    {
+      "unit_number": 5,
+      "title": "Polymers-Biomaterial: Polymers-biomaterial type",
+      "hours": 6,
+      "topics": [
+        "Polymers-Biomaterial: Polymers-biomaterial type",
+        "classifications",
+        "essential properties and applications related medical application"
+      ],
+      "raw_text": "Polymers-Biomaterial: Polymers-biomaterial type, classifications, essential properties and applications related medical application."
+    },
+    {
+      "unit_number": 6,
+      "title": "(8 Hours.)",
+      "hours": null,
+      "topics": [
+        "Blends/composites-Biomaterial: Blends/composites-Biomaterial",
+        "Biopolymers",
+        "Hydrogels",
+        "Sterilization of implants",
+        "implants failures",
+        "implant retrieval and evaluation",
+        "Relevant",
+        "international standards: ISO, FDA and ASTM"
+      ],
+      "raw_text": "Blends/composites-Biomaterial: Blends/composites-Biomaterial, Biopolymers, Hydrogels, Sterilization of implants, implants failures, implant retrieval and evaluation, Relevant | international standards: ISO, FDA and ASTM."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

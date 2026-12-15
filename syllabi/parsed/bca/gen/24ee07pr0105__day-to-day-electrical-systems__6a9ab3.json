@@ -1,0 +1,38 @@
+{
+  "course_slug": "day-to-day-electrical-systems",
+  "course_code": "24EE07PR0105",
+  "course_name": "Day-to-Day Electrical Systems",
+  "source_file": "BCA-2024-2028.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Identification of parameters of home appliances using the Power guard ",
+      "hours": null,
+      "topics": [
+        "Identification of parameters of home appliances using the Power guard meter",
+        "Calculation and verification of the residential energy bill",
+        "Energy efficiencies of home appliances- Introduction to Star ratings: Case Study",
+        "Implementation of simple wiring used in residential installations",
+        "Identification of components of Solar Photovoltaic systems for residential consumers",
+        "Understanding the necessity and application of Earth Leakage Circuit Breaker (ELCB) and Miniature Circuit Breaker (MCB) and Fuse"
+      ],
+      "raw_text": "\uf0b7 Identification of parameters of home appliances using the Power guard meter. \uf0b7 Calculation and verification of the residential energy bill. \uf0b7 Energy efficiencies of home appliances- Introduction to Star ratings: Case Study. \uf0b7 Implementation of simple wiring used in residential installations. \uf0b7 Identification of components of Solar Photovoltaic systems for residential consumers. \uf0b7 Understanding the necessity and application of Earth Leakage Circuit Breaker (ELCB) and Miniature Circuit Breaker (MCB) and Fuse. \uf0b7"
+    },
+    {
+      "unit_number": 2,
+      "title": "Comparative study of Electric Two-Wheelers (Market Survey)",
+      "hours": null,
+      "topics": [
+        "Hands-on training in Digital meters"
+      ],
+      "raw_text": "\uf0b7 Hands-on training in Digital meters."
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

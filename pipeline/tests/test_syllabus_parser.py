@@ -293,3 +293,107 @@ def test_syllabus_version_ranking_ingest_load_and_latest_lookup(tmp_path):
     recomputed = load_parsed_syllabi(tmp_path / "old_parsed")
     assert recomputed["be::ece::ECT201"].is_latest is False
     assert recomputed["be::ece::25EE05TH0101"].is_latest is True
+
+
+def test_rbu_mech_vlsi_credit_wrapped_codes_and_date_regression():
+    from pyq_pipeline.syllabus_parser import (
+        extract_syllabus_source_date,
+        parse_syllabus_text,
+    )
+
+    assert extract_syllabus_source_date(source_name="ECE_17-September-2026_FINAL.pdf", scheme_year=2027) == (20260917, True)
+
+    sample = """
+    Syllabus for Semester VI & VII, BBA
+    Course Code: 24SM01TH0601-5/0701-5
+    Course: Credit Management
+    L: 3 Hrs, P: 0 Hrs
+    UNIT I: Credit Appraisal (6 Hrs)
+    Loan appraisal, disbursement, and NPA management.
+
+    Course Code: 25CS01TH0801-01
+    Course: Text Mining and Modelling
+    Unit 1: Vector Space Models [6 Hrs]
+    TF-IDF weighting and latent semantic indexing.
+
+    Course Code: CST6005   Course: Program Elective -III: Software
+    TestingL: 3 Hrs, T: 0 Hr, P: 0Hr, Per Week
+    Unit I: Black Box Testing [5 Hrs]
+    Boundary value analysis and equivalence partitioning.
+
+    26ES04TP0103
+    FUNDAMENTALS OF PROGRAMMING
+    PCC
+    Contact Hours per Week
+    UNIT 1: Functions and Pointers (8 hours)
+    Call by reference, recursion, and dynamic memory allocation.
+
+    Course Code
+    Course Title
+    Category
+    26ESPSE04TH0703-
+    3
+    Sustainability and Green Manufacturing
+    PSE
+    UNIT I: Green Supply Chains (6 Hrs)
+    Life cycle assessment and remanufacturing processes.
+
+    Course Code
+    25ES04TP0603
+    Program
+    B.Tech. ME
+    Course Name
+    Applied Thermal Engineering Acad. Year
+    UNIT - I: Positive Displacement Compressors (7 Hrs)
+    Reciprocating compressor indicator diagrams and clearance volume.
+
+    Course Code: 26ES03TH0606-3
+    Course: 3-D Printing Technology
+    PCC
+    UNIT I: Additive Manufacturing (6 Hrs)
+    Stereolithography, fused deposition modeling, and laser sintering.
+
+    Course Code
+    ITT8001
+    Category
+    Program Core Course
+    PROGRAM SCHEME & SYLLABUS B. TECH. (INFORMATION TECHNOLOGY) 2023-2027 (NEP)
+    Course Title
+    Cyber Physical System
+    Unit I: Embedded Control (6 Hrs)
+    Real-time scheduling and cyber-physical interfaces.
+    """
+    parsed = parse_syllabus_text(sample, "MECH_2026-27_Scheme-and-Syllabus.pdf")
+    by_code = {c.course_code: c.course_name for c in parsed}
+    assert by_code["24SM01TH0601-5"] == "Credit Management"
+    assert by_code["25CS01TH0801-01"] == "Text Mining and Modelling"
+    assert by_code["CST6005"] == "Software Testing"
+    assert by_code["26ES04TP0103"] == "FUNDAMENTALS OF PROGRAMMING"
+    assert by_code["26ESPSE04TH0703-3"] == "Sustainability and Green Manufacturing"
+    assert by_code["25ES04TP0603"] == "Applied Thermal Engineering"
+    assert by_code["26ES03TH0606-3"] == "3-D Printing Technology"
+    assert by_code["ITT8001"] == "Cyber Physical System"
+
+    # Scheme code-matrix table must not synthesize bogus code titles; Syllabus:-only layout still yields units
+    vlsi_and_matrix = """
+    Course Code
+    24EE01TH0506-1/24EE01PR0506-1
+    24EE01TH0603-1/24EE01PR0603-1
+    24EE01TH0702-1
+
+    Course Code: 25EE51TP0102
+    Course: Digital System Design
+    L : 4 Hrs., P : 2 Hrs., Per week
+    Syllabus:
+    Hardware Description Languages
+    Syntax and semantics of HDL, modeling styles, test benches, combinational and sequential circuits, finite state machines.
+    System Design Flow
+    Top-down methodology, data path and control path synthesis, critical path timing, clock skew and jitter.
+    Text books:
+    1. Samir Palnitkar, Verilog HDL.
+    """
+    vlsi_parsed = parse_syllabus_text(vlsi_and_matrix, "Scheme-M.-Tech.-VLSI-RBU-2025-26.pdf")
+    assert len(vlsi_parsed) == 1
+    assert vlsi_parsed[0].course_code == "25EE51TP0102"
+    assert vlsi_parsed[0].course_name == "Digital System Design"
+    assert len(vlsi_parsed[0].units) >= 2

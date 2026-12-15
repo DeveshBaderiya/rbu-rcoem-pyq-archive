@@ -1,0 +1,83 @@
+{
+  "course_slug": "rf-circuit-design",
+  "course_code": "24EE05TH0801",
+  "course_name": "RF Circuit Design",
+  "source_file": "EC_RBU_2024-25_SchemeSyllabus_20-July-2026_FINAL.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Importance of radio frequency design, frequency spectrum, RF behavior of passive",
+      "hours": null,
+      "topics": [
+        "components: High frequency resistors",
+        "capacitors & inductors",
+        "Chip components and Circuit board considerations: Chip resistors",
+        "chip capacitors",
+        "surface mounted inductors",
+        "Examples of transmission Lines"
+      ],
+      "raw_text": "components: High frequency resistors, capacitors & inductors, Chip components and Circuit board considerations: Chip resistors, chip capacitors, surface mounted inductors, Examples of transmission Lines."
+    },
+    {
+      "unit_number": 2,
+      "title": "The Smith Chart- Reflection coefficient in Phasor form, Normalized Impedance equation",
+      "hours": null,
+      "topics": [
+        "Parametric reflection coefficient equation",
+        "graphical representation",
+        "Impedance transformation for general load",
+        "Standing wave ratio",
+        "Special transformation conditions",
+        "Admittance Transformations"
+      ],
+      "raw_text": "Parametric reflection coefficient equation, graphical representation, Impedance transformation for general load, Standing wave ratio, Special transformation conditions, Admittance Transformations"
+    },
+    {
+      "unit_number": 3,
+      "title": "RF Filter Design: Filter types and parameters, Low pass filter, High pass filter, Bandpass and",
+      "hours": null,
+      "topics": [
+        "bandstop filter",
+        "Insertion Loss",
+        "Special Filter Realizations: Butterworth type filter",
+        "Chebyshev type filters",
+        "Denormalization of standard low pass design",
+        "Filter Implementation: Unit Elements",
+        "Kuroda's Identities and Examples of Microstrip Filter Design"
+      ],
+      "raw_text": "bandstop filter, Insertion Loss, Special Filter Realizations: Butterworth type filter, Chebyshev type filters, Denormalization of standard low pass design, Filter Implementation: Unit Elements, Kuroda's Identities and Examples of Microstrip Filter Design."
+    },
+    {
+      "unit_number": 4,
+      "title": "Active RF Components and Biasing Networks, Device parameters and their impact on circuit",
+      "hours": null,
+      "topics": [
+        "performance",
+        "Matching Network",
+        "Microstrip lines Matching Network: From discrete component to Microstrip line",
+        "Stub Matching Networks"
+      ],
+      "raw_text": "performance, Matching Network, Microstrip lines Matching Network: From discrete component to Microstrip line, Stub Matching Networks"
+    },
+    {
+      "unit_number": 5,
+      "title": "RF transistor amplifier Characteristics, Power relations, Stability considerations, Gain, Noise",
+      "hours": null,
+      "topics": [
+        "figure",
+        "Broadband",
+        "High power multistage amplifiers",
+        "Analog communication circuits",
+        "Recent Trends/Developments. 173"
+      ],
+      "raw_text": "figure, Broadband, High power multistage amplifiers, Analog communication circuits, Recent Trends/Developments. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) 173"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260720,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

@@ -1,0 +1,99 @@
+{
+  "course_slug": "introduction-to-web-development",
+  "course_code": "24CS01TH0305",
+  "course_name": "Introduction to Web Development",
+  "source_file": "CSE_Track_-Web-development.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of HTML: Basics of HTML, Elements, Attributes, Headings",
+      "hours": null,
+      "topics": [
+        "Paragraphs",
+        "Formatting Tags",
+        "Lists",
+        "Hyperlinks",
+        "Images",
+        "Table",
+        "HTML Forms",
+        "Navigation in Web",
+        "Multimedia based tags i.e. audio",
+        "video",
+        "iframe tag"
+      ],
+      "raw_text": "Paragraphs, Formatting Tags, Lists, Hyperlinks, Images, Table, HTML Forms, Navigation in Web , Multimedia based tags i.e. audio, video, iframe tag."
+    },
+    {
+      "unit_number": 2,
+      "title": "Fundamentals of CSS: Introduction to Cascading Style Sheets (CSS), Benefits",
+      "hours": null,
+      "topics": [
+        "Syntax",
+        "Types: Inline",
+        "Internal and External Style Sheet",
+        "CSS Selectors",
+        "Backgrounds",
+        "Borders",
+        "Text",
+        "Fonts",
+        "Tables",
+        "Box Model and Display Positioning"
+      ],
+      "raw_text": "Syntax, Types: Inline, Internal and External Style Sheet, CSS Selectors, Backgrounds, Borders, Text, Fonts, Tables, Box Model and Display Positioning."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to Bootstrap: Features and Benefits of Bootstrap, Bootstrap Grid",
+      "hours": null,
+      "topics": [
+        "Basic",
+        "Typography",
+        "Tables",
+        "Components",
+        "Forms & Input Elements",
+        "Navigation & Menus",
+        "Flexbox",
+        "Modals",
+        "Tooltips & Popovers"
+      ],
+      "raw_text": "Basic, Typography, Tables, Components, Forms & Input Elements, Navigation & Menus, Flexbox, Modals, Tooltips & Popovers."
+    },
+    {
+      "unit_number": 4,
+      "title": "JavaScript: Introduction to JavaScript, Syntax, Variables and Data Types",
+      "hours": null,
+      "topics": [
+        "Statements",
+        "Operators",
+        "Literals",
+        "Objects",
+        "Strings",
+        "Arrays",
+        "Functions",
+        "Handling Events in JavaScript",
+        "Form Validation"
+      ],
+      "raw_text": "Statements, Operators, Literals, Objects, Strings, Arrays, Functions, Handling Events in JavaScript, Form Validation."
+    },
+    {
+      "unit_number": 5,
+      "title": "Exploring ES6 Features: Let and Const Declarations, Arrow Functions and",
+      "hours": null,
+      "topics": [
+        "Template Literals",
+        "Destructuring and Spread/Rest Operators",
+        "Classes and Modules",
+        "Exploring Array Methods and Iterators",
+        "Promises and Async/Await"
+      ],
+      "raw_text": "Template Literals, Destructuring and Spread/Rest Operators, Classes and Modules, Exploring Array Methods and Iterators, Promises and Async/Await."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

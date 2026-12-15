@@ -1,0 +1,82 @@
+{
+  "course_slug": "robotics-and-mechatronics-02-02-02",
+  "course_code": "25ES04TP0501",
+  "course_name": "Robotics and Mechatronics 02-02-02",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO ROBOTICS AND MECHATRONICS",
+      "hours": null,
+      "topics": [
+        "Definition and classification of robots",
+        "robot anatomy and specifications",
+        "applications of robots in industry",
+        "introduction to mechatronics",
+        "mechatronic system design approach",
+        "elements of a mechatronic system"
+      ],
+      "raw_text": "06 Hrs. Definition and classification of robots, robot anatomy and specifications, applications of robots in industry, introduction to mechatronics, mechatronic system design approach, elements of a mechatronic system."
+    },
+    {
+      "unit_number": 2,
+      "title": "ROBOT KINEMATICS",
+      "hours": null,
+      "topics": [
+        "Coordinate systems and transformations",
+        "homogeneous transformation matrices",
+        "forward kinematics of robot manipulators",
+        "basic concept of inverse kinematics",
+        "degrees of freedom and robot configurations"
+      ],
+      "raw_text": "08 Hrs. Coordinate systems and transformations, homogeneous transformation matrices, forward kinematics of robot manipulators, basic concept of inverse kinematics, degrees of freedom and robot configurations."
+    },
+    {
+      "unit_number": 3,
+      "title": "SENSORS AND ACTUATORS",
+      "hours": null,
+      "topics": [
+        "Classification of sensors: position",
+        "velocity",
+        "force and proximity sensors",
+        "actuators: pneumatic",
+        "hydraulic and electric actuators",
+        "basic principle of stepper motors and servo motors",
+        "overview of sensor interfacing"
+      ],
+      "raw_text": "08 Hrs. Classification of sensors: position, velocity, force and proximity sensors, actuators: pneumatic, hydraulic and electric actuators, basic principle of stepper motors and servo motors, overview of sensor interfacing."
+    },
+    {
+      "unit_number": 4,
+      "title": "ROBOT CONTROL AND PROGRAMMING",
+      "hours": null,
+      "topics": [
+        "Robot control systems: point-to-point and continuous path control",
+        "robot programming methods: teach pendant and offline programming",
+        "introduction to robot programming languages",
+        "basic robot end effectors and grippers"
+      ],
+      "raw_text": "09 Hrs. Robot control systems: point-to-point and continuous path control, robot programming methods: teach pendant and offline programming, introduction to robot programming languages, basic robot end effectors and grippers."
+    },
+    {
+      "unit_number": 5,
+      "title": "MECHATRONIC SYSTEM DESIGN",
+      "hours": null,
+      "topics": [
+        "Mechatronic design process",
+        "basic concept of microcontroller-based control systems",
+        "integration of mechanical",
+        "electrical and software elements",
+        "case studies of mechatronic systems in industry"
+      ],
+      "raw_text": "08 Hrs. Mechatronic design process, basic concept of microcontroller-based control systems, integration of mechanical, electrical and software elements, case studies of mechatronic systems in industry."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,76 @@
+{
+  "course_slug": "basics-of-nuclear-measurements-03-00-00",
+  "course_code": "26EE04TH0507",
+  "course_name": "Basics of Nuclear Measurements 03-00-00",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "PRINCIPLES OF RADIATION DETECTION",
+      "hours": null,
+      "topics": [
+        "Overview of interaction of radiation with matter",
+        "basic principles of radiation detection",
+        "basic concept of detector characteristics: efficiency",
+        "resolution and dead time",
+        "classification of radiation detectors"
+      ],
+      "raw_text": "Overview of interaction of radiation with matter, basic principles of radiation detection, basic concept of detector characteristics: efficiency, resolution and dead time, classification of radiation detectors."
+    },
+    {
+      "unit_number": 2,
+      "title": "GAS-FILLED DETECTORS",
+      "hours": null,
+      "topics": [
+        "Gas-filled detectors: ionization chamber",
+        "proportional counter and Geiger-Muller counter - construction and Teaching and Evaluation Scheme Session: 2026-27 200 of 257 working",
+        "basic concept of pulse mode and current mode operation"
+      ],
+      "raw_text": "Gas-filled detectors: ionization chamber, proportional counter and Geiger-Muller counter - construction and Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 200 of 257 working, basic concept of pulse mode and current mode operation."
+    },
+    {
+      "unit_number": 3,
+      "title": "SCINTILLATION AND SEMICONDUCTOR DETECTORS",
+      "hours": null,
+      "topics": [
+        "Scintillation detectors: organic and inorganic scintillators",
+        "basic concept of photomultiplier tubes",
+        "overview of semiconductor detectors: silicon and germanium detectors",
+        "basic concept of neutron detectors"
+      ],
+      "raw_text": "Scintillation detectors: organic and inorganic scintillators, basic concept of photomultiplier tubes, overview of semiconductor detectors: silicon and germanium detectors, basic concept of neutron detectors."
+    },
+    {
+      "unit_number": 4,
+      "title": "NUCLEAR INSTRUMENTATION FOR REACTOR MONITORING",
+      "hours": null,
+      "topics": [
+        "Overview of reactor instrumentation: source range",
+        "intermediate range and power range instrumentation",
+        "basic concept of signal processing and data acquisition",
+        "overview of reactor protection systems"
+      ],
+      "raw_text": "Overview of reactor instrumentation: source range, intermediate range and power range instrumentation, basic concept of signal processing and data acquisition, overview of reactor protection systems."
+    },
+    {
+      "unit_number": 5,
+      "title": "RADIATION DOSIMETRY AND HEALTH PHYSICS",
+      "hours": null,
+      "topics": [
+        "Radiation dosimetry: concepts and units",
+        "overview of personal dosimeters: TLD",
+        "film badge and pocket dosimeter",
+        "area radiation monitoring instruments",
+        "basic principles of radiation protection"
+      ],
+      "raw_text": "Radiation dosimetry: concepts and units, overview of personal dosimeters: TLD, film badge and pocket dosimeter, area radiation monitoring instruments, basic principles of radiation protection."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

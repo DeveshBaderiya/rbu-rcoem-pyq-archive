@@ -1,0 +1,93 @@
+{
+  "course_slug": "medical-robotics-and-automation",
+  "course_code": "24EE03TH0604-3",
+  "course_name": "Medical Robotics and Automation",
+  "source_file": "RBU_Biomedical_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic Concepts: Definition and origin of robotics",
+      "hours": 8,
+      "topics": [
+        "Basic Concepts: Definition and origin of robotics",
+        "Different types of robotics",
+        "various generations of robots",
+        "Asimov\u2019s law s of robotics",
+        "Degrees of freedom \u2013 dynamic stabilization of robots"
+      ],
+      "raw_text": "Basic Concepts: Definition and origin of robotics, Different types of robotics, various generations of robots, Asimov\u2019s law s of robotics, Degrees of freedom \u2013 dynamic stabilization of robots"
+    },
+    {
+      "unit_number": 2,
+      "title": "Review of Mathematical Preliminaries",
+      "hours": 8,
+      "topics": [
+        "Review of Mathematical Preliminaries",
+        "Robot Forward Kinematics - Position",
+        "velocity",
+        "and acceleration analysis",
+        "Robot Inverse Kinematics",
+        "Manipulator Jacobian"
+      ],
+      "raw_text": "Review of Mathematical Preliminaries, Robot Forward Kinematics - Position, velocity, and acceleration analysis, Robot Inverse Kinematics, Manipulator Jacobian"
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to medical robotics applications and paradigms",
+      "hours": 8,
+      "topics": [
+        "Introduction to medical robotics applications and paradigms",
+        "robotics exoskeleton",
+        "Robotic control and sensing systems",
+        "human-robot interaction",
+        "Basic control concepts -impedance",
+        "admittance"
+      ],
+      "raw_text": "Introduction to medical robotics applications and paradigms, robotics exoskeleton, Robotic control and sensing systems, human-robot interaction, Basic control concepts -impedance, admittance."
+    },
+    {
+      "unit_number": 4,
+      "title": "Minimally Invasive Surgery (MIS)",
+      "hours": 8,
+      "topics": [
+        "Minimally Invasive Surgery (MIS)",
+        "Human-machine interfaces",
+        "Robot design concepts",
+        "Video images in MIS",
+        "Augmented reality",
+        "Image-Guided Interventions",
+        "Robot compatibility with medical imagers(e.g., MRI, US, X-ray, CT)",
+        "Image segmentation and modeling",
+        "Tracking devices",
+        "Surgical navigation",
+        "Calibration"
+      ],
+      "raw_text": "Minimally Invasive Surgery (MIS), Human-machine interfaces, Robot design concepts, Video images in MIS, Augmented reality, Image-Guided Interventions, Robot compatibility with medical imagers(e.g., MRI, US, X-ray, CT), Image segmentation and modeling, Tracking devices, Surgical navigation, Calibration"
+    },
+    {
+      "unit_number": 5,
+      "title": "Rehabilitation and Assistive Robotics Rehabilitation engineering",
+      "hours": 8,
+      "topics": [
+        "Rehabilitation and Assistive Robotics Rehabilitation engineering",
+        "Exoskeletons",
+        "Prosthetic robotic systems",
+        "Robotic wheelchairs",
+        "Gait training robots",
+        "Stroke rehabilitation robots",
+        "Elderly care robots",
+        "Patient monitoring robots",
+        "ICU robotic support systems",
+        "Wearable robotic devices"
+      ],
+      "raw_text": "Rehabilitation and Assistive Robotics Rehabilitation engineering , Exoskeletons , Prosthetic robotic systems , Robotic wheelchairs, Gait training robots , Stroke rehabilitation robots , Elderly care robots , Patient monitoring robots , ICU robotic support systems , Wearable robotic devices"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

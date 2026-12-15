@@ -1,0 +1,75 @@
+{
+  "course_slug": "hydrology-and-water-resources",
+  "course_code": "CET7001",
+  "course_name": "Hydrology and water Resources",
+  "source_file": "RCOEM-B.Tech-NEP-4-Year-26-27-21-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Definition and its applications in civil engineering. Hydrological cycle",
+      "hours": null,
+      "topics": [
+        "Meteorological factors affecting hydrological cycle",
+        "hydrological equation and its application",
+        "Precipitation : Definition, various forms",
+        "Determination of optimum numbers of rain gauges and estimation of missing rainfall data",
+        "Various methods of estimation of mean rainfall over the catchment",
+        "Hyetograph"
+      ],
+      "raw_text": "Meteorological factors affecting hydrological cycle, hydrological equation and its application. \u2022 Precipitation : Definition, various forms. Determination of optimum numbers of rain gauges and estimation of missing rainfall data. Various methods of estimation of mean rainfall over the catchment. Hyetograph."
+    },
+    {
+      "unit_number": 2,
+      "title": "Initial losses from precipitation : Interception and depression storage",
+      "hours": null,
+      "topics": [
+        "Evaporation : Definition, mechanism, factors affecting evaporation",
+        "Measurement of evaporation by IS class 'A' pan, Evaporimeter",
+        "Estimation of evaporation by using empirical formulas and water budget equations",
+        "Evapotranspiration : Definition, mechanisms and factors affecting evapotranspiration",
+        "Estimation of evapotranspiration",
+        "Unit \u2013 III",
+        "Infiltration : Definition, mechanism and factors affecting infiltration",
+        "Infiltration capacity curve and its application",
+        "Indices and its application",
+        "Runoff : Definition",
+        "components of runoff",
+        "factors affecting runoff and estimation methods",
+        "Unit \u2013IV Hydrograph Analysis : Definition, types and components of flood hydrograph",
+        "Base flow separation from flood hydrograph",
+        "Derivation of unit hydrograph from flood hydrograph",
+        "Analysis of unit hydrograph by superposition method and S-curve method",
+        "Triangular hydrograph and its analysis"
+      ],
+      "raw_text": "\u2022 Evaporation : Definition, mechanism, factors affecting evaporation. Measurement of evaporation by IS class 'A' pan, Evaporimeter. Estimation of evaporation by using empirical formulas and water budget equations. \u2022 Evapotranspiration : Definition, mechanisms and factors affecting evapotranspiration. Estimation of evapotranspiration. Unit \u2013 III \u2022 Infiltration : Definition, mechanism and factors affecting infiltration. Infiltration capacity curve and its application. Indices and its application. \u2022 Runoff : Definition, components of runoff, factors affecting runoff and estimation methods. Unit \u2013IV Hydrograph Analysis : Definition, types and components of flood hydrograph. Base flow separation from flood hydrograph, Derivation of unit hydrograph from flood hydrograph. Analysis of unit hydrograph by superposition method and S-curve method. Triangular hydrograph and its analysis."
+    },
+    {
+      "unit_number": 5,
+      "title": "Statistical Methods for estimation of Peak flood and Design flood : Probability and",
+      "hours": null,
+      "topics": [
+        "recurrence interval of a flood magnitude",
+        "Frequency of point rainfall",
+        "Gumbel's probability distribution method",
+        "Rational method",
+        "Design floods and its types",
+        "Indian Standard guideline for design floods for dams (IS: 11223-1985)",
+        "Risk, reliability, safety factor and safety margin of design flood",
+        "Impact of climate change on extreme flow events",
+        "Reservoir Planning : Types, Site Selection, Fixing of reservoir levels",
+        "storage zones in reservoir",
+        "Determination of storage capacity, Reservoir sedimentation",
+        "Multipurpose water resource projects",
+        "Economic planning of the reservoir"
+      ],
+      "raw_text": "recurrence interval of a flood magnitude. Frequency of point rainfall. Gumbel's probability distribution method. Rational method. Design floods and its types. Indian Standard guideline for design floods for dams (IS: 11223-1985). Risk, reliability, safety factor and safety margin of design flood. Impact of climate change on extreme flow events. Reservoir Planning : Types, Site Selection, Fixing of reservoir levels; storage zones in reservoir; Determination of storage capacity, Reservoir sedimentation; Multipurpose water resource projects. Economic planning of the reservoir."
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260721,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

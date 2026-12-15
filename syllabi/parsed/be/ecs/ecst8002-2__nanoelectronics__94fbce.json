@@ -1,0 +1,74 @@
+{
+  "course_slug": "nanoelectronics",
+  "course_code": "ECST8002-2",
+  "course_name": "Nanoelectronics",
+  "source_file": "ECS_NEP_2023_24__07-July-2026.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Nanoelectronics, Overview of nanoelectronics and its significance",
+      "hours": null,
+      "topics": [
+        "History and evolution of nanoelectronics"
+      ],
+      "raw_text": "History and evolution of nanoelectronics."
+    },
+    {
+      "unit_number": 2,
+      "title": "Basic principles of quantum mechanics relevant to nanoelectronics, Schr\u00f6dinger",
+      "hours": null,
+      "topics": [
+        "equation",
+        "Quantum confinement effects",
+        "Quantum tunnelling and its implications in nanoelectronics",
+        "Quantum states",
+        "wave functions",
+        "Quantum dot"
+      ],
+      "raw_text": "equation, Quantum confinement effects, Quantum tunnelling and its implications in nanoelectronics, Quantum states, wave functions, Quantum dot."
+    },
+    {
+      "unit_number": 3,
+      "title": "Nanomaterials, Graphene, Carbon nanotube and Nanowires and applications",
+      "hours": null,
+      "topics": [
+        "Synthesis of Carbon Nanotubes"
+      ],
+      "raw_text": "Synthesis of Carbon Nanotubes."
+    },
+    {
+      "unit_number": 4,
+      "title": "Single electron transistor, Tunnel junctions and applications of tunneling",
+      "hours": null,
+      "topics": [
+        "Coulomb Blockade"
+      ],
+      "raw_text": "Coulomb Blockade."
+    },
+    {
+      "unit_number": 5,
+      "title": "Fabrication techniques, Lithography techniques (e-beam, photolithography",
+      "hours": null,
+      "topics": [
+        "nanoimprint lithography), Deposition and etching methods"
+      ],
+      "raw_text": "nanoimprint lithography), Deposition and etching methods."
+    },
+    {
+      "unit_number": 6,
+      "title": "Spintronics devices and applications, Principles of nanoscale electronic devices",
+      "hours": null,
+      "topics": [
+        "Nanoscale interconnects, Applications of nanoelectronics"
+      ],
+      "raw_text": "Nanoscale interconnects, Applications of nanoelectronics"
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECS",
+  "dept_slug": "ecs"
+}

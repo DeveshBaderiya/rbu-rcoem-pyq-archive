@@ -1,0 +1,92 @@
+{
+  "course_slug": "automation-in-manufacturing",
+  "course_code": "24ES04TP0702",
+  "course_name": "Automation in Manufacturing",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Automation- Definition, types, reasons for automating, Automation systems and strategies Types of",
+      "hours": null,
+      "topics": [
+        "production",
+        "Methods of workpart transport",
+        "Transfer mechanisms",
+        "parts feeding devices",
+        "Production line terminology and analysis"
+      ],
+      "raw_text": "production, Methods of workpart transport, Transfer mechanisms, parts feeding devices, Production line terminology and analysis."
+    },
+    {
+      "unit_number": 2,
+      "title": "Analysis of flow lines- Analysis of transfer lines without storage, Storage buffer effectiveness, automated flow",
+      "hours": null,
+      "topics": [
+        "lines with storage buffers, Line Balancing: methods of line balancing and algorithms"
+      ],
+      "raw_text": "lines with storage buffers, Line Balancing: methods of line balancing and algorithms"
+    },
+    {
+      "unit_number": 3,
+      "title": "Numerical Control: NC Basic concepts, Machine control unit and NC components, Tape and tape readers",
+      "hours": null,
+      "topics": [
+        "DNC and CNC",
+        "Types and classifications of NC systems",
+        "coordinate system and tool motion",
+        "NC part programming features",
+        "manual part programming",
+        "applications of NC"
+      ],
+      "raw_text": "DNC and CNC, Types and classifications of NC systems, coordinate system and tool motion, NC part programming features, manual part programming, applications of NC."
+    },
+    {
+      "unit_number": 4,
+      "title": "Industrial Robotics- Introduction, robot anatomy, robot control systems, accuracy and repeatability and other",
+      "hours": null,
+      "topics": [
+        "specifications",
+        "robot manipulator configurations",
+        "SCARA",
+        "wrist configurations",
+        "types of end effectors",
+        "types of sensors",
+        "Different types of robot applications",
+        "work cell layout",
+        "introduction to robot programming",
+        "Unit \u2013 V Automated material handling & storage- Conveyor systems",
+        "Automated Guided Vehicle Systems",
+        "Types",
+        "Vehicle guidance & Routing",
+        "Traffic control & safety",
+        "System management",
+        "Analysis of AGVS systems",
+        "Automated Storage & Retrieval System",
+        "Analysis of AS/ RS",
+        "Carousel storage systems"
+      ],
+      "raw_text": "specifications, robot manipulator configurations, SCARA, wrist configurations, types of end effectors, types of sensors. Different types of robot applications, work cell layout, introduction to robot programming. Unit \u2013 V Automated material handling & storage- Conveyor systems, Automated Guided Vehicle Systems, Types, Vehicle guidance & Routing, Traffic control & safety, System management, Analysis of AGVS systems, Automated Storage & Retrieval System, Analysis of AS/ RS, Carousel storage systems."
+    },
+    {
+      "unit_number": 6,
+      "title": "Group Technology, Part families, parts classification & coding, Opitz and Multiclass classification systems",
+      "hours": null,
+      "topics": [
+        "Production flow analysis",
+        "Flexible manufacturing systems: Components",
+        "FMS layout configuration data files",
+        "system reports",
+        "FMS planning and benefits",
+        "Automated inspection and types, Coordinate measuring machine, Machine vision system"
+      ],
+      "raw_text": "Production flow analysis. Flexible manufacturing systems: Components, FMS layout configuration data files, system reports, FMS planning and benefits. Automated inspection and types, Coordinate measuring machine, Machine vision system."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

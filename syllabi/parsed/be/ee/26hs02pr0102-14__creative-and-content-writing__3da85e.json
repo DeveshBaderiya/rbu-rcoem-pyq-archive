@@ -1,0 +1,42 @@
+{
+  "course_slug": "creative-and-content-writing",
+  "course_code": "26HS02PR0102-14",
+  "course_name": "Creative and Content Writing",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi-B.Tech-Electrical-Engineering-Specialization-AI-and-Applications-2026-27-Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Creative Writing",
+      "hours": null,
+      "topics": [
+        "Practical 1: Introduction to Creative and Content Writing Practical 2: Character and Story Development Practical 3: Crafting Compelling Narratives"
+      ],
+      "raw_text": "Practical 1: Introduction to Creative and Content Writing Practical 2: Character and Story Development Practical 3: Crafting Compelling Narratives"
+    },
+    {
+      "unit_number": 2,
+      "title": "Content Writing",
+      "hours": null,
+      "topics": [
+        "Practical 4: SEO and Digital Content Strategies Practical 5: Writing for Media Practical 6: Tools"
+      ],
+      "raw_text": "Practical 4: SEO and Digital Content Strategies Practical 5: Writing for Media Practical 6: Tools"
+    },
+    {
+      "unit_number": 3,
+      "title": "Content Creation",
+      "hours": null,
+      "topics": [
+        "Practical 7: Digital Storytelling Practical 8: Creative Portfolio Launch"
+      ],
+      "raw_text": "Practical 7: Digital Storytelling Practical 8: Creative Portfolio Launch"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260723,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

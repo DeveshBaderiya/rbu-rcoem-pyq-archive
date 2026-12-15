@@ -1,0 +1,100 @@
+{
+  "course_slug": "124-of-148",
+  "course_code": "26ESPSE04TH0702-5",
+  "course_name": "124 of 148",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Machine Learning 7 Hours",
+      "hours": null,
+      "topics": [
+        "Introduction to Artificial Intelligence, Data Science, and Machine Learning",
+        "Machine Learning workflow",
+        "Types of Machine Learning",
+        "Applications in Mechanical Engineering, Robotics, Manufacturing, and Industry 4.0",
+        "Data acquisition and preparation",
+        "Machine Learning lifecycle",
+        "Introduction to Python libraries: NumPy, Pandas, Matplotlib, Scikit-Learn"
+      ],
+      "raw_text": "Introduction to Artificial Intelligence, Data Science, and Machine Learning. Machine Learning workflow. Types of Machine Learning. Applications in Mechanical Engineering, Robotics, Manufacturing, and Industry 4.0. Data acquisition and preparation. Machine Learning lifecycle. Introduction to Python libraries: NumPy, Pandas, Matplotlib, Scikit-Learn."
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Pre-processing and Feature Engineering 8 Hours",
+      "hours": null,
+      "topics": [
+        "Data collection and cleaning",
+        "Handling missing values",
+        "Data transformation and normalization",
+        "Feature extraction and selection",
+        "Data visualization techniques",
+        "Exploratory Data Analysis (EDA)",
+        "Training, validation, and testing datasets",
+        "Cross-validation techniques"
+      ],
+      "raw_text": "Data collection and cleaning. Handling missing values. Data transformation and normalization. Feature extraction and selection. Data visualization techniques. Exploratory Data Analysis (EDA). Training, validation, and testing datasets. Cross-validation techniques."
+    },
+    {
+      "unit_number": 3,
+      "title": "Supervised Learning Algorithms 8 Hours",
+      "hours": null,
+      "topics": [
+        "Regression Techniques",
+        "Linear Regression",
+        "Multiple Linear Regression Teaching and Evaluation Scheme Session: 2025-26 125 of 148",
+        "Polynomial Regression Classification Techniques",
+        "Logistic Regression",
+        "K-Nearest Neighbors (KNN)",
+        "Decision Trees",
+        "Random Forest Applications in predictive maintenance",
+        "quality prediction",
+        "and demand forecasting"
+      ],
+      "raw_text": "Regression Techniques: \u2022 Linear Regression \u2022 Multiple Linear Regression Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 125 of 148 \u2022 Polynomial Regression Classification Techniques: \u2022 Logistic Regression \u2022 K-Nearest Neighbors (KNN) \u2022 Decision Trees \u2022 Random Forest Applications in predictive maintenance, quality prediction, and demand forecasting."
+    },
+    {
+      "unit_number": 4,
+      "title": "Unsupervised Learning Algorithms 7 Hours",
+      "hours": null,
+      "topics": [
+        "Clustering Techniques",
+        "K-Means Clustering",
+        "Hierarchical Clustering Dimensionality Reduction",
+        "Principal Component Analysis (PCA) Association Rule Mining",
+        "Pattern recognition",
+        "Industrial applications of clustering and anomaly detection"
+      ],
+      "raw_text": "Clustering Techniques: \u2022 K-Means Clustering \u2022 Hierarchical Clustering Dimensionality Reduction: \u2022 Principal Component Analysis (PCA) Association Rule Mining. Pattern recognition. Industrial applications of clustering and anomaly detection."
+    },
+    {
+      "unit_number": 5,
+      "title": "Model Evaluation and Engineering Applications 8 Hours",
+      "hours": null,
+      "topics": [
+        "Model performance metrics",
+        "Confusion Matrix",
+        "Accuracy, Precision, Recall, F1 Score",
+        "ROC Curve and AUC",
+        "Hyperparameter tuning",
+        "Overfitting and underfitting",
+        "Introduction to Deep Learning and Neural Networks",
+        "Applications in",
+        "Predictive Maintenance",
+        "Smart Manufacturing",
+        "Industrial Automation",
+        "Robotics",
+        "Supply Chain Analytics",
+        "Energy Systems"
+      ],
+      "raw_text": "Model performance metrics. Confusion Matrix. Accuracy, Precision, Recall, F1 Score. ROC Curve and AUC. Hyperparameter tuning. Overfitting and underfitting. Introduction to Deep Learning and Neural Networks. Applications in: \u2022 Predictive Maintenance \u2022 Smart Manufacturing \u2022 Industrial Automation \u2022 Robotics \u2022 Supply Chain Analytics \u2022 Energy Systems"
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

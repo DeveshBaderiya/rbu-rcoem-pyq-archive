@@ -1,0 +1,102 @@
+{
+  "course_slug": "programming-in-bioinformatics",
+  "course_code": "24EE03HT0501",
+  "course_name": "Programming in Bioinformatics",
+  "source_file": "RBU_Biomedical_2024_25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Database designing",
+      "hours": 7,
+      "topics": [
+        "Database designing",
+        "data acquisition- Data Abstraction",
+        "Data Models",
+        "Flat file",
+        "relational",
+        "network databases",
+        "Instances & Schemes",
+        "Entity",
+        "attributes",
+        "E-R Model Entity and entity sets o Relations and relationship sets",
+        "E-R diagrams o Reducing E-R Diagrams to tables",
+        "Relational Algebra and relational Calculus",
+        "Data Normalization"
+      ],
+      "raw_text": "Database designing, data acquisition- Data Abstraction, Data Models, Flat file, relational, network databases, Instances & Schemes, Entity, attributes, E-R Model Entity and entity sets o Relations and relationship sets, E-R diagrams o Reducing E-R Diagrams to tables, Relational Algebra and relational Calculus, Data Normalization."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to python",
+      "hours": 7,
+      "topics": [
+        "Introduction to python",
+        "COLAB environment",
+        "variables and types",
+        "strings and manipulation",
+        "Relational and logical operators",
+        "for Loops",
+        "while Loops",
+        "tuples",
+        "list and dictionaries"
+      ],
+      "raw_text": "Introduction to python, COLAB environment, variables and types, strings and manipulation, Relational and logical operators, for Loops, while Loops, tuples, list and dictionaries."
+    },
+    {
+      "unit_number": 3,
+      "title": "Functions",
+      "hours": 9,
+      "topics": [
+        "Functions",
+        "Defination and declaration",
+        "optional parameters scope and docstrings",
+        "working with biological data",
+        "extraction from various sources",
+        "Bioinformatics module in PYTHON"
+      ],
+      "raw_text": "Functions, Defination and declaration, optional parameters scope and docstrings, working with biological data, extraction from various sources. Bioinformatics module in PYTHON."
+    },
+    {
+      "unit_number": 4,
+      "title": "Use of \u2018R\u2019 for biological data processing and data visualization: Intr",
+      "hours": 8,
+      "topics": [
+        "Use of \u2018R\u2019 for biological data processing and data visualization: Introduction to R environment Data types and their properties",
+        "Vectors",
+        "Factors",
+        "Arrays & Matrices",
+        "Lists & Data Frames",
+        "File IO",
+        "Data grouping and Control statements",
+        "Functions",
+        "Packages: Standard Packages in R",
+        "Creating custom packages",
+        "Overview of: CRAN project",
+        "BioConductor Project"
+      ],
+      "raw_text": "Use of \u2018R\u2019 for biological data processing and data visualization: Introduction to R environment Data types and their properties, Vectors, Factors, Arrays & Matrices, Lists & Data Frames, File IO , Data grouping and Control statements , Functions , Packages: Standard Packages in R , Creating custom packages , Overview of: CRAN project , BioConductor Project."
+    },
+    {
+      "unit_number": 5,
+      "title": "Data mining and Visualization- Optimization technique",
+      "hours": 6,
+      "topics": [
+        "Data mining and Visualization- Optimization technique",
+        "Genetic Algorithm and Ant colony optimization",
+        "Introduction to Machine Learning Techniques- Artificial neural networks",
+        "Hidden Markov models and Support vector machines",
+        "Big Data- Concept",
+        "sources and Techniques",
+        "Data Visualization"
+      ],
+      "raw_text": "Data mining and Visualization- Optimization technique, Genetic Algorithm and Ant colony optimization, Introduction to Machine Learning Techniques- Artificial neural networks, Hidden Markov models and Support vector machines, Big Data- Concept, sources and Techniques, Data Visualization."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260707,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

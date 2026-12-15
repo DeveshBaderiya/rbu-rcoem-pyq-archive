@@ -1,0 +1,43 @@
+{
+  "course_slug": "bioinformatics-lab",
+  "course_code": "CHP2007",
+  "course_name": "Bioinformatics Lab",
+  "source_file": "Biomedical-NEP-23_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Protein sequence analysis",
+      "hours": null,
+      "topics": [
+        "Introduction of various bio-important structures",
+        "scope and applications of Computational biology",
+        "Molecular modeling",
+        "Hands on Tutorials for the uses of soft-wares/programming for DNA and Protein sequence Analysis",
+        "Molecular modelling",
+        "etc"
+      ],
+      "raw_text": "Introduction of various bio-important structures, scope and applications of Computational biology, Molecular modeling. Hands on Tutorials for the uses of soft-wares/programming for DNA and Protein sequence Analysis, Molecular modelling, etc."
+    },
+    {
+      "unit_number": 2,
+      "title": "Molecular Docking",
+      "hours": null,
+      "topics": [
+        "Future of computational modelling and prediction systems in molecular docking",
+        "Brief introduction about interactions of drugs with binding sites in human body cell",
+        "Hand On Tutorials for the uses of software /programming for bio-informatics databases search",
+        "predictions of affinity",
+        "modelling",
+        "BLAST programs etc"
+      ],
+      "raw_text": "Future of computational modelling and prediction systems in molecular docking. Brief introduction about interactions of drugs with binding sites in human body cell. Hand On Tutorials for the uses of software /programming for bio-informatics databases search, predictions of affinity, modelling, BLAST programs etc."
+    }
+  ],
+  "scheme_year": 2024,
+  "source_date": 20260707,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

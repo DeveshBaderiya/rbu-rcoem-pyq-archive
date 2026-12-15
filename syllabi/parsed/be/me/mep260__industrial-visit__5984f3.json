@@ -1,0 +1,47 @@
+{
+  "course_slug": "industrial-visit",
+  "course_code": "MEP260",
+  "course_name": "Industrial Visit",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Students should be taken for visit to Industries",
+      "hours": null,
+      "topics": [
+        "Students should be taken for visit to Industries",
+        "Visits to minimum two different types of industries are expected",
+        "Students should submit a visit report in the format given below after the visit",
+        "Preferably they should make a presentation"
+      ],
+      "raw_text": "Students should be taken for visit to Industries. Visits to minimum two different types of industries are expected. Students should submit a visit report in the format given below after the visit. Preferably they should make a presentation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Report should consist of \u2013",
+      "hours": null,
+      "topics": [
+        "Name of industry. 2",
+        "Nature of ownership. 3",
+        "Year of establishment. 4",
+        "List of finished products. 5",
+        "Annual turnover of company. 6",
+        "Number of employees. 7",
+        "List of departments. 8",
+        "Classification of Industry. a",
+        "Based on turnover. b",
+        "Based on product / process. 9",
+        "List of major machines / equipments. 10",
+        "List of raw material used. 54"
+      ],
+      "raw_text": "1. Name of industry. 2. Nature of ownership. 3. Year of establishment. 4. List of finished products. 5. Annual turnover of company. 6. Number of employees. 7. List of departments. 8. Classification of Industry. a. Based on turnover. b. Based on product / process. 9. List of major machines / equipments. 10. List of raw material used. 54"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20250708,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,66 @@
+{
+  "course_slug": "computer-workshop-i-lab",
+  "course_code": "24CS01PR0103",
+  "course_name": "Computer Workshop-I Lab",
+  "source_file": "RBU-CSE-AIML-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "MS Excel",
+      "hours": null,
+      "topics": [
+        "Complex formulas: INDEX-MATCH and array formulas",
+        "Pivot tables for comprehensive data analysis",
+        "Advanced charting for dynamic data visualization",
+        "Conditional formatting for data insights",
+        "Automating tasks with macros",
+        "Data validation for error-free data entry"
+      ],
+      "raw_text": "Complex formulas: INDEX-MATCH and array formulas, Pivot tables for comprehensive data analysis, Advanced charting for dynamic data visualization, Conditional formatting for data insights, Automating tasks with macros, Data validation for error-free data entry"
+    },
+    {
+      "unit_number": 2,
+      "title": "HTML",
+      "hours": null,
+      "topics": [
+        "Creation of headers",
+        "paragraphs",
+        "links",
+        "importing of images",
+        "tables",
+        "designing of forms",
+        "and document structure of HTML"
+      ],
+      "raw_text": "Creation of headers, paragraphs, links, importing of images, tables, designing of forms, and document structure of HTML."
+    },
+    {
+      "unit_number": 3,
+      "title": "HTML-5",
+      "hours": null,
+      "topics": [
+        "Navigation in Webpage, Multimedia based tags- audio, video, iframe, Creating Animations"
+      ],
+      "raw_text": "Navigation in Webpage, Multimedia based tags- audio, video, iframe, Creating Animations."
+    },
+    {
+      "unit_number": 4,
+      "title": "CSS & Bootstrap",
+      "hours": null,
+      "topics": [
+        "Introduction to Cascading Style Sheets",
+        "Features",
+        "Core syntax",
+        "Style Sheets and HTML StyleRule",
+        "Text Properties"
+      ],
+      "raw_text": "Introduction to Cascading Style Sheets, Features, Core syntax, Style Sheets and HTML StyleRule, Text Properties"
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20250523,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

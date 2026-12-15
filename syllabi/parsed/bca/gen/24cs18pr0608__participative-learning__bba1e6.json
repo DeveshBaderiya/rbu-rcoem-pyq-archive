@@ -1,0 +1,61 @@
+{
+  "course_slug": "participative-learning",
+  "course_code": "24CS18PR0608",
+  "course_name": "Participative Learning",
+  "source_file": "BCA-2024-2028.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Building a Participative Environment",
+      "hours": null,
+      "topics": [
+        "Building a Participative Environment : Icebreakers & Energizers",
+        "Group bonding games",
+        "Classroom simulations",
+        "Sharing circle: 'Best learning moments in life'"
+      ],
+      "raw_text": "Building a Participative Environment : Icebreakers & Energizers. Group bonding games. Classroom simulations. Sharing circle: 'Best learning moments in life'."
+    },
+    {
+      "unit_number": 2,
+      "title": "Cooperative and Collaborative Learning Techniques",
+      "hours": null,
+      "topics": [
+        "Think-Pair-Share.Jigsaw Method (Split-Research-Teach).Learning Stations",
+        "Round-Robin & Rotating Roles",
+        "Roleplay",
+        "Debate",
+        "and Experiential Learning Role Play (choose educational/social themes).Structured Debate (affirmative vs negative).Simulation Games.Peer Review: What made it engaging?"
+      ],
+      "raw_text": "Think-Pair-Share.Jigsaw Method (Split-Research-Teach).Learning Stations. Round-Robin & Rotating Roles. Roleplay, Debate, and Experiential Learning Role Play (choose educational/social themes).Structured Debate (affirmative vs negative).Simulation Games.Peer Review: What made it engaging?."
+    },
+    {
+      "unit_number": 3,
+      "title": "Tech Tools for Engagement",
+      "hours": null,
+      "topics": [
+        "Create and conduct quizzes (Kahoot /Mentimeter)",
+        "Use Google Jamboard, Padlet for brainstorming",
+        "Flipgrid or video-based peer feedback.Collaborative Padlet Board on 'Effective Teacher Traits'"
+      ],
+      "raw_text": "Create and conduct quizzes (Kahoot /Mentimeter). Use Google Jamboard, Padlet for brainstorming. Flipgrid or video-based peer feedback.Collaborative Padlet Board on 'Effective Teacher Traits'."
+    },
+    {
+      "unit_number": 4,
+      "title": "Peer Teaching & Participative Lesson Planning (",
+      "hours": null,
+      "topics": [
+        "Design a complete participative lesson (any subject/topic).Teach in pairs or groups (peer teaching).Use one or more methods learned",
+        "Peer & Mentor feedback on delivery"
+      ],
+      "raw_text": "Design a complete participative lesson (any subject/topic).Teach in pairs or groups (peer teaching).Use one or more methods learned. Peer & Mentor feedback on delivery"
+    }
+  ],
+  "scheme_year": 2028,
+  "source_date": 20260727,
+  "is_latest": false,
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

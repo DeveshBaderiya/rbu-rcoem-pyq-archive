@@ -1,0 +1,79 @@
+{
+  "course_slug": "engineering-graphics",
+  "course_code": "25ES04TP0102",
+  "course_name": "Engineering Graphics",
+  "source_file": "Mech_2025-26_-Scheme-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Engineering Drawing and Engineering",
+      "hours": null,
+      "topics": [
+        "Curves 5 Hrs",
+        "Principles of Engineering Graphics and their significance",
+        "usage of drawing instruments",
+        "Lettering and dimensioning",
+        "Engineering Curves - Conic sections",
+        "Cycloid and Involute etc"
+      ],
+      "raw_text": "Curves 5 Hrs. Principles of Engineering Graphics and their significance, usage of drawing instruments, Lettering and dimensioning, Engineering Curves - Conic sections, Cycloid and Involute etc."
+    },
+    {
+      "unit_number": 2,
+      "title": "Orthographic Projections",
+      "hours": null,
+      "topics": [
+        "Orthographic Projections: Theory of Projections",
+        "Concept of Projection",
+        "and First & Third angle projection methods",
+        "Conversion of given 3-dimensional view to 2-dimensional representation"
+      ],
+      "raw_text": "6 Hrs. Orthographic Projections: Theory of Projections, Concept of Projection, and First & Third angle projection methods. Conversion of given 3-dimensional view to 2-dimensional representation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Projections of Lines and Planes",
+      "hours": null,
+      "topics": [
+        "Projections of Lines and Planes: Projections of lines (line inclined to both planes)",
+        "Projections of planes (inclined to both the planes)",
+        "Concept of auxiliary plane method for projections of the plane"
+      ],
+      "raw_text": "6 Hrs. Projections of Lines and Planes: Projections of lines (line inclined to both planes), Projections of planes (inclined to both the planes), Concept of auxiliary plane method for projections of the plane."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sections of Solids and Development of Surfaces",
+      "hours": null,
+      "topics": [
+        "Sections of Solids and Development of Surfaces: Projection of solids",
+        "Theory of sectioning",
+        "sections of prism",
+        "pyramid",
+        "cylinder and cone",
+        "Development of lateral surfaces of solids",
+        "Real-world applications of surface development",
+        "Teaching and Evaluation Scheme Session: 2025-26 30 of 148"
+      ],
+      "raw_text": "7 Hrs. Sections of Solids and Development of Surfaces: Projection of solids, Theory of sectioning, sections of prism, pyramid, cylinder and cone, Development of lateral surfaces of solids, Real-world applications of surface development. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2025-26 30 of 148"
+    },
+    {
+      "unit_number": 5,
+      "title": "Isometric Projections",
+      "hours": null,
+      "topics": [
+        "Isometric Projections: Principles of Isometric projection - Isometric Scale",
+        "Isometric View",
+        "and Conversion of Orthographic views to Isometric Views / Projection"
+      ],
+      "raw_text": "6 Hrs. Isometric Projections: Principles of Isometric projection - Isometric Scale, Isometric View, and Conversion of Orthographic views to Isometric Views / Projection."
+    }
+  ],
+  "scheme_year": 2026,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,49 @@
+{
+  "course_slug": "construction-technology",
+  "course_code": "CETH41",
+  "course_name": "Construction Technology",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Form work",
+      "hours": null,
+      "topics": [
+        "\uf06c Form work: Design and scaffolding, slip form and other moving forms techniques",
+        "Mechanization in rebar fabrication. \uf06c Steel and composites construction methods: Fabrication and erection of structures including heavy structures. \uf06c General Principles of Pre-Fabrication (Precast & Pre-Engineered Building)",
+        "Comparison with monolithic construction",
+        "Types of Prefabrication",
+        "site and plant prefabrication",
+        "Economy of prefabrication",
+        "Modular coordination",
+        "Standardization",
+        "Planning for Components of prefabricated structures",
+        "Dis-unitining of structures. \uf06c Mechanization through construction methods/technologies : segmental construction of bridges/flyovers",
+        "box pushing technology for tunneling",
+        "trench-less technology. \uf06c Prestressed concrete construction : Principle",
+        "methods",
+        "materials",
+        "Tools and equipment for the construction of a prestressed structures"
+      ],
+      "raw_text": "\uf06c Form work: Design and scaffolding, slip form and other moving forms techniques. Mechanization in rebar fabrication. \uf06c Steel and composites construction methods: Fabrication and erection of structures including heavy structures. \uf06c General Principles of Pre-Fabrication (Precast & Pre-Engineered Building), Comparison with monolithic construction, Types of Prefabrication, site and plant prefabrication, Economy of prefabrication, Modular coordination, Standardization , Planning for Components of prefabricated structures, Dis-unitining of structures. \uf06c Mechanization through construction methods/technologies : segmental construction of bridges/flyovers, box pushing technology for tunneling, trench-less technology. \uf06c Prestressed concrete construction : Principle, methods, materials, Tools and equipment for the construction of a prestressed structures."
+    },
+    {
+      "unit_number": 2,
+      "title": "Reference",
+      "hours": null,
+      "topics": [
+        "Purifoy, Schexnayder, Construction Planning, Equipment and Methods, Tata Mc Graw Hill 2",
+        "Edward Nawy , Concrete Construction and engineering Handbook , CRC Press 3",
+        "National Building Code -2005. 71"
+      ],
+      "raw_text": "1. Purifoy, Schexnayder, Construction Planning, Equipment and Methods, Tata Mc Graw Hill 2. Edward Nawy , Concrete Construction and engineering Handbook , CRC Press 3. National Building Code -2005. 71"
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20221103,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

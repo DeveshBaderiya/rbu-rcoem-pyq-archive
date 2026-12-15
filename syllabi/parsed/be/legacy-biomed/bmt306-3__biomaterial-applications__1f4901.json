@@ -1,0 +1,92 @@
+{
+  "course_slug": "biomaterial-applications",
+  "course_code": "BMT306-3",
+  "course_name": "Biomaterial Applications",
+  "source_file": "Biomedical-2022_23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Biomaterials: Introduction to classes of materials used in medical app",
+      "hours": 6,
+      "topics": [
+        "Biomaterials: Introduction to classes of materials used in medical applications: Metals",
+        "polymers",
+        "ceramics",
+        "bioresorbable and biodegradable materials",
+        "coatings",
+        "medical fiBers",
+        "non-fouling surfaces"
+      ],
+      "raw_text": "Biomaterials: Introduction to classes of materials used in medical applications: Metals, polymers, ceramics, bioresorbable and biodegradable materials, coatings, medical fiBers, non-fouling surfaces."
+    },
+    {
+      "unit_number": 2,
+      "title": "Toxicology: cytotoxicity",
+      "hours": 8,
+      "topics": [
+        "Toxicology: cytotoxicity",
+        "systemic effects",
+        "genotoxicity",
+        "carcinogenicity",
+        "reproductive toxicity",
+        "sensitization & irritation",
+        "tissue compatibility and inflammatory response",
+        "evaluation of host response"
+      ],
+      "raw_text": "Toxicology: cytotoxicity, systemic effects, genotoxicity, carcinogenicity, reproductive toxicity, sensitization & irritation, tissue compatibility and inflammatory response, evaluation of host response."
+    },
+    {
+      "unit_number": 3,
+      "title": "Dental materials: Introduction to dental materials polymers",
+      "hours": 8,
+      "topics": [
+        "Dental materials: Introduction to dental materials polymers",
+        "ceramics and metals",
+        "applications of dental materials",
+        "physico-chemical",
+        "mechanical",
+        "toxicological and in vitro clinical performance of dental materials and implants"
+      ],
+      "raw_text": "Dental materials: Introduction to dental materials polymers, ceramics and metals, applications of dental materials, physico-chemical, mechanical, toxicological and in vitro clinical performance of dental materials and implants."
+    },
+    {
+      "unit_number": 4,
+      "title": "Polymers in drug delivery:Introduction to polymeric drug delivery syst",
+      "hours": 6,
+      "topics": [
+        "Polymers in drug delivery:Introduction to polymeric drug delivery systems",
+        "Targeted drug delivery",
+        "Passive or active targeting, targeting tumor cells"
+      ],
+      "raw_text": "Polymers in drug delivery:Introduction to polymeric drug delivery systems, Targeted drug delivery. Passive or active targeting, targeting tumor cells."
+    },
+    {
+      "unit_number": 5,
+      "title": "Smart biomaterials: Stimuli responsive polymers (pH, temperature, ligh",
+      "hours": 6,
+      "topics": [
+        "Smart biomaterials: Stimuli responsive polymers (pH, temperature, light, magnetic and biomolecules) and their applications as biomaterials",
+        "Stimuli responsive hydrogels"
+      ],
+      "raw_text": "Smart biomaterials: Stimuli responsive polymers (pH, temperature, light, magnetic and biomolecules) and their applications as biomaterials. Stimuli responsive hydrogels."
+    },
+    {
+      "unit_number": 6,
+      "title": "Nanobiomaterials: Interaction of bio-molecules and nano particle surfa",
+      "hours": 6,
+      "topics": [
+        "Nanobiomaterials: Interaction of bio-molecules and nano particle surfaces",
+        "Biocompatible nanomaterials",
+        "Nanogels and microgels: preparation methods, characterization and applications"
+      ],
+      "raw_text": "Nanobiomaterials: Interaction of bio-molecules and nano particle surfaces. Biocompatible nanomaterials, | Nanogels and microgels: preparation methods, characterization and applications."
+    }
+  ],
+  "scheme_year": 2023,
+  "source_date": 20260109,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

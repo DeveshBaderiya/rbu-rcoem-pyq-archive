@@ -1,0 +1,83 @@
+{
+  "course_slug": "enterprise-resource-planning",
+  "course_code": "24ESPSE04TP0704-7",
+  "course_name": "Enterprise Resource Planning",
+  "source_file": "Mech_2024-25-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to ERP",
+      "hours": null,
+      "topics": [
+        "Definition, need and benefits of ERP",
+        "Evolution of ERP",
+        "ERP architecture",
+        "ERP vs traditional information systems",
+        "business process reengineering"
+      ],
+      "raw_text": "09 Hrs. Definition, need and benefits of ERP; Evolution of ERP; ERP architecture; ERP vs traditional information systems; business process reengineering."
+    },
+    {
+      "unit_number": 2,
+      "title": "ERP Modules and Business Processes",
+      "hours": null,
+      "topics": [
+        "Overview of modules: finance, manufacturing, HR, sales & distribution, supply chain, CRM",
+        "module integration",
+        "process mapping and alignment with ERP"
+      ],
+      "raw_text": "09 Hrs. Overview of modules: finance, manufacturing, HR, sales & distribution, supply chain, CRM; module integration; process mapping and alignment with ERP."
+    },
+    {
+      "unit_number": 3,
+      "title": "ERP Implementation Lifecycle",
+      "hours": null,
+      "topics": [
+        "Teaching and Evaluation Scheme Session: 2024-25 118 of 151 Phases: planning",
+        "package selection",
+        "gap analysis",
+        "reengineering",
+        "configuration",
+        "training",
+        "testing",
+        "going live",
+        "success/failure factors",
+        "change management"
+      ],
+      "raw_text": "9 Hrs. Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2024-25 118 of 151 Phases: planning, package selection, gap analysis, reengineering, configuration, training, testing, going live; success/failure factors; change management."
+    },
+    {
+      "unit_number": 4,
+      "title": "ERP Tools and Vendors",
+      "hours": null,
+      "topics": [
+        "Overview of major ERP vendors (SAP, Oracle, Microsoft Dynamics)",
+        "selection criteria",
+        "case studies",
+        "ERP for SMEs",
+        "open-source ERP"
+      ],
+      "raw_text": "9 Hrs. Overview of major ERP vendors (SAP, Oracle, Microsoft Dynamics); selection criteria; case studies; ERP for SMEs; open-source ERP."
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced Topics in ERP",
+      "hours": null,
+      "topics": [
+        "Cloud ERP",
+        "mobile ERP",
+        "ERP with IoT, AI, ML",
+        "ERP integration with business intelligence",
+        "security and ethical considerations in ERP"
+      ],
+      "raw_text": "9 Hrs. Cloud ERP; mobile ERP; ERP with IoT, AI, ML; ERP integration with business intelligence; security and ethical considerations in ERP."
+    }
+  ],
+  "scheme_year": 2025,
+  "source_date": 20260815,
+  "is_latest": false,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

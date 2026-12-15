@@ -1,0 +1,48 @@
+{
+  "course_slug": "advanced-competitive-coding",
+  "course_code": "25ESAEC04PR0605",
+  "course_name": "Advanced Competitive coding",
+  "source_file": "Mech_2026-27-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Advanced Arrays, Strings & Sliding Window 04x2 Hrs",
+      "hours": null,
+      "topics": [
+        "Prefix sum 2",
+        "Sliding window technique 3",
+        "Two-pointer approach Teaching and Evaluation Scheme Session: 2026-27 108 of 257"
+      ],
+      "raw_text": "1. Prefix sum 2. Sliding window technique 3. Two-pointer approach Ramdeobaba University, Nagpur Department of Mechanical Engineering Teaching and Evaluation Scheme B.Tech. in Mechanical Engineering Session: 2026-27 108 of 257"
+    },
+    {
+      "unit_number": 2,
+      "title": "Stacks, Queues & Hashing 04x2 Hrs",
+      "hours": null,
+      "topics": [
+        "Stack applications (infix-postfix, next greater element) 2",
+        "Queue (circular, deque) 3",
+        "Hash tables & collision handling"
+      ],
+      "raw_text": "1. Stack applications (infix-postfix, next greater element) 2. Queue (circular, deque) 3. Hash tables & collision handling"
+    },
+    {
+      "unit_number": 3,
+      "title": "Recursion, Backtracking & Problem Solving 04x2 Hrs",
+      "hours": null,
+      "topics": [
+        "N-Queens, subsets, permutations",
+        "Maze problems",
+        "Optimization techniques"
+      ],
+      "raw_text": "\uf0b7 N-Queens, subsets, permutations \uf0b7 Maze problems \uf0b7 Optimization techniques"
+    }
+  ],
+  "scheme_year": 2027,
+  "source_date": 20260818,
+  "is_latest": true,
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}
